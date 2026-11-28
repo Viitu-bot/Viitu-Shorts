@@ -150,17 +150,33 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
         import re as _re
         _num = _re.match(r"vd(\d+)", projeto)
         regras_24_11 = bool(_num) and int(_num.group(1)) >= 16          # regras do dono de 24/11 valem do vd016 em diante
-        partes = ("[GANCHO]", "[INÍCIO]", "[MEIO]", "[FINAL]") + (() if regras_24_11 else ("[CTA]",))
+        regras_28_11 = bool(_num) and int(_num.group(1)) >= 24          # CTA-PONTE do dono (28/11) do vd024 em diante
+        partes = ("[GANCHO]", "[INÍCIO]", "[MEIO]", "[FINAL]") + (() if regras_24_11 and not regras_28_11 else ("[CTA]",))
         faltam = [p for p in partes if p not in txt]
         if faltam:
             erros.append(f"R0 ROTEIRO SEM AS PARTES DO DONO: faltam {faltam} (edicao/BIBLIA.md §1).")
-        if regras_24_11:
+        try:
+            fim_voz = txt.split("TEXTO FINAL PARA A VOZ")[1].split("##")[0].strip().splitlines()[-1].lower()
+        except IndexError:
+            fim_voz = ""
+        if regras_28_11:
+            # CTA-PONTE (dono 28/11 via /conselho: "parece que o vídeo foi interrompido… CTA inteligente que liga algo que está
+            # sendo falado/mostrado"): o CTA entra enquanto a prova ainda está na tela e EMENDA no loop; nunca é despedida.
+            # Tipos alternam vídeo a vídeo: "pergunta" (provoca comentário) e "elogio" (modelo martim-pescador, inscrição).
+            tipo = cfg.get("cta_tipo")
+            if tipo not in ("pergunta", "elogio"):
+                erros.append("R0 CTA: marcar \"cta_tipo\": \"pergunta\" ou \"elogio\" no cenas.json (alternando vídeo a vídeo).")
+            else:
+                ant = sorted(x for x in (RAIZ_PROJ / "projetos").glob("vd*/cenas.json") if x.parent.name < pasta.name)
+                ant = [x for x in ant if json.loads(x.read_text(encoding="utf-8")).get("cta_tipo")]
+                if ant and json.loads(ant[-1].read_text(encoding="utf-8")).get("cta_tipo") == tipo:
+                    erros.append(f"R0 CTA: mesmo tipo do vídeo anterior ({ant[-1].parent.name}: {tipo}); o dono quer alternar pergunta/elogio.")
+            proib = [w for w in ("da próxima vez", "moral", "resumindo", "tchau", "até a próxima", "valeu") if w in fim_voz]
+            if proib:
+                erros.append(f"R0 FINAL COM DESPEDIDA: {proib} — o CTA emenda no gancho, nunca encerra.")
+        elif regras_24_11:
             # FINAL SEM ENCERRAMENTO (dono 24/11, queda nos últimos 5 s do vd004): termina na revelação ou emenda no gancho;
-            # proibido resumo, moral, "da próxima vez", CTA pedindo inscrição/like no fim
-            try:
-                fim_voz = txt.split("TEXTO FINAL PARA A VOZ")[1].split("##")[0].strip().splitlines()[-1].lower()
-            except IndexError:
-                fim_voz = ""
+            # proibido resumo, moral, "da próxima vez", CTA pedindo inscrição/like no fim (vd016–vd023)
             proib = [w for w in ("inscrev", "like", "curt", "segue", "comenta", "da próxima vez", "lembra", "moral", "resumindo")
                      if w in fim_voz]
             if proib or "[CTA]" in txt:

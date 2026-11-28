@@ -4,6 +4,7 @@ Canal de Shorts de curiosidades em PT-BR (@viitushorts). O dono opera **pelo cel
 simples e direto, um passo por vez, sem termos técnicos.
 
 ## DNA e Identidade do Canal (INEGOCIÁVEL — nenhuma automação apaga ou contraria)
+**CLIMA = "ESPECIALISTA DE BOTECO" (dono 28/11, BÍBLIA §0e):** "te explico como o mundo funciona, do meu jeito malandro" — o pulo do gato das coisas, contado como o amigo que manja no bar, com o 3D mostrando o truque. Filtro de todo tema.
 Medido em 24/11 nos 12 vídeos que o dono editou antes da pausa (Drive "Minha edição", transcritos e ouvidos) — detalhe
 em `edicao/identidade.md`.
 - **Humor:** malandro e adulto, com duplo sentido pontual quando a cena entrega ("antes que ele corte a tua…", "quem não
@@ -27,8 +28,7 @@ em `edicao/identidade.md`.
 - **Gancho (meta 78%+ continuaram assistindo):** sem introdução nem contexto; a 1ª frase abre o loop de curiosidade em
   1,5–2 s, em cima do quadro mais estranho/forte do vídeo. Modelos: "Piscou o olho, perdeu…", "Como sumir do mapa…",
   "Por que esses…".
-- **Final (o vd004 caiu nos últimos 5 s):** loop NARRATIVO (dono 26/11): a última frase faz sentido ao emendar no gancho, sem precisar repetir a palavra. PROIBIDO resumo,
-  moral, "da próxima vez…", CTA de inscrição/like no fim (trava `viitu.montagem` R0, do vd016 em diante). O vídeo corta
+- **Final:** loop NARRATIVO (dono 26/11): a última frase faz sentido ao emendar no gancho. **CTA-PONTE (dono 28/11, BÍBLIA §0e, do vd024 em diante):** o CTA nasce do que o vídeo mostrou, entra com a prova ainda na tela (75–90%) e EMENDA no loop; alterna **pergunta** (comentário) × **elogio** (inscrição, modelo martim-pescador) — `"cta_tipo"`, trava R0. PROIBIDO despedida, resumo, moral, "da próxima vez…". O vídeo corta
   no último som da voz, 0,3 s antes da margem antiga (`viitu/editar.py`).
 
 ## Nicho de ESTILO (dono 26/11)

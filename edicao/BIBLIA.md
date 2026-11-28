@@ -111,3 +111,16 @@ O roteiro.md marca cada parte com o rótulo `[GANCHO]`, `[INÍCIO]`, `[MEIO]`, `
 ## 6. Entrega
 Nada vai para o dono sem `viitu.entrega` LIBERADA + o Claude olhar a prancha. O dono é o ouvido final: se ele disser
 que o som não encaixa, o som não encaixa.
+
+## §0e. CLIMA DO CANAL + CTA-PONTE (dono 28/11, decidido no chat depois do /conselho)
+**Clima = "ESPECIALISTA DE BOTECO".** Promessa: *"te explico como o mundo funciona, do meu jeito malandro"* — o pulo do gato
+das coisas do dia a dia, de máquinas e de gente fora da curva, explicado como o amigo que manja conta no bar: gíria leve,
+comparação pop exagerada, humor adulto, e o 3D mostrando o truque por dentro. Vale para QUALQUER tema (é o filtro do /tema:
+tema que não tem "pulo do gato" para contar fica guardado). Diferencia o Viitu dos concorrentes sérios/limpos (A vida é uma
+maravilha, GeneralTV). Base: 4 dos 5 conselheiros (`dados/conselho/2026-11-28_2034_*`).
+**CTA-PONTE** (substitui o "proibido CTA no fim" de 24/11 a partir do vd024): o dono sentiu os vídeos "interrompidos".
+- O CTA nasce do que o vídeo acabou de mostrar/falar, entra ENQUANTO a prova ainda está na tela (75–90% do vídeo) e EMENDA
+  no gancho — nunca é despedida (proibido "tchau", "até a próxima", resumo, moral). Os últimos 2–3 s são da frase de loop.
+- **Alterna vídeo a vídeo** (`"cta_tipo"` no cenas.json, trava R0): **pergunta** provocativa que pede comentário ("Você
+  confiaria nisso ou ia de arame? Comenta aí, porque…") × **elogio** do martim-pescador ("…igual você, inscrito do canal; se
+  não é, já se inscreve pra ver se…" — ~200 inscritos em 10 mil views no canal). O dono compara pelos prints do Studio.
