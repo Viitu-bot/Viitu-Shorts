@@ -16,7 +16,10 @@
   "ninja"
  ],
  "musica": "jogo_antigo/acao/derrote_o_mal_hydrogene.mp3",
- "cta": true,
+ "cta": {
+  "em": "pulava",
+  "texto": "💬 COMENTA"
+ },
  "cta_tipo": "pergunta",
  "creditos_descricao": "Imagens: DD Squad (\"I Tested The Law of Relative Motion at 80 km/h\", YouTube); ABC7 News Bay Area (guaxinim no caminhão, X); @jimmythegiantuk (TikTok). Animação 3D: Viitu Shorts.",
  "cenas": [
@@ -108,7 +111,7 @@
     }
    ],
    "marca_erro": "x",
-   "marca_em": "ia"
+   "marca_em": "e"
   },
   {
    "em": "porque",
