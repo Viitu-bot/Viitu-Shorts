@@ -89,12 +89,12 @@
    "_funcao": "o erro de todo mundo (humor): o guaxinim agarrado na traseira do caminhão de caçamba pula e sai rolando no asfalto em 'beijar o asfalto'",
    "acao_continua": "o guaxinim pulando e rolando no asfalto",
    "alvo": [
-    0.45,
-    0.5
+    0.4,
+    0.55
    ],
    "zoom": [
-    1.0,
-    1.2
+    1.1,
+    1.3
    ],
    "trecho_conferido": "ABC7: pula em 33,9, bate no chão 34,25, rola 34,5–35,5 (recorte sem logo/legenda)",
    "sfx_cena": [
@@ -108,7 +108,7 @@
     }
    ],
    "marca_erro": "x",
-   "marca_em": "asfalto,"
+   "marca_em": "ia"
   },
   {
    "em": "porque",
@@ -126,7 +126,7 @@
      "frente": "continua",
      "soma": "velocidade",
      "tombo": "caminhão.",
-     "volta": "pulo",
+     "volta": "contrário:",
      "tras": "trás,",
      "iguais": "mesma",
      "anula": "anula",

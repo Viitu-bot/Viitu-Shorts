@@ -131,7 +131,7 @@ export const Caminhao3D: React.FC<{fase: string; dur: number; eventos: Record<st
     const XJ = 0;                                           // ponto do chão onde ele vai cair
     const lento = 0.35;                                     // câmera lenta no ar
     const sAntes = (f - tB) / FPS;                          // < 0 antes do pulo
-    tx = f < tB ? XJ + 1.6 + VT * sAntes : XJ + 1.6 + VT * lento * sAntes;
+    tx = f < tB ? XJ + 1.6 + VT * 0.45 * sAntes : XJ + 1.6 + VT * lento * sAntes;   // chega devagar: entra no quadro logo no corte
     const p = interpolate(f, [tB, tC], [0, 1], cl);
     if (f < tB) { bx = tx - 1.6; by = YB; agacha = interpolate(f, [tB - 8, tB], [0, 1], cl); }
     else if (f < tC) {
@@ -149,7 +149,7 @@ export const Caminhao3D: React.FC<{fase: string; dur: number; eventos: Record<st
     const cresce = interpolate(f, [tB, tB + 10], [0, 1], suave);
     const iguala = interpolate(f, [tI - 4, tI + 6], [0, 1], cl);          // pisca: são do mesmo tamanho
     const some = interpolate(f, [tA - 2, tA + 10], [1, 0], suave);        // uma anula a outra
-    const L = VT * 0.4 * cresce * some;
+    const L = VT * 0.32 * cresce * some;
     const yS = by + 1.25;
     const pisca = iguala > 0 && f < tA ? 1 + 0.12 * Math.sin((f - tI) * 0.9) : 1;
     setas = (
