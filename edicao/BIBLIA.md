@@ -44,7 +44,7 @@ torcedor entregou o invasor (24.870). O que eles têm em comum é a DINÂMICA do
   2. habilidades e trabalhos extremos (profissional rápido, máquina perigosa, corte preciso);
   3. histórias curtas de pessoas e personalidades (superação, atitude, tensão nos bastidores);
   4. invenções/engenharia visual chocante (o que já fazíamos), quando passar na regra dos 75%.
-- **Duração ágil: alvo 12–18 s.** O teto de 30 s (0b) só quando o tema realmente exige; se precisa de muita explicação
+- **[superado 28/11 → alvo ~20 s, máx. 25 s, §0e] Duração ágil: alvo 12–18 s.** O teto de 30 s (0b) só quando o tema realmente exige; se precisa de muita explicação
   prévia, o tema fica guardado.
 - **Regra dos 75%+:** o tema só entra se a 1ª cena e a 1ª fala, sozinhas, seguram 75% sem deslizar (reação imediata:
   tensão, surpresa, riso ou indignação).
@@ -118,6 +118,7 @@ das coisas do dia a dia, de máquinas e de gente fora da curva, explicado como o
 comparação pop exagerada, humor adulto, e o 3D mostrando o truque por dentro. Vale para QUALQUER tema (é o filtro do /tema:
 tema que não tem "pulo do gato" para contar fica guardado). Diferencia o Viitu dos concorrentes sérios/limpos (A vida é uma
 maravilha, GeneralTV). Base: 4 dos 5 conselheiros (`dados/conselho/2026-11-28_2034_*`).
+**DURAÇÃO (dono 28/11):** alvo ~20 s, **máximo 25 s** (substitui o 12–18 s/teto 30 s do §0c), ~55–75 palavras a ≥ 3,0 pal/s.
 **CTA-PONTE** (substitui o "proibido CTA no fim" de 24/11 a partir do vd024): o dono sentiu os vídeos "interrompidos".
 - O CTA nasce do que o vídeo acabou de mostrar/falar, entra ENQUANTO a prova ainda está na tela (75–90% do vídeo) e EMENDA
   no gancho — nunca é despedida (proibido "tchau", "até a próxima", resumo, moral). Os últimos 2–3 s são da frase de loop.
