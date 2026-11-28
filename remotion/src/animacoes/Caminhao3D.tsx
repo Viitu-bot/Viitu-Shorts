@@ -35,7 +35,7 @@ const Seta: React.FC<{x: number; y: number; z?: number; len: number; cor: string
 const Boneco: React.FC<{x: number; y: number; z?: number; rot: number; agacha?: number; bracos?: number}> = ({x, y, z = 0, rot, agacha = 0, bracos = 0}) => {
   const perna = 0.55 * (1 - 0.35 * agacha);
   return (
-    <group position={[x, y, z]} rotation={[0, 0, rot]}>
+    <group position={[x, y + 0.5, z]} rotation={[0, 0, rot]}><group position={[0, -0.5, 0]}>
       {/* pernas */}
       <mesh position={[-0.09, perna / 2, 0]}><capsuleGeometry args={[0.07, perna - 0.1, 4, 10]} /><meshStandardMaterial color="#26354a" /></mesh>
       <mesh position={[0.09, perna / 2, 0]}><capsuleGeometry args={[0.07, perna - 0.1, 4, 10]} /><meshStandardMaterial color="#26354a" /></mesh>
@@ -46,7 +46,7 @@ const Boneco: React.FC<{x: number; y: number; z?: number; rot: number; agacha?: 
       <mesh position={[0.24, perna + 0.38 + bracos * 0.12, 0]} rotation={[0, 0, -0.3 - bracos * 1.9]}><capsuleGeometry args={[0.055, 0.36, 4, 10]} /><meshStandardMaterial color="#ff6a1a" /></mesh>
       {/* cabeça com capacete */}
       <mesh position={[0, perna + 0.78, 0]}><sphereGeometry args={[0.16, 20, 16]} /><meshStandardMaterial color="#f4f4f4" metalness={0.2} roughness={0.3} /></mesh>
-    </group>
+    </group></group>
   );
 };
 
@@ -90,7 +90,7 @@ export const Caminhao3D: React.FC<{fase: string; dur: number; eventos: Record<st
       const xJ = -2 + VT * (tF / FPS) - 1.6;
       bx = xJ + (VT + VJ) * ((f - tF) / FPS);
       by = YB * (1 - p) + 0.9 * Math.sin(Math.PI * p);
-      bz = 0.5 + 1.3 * p;
+      bz = 0.5 + 2.0 * p;
       bracos = 0.7;
     } else {
       // rola pra frente, perdendo velocidade
@@ -101,8 +101,8 @@ export const Caminhao3D: React.FC<{fase: string; dur: number; eventos: Record<st
       bx = xL + v0 * ss - 0.5 * dec * ss * ss;
       const rolou = (v0 * ss - 0.5 * dec * ss * ss) / 0.55;  // giros proporcionais ao chão percorrido
       brot = -Math.min(rolou, Math.PI * 4 + Math.PI / 2);
-      by = 0.25 + Math.abs(Math.sin(rolou)) * 0.15;
-      bz = 1.8;
+      by = -0.25 + Math.abs(Math.cos(rolou)) * 0.2;
+      bz = 2.5;
       if (f >= tT) { flash = interpolate(f, [tT - 1, tT + 2, tT + 14], [0, 1, 0], cl); flashX = bx; }
     }
     const noAr = f >= tF && f < tF + ar;
@@ -124,7 +124,7 @@ export const Caminhao3D: React.FC<{fase: string; dur: number; eventos: Record<st
     );
     // câmera segue o boneco, 3/4 lateral
     const fx = f < tF ? tx - 1.2 : bx + 0.8;
-    cam = [fx - 0.4, 3.0, 13.5];
+    cam = [fx - 0.4, 2.8, 11.0];
     alvo = [fx, 1.6, 0.8];
   } else {
     // ---------- PARTE B: pulo pra trás (referencial do chão, câmera parada) ----------
@@ -150,7 +150,7 @@ export const Caminhao3D: React.FC<{fase: string; dur: number; eventos: Record<st
     const iguala = interpolate(f, [tI - 4, tI + 6], [0, 1], cl);          // pisca: são do mesmo tamanho
     const some = interpolate(f, [tA - 2, tA + 10], [1, 0], suave);        // uma anula a outra
     const L = VT * 0.4 * cresce * some;
-    const yS = by + 1.6;
+    const yS = by + 1.25;
     const pisca = iguala > 0 && f < tA ? 1 + 0.12 * Math.sin((f - tI) * 0.9) : 1;
     setas = (
       <>
@@ -166,8 +166,8 @@ export const Caminhao3D: React.FC<{fase: string; dur: number; eventos: Record<st
     if (f >= tA - 2) { flash = interpolate(f, [tA - 2, tA + 3, tA + 22], [0, 1, 0], cl); flashX = bx; flashCor = '#3dff7a'; }
     // câmera parada no chão, aproximando devagar no pouso
     const k = interpolate(f, [tV, tB, tC + 20], [0, 0.35, 1], suave);
-    cam = [interpolate(k, [0, 1], [-1.6, -0.6]), interpolate(k, [0, 1], [2.4, 1.6]), interpolate(k, [0, 1], [8.2, 5.6])];
-    alvo = [interpolate(k, [0, 1], [0.6, 0.1]), interpolate(k, [0, 1], [1.2, 0.9]), 0];
+    cam = [interpolate(k, [0, 1], [-1.6, -0.6]), interpolate(k, [0, 1], [2.6, 1.9]), interpolate(k, [0, 1], [8.8, 6.6])];
+    alvo = [interpolate(k, [0, 1], [0.6, 0.1]), interpolate(k, [0, 1], [1.6, 1.3]), 0];
   }
 
   // corte de A para B: piscada branca curta
