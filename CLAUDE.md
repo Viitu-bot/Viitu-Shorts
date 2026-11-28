@@ -4,7 +4,7 @@ Canal de Shorts de curiosidades em PT-BR (@viitushorts). O dono opera **pelo cel
 simples e direto, um passo por vez, sem termos técnicos.
 
 ## DNA e Identidade do Canal (INEGOCIÁVEL — nenhuma automação apaga ou contraria)
-**CLIMA = "ESPECIALISTA DE BOTECO" (dono 28/11, BÍBLIA §0e):** "te explico como o mundo funciona, do meu jeito malandro" — o pulo do gato das coisas, contado como o amigo que manja no bar, com o 3D mostrando o truque. Filtro de todo tema.
+**CLIMA = "ESPECIALISTA DE BOTECO" (dono 28/11, BÍBLIA §0e):** "te explico como o mundo funciona, do meu jeito malandro" — o pulo do gato das coisas, contado como o amigo que manja no bar, com o 3D mostrando o truque. Filtro de todo tema: os 4 tipos de vídeo e o checklist em `edicao/clima_temas.md`.
 Medido em 24/11 nos 12 vídeos que o dono editou antes da pausa (Drive "Minha edição", transcritos e ouvidos) — detalhe
 em `edicao/identidade.md`.
 - **Humor:** malandro e adulto, com duplo sentido pontual quando a cena entrega ("antes que ele corte a tua…", "quem não

@@ -5,7 +5,7 @@ description: Pesquisa e recomenda 3 temas de vídeo para o Viitu Shorts com núm
 
 # /tema <dia>
 
-> **CLIMA DO CANAL (dono 28/11, BÍBLIA §0e): "Especialista de Boteco"** — só entra tema que tem um PULO DO GATO para contar ("te explico como funciona, do meu jeito malandro"). Cada tema recomendado diz em 1 linha qual é o pulo do gato.
+> **CLIMA DO CANAL (dono 28/11, BÍBLIA §0e): "Especialista de Boteco"** — só entra tema que tem um PULO DO GATO para contar ("te explico como funciona, do meu jeito malandro"). Cada tema recomendado diz em 1 linha qual é o pulo do gato. **Filtro primeiro, views depois:** usar `edicao/clima_temas.md` (os 4 tipos de vídeo do canal + checklist de 5 perguntas, precisa de 4 "sim" + a fila de temas já medidos que passam no clima). Cada tema mostra o TIPO (1 defeito de propósito · 2 como esse cara não se ferra · 3 truque dentro da máquina · 4 motivo que ninguém conta) e não repete o tipo do vídeo anterior.
 
 > **NICHO DE ESTILO (dono 26/11, BÍBLIA §0c):** os 3 temas vêm das categorias fixas (flagrante do cotidiano · habilidade/
 > trabalho extremo · história curta de pessoa/personalidade · invenção visual chocante), não da "família do dia" do
