@@ -11,7 +11,7 @@ Formato: erro_perigo · gatilho 7 Cena no meio da ação (gancho A, escolhido pe
 Molde: ação no meio → o erro que todo mundo faria → pulo do gato em 3D (setas que se anulam) → comparação pop → CTA-ponte
 de pergunta emendando no loop.
 
-## ✅ TEXTO FINAL PARA A VOZ (aguardando "aprovado" do dono — voz Otto só depois)
+## ✅ TEXTO FINAL PARA A VOZ (APROVADO pelo dono 28/11 via /clipes)
 Ele pulou do caminhão andando… e caiu em pé.
 Qualquer um pularia pra frente e ia beijar o asfalto, porque o corpo continua na velocidade do caminhão.
 O pulo do gato é o contrário: pular pra trás, na mesma velocidade. Uma anula a outra, e ele chega no chão paradão, igual ninja de filme.
