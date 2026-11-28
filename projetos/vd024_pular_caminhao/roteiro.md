@@ -7,9 +7,35 @@ Fato [CONFIRMADO: física básica — soma de velocidades/inércia; vídeo de re
 continua com a velocidade dele (inércia); pular para trás com a mesma velocidade = ~0 em relação ao solo.
 Segurança: o roteiro NÃO ensina a fazer — tom de "não tente" vem pela própria narração/CTA, sem moral no fim.
 
-## 3 GANCHOS (esperando o dono escolher)
-| | Gancho (voz) | Quadro 0 | Gatilho |
-|---|---|---|---|
-| A | "Ele pulou do caminhão andando… e caiu em pé" | o cara saltando da traseira do caminhão em movimento, no ar | 7 Cena no meio da ação |
-| B | "Todo mundo pularia pra frente. Esquece…" | o caminhão passando rápido e o cara se preparando na traseira | 3 Mito × verdade |
-| C | "Por que esse cara pula pra trás do caminhão?" | o salto de costas, os pés tocando o asfalto | 4 Pergunta direta |
+Formato: erro_perigo · gatilho 7 Cena no meio da ação (gancho A, escolhido pelo dono 28/11) · cta_tipo: pergunta
+Molde: ação no meio → o erro que todo mundo faria → pulo do gato em 3D (setas que se anulam) → comparação pop → CTA-ponte
+de pergunta emendando no loop.
+
+## ✅ TEXTO FINAL PARA A VOZ (aguardando "aprovado" do dono — voz Otto só depois)
+Ele pulou do caminhão andando… e caiu em pé.
+Qualquer um pularia pra frente e ia beijar o asfalto, porque o corpo continua na velocidade do caminhão.
+O pulo do gato é o contrário: pular pra trás, na mesma velocidade. Uma anula a outra, e ele chega no chão paradão, igual ninja de filme.
+E aí, você pulava pra frente ou pra trás? Comenta aí, porque…
+
+## Partes
+[GANCHO] Ele pulou do caminhão andando… e caiu em pé.
+[INÍCIO] Qualquer um pularia pra frente e ia beijar o asfalto, porque o corpo continua na velocidade do caminhão.
+[MEIO] O pulo do gato é o contrário: pular pra trás, na mesma velocidade. Uma anula a outra, e ele chega no chão paradão, igual ninja de filme.
+[CTA] E aí, você pulava pra frente ou pra trás? Comenta aí, porque… (CTA-ponte tipo PERGUNTA, emenda no loop)
+[FINAL] (loop → "Ele pulou do caminhão andando…" — o "porque…" do CTA vira a 1ª frase)
+66 palavras · ~21 s (Otto) · entonação: "…" no gancho e no fim; dois-pontos depois de "contrário" = pausa
+
+## Marcações
+- impacto_em: "anula" · destaques: caminhão, pé, asfalto, velocidade, contrário, trás, anula, paradão, ninja
+- animacao (3D, bloco ~6 s, de "porque o corpo" até "paradão"): caminhão andando com seta de velocidade; boneco pula PRA
+  FRENTE → setas somam (vermelha grande) → tropeça; volta e pula PRA TRÁS → setas iguais e opostas se anulam (verde) → cai
+  parado. ÁPICE VISÍVEL: sim (as setas se anulando em "anula")
+- musica: jogo_antigo/acao/derrote_o_mal_hydrogene.mp3 (ação; não repete a do vd023)
+- som: motor do caminhão/estrada; pés batendo no asfalto no pouso; tropeço/queda em "asfalto"; whoosh em toda troca;
+  ambiência de rua
+
+## Fatos
+- [CONFIRMADO] inércia: quem salta de um veículo continua com a velocidade dele; pular para trás com a mesma velocidade
+  deixa a velocidade em relação ao chão perto de zero — física básica (soma de velocidades); vídeo de referência vt.physics
+  (assistido pelo Gemini 28/11)
+- Sem instrução de "como fazer": a narração explica o porquê; o CTA pergunta o que a pessoa faria (não incentiva)
