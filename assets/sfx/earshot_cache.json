@@ -654,5 +654,61 @@
    "a deep cinematic whoosh",
    "a sub bass drop"
   ]
+ },
+ "motor_caminhao.mp3|1795905501388655403|a truck engine": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "a motorcycle revving",
+   "a car engine starting"
+  ]
+ },
+ "pouso_asfalto.mp3|1795905501390241487|footsteps landing on pavement": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a punchy impact hit",
+   "a punchy kick drum pattern"
+  ]
+ },
+ "tombo_asfalto.mp3|1795905501391925172|a body falling on the ground": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a heavy thud",
+   "a body falling on the ground"
+  ]
+ },
+ "whoosh_rapido.mp3|1795774680957321365|a fast whoosh": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a fast whoosh",
+   "a stick swung fast through the air"
+  ]
+ },
+ "hit_enfase.mp3|1795602587512777004|a dramatic hit": {
+  "verdict": "no match",
+  "z": -0.3,
+  "parece": [
+   "a punchy kick drum pattern",
+   "a kick drum"
+  ]
+ },
+ "clique.mp3|1795602587504777003|a click": {
+  "verdict": "no match",
+  "z": 1.4,
+  "parece": [
+   "a can opening",
+   "a kalimba note"
+  ]
+ },
+ "tick.mp3|1795602587516777004|a tick": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "a scroll wheel tick",
+   "a ratchet clicking"
+  ]
  }
 }
