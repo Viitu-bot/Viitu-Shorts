@@ -1,0 +1,25 @@
+# Decupagem vd024_pular_caminhao — formato erro_perigo — música jogo_antigo/acao/derrote_o_mal_hydrogene.mp3
+1. 0.0-1.9s [GANCHO] "Ele" — dd_traseira.mp4 @0.9s — GANCHO: vista da traseira do caminhão a 80 km/h: o dublê é lançado pra trás e fica 'parado no ar' enquanto o caminhão vai embora (falha na Matrix) — sons: ['motor_caminhao.mp3 @0.9s']
+2. 1.9-2.9s [GANCHO] "e caiu" — dd_lado.mp4 @1.6s — de lado: o caminhão passa e ele pousa EM PÉ no asfalto, braços abertos (o ápice no 'pé') — sons: ['pouso_asfalto.mp3 @2.0s']
+3. 2.9-5.8s [INÍCIO] "Qualquer" — guaxinim_c.mp4 @4.14s — o erro de todo mundo (humor): o guaxinim agarrado na traseira do caminhão de caçamba pula e sai rolando no asfalto em 'beijar o asfalto' — sons: ['tombo_asfalto.mp3 @6.5s']
+4. 5.8-15.6s [MEIO] "porque" — 3D caminhao3d — 3D: pulo PRA FRENTE = amarela (caminhão) + azul (pulo) somam numa vermelha → rola; pulo PRA TRÁS na mesma velocidade = setas iguais e opostas somem (anula) → cai PARADO. ÁPICE VISÍVEL: sim — sons: ['assets/sfx/whoosh_rapido.mp3', 'assets/sfx/tombo_asfalto.mp3', 'biblioteca_sfx/01_gancho_impacto/cc0_impact_fs-222517-dramatic-hit.ogg', 'assets/sfx/pouso_asfalto.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'assets/sfx/whoosh_grave.mp3', 'assets/sfx/swish_pano.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+5. 15.6-16.9s [MEIO] "igual" — parkour_jimmy.mp4 @3.7s — comparação pop 'ninja de filme': o cara salta o muro e pousa agachado, no estilo — sons: ['pouso_asfalto.mp3 @4.6s']
+6. 16.9-19.5s [CTA] "E aí," — dd_frente.mp4 @1.4s — CTA-ponte com a prova na tela: outro ângulo do mesmo salto (câmera presa no caminhão): ele é lançado pra trás e fica em pé apontando — sons: ['motor_caminhao.mp3 @1.4s', 'pouso_asfalto.mp3 @2.6s']
+7. 19.5-21.0s [LOOP] "Comenta" — dd_traseira.mp4 @0.9s — o mesmo quadro do gancho (loop): ele no ar atrás do caminhão — sons: ['motor_caminhao.mp3 @0.9s']
+
+## OUVIDO (earshot)
+✅ cena 1: motor_caminhao.mp3 — pedido "a truck engine" → strong (z 3.1)
+⚠️ cena 2: pouso_asfalto.mp3 — pedido "footsteps landing on pavement" → plausible (z 2.9); soa como: a punchy impact hit, a punchy kick drum pattern
+✅ cena 3: tombo_asfalto.mp3 — pedido "a body falling on the ground" → strong (z 3.2)
+✅ cena 4: whoosh_rapido.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+✅ cena 4: tombo_asfalto.mp3 — pedido "a body falling on the ground" → strong (z 3.2)
+✅ cena 4: cc0_impact_fs-222517-dramatic-hit.ogg — pedido "a dramatic hit" → strong (z 3.2)
+⚠️ cena 4: pouso_asfalto.mp3 — pedido "footsteps landing on pavement" → plausible (z 2.9); soa como: a punchy impact hit, a punchy kick drum pattern
+✅ cena 4: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 4: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 4: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 4: tick.mp3 — pedido "a tick" → strong (z 3.4)
+⚠️ cena 5: pouso_asfalto.mp3 — pedido "footsteps landing on pavement" → plausible (z 2.9); soa como: a punchy impact hit, a punchy kick drum pattern
+✅ cena 6: motor_caminhao.mp3 — pedido "a truck engine" → strong (z 3.1)
+⚠️ cena 6: pouso_asfalto.mp3 — pedido "footsteps landing on pavement" → plausible (z 2.9); soa como: a punchy impact hit, a punchy kick drum pattern
+✅ cena 7: motor_caminhao.mp3 — pedido "a truck engine" → strong (z 3.1)
