@@ -149,7 +149,7 @@
      },
      {
       "evento": "anula",
-      "arquivo": "biblioteca_sfx/01_gancho_impacto/hit_enfase.mp3",
+      "arquivo": "biblioteca_sfx/01_gancho_impacto/cc0_impact_fs-222517-dramatic-hit.ogg",
       "db": -8,
       "dur": 0.8,
       "desc": "a dramatic hit"
@@ -163,10 +163,10 @@
      },
      {
       "evento": "soma",
-      "arquivo": "biblioteca_sfx/03_foley_textura/clique.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
       "db": -14,
       "dur": 0.3,
-      "desc": "a click"
+      "desc": "a tick"
      },
      {
       "evento": "volta",
