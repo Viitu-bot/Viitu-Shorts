@@ -22,6 +22,8 @@ palavras.json (tempos reais da voz) e os arquivos dos clipes. Com qualquer ❌ o
   R18 MÚSICA     trilha ausente, fora da biblioteca de jogo antigo ou igual à do vídeo anterior barra — dono 27/11.
   R16 OLHAR      cena real sem "alvo" medido ou com câmera parada (zoom < 0,12) barra — dono 28/11.
   R17 3D         vídeo sem bloco 3D do mecanismo barra (exceção: "sem_3d" com o motivo do dono) — dono 28/11.
+  R19 3D BONITO  (vd025+) 3D sem modelo real (useModelo/usePersonagem) ou sem céu HDRI, ou com gente de cápsula/caixa,
+                 barra (exceção: "3d_primitivo_autorizado" com o motivo do dono) — dono 29/11.
   R15 TRAVADO    cena real com < 15 quadros novos/s (câmera lenta falsa que repete quadros) barra — dono 27/11.
   R14 TRECHO     cena real cujo pedaço usado atravessa um corte interno do clipe (triagem) barra — todas de uma vez (dono 26/11).
   R13 TARJA      clipe com faixa preta embutida (letterbox/pillarbox) no trecho usado barra ANTES do render — dono 26/11.
@@ -35,6 +37,7 @@ Uso: python3 -m viitu.montagem <projeto>       (o editar chama sozinho; --forcar
 from __future__ import annotations
 
 import json
+import re
 import math
 import subprocess
 import sys
@@ -444,6 +447,30 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
     # (/animacao), salvo exceção do dono escrita no cenas.json ("sem_3d": "<motivo dito pelo dono>").
     if not any(eh_3d) and not cfg.get("sem_3d"):
         erros.append("R17 3D: o vídeo não tem bloco de animação 3D do mecanismo — fazer o /animacao (ou \"sem_3d\" com o motivo do dono).")
+    # R19 3D BONITO (dono 29/11, vd024: "o personagem… os braços dele ficam no meio do corpo, ele fica feio"; bom
+    # exemplo = vd018 Stuka, modelo real do Sketchfab + céu HDRI). Do vd025 em diante o componente do bloco 3D precisa
+    # carregar modelo real (useModelo/usePersonagem) e céu HDRI (Ambiente), e gente só com o PERSONAGEM DO CANAL.
+    _n19 = re.match(r"vd(\d+)", projeto)
+    if any(eh_3d) and _n19 and int(_n19.group(1)) >= 25 and not cfg.get("3d_primitivo_autorizado"):
+        short = (RAIZ_PROJ / "remotion" / "src" / "Short.tsx").read_text(encoding="utf-8")
+        for k, c in enumerate(cenas):
+            if not eh_3d[k]:
+                continue
+            nome = c["animacao"]["nome"]
+            mm = re.search(rf"a\.nome === '{re.escape(nome)}'[^<]*<(\w+)", short)
+            arq = RAIZ_PROJ / "remotion" / "src" / "animacoes" / f"{mm.group(1) if mm else ''}.tsx"
+            if not mm or not arq.exists():
+                erros.append(f"R19 3D BONITO: componente da animação '{nome}' não registrado no Short.tsx.")
+                continue
+            src = arq.read_text(encoding="utf-8")
+            falta = [x for x, ok in (("modelo real (useModelo/usePersonagem)", "useModelo(" in src or "usePersonagem(" in src),
+                                     ("céu HDRI (Ambiente + _hdri)", "<Ambiente" in src and "_hdri" in src)) if not ok]
+            if "capsuleGeometry" in src:
+                falta.append("gente/objeto de cápsula (usar o PERSONAGEM DO CANAL: usePersonagem)")
+            if falta:
+                erros.append(f"R19 3D BONITO: {arq.name} sem {', '.join(falta)} — padrão vd018 Stuka "
+                             "(ou \"3d_primitivo_autorizado\" com o motivo do dono).")
+            break
     # R15 TRAVADO (dono 27/11, vd021: "o início dá uma pequena travada") — clipe "câmera lenta" de rede social que só
     # repete quadros (6 quadros novos/s, cada um 5x): na tela parece engasgo. Conta quadros DIFERENTES no trecho usado.
     tps15 = _tempos(pasta, cenas)

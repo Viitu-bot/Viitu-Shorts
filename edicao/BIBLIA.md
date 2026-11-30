@@ -125,3 +125,18 @@ maravilha, GeneralTV). Base: 4 dos 5 conselheiros (`dados/conselho/2026-11-28_20
 - **Alterna vídeo a vídeo** (`"cta_tipo"` no cenas.json, trava R0): **pergunta** provocativa que pede comentário ("Você
   confiaria nisso ou ia de arame? Comenta aí, porque…") × **elogio** do martim-pescador ("…igual você, inscrito do canal; se
   não é, já se inscreve pra ver se…" — ~200 inscritos em 10 mil views no canal). O dono compara pelos prints do Studio.
+
+## §0f. 3D BONITO + PERSONAGEM DO CANAL (dono 29/11, autorizado no chat depois do /conselho)
+O dono reprovou o 3D do vd024 (boneco de cápsulas com "os braços no meio do corpo", cenário de caixas, física
+simplificada) e apontou o vd018 Stuka como o padrão (modelo real do Sketchfab + céu HDRI + texturas reais; 20 mil views
+em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (aprovado com ajuste, confiança alta).
+- **"Simples e bem feito"** (dono): não precisa ser 3D de estúdio, mas não pode derrubar a retenção por falta de qualidade.
+- **Veículo/objeto/máquina = modelo real** (Sketchfab CC BY / Poly Haven / NASA), crédito do autor na descrição.
+- **Gente = PERSONAGEM DO CANAL**, sempre o mesmo (identidade visual reconhecível): homem low-poly com esqueleto (braços
+  nos ombros, juntas que dobram), jaqueta AMARELA da cor da legenda, camiseta e calça pretas, tênis branco —
+  `usePersonagem()` + `posar()` em `remotion/src/animacoes/Personagem3D.tsx`.
+- **Cenário:** céu HDRI real + texturas reais (asfalto, grama, concreto). Nada de chão liso nem caixa no lugar de objeto.
+- **Física em escala real** (metros, velocidade e tempo coerentes; o que cai não flutua, o que rola gira pelo centro).
+- **Trava R19** (`viitu.montagem`, vd025+): barra 3D sem modelo real, sem céu HDRI ou com gente de cápsula.
+  Sem modelo bom disponível → o Claude PERGUNTA no chat; com o "ok" do dono: `"3d_primitivo_autorizado": "<motivo>"`.
+

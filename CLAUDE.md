@@ -18,6 +18,7 @@ em `edicao/identidade.md`.
   atrito extremo") → virada → fecho que emenda no começo (loop: "…vendo que", "…porque").
 - **Som:** música "sans." (Toby Fox) em 7/12 (só pelo app). **No arquivo: biblioteca de música de JOGO ANTIGO livre** (`assets/musica/jogo_antigo/`, clima escolhido pelo gatilho — dono 27/11) · abertura = DING (hoje em 2 toques
   com eco estéreo) · whoosh nas trocas · riser antes da revelação.
+- **3D (dono 29/11, BÍBLIA §0f):** "simples e bem feito" — modelo real (padrão vd018 Stuka), céu HDRI + texturas, física em escala real; gente = PERSONAGEM DO CANAL (jaqueta amarela, roupa preta, `Personagem3D.tsx`). Trava R19; sem modelo bom → perguntar ao dono.
 - **Visual:** legenda de 1 palavra, amarela (às vezes branca), contorno preto forte, grande (30% assiste na TV);
   círculo/seta vermelha no detalhe; corte a cada 2–3 s; clipe real em movimento; cada fonte UMA vez,
   perto/longe intercalado (travas R1, R9, R10 da `viitu.montagem`).
@@ -74,7 +75,7 @@ inteiro (voz, efeitos, transições, música) conferidos ANTES, na prévia `viit
 ## Automático (auditoria 28/11)
 `python3 -m viitu.pipeline previa <p>` (todas as etapas técnicas até a prévia, para no 1º ❌) → Claude olha as pranchas →
 `python3 -m viitu.pipeline final <p> "TÍTULO"` (render → entrega → capa). Decisão nova do dono → `/conselho` antes de gravar.
-Travas: R0–R18 em `viitu/montagem.py` (cada reclamação de `edicao/reclamacoes.md` aponta a sua). Ambiente: o script de
+Travas: R0–R19 em `viitu/montagem.py` (cada reclamação de `edicao/reclamacoes.md` aponta a sua). Ambiente: o script de
 instalação do ambiente reinstala ffmpeg, torch, librosa, Remotion e o ouvido (earshot) a cada sessão nova.
 
 ## Mapa

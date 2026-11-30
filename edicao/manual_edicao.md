@@ -122,7 +122,7 @@ O som segue a curva: trilha mais baixa na explicação, cheia na virada e no fin
    clipe real como prova → volta mostrando o resultado).
 7. **Gráfico que conversa com a cena** — cores do gráfico tiradas da paleta do clipe; sombra no elemento. ⏳
 8. **Recompor horizontal → vertical** (mover elementos para a tela em pé, em vez de cortar o meio). ⏳
-9. **Animação 3D (maquete/diorama)** ✅ — `@remotion/three` (Three.js) dentro do Remotion, modelos low-poly feitos
+9. **Animação 3D (maquete/diorama)** ✅ — `@remotion/three` (Three.js) dentro do Remotion, [superado 29/11 → BÍBLIA §0f: modelo real + PERSONAGEM DO CANAL + HDRI, trava R19] modelos low-poly feitos
    em código (árvores, chamas, casas, pessoas) e setas para mostrar forças invisíveis (vento, calor, pressão).
    Câmera de cima, inclinada, com leve giro e aproximação. Exemplo: `remotion/src/animacoes/Contrafogo3D.tsx`.
    Padrão (engenharia reversa: 40–53% dos vídeos do nicho têm animação, inserções de 1–10 s): clipe real no gancho
