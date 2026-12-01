@@ -7,7 +7,6 @@
  },
  "bloco_3d_longo": "dono 01/12: teste do molde Stuka (3D realista na maior parte)",
  "impacto_em": [
-  "explodir",
   "Mas"
  ],
  "destaques": [
@@ -370,7 +369,7 @@
     {
      "em": "você,",
      "arquivo": "assets/sfx/tanque_tiro.mp3",
-     "db": -11,
+     "db": -19,
      "dur": 1.6,
      "desc": "an explosion",
      "no_clipe": 19.1
@@ -402,7 +401,7 @@
      {
       "evento": "explode",
       "arquivo": "assets/sfx/explosao_abafada.mp3",
-      "db": -11,
+      "db": -17,
       "dur": 1.4,
       "desc": "an explosion"
      }
