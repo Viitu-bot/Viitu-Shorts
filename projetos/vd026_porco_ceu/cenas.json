@@ -27,7 +27,7 @@
   "em": "você,",
   "texto": "💬 COMENTA"
  },
- "creditos_descricao": "Imagens: RoyBuri e Jacques_Barrette (Pixabay); vídeo GoPro do porco (X/Twitter, crédito ao autor original). Modelos 3D (Sketchfab, CC BY 4.0): \"Piglet\" sgrosjean; \"Mini Chibi Kid\" joaobaltieri; \"Simple Stylized Barn\" PIXELOKAY; \"Hay bales\" zbrojmistrz; \"Wooden fence Building Farm\" ahmagh2e. Animação: Viitu Shorts. Música: \"Pixel Peeker Polka - faster\" — Kevin MacLeod (incompetech.com), CC BY 4.0.",
+ "creditos_descricao": "Imagens: RoyBuri e Kaffeesüchtig (Pixabay); vídeo GoPro do porco (X/Twitter, crédito ao autor original). Modelos 3D (Sketchfab, CC BY 4.0): \"Piglet\" sgrosjean; \"Mini Chibi Kid\" joaobaltieri; \"Simple Stylized Barn\" PIXELOKAY; \"Hay bales\" zbrojmistrz; \"Wooden fence Building Farm\" ahmagh2e. Animação: Viitu Shorts. Música: \"Pixel Peeker Polka - faster\" — Kevin MacLeod (incompetech.com), CC BY 4.0.",
  "_versao": "v2: storyboard v2 aprovado, 3D com chiqueiro",
  "cenas": [
   {
@@ -126,7 +126,8 @@
       "evento": "trava"
      }
     ]
-   }
+   },
+   "som_original": false
   },
   {
    "em": "o pescoço",
@@ -157,7 +158,8 @@
       "desc": "a tick"
      }
     ]
-   }
+   },
+   "som_original": false
   },
   {
    "em": "A cabeça",
@@ -199,7 +201,8 @@
       "evento": "imita"
      }
     ]
-   }
+   },
+   "som_original": false
   },
   {
    "em": "Mas",
@@ -233,7 +236,8 @@
       "evento": "rola"
      }
     ]
-   }
+   },
+   "som_original": false
   },
   {
    "em": "Aí sim",
@@ -264,28 +268,34 @@
       "desc": "a pig grunting"
      }
     ]
-   }
+   },
+   "som_original": false
   },
   {
    "em": "você,",
-   "clipe": "pixabay_9151.mp4",
-   "inicio": 10.0,
+   "clipe": "pixabay_237672.mp4",
+   "inicio": 6.0,
    "som_original": false,
    "revisao": "manual",
    "_parte": "CTA",
    "foley": "fazenda",
-   "_sensacao": "identificação",
-   "_enquadramento": "POV olhando pro céu aberto (nuvens, centro = céu)",
-   "_funcao": "POV de quem olha pra cima, nuvens em movimento (botão COMENTA)",
-   "trecho_conferido": "POV de quem olha pra cima, nuvens em movimento (botão COMENTA)",
+   "_sensacao": "relaxamento + espanto",
+   "_enquadramento": "POV olhando pro céu aberto: sol e raios de luz no centro",
+   "_funcao": "timelapse do pôr do sol com raios furando as nuvens: relaxa e dá espanto, e o sol emenda no sol do gancho (loop)",
+   "trecho_conferido": "Pixabay 237672 (Kaffeesüchtig) 6–8,7 s: sol e raios no centro, conferido em 4 quadros",
    "alvo": [
     0.5,
-    0.5
+    0.4
    ],
    "zoom": [
     1.0,
-    1.12
-   ]
+    1.14
+   ],
+   "foco": [
+    0.56,
+    0.5
+   ],
+   "baixa_res_ok": "céu/nuvens em timelapse: conteúdo suave sem detalhe fino; é o único clipe achado com sol e raios de luz (espanto) que emenda no sol do gancho; arquivo recortado da faixa escura de baixo"
   },
   {
    "em": "Comenta",

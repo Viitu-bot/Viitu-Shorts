@@ -6,7 +6,7 @@
 5. 10.1-13.0s [MEIO] "A cabeça" — 3D porco3d — REAÇÃO: fazendeiro (personagem do canal) com mão no pescoço trava igual; câmera orbita — sons: ['assets/sfx/swish_pano.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
 6. 13.0-15.8s [MEIO] "Mas" — 3D porco3d — 3D: tomba de lado com peso e fica de barriga pra cima, perninhas pro ar (MAS colado) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/baque_capim.mp3']
 7. 15.8-18.6s [MEIO] "Aí sim" — 3D porco3d — 3D: câmera desce ao olho do porco com o céu atrás — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/porco_grunhido.mp3']
-8. 18.6-21.2s [CTA] "você," — pixabay_9151.mp4 @10.0s — POV de quem olha pra cima, nuvens em movimento (botão COMENTA) — sons: []
+8. 18.6-21.2s [CTA] "você," — pixabay_237672.mp4 @6.0s — timelapse do pôr do sol com raios furando as nuvens: relaxa e dá espanto, e o sol emenda no sol do gancho (loop) — sons: []
 9. 21.2-22.7s [FINAL] "Comenta" — gopro_twitter_18128006783659 @45.0s — LOOP: volta ao focinho vindo à lente — sons: []
 
 ## OUVIDO (earshot)
