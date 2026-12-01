@@ -11,9 +11,11 @@ description: Pesquisa e recomenda 3 temas de vídeo para o Viitu Shorts com núm
 > 0. **BUSCA DO YOUTUBE BR (dono 01/12, o ponto principal):** `python3 -m viitu.buscas_yt` → as perguntas de curiosidade
 >    que o Brasil MAIS digita agora na busca do YouTube (autocompletar, posição 1 = mais buscada) e
 >    `python3 -m viitu.buscas_yt <assunto> …` → nota de busca 0–100 de cada candidato + as buscas reais. O tema escolhido
->    precisa casar com uma BUSCA REAL (ex.: "porque o navio não afunda"), e o TÍTULO e a descrição usam essa frase exata
->    (foi assim que o vd018 apareceu para quem buscou "avião"). Não é para repetir o assunto do último viral: é para
->    pegar o que está sendo BUSCADO, de qualquer assunto que passe no clima.
+>    casa com uma BUSCA REAL (ex.: "como funciona a fita métrica"), e o TÍTULO e a descrição usam essa frase exata
+>    (foi assim que o vd018 apareceu para quem buscou "avião"). **A busca SOMA, não substitui (dono 01/12):** o tema
+>    continua tendo que passar em TUDO o que já define um bom tema (clima/pulo do gato, tipo sem repetir o anterior,
+>    prova gringa com views da API, nota ≥ 9, lacuna ou ângulo em PT-BR, imagem); entre os aprovados, preferir os que
+>    casam com o que o Brasil está buscando. Não é para repetir o assunto do último viral.
 > 1. `python3 -m viitu.tendencias` (Google Trends "em alta agora" BR, RSS — funciona na nuvem; o Explore/interesse 12 meses
 >    costuma dar 429 daqui) → separar só o que vira OBJETO/MÁQUINA/PROFISSÃO/LUGAR com pulo do gato (ex.: "navio",
 >    "jeep renegade" → carro/navio; ignorar loteria, política, fofoca).
