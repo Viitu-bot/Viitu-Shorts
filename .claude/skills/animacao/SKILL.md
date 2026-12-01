@@ -20,6 +20,7 @@ Base: 40–53% dos vídeos dos canais do nicho têm animação; inserções de 1
 - Bloco de 6–10 s no Bastidor (3–5 s no Tiro Curto), máximo 45% do vídeo; eventos nas palavras
   (`"eventos": {"puxa": "puxa o ar"}`). Trava: `viitu.montagem` regra R2.
 - **[dono 29/11, BÍBLIA §0f — vale sobre o estilo abaixo]** modelo REAL (Sketchfab/Poly Haven) para veículo/objeto, PERSONAGEM DO CANAL (`usePersonagem` + `posar`, `Personagem3D.tsx`) para gente, céu HDRI + texturas reais, física em escala real. Nunca boneco de cápsula nem objeto de caixa (trava R19). Sem modelo bom → perguntar ao dono. Conferir em stills (`Teste3D`) antes do bloco inteiro.
+- **MANUAL DO 3D (dono 01/12): `edicao/manual_3d.md` — ler ANTES de animar e rodar o checklist (§7) antes do /editar; lição nova vai no Diário.**
 - **[dono 01/12, BÍBLIA §0f — 3D COM VIDA]** câmera que acompanha cada ação (travelling/órbita/chicote/close no clímax, nunca parada de longe) · reação em cadeia visível · peso real (suspensão, inércia, balanço) · SEM deformar objetos (sem squash & stretch). Conferir em stills de 3–4 quadros por fase o movimento da câmera.
 - Estilo: maquete low-poly vista de cima, câmera inclinada que se aproxima e gira um pouco, cores fortes,
   setas para forças invisíveis (vento, calor, pressão). Formato vertical: TUDO que importa precisa caber no quadro.

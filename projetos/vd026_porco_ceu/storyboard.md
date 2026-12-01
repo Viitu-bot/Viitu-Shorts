@@ -16,4 +16,4 @@
 → tiozinho com torcicolo (a gente se vê nele) → porco rolando (MAS) → olho com o céu (a resposta) → porco folgado (prova) → loop.
 **Buscas (inglês):** "pig rooting mud close up", "pig lying on back sky", "pig rolling over belly up", "pig trying to look up".
 **3D:** porco realista (Sketchfab, a buscar) · personagem do canal com roupa nova de FAZENDEIRO (chapéu de palha, camisa xadrez) · céu HDRI + chão de terra.
-**Animação com vida (proposta do dono 01/12, no /conselho):** o porco balança ao travar, a câmera acompanha a cabeça subindo e trava junto, o tombo tem peso.
+**3D pelo `edicao/manual_3d.md`:** antecipação (o porco abaixa a cabeça antes de tentar subir), arco e trava com follow-through (orelhas balançam), câmera em travelling acompanhando a cabeça e travando junto, close no olho com o céu, tombo com peso real.
