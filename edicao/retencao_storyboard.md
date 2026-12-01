@@ -46,6 +46,17 @@ câmera lenta do disparo, o objeto quebrando — e não o resultado depois (vd02
 ver a máquina "quebrando"). Se não existir a tomada do instante em vídeo real, a cena vira 3D (`/animacao`) mostrando o
 momento, ou o roteiro muda. No storyboard, marcar a linha do clímax com **ÁPICE VISÍVEL: sim/não**.
 
+## 0d. DEGRAU COLADO NA RESPOSTA (dono 01/12, aprovado no /conselho — `dados/conselho/2026-12-01_1046_*`)
+Base (print do Studio, vd018 Stuka): a retenção caiu de 108% para 100% entre 0:11 e 0:12, o segundo logo depois da
+RESPOSTA ("ele arremessa a bomba pra longe"), onde entrou a frase de enchimento "tipo estilingue" com a imagem mais fraca
+do vídeo (filme antigo borrado) e o "Mas…" só veio 0,9 s depois; o piloto com a cara deformada (13,3 s) segurou o resto.
+- **Narração:** depois de cada resposta/revelação, o próximo degrau ("Mas…", "Só que…", "E o pior…") entra em no máximo
+  **0,5 s** — sem frase de enchimento entre a resposta e o "Mas". (O número 0,5 s é estimativa, sem base medida no canal.)
+- **Imagem:** a imagem pode terminar a AÇÃO dela (§0c, sem cortar o ápice), mas o segundo logo depois da resposta recebe a
+  imagem MAIS forte daquele trecho — **a que for mais forte (dono 01/12):** reação real engraçada (tipo o piloto do Stuka)
+  quando existir; se não, o PERSONAGEM DO CANAL reagindo no 3D. Nunca arquivo borrado, enchimento ou imagem parada ali.
+- No storyboard, a coluna **"Degrau"** marca cada RESPOSTA e o "Mas" que vem colado nela.
+
 ## 1. Como pensar cada cena (agente de retenção)
 1. **Hibridismo:** clipe real/UGC (TikTok, X, Reddit, Instagram) = ação, reação visceral, o momento imprevisível — dá
    credibilidade na hora. 3D/IA = plano de estabelecimento, o mecanismo por dentro, o que é impossível filmar.
@@ -75,7 +86,7 @@ momento, ou o roteiro muda. No storyboard, marcar a linha do clímax com **ÁPIC
 
 ## 3. Storyboard obrigatório (antes de buscar/baixar clipes) — salvar em `projetos/<p>/storyboard.md`
 Tabela, uma linha por cena:
-| Tempo aproximado | Trecho da narração | Tipo de imagem / ação específica na tela (no ápice) | Gatilho psicológico | Escala (fechado/aberto) | Fonte (real/UGC ou 3D) | Corte (em que movimento sai) | Som (só de `biblioteca_sfx/`) |
+| Tempo aproximado | Trecho da narração | Tipo de imagem / ação específica na tela (no ápice) | Gatilho psicológico | Degrau (resposta → "Mas" colado, §0d) | Escala (fechado/aberto) | Fonte (real/UGC ou 3D) | Corte (em que movimento sai) | Som (só de `biblioteca_sfx/`) |
 Depois da tabela:
 - **Termos de busca (inglês):** `[sujeito] + [verbo de ação] + [ângulo/modificador]` (ex.: "stuka dive bomb release
   cockpit view").

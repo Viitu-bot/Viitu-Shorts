@@ -3,6 +3,10 @@ name: roteiro
 description: Escreve o roteiro do Viitu Shorts (protocolo HISA) a partir do tema validado, com fatos verificados, gancho, virada e loop, já marcando onde entram animação, sons de função e impacto. Use quando o usuário digitar /roteiro ou pedir o texto/roteiro de um tema.
 ---
 
+## REGRA DO DONO 01/12 — DEGRAU COLADO (retencao_storyboard.md §0d)
+- Depois de cada resposta/revelação, o próximo degrau ("Mas…", "Só que…") vem na frase seguinte, SEM frase de enchimento no meio (no vd018, "tipo estilingue" entre a resposta e o "Mas" derrubou a retenção de 108% para 100%).
+- No storyboard, coluna "Degrau" + o segundo pós-resposta com a imagem mais forte (reação real engraçada ou personagem reagindo).
+
 ## REGRAS DO DONO 28/11 (2) — CLIMA + CTA-PONTE (BÍBLIA §0e)
 - Clima "Especialista de Boteco": o texto conta o pulo do gato como o amigo que manja no bar (gíria leve, comparação pop, humor adulto).
 - Partes: [GANCHO] [INÍCIO] [MEIO] [CTA] [FINAL]. O [CTA] liga no que acabou de aparecer, cai em 75–90% do vídeo e EMENDA no loop (ex.: "Você confiaria nessa porca ou ia de arame? Comenta aí, porque…"). Alternar `cta_tipo` pergunta × elogio com o vídeo anterior (ver o cenas.json dele). Duração (dono 28/11): alvo ~20 s, MÁXIMO 25 s (~55–75 palavras com o CTA).

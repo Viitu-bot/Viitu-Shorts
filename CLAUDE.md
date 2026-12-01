@@ -41,6 +41,7 @@ fica guardado. Assinatura (voz, ritmo, abertura, trilha) igual em qualquer assun
 Gancho nos primeiros 2 s + psicologia da retenção em todo o vídeo. **B-roll nunca sem o storyboard** de
 `edicao/retencao_storyboard.md` (§0 Diretor de Retenção Visual: 1º quadro = anomalia/perigo/ação no meio; quebra de
 escala a cada 1,5–2 s; imagem indireta que antecipa a frase; tensão no meio; último clipe liga no primeiro), mostrado ao dono antes de baixar.
+**Degrau colado (dono 01/12, §0d):** depois de cada resposta o "Mas…" entra em ≤ 0,5 s, sem frase de enchimento, e o segundo pós-resposta tem a imagem mais forte (reação real engraçada ou o personagem reagindo).
 
 ## Som (regras fixas — `biblioteca_sfx/LEIA.md`)
 - Só sons de `biblioteca_sfx/` (4 pastas). PROIBIDO desenho animado, meme, "boing", buzina, risada, "pop" agudo.

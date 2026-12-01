@@ -137,6 +137,10 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
   poly"): boneco low-poly de CABEÇÃO ("Mini Chibi Kid", joaobaltieri, Sketchfab CC BY) com esqueleto, cabelo
   CACHEADO preto, barba preta curta SEM bigode, pele morena clara, OLHOS GRANDES e marcados (dono 01/12), moletom/jaqueta PRETO, corrente PRATEADA grossa, lua crescente com
   nuvens no peito, tênis branco — `usePersonagem()` + `posar()` em `remotion/src/animacoes/Personagem3D.tsx`.
+- **/conselho 01/12** (`dados/conselho/2026-12-01_1045_*`): 5 de 5 aprovaram o personagem caricato com ajuste — alerta de
+  que "infantilizado" encosta no "nunca infantil" (risco de parecer conteúdo para criança); sugeriram atitude malandra e
+  cenário sempre realista. **Dono decidiu manter o visual como está** (sem sobrancelha/sorriso); o cenário realista (R19)
+  e o uso funcional (operador da máquina, tripulação, escala humana, reação nos degraus) seguem valendo.
 - **Cenário:** céu HDRI real + texturas reais (asfalto, grama, concreto). Nada de chão liso nem caixa no lugar de objeto.
 - **Física em escala real** (metros, velocidade e tempo coerentes; o que cai não flutua, o que rola gira pelo centro).
 - **Trava R19** (`viitu.montagem`, vd025+): barra 3D sem modelo real, sem céu HDRI ou com gente de cápsula.
