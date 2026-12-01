@@ -128,3 +128,7 @@ novo (segundos, sem novo render). Gemini fora do fluxo: só com `--gemini` (2ª 
    cena que não combina com a frase, mesma imagem por muito tempo, escuro, logo, 3D com erro de lógica
    (ex.: mato verde onde o fogo já passou).
 5. Commit + push, enviar ao dono com o que mudou e o que ele deve olhar.
+
+## ENTREGA AO DONO (vd026, 01/12)
+Mandar SEMPRE juntos: o mp4, a `capa.jpg` (olhada antes: precisa mostrar o sujeito) e o `kit_publicacao.txt`. Render longo: ficar na mesma vez
+acompanhando (a máquina reinicia quando eu fico parado e mata o render em segundo plano). Cena real nova: medir o rosto no arquivo ORIGINAL antes de `foco`/`alvo`.

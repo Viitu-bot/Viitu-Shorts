@@ -77,3 +77,12 @@ Tiro Curto 12–15 s: igual, com o bloco 3D de 3–5 s (ou sem 3D se o clipe rea
 - [ ] Nada de logo/marca d'água/tela de app; legenda não cobre o sujeito.
 - [ ] Clipe horizontal recortado: a PESSOA/sujeito está dentro do recorte? (vd009: o recorte pegou o selo e deixou o
       presidente de fora — todas as travas passaram; só a prancha pegou). Use `"foco": [x, 0.5]` + `"seguir": false`.
+
+## #37 — vd026, 01/12: "10 horas de produção… muita coisa se perdeu no meio do caminho" (o dono nem quis registrar; registrei eu)
+Erros que custaram horas, e o que trava cada um:
+1. **Guitarra de TikTok tocando de 6 a 18 s**: o clipe escondido sob as cenas 3D mantinha o áudio original. → trava **R22** (toda cena com `som_original: false`).
+2. **Render morrendo 5 vezes**: a máquina reinicia quando fico parado entre mensagens e mata o render em segundo plano; também tive renders duplicados se atropelando. → ao rodar render/partes longos, ficar na MESMA vez em laços de espera (`sleep` ≤ 590 s por chamada), nunca encerrar a vez com render rodando; antes de reiniciar, `pkill` só pelo PID dos antigos e conferir que não sobrou nenhum.
+3. **Recorte da cena real sem rosto** (só pelo): o `alvo` foi chutado. → medir o rosto em 4 quadros do ARQUIVO ORIGINAL antes de escrever `foco`/`alvo`, e olhar a prancha da parte.
+4. **Raio-X com músculo solto no ar**: posição do osso lida duas vezes com a altura do grupo (só aparecia no render em sequência, não no still). → testar 3D em sequência (`remotion render --frames=0-N` de 4 quadros), não só em still.
+5. **Capa sem o porco / metade cinza** e **kit TXT esquecido** na entrega. → conferir a capa ANTES de mandar e mandar SEMPRE vídeo + capa + kit_publicacao.txt juntos.
+6. Retrabalho de roteiro/storyboard antes disso (#36) já virou molde, linter e R20/R21.

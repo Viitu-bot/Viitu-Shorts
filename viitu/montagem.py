@@ -23,6 +23,7 @@ palavras.json (tempos reais da voz) e os arquivos dos clipes. Com qualquer ❌ o
   R16 OLHAR      cena real sem "alvo" medido ou com câmera parada (zoom < 0,12) barra — dono 28/11.
   R17 3D         vídeo sem bloco 3D do mecanismo barra (exceção: "sem_3d" com o motivo do dono) — dono 28/11.
   R20 ROTEIRO    (vd026+) roteiro reprovado pelo verificador viitu/roteiro_lint.py (enchimento, resposta cedo, sem Mapa do espectador…) — dono 01/12.
+  R22 SOM ORIGINAL (vd026+) toda cena precisa de "som_original": false (áudio do clipe de terceiro vazou no 3D) — dono 01/12.
   R21 SENSAÇÃO   (vd026+) cena sem _sensacao, duas seguidas iguais, ou cena real sem _enquadramento (rosto/ação/POV no centro) — dono 01/12.
   R19 3D BONITO  (vd025+) 3D sem modelo real (useModelo/usePersonagem) ou sem céu HDRI, ou com gente de cápsula/caixa,
                  barra (exceção: "3d_primitivo_autorizado" com o motivo do dono) — dono 29/11.
@@ -510,6 +511,13 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
                 if not enq or not any(x in enq for x in ancoras):
                     erros.append(f"R21 ENQUADRAMENTO: cena real {k + 1} sem \"_enquadramento\" dizendo o que fica no CENTRO (rosto/focinho/mão/ação/POV/close). "
                                  "Corpo inteiro ou fundo não conta.")
+    # R22 SOM ORIGINAL DO CLIPE-BASE DO 3D (dono 01/12, vd026: "entre o 6 e o 18 toca uma guitarra em looping") — o clipe escondido
+    # embaixo de uma cena 3D tinha música de TikTok; toda cena 3D e todo clipe de terceiro precisam de "som_original": false.
+    if _n21 and int(_n21.group(1)) >= 26:
+        for k, c in enumerate(cenas):
+            if c.get("som_original", True) is not False:
+                erros.append(f"R22 SOM ORIGINAL: cena {k + 1} sem \"som_original\": false — o áudio do clipe de terceiro (música, voz) vaza no vídeo "
+                             "(vd026: guitarra do TikTok por baixo do 3D).")
     # R15 TRAVADO (dono 27/11, vd021: "o início dá uma pequena travada") — clipe "câmera lenta" de rede social que só
     # repete quadros (6 quadros novos/s, cada um 5x): na tela parece engasgo. Conta quadros DIFERENTES no trecho usado.
     tps15 = _tempos(pasta, cenas)
