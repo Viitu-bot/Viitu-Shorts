@@ -133,7 +133,8 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
 - **"Simples e bem feito"** (dono): não precisa ser 3D de estúdio, mas não pode derrubar a retenção por falta de qualidade.
 - **Veículo/objeto/máquina = modelo real** (Sketchfab CC BY / Poly Haven / NASA), crédito do autor na descrição.
 - **Gente = PERSONAGEM DO CANAL**, sempre o mesmo (identidade visual reconhecível), **baseado no LOGO do canal** (dono
-  29/11, `assets/identidade/logo_canal.png`): homem low-poly com esqueleto (braços nos ombros, juntas que dobram), cabelo
+  29/11, `assets/identidade/logo_canal.png`) e **CARICATO** (dono 01/12: "mais caricata… voltada para personagem… low
+  poly"): boneco low-poly de CABEÇÃO ("Mini Chibi Kid", joaobaltieri, Sketchfab CC BY) com esqueleto, cabelo
   CACHEADO preto, barba e bigode pretos, pele morena, moletom/jaqueta PRETO, corrente PRATEADA grossa, lua crescente com
   nuvens no peito, tênis branco — `usePersonagem()` + `posar()` em `remotion/src/animacoes/Personagem3D.tsx`.
 - **Cenário:** céu HDRI real + texturas reais (asfalto, grama, concreto). Nada de chão liso nem caixa no lugar de objeto.

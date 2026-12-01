@@ -7,10 +7,12 @@ import {Ambiente, Camera, Liberar, rep, useModelo, useTexturas} from './comum3d'
 
 // PERSONAGEM DO CANAL (dono 29/11): humano com esqueleto (braços nos ombros, juntas que dobram), modelo real do
 // Sketchfab (CC BY), sempre com as mesmas cores = identidade visual reconhecível em todo 3D.
-// Pose: rotações (rad) por osso, procurado por pedaço do nome ("UpperArm L" / "LeftArm" etc.).
+// Modelo: pers_chibi.glb (Mini Chibi Kid, joaobaltieri, CC BY) — cabeção caricato (dono 01/12).
+// Pose: rotações (rad) por osso, procurado por pedaço do nome (ossos Mixamo: LeftArm, LeftForeArm, LeftUpLeg, Spine2, Head…).
+// Braço do chibi: eixo z abaixa o braço (+ no esquerdo, − no direito); eixo x levanta pra frente.
 export type Pose = Record<string, [number, number, number]>;
 
-export const usePersonagem = (arquivo = 'pers_casual.glb', altura = 1.75, cores = true) => {
+export const usePersonagem = (arquivo = 'pers_chibi.glb', altura = 1.6, cores = true) => {
   const m = useModelo(arquivo);
   const [h] = useState(() => delayRender('personagem'));
   const res = useMemo(() => {
@@ -22,39 +24,56 @@ export const usePersonagem = (arquivo = 'pers_casual.glb', altura = 1.75, cores 
     const ossos: THREE.Bone[] = [];
     c.traverse((o) => { if ((o as THREE.Bone).isBone) ossos.push(o as THREE.Bone); (o as THREE.Mesh).frustumCulled = false; });
     const base = new Map(ossos.map((b) => [b, b.quaternion.clone()]));
-    if (cores) c.traverse((o) => {
-      const mesh = o as THREE.Mesh;
-      if (!mesh.isMesh) return;
-      const mat = (mesh.material as THREE.MeshStandardMaterial).clone();
-      mesh.material = mat;
-      const img = mat.map?.image as HTMLImageElement | ImageBitmap | undefined;
-      if (!img || !(img as any).width) return;
-      const cv = document.createElement('canvas'); cv.width = (img as any).width; cv.height = (img as any).height;
-      const cx = cv.getContext('2d'); if (!cx) return;
-      cx.drawImage(img as any, 0, 0);
-      const d = cx.getImageData(0, 0, cv.width, cv.height), px = d.data;
-      for (let i = 0; i < px.length; i += 4) {
-        const r = px[i], g = px[i + 1], b = px[i + 2];
-        const lum = (r + g + b) / 3;
-        if (b > r + 30 && b >= g) {                       // roupa azul original → MOLETOM PRETO do logo
-          const k = lum / 160; px[i] = 14 + 14 * k; px[i + 1] = 15 + 16 * k; px[i + 2] = 19 + 26 * k;
-        } else if (r > g && g > b && r > 150 && r - b > 30 && lum > 120) {   // pele clara → pele MORENA do logo
-          const k = Math.min(1.1, lum / 200); px[i] = 205 * k; px[i + 1] = 122 * k; px[i + 2] = 72 * k;
-        } else if (lum < 140 && r - b < 70) {             // cabelo/barba (marrom/acinzentado) → PRETO
-          px[i] = 14; px[i + 1] = 12; px[i + 2] = 12;
-        }
-      }
-      cx.putImageData(d, 0, 0);
-      const t = new THREE.CanvasTexture(cv);
-      t.colorSpace = THREE.SRGBColorSpace; t.flipY = mat.map!.flipY; t.wrapS = mat.map!.wrapS; t.wrapT = mat.map!.wrapT;
-      t.magFilter = mat.map!.magFilter; t.minFilter = mat.map!.minFilter;
-      mat.map = t; mat.needsUpdate = true;
-    });
+    if (cores) pintarLogo(c);
     if (cores) acessorios(c, ossos);
     return {cena: c, ossos, base, alt: altura};
   }, [m]);
   useEffect(() => { if (res) { const t = setTimeout(() => continueRender(h), 150); return () => clearTimeout(t); } }, [res]);
   return res;
+};
+
+// CORES DO LOGO: cada vértice lê a cor da textura-paleta original (pelo UV) e ganha a cor do logo por categoria
+// (pele → morena · roupa clara → moletom preto · azul → calça preta · escuro → tênis branco). Boné sai (vira cabelo).
+const pintarLogo = (c: THREE.Group) => {
+  c.traverse((o) => {
+    const mesh = o as THREE.Mesh;
+    if (!mesh.isMesh) return;
+    let nome = ''; for (let q: THREE.Object3D | null = mesh; q; q = q.parent) nome += ' ' + q.name.toLowerCase();
+    if (nome.includes('cap') || ['Object_41', 'Object_42'].includes(mesh.name)) { mesh.visible = false; return; }   // boné do chibi sai (vira cabelo)
+    const mat0 = mesh.material as THREE.MeshStandardMaterial;
+    const img = mat0.map?.image as HTMLImageElement | ImageBitmap | undefined;
+    const uv = mesh.geometry.getAttribute('uv') as THREE.BufferAttribute | undefined;
+    if (!img || !(img as any).width || !uv) return;
+    const W = (img as any).width, Hh = (img as any).height;
+    const cv = document.createElement('canvas'); cv.width = W; cv.height = Hh;
+    const cx = cv.getContext('2d'); if (!cx) return;
+    cx.drawImage(img as any, 0, 0);
+    const px = cx.getImageData(0, 0, W, Hh).data;
+    const flip = mat0.map!.flipY;
+    const geo = mesh.geometry.clone(); mesh.geometry = geo;
+    const cor = new Float32Array(uv.count * 3);
+    const olhos = nome.includes('eye') || ['Object_38', 'Object_39'].includes(mesh.name);   // olhos do chibi: cor original
+    const cabeca = mesh.name === 'Object_36';
+    for (let i = 0; i < uv.count; i++) {
+      const u = ((uv.getX(i) % 1) + 1) % 1, v = ((uv.getY(i) % 1) + 1) % 1;
+      const X = Math.min(W - 1, Math.floor(u * W)), Y = Math.min(Hh - 1, Math.floor((flip ? 1 - v : v) * Hh));
+      const k = (Y * W + X) * 4;
+      let r = px[k], g = px[k + 1], b = px[k + 2];
+      const lum = (r + g + b) / 3;
+      if (!olhos) {
+        if (r > g && g > b && r > 170 && r - b > 25 && lum > 150) { const f = lum / 215; r = 196 * f; g = 118 * f; b = 72 * f; }   // pele morena
+        else if (cabeca) { r = 20; g = 18; b = 18; }                                                                                 // resto da cabeça (sob o boné) → cabelo preto
+        else if (b > r + 25) { r = 22; g = 23; b = 30; }                                                                            // azul → calça preta
+        else if (lum > 190) { r = 26; g = 27; b = 34; }                                                                             // roupa clara → moletom preto
+        else if (lum < 90) { r = 236; g = 236; b = 236; }                                                                           // escuro → tênis branco
+      }
+      cor[i * 3] = Math.pow(r / 255, 2.2); cor[i * 3 + 1] = Math.pow(g / 255, 2.2); cor[i * 3 + 2] = Math.pow(b / 255, 2.2);
+    }
+    geo.setAttribute('color', new THREE.BufferAttribute(cor, 3));
+    const mat = new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.75, metalness: 0});
+    (mat as any).skinning = true;
+    mesh.material = mat;
+  });
 };
 
 // Acessórios do logo presos nos ossos (seguem a cabeça e o pescoço): cabelo CACHEADO preto, corrente PRATEADA,
@@ -69,18 +88,20 @@ const prender = (osso: THREE.Bone, obj: THREE.Object3D) => {
 const acessorios = (c: THREE.Group, ossos: THREE.Bone[]) => {
   c.updateMatrixWorld(true);
   const ach = (n: string, sem = '#') => ossos.find((o) => o.name.includes(n) && !o.name.includes(sem));
-  const cab = ach('Head', 'Nub'), topo = ach('HeadNub'), pesc = ach('Neck'), peito = ach('Spine1');
+  const cab = ach('Head', 'Nub') ?? ach('Head_'), topo = ach('HeadNub') ?? ach('HeadTop'), pesc = ach('Neck'), peito = ach('Spine2', 'Dummy') ?? ach('Spine1');
   if (!cab || !topo || !pesc || !peito) return;
   const pc = cab.getWorldPosition(new THREE.Vector3()), pt = topo.getWorldPosition(new THREE.Vector3());
   const pn = pesc.getWorldPosition(new THREE.Vector3()), pp = peito.getWorldPosition(new THREE.Vector3());
   const H = pt.distanceTo(pc);                                     // altura da cabeça (m)
+  const oe = ach('LeftArm'), od = ach('RightArm');
+  const S = oe && od ? oe.getWorldPosition(new THREE.Vector3()).distanceTo(od.getWorldPosition(new THREE.Vector3())) : H;   // largura dos ombros (m)
   const preto = new THREE.MeshStandardMaterial({color: '#141212', roughness: 0.85});
   // cabelo cacheado: caixa da cabeça medida nos vértices que o osso da cabeça move → cachos numa calota elipsoidal
   const cx0 = new THREE.Box3();
   const iCab = ossos.indexOf(cab);
   c.traverse((o) => {
     const sm = o as THREE.SkinnedMesh;
-    if (!sm.isSkinnedMesh) return;
+    if (!sm.isSkinnedMesh || !sm.visible) return;
     const si = sm.geometry.getAttribute('skinIndex'), sw = sm.geometry.getAttribute('skinWeight');
     const iOsso = sm.skeleton.bones.indexOf(cab);
     if (iOsso < 0 && iCab < 0) return;
@@ -108,29 +129,66 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[]) => {
   }
   cabelo.position.set(cc.x, cc.y + tam.y * 0.12, cc.z - tam.z * 0.04);
   prender(cab, cabelo);
+  // barba e bigode pretos (iguais ao logo): cachinhos na parte de baixo e nos lados do rosto
+  const barba = new THREE.Group();
+  const pelo = new THREE.SphereGeometry(tam.x * 0.055, 8, 6);
+  for (let i = 0; i < 420; i++) {
+    const u = (i * 0.618034) % 1, v = (i + 0.5) / 420;
+    const th = u * Math.PI * 2, ph = Math.acos(1 - 2 * v);
+    const d = new THREE.Vector3(Math.sin(ph) * Math.cos(th), Math.cos(ph), Math.sin(ph) * Math.sin(th));
+    const queixo = d.y < -0.74 && d.z > 0.05;                         // queixo e mandíbula
+    const costeleta = d.y < -0.15 && d.y >= -0.74 && Math.abs(d.x) > 0.86 && d.z > -0.1;
+    if (!queixo && !costeleta) continue;
+    const m = new THREE.Mesh(pelo, preto);
+    m.position.set(d.x * tam.x * 0.5, d.y * tam.y * 0.5, d.z * tam.z * 0.5);
+    barba.add(m);
+  }
+  [-0.11, -0.04, 0.04, 0.11].forEach((x) => {                       // bigode
+    const m = new THREE.Mesh(pelo, preto); m.scale.set(1.3, 0.8, 0.8);
+    m.position.set(x * tam.x, -0.6 * tam.y * 0.5, tam.z * 0.5 * 0.9); barba.add(m);
+  });
+  barba.position.copy(cc);
+  prender(cab, barba);
+  // caixa do TRONCO (vértices movidos pelos ossos da coluna), para corrente e estampa ficarem por fora do corpo
+  const bb = new THREE.Box3();
+  c.traverse((o) => {
+    const sm = o as THREE.SkinnedMesh;
+    if (!sm.isSkinnedMesh || !sm.visible) return;
+    const si = sm.geometry.getAttribute('skinIndex'), sw = sm.geometry.getAttribute('skinWeight');
+    const tronco = sm.skeleton.bones.map((b, i) => (/Spine/.test(b.name) ? i : -1)).filter((i) => i >= 0);
+    const v = new THREE.Vector3();
+    for (let k = 0; k < si.count; k++) {
+      let w = 0;
+      for (let j = 0; j < 4; j++) if (tronco.includes(si.getComponent(k, j))) w += sw.getComponent(k, j);
+      if (w < 0.6) continue;
+      sm.getVertexPosition(k, v); sm.localToWorld(v); bb.expandByPoint(v);
+    }
+  });
+  if (bb.isEmpty()) bb.setFromCenterAndSize(pp, new THREE.Vector3(S, S, S * 0.5));
+  const bc = bb.getCenter(new THREE.Vector3()), bt = bb.getSize(new THREE.Vector3());
   // corrente prateada grossa (elos torcidos) na base do pescoço
   const corrente = new THREE.Group();
   const prata = new THREE.MeshStandardMaterial({color: '#e8ecf0', metalness: 0.9, roughness: 0.22});
-  const elo = new THREE.TorusGeometry(H * 0.055, H * 0.022, 8, 14);
-  const R = H * 0.5, N = 30;
+  const elo = new THREE.TorusGeometry(bt.x * 0.045, bt.x * 0.018, 8, 14);
+  const R = bt.x * 0.4, N = 30;
   for (let i = 0; i < N; i++) {
     const a = (i / N) * Math.PI * 2;
     const m = new THREE.Mesh(elo, prata);
-    m.position.set(Math.sin(a) * R, -Math.max(0, Math.cos(a)) * H * 0.35, Math.cos(a) * R * 0.9);
+    m.position.set(Math.sin(a) * R, -Math.max(0, Math.cos(a)) * bt.y * 0.22, Math.cos(a) * Math.max(bt.z * 0.62, R * 0.45));
     m.rotation.order = 'YXZ'; m.rotation.set(i % 2 ? Math.PI / 2 : 0, a + Math.PI / 2, 0);   // corrente de elos alternados (cartier)
     corrente.add(m);
   }
-  corrente.position.set(pn.x, pn.y - H * 0.12, pn.z + H * 0.05);
-  prender(pesc, corrente);
+  corrente.position.set(bc.x, bb.max.y - bt.y * 0.04, bc.z);
+  prender(peito, corrente);
   // estampa do peito: lua crescente + nuvens brancas
   const est = new THREE.Group();
   const branco = new THREE.MeshBasicMaterial({color: '#f4f6ff'});
-  const lua = new THREE.Mesh(new THREE.RingGeometry(H * 0.12, H * 0.2, 24, 1, Math.PI * 0.55, Math.PI * 1.1), new THREE.MeshBasicMaterial({color: '#fff3a8', side: THREE.DoubleSide}));
+  const lua = new THREE.Mesh(new THREE.RingGeometry(bt.x * 0.09, bt.x * 0.15, 24, 1, Math.PI * 0.55, Math.PI * 1.1), new THREE.MeshBasicMaterial({color: '#fff3a8', side: THREE.DoubleSide}));
   est.add(lua);
   [[-0.12, -0.2, 0.09], [0.02, -0.24, 0.11], [0.16, -0.2, 0.08], [0.28, -0.24, 0.07]].forEach(([x, y, r]) => {
-    const n = new THREE.Mesh(new THREE.CircleGeometry(H * r, 16), branco); n.position.set(H * x, H * y, 0.002); est.add(n);
+    const n = new THREE.Mesh(new THREE.CircleGeometry(bt.x * r * 0.75, 16), branco); n.position.set(bt.x * x * 0.75, bt.x * y * 0.75, 0.002); est.add(n);
   });
-  est.position.set(pp.x, pp.y + H * 0.3, pp.z + H * 0.62);
+  est.position.set(bc.x - bt.x * 0.05, bc.y + bt.y * 0.05, bb.max.z + 0.004);
   prender(peito, est);
 };
 
@@ -147,15 +205,15 @@ export const posar = (p: NonNullable<ReturnType<typeof usePersonagem>>, pose: Po
 export const Personagem3D: React.FC<{fase: string; dur: number; eventos: Record<string, number>}> = ({eventos}) => {
   const {width, height} = useVideoConfig();
   const {tex, pronto, h} = useTexturas(['ceu_nuvens_hdri', 'asphalt_02_diff']);
-  const a = usePersonagem('pers_casual.glb');
+  const a = usePersonagem('pers_chibi.glb', 1.6, !eventos.cru);
   const ang = (eventos.ang ?? 0) / 100, ax = eventos.ax ?? 2;
   const v = (k: number): [number, number, number] => [ax === 0 ? k : 0, ax === 1 ? k : 0, ax === 2 ? k : 0];
-  if (a) posar(a, {'L UpperArm': v(ang), 'R UpperArm': v(-ang)});
+  if (a) posar(a, {'LeftArm': v(ang), 'RightArm': v(-ang)});
   const perto = eventos.perto ?? 0;
-  const cam: [number, number, number] = perto ? [0.3, 1.6, 1.6] : [0, 1.3, 5.5];
+  const cam: [number, number, number] = perto ? [0.4, 1.1, 2.2] : [0, 1.0, 4.2];
   return (
     <ThreeCanvas width={width} height={height} camera={{fov: 40, position: cam, near: 0.05, far: 200}}>
-      <Camera pos={cam} alvo={perto ? [0, 1.5, 0] : [0, 1.0, 0]} />
+      <Camera pos={cam} alvo={perto ? [0, 1.05, 0] : [0, 0.8, 0]} />
       <Liberar pronto={pronto} h={h} />
       <Ambiente tex={tex.ceu_nuvens_hdri} fundo forca={1} />
       <directionalLight position={[3, 6, 4]} intensity={2.2} />
