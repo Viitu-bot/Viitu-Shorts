@@ -56,24 +56,26 @@ export const Porco3D: React.FC<{fase: string; dur: number; eventos: Record<strin
   const k = interpolate(f, [0, dur], [0, 1], suave);
   const Y0 = porco ? porco.alt / 2 * 0.62 : 0.3;
 
-  // músculos do pescoço (raio-X): presos no osso do pescoço
+  // músculos do pescoço (raio-X): meshes soltos no mundo, posicionados a cada quadro no meio entre os ossos neck e head
   const musc = useMemo(() => {
     if (!porco) return null;
     const pesc = porco.ossos.find((o) => o.name.includes('neck'));
+    const cab = porco.ossos.find((o) => o.name === 'head' || o.name.includes('head'));
     if (!pesc) return null;
-    porco.cena.updateMatrixWorld(true);
     const g = new THREE.Group();
-    const mat = new THREE.MeshStandardMaterial({color: '#ff2a2a', emissive: '#ff1a1a', emissiveIntensity: 0.6, transparent: true, opacity: 0.85, depthTest: false});
-    [[0, 0.03, 0.08, 1], [0.05, -0.01, 0.06, 0.8], [-0.05, -0.01, 0.06, 0.8], [0, -0.05, 0.02, 0.7]].forEach(([x, y, z, s]) => {
-      const m = new THREE.Mesh(new THREE.SphereGeometry(0.06 * s, 14, 10), mat); m.scale.set(1, 0.8, 1.6); m.position.set(x, y, z); m.renderOrder = 10; g.add(m);
+    const mat = new THREE.MeshStandardMaterial({color: '#ff2a2a', emissive: '#ff1a1a', emissiveIntensity: 0.6, transparent: true, opacity: 0.9, depthTest: false});
+    [[0, 0.03, 0, 1], [0, -0.02, 0.02, 0.85], [0.045, 0, 0, 0.7], [-0.045, 0, 0, 0.7]].forEach(([x, y, z, s]) => {
+      const m = new THREE.Mesh(new THREE.SphereGeometry(0.055 * s, 14, 10), mat); m.scale.set(0.8, 0.9, 1.7); m.position.set(x, y, z); m.renderOrder = 10; g.add(m);
     });
-    g.position.copy(pesc.getWorldPosition(new THREE.Vector3()));
-    pesc.updateWorldMatrix(true, false); g.updateMatrix();
-    const local = pesc.matrixWorld.clone().invert().multiply(g.matrix);
-    local.decompose(g.position, g.quaternion, g.scale);
-    pesc.add(g);
-    return {g, mat};
+    return {g, mat, pesc, cab};
   }, [porco]);
+  const centroPesc = () => {
+    if (!porco || !musc) return new THREE.Vector3(0, 0.45, -0.3);
+    porco.cena.updateMatrixWorld(true);
+    const a = musc.pesc.getWorldPosition(new THREE.Vector3());
+    const c = musc.cab ? musc.cab.getWorldPosition(new THREE.Vector3()) : a.clone();
+    return a.add(c).multiplyScalar(0.5).add(new THREE.Vector3(0, Y0 - 0.04, 0));
+  };
 
   let cam: [number, number, number] = [2.2, 0.6, 0.2], alvo: [number, number, number] = [0, 0.35, 0];
   let rotZ = 0, yPorco = Y0, opPorco = 1, zPorco = 0;
@@ -100,11 +102,13 @@ export const Porco3D: React.FC<{fase: string; dur: number; eventos: Record<strin
     extra = opB > 0.02 ? <mesh position={[0, 0.8, -0.44]}><boxGeometry args={[0.5, 0.025, 0.04]} /><meshBasicMaterial color="#ff2a2a" transparent opacity={opB} /></mesh> : null;
   } else if (fase === 'pescoco') {
     // raio-X: corpo transparente, músculos do pescoço acendem; dolly in até o pescoço
-    opPorco = interpolate(f, [0, 12], [1, 0.3], suave);
+    opPorco = interpolate(f, [0, 12], [1, 0.42], suave);
     pose['neck'] = [-0.12 + respira, 0, 0]; pose['head'] = [-0.08, 0, 0];
-    cam = [interpolate(k, [0, 1], [1.9, 1.0]) + mao(0.003), interpolate(k, [0, 1], [0.58, 0.5]), interpolate(k, [0, 1], [0.15, -0.14])];
-    alvo = [0, interpolate(k, [0, 1], [0.4, 0.47]), interpolate(k, [0, 1], [-0.05, -0.12])];
-    if (musc) { const pul = 0.5 + 0.5 * Math.sin(f * 0.5); musc.mat.emissiveIntensity = 0.4 + 0.8 * pul * Math.min(1, f / 10); musc.g.visible = true; }
+    const P = centroPesc();
+    const dd = interpolate(k, [0, 1], [1.7, 0.8]);
+    cam = [P.x + dd + mao(0.003), P.y + 0.08, P.z + 0.12];
+    alvo = [P.x, P.y, P.z];
+    if (musc) { const pul = 0.5 + 0.5 * Math.sin(f * 0.5); musc.mat.emissiveIntensity = 0.5 + 0.9 * pul * Math.min(1, f / 10); musc.g.position.copy(P); musc.g.visible = true; }
   } else if (fase === 'tiozinho') {
     // o fazendeiro (personagem do canal) de mão no pescoço tenta olhar pra cima e trava igual; câmera orbita
     const tT = e('trava', 14), tI = e('imita', 45);
@@ -177,6 +181,7 @@ export const Porco3D: React.FC<{fase: string; dur: number; eventos: Record<strin
         </group>
         {porco && <group position={[0, yPorco, zPorco]} rotation={[0, 0, rotZ]}><primitive object={porco.cena} /></group>}
         {extra}
+        {musc && <primitive object={musc.g} />}
       </ThreeCanvas>
       <Cinema />
     </div>
