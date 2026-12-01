@@ -229,6 +229,13 @@
       "db": -5,
       "dur": 1.8,
       "desc": "an explosion"
+     },
+     {
+      "evento": "trip",
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -12,
+      "dur": 0.6,
+      "desc": "a cloth swish"
      }
     ]
    },
