@@ -8,6 +8,7 @@ description: Prepara a publicação do Short pronto — título, descrição com
 O dono agenda no app do YouTube Studio (upload pela API trava em privado sem auditoria).
 
 ## 1. Título
+- **Busca do YouTube (dono 01/12):** se o tema veio de uma busca real (`viitu.buscas_yt`), o título e a 1ª linha da descrição usam a FRASE BUSCADA (ex.: "Por que o navio não afunda?").
 - Repete a LACUNA do gancho e não pressupõe conhecimento ("O olho da cabra faz algo que o seu não faz", não
   "Por que o olho da cabra gira?").
 - Fórmulas validadas nos canais BR: "A/O [coisa] que [faz algo incrível]" e "Esse [coisa] [faz algo absurdo]!?".

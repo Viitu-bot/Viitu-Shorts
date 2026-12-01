@@ -8,6 +8,12 @@ description: Pesquisa e recomenda 3 temas de vídeo para o Viitu Shorts com núm
 > **RADAR DO BRASIL PRIMEIRO (dono 01/12: "já pesquisar sabendo do que está sendo mais falado/pesquisado, tipo avião, e
 > recomendar com a maneira que a gente já faz: conteúdo gringo do mesmo nível ainda não postado no Brasil").** Antes de
 > escolher os 3 temas, montar a lista de ASSUNTOS QUENTES no Brasil e cruzar com os gringos validados:
+> 0. **BUSCA DO YOUTUBE BR (dono 01/12, o ponto principal):** `python3 -m viitu.buscas_yt` → as perguntas de curiosidade
+>    que o Brasil MAIS digita agora na busca do YouTube (autocompletar, posição 1 = mais buscada) e
+>    `python3 -m viitu.buscas_yt <assunto> …` → nota de busca 0–100 de cada candidato + as buscas reais. O tema escolhido
+>    precisa casar com uma BUSCA REAL (ex.: "porque o navio não afunda"), e o TÍTULO e a descrição usam essa frase exata
+>    (foi assim que o vd018 apareceu para quem buscou "avião"). Não é para repetir o assunto do último viral: é para
+>    pegar o que está sendo BUSCADO, de qualquer assunto que passe no clima.
 > 1. `python3 -m viitu.tendencias` (Google Trends "em alta agora" BR, RSS — funciona na nuvem; o Explore/interesse 12 meses
 >    costuma dar 429 daqui) → separar só o que vira OBJETO/MÁQUINA/PROFISSÃO/LUGAR com pulo do gato (ex.: "navio",
 >    "jeep renegade" → carro/navio; ignorar loteria, política, fofoca).
