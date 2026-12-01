@@ -1,7 +1,7 @@
 # Auditoria — vd026_porco_ceu
 
 ## Medições
-- ✅ Loudness -14.4 LUFS (alvo −14)
+- ✅ Loudness -14.5 LUFS (alvo −14)
 - ℹ️ Música 16 dB abaixo da voz sob a fala (definido pela especificação, não por esta medição)
 - ⚠️ Sons de função em cima de palavra: ['cena_sfx_0_0.mp3']
 - ✅ Quadros muito escuros: 0 (em )
