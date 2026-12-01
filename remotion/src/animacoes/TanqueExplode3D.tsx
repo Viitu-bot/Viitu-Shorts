@@ -103,7 +103,12 @@ export const TanqueExplode3D: React.FC<{fase: string; dur: number; eventos: Reco
   const mT = useModelo('t72.glb');
   const abrams = useMemo(() => clonar(mA), [mA]);
   const t72 = usePartido(mT);
-  const carregador = usePersonagem('pers_chibi.glb', 1.2);
+  const carregador = usePersonagem('pers_chibi.glb', 1.2, true, 'soldado');
+  // tripulação = o PERSONAGEM DO CANAL de soldado (3 cópias)
+  const trip1 = usePersonagem('pers_chibi.glb', 0.95, true, 'soldado');
+  const trip2 = usePersonagem('pers_chibi.glb', 0.95, true, 'soldado');
+  const trip3 = usePersonagem('pers_chibi.glb', 0.95, true, 'soldado');
+  const trip = [trip1, trip2, trip3];
   const e = (k: string, d: number) => eventos[k] ?? d;
   const k = interpolate(f, [0, dur], [0, 1], suave);
 
@@ -167,9 +172,9 @@ export const TanqueExplode3D: React.FC<{fase: string; dur: number; eventos: Reco
     const tE = e('explode', 4), tv = fase === 'explode' ? Math.max(0, f - tE) / FPS : 0;
     const pulso = fase === 'raiox' ? 0.5 + 0.5 * Math.sin(f * 0.55) : 0;
     const flash = fase === 'explode' ? interpolate(f, [tE, tE + 3, tE + 14], [0, 1, 0], cl) : 0;
-    const sobe = fase === 'explode' ? interpolate(f, [tE, dur], [0, 1], suave) : 0;
+    const sobe = fase === 'explode' ? interpolate(f, [tE, e('trip', 40)], [0, 0.6], suave) : 0;   // sobe com o fogo e para: a tripulação saindo fica no quadro
     cam = [interpolate(k, [0, 1], fase === 'raiox' ? [6.8, 5.6] : [5.6, 6.4]), interpolate(k, [0, 1], [3.0, 3.4]) + sobe * 2.6, interpolate(k, [0, 1], fase === 'raiox' ? [-5.5, -3.8] : [-3.8, -4.6])];
-    alvo = [0, YC + sobe * 2.2, ZC + 0.7];
+    alvo = [0, YC + sobe * 2.2, ZC + 0.7 + (fase === 'explode' ? interpolate(f, [e('trip', 40), dur], [0, 1.0], suave) : 0)];
     conteudo = (
       <>
         <pointLight position={[0, YC, ZC]} intensity={flash * 80 + (fase === 'explode' && f >= tE ? 10 : 0)} color="#ff8a2a" distance={14} />
@@ -182,8 +187,21 @@ export const TanqueExplode3D: React.FC<{fase: string; dur: number; eventos: Reco
             <meshStandardMaterial color={pulso > 0 ? '#ffd23d' : '#8b8f74'} emissive="#ff2a00" emissiveIntensity={pulso * 1.4} metalness={0.6} />
           </mesh>;
         })}
-        {/* área da tripulação protegida (verde): o fogo não entra */}
-        <mesh position={[0, YC - 0.3, ZPORTA + 0.75]}><boxGeometry args={[1.5, 0.9, 1.3]} /><meshBasicMaterial color="#3dff6a" transparent opacity={0.16 + (fase === 'explode' ? 0.1 : 0)} depthWrite={false} /></mesh>
+        {/* tripulação = personagem do canal de soldado, num halo verde (protegida); em "tripulação" sai pelo teto e vai andando */}
+        <mesh position={[0, YC - 0.3, ZPORTA + 0.75]}><boxGeometry args={[1.5, 0.9, 1.3]} /><meshBasicMaterial color="#3dff6a" transparent opacity={0.1} depthWrite={false} /></mesh>
+        {trip.map((p, i) => {
+          if (!p) return null;
+          const x0 = -0.45 + i * 0.45, z0 = ZPORTA + 0.55 + (i === 1 ? 0.35 : 0);
+          const tT = e('trip', 40) + i * 4;
+          const sai = fase === 'explode' ? interpolate(f, [tT, tT + 14], [0, 1], cl) : 0;            // pulo pra fora (arco)
+          const anda = fase === 'explode' ? Math.max(0, f - tT - 14) / FPS : 0;
+          const xx = interpolate(sai, [0, 1], [x0, 0.35 + (i - 1) * 0.4]);                       // pousa no convés do casco (lado da câmera)
+          const yy = interpolate(sai, [0, 1], [YC - 0.75, 0.3]) + Math.sin(Math.PI * sai) * 1.3;
+          const zz = interpolate(sai, [0, 1], [z0, -1.4 + i * 0.45]) + anda * 0.45;                 // e sai andando pra frente pelo casco
+          const passo = Math.sin(anda * 11) * 0.6 * Math.min(1, anda * 4);
+          posar(p, {'RightUpLeg': [passo, 0, 0], 'LeftUpLeg': [-passo, 0, 0], 'RightArm': [-passo * 0.6, 0, -1.1], 'LeftArm': [passo * 0.6, 0, 1.1]});
+          return <group key={i} position={[xx, yy + p.alt / 2, zz]} rotation={[0, sai > 0.5 ? 0 : Math.PI / 2, 0]}><primitive object={p.cena} /></group>;
+        })}
         {fase === 'explode' && f >= tE && <Fogo t={tv} x={0} y={TETO} z={ZC} />}
       </>
     );
@@ -235,7 +253,7 @@ export const TanqueExplode3D: React.FC<{fase: string; dur: number; eventos: Reco
   return (
     <ThreeCanvas width={width} height={height} camera={{fov: 42, position: cam, near: 0.05, far: 500}}>
       <Camera pos={cam} alvo={alvo} />
-      <Liberar pronto={pronto && !!abrams && !!t72 && !!carregador} h={h} />   {/* desenha só com TUDO carregado */}
+      <Liberar pronto={pronto && !!abrams && !!t72 && !!carregador && trip.every(Boolean)} h={h} />   {/* desenha só com TUDO carregado */}
       <Ambiente tex={tex.ceu_nuvens_hdri} fundo forca={0.95} />
       <hemisphereLight args={['#eaf2fb', '#6b5a45', 0.7]} />
       <directionalLight position={[8, 12, 6]} intensity={2.2} />

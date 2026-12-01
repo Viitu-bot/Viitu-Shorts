@@ -207,13 +207,14 @@
    "manter": true,
    "revisao": "manual",
    "foley": "vento_alto",
-   "_funcao": "ÁPICE: explode e o fogo sai reto PRA CIMA; a área da tripulação fica verde e intacta",
+   "_funcao": "ÁPICE: explode e o fogo sai reto PRA CIMA; a área da tripulação fica verde e intacta · a tripulação (personagem do canal de soldado) pula pra fora pelo teto em 'tripulação'",
    "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
    "animacao": {
     "nome": "tanque3d_v25",
     "fase": "explode",
     "eventos": {
-     "explode": "fogo"
+     "explode": "fogo",
+     "trip": "tripulação"
     },
     "sfx": [
      {
