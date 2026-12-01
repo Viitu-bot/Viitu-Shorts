@@ -34,6 +34,18 @@ método. Ele só termina quando `python3 -m viitu.roteiro_lint <p>` der **0 ❌*
 **O erro do vd026 v1:** o GANCHO foi respondido em 2,4 s (a voz já dava o porquê) e o resto só confirmava. Se uma batida
 responde TUDO, o vídeo acabou ali. Cada resposta tem que **abrir a próxima pergunta** (Mapa do espectador, abaixo).
 
+## 2b. FIO CONDUTOR e CTA com nexo (dono 01/12, vd026 v2: "o texto não tem nexo")
+- **Um fio só do começo ao fim** (no porco: o CÉU). Toda batida decorre da anterior ("e daí? então?"). Batida nova que não se
+  liga ao fio (ex.: "sinal de confiança" num vídeo sobre olhar pro céu) = cortar. **Não inventar degrau só para ter degrau.**
+- **Fato [INCERTO] (fonte fraca) NÃO entra no texto** — sai ou vira pergunta ao dono ANTES de escrever em volta dele.
+- **CTA inteligente = a pessoa interage SEM perceber que o vídeo acabou, e o fim emenda no começo:**
+  1. a pergunta do CTA é sobre o MESMO fio do vídeo e fácil de responder em 1 palavra (no porco: "quando olhou pro céu pela
+     última vez?");
+  2. o CTA entra com a prova ainda na tela (nunca despedida, resumo ou moral);
+  3. a ÚLTIMA frase termina suspensa e é a que o GANCHO completa (ex.: "…porque o porco não consegue…" → "Por que o porco
+     não consegue olhar pro céu?"). Ler o fim + o começo em voz alta: tem que soar uma frase só.
+- **Teste final:** leia só as 3 últimas batidas + o gancho. Se alguém perguntar "o que uma coisa tem a ver com a outra?", reprovou.
+
 ## 3. Processo (fazer nesta ordem; mostrar ao dono só no fim)
 1. **Fatos** com fonte (`[CONFIRMADO]`/`[INCERTO]`); o que for só observação de site fraco vira texto cauteloso ou sai.
 2. **Rascunhar as batidas** como tabela: GANCHO / APOSTA / RESPOSTA / MAS / PAYOFF / TWIST / CTA, 1 fato por batida.
@@ -41,8 +53,8 @@ responde TUDO, o vídeo acabou ali. Cada resposta tem que **abrir a próxima per
 4. **Teste do corte:** apague cada frase; se o vídeo continua fazendo sentido, a frase é enchimento → cortar.
 5. **Teste do espectador:** leia como quem está passando o feed — em qual palavra eu sairia? Corrigir esse ponto.
 6. **Mapa do espectador** (tabela no roteiro.md, uma linha por linha do texto):
-   `| # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo |`
-   Nenhuma linha (menos a última) pode ter "—" em "pergunta aberta". Tipos: GANCHO, APOSTA, RESPOSTA, MAS, PAYOFF, TWIST, CTA
+   `| # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |`
+   Nenhuma linha (menos a última) pode ter "—" em "pergunta aberta", e TODA linha (menos a 1ª) precisa dizer por que liga com a anterior. Tipos: GANCHO, APOSTA, RESPOSTA, MAS, PAYOFF, TWIST, CTA
    (pode juntar: `MAS/PAYOFF`).
 7. `python3 -m viitu.roteiro_lint <p>` → corrigir até **0 ❌**; ⚠️ explicar ou corrigir.
 8. **Mostrar ao dono:** o texto, o Mapa (resumido em 1 linha por degrau) e o que cada degrau faz o espectador SENTIR.

@@ -7,7 +7,7 @@ pergunta aberta (o espectador já entendeu tudo e pula). Calibrado no vd018 Stuk
 O roteiro.md precisa de duas seções (vd026 em diante):
   ## ✅ TEXTO FINAL PARA A VOZ …   (cada LINHA = 1 batida/degrau)
   ## Mapa do espectador            (tabela: uma linha por batida do texto)
-     | # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo |
+     | # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |
      Tipo = GANCHO · APOSTA (mito/risco que aumenta a aposta) · RESPOSTA · MAS · PAYOFF · TWIST · CTA (pode juntar: MAS/PAYOFF)
 
 Uso: python3 -m viitu.roteiro_lint <projeto|arquivo.md> [--sem-mapa]
@@ -163,6 +163,12 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
                 if aberta in ("", "—", "-", "–", "nenhuma", "nada"):
                     err.append(f"MAPA batida {k + 1}: NENHUMA pergunta aberta depois dela — o espectador já entendeu tudo e pode pular. "
                                "Cada batida responde uma coisa e abre a próxima.")
+            # FIO CONDUTOR (dono 01/12, vd026 v2: "o texto não tem nexo"): toda batida diz POR QUE decorre da anterior
+            for k in range(1, len(mapa)):
+                liga = (mapa[k][5] if len(mapa[k]) > 5 else "").strip().lower()
+                if liga in ("", "—", "-", "–", "nenhuma", "nada"):
+                    err.append(f"MAPA batida {k + 1}: sem «Liga com a anterior porque…» — se não dá para explicar por que ela decorre da "
+                               "anterior (e daí? então?), ela não tem nexo: cortar ou trocar.")
             idx = lambda t: [k for k, x in enumerate(tipos) if t in x]
             if not tipos or "GANCHO" not in tipos[0]:
                 err.append("MAPA: a 1ª batida tem que ser do tipo GANCHO.")
@@ -175,8 +181,8 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
                 if ini[r[0]] < 0.25:
                     err.append(f"MAPA: a 1ª RESPOSTA começa em {ini[r[0]]:.0%} do texto — cedo demais (mín. 25%): o espectador "
                                "entende o porquê e pula. Antes dela vem aposta/mito/tentativa que mantenha o gancho aberto.")
-                if ini[p_[0]] < 0.50:
-                    err.append(f"MAPA: o PAYOFF começa em {ini[p_[0]]:.0%} do texto — cedo demais (mín. 50%).")
+                if ini[p_[0]] < 0.40:      # calibrado no vd018 Stuka (payoff a 43%)
+                    err.append(f"MAPA: o PAYOFF começa em {ini[p_[0]]:.0%} do texto — cedo demais (mín. 40%).")
                 if m_[0] - r[-1] > 1:
                     err.append(f"MAPA: entre a última RESPOSTA (batida {r[-1] + 1}) e o MAS (batida {m_[0] + 1}) há "
                                f"{m_[0] - r[-1] - 1} batida(s) de enchimento — o «Mas» vem COLADO na resposta (§0d).")
