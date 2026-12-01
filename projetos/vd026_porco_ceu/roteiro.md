@@ -5,7 +5,7 @@ variações no autocompletar) · gancho B escolhido pelo dono (01/12) = a frase 
 Prova gringa: vários Shorts do tema ("The Weird Reason Pigs Can't Look Up", "Why Pigs Can't Look at the Sky!") — views
 NÃO conferidas (API do YouTube sem chave, vidIQ sem crédito). Escolha do dono.
 
-## ✅ TEXTO FINAL PARA A VOZ (aguardando o "ok" do dono)
+## ✅ TEXTO FINAL PARA A VOZ (APROVADO pelo dono 01/12 via /clipes)
 Por que o porco não consegue olhar pro céu?
 O pescoço dele é curto e entupido de músculo, feito pra fuçar o chão o dia inteiro.
 Em pé, a cabeça trava antes de chegar lá em cima, igual tiozinho com torcicolo.
