@@ -4,7 +4,7 @@ Clima: Especialista de Boteco · Tipo 4 (motivo que ninguém conta / mito × ver
 CTA-ponte: **PERGUNTA** (vd025 foi elogio). v1 reprovada pelo dono (reclamação #36): `roteiro_v1_reprovado.md`.
 Prova gringa: vários Shorts do tema — views NÃO conferidas (API do YouTube sem chave, vidIQ sem crédito). Escolha do dono.
 
-## ✅ TEXTO FINAL PARA A VOZ (aguardando o "ok" do dono)
+## ✅ TEXTO FINAL PARA A VOZ (APROVADO pelo dono 01/12 — revisor Gemini sem cota: gravar "revisao_pt_ok" no cenas.json)
 Dizem que o porco nunca viu o céu na vida.
 Passa o dia de cabeça baixa, fuçando o chão.
 Em pé, não tem jeito: o pescoço é curto e musculoso, feito pra isso.
