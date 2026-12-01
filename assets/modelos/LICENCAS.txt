@@ -1,4 +1,4 @@
 Modelos 3D usados nas animações (crédito na descrição do vídeo que usar):
 - stuka.glb — "Junkers Ju 87", helijah (Sketchfab, CC BY 4.0)
-- pers_casual.glb — PERSONAGEM DO CANAL: "Casual LowPoly Male Rig T-pose", denysalmaral (Sketchfab, licença Free Standard; recolorido em código: jaqueta amarela, roupa preta)
+- pers_casual.glb — PERSONAGEM DO CANAL: "Casual LowPoly Male Rig T-pose", denysalmaral (Sketchfab, licença Free Standard; recolorido e com cabelo cacheado, corrente e estampa feitos em código para ficar igual ao LOGO do canal)
 - pers_base.glb — "Free Rigged Male Basemesh", filip.hans.nyberg (Sketchfab, CC BY) — reserva, sem roupa (não usar como personagem)

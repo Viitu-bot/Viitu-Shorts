@@ -132,9 +132,10 @@ simplificada) e apontou o vd018 Stuka como o padrão (modelo real do Sketchfab +
 em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (aprovado com ajuste, confiança alta).
 - **"Simples e bem feito"** (dono): não precisa ser 3D de estúdio, mas não pode derrubar a retenção por falta de qualidade.
 - **Veículo/objeto/máquina = modelo real** (Sketchfab CC BY / Poly Haven / NASA), crédito do autor na descrição.
-- **Gente = PERSONAGEM DO CANAL**, sempre o mesmo (identidade visual reconhecível): homem low-poly com esqueleto (braços
-  nos ombros, juntas que dobram), jaqueta AMARELA da cor da legenda, camiseta e calça pretas, tênis branco —
-  `usePersonagem()` + `posar()` em `remotion/src/animacoes/Personagem3D.tsx`.
+- **Gente = PERSONAGEM DO CANAL**, sempre o mesmo (identidade visual reconhecível), **baseado no LOGO do canal** (dono
+  29/11, `assets/identidade/logo_canal.png`): homem low-poly com esqueleto (braços nos ombros, juntas que dobram), cabelo
+  CACHEADO preto, barba e bigode pretos, pele morena, moletom/jaqueta PRETO, corrente PRATEADA grossa, lua crescente com
+  nuvens no peito, tênis branco — `usePersonagem()` + `posar()` em `remotion/src/animacoes/Personagem3D.tsx`.
 - **Cenário:** céu HDRI real + texturas reais (asfalto, grama, concreto). Nada de chão liso nem caixa no lugar de objeto.
 - **Física em escala real** (metros, velocidade e tempo coerentes; o que cai não flutua, o que rola gira pelo centro).
 - **Trava R19** (`viitu.montagem`, vd025+): barra 3D sem modelo real, sem céu HDRI ou com gente de cápsula.
