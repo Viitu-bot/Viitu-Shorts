@@ -1,29 +1,29 @@
 {
- "voz_db": -14.8,
+ "voz_db": -14.9,
  "leito_db": -22.9,
- "efeitos_db": -30.6,
+ "efeitos_db": -30.7,
  "mp4": "remotion/out/vd026_porco_ceu.mp4",
  "medidas": {
   "musica_sob_voz_db": {
-   "valor": -14.8,
+   "valor": -14.9,
    "ok": true
   },
   "musica_respira_db": {
-   "valor": 5.2,
+   "valor": 6.8,
    "ok": true
   },
   "efeitos_acao_audiveis": {
-   "valor": "11/14",
+   "valor": "13/15",
    "ok": true
   },
   "impacto_virada_db": {
    "valor": [
-    -1.8
+    -1.4
    ],
    "ok": true
   },
   "efeito_sobre_voz_db": {
-   "valor": -4.3,
+   "valor": -5.3,
    "ok": true
   },
   "ding_frame0_db": {

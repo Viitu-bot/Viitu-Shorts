@@ -1,5 +1,5 @@
 # Decupagem vd026_porco_ceu — formato motivo_oculto — música jogo_antigo/animado_humor/polka_pixel_kevin_macleod.mp3
-1. 0.0-2.9s [GANCHO] "Dizem" — gopro_twitter_18128006783659 @45.8s — POV: o porco chega cheirando a lente com o céu enorme atrás — sons: ['porco_grunhido.mp3 @46.6s']
+1. 0.0-2.9s [GANCHO] "Dizem" — gopro_twitter_18128006783659 @45.0s — POV: o porco chega cheirando a lente com o céu enorme atrás — sons: ['porco_grunhido.mp3 @45.9s']
 2. 2.9-5.7s [INÍCIO] "Passa" — pixabay_85657.mp4 @4.5s — focinho afundando na terra, close no rosto — sons: ['porco_fucando.mp3 @5.5s']
 3. 5.7-7.1s [MEIO] "Em pé" — 3D porco3d — 3D perfil: abaixa, sobe em arco e trava com tranco, câmera em dolly — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
 4. 7.1-10.1s [MEIO] "o pescoço" — 3D porco3d — 3D raio-X: músculos do pescoço acendem, dolly até o pescoço — sons: ['assets/sfx/tensao.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
@@ -7,7 +7,7 @@
 6. 13.0-15.8s [MEIO] "Mas" — 3D porco3d — 3D: tomba de lado com peso e fica de barriga pra cima, perninhas pro ar (MAS colado) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/baque_capim.mp3']
 7. 15.8-18.6s [MEIO] "Aí sim" — 3D porco3d — 3D: câmera desce ao olho do porco com o céu atrás — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/porco_grunhido.mp3']
 8. 18.6-21.2s [CTA] "você," — pixabay_9151.mp4 @10.0s — POV de quem olha pra cima, nuvens em movimento (botão COMENTA) — sons: []
-9. 21.2-22.7s [FINAL] "Comenta" — gopro_twitter_18128006783659 @45.8s — LOOP: volta ao focinho vindo à lente — sons: []
+9. 21.2-22.7s [FINAL] "Comenta" — gopro_twitter_18128006783659 @45.0s — LOOP: volta ao focinho vindo à lente — sons: []
 
 ## OUVIDO (earshot)
 ✅ cena 1: porco_grunhido.mp3 — pedido "a pig grunting" → strong (z 6.3)

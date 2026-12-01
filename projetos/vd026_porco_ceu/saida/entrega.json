@@ -1,10 +1,10 @@
 {
  "atualizado": true,
  "decupagem": true,
- "partes": true,
+ "partes": false,
  "tarja": true,
  "montagem": true,
- "revisar": true,
+ "revisar": false,
  "direitos": true,
  "som_medido": true,
  "auditoria": true

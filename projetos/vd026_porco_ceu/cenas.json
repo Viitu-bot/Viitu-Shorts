@@ -33,7 +33,7 @@
   {
    "em": "Dizem",
    "clipe": "gopro_twitter_1812800678365941760.mp4",
-   "inicio": 45.8,
+   "inicio": 45.0,
    "som_original": false,
    "revisao": "manual",
    "_parte": "GANCHO",
@@ -49,7 +49,7 @@
      "db": -10,
      "dur": 1.2,
      "desc": "a pig grunting",
-     "no_clipe": 46.6
+     "no_clipe": 45.9
     }
    ],
    "layout": "inteiro",
@@ -286,7 +286,7 @@
   {
    "em": "Comenta",
    "clipe": "gopro_twitter_1812800678365941760.mp4",
-   "inicio": 45.8,
+   "inicio": 45.0,
    "som_original": false,
    "revisao": "manual",
    "_parte": "FINAL",
