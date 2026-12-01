@@ -1,0 +1,310 @@
+{
+ "_versao": "v1: molde Stuka, tema da busca do YouTube, manual do 3D, degrau colado",
+ "formato": "motivo_oculto",
+ "excecao_dono": {
+  "3d_intercalado": "dono 01/12: storyboard com provas reais entre as vistas 3D (molde Stuka), aprovado via /clipes"
+ },
+ "bloco_3d_longo": "dono 01/12: molde Stuka (3D realista na maior parte)",
+ "impacto_em": [
+  "Mas"
+ ],
+ "destaques": [
+  "porco",
+  "céu",
+  "pescoço",
+  "músculo",
+  "fuçar",
+  "trava",
+  "torcicolo",
+  "lenda",
+  "barriga",
+  "folgado"
+ ],
+ "musica": "jogo_antigo/animado_humor/polka_pixel_kevin_macleod.mp3",
+ "cta": {
+  "em": "Comenta",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "creditos_descricao": "Imagens: RoyBuri (Pixabay); @weirdanimalvids (TikTok). Modelo 3D: \"Piglet\" por sgrosjean; personagem \"Mini Chibi Kid\" por joaobaltieri (Sketchfab, CC BY 4.0). Animação: Viitu Shorts. Música: \"Pixel Peeker Polka - faster\" — Kevin MacLeod (incompetech.com), CC BY 4.0.",
+ "cenas": [
+  {
+   "em": "Por que",
+   "clipe": "pixabay_72323.mp4",
+   "inicio": 0.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "foley": "fazenda",
+   "_funcao": "GANCHO real: porcos de fazenda fuçando a terra com o céu azul enorme atrás (a frase buscada)",
+   "alvo": [
+    0.42,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "trecho_conferido": "Pixabay 72323 (RoyBuri): focinhos na terra com céu azul, 0–4 s",
+   "sfx_cena": [
+    {
+     "em": "porco",
+     "arquivo": "assets/sfx/porco_grunhido.mp3",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "a pig grunting",
+     "no_clipe": 0.9
+    }
+   ]
+  },
+  {
+   "em": "O pescoço",
+   "clipe": "tt_catskillanimalsanctuary_7265727215038434602.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fazenda",
+   "_parte": "INÍCIO",
+   "_funcao": "3D raio-X: corpo transparente e os músculos grossos do pescoço acendendo em vermelho; câmera aproxima até o pescoço",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "porco3d",
+    "fase": "pescoco",
+    "eventos": {
+     "musc": "músculo,"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/tensao.mp3",
+      "db": -14,
+      "dur": 1.0,
+      "desc": "a low tension hit"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "musc"
+     }
+    ]
+   }
+  },
+  {
+   "em": "feito",
+   "clipe": "pixabay_85657.mp4",
+   "inicio": 3.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "INÍCIO",
+   "foley": "fazenda",
+   "_funcao": "o porquê na prática: focinhos afundando na terra, fuçando",
+   "alvo": [
+    0.5,
+    0.72
+   ],
+   "zoom": [
+    1.12,
+    1.55
+   ],
+   "trecho_conferido": "Pixabay 85657 (RoyBuri): porquinhos fuçando a terra de focinho, 0,6–10 s",
+   "sfx_cena": [
+    {
+     "em": "fuçar",
+     "arquivo": "assets/sfx/porco_fucando.mp3",
+     "db": -9,
+     "dur": 1.6,
+     "desc": "digging in dirt",
+     "no_clipe": 3.4
+    }
+   ]
+  },
+  {
+   "em": "Em pé",
+   "clipe": "tt_catskillanimalsanctuary_7265727215038434602.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fazenda",
+   "_parte": "MEIO",
+   "_funcao": "3D: antecipação (abaixa) → a cabeça sobe em arco → TRAVA no limite com tranco, orelhas balançam, câmera sobe junto e treme; batente vermelho",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "porco3d",
+    "fase": "trava",
+    "eventos": {
+     "trava": "trava"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -8,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "trava"
+     }
+    ]
+   }
+  },
+  {
+   "em": "igual",
+   "clipe": "tt_catskillanimalsanctuary_7265727215038434602.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fazenda",
+   "_parte": "MEIO",
+   "_funcao": "REAÇÃO forte (degrau): o personagem do canal de fazendeiro do lado do porco, tentando olhar pra cima e travando igual",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "porco3d",
+    "fase": "tiozinho",
+    "eventos": {
+     "trava": "torcicolo."
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -14,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -10,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "trava"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Mas",
+   "clipe": "porco_costas_amp.mp4",
+   "inicio": 0.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "foley": "fazenda",
+   "_funcao": "MAS colado: porco real de barriga pra cima, perninhas pro ar (a prova de que vê o céu)",
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "trecho_conferido": "@weirdanimalvids: porco de costas 0–3 s, recortado (sem legenda/faixa) e ampliado por IA (viitu.ampliar)",
+   "sfx_cena": [
+    {
+     "em": "Mas",
+     "arquivo": "assets/sfx/porco_grunhido.mp3",
+     "db": -11,
+     "dur": 1.0,
+     "desc": "a pig grunting",
+     "no_clipe": 0.3
+    }
+   ]
+  },
+  {
+   "em": "é só",
+   "clipe": "tt_catskillanimalsanctuary_7265727215038434602.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fazenda",
+   "_parte": "MEIO",
+   "_funcao": "3D: o porco tomba de barriga pra cima (antecipação, rolagem com peso, quique), perninhas pro ar; câmera desce até o rosto com o céu atrás. ÁPICE VISÍVEL",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "porco3d",
+    "fase": "ceu",
+    "eventos": {
+     "rola": "deitar"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/baque_capim.mp3",
+      "db": -8,
+      "dur": 0.8,
+      "desc": "a thud",
+      "evento": "rola"
+     }
+    ]
+   }
+  },
+  {
+   "em": "E aí,",
+   "clipe": "porco_rola_c.mp4",
+   "inicio": 16.3,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "CTA",
+   "foley": "fazenda",
+   "_funcao": "CTA-ponte (pergunta) com humor: o porco rolando morro abaixo no 'caiu nessa'",
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "trecho_conferido": "@weirdanimalvids: porco rolando e chegando perto 16–19,5 s",
+   "sfx_cena": [
+    {
+     "em": "caiu",
+     "arquivo": "assets/sfx/baque_capim.mp3",
+     "db": -10,
+     "dur": 0.8,
+     "desc": "a thud",
+     "no_clipe": 18.2
+    }
+   ],
+   "baixa_res_ok": "único flagrante do porco rolando morro abaixo para o 'caiu nessa' (mesmo vídeo do porco de costas, outro momento); recortado sem legenda"
+  },
+  {
+   "em": "Comenta",
+   "clipe": "pixabay_72323.mp4",
+   "inicio": 0.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "foley": "fazenda",
+   "_funcao": "LOOP: volta aos porcos fuçando com o céu atrás",
+   "alvo": [
+    0.42,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "trecho_conferido": "= gancho",
+   "sfx_cena": [
+    {
+     "em": "Comenta",
+     "arquivo": "assets/sfx/porco_grunhido.mp3",
+     "db": -12,
+     "dur": 1.0,
+     "desc": "a pig grunting",
+     "no_clipe": 0.9
+    }
+   ]
+  }
+ ]
+}
