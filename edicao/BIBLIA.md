@@ -141,6 +141,11 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
   que "infantilizado" encosta no "nunca infantil" (risco de parecer conteúdo para criança); sugeriram atitude malandra e
   cenário sempre realista. **Dono decidiu manter o visual como está** (sem sobrancelha/sorriso); o cenário realista (R19)
   e o uso funcional (operador da máquina, tripulação, escala humana, reação nos degraus) seguem valendo.
+- **3D COM VIDA (dono 01/12, /conselho `dados/conselho/2026-12-01_1123_*`):** a CÂMERA é personagem — acompanha a ação
+  enquanto ela acontece (travelling, órbita, chicote para o próximo ponto, close no clímax, ângulos baixo/alto), nunca
+  parada olhando de longe; REAÇÃO EM CADEIA visível (ex.: engarrafamento: um carro freia e os de trás mergulham a frente e
+  quicam na SUSPENSÃO, um depois do outro, formando uma onda); PESO REAL (inércia, suspensão, balanço ao parar).
+  Vetado (conselho + dono): deformar objetos (squash & stretch, carro de borracha) — parece desenho infantil.
 - **Cenário:** céu HDRI real + texturas reais (asfalto, grama, concreto). Nada de chão liso nem caixa no lugar de objeto.
 - **Física em escala real** (metros, velocidade e tempo coerentes; o que cai não flutua, o que rola gira pelo centro).
 - **Trava R19** (`viitu.montagem`, vd025+): barra 3D sem modelo real, sem céu HDRI ou com gente de cápsula.
