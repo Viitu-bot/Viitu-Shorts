@@ -1,0 +1,63 @@
+---
+name: escada
+description: Escreve E REVISA o roteiro em escada do Viitu Shorts — cada batida traz um fato novo ou uma virada, ritmo rápido, sem enchimento, com a resposta do gancho só depois de o espectador ficar com a curiosidade apertada, o "Mas" colado e o Mapa do espectador. Use SEMPRE que for escrever, reescrever ou revisar um roteiro (dentro do /roteiro) ou quando o dono reclamar do texto.
+---
+
+# /escada — como escrever (e revisar) o roteiro do Viitu
+
+Dono 01/12 (vd026): "não parece bem escrito… 'ele tenta, levanta e trava' é encher linguiça. Nosso ritmo é rápido." Este é o
+método. Ele só termina quando `python3 -m viitu.roteiro_lint <p>` der **0 ❌** (e é a trava R20 da montagem, vd026 em diante).
+
+## 1. A régua (o que um roteiro bom do canal tem — medido no vd018 Stuka, 90 mil views)
+- **56–70 palavras** (~18–22 s a 3,15 palavras/s), máximo 75. **Cortar informação, nunca encher.**
+- **Cada BATIDA (linha do texto) traz 1 fato novo ou 1 virada.** Nada de frase que só "prepara" ou "narra".
+- **Frase ≤ 16 palavras**; gancho ≤ 10 palavras. Verbo de ação, número, objeto concreto. Linguagem de rua.
+- **A imagem mostra, a voz interpreta.** Proibido narrar o que a tela já mostra ("ele levanta, levanta e trava").
+  A voz diz o SENTIDO ("a cabeça trava: o pescoço é feito pra fuçar").
+- **Zero muleta**: "até", "olha só", "pois é", "ou seja", "na verdade", "basicamente", "né". **Zero repetição** de palavra.
+- **Suspense vem do corte e da pergunta aberta, NÃO de palavra a mais.** Quer prender? Abra uma pergunta nova, não estique a frase.
+- **Comparação pop ("igual tiozinho com torcicolo") só se for MAIS CURTA que a explicação que ela substitui** e vier colada
+  no fato. Comparação solta entre a resposta e o "Mas" derruba retenção (vd018: "tipo estilingue", 108%→100%).
+
+## 2. A escada (ordem das batidas)
+`GANCHO → APOSTA → RESPOSTA → MAS → PAYOFF → (TWIST) → CTA-ponte → loop`
+| Batida | Função | Regra de tempo |
+|---|---|---|
+| GANCHO | pergunta/paradoxo na 1ª frase | ≤ 10 palavras (≤ 3 s) |
+| APOSTA | aumenta o que está em jogo SEM responder (mito, risco, "dizem que…", número assustador) | mantém o gancho aberto |
+| RESPOSTA | a explicação (o porquê / o mecanismo) | **só depois de 25%** do texto — antes disso o espectador entende tudo e sai |
+| MAS | a virada, **COLADA** na resposta (batida seguinte, sem enchimento) | começa entre 40% e 85% do texto |
+| PAYOFF | o truque / a revelação que o espectador esperava | **só depois de 50%** |
+| TWIST | um 3º degrau curto que muda o olhar (opcional, ≤ 8 palavras) | logo antes do CTA |
+| CTA-ponte | nasce do que o vídeo mostrou; alterna pergunta × elogio (`cta_tipo`) | emenda no loop (suspenso) |
+
+**O erro do vd026 v1:** o GANCHO foi respondido em 2,4 s (a voz já dava o porquê) e o resto só confirmava. Se uma batida
+responde TUDO, o vídeo acabou ali. Cada resposta tem que **abrir a próxima pergunta** (Mapa do espectador, abaixo).
+
+## 3. Processo (fazer nesta ordem; mostrar ao dono só no fim)
+1. **Fatos** com fonte (`[CONFIRMADO]`/`[INCERTO]`); o que for só observação de site fraco vira texto cauteloso ou sai.
+2. **Rascunhar as batidas** como tabela: GANCHO / APOSTA / RESPOSTA / MAS / PAYOFF / TWIST / CTA, 1 fato por batida.
+3. **Escrever o texto** (1 batida = 1 linha; português falado; a pontuação guia a entonação; o loop termina suspenso).
+4. **Teste do corte:** apague cada frase; se o vídeo continua fazendo sentido, a frase é enchimento → cortar.
+5. **Teste do espectador:** leia como quem está passando o feed — em qual palavra eu sairia? Corrigir esse ponto.
+6. **Mapa do espectador** (tabela no roteiro.md, uma linha por linha do texto):
+   `| # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo |`
+   Nenhuma linha (menos a última) pode ter "—" em "pergunta aberta". Tipos: GANCHO, APOSTA, RESPOSTA, MAS, PAYOFF, TWIST, CTA
+   (pode juntar: `MAS/PAYOFF`).
+7. `python3 -m viitu.roteiro_lint <p>` → corrigir até **0 ❌**; ⚠️ explicar ou corrigir.
+8. **Mostrar ao dono:** o texto, o Mapa (resumido em 1 linha por degrau) e o que cada degrau faz o espectador SENTIR.
+   Não gerar voz antes do "ok".
+
+## 4. Modelos do canal
+- ✅ **vd018 Stuka:** "Esse avião quase se matava com a própria bomba. / Mergulhava na vertical com a sirene gritando. Soltou
+  ali, a bomba pegava na hélice. / O segredo é esse garfo: ele arremessa a bomba pra longe. Mas no puxão pra subir, o piloto
+  podia apagar. Então o avião subia sozinho, e o cara nem sabia que" — 3 batidas, todas com fato novo, "Mas" colado, payoff a 64%.
+- ❌ **Enchimento:** "Ele até tenta: levanta, levanta… e trava." (7 palavras, 0 fato novo, a imagem já mostra).
+- ❌ **Resposta cedo:** "Por que o porco não consegue olhar pro céu? O pescoço dele é curto…" (porquê em 2,4 s).
+- ✅ **Mesmo tema, escada:** hook → "Dizem que ele nunca viu o céu na vida." (aposta) → "A culpa é do pescoço: curto e todo
+  músculo, feito pra fuçar." (resposta, a 28%) → "Mas ele dá um jeito: deita de barriga pra cima." (MAS/PAYOFF) → "E é sinal de
+  confiança." (twist) → CTA.
+
+## 5. Entregar
+`projetos/<p>/roteiro.md` com: texto final (1 batida por linha) · Partes · **Mapa do espectador** · Marcações · Fatos.
+Terminar com o próximo comando (`/clipes`).

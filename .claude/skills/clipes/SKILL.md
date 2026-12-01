@@ -32,6 +32,16 @@ de pupila) ou para uma demonstração com efeito, no máximo 2 vezes por vídeo.
 **Clipe-âncora primeiro:** se existir um vídeo real do fenômeno (Reddit/TikTok/Douyin, enviado
 pelo usuário via link do Drive ou TikTok), ele é a espinha do vídeo e o stock só completa.
 
+## AUDITORIA DE CENA (dono 01/12, reclamação #36 — vd026: clipes sem sensação, corpo no lugar do rosto)
+ANTES de buscar clipe: a corrente de SENSAÇÕES. No storyboard, por cena: **Sensação** (o que o espectador SENTE: curiosidade, graça,
+suspense, tensão, "ah, faz sentido", humor, alívio, surpresa, ternura) e **Enquadramento exigido** (o que fica no CENTRO do 9:16:
+rosto/focinho/olho/mão/ação/POV — nunca corpo inteiro nem fundo). Duas cenas seguidas NÃO repetem a sensação. Busque o clipe
+PARA aquela sensação+enquadramento (ex.: "focinho chegando de frente na câmera" = POV), não o que o banco devolver.
+DEPOIS de cortar: olhar o RECORTE FINAL (não o bruto) em 4 quadros por cena e escrever, por cena, uma linha: sensação ✔/✘ ·
+o que está no centro (rosto/ação/corpo?) · nota. **Cena com corpo/fundo no centro, borrada ou sem a sensação = reprovada por mim**
+(troco o clipe ou o recorte; se não existir, vira 3D). No cenas.json: `"_sensacao"` e (cena real) `"_enquadramento"` — a trava
+R21 barra sem eles ou com a mesma sensação em cenas seguidas. Só mostrar ao dono com a auditoria 100% aprovada.
+
 ## 0. Regras (definidas com o dono)
 - **NUNCA foto parada no gancho** e nunca entregar vídeo com cena real faltando (vd009, 18/11: abri com foto, repeti a
   mesma foto 3x e deixei 10 s de 3D — o dono reprovou). Se as fontes livres falharem (Commons 429, Pixabay sem o

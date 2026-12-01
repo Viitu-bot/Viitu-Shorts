@@ -22,6 +22,8 @@ palavras.json (tempos reais da voz) e os arquivos dos clipes. Com qualquer ❌ o
   R18 MÚSICA     trilha ausente, fora da biblioteca de jogo antigo ou igual à do vídeo anterior barra — dono 27/11.
   R16 OLHAR      cena real sem "alvo" medido ou com câmera parada (zoom < 0,12) barra — dono 28/11.
   R17 3D         vídeo sem bloco 3D do mecanismo barra (exceção: "sem_3d" com o motivo do dono) — dono 28/11.
+  R20 ROTEIRO    (vd026+) roteiro reprovado pelo verificador viitu/roteiro_lint.py (enchimento, resposta cedo, sem Mapa do espectador…) — dono 01/12.
+  R21 SENSAÇÃO   (vd026+) cena sem _sensacao, duas seguidas iguais, ou cena real sem _enquadramento (rosto/ação/POV no centro) — dono 01/12.
   R19 3D BONITO  (vd025+) 3D sem modelo real (useModelo/usePersonagem) ou sem céu HDRI, ou com gente de cápsula/caixa,
                  barra (exceção: "3d_primitivo_autorizado" com o motivo do dono) — dono 29/11.
   R15 TRAVADO    cena real com < 15 quadros novos/s (câmera lenta falsa que repete quadros) barra — dono 27/11.
@@ -158,6 +160,14 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
         faltam = [p for p in partes if p not in txt]
         if faltam:
             erros.append(f"R0 ROTEIRO SEM AS PARTES DO DONO: faltam {faltam} (edicao/BIBLIA.md §1).")
+        if _num and int(_num.group(1)) >= 26:     # R20 ESCADA BEM ESCRITA (dono 01/12, vd026): verificador de roteiro
+            try:
+                from viitu.roteiro_lint import checar as _lint
+                _e, _a, _i = _lint(rot, exigir_mapa=True)
+                erros += [f"R20 ROTEIRO: {x}" for x in _e]
+                avisos += [f"R20 ROTEIRO: {x}" for x in _a]
+            except Exception as ex:               # nunca deixar o verificador sumir em silêncio
+                erros.append(f"R20 ROTEIRO: verificador falhou ({ex}).")
         try:
             fim_voz = txt.split("TEXTO FINAL PARA A VOZ")[1].split("##")[0].strip().splitlines()[-1].lower()
         except IndexError:
@@ -471,6 +481,24 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
                 erros.append(f"R19 3D BONITO: {arq.name} sem {', '.join(falta)} — padrão vd018 Stuka "
                              "(ou \"3d_primitivo_autorizado\" com o motivo do dono).")
             break
+    # R21 SENSAÇÃO E ENQUADRAMENTO (dono 01/12, vd026: "os clipes devem causar uma sensação e o próximo outra… aparece o corpo do
+    # porco em vez do focinho") — cada cena declara a sensação que causa e, se for real, o que fica no CENTRO do quadro.
+    _n21 = re.match(r"vd(\d+)", projeto)
+    if _n21 and int(_n21.group(1)) >= 26:
+        ancoras = ("rosto", "focinho", "olho", "mão", "mãos", "ação", "pov", "close", "reação", "cara")
+        ant = ""
+        for k, c in enumerate(cenas):
+            sens = str(c.get("_sensacao", "")).strip().lower()
+            if not sens:
+                erros.append(f"R21 SENSAÇÃO: cena {k + 1} sem \"_sensacao\" (o que o espectador SENTE: surpresa, tensão, humor, alívio, ternura…).")
+            elif sens == ant:
+                erros.append(f"R21 SENSAÇÃO: cenas {k} e {k + 1} seguidas com a mesma sensação (\"{sens}\") — alternar (retencao_storyboard.md §0e).")
+            ant = sens
+            if not eh_3d[k]:
+                enq = str(c.get("_enquadramento", "")).strip().lower()
+                if not enq or not any(x in enq for x in ancoras):
+                    erros.append(f"R21 ENQUADRAMENTO: cena real {k + 1} sem \"_enquadramento\" dizendo o que fica no CENTRO (rosto/focinho/mão/ação/POV/close). "
+                                 "Corpo inteiro ou fundo não conta.")
     # R15 TRAVADO (dono 27/11, vd021: "o início dá uma pequena travada") — clipe "câmera lenta" de rede social que só
     # repete quadros (6 quadros novos/s, cada um 5x): na tela parece engasgo. Conta quadros DIFERENTES no trecho usado.
     tps15 = _tempos(pasta, cenas)

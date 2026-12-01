@@ -3,6 +3,11 @@ name: roteiro
 description: Escreve o roteiro do Viitu Shorts (protocolo HISA) a partir do tema validado, com fatos verificados, gancho, virada e loop, já marcando onde entram animação, sons de função e impacto. Use quando o usuário digitar /roteiro ou pedir o texto/roteiro de um tema.
 ---
 
+## MÉTODO OBRIGATÓRIO (dono 01/12, vd026 — "falta uma skill para construir isso direito")
+Ler `.claude/skills/escada/SKILL.md` ANTES de escrever. O roteiro.md ganha a tabela **"## Mapa do espectador"** e só vai ao dono
+depois de `python3 -m viitu.roteiro_lint <p>` dar **0 ❌** (é a trava R20 da montagem, vd026+). Sem enchimento, sem narrar o que
+a imagem mostra, resposta do gancho só depois de 25%, payoff só depois de 50%, "Mas" colado, cada batida com fato novo.
+
 ## REGRA DO DONO 01/12 — DEGRAU COLADO (retencao_storyboard.md §0d)
 - Depois de cada resposta/revelação, o próximo degrau ("Mas…", "Só que…") vem na frase seguinte, SEM frase de enchimento no meio (no vd018, "tipo estilingue" entre a resposta e o "Mas" derrubou a retenção de 108% para 100%).
 - No storyboard, coluna "Degrau" + o segundo pós-resposta com a imagem mais forte (reação real engraçada ou personagem reagindo).

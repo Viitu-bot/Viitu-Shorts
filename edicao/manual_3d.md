@@ -53,6 +53,15 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
   o resto fica neutro. Raio-X = casco com opacidade 0,15–0,25 e o mecanismo opaco por dentro.
 - Interior (dentro de máquina) = CORTE limpo (piso, parede, peça) em vez de casco transparente por cima de tudo (vd025).
 
+## 4b. AMBIENTAÇÃO do lugar (dono 01/12, #36 — vd026: "ao invés de estarem num chiqueiro dentro de uma fazenda… a animação não é rica")
+- O 3D acontece no LUGAR REAL do tema: porco → chiqueiro dentro da fazenda (cerca de madeira, palha, cocho, lama, celeiro e
+  árvores ao fundo); tanque → campo de treino; carro → estrada com faixas, guard-rail e tráfego; serra → bancada de oficina.
+- **3 a 6 elementos**, escolhidos pelo que a frase cita; os outros ficam FORA de foco (profundidade de campo/neblina). Detalhe
+  demais cansa; cenário nenhum (só céu e chão) parece maquete vazia.
+- Modelos de cenário: Sketchfab (CC BY)/Poly Haven (CC0), carregados só na cena que usa. Crédito na descrição.
+- **Riqueza de ação:** um bloco 3D tem ≥ 5 ações/ângulos DIFERENTES (ex.: focinho chegando à lente · tentativa · raio-X ·
+  reação do personagem · virada · close no clímax). Repetir o mesmo movimento ("só vira de cabeça pra baixo") = reprovado.
+
 ## 5. Personagem do canal no 3D (BÍBLIA §0f)
 - Sempre o mesmo (rosto, olhos grandes, barba, pele, cachos); a ROUPA muda com o tema (`usePersonagem(…, roupa)`:
   'padrao', 'soldado'; criar nova roupa quando o tema pedir: fazendeiro, operário, piloto…).
