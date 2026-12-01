@@ -74,7 +74,10 @@ export const Porco3D: React.FC<{fase: string; dur: number; eventos: Record<strin
     porco.cena.updateMatrixWorld(true);
     const a = musc.pesc.getWorldPosition(new THREE.Vector3());
     const c = musc.cab ? musc.cab.getWorldPosition(new THREE.Vector3()) : a.clone();
-    return a.add(c).multiplyScalar(0.5).add(new THREE.Vector3(0, Y0 - 0.04, 0));
+    const v = a.add(c).multiplyScalar(0.5);
+    const par = porco.cena.parent;                       // depois de entrar no <group>, a posição do osso já inclui o grupo
+    if (par) { par.updateMatrixWorld(true); v.applyMatrix4(par.matrixWorld.clone().invert()); }
+    return v.add(new THREE.Vector3(0, Y0 - 0.04, 0));
   };
 
   let cam: [number, number, number] = [2.2, 0.6, 0.2], alvo: [number, number, number] = [0, 0.35, 0];
