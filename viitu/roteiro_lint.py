@@ -25,6 +25,8 @@ ele ela eles elas isso esse essa esta este aí já só mais muito todo toda voc�
 como quando onde porque pro pros""".split())
 MULETAS = ["olha só", "pois é", "ou seja", "basicamente", "na verdade", "é o seguinte", "vamos lá", "né?", "tipo assim",
            "meio que", "digamos", "até tenta", "ele até", "sabe?", "veja bem", "então tá"]
+ERROS_PT = {r"\btodo músculo\b": "«todo músculo» não existe: é «musculoso» / «cheio de músculo»",
+            r"\bcurto e todo\b": "«curto e todo …» — concordância/estrutura errada"}   # cresce a cada erro de português achado pelo dono
 GATILHOS_MAS = ("mas ", "só que ", "porém", "acontece que", "e o pior", "e o mais")
 
 
@@ -87,6 +89,17 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
     n_gancho = len(_palavras(frases[0]))
     if n_gancho > 10:
         err.append(f"GANCHO: {n_gancho} palavras na 1ª frase (máx. 10 = até ~3 s).")
+
+    # 2b) gancho: nos roteiros de referência (vd018, vd004, vd016, vd017) é AFIRMAÇÃO/imperativo, nunca pergunta (edicao/molde_roteiro.md)
+    if re.match(r"(por que|porque|como|o que|qual|quem|será)\b", frases[0].lower()):
+        av.append("GANCHO EM PERGUNTA: os 4 roteiros de referência abrem com AFIRMAÇÃO/imperativo e fecham num conectivo que o gancho "
+                  "completa; a pergunta buscada vai no TÍTULO (edicao/molde_roteiro.md).")
+    elif _palavras(frases[-1])[-1] not in ("que", "porque", "quando", "e", "se", "pra", "para", "mas", "antes", "como", "de", "sabia"):
+        av.append("LOOP: o gancho é afirmação; o fim devia terminar num CONECTIVO (…que / …porque / …quando) que ele completa.")
+    # 2c) erros de português já cometidos
+    for pad, msg in ERROS_PT.items():
+        if re.search(pad, " ".join(linhas).lower()):
+            err.append(f"PORTUGUÊS: {msg}.")
 
     # 3) frases longas
     for f in frases:
@@ -199,7 +212,22 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
     return err, av, info
 
 
+def calibrar() -> int:
+    """Teste fixo: o roteiro viral TEM que passar e cada roteiro ruim conhecido TEM que ser barrado pelo motivo certo."""
+    import json
+    falhas = 0
+    for fx in json.loads((RAIZ / "edicao" / "fixtures_roteiro" / "fixtures.json").read_text(encoding="utf-8")):
+        err, av, _ = checar(RAIZ / fx["arquivo"], exigir_mapa=fx.get("mapa", False))
+        txt = " | ".join(err)
+        ok = (not err) if fx["esperado"] == "ok" else all(k in txt for k in fx["esperado"])
+        falhas += 0 if ok else 1
+        print(("✅" if ok else "❌"), fx["arquivo"], "—", fx["nota"], "" if ok else f"(erros: {txt[:200] or 'nenhum'})")
+    return falhas
+
+
 def main() -> None:
+    if "--calibrar" in sys.argv:
+        sys.exit(1 if calibrar() else 0)
     a = [x for x in sys.argv[1:] if not x.startswith("--")]
     if not a:
         print(__doc__)

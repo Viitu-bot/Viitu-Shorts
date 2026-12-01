@@ -1,38 +1,37 @@
-# vd026 — Por que o porco não consegue olhar pro céu? · segunda 7/12 (REFEITO em 01/12 pelo método /escada)
+# vd026 — Por que o porco não consegue olhar pro céu? (TÍTULO) · gancho da voz em afirmação (molde) · segunda 7/12 (REFEITO em 01/12 pelo método /escada)
 Clima: Especialista de Boteco · Tipo 4 (motivo que ninguém conta / mito × verdade) · MOLDE STUKA · tema da BUSCA do YouTube BR
 (viitu.buscas_yt 01/12: "porque o porco não pode/consegue olhar para o céu", 5 variações no autocompletar) · gancho B = a frase buscada ·
 CTA-ponte: **PERGUNTA** (vd025 foi elogio). v1 reprovada pelo dono (reclamação #36): `roteiro_v1_reprovado.md`.
 Prova gringa: vários Shorts do tema — views NÃO conferidas (API do YouTube sem chave, vidIQ sem crédito). Escolha do dono.
 
 ## ✅ TEXTO FINAL PARA A VOZ (aguardando o "ok" do dono)
-Por que o porco não consegue olhar pro céu?
-Dizem que ele nunca viu o céu na vida.
-Em pé, não tem jeito: o pescoço é curto e musculoso, feito pra fuçar.
+Dizem que o porco nunca viu o céu na vida.
+Passa o dia de cabeça baixa, fuçando o chão.
+Em pé, não tem jeito: o pescoço é curto e musculoso, feito pra isso.
 A cabeça trava, igual tiozinho com torcicolo.
 Mas ele dá um jeito: deita de barriga pra cima.
-Aí sim ele vê o céu, de folga, igual a gente.
-Agora me diz aí nos comentários…
+Aí sim ele vê o céu, igual a gente.
+E você, quando olhou pro céu pela última vez? Comenta aí, porque…
 
 ## Mapa do espectador
 | # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |
 |---|---|---|---|---|---|
-| 1 | pergunta buscada | o porco não olha pro céu | por quê? | GANCHO | — (abre o fio: o céu) |
-| 2 | o mito | dizem que nunca viu o céu na vida | será? e por quê? | APOSTA | aumenta a aposta do gancho: não é só "não olha", é "nunca viu" |
-| 3 | o pescoço | em pé ele não alcança mesmo: pescoço curto e musculoso, feito pra fuçar | e a cabeça, o que faz? | RESPOSTA | responde o "por quê" e confirma a parte real do mito ("em pé") |
-| 4 | a trava | a cabeça trava; a gente se vê nele (tiozinho com torcicolo) | então ele nunca vê o céu mesmo? | RESPOSTA | mostra o efeito do pescoço, com humor |
-| 5 | o jeito | deitado de barriga pra cima ele dá um jeito | e aí, vê o céu? | MAS/PAYOFF | contrasta com "não tem jeito" da batida 3: a virada |
-| 6 | o céu de folga | deitado e de folga ele vê o céu, igual a gente | e eu, como eu olho pro céu? | TWIST | conclui o jeito e liga o porco ao espectador ("igual a gente") |
-| 7 | o convite | — | (o espectador responde; o fim emenda no gancho: "…nos comentários… Por que o porco não consegue olhar pro céu?") | CTA | pede o quiz que o gancho já é: a pergunta vira o convite, sem repetir frase na emenda |
+| 1 | o mito | dizem que o porco nunca viu o céu | será? por quê? | GANCHO | — (abre o fio: o céu) |
+| 2 | o dia a dia | vive de cabeça baixa, fuçando o chão | e por que não levanta a cabeça? | APOSTA | mostra a rotina que sustenta o mito, sem responder |
+| 3 | o pescoço | em pé não tem jeito: pescoço curto e musculoso, feito pra fuçar | e a cabeça, o que faz? | RESPOSTA | responde o "por que não levanta"; "feito pra isso" = fuçar do degrau 2 |
+| 4 | a trava | a cabeça trava; a gente se vê nele (tiozinho com torcicolo) | então nunca vê o céu mesmo? | RESPOSTA | efeito visível do pescoço, com humor |
+| 5 | o jeito | deitado de barriga pra cima ele dá um jeito | e aí, vê o céu? | MAS/PAYOFF | contrasta "não tem jeito" (3) com "dá um jeito" |
+| 6 | o céu | aí sim ele vê o céu, igual a gente | e eu, quando olho pro céu? | TWIST | conclui o jeito e liga o porco ao espectador |
+| 7 | o convite | — | (o espectador responde; o fim emenda no gancho) | CTA | devolve o fio (o céu) ao espectador; «…porque» + «dizem que o porco nunca viu o céu» = UMA frase |
 
 ## Partes
-[GANCHO] Por que o porco não consegue olhar pro céu?
-[INÍCIO] Dizem que ele nunca viu o céu na vida.  (aposta: mantém o gancho aberto, sem responder)
-[MEIO] Em pé, não tem jeito: o pescoço é curto e musculoso, feito pra fuçar.  (resposta, aos 28%)
-       A cabeça trava, igual tiozinho com torcicolo.  (efeito + humor)
-       Mas ele dá um jeito: deita de barriga pra cima.  (MAS colado + payoff, aos 60%)
-       Aí sim ele vê o céu, de folga, igual a gente.  (twist: liga o porco ao espectador)
-[CTA] Agora me diz aí nos comentários…  (quiz: o gancho vira a pergunta; CTA pergunta, cta_tipo "pergunta")
-[FINAL] (loop → "…Agora me diz aí nos comentários… Por que o porco não consegue olhar pro céu?" — lido seguido é UMA frase)
+[GANCHO] Dizem que o porco nunca viu o céu na vida.  (afirmação-paradoxo; a pergunta buscada vai no TÍTULO)
+[INÍCIO] Passa o dia de cabeça baixa, fuçando o chão.  (cena/aposta: mantém o gancho aberto, sem responder)
+[MEIO] Em pé, não tem jeito: o pescoço é curto e musculoso, feito pra isso. A cabeça trava, igual tiozinho com torcicolo.  (resposta, aos 27%)
+       Mas ele dá um jeito: deita de barriga pra cima.  (MAS colado + payoff, aos 56%)
+       Aí sim ele vê o céu, igual a gente.  (twist: liga o porco ao espectador)
+[CTA] E você, quando olhou pro céu pela última vez? Comenta aí, porque…  (pergunta do MESMO fio, cta_tipo "pergunta")
+[FINAL] (loop → «…Comenta aí, porque dizem que o porco nunca viu o céu na vida.» — UMA frase gramatical, sem eco)
 
 ## Marcações
 - impacto_em: "Mas" · destaques: porco, céu, pescoço, músculo, fuçar, trava, torcicolo, barriga, confiança

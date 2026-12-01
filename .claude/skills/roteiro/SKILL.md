@@ -4,7 +4,7 @@ description: Escreve o roteiro do Viitu Shorts (protocolo HISA) a partir do tema
 ---
 
 ## MÉTODO OBRIGATÓRIO (dono 01/12, vd026 — "falta uma skill para construir isso direito")
-Ler `.claude/skills/escada/SKILL.md` ANTES de escrever. O roteiro.md ganha a tabela **"## Mapa do espectador"** e só vai ao dono
+Ler `edicao/molde_roteiro.md` (o molde oficial) e `.claude/skills/escada/SKILL.md` ANTES de escrever. O roteiro.md ganha a tabela **"## Mapa do espectador"** e só vai ao dono
 depois de `python3 -m viitu.roteiro_lint <p>` dar **0 ❌** (é a trava R20 da montagem, vd026+). Sem enchimento, sem narrar o que
 a imagem mostra, resposta do gancho só depois de 25%, payoff só depois de 50%, "Mas" colado, cada batida com fato novo.
 

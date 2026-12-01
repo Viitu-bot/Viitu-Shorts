@@ -5,6 +5,10 @@ description: Escreve E REVISA o roteiro em escada do Viitu Shorts — cada batid
 
 # /escada — como escrever (e revisar) o roteiro do Viitu
 
+> **ANTES DE TUDO: ler `edicao/molde_roteiro.md`** (o molde medido no Stuka/vd004/vd016/vd017: gancho em AFIRMAÇÃO, explicação só a partir de 25%,
+> "Mas tem um porém" colado entre 48–68%, fim num conectivo que o gancho completa). Todo roteiro novo parte do esqueleto dele.
+> Depois de escrever: `python3 -m viitu.roteiro_lint <p>` (0 ❌) e `python3 -m viitu.roteiro_lint --calibrar` (✅ tudo) quando mexer no verificador.
+
 Dono 01/12 (vd026): "não parece bem escrito… 'ele tenta, levanta e trava' é encher linguiça. Nosso ritmo é rápido." Este é o
 método. Ele só termina quando `python3 -m viitu.roteiro_lint <p>` der **0 ❌** (e é a trava R20 da montagem, vd026 em diante).
 
