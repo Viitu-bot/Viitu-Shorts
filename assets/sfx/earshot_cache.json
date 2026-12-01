@@ -718,5 +718,37 @@
    "a cinematic hit with a long tail",
    "a deep cinematic boom"
   ]
+ },
+ "tanque_motor_esteira.mp3|1796088627759704719|a tank engine": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a drawer closing",
+   "a printer printing"
+  ]
+ },
+ "explosao_abafada.mp3|1796088627764320929|an explosion": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "an explosion",
+   "a deep cinematic boom"
+  ]
+ },
+ "porta_blindada.mp3|1796088627762777179|a metal door closing": {
+  "verdict": "strong",
+  "z": 4.4,
+  "parece": [
+   "a door slam",
+   "a metallic clang"
+  ]
+ },
+ "tanque_tiro.mp3|1796088627761385045|an explosion": {
+  "verdict": "strong",
+  "z": 4.3,
+  "parece": [
+   "an explosion",
+   "a big drum hit"
+  ]
  }
 }

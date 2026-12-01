@@ -1,0 +1,37 @@
+# Decupagem vd025_tanque_explode — formato invencao — música jogo_antigo/tensao_perigo/grande_chefe_springspring.mp3
+1. 0.0-2.1s [GANCHO] "Esse" — 3D tanque3d_v25 — GANCHO 3D (exceção do dono): o teto de trás do Abrams ESTOURA e sobe a coluna de fogo reta; câmera baixa girando — sons: ['assets/sfx/tanque_motor_esteira.mp3', 'assets/sfx/explosao_abafada.mp3']
+2. 2.1-4.4s [INÍCIO] "Muito" — 3D tanque3d_v25 — raio-X de 'muito tanque' (T-72): munição em carrossel EMBAIXO da torre + seta vermelha — sons: ['assets/sfx/tensao.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+3. 4.4-7.2s [INÍCIO] "pegou" — 3D tanque3d_v25 — o erro: pegou fogo → a torre VOA girando igual tampa de panela (X vermelho) — sons: ['assets/sfx/tensao.mp3', 'assets/sfx/whoosh_rapido.mp3', 'assets/sfx/explosao_abafada.mp3']
+4. 7.2-8.8s [MEIO] "No Abrams" — tt_tankersofficial_767249765 @1.5s — prova real: o Abrams de verdade andando (o tanque diferente) — sons: ['tanque_motor_esteira.mp3 @1.6s']
+5. 8.8-10.6s [MEIO] "com o teto" — 3D tanque3d_v25 — raio-X do Abrams: munição ATRÁS da torre, porta fechada (verde), teto pulsando vermelho = fraco de propósito — sons: ['assets/sfx/tensao.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+6. 10.6-13.4s [MEIO] "o fogo" — 3D tanque3d_v25 — ÁPICE: explode e o fogo sai reto PRA CIMA; a área da tripulação fica verde e intacta · a tripulação (personagem do canal de soldado) pula pra fora pelo teto em 'tripulação' — sons: ['assets/sfx/tensao.mp3', 'assets/sfx/explosao_abafada.mp3', 'assets/sfx/swish_pano.mp3']
+7. 13.4-14.4s [MEIO] "Mas" — 3D tanque3d_v25 — VIRADA: close da porta blindada entre a tripulação e a munição — sons: ['assets/sfx/porta_blindada.mp3', 'biblioteca_sfx/01_gancho_impacto/cc0_impact_fs-222517-dramatic-hit.ogg']
+8. 14.4-17.4s [MEIO] "só abre" — 3D tanque3d_v25 — PERSONAGEM DO CANAL (carregador): joelho → porta abre → puxa a bala → porta fecha SOZINHA — sons: ['assets/sfx/swish_pano.mp3', 'assets/sfx/martelada_metal.mp3', 'assets/sfx/porta_blindada.mp3']
+9. 17.4-19.3s [CTA] "Sangue" — 3D tanque3d_v25 — CTA-ponte (elogio): o carregador vira pra câmera com a bala e acena — sons: ['assets/sfx/swish_pano.mp3', 'assets/sfx/whoosh_grave.mp3']
+10. 19.3-21.1s [CTA] "igual você" — tt_tankersofficial_767024731 @18.7s — prova real com o CTA ainda na tela: o Abrams DISPARA (vista da torre) — sons: ['tanque_tiro.mp3 @19.1s']
+11. 21.1-23.2s [FINAL] "Se não" — 3D tanque3d_v25 — LOOP: volta ao teto estourando (quadro do gancho) — sons: ['assets/sfx/tanque_motor_esteira.mp3', 'assets/sfx/explosao_abafada.mp3']
+
+## OUVIDO (earshot)
+⚠️ cena 1: tanque_motor_esteira.mp3 — pedido "a tank engine" → plausible (z 2.9); soa como: a drawer closing, a printer printing
+✅ cena 1: explosao_abafada.mp3 — pedido "an explosion" → strong (z 4.5)
+⚠️ cena 2: tensao.mp3 — pedido "a low tension hit" → plausible (z 2.9); soa como: a sub bass drop, a deep sub bass
+✅ cena 2: tick.mp3 — pedido "a tick" → strong (z 3.4)
+⚠️ cena 3: tensao.mp3 — pedido "a low tension hit" → plausible (z 2.9); soa como: a sub bass drop, a deep sub bass
+✅ cena 3: whoosh_rapido.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+✅ cena 3: explosao_abafada.mp3 — pedido "an explosion" → strong (z 4.5)
+⚠️ cena 4: tanque_motor_esteira.mp3 — pedido "a tank engine" → plausible (z 2.9); soa como: a drawer closing, a printer printing
+⚠️ cena 5: tensao.mp3 — pedido "a low tension hit" → plausible (z 2.9); soa como: a sub bass drop, a deep sub bass
+✅ cena 5: tick.mp3 — pedido "a tick" → strong (z 3.4)
+⚠️ cena 6: tensao.mp3 — pedido "a low tension hit" → plausible (z 2.9); soa como: a sub bass drop, a deep sub bass
+✅ cena 6: explosao_abafada.mp3 — pedido "an explosion" → strong (z 4.5)
+✅ cena 6: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 7: porta_blindada.mp3 — pedido "a metal door closing" → strong (z 4.4)
+✅ cena 7: cc0_impact_fs-222517-dramatic-hit.ogg — pedido "a dramatic hit" → strong (z 3.2)
+✅ cena 8: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+⚠️ cena 8: martelada_metal.mp3 — pedido "a hammer hitting metal" → plausible (z 2.6); soa como: a triangle hit, a glass ting
+✅ cena 8: porta_blindada.mp3 — pedido "a metal door closing" → strong (z 4.4)
+✅ cena 9: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 9: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 10: tanque_tiro.mp3 — pedido "an explosion" → strong (z 4.3)
+⚠️ cena 11: tanque_motor_esteira.mp3 — pedido "a tank engine" → plausible (z 2.9); soa como: a drawer closing, a printer printing
+✅ cena 11: explosao_abafada.mp3 — pedido "an explosion" → strong (z 4.5)
