@@ -232,7 +232,7 @@ export const TanqueExplode3D: React.FC<{fase: string; dur: number; eventos: Reco
     // por cima do ombro do carregador, olhando para a porta (vertical: herói embaixo, porta e munição no centro)
     // câmera DE LADO (+x): porta à esquerda do quadro, carregador de perfil virado pra ela
     if (fase === 'porta') { cam = [interpolate(k, [0, 1], [2.2, 1.8]), YC + 0.4, ZPORTA + 0.15]; alvo = [-0.2, YC - 0.05, ZPORTA]; }
-    else if (fase === 'carregador') { cam = [interpolate(k, [0, 1], [3.4, 3.1]), YC + 0.85, ZPORTA + 0.5]; alvo = [0.4, YC - 0.3, ZPORTA + 0.35]; }
+    else if (fase === 'carregador') { cam = [interpolate(k, [0, 1], [4.4, 4.1]), YC + 0.8, ZPORTA + 0.4]; alvo = [0.5, YC - 0.3, ZPORTA + 0.35]; }   // carregador à esquerda, porta e munição à direita
     else { cam = [interpolate(viraCam, [0, 1], [3.4, 3.0]), YC + 0.55, ZPORTA + 0.85]; alvo = [0.95, YC - 0.25, ZPORTA + 0.75]; }
     conteudo = (
       <>

@@ -23,7 +23,7 @@
  ],
  "musica": "jogo_antigo/tensao_perigo/grande_chefe_springspring.mp3",
  "cta": {
-  "em": "igual",
+  "em": "você,",
   "texto": "🔔 SE INSCREVE"
  },
  "cta_tipo": "elogio",
@@ -54,7 +54,7 @@
      {
       "evento": "explode",
       "arquivo": "assets/sfx/explosao_abafada.mp3",
-      "db": -6,
+      "db": -11,
       "dur": 1.6,
       "desc": "an explosion"
      }
@@ -128,7 +128,7 @@
      {
       "evento": "voa",
       "arquivo": "assets/sfx/explosao_abafada.mp3",
-      "db": -5,
+      "db": -10,
       "dur": 1.6,
       "desc": "an explosion"
      }
@@ -136,7 +136,7 @@
    },
    "_parte": "INÍCIO",
    "marca_erro": "x",
-   "marca_em": "panela."
+   "marca_em": "voa"
   },
   {
    "em": "No Abrams",
@@ -226,7 +226,7 @@
      {
       "evento": "explode",
       "arquivo": "assets/sfx/explosao_abafada.mp3",
-      "db": -5,
+      "db": -10,
       "dur": 1.8,
       "desc": "an explosion"
      },
@@ -266,7 +266,7 @@
      {
       "evento": "porta",
       "arquivo": "biblioteca_sfx/01_gancho_impacto/cc0_impact_fs-222517-dramatic-hit.ogg",
-      "db": -8,
+      "db": -11,
       "dur": 0.8,
       "desc": "a dramatic hit"
      }
@@ -307,7 +307,7 @@
      {
       "evento": "sozinha",
       "arquivo": "assets/sfx/porta_blindada.mp3",
-      "db": -6,
+      "db": -11,
       "dur": 1.0,
       "desc": "a metal door closing"
      }
@@ -370,7 +370,7 @@
     {
      "em": "você,",
      "arquivo": "assets/sfx/tanque_tiro.mp3",
-     "db": -6,
+     "db": -11,
      "dur": 1.6,
      "desc": "an explosion",
      "no_clipe": 19.1
@@ -402,7 +402,7 @@
      {
       "evento": "explode",
       "arquivo": "assets/sfx/explosao_abafada.mp3",
-      "db": -8,
+      "db": -11,
       "dur": 1.4,
       "desc": "an explosion"
      }
