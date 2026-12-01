@@ -30,3 +30,15 @@ dono** — sem eles, os itens abaixo são HIPÓTESES (o que o vd018 tem de difer
   cauda (3,3 mi), tanque feito para explodir (vd010 guardado, 2,7 mi), por que jato não tem tela no motor (22,2 mi).
 - **"Molde Stuka" como base de teste:** 3D realista na maior parte (modelo real), gancho-paradoxo, roteiro em escada,
   ~17–20 s, loop forte. Comparar 2–3 vídeos no molde com os de clipe real pelo Studio antes de virar regra.
+
+## Prints do Studio (01/12, 48 h) — o que os números confirmam
+- **O motor do viral foi a RE-ASSISTIDA, não o gancho:** duração média 0:19 num vídeo de 0:18 e curva acima de 100% o
+  tempo todo → o YouTube viu gente assistindo mais de uma vez (loop + curto + escada) e empurrou no feed (96% das views).
+- **Sem degrau no meio:** depois dos 2 primeiros segundos a curva desce reta → a escada (algo novo a cada 3–4 s) segurou.
+- **O gancho ainda tem espaço:** 70,2% continuaram assistindo (meta do canal: 78%+). Quase 30% deslizaram no 1º segundo
+  → o 1º quadro do Stuka (close da hélice com a bomba) é menos legível que a frase. Próximos: o 1º quadro mostra o objeto
+  INTEIRO e o absurdo já acontecendo (ex.: vd025 = tanque inteiro com o teto estourando).
+- **Cauda de busca:** 2,6% vieram da pesquisa ("avião") — tema evergreen continua rendendo depois do pico.
+- **O empurrão cai em ~1,5–2 dias** → aproveitar tema/estrutura tem que ser rápido (vd025 adiantado para 2/12).
+- Falta comparar: "continuaram assistindo" e duração média de 1–2 vídeos comuns do canal (ex.: vd023, vd024).
+
