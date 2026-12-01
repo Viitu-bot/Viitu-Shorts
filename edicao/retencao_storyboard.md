@@ -57,6 +57,15 @@ do vídeo (filme antigo borrado) e o "Mas…" só veio 0,9 s depois; o piloto co
   quando existir; se não, o PERSONAGEM DO CANAL reagindo no 3D. Nunca arquivo borrado, enchimento ou imagem parada ali.
 - No storyboard, a coluna **"Degrau"** marca cada RESPOSTA e o "Mas" que vem colado nela.
 
+## 0e. GATILHO DIFERENTE EM CENAS SEGUIDAS (dono 01/12, vindo da conversa sobre psicologia da atenção; /conselho 01/12)
+- Duas cenas seguidas NÃO podem ter o mesmo **Gatilho psicológico** no storyboard (curiosidade → curiosidade, humor →
+  humor…): o cérebro entra no piloto automático quando o tipo de estímulo se repete. Alternar (ex.: curiosidade → prova →
+  tensão → humor → alívio).
+- Conferir na coluna "Gatilho" ANTES de mostrar o storyboard ao dono. É regra de escolha, sem trava no código.
+- Decidido pelo dono entre os 6 itens da conversa; os outros (clipes em 1ª pessoa, música abafada na virada, riser que
+  resolve no DING, troca de música na virada) ficam FORA por enquanto. O J-cut (som da próxima cena 8 quadros antes do
+  corte) já existe em `viitu/foley.py` (`PRE_LAP = 8`).
+
 ## 1. Como pensar cada cena (agente de retenção)
 1. **Hibridismo:** clipe real/UGC (TikTok, X, Reddit, Instagram) = ação, reação visceral, o momento imprevisível — dá
    credibilidade na hora. 3D/IA = plano de estabelecimento, o mecanismo por dentro, o que é impossível filmar.
