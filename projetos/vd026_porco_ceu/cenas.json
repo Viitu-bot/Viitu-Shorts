@@ -1,0 +1,306 @@
+{
+ "formato": "motivo_oculto",
+ "impacto_em": [
+  "Mas"
+ ],
+ "destaques": [
+  "porco",
+  "céu",
+  "pescoço",
+  "músculo",
+  "fuçar",
+  "trava",
+  "torcicolo",
+  "lenda",
+  "barriga",
+  "folgado"
+ ],
+ "musica": "jogo_antigo/animado_humor/polka_pixel_kevin_macleod.mp3",
+ "cta_tipo": "pergunta",
+ "excecao_dono": {
+  "3d_intercalado": "dono 01/12: storyboard v2 aprovado, reais entre as vistas 3D (molde Stuka)",
+  "gancho_3d": "n/a (gancho real GoPro)"
+ },
+ "bloco_3d_longo": "dono 01/12: molde Stuka (3D realista na maior parte)",
+ "revisao_pt_ok": "dono aprovou o texto em 01/12 (Gemini sem cota)",
+ "cta": {
+  "em": "você,",
+  "texto": "💬 COMENTA"
+ },
+ "creditos_descricao": "Imagens: RoyBuri e Jacques_Barrette (Pixabay); vídeo GoPro do porco (X/Twitter, crédito ao autor original). Modelos 3D (Sketchfab, CC BY 4.0): \"Piglet\" sgrosjean; \"Mini Chibi Kid\" joaobaltieri; \"Simple Stylized Barn\" PIXELOKAY; \"Hay bales\" zbrojmistrz; \"Wooden fence Building Farm\" ahmagh2e. Animação: Viitu Shorts. Música: \"Pixel Peeker Polka - faster\" — Kevin MacLeod (incompetech.com), CC BY 4.0.",
+ "_versao": "v2: storyboard v2 aprovado, 3D com chiqueiro",
+ "cenas": [
+  {
+   "em": "Dizem",
+   "clipe": "gopro_twitter_1812800678365941760.mp4",
+   "inicio": 45.8,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "foley": "fazenda",
+   "_sensacao": "estranheza+graça",
+   "_enquadramento": "focinho/rosto em POV contra o céu (nada de corpo)",
+   "_funcao": "POV: o porco chega cheirando a lente com o céu enorme atrás",
+   "trecho_conferido": "POV: o porco chega cheirando a lente com o céu enorme atrás",
+   "sfx_cena": [
+    {
+     "em": "porco",
+     "arquivo": "assets/sfx/porco_grunhido.mp3",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "a pig grunting",
+     "no_clipe": 46.6
+    }
+   ],
+   "layout": "inteiro",
+   "baixa_res_ok": "único POV real do focinho do porco vindo à lente contra o céu (GoPro viral); 960x720",
+   "alvo": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "em": "Passa",
+   "clipe": "pixabay_85657.mp4",
+   "inicio": 4.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "INÍCIO",
+   "foley": "fazenda",
+   "_sensacao": "ternura",
+   "_enquadramento": "focinho/rosto em close fuçando",
+   "_funcao": "focinho afundando na terra, close no rosto",
+   "trecho_conferido": "focinho afundando na terra, close no rosto",
+   "alvo": [
+    0.62,
+    0.7
+   ],
+   "zoom": [
+    1.15,
+    1.5
+   ],
+   "sfx_cena": [
+    {
+     "em": "fuçando",
+     "arquivo": "assets/sfx/porco_fucando.mp3",
+     "db": -9,
+     "dur": 1.6,
+     "desc": "digging in dirt",
+     "no_clipe": 5.5
+    }
+   ]
+  },
+  {
+   "em": "Em pé",
+   "clipe": "tt_catskillanimalsanctuary_7265727215038434602.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fazenda",
+   "_parte": "MEIO",
+   "_sensacao": "tensão leve",
+   "_funcao": "3D perfil: abaixa, sobe em arco e trava com tranco, câmera em dolly",
+   "trecho_conferido": "3D chiqueiro na fazenda",
+   "animacao": {
+    "nome": "porco3d",
+    "fase": "tentativa",
+    "eventos": {
+     "trava": "jeito:"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -8,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "trava"
+     }
+    ]
+   }
+  },
+  {
+   "em": "o pescoço",
+   "clipe": "tt_catskillanimalsanctuary_7265727215038434602.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fazenda",
+   "_parte": "MEIO",
+   "_sensacao": "\"ah, faz sentido\"",
+   "_funcao": "3D raio-X: músculos do pescoço acendem, dolly até o pescoço",
+   "trecho_conferido": "3D chiqueiro na fazenda",
+   "animacao": {
+    "nome": "porco3d",
+    "fase": "pescoco",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/tensao.mp3",
+      "db": -14,
+      "dur": 1.0,
+      "desc": "a low tension hit"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.3,
+      "desc": "a tick"
+     }
+    ]
+   }
+  },
+  {
+   "em": "A cabeça",
+   "clipe": "tt_catskillanimalsanctuary_7265727215038434602.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fazenda",
+   "_parte": "MEIO",
+   "_sensacao": "humor",
+   "_funcao": "REAÇÃO: fazendeiro (personagem do canal) com mão no pescoço trava igual; câmera orbita",
+   "trecho_conferido": "3D chiqueiro na fazenda",
+   "animacao": {
+    "nome": "porco3d",
+    "fase": "tiozinho",
+    "eventos": {
+     "trava": "trava,",
+     "imita": "torcicolo."
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -14,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -10,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "trava"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "imita"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Mas",
+   "clipe": "tt_catskillanimalsanctuary_7265727215038434602.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fazenda",
+   "_parte": "MEIO",
+   "_sensacao": "surpresa → alívio+graça",
+   "_funcao": "3D: tomba de lado com peso e fica de barriga pra cima, perninhas pro ar (MAS colado)",
+   "trecho_conferido": "3D chiqueiro na fazenda",
+   "animacao": {
+    "nome": "porco3d",
+    "fase": "tombo",
+    "eventos": {
+     "rola": "deita"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/baque_capim.mp3",
+      "db": -8,
+      "dur": 0.8,
+      "desc": "a thud",
+      "evento": "rola"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Aí sim",
+   "clipe": "tt_catskillanimalsanctuary_7265727215038434602.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fazenda",
+   "_parte": "MEIO",
+   "_sensacao": "contemplação",
+   "_funcao": "3D: câmera desce ao olho do porco com o céu atrás",
+   "trecho_conferido": "3D chiqueiro na fazenda",
+   "animacao": {
+    "nome": "porco3d",
+    "fase": "ceu",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/porco_grunhido.mp3",
+      "db": -12,
+      "dur": 1.0,
+      "desc": "a pig grunting"
+     }
+    ]
+   }
+  },
+  {
+   "em": "você,",
+   "clipe": "pixabay_9151.mp4",
+   "inicio": 10.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "CTA",
+   "foley": "fazenda",
+   "_sensacao": "identificação",
+   "_enquadramento": "POV olhando pro céu aberto (nuvens, centro = céu)",
+   "_funcao": "POV de quem olha pra cima, nuvens em movimento (botão COMENTA)",
+   "trecho_conferido": "POV de quem olha pra cima, nuvens em movimento (botão COMENTA)",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "em": "Comenta",
+   "clipe": "gopro_twitter_1812800678365941760.mp4",
+   "inicio": 45.8,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "foley": "fazenda",
+   "_sensacao": "curiosidade (loop)",
+   "_enquadramento": "focinho/rosto em POV (= cena 1)",
+   "_funcao": "LOOP: volta ao focinho vindo à lente",
+   "trecho_conferido": "LOOP: volta ao focinho vindo à lente",
+   "layout": "inteiro",
+   "baixa_res_ok": "único POV real do focinho do porco vindo à lente contra o céu (GoPro viral); 960x720",
+   "alvo": [
+    0.5,
+    0.45
+   ]
+  }
+ ]
+}
