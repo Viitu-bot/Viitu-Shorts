@@ -750,5 +750,29 @@
    "an explosion",
    "a big drum hit"
   ]
+ },
+ "porco_grunhido.mp3|1796127814032763441|a pig grunting": {
+  "verdict": "strong",
+  "z": 6.3,
+  "parece": [
+   "a cow mooing",
+   "a horse neighing"
+  ]
+ },
+ "porco_fucando.mp3|1796127814034532239|digging in dirt": {
+  "verdict": "strong",
+  "z": 4.2,
+  "parece": [
+   "digging in soil",
+   "footsteps on gravel"
+  ]
+ },
+ "baque_capim.mp3|1796127814036583498|a thud": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a punchy impact hit",
+   "a heavy thud"
+  ]
  }
 }

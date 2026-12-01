@@ -1,0 +1,25 @@
+# Decupagem vd026_porco_ceu — formato motivo_oculto — música jogo_antigo/animado_humor/polka_pixel_kevin_macleod.mp3
+1. 0.0-2.3s [GANCHO] "Por que" — pixabay_72323.mp4 @0.5s — GANCHO real: porcos de fazenda fuçando a terra com o céu azul enorme atrás (a frase buscada) — sons: ['porco_grunhido.mp3 @0.9s']
+2. 2.3-5.2s [INÍCIO] "O pescoço" — 3D porco3d — 3D raio-X: corpo transparente e os músculos grossos do pescoço acendendo em vermelho; câmera aproxima até o pescoço — sons: ['assets/sfx/tensao.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+3. 5.2-7.3s [INÍCIO] "feito" — pixabay_85657.mp4 @3.0s — o porquê na prática: focinhos afundando na terra, fuçando — sons: ['porco_fucando.mp3 @3.4s']
+4. 7.3-10.3s [MEIO] "Em pé" — 3D porco3d — 3D: antecipação (abaixa) → a cabeça sobe em arco → TRAVA no limite com tranco, orelhas balançam, câmera sobe junto e treme; batente vermelho — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+5. 10.3-12.1s [MEIO] "igual" — 3D porco3d — REAÇÃO forte (degrau): o personagem do canal de fazendeiro do lado do porco, tentando olhar pra cima e travando igual — sons: ['assets/sfx/swish_pano.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+6. 12.1-15.0s [MEIO] "Mas" — porco_costas_amp.mp4 @0.0s — MAS colado: porco real de barriga pra cima, perninhas pro ar (a prova de que vê o céu) — sons: ['porco_grunhido.mp3 @0.3s']
+7. 15.0-18.1s [MEIO] "é só" — 3D porco3d — 3D: o porco tomba de barriga pra cima (antecipação, rolagem com peso, quique), perninhas pro ar; câmera desce até o rosto com o céu atrás. ÁPICE VISÍVEL — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/baque_capim.mp3']
+8. 18.1-20.9s [CTA] "E aí," — porco_rola_c.mp4 @16.3s — CTA-ponte (pergunta) com humor: o porco rolando morro abaixo no 'caiu nessa' — sons: ['baque_capim.mp3 @18.2s']
+9. 20.9-22.3s [FINAL] "Comenta" — pixabay_72323.mp4 @0.5s — LOOP: volta aos porcos fuçando com o céu atrás — sons: ['porco_grunhido.mp3 @0.9s']
+
+## OUVIDO (earshot)
+✅ cena 1: porco_grunhido.mp3 — pedido "a pig grunting" → strong (z 6.3)
+⚠️ cena 2: tensao.mp3 — pedido "a low tension hit" → plausible (z 2.9); soa como: a sub bass drop, a deep sub bass
+✅ cena 2: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 3: porco_fucando.mp3 — pedido "digging in dirt" → strong (z 4.2)
+✅ cena 4: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 4: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 5: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 5: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 6: porco_grunhido.mp3 — pedido "a pig grunting" → strong (z 6.3)
+✅ cena 7: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 7: baque_capim.mp3 — pedido "a thud" → strong (z 3.2)
+✅ cena 8: baque_capim.mp3 — pedido "a thud" → strong (z 3.2)
+✅ cena 9: porco_grunhido.mp3 — pedido "a pig grunting" → strong (z 6.3)
