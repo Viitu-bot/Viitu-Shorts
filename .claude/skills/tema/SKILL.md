@@ -5,6 +5,20 @@ description: Pesquisa e recomenda 3 temas de vídeo para o Viitu Shorts com núm
 
 # /tema <dia>
 
+> **RADAR DO BRASIL PRIMEIRO (dono 01/12: "já pesquisar sabendo do que está sendo mais falado/pesquisado, tipo avião, e
+> recomendar com a maneira que a gente já faz: conteúdo gringo do mesmo nível ainda não postado no Brasil").** Antes de
+> escolher os 3 temas, montar a lista de ASSUNTOS QUENTES no Brasil e cruzar com os gringos validados:
+> 1. `python3 -m viitu.tendencias` (Google Trends "em alta agora" BR, RSS — funciona na nuvem; o Explore/interesse 12 meses
+>    costuma dar 429 daqui) → separar só o que vira OBJETO/MÁQUINA/PROFISSÃO/LUGAR com pulo do gato (ex.: "navio",
+>    "jeep renegade" → carro/navio; ignorar loteria, política, fofoca).
+> 2. Termos de pesquisa do próprio canal (print do Studio: no vd018 o termo "avião" trouxe 16,5% da busca) e notícias da
+>    semana (WebSearch) ligadas a aviação, carros, guerra/forças armadas, obras, trens, navios, profissões extremas.
+> 3. `python3 -m viitu.quente` quando a chave da API do YouTube voltar (hoje sem permissão → dados/plano_b.md).
+> 4. Para cada assunto quente: achar o Short GRINGO validado do mesmo assunto (dados/provas.jsonl, vidIQ outliers,
+>    WebSearch TikTok/X) sem versão forte em PT-BR → esse vira tema 🔥. Cada tema mostra: assunto quente + motivo
+>    (manchete/termo) + prova gringa + pulo do gato. Pelo menos 1 dos 3 temas sai do radar; os outros podem ser evergreen.
+> 5. Ressalva honesta: assunto quente ajuda, mas não é prova — no vd018 a busca foi só 2,6% das views (96% veio do feed).
+
 > **CLIMA DO CANAL (dono 28/11, BÍBLIA §0e): "Especialista de Boteco"** — só entra tema que tem um PULO DO GATO para contar ("te explico como funciona, do meu jeito malandro"). Cada tema recomendado diz em 1 linha qual é o pulo do gato. **Filtro primeiro, views depois:** usar `edicao/clima_temas.md` (os 4 tipos de vídeo do canal + checklist de 5 perguntas, precisa de 4 "sim" + a fila de temas já medidos que passam no clima). Cada tema mostra o TIPO (1 defeito de propósito · 2 como esse cara não se ferra · 3 truque dentro da máquina · 4 motivo que ninguém conta) e não repete o tipo do vídeo anterior.
 
 > **NICHO DE ESTILO (dono 26/11, BÍBLIA §0c):** os 3 temas vêm das categorias fixas (flagrante do cotidiano · habilidade/
