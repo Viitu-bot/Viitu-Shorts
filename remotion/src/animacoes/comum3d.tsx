@@ -68,9 +68,11 @@ export const rep = (t: THREE.Texture | undefined, x: number, y: number, ox = 0) 
 // MODELO PRONTO (GLB do Sketchfab/Poly Haven): carrega uma vez, segura o quadro até chegar, devolve a cena
 // já centrada e com o comprimento maior em metros reais. Use <primitive object={m.cena} /> (clone se for usar 2x).
 export const useModelo = (arquivo: string) => {
+  // arquivo '' = não carregar (a cena não usa esse modelo; economiza tempo de render)
   const [cena, setCena] = useState<THREE.Group | null>(null);
-  const [h] = useState(() => delayRender(`modelo ${arquivo}`));
+  const [h] = useState(() => (arquivo ? delayRender(`modelo ${arquivo}`, {timeoutInMilliseconds: 120000}) : 0));
   useEffect(() => {
+    if (!arquivo) return;
     new GLTFLoader().load(staticFile(`modelos/${arquivo}`), (g) => {
       const raiz = new THREE.Group();
       raiz.add(g.scene);

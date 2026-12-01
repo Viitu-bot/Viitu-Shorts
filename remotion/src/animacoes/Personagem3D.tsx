@@ -17,7 +17,7 @@ export type Pose = Record<string, [number, number, number]>;
 export type Roupa = 'padrao' | 'soldado';
 export const usePersonagem = (arquivo = 'pers_chibi.glb', altura = 1.6, cores = true, roupa: Roupa = 'padrao') => {
   const m = useModelo(arquivo);
-  const [h] = useState(() => delayRender('personagem'));
+  const [h] = useState(() => (arquivo ? delayRender('personagem', {timeoutInMilliseconds: 120000}) : 0));
   const res = useMemo(() => {
     if (!m) return null;
     const c = cloneEsqueleto(m) as THREE.Group;

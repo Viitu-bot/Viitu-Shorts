@@ -99,15 +99,19 @@ export const TanqueExplode3D: React.FC<{fase: string; dur: number; eventos: Reco
   const f = useCurrentFrame();
   const {width, height} = useVideoConfig();
   const {tex, pronto, h} = useTexturas(['ceu_nuvens_hdri', 'dirt_floor_diff']);
-  const mA = useModelo('abrams.glb');
-  const mT = useModelo('t72.glb');
+  // cada cena carrega SÓ o que aparece nela (render rápido): tanque russo só nas fases dele, personagens só no interior/explosão
+  const usaT = fase === 'generico' || fase === 'torre', usaA = !usaT;
+  const usaCarr = ['porta', 'carregador', 'cta'].includes(fase), usaTrip = fase === 'raiox' || fase === 'explode';
+  const mA = useModelo(usaA ? 'abrams.glb' : '');
+  const mT = useModelo(usaT ? 't72.glb' : '');
   const abrams = useMemo(() => clonar(mA), [mA]);
   const t72 = usePartido(mT);
-  const carregador = usePersonagem('pers_chibi.glb', 1.2, true, 'soldado');
+  const carregador = usePersonagem(usaCarr ? 'pers_chibi.glb' : '', 1.2, true, 'soldado');
   // tripulação = o PERSONAGEM DO CANAL de soldado (3 cópias)
-  const trip1 = usePersonagem('pers_chibi.glb', 0.95, true, 'soldado');
-  const trip2 = usePersonagem('pers_chibi.glb', 0.95, true, 'soldado');
-  const trip3 = usePersonagem('pers_chibi.glb', 0.95, true, 'soldado');
+  const pT = usaTrip ? 'pers_chibi.glb' : '';
+  const trip1 = usePersonagem(pT, 0.95, true, 'soldado');
+  const trip2 = usePersonagem(pT, 0.95, true, 'soldado');
+  const trip3 = usePersonagem(pT, 0.95, true, 'soldado');
   const trip = [trip1, trip2, trip3];
   const e = (k: string, d: number) => eventos[k] ?? d;
   const k = interpolate(f, [0, dur], [0, 1], suave);
@@ -253,7 +257,7 @@ export const TanqueExplode3D: React.FC<{fase: string; dur: number; eventos: Reco
   return (
     <ThreeCanvas width={width} height={height} camera={{fov: 42, position: cam, near: 0.05, far: 500}}>
       <Camera pos={cam} alvo={alvo} />
-      <Liberar pronto={pronto && !!abrams && !!t72 && !!carregador && trip.every(Boolean)} h={h} />   {/* desenha só com TUDO carregado */}
+      <Liberar pronto={pronto && (!usaA || !!abrams) && (!usaT || !!t72) && (!usaCarr || !!carregador) && (!usaTrip || trip.every(Boolean))} h={h} />   {/* desenha só com TUDO carregado */}
       <Ambiente tex={tex.ceu_nuvens_hdri} fundo forca={0.95} />
       <hemisphereLight args={['#eaf2fb', '#6b5a45', 0.7]} />
       <directionalLight position={[8, 12, 6]} intensity={2.2} />
