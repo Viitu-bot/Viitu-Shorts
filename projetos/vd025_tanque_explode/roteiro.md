@@ -5,7 +5,7 @@ Gancho A escolhido pelo dono (01/12) · gatilho 2 (quebra de padrão) · CTA-pon
 Prova: "Why this tank was designed to explode" (Denis Shmalts) 2.656.256 views em ~5 dias (API, dados/provas.jsonl) ·
 https://youtube.com/shorts/f2MegUki-ow · PT-BR: não existia em 18/11 (pesquisa do vd010, guardado).
 
-## ✅ TEXTO FINAL PARA A VOZ (aguardando o "ok" do dono)
+## ✅ TEXTO FINAL PARA A VOZ (APROVADO pelo dono 01/12 via /clipes, com a exceção do gancho em 3D)
 Esse tanque foi feito pra explodir.
 Muito tanque guarda a munição embaixo da torre: pegou fogo, a torre voa igual tampa de panela.
 No Abrams, ela fica atrás, com o teto fraco de propósito: o fogo sai pra cima, e a tripulação sai andando.
@@ -36,6 +36,6 @@ Sangue frio igual esse carregador, igual você, inscrito do canal. Se não é, s
   blindadas; painéis de alívio ("blow-out panels") no teto direcionam a explosão para cima — a tripulação costuma sobreviver
   (pesquisa do vd010; Wikipedia "M1 Abrams"; armyrecognition).
 - [CONFIRMADO] A porta da munição é aberta pelo carregador com um interruptor de joelho e fecha quando ele solta (só fica
-  aberta enquanto ele pega o projétil) — Wikipedia "M1 Abrams"/manuais citados; reconfirmar a fonte no /clipes.
+  aberta enquanto ele pega o projétil) — conferido 01/12: mindbrave.com "The Insane Engineering of the M1 Abrams" (knee switch, porta hidráulica), rogerswarstories.com (fecha sozinha antes do tiro), Wikipedia "Jack-in-the-box effect" (doutrina: porta fechada antes de carregar).
 - [CONFIRMADO] Tanques com carrossel de munição embaixo da torre (ex.: família T-72) perdem a torre quando a munição
   explode ("jack-in-the-box") — por isso "muito tanque", sem citar guerra atual nem país no texto.

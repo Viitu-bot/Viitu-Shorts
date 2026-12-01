@@ -1,0 +1,367 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.222
+ },
+ {
+  "palavra": "tanque",
+  "inicio": 0.305,
+  "fim": 0.6
+ },
+ {
+  "palavra": "foi",
+  "inicio": 0.674,
+  "fim": 0.859
+ },
+ {
+  "palavra": "feito",
+  "inicio": 0.942,
+  "fim": 1.237
+ },
+ {
+  "palavra": "pra",
+  "inicio": 1.274,
+  "fim": 1.311
+ },
+ {
+  "palavra": "explodir.",
+  "inicio": 1.422,
+  "fim": 1.976
+ },
+ {
+  "palavra": "Muito",
+  "inicio": 2.059,
+  "fim": 2.354
+ },
+ {
+  "palavra": "tanque",
+  "inicio": 2.465,
+  "fim": 2.724
+ },
+ {
+  "palavra": "guarda",
+  "inicio": 2.807,
+  "fim": 2.943
+ },
+ {
+  "palavra": "a",
+  "inicio": 2.967,
+  "fim": 2.991
+ },
+ {
+  "palavra": "munição",
+  "inicio": 3.028,
+  "fim": 3.361
+ },
+ {
+  "palavra": "embaixo",
+  "inicio": 3.444,
+  "fim": 3.776
+ },
+ {
+  "palavra": "da",
+  "inicio": 3.85,
+  "fim": 3.924
+ },
+ {
+  "palavra": "torre:",
+  "inicio": 3.998,
+  "fim": 4.367
+ },
+ {
+  "palavra": "pegou",
+  "inicio": 4.441,
+  "fim": 4.663
+ },
+ {
+  "palavra": "fogo,",
+  "inicio": 4.7,
+  "fim": 5.18
+ },
+ {
+  "palavra": "a",
+  "inicio": 5.217,
+  "fim": 5.254
+ },
+ {
+  "palavra": "torre",
+  "inicio": 5.327,
+  "fim": 5.549
+ },
+ {
+  "palavra": "voa",
+  "inicio": 5.623,
+  "fim": 5.844
+ },
+ {
+  "palavra": "igual",
+  "inicio": 5.918,
+  "fim": 6.14
+ },
+ {
+  "palavra": "tampa",
+  "inicio": 6.223,
+  "fim": 6.445
+ },
+ {
+  "palavra": "de",
+  "inicio": 6.518,
+  "fim": 6.555
+ },
+ {
+  "palavra": "panela.",
+  "inicio": 6.592,
+  "fim": 7.072
+ },
+ {
+  "palavra": "No",
+  "inicio": 7.156,
+  "fim": 7.229
+ },
+ {
+  "palavra": "Abrams,",
+  "inicio": 7.303,
+  "fim": 7.82
+ },
+ {
+  "palavra": "ela",
+  "inicio": 7.894,
+  "fim": 7.968
+ },
+ {
+  "palavra": "fica",
+  "inicio": 8.042,
+  "fim": 8.19
+ },
+ {
+  "palavra": "atrás,",
+  "inicio": 8.263,
+  "fim": 8.78
+ },
+ {
+  "palavra": "com",
+  "inicio": 8.817,
+  "fim": 8.854
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.928,
+  "fim": 8.965
+ },
+ {
+  "palavra": "teto",
+  "inicio": 9.002,
+  "fim": 9.298
+ },
+ {
+  "palavra": "fraco",
+  "inicio": 9.334,
+  "fim": 9.593
+ },
+ {
+  "palavra": "de",
+  "inicio": 9.667,
+  "fim": 9.741
+ },
+ {
+  "palavra": "propósito:",
+  "inicio": 9.852,
+  "fim": 10.479
+ },
+ {
+  "palavra": "o",
+  "inicio": 10.553,
+  "fim": 10.627
+ },
+ {
+  "palavra": "fogo",
+  "inicio": 10.664,
+  "fim": 10.923
+ },
+ {
+  "palavra": "sai",
+  "inicio": 10.971,
+  "fim": 11.07
+ },
+ {
+  "palavra": "pra",
+  "inicio": 11.181,
+  "fim": 11.292
+ },
+ {
+  "palavra": "cima,",
+  "inicio": 11.329,
+  "fim": 11.735
+ },
+ {
+  "palavra": "e",
+  "inicio": 11.772,
+  "fim": 11.809
+ },
+ {
+  "palavra": "a",
+  "inicio": 11.834,
+  "fim": 11.858
+ },
+ {
+  "palavra": "tripulação",
+  "inicio": 11.883,
+  "fim": 12.474
+ },
+ {
+  "palavra": "sai",
+  "inicio": 12.548,
+  "fim": 12.695
+ },
+ {
+  "palavra": "andando.",
+  "inicio": 12.769,
+  "fim": 13.286
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 13.36,
+  "fim": 13.434
+ },
+ {
+  "palavra": "a",
+  "inicio": 13.508,
+  "fim": 13.582
+ },
+ {
+  "palavra": "porta",
+  "inicio": 13.665,
+  "fim": 13.812
+ },
+ {
+  "palavra": "blindada",
+  "inicio": 13.849,
+  "fim": 14.366
+ },
+ {
+  "palavra": "só",
+  "inicio": 14.403,
+  "fim": 14.514
+ },
+ {
+  "palavra": "abre",
+  "inicio": 14.588,
+  "fim": 14.736
+ },
+ {
+  "palavra": "no",
+  "inicio": 14.81,
+  "fim": 14.883
+ },
+ {
+  "palavra": "joelho",
+  "inicio": 14.957,
+  "fim": 15.327
+ },
+ {
+  "palavra": "do",
+  "inicio": 15.4,
+  "fim": 15.474
+ },
+ {
+  "palavra": "carregador,",
+  "inicio": 15.511,
+  "fim": 16.139
+ },
+ {
+  "palavra": "e",
+  "inicio": 16.176,
+  "fim": 16.213
+ },
+ {
+  "palavra": "fecha",
+  "inicio": 16.296,
+  "fim": 16.518
+ },
+ {
+  "palavra": "sozinha.",
+  "inicio": 16.601,
+  "fim": 17.339
+ },
+ {
+  "palavra": "Sangue",
+  "inicio": 17.376,
+  "fim": 17.635
+ },
+ {
+  "palavra": "frio",
+  "inicio": 17.718,
+  "fim": 17.94
+ },
+ {
+  "palavra": "igual",
+  "inicio": 18.023,
+  "fim": 18.281
+ },
+ {
+  "palavra": "esse",
+  "inicio": 18.355,
+  "fim": 18.503
+ },
+ {
+  "palavra": "carregador,",
+  "inicio": 18.577,
+  "fim": 19.241
+ },
+ {
+  "palavra": "igual",
+  "inicio": 19.315,
+  "fim": 19.463
+ },
+ {
+  "palavra": "você,",
+  "inicio": 19.537,
+  "fim": 20.054
+ },
+ {
+  "palavra": "inscrito",
+  "inicio": 20.137,
+  "fim": 20.469
+ },
+ {
+  "palavra": "do",
+  "inicio": 20.506,
+  "fim": 20.543
+ },
+ {
+  "palavra": "canal.",
+  "inicio": 20.617,
+  "fim": 21.06
+ },
+ {
+  "palavra": "Se",
+  "inicio": 21.134,
+  "fim": 21.208
+ },
+ {
+  "palavra": "não",
+  "inicio": 21.245,
+  "fim": 21.356
+ },
+ {
+  "palavra": "é,",
+  "inicio": 21.43,
+  "fim": 21.725
+ },
+ {
+  "palavra": "se",
+  "inicio": 21.762,
+  "fim": 21.799
+ },
+ {
+  "palavra": "inscreve,",
+  "inicio": 21.882,
+  "fim": 22.51
+ },
+ {
+  "palavra": "porque…",
+  "inicio": 22.584,
+  "fim": 23.175
+ }
+]

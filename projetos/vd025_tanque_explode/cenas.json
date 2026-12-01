@@ -1,0 +1,406 @@
+{
+ "_versao": "v1: MOLDE STUKA (3D realista na maior parte, personagem do canal, R19)",
+ "formato": "invencao",
+ "excecao_dono": {
+  "gancho_3d": "dono 01/12: aprovou o storyboard com o gancho em 3D (igual ao vd018; a cena real só existe em imagem de guerra)",
+  "3d_intercalado": "dono 01/12: storyboard aprovado com provas reais entre as vistas 3D (molde Stuka)"
+ },
+ "bloco_3d_longo": "dono 01/12: teste do molde Stuka (3D realista na maior parte)",
+ "impacto_em": [
+  "explodir",
+  "Mas"
+ ],
+ "destaques": [
+  "explodir",
+  "torre",
+  "panela",
+  "atrás",
+  "fraco",
+  "cima",
+  "andando",
+  "joelho",
+  "sozinha"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/grande_chefe_springspring.mp3",
+ "cta": {
+  "em": "igual",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "creditos_descricao": "Modelos 3D: \"M1 Abrams\" e \"T-72B3 Main Battle Tank\" por MirzaArrafiERV_45; personagem \"Mini Chibi Kid\" por joaobaltieri (Sketchfab, CC BY 4.0). Imagens: @tankersofficial (TikTok). Animação: Viitu Shorts. Música: \"Great Boss\" — Spring Spring (OpenGameArt, CC0).",
+ "cenas": [
+  {
+   "em": "Esse",
+   "clipe": "tt_tankersofficial_7672497651102878990.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_funcao": "GANCHO 3D (exceção do dono): o teto de trás do Abrams ESTOURA e sobe a coluna de fogo reta; câmera baixa girando",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "tanque3d_v25",
+    "fase": "gancho",
+    "eventos": {
+     "explode": "tanque"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/tanque_motor_esteira.mp3",
+      "db": -14,
+      "dur": 1.2,
+      "desc": "a tank engine"
+     },
+     {
+      "evento": "explode",
+      "arquivo": "assets/sfx/explosao_abafada.mp3",
+      "db": -6,
+      "dur": 1.6,
+      "desc": "an explosion"
+     }
+    ]
+   },
+   "_parte": "GANCHO"
+  },
+  {
+   "em": "Muito",
+   "clipe": "tt_tankersofficial_7672497651102878990.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_funcao": "raio-X de 'muito tanque' (T-72): munição em carrossel EMBAIXO da torre + seta vermelha",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "tanque3d_v25",
+    "fase": "generico",
+    "eventos": {
+     "seta": "torre:"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/tensao.mp3",
+      "db": -14,
+      "dur": 1.0,
+      "desc": "a low tension hit"
+     },
+     {
+      "evento": "seta",
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.3,
+      "desc": "a tick"
+     }
+    ]
+   },
+   "_parte": "INÍCIO"
+  },
+  {
+   "em": "pegou",
+   "clipe": "tt_tankersofficial_7672497651102878990.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_funcao": "o erro: pegou fogo → a torre VOA girando igual tampa de panela (X vermelho)",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "tanque3d_v25",
+    "fase": "torre",
+    "eventos": {
+     "fogo": "fogo,",
+     "voa": "voa"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/tensao.mp3",
+      "db": -16,
+      "dur": 0.8,
+      "desc": "a low tension hit"
+     },
+     {
+      "evento": "fogo",
+      "arquivo": "assets/sfx/whoosh_rapido.mp3",
+      "db": -12,
+      "dur": 0.6,
+      "desc": "a fast whoosh"
+     },
+     {
+      "evento": "voa",
+      "arquivo": "assets/sfx/explosao_abafada.mp3",
+      "db": -5,
+      "dur": 1.6,
+      "desc": "an explosion"
+     }
+    ]
+   },
+   "_parte": "INÍCIO",
+   "marca_erro": "x",
+   "marca_em": "panela."
+  },
+  {
+   "em": "No Abrams",
+   "clipe": "tt_tankersofficial_7672497651102878990.mp4",
+   "inicio": 1.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "foley": "vento_alto",
+   "_funcao": "prova real: o Abrams de verdade andando (o tanque diferente)",
+   "alvo": [
+    0.55,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "trecho_conferido": "@tankersofficial (gunnery Fort Riley): Abrams entrando no quadro 0,5–6 s, olhado a 2 q/s",
+   "sfx_cena": [
+    {
+     "em": "Abrams,",
+     "arquivo": "assets/sfx/tanque_motor_esteira.mp3",
+     "db": -10,
+     "dur": 1.6,
+     "desc": "a tank engine",
+     "no_clipe": 1.6
+    }
+   ]
+  },
+  {
+   "em": "com o teto",
+   "clipe": "tt_tankersofficial_7672497651102878990.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_funcao": "raio-X do Abrams: munição ATRÁS da torre, porta fechada (verde), teto pulsando vermelho = fraco de propósito",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "tanque3d_v25",
+    "fase": "raiox",
+    "eventos": {
+     "pulsa": "fraco"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/tensao.mp3",
+      "db": -14,
+      "dur": 1.0,
+      "desc": "a low tension hit"
+     },
+     {
+      "evento": "pulsa",
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.3,
+      "desc": "a tick"
+     }
+    ]
+   },
+   "_parte": "MEIO"
+  },
+  {
+   "em": "o fogo",
+   "clipe": "tt_tankersofficial_7672497651102878990.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_funcao": "ÁPICE: explode e o fogo sai reto PRA CIMA; a área da tripulação fica verde e intacta",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "tanque3d_v25",
+    "fase": "explode",
+    "eventos": {
+     "explode": "fogo"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/tensao.mp3",
+      "db": -16,
+      "dur": 0.6,
+      "desc": "a low tension hit"
+     },
+     {
+      "evento": "explode",
+      "arquivo": "assets/sfx/explosao_abafada.mp3",
+      "db": -5,
+      "dur": 1.8,
+      "desc": "an explosion"
+     }
+    ]
+   },
+   "_parte": "MEIO"
+  },
+  {
+   "em": "Mas",
+   "clipe": "tt_tankersofficial_7672497651102878990.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fabrica",
+   "_funcao": "VIRADA: close da porta blindada entre a tripulação e a munição",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "tanque3d_v25",
+    "fase": "porta",
+    "eventos": {
+     "porta": "porta"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/porta_blindada.mp3",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a metal door closing"
+     },
+     {
+      "evento": "porta",
+      "arquivo": "biblioteca_sfx/01_gancho_impacto/cc0_impact_fs-222517-dramatic-hit.ogg",
+      "db": -8,
+      "dur": 0.8,
+      "desc": "a dramatic hit"
+     }
+    ]
+   },
+   "_parte": "MEIO"
+  },
+  {
+   "em": "só abre",
+   "clipe": "tt_tankersofficial_7672497651102878990.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fabrica",
+   "_funcao": "PERSONAGEM DO CANAL (carregador): joelho → porta abre → puxa a bala → porta fecha SOZINHA",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "tanque3d_v25",
+    "fase": "carregador",
+    "eventos": {
+     "joelho": "joelho",
+     "sozinha": "sozinha."
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -14,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     },
+     {
+      "evento": "joelho",
+      "arquivo": "assets/sfx/martelada_metal.mp3",
+      "db": -10,
+      "dur": 0.5,
+      "desc": "a hammer hitting metal"
+     },
+     {
+      "evento": "sozinha",
+      "arquivo": "assets/sfx/porta_blindada.mp3",
+      "db": -6,
+      "dur": 1.0,
+      "desc": "a metal door closing"
+     }
+    ]
+   },
+   "_parte": "MEIO"
+  },
+  {
+   "em": "Sangue",
+   "clipe": "tt_tankersofficial_7672497651102878990.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "fabrica",
+   "_funcao": "CTA-ponte (elogio): o carregador vira pra câmera com a bala e acena",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "tanque3d_v25",
+    "fase": "cta",
+    "eventos": {
+     "vira": "carregador,"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -14,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     },
+     {
+      "evento": "vira",
+      "arquivo": "assets/sfx/whoosh_grave.mp3",
+      "db": -12,
+      "dur": 0.8,
+      "desc": "a deep whoosh"
+     }
+    ]
+   },
+   "_parte": "CTA"
+  },
+  {
+   "em": "igual você",
+   "clipe": "tt_tankersofficial_7670247315432688910.mp4",
+   "inicio": 18.7,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "CTA",
+   "foley": "vento_alto",
+   "_funcao": "prova real com o CTA ainda na tela: o Abrams DISPARA (vista da torre)",
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "trecho_conferido": "@tankersofficial (3ª Div. Infantaria): clarão do tiro em 19,1 s, olhado a 6 q/s",
+   "sfx_cena": [
+    {
+     "em": "você,",
+     "arquivo": "assets/sfx/tanque_tiro.mp3",
+     "db": -6,
+     "dur": 1.6,
+     "desc": "an explosion",
+     "no_clipe": 19.1
+    }
+   ]
+  },
+  {
+   "em": "Se não",
+   "clipe": "tt_tankersofficial_7672497651102878990.mp4",
+   "inicio": 0,
+   "manter": true,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_funcao": "LOOP: volta ao teto estourando (quadro do gancho)",
+   "trecho_conferido": "base técnica do bloco 3D (a animação cobre a tela inteira)",
+   "animacao": {
+    "nome": "tanque3d_v25",
+    "fase": "gancho",
+    "eventos": {
+     "explode": "Se"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/tanque_motor_esteira.mp3",
+      "db": -14,
+      "dur": 1.2,
+      "desc": "a tank engine"
+     },
+     {
+      "evento": "explode",
+      "arquivo": "assets/sfx/explosao_abafada.mp3",
+      "db": -8,
+      "dur": 1.4,
+      "desc": "an explosion"
+     }
+    ]
+   },
+   "_parte": "FINAL"
+  }
+ ]
+}

@@ -80,8 +80,9 @@ export const useModelo = (arquivo: string) => {
       g.scene.position.sub(centro);
       raiz.userData.tamanho = caixa.getSize(new THREE.Vector3());
       setCena(raiz);
-      continueRender(h);
     }, undefined, (e) => { console.error(e); continueRender(h); });
   }, []);
+  // libera o quadro só DEPOIS que o modelo entrou na cena (antes: liberava junto do setState e a foto saía sem o modelo)
+  useEffect(() => { if (cena) { const t = setTimeout(() => continueRender(h), 150); return () => clearTimeout(t); } }, [cena]);
   return cena;
 };
