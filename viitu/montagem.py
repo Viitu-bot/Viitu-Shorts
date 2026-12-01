@@ -168,6 +168,17 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
                 avisos += [f"R20 ROTEIRO: {x}" for x in _a]
             except Exception as ex:               # nunca deixar o verificador sumir em silêncio
                 erros.append(f"R20 ROTEIRO: verificador falhou ({ex}).")
+            if not cfg.get("revisao_pt_ok"):       # revisor de português independente (viitu/revisor_pt.py)
+                _rev = pasta / "revisao_pt.md"
+                if not _rev.exists() or _rev.stat().st_mtime < rot.stat().st_mtime:
+                    erros.append("R20 ROTEIRO: o revisor de português não rodou DEPOIS da última edição do roteiro "
+                                 f"(python3 -m viitu.revisor_pt {projeto}).")
+                else:
+                    _m = _re.search(r"GRAVES:\s*(\d+)", _rev.read_text(encoding="utf-8"))
+                    if not _m:
+                        erros.append("R20 ROTEIRO: revisão de português sem resposta utilizável — rodar de novo (ou \"revisao_pt_ok\" do dono).")
+                    elif int(_m.group(1)) > 0:
+                        erros.append(f"R20 ROTEIRO: o revisor de português achou {_m.group(1)} problema(s) GRAVE(s) — ver projetos/{projeto}/revisao_pt.md")
         try:
             fim_voz = txt.split("TEXTO FINAL PARA A VOZ")[1].split("##")[0].strip().splitlines()[-1].lower()
         except IndexError:

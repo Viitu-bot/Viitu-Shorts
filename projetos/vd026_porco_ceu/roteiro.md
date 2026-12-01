@@ -7,34 +7,37 @@ Prova gringa: vários Shorts do tema — views NÃO conferidas (API do YouTube s
 ## ✅ TEXTO FINAL PARA A VOZ (aguardando o "ok" do dono)
 Por que o porco não consegue olhar pro céu?
 Dizem que ele nunca viu o céu na vida.
-Pescoço curto e todo músculo, feito pra fuçar: a cabeça trava, igual tiozinho com torcicolo.
-Mas ele dá um jeito: deita de barriga pra cima e vê o céu.
-Só quando tá de folga.
-E você, quando olhou pro céu pela última vez? Comenta aí, porque o porco não consegue…
+Em pé, não tem jeito: o pescoço é curto e musculoso, feito pra fuçar.
+A cabeça trava, igual tiozinho com torcicolo.
+Mas ele dá um jeito: deita de barriga pra cima.
+Aí sim ele vê o céu, de folga, igual a gente.
+Agora me diz aí nos comentários…
 
 ## Mapa do espectador
 | # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |
 |---|---|---|---|---|---|
 | 1 | pergunta buscada | o porco não olha pro céu | por quê? | GANCHO | — (abre o fio: o céu) |
 | 2 | o mito | dizem que nunca viu o céu na vida | será? e por quê? | APOSTA | aumenta a aposta do gancho: não é só "não olha", é "nunca viu" |
-| 3 | pescoço + torcicolo | o pescoço curto de músculo trava a cabeça; a gente se vê nele | então ele nunca vê o céu mesmo? | RESPOSTA | responde o "por quê" do gancho e do mito |
-| 4 | o jeito | deitado de barriga pra cima ele vê o céu | só assim? | MAS/PAYOFF | "nunca viu" era exagero: depois da trava, a virada |
-| 5 | de folga | só vê o céu quando tá deitado, de folga | e eu, quando olho pro céu? | TWIST | fecha o payoff: ver o céu é coisa de quem tá relaxado — a mesma coisa vale pra gente |
-| 6 | pergunta ao público | — | (emenda no gancho: "o porco não consegue…" → "Por que o porco não consegue olhar pro céu?") | CTA | pega o "só quando tá de folga" e devolve pro espectador: quando você olhou pro céu? |
+| 3 | o pescoço | em pé ele não alcança mesmo: pescoço curto e musculoso, feito pra fuçar | e a cabeça, o que faz? | RESPOSTA | responde o "por quê" e confirma a parte real do mito ("em pé") |
+| 4 | a trava | a cabeça trava; a gente se vê nele (tiozinho com torcicolo) | então ele nunca vê o céu mesmo? | RESPOSTA | mostra o efeito do pescoço, com humor |
+| 5 | o jeito | deitado de barriga pra cima ele dá um jeito | e aí, vê o céu? | MAS/PAYOFF | contrasta com "não tem jeito" da batida 3: a virada |
+| 6 | o céu de folga | deitado e de folga ele vê o céu, igual a gente | e eu, como eu olho pro céu? | TWIST | conclui o jeito e liga o porco ao espectador ("igual a gente") |
+| 7 | o convite | — | (o espectador responde; o fim emenda no gancho: "…nos comentários… Por que o porco não consegue olhar pro céu?") | CTA | pede o quiz que o gancho já é: a pergunta vira o convite, sem repetir frase na emenda |
 
 ## Partes
 [GANCHO] Por que o porco não consegue olhar pro céu?
 [INÍCIO] Dizem que ele nunca viu o céu na vida.  (aposta: mantém o gancho aberto, sem responder)
-[MEIO] Pescoço curto e todo músculo, feito pra fuçar: a cabeça trava, igual tiozinho com torcicolo.  (resposta, aos 26%)
-       Mas ele dá um jeito: deita de barriga pra cima e vê o céu.  (MAS colado + payoff, aos 49%)
-       Só quando tá de folga.  (twist: fecha o payoff e prepara o CTA)
-[CTA] E você, quando olhou pro céu pela última vez? Comenta aí, porque o porco não consegue…  (pergunta sobre o MESMO fio, fácil de responder; emenda no gancho)
-[FINAL] (loop → "…o porco não consegue… Por que o porco não consegue olhar pro céu?")
+[MEIO] Em pé, não tem jeito: o pescoço é curto e musculoso, feito pra fuçar.  (resposta, aos 28%)
+       A cabeça trava, igual tiozinho com torcicolo.  (efeito + humor)
+       Mas ele dá um jeito: deita de barriga pra cima.  (MAS colado + payoff, aos 60%)
+       Aí sim ele vê o céu, de folga, igual a gente.  (twist: liga o porco ao espectador)
+[CTA] Agora me diz aí nos comentários…  (quiz: o gancho vira a pergunta; CTA pergunta, cta_tipo "pergunta")
+[FINAL] (loop → "…Agora me diz aí nos comentários… Por que o porco não consegue olhar pro céu?" — lido seguido é UMA frase)
 
 ## Marcações
 - impacto_em: "Mas" · destaques: porco, céu, pescoço, músculo, fuçar, trava, torcicolo, barriga, confiança
 - música: jogo_antigo/animado_humor/polka_pixel_kevin_macleod.mp3 (crédito CC BY na descrição)
-- sensações por batida (para o /clipes): curiosidade+graça → estranheza → "ah, faz sentido"+humor → alívio+surpresa → ternura → convite
+- sensações por batida (para o /clipes): curiosidade+graça → estranheza → "ah, faz sentido" → humor → alívio+surpresa → identificação → convite
 
 ## Fatos
 - [CONFIRMADO] Em pé, o porco não levanta a cabeça até olhar reto pra cima: pescoço curto com músculos grossos feitos pra fuçar

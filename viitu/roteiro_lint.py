@@ -144,6 +144,14 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
     if linhas[-1].rstrip().endswith("."):
         err.append("LOOP: o texto termina em ponto final; tem que fechar suspenso (…porque…, …que).")
 
+    # 8b) emenda do loop: o fim NÃO pode repetir o começo (dono 01/12, vd026 v2: "porque o porco não consegue" + "Por que o porco não consegue")
+    cauda, cabeca = _palavras(frases[-1])[-6:], _palavras(frases[0])[:9]
+    pares = {(cabeca[i], cabeca[i + 1]) for i in range(len(cabeca) - 1)}
+    rep = [f"{cauda[i]} {cauda[i + 1]}" for i in range(len(cauda) - 1) if (cauda[i], cauda[i + 1]) in pares]
+    if rep:
+        err.append(f"LOOP: o fim e o começo repetem «{rep[0]}» — na emenda do loop vira a mesma frase duas vezes. "
+                   "O fim tem que ser um LEAD-IN do gancho (ex.: «…e me diz nos comentários…» → «Por que…?»), não um eco dele.")
+
     # 9) mapa do espectador (obrigatório do vd026 em diante)
     mapa = _mapa(md)
     if mapa is None:

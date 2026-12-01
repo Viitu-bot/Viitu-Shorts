@@ -46,6 +46,17 @@ responde TUDO, o vídeo acabou ali. Cada resposta tem que **abrir a próxima per
      não consegue olhar pro céu?"). Ler o fim + o começo em voz alta: tem que soar uma frase só.
 - **Teste final:** leia só as 3 últimas batidas + o gancho. Se alguém perguntar "o que uma coisa tem a ver com a outra?", reprovou.
 
+## 2c. PORTUGUÊS FALADO e LOOP sem eco (dono 01/12, vd026 v3: "pescoço curto e todo músculo… tá gramaticalmente errado… o fim repete o começo")
+- **Toda frase tem sujeito + verbo** e soa natural FALADA. Frase nominal só se for resposta curtíssima e óbvia. Cuidado com
+  concordância e palavras inexistentes: "todo músculo" ✘ → "musculoso"; "curto e todo músculo" ✘ → "curto e musculoso".
+- **Frase de ligação:** entre uma batida e a seguinte tem que haver ponte lógica ("Em pé, não tem jeito:" liga o mito à explicação).
+- **LOOP SEM ECO:** o fim é um LEAD-IN do gancho, nunca uma repetição dele. Ler FIM + COMEÇO em voz alta: tem que ser UMA frase
+  gramatical e nova. ✘ «…porque o porco não consegue…» + «Por que o porco não consegue…?» (eco). ✔ «…Agora me diz aí nos
+  comentários…» + «Por que o porco não consegue olhar pro céu?» (o gancho vira a pergunta do quiz). O verificador barra eco.
+- **Revisor independente:** `python3 -m viitu.revisor_pt <p>` (Gemini lê como português falado e acha frase quebrada, falta de
+  ligação, loop com eco, CTA ruim) → corrigir todo GRAVE. Se o Gemini estiver SEM COTA, mostrar ao dono o texto + a emenda do
+  loop lida inteira e, com o "ok" dele, gravar `"revisao_pt_ok": "dono aprovou o texto em <data>"` no cenas.json.
+
 ## 3. Processo (fazer nesta ordem; mostrar ao dono só no fim)
 1. **Fatos** com fonte (`[CONFIRMADO]`/`[INCERTO]`); o que for só observação de site fraco vira texto cauteloso ou sai.
 2. **Rascunhar as batidas** como tabela: GANCHO / APOSTA / RESPOSTA / MAS / PAYOFF / TWIST / CTA, 1 fato por batida.
