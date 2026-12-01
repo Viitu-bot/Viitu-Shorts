@@ -35,6 +35,14 @@ export const usePersonagem = (arquivo = 'pers_chibi.glb', altura = 1.6, cores = 
 // CORES DO LOGO: cada vértice lê a cor da textura-paleta original (pelo UV) e ganha a cor do logo por categoria
 // (pele → morena · roupa clara → moletom preto · azul → calça preta · escuro → tênis branco). Boné sai (vira cabelo).
 const pintarLogo = (c: THREE.Group) => {
+  const somas = [new THREE.Vector3(), new THREE.Vector3()], ns = [0, 0];
+  c.traverse((o) => {                                               // centro de cada olho (esquerdo/direito) nas 2 malhas dos olhos
+    const mm = o as THREE.Mesh;
+    if (!mm.isMesh || !['Object_38', 'Object_39'].includes(mm.name)) return;
+    const pos = mm.geometry.getAttribute('position');
+    for (let i = 0; i < pos.count; i++) { const k = pos.getX(i) < 0 ? 0 : 1; somas[k].add(new THREE.Vector3(pos.getX(i), pos.getY(i), pos.getZ(i))); ns[k]++; }
+  });
+  const centrosOlhos = somas.map((v, k) => v.divideScalar(Math.max(1, ns[k])));
   c.traverse((o) => {
     const mesh = o as THREE.Mesh;
     if (!mesh.isMesh) return;
@@ -51,6 +59,14 @@ const pintarLogo = (c: THREE.Group) => {
     const px = cx.getImageData(0, 0, W, Hh).data;
     const flip = mat0.map!.flipY;
     const geo = mesh.geometry.clone(); mesh.geometry = geo;
+    if (['Object_38', 'Object_39'].includes(mesh.name)) {          // OLHOS MAIORES (dono 01/12: "mais marcados")
+      const pos = geo.getAttribute('position') as THREE.BufferAttribute;
+      for (let i = 0; i < pos.count; i++) {                          // cada olho cresce em volta do PRÓPRIO centro
+        const ce = centrosOlhos[pos.getX(i) < 0 ? 0 : 1];
+        pos.setXYZ(i, ce.x + (pos.getX(i) - ce.x) * 1.55, ce.y + (pos.getY(i) - ce.y) * 1.55, pos.getZ(i) + 0.012);
+      }
+      pos.needsUpdate = true; geo.computeBoundingSphere();
+    }
     const cor = new Float32Array(uv.count * 3);
     const olhos = nome.includes('eye') || ['Object_38', 'Object_39'].includes(mesh.name);   // olhos do chibi: cor original
     const cabeca = mesh.name === 'Object_36';
@@ -61,7 +77,7 @@ const pintarLogo = (c: THREE.Group) => {
       let r = px[k], g = px[k + 1], b = px[k + 2];
       const lum = (r + g + b) / 3;
       if (!olhos) {
-        if (r > g && g > b && r > 170 && r - b > 25 && lum > 150) { const f = lum / 215; r = 196 * f; g = 118 * f; b = 72 * f; }   // pele morena
+        if (r > g && g > b && r > 170 && r - b > 25 && lum > 150) { const f = lum / 215; r = 226 * f; g = 156 * f; b = 110 * f; }   // pele morena clara (dono 01/12: um pouco mais clara)
         else if (cabeca) { r = 20; g = 18; b = 18; }                                                                                 // resto da cabeça (sob o boné) → cabelo preto
         else if (b > r + 25) { r = 22; g = 23; b = 30; }                                                                            // azul → calça preta
         else if (lum > 190) { r = 26; g = 27; b = 34; }                                                                             // roupa clara → moletom preto
@@ -143,10 +159,7 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[]) => {
     m.position.set(d.x * tam.x * 0.5, d.y * tam.y * 0.5, d.z * tam.z * 0.5);
     barba.add(m);
   }
-  [-0.11, -0.04, 0.04, 0.11].forEach((x) => {                       // bigode
-    const m = new THREE.Mesh(pelo, preto); m.scale.set(1.3, 0.8, 0.8);
-    m.position.set(x * tam.x, -0.6 * tam.y * 0.5, tam.z * 0.5 * 0.9); barba.add(m);
-  });
+  // (sem bigode — dono 01/12: "retirar o bigode para ele ficar um pouco mais infantilizado")
   barba.position.copy(cc);
   prender(cab, barba);
   // caixa do TRONCO (vértices movidos pelos ossos da coluna), para corrente e estampa ficarem por fora do corpo
