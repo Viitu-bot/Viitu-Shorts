@@ -1,0 +1,494 @@
+{
+ "_versao": "v1: storyboard aprovado (02/12), estilo BRINQUEDO + balões; 3D Terra em corte; clipe real do buraco gigante",
+ "formato": "motivo_oculto",
+ "excecao_dono": {
+  "3d_intercalado": "dono 02/12: storyboard v1 aprovado; só o buraco gigante é real (gancho e loop): não há clipe real bom de queda livre nem da Terra no banco livre",
+  "bloco_3d_longo": "dono 02/12: estilo brinquedo com balões em 12 das 14 cenas",
+  "gancho_3d": "n/a (gancho real: drone do buraco gigante)"
+ },
+ "impacto_em": [
+  "Mas"
+ ],
+ "destaques": [
+  "buraco",
+  "Terra",
+  "grátis",
+  "28",
+  "centro",
+  "42",
+  "parede",
+  "ar"
+ ],
+ "musica": "jogo_antigo/aventura_descoberta/precisa_de_heroi_zanelittle.mp3",
+ "cta": {
+  "em": "pularia",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "revisao_pt_ok": "dono aprovou o texto em 02/12 (ao mandar o /clipes); revisor Gemini rodou: 0 graves, 1 apontamento aceito",
+ "creditos_descricao": "Imagens: adzr e (relógio) Pixabay 34855 (Pixabay). Modelos 3D (Sketchfab, CC BY 4.0): personagem \"Mini Chibi Kid\" (joaobaltieri); \"Casa cartoon - lowpoly cartoon house\" (Harold.Llanos). Luz: \"Evening Road 01\" (Poly Haven, CC0). Animação: Viitu Shorts. Música: \"It Takes a Hero\" — Zane Little Music (CC0).",
+ "cenas": [
+  {
+   "em": "Esse",
+   "clipe": "pixabay_384405.mp4",
+   "inicio": 0.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "foley": "caverna",
+   "_sensacao": "estranheza",
+   "_enquadramento": "ação: a boca do buraco gigante com a estrada em espiral descendo, no centro",
+   "_funcao": "drone descendo sobre um buraco gigante de mina a céu aberto",
+   "trecho_conferido": "drone descendo sobre um buraco gigante de mina a céu aberto",
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "alvo": [
+    0.5,
+    0.7
+   ],
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "sfx_cena": [
+    {
+     "em": "atravessa",
+     "arquivo": "assets/sfx/queda_vento.mp3",
+     "db": -19,
+     "dur": 1.6,
+     "desc": "strong wind rushing",
+     "no_clipe": 1.5
+    }
+   ]
+  },
+  {
+   "em": "Terra",
+   "clipe": "pixabay_14205.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "caverna",
+   "_parte": "GANCHO",
+   "_sensacao": "humor",
+   "_funcao": "3D: a Terra de brinquedo cortada ao meio, túnel reto; o personagem pula na boca do buraco (balão QUEDA GRÁTIS)",
+   "trecho_conferido": "3D Terra de brinquedo em corte (base técnica escondida)",
+   "animacao": {
+    "nome": "terratoy3d",
+    "fase": "pula",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -14,
+      "dur": 0.3,
+      "desc": "a tick"
+     }
+    ]
+   }
+  },
+  {
+   "em": "No meio",
+   "clipe": "pixabay_14205.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "caverna",
+   "_parte": "INÍCIO",
+   "_sensacao": "espanto",
+   "_funcao": "3D: câmera desce com o personagem caindo pelas camadas (etiquetas CROSTA, MANTO)",
+   "trecho_conferido": "3D Terra de brinquedo em corte (base técnica escondida)",
+   "animacao": {
+    "nome": "terratoy3d",
+    "fase": "cai",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/queda_vento.mp3",
+      "db": -20,
+      "dur": 1.6,
+      "desc": "strong wind rushing"
+     },
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -17,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "em": "mil",
+   "clipe": "pixabay_14205.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "caverna",
+   "_parte": "INÍCIO",
+   "_sensacao": "adrenalina",
+   "_funcao": "3D: faixas de velocidade e câmera tremendo; balão 28 MIL KM/H",
+   "trecho_conferido": "3D Terra de brinquedo em corte (base técnica escondida)",
+   "animacao": {
+    "nome": "terratoy3d",
+    "fase": "veloz",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/queda_vento.mp3",
+      "db": -15,
+      "dur": 1.8,
+      "desc": "strong wind rushing"
+     },
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -16,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Passando",
+   "clipe": "pixabay_14205.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "caverna",
+   "_parte": "MEIO",
+   "_sensacao": "\"ah, faz sentido\"",
+   "_funcao": "3D: o personagem cruza o núcleo e as setas de gravidade invertem (balão AGORA A GRAVIDADE FREIA)",
+   "trecho_conferido": "3D Terra de brinquedo em corte (base técnica escondida)",
+   "animacao": {
+    "nome": "terratoy3d",
+    "fase": "nucleo",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/tensao.mp3",
+      "db": -17,
+      "dur": 1.2,
+      "desc": "a low tension hit"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -14,
+      "dur": 0.3,
+      "desc": "a tick"
+     }
+    ]
+   }
+  },
+  {
+   "em": "você sobe",
+   "clipe": "pixabay_14205.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "caverna",
+   "_parte": "MEIO",
+   "_sensacao": "leveza",
+   "_funcao": "3D: câmera sobe pelo túnel junto com o personagem, que desacelera",
+   "trecho_conferido": "3D Terra de brinquedo em corte (base técnica escondida)",
+   "animacao": {
+    "nome": "terratoy3d",
+    "fase": "sobe",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -16,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Em uns",
+   "clipe": "pixabay_34855.mp4",
+   "inicio": 1.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "foley": "caverna",
+   "_sensacao": "curiosidade",
+   "_enquadramento": "ação: as engrenagens do relógio girando no centro (macro)",
+   "_funcao": "macro do mecanismo de um relógio, o tempo passando (42 minutos)",
+   "trecho_conferido": "Pixabay 34855: mecanismo de relógio em macro, engrenagens no centro",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "contador": {
+    "ate": 42,
+    "sufixo": " min",
+    "em": "42"
+   },
+   "sfx_cena": [
+    {
+     "em": "42",
+     "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+     "db": -14,
+     "dur": 0.3,
+     "desc": "a tick",
+     "no_clipe": 2.5
+    }
+   ],
+   "baixa_res_ok": "macro de mecanismo de relógio: textura metálica sem detalhe fino; arquivo recortado da faixa escura; único macro de engrenagens livre achado"
+  },
+  {
+   "em": "chega parado",
+   "clipe": "pixabay_14205.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "caverna",
+   "_parte": "MEIO",
+   "_sensacao": "alívio + graça",
+   "_funcao": "3D: o personagem emerge do outro lado e fica PARADO no ar (balão CHEGOU PARADO)",
+   "trecho_conferido": "3D Terra de brinquedo em corte (base técnica escondida)",
+   "animacao": {
+    "nome": "terratoy3d",
+    "fase": "chega",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -17,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -14,
+      "dur": 0.3,
+      "desc": "a tick"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Mas",
+   "clipe": "pixabay_14205.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "caverna",
+   "_parte": "MEIO",
+   "_sensacao": "surpresa",
+   "_funcao": "3D (degrau colado): close na cara de hã?! com tremida (balão ?!)",
+   "trecho_conferido": "3D Terra de brinquedo em corte (base técnica escondida)",
+   "animacao": {
+    "nome": "terratoy3d",
+    "fase": "reacao",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/hit_enfase.mp3",
+      "db": -18,
+      "dur": 0.8,
+      "desc": "a punchy impact hit"
+     },
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "em": "o ar",
+   "clipe": "pixabay_14205.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "caverna",
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: o ar do túnel vira gelatina azul sólida; o personagem bate e fica preso (balão AR = PAREDE)",
+   "trecho_conferido": "3D Terra de brinquedo em corte (base técnica escondida)",
+   "animacao": {
+    "nome": "terratoy3d",
+    "fase": "ar",
+    "eventos": {
+     "bate": "parede."
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -16,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/baque_capim.mp3",
+      "db": -12,
+      "dur": 0.8,
+      "desc": "a thud",
+      "evento": "bate"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Com o ar",
+   "clipe": "pixabay_14205.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "caverna",
+   "_parte": "MEIO",
+   "_sensacao": "humor/espanto",
+   "_funcao": "3D: o personagem vai e volta como pêndulo, cada vez menos (balão NUNCA CHEGA)",
+   "trecho_conferido": "3D Terra de brinquedo em corte (base técnica escondida)",
+   "animacao": {
+    "nome": "terratoy3d",
+    "fase": "pendulo",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -15,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     },
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -18,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     }
+    ]
+   }
+  },
+  {
+   "em": "para no centro",
+   "clipe": "pixabay_14205.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "caverna",
+   "_parte": "MEIO",
+   "_sensacao": "contemplação",
+   "_funcao": "3D: a câmera se afasta do personagem parado no centro e revela a Terra inteira (balão PAROU NO CENTRO)",
+   "trecho_conferido": "3D Terra de brinquedo em corte (base técnica escondida)",
+   "animacao": {
+    "nome": "terratoy3d",
+    "fase": "centro",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -17,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/gen_two_tone_bright_chime_ding_dong_clean_and_crisp.mp3",
+      "db": -24,
+      "dur": 1.2,
+      "desc": "a soft chime"
+     }
+    ]
+   }
+  },
+  {
+   "em": "E você",
+   "clipe": "pixabay_14205.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "caverna",
+   "_parte": "CTA",
+   "_sensacao": "identificação",
+   "_funcao": "3D: o personagem na beira do buraco olha pra câmera e aponta pro buraco (balão PULARIA?) + botão COMENTA",
+   "trecho_conferido": "3D Terra de brinquedo em corte (base técnica escondida)",
+   "animacao": {
+    "nome": "terratoy3d",
+    "fase": "espelho",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -14,
+      "dur": 0.3,
+      "desc": "a tick"
+     },
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -17,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Comenta",
+   "clipe": "pixabay_384405.mp4",
+   "inicio": 0.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "foley": "caverna",
+   "_sensacao": "curiosidade (loop)",
+   "_enquadramento": "ação: a boca do buraco gigante com a estrada em espiral descendo, no centro (= cena 1)",
+   "_funcao": "LOOP: volta ao drone sobre o buraco gigante",
+   "trecho_conferido": "LOOP: volta ao drone sobre o buraco gigante",
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "alvo": [
+    0.5,
+    0.7
+   ],
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "sfx_cena": [
+    {
+     "em": "aí",
+     "arquivo": "assets/sfx/queda_vento.mp3",
+     "db": -20,
+     "dur": 1.4,
+     "desc": "strong wind rushing",
+     "no_clipe": 1.5
+    }
+   ]
+  }
+ ]
+}
