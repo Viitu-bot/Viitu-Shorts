@@ -34,7 +34,7 @@ Procure SÓ problemas reais, nesta ordem:
 2. FRASE QUEBRADA: frase sem sujeito/verbo que soa estranha FALADA. (Frase nominal curtíssima só vale como resposta óbvia.)
 3. NEXO: frase de ligação que falta, salto lógico entre uma batida e a seguinte, ou frase que não tem a ver com o resto.
 4. LOOP: a emenda acima é gramatical? repete palavras ou trecho IDÊNTICO (ex.: o fim e o começo dizendo a mesma coisa)? soa natural?
-5. CTA: a pergunta ao espectador é natural, fácil de responder e do mesmo assunto do vídeo?
+5. CTA: se for de PERGUNTA, é natural, fácil de responder e do mesmo assunto do vídeo? ATENÇÃO: o CTA pode ser de ELOGIO/INSCRIÇÃO (ex.: «Quem veste camadas engana o frio. Quem se inscreve lembra que…»), SEM pergunta, e isso é INTENCIONAL do canal (alterna pergunta × elogio) — NÃO é erro nem GRAVE; só avalie se o fim emenda no gancho como UMA frase.
 
 Formato da resposta (curto, sem elogio, sem reescrever o roteiro inteiro):
 - Para cada problema: `GRAVE` ou `LEVE` — «frase original» — qual é o problema — correção CURTA sugerida.
