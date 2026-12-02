@@ -30,7 +30,7 @@
   {
    "em": "Essa",
    "clipe": "sessenta_homem_neve.mp4",
-   "inicio": 0.3,
+   "inicio": 0.45,
    "som_original": false,
    "revisao": "manual",
    "_parte": "GANCHO",
@@ -40,8 +40,8 @@
    "_funcao": "close no rosto encapotado com vapor da respiração (60 Minutes Australia, 2012)",
    "trecho_conferido": "60 Minutes Australia: homem de chapéu de pele andando na neve, rosto com vapor",
    "alvo": [
-    0.5,
-    0.32
+    0.55,
+    0.3
    ],
    "zoom": [
     1.0,
@@ -56,7 +56,8 @@
      "desc": "footsteps on snow",
      "no_clipe": 1.2
     }
-   ]
+   ],
+   "velocidade": 0.8
   },
   {
    "em": "e segura",
@@ -387,7 +388,7 @@
   {
    "em": "Quem se inscreve",
    "clipe": "sessenta_homem_neve.mp4",
-   "inicio": 0.3,
+   "inicio": 0.45,
    "som_original": false,
    "revisao": "manual",
    "_parte": "FINAL",
@@ -397,8 +398,8 @@
    "_funcao": "LOOP: volta ao close do rosto com vapor",
    "trecho_conferido": "LOOP: volta ao close do rosto coberto de gelo",
    "alvo": [
-    0.5,
-    0.32
+    0.55,
+    0.3
    ],
    "zoom": [
     1.0,
@@ -413,7 +414,8 @@
      "desc": "footsteps on snow",
      "no_clipe": 1.2
     }
-   ]
+   ],
+   "velocidade": 0.8
   }
  ]
 }
