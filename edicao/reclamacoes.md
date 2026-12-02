@@ -89,3 +89,6 @@ Erros que custaram horas, e o que trava cada um:
 
 ## #38 — vd027, 02/12: "faltou a capa, e antes tinha faltado o kit de postagem… não quero erros assim"
 Entregas incompletas (vídeo sem capa; vídeo sem kit). → `viitu/pacote.py` (`python3 -m viitu.pacote <p>`): confere vídeo + capa + kit e imprime os 3 caminhos; roda no fim do `viitu.pipeline final` e é exigido em /editar e /publicar. Entrega = SEMPRE os 3 arquivos juntos.
+
+## #39 — vd029 "representativo, não demonstrativo" (dono 02/12)
+Camadas eram cascas translúcidas, personagem flutuando, balões sumiam rápido e sem som. Regra: explicar com a COISA REAL no personagem (roupa vestida de verdade), personagem com os pés no chão, ZOOM no detalhe + animação de corte explicando o mecanismo, balões ficam ≥ 1,2 s e entram com som amarrado a um evento (`b1`,`b2`…).

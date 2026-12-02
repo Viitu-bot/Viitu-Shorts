@@ -73,20 +73,23 @@
    "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
    "animacao": {
     "nome": "friotoy3d",
-    "fase": "termometro",
-    "eventos": {},
+    "fase": "vestido",
+    "eventos": {
+     "b1": "50"
+    },
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -17,
+      "db": -18,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -17,
+      "db": -15,
       "dur": 0.3,
-      "desc": "a tick"
+      "desc": "a tick",
+      "evento": "b1"
      }
     ]
    }
@@ -168,20 +171,23 @@
    "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
    "animacao": {
     "nome": "friotoy3d",
-    "fase": "calor",
-    "eventos": {},
+    "fase": "zoom1",
+    "eventos": {
+     "b1": "segredo"
+    },
     "sfx": [
      {
-      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -18,
-      "dur": 0.3,
-      "desc": "a tick"
-     },
-     {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -21,
+      "db": -18,
       "dur": 0.6,
       "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b1"
      }
     ]
    }
@@ -200,20 +206,31 @@
    "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
    "animacao": {
     "nome": "friotoy3d",
-    "fase": "ar",
-    "eventos": {},
+    "fase": "macro_ar",
+    "eventos": {
+     "b1": "ar",
+     "b2": "corpo"
+    },
     "sfx": [
      {
-      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
       "db": -18,
-      "dur": 0.3,
-      "desc": "a tick"
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
      },
      {
-      "arquivo": "assets/sfx/swish_pano.mp3",
-      "db": -21,
-      "dur": 0.5,
-      "desc": "a cloth swish"
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b2"
      }
     ]
    }
@@ -232,26 +249,39 @@
    "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
    "animacao": {
     "nome": "friotoy3d",
-    "fase": "camadas",
-    "eventos": {},
+    "fase": "vestir",
+    "eventos": {
+     "b1": "três",
+     "b2": "camadas",
+     "b3": "soltas"
+    },
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -20,
+      "db": -18,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "assets/sfx/swish_pano.mp3",
-      "db": -20,
+      "db": -16,
       "dur": 0.5,
-      "desc": "a cloth swish"
+      "desc": "a cloth swish",
+      "evento": "b1"
      },
      {
       "arquivo": "assets/sfx/swish_pano.mp3",
-      "db": -22,
+      "db": -16,
       "dur": 0.5,
-      "desc": "a cloth swish"
+      "desc": "a cloth swish",
+      "evento": "b2"
+     },
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -16,
+      "dur": 0.5,
+      "desc": "a cloth swish",
+      "evento": "b3"
      }
     ]
    }
@@ -271,19 +301,22 @@
    "animacao": {
     "nome": "friotoy3d",
     "fase": "gota",
-    "eventos": {},
+    "eventos": {
+     "b1": "porém"
+    },
     "sfx": [
-     {
-      "arquivo": "assets/sfx/hit_enfase.mp3",
-      "db": -22,
-      "dur": 0.8,
-      "desc": "a punchy impact hit"
-     },
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
       "db": -18,
       "dur": 0.6,
       "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/gota_agua.mp3",
+      "db": -15,
+      "dur": 0.8,
+      "desc": "a water drop",
+      "evento": "b1"
      }
     ]
    }
@@ -302,20 +335,31 @@
    "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
    "animacao": {
     "nome": "friotoy3d",
-    "fase": "suor",
-    "eventos": {},
+    "fase": "macro_suor",
+    "eventos": {
+     "b1": "molha",
+     "b2": "isola"
+    },
     "sfx": [
      {
-      "arquivo": "assets/sfx/gota_agua.mp3",
-      "db": -17,
-      "dur": 0.8,
-      "desc": "a water drop"
-     },
-     {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -21,
+      "db": -18,
       "dur": 0.6,
       "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/gota_agua.mp3",
+      "db": -15,
+      "dur": 0.8,
+      "desc": "a water drop",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b2"
      }
     ]
    }
@@ -334,20 +378,31 @@
    "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
    "animacao": {
     "nome": "friotoy3d",
-    "fase": "seca",
-    "eventos": {},
+    "fase": "macro_seca",
+    "eventos": {
+     "b1": "tira",
+     "b2": "pele"
+    },
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -20,
+      "db": -18,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "assets/sfx/swish_pano.mp3",
-      "db": -20,
+      "db": -16,
       "dur": 0.5,
-      "desc": "a cloth swish"
+      "desc": "a cloth swish",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b2"
      }
     ]
    }

@@ -5,7 +5,7 @@
 - ℹ️ Música 16 dB abaixo da voz sob a fala (definido pela especificação, não por esta medição)
 - ⚠️ Sons de função em cima de palavra: ['cena_sfx_0_0.mp3', 'cena_sfx_112_0.mp3', 'cena_sfx_607_0.mp3']
 - ✅ Quadros muito escuros: 0 (em )
-- ✅ Movimento nos 2 primeiros segundos: 84.6 (gancho precisa de ação)
+- ✅ Movimento nos 2 primeiros segundos: 81.8 (gancho precisa de ação)
 - ✅ Cenas curtas demais (<0,9 s, piscam): nenhuma
 - ✅ Cenas longas (>3,5 s, risco de tédio): nenhuma
 - ✅ Palavras que ficam < 0,17 s na tela (ilegíveis): 1 ['QUEM']

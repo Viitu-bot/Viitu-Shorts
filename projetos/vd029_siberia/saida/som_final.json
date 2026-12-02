@@ -1,7 +1,7 @@
 {
  "voz_db": -15.1,
  "leito_db": -24.1,
- "efeitos_db": -29.6,
+ "efeitos_db": -29.2,
  "mp4": "remotion/out/vd029_siberia.mp4",
  "medidas": {
   "musica_sob_voz_db": {
@@ -13,12 +13,12 @@
    "ok": true
   },
   "efeitos_acao_audiveis": {
-   "valor": "23/23",
+   "valor": "20/27",
    "ok": true
   },
   "impacto_virada_db": {
    "valor": [
-    -0.6
+    -0.3
    ],
    "ok": true
   },

@@ -6,73 +6,121 @@ import {Ambiente, Camera, Liberar, useTexturas} from './comum3d';
 import {posar, usePersonagem} from './Personagem3D';
 import {Cinema} from './Porco3D';
 import {Baloes, Balao} from './Baloes';
+import {vestirFrio} from './RoupaFrio';
 
-// vd029 — "Como as pessoas se vestem a 50 graus negativos?" · estilo BRINQUEDO + BALÕES (padrão aprovado 02/12).
-// Mundo de gelo de desenho; o personagem do canal EM CORTE com as 3 camadas como cascas coloridas, ondas de calor, bolinhas de AR presas,
-// gotas de SUOR e um termômetro gigante. Eventos em quadros (30 fps).
-// Fases: termometro · globo · calor · ar · camadas · gota · suor · seca.
+// vd029 v2 (dono 02/12: "muito representativo e não demonstrativo": vestir as camadas NO personagem, dar zoom na roupa e explicar como funciona,
+// personagem com os pés no chão, mais dinamismo, balões que ficam e entram com som). Estilo BRINQUEDO + BALÕES.
+// Fases: vestido · globo · zoom1 · macro_ar · vestir · gota · macro_suor · macro_seca.  Eventos (palavras): b1, b2, b3 = quando entra cada balão/camada
+// (o som de cada entrada é amarrado ao mesmo evento no cenas.json).
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const suave = {...cl, easing: Easing.inOut(Easing.cubic)};
-const AZUL = '#4aa8ff', LARANJA = '#ff9a3d', BRANCO = '#f4f7ff', VERM = '#ff3b30';
+const rapido = {...cl, easing: Easing.out(Easing.cubic)};
+const VERM = '#ff3b30';
+const CORES = ['#eef4ff', '#ff9a3d', '#2f7de1'];
 
-const Casca: React.FC<{r: number; cor: string; op: number; escala?: [number, number, number]; y?: number}> = ({r, cor, op, escala = [1, 1.18, 0.78], y = 0}) => (
-  <mesh position={[0, y, 0]} scale={escala}><sphereGeometry args={[r, 28, 20]} /><meshStandardMaterial color={cor} transparent opacity={op} roughness={0.5} depthWrite={false} /></mesh>
-);
-const Bolinha: React.FC<{p: [number, number, number]; s: number; cor: string; op?: number}> = ({p, s, cor, op = 0.95}) => (
-  <mesh position={p}><sphereGeometry args={[s, 12, 10]} /><meshStandardMaterial color={cor} transparent opacity={op} roughness={0.2} /></mesh>
-);
-// onda de calor: seta que sobe/sai do corpo
-const Calor: React.FC<{x: number; y: number; z: number; rot: number; esc: number; op: number}> = ({x, y, z, rot, esc, op}) => (
-  <group position={[x, y, z]} rotation={[0, 0, rot]} scale={esc}>
-    <mesh position={[0, 0.25, 0]}><cylinderGeometry args={[0.07, 0.07, 0.5, 8]} /><meshStandardMaterial color={VERM} transparent opacity={op} emissive="#ff2a20" emissiveIntensity={0.5} /></mesh>
-    <mesh position={[0, 0.65, 0]}><coneGeometry args={[0.2, 0.34, 8]} /><meshStandardMaterial color={VERM} transparent opacity={op} emissive="#ff2a20" emissiveIntensity={0.5} /></mesh>
+const Seta: React.FC<{p: [number, number, number]; rot: [number, number, number]; esc: number; op: number; cor?: string}> = ({p, rot, esc, op, cor = VERM}) => (
+  <group position={p} rotation={rot} scale={esc}>
+    <mesh position={[0, 0.25, 0]}><cylinderGeometry args={[0.07, 0.07, 0.5, 8]} /><meshStandardMaterial color={cor} transparent opacity={op} emissive={cor} emissiveIntensity={0.5} /></mesh>
+    <mesh position={[0, 0.65, 0]}><coneGeometry args={[0.2, 0.34, 8]} /><meshStandardMaterial color={cor} transparent opacity={op} emissive={cor} emissiveIntensity={0.5} /></mesh>
   </group>
 );
+const Bolinha: React.FC<{p: [number, number, number]; s: number; cor: string; op?: number}> = ({p, s, cor, op = 0.95}) => (
+  <mesh position={p}><sphereGeometry args={[s, 14, 12]} /><meshStandardMaterial color={cor} transparent opacity={op} roughness={0.2} /></mesh>
+);
+// tecido ampliado: 3 camadas de fios tecidos (branca, laranja, azul) com o corpo (pele) atrás
+const Fios: React.FC<{z: number; cor: string; fio: number; n?: number; esp?: number}> = ({z, cor, fio, n = 9, esp = 0.52}) => (
+  <group position={[0, 0, z]}>
+    {Array.from({length: n}, (_, i) => <mesh key={'h' + i} position={[0, (i - (n - 1) / 2) * esp, 0]} rotation={[0, 0, Math.PI / 2]}><cylinderGeometry args={[fio, fio, n * esp, 8]} /><meshStandardMaterial color={cor} roughness={0.9} /></mesh>)}
+    {Array.from({length: n}, (_, i) => <mesh key={'v' + i} position={[(i - (n - 1) / 2) * esp, 0, fio * 1.3]}><cylinderGeometry args={[fio, fio, n * esp, 8]} /><meshStandardMaterial color={cor} roughness={0.9} /></mesh>)}
+  </group>
+);
+
+
+// corte lateral do tecido: pele | base | fleece | casca | frio. modo: ar (calor preso) · suor (molha, perde ar) · seca (puxa o suor, ar volta)
+const Corte: React.FC<{f: number; modo: string; prog: number; bolhas: [number, number, number, number, number][]}> = ({f, modo, prog, bolhas}) => {
+  const molhado = modo === 'suor' ? prog : modo === 'seca' ? 1 - prog : 0;
+  const baseCor = new THREE.Color('#eef4ff').lerp(new THREE.Color('#3f9bff'), molhado).getStyle();
+  const slabs: [number, number, string][] = [[-2.3, 0.5, '#e2a070'], [-1.5, 0.6, baseCor], [-0.4, 1.2, '#ff9a3d'], [0.9, 0.7, '#2f7de1']];
+  const nBase = modo === 'suor' ? Math.round(10 * (1 - prog)) : modo === 'seca' ? Math.round(10 * prog) : 10;
+  const nFle = modo === 'suor' ? Math.round(16 * (1 - prog * 0.7)) : 16;
+  const bx = (i: number, a: number, b: number) => a + ((i * 0.618) % 1) * (b - a);
+  return (
+    <group>
+      {slabs.map(([x, w, c], i) => (
+        <group key={i} position={[x, 0, 0]}>
+          <mesh><boxGeometry args={[w, 10.4, 1.2]} /><meshStandardMaterial color={c} roughness={0.9} transparent opacity={i === 0 ? 1 : 0.82} /></mesh>
+          {i > 0 && Array.from({length: 14}, (_, j) => <mesh key={j} position={[0, -4.8 + j * 0.74, 0.62]}><boxGeometry args={[w * 0.96, 0.1, 0.05]} /><meshStandardMaterial color="#ffffff" transparent opacity={0.35} /></mesh>)}
+        </group>
+      ))}
+      {bolhas.slice(0, nBase).map(([a, y, , r, ph], i) => <Bolinha key={'b' + i} p={[bx(i, -1.75, -1.25), y * 0.85 + Math.sin(f * 0.09 + ph) * 0.05, 0.75]} s={r * 0.8} cor="#d8f1ff" />)}
+      {bolhas.slice(0, nFle).map(([a, y, , r, ph], i) => <Bolinha key={'f' + i} p={[bx(i + 3, -0.85, 0.05), y * 0.85 + Math.cos(f * 0.08 + ph) * 0.05, 0.75]} s={r * 0.85} cor="#d8f1ff" />)}
+      {/* calor: sai da pele (esq.) pra direita */}
+      {Array.from({length: 7}, (_, i) => {
+        const ci = (f * 0.035 + i * 0.19) % 1, y = (i - 3) * 1.35;
+        const vaza = modo === 'suor' ? 0.9 : modo === 'seca' ? 0.2 + 0.1 * prog : 0.5;      // até onde a seta chega (fração do caminho)
+        const x = -2.0 + ci * (modo === 'suor' ? 4.5 : 3.0);
+        const op = x > (modo === 'suor' ? 3.0 : 0.65) ? 0 : 1;
+        return <Seta key={i} p={[x, y, 0.8]} rot={[0, 0, -Math.PI / 2]} esc={0.55} op={op * vaza + 0.1} />;
+      })}
+      {/* gotas de suor: saem da pele e entram na base | seca: vão da base pra casca e somem */}
+      {Array.from({length: 8}, (_, i) => {
+        if (modo === 'ar') return null;
+        const ci = (f * 0.04 + i * 0.23) % 1, y = (i - 3.5) * 1.2;
+        const x = modo === 'suor' ? -2.1 + ci * 0.9 : -1.4 + ci * 2.5;
+        const op = modo === 'suor' ? Math.min(1, prog * 2.5) : (1 - prog * 0.8);
+        return <Bolinha key={'g' + i} p={[x, y, 0.85]} s={0.17} cor="#1f7fff" op={op} />;
+      })}
+    </group>
+  );
+};
 
 export const FrioToy3D: React.FC<{fase: string; dur: number; eventos: Record<string, number>}> = ({fase, dur, eventos}) => {
   const f = useCurrentFrame();
   const {width, height, fps} = useVideoConfig();
   const {tex, pronto, h} = useTexturas(['ceu_entardecer_hdri']);
   const pers = usePersonagem('pers_chibi.glb', 1.7, true, 'padrao');
+  const roupa = useMemo(() => (pers ? vestirFrio(pers) : null), [pers]);
   const e = (k: string, d: number) => eventos[k] ?? d;
   const k = interpolate(f, [0, dur], [0, 1], suave);
   const neve = useMemo(() => Array.from({length: 90}, (_, i) => [(random('nx' + i) - 0.5) * 16, random('ny' + i) * 14, -3 + random('nz' + i) * 6, 0.04 + random('nr' + i) * 0.07, 0.04 + random('ns' + i) * 0.06] as [number, number, number, number, number]), []);
+  const bolhas = useMemo(() => Array.from({length: 24}, (_, i) => [(random('bx' + i) - 0.5) * 4.2, (random('by' + i) - 0.5) * 5.4, i % 2 ? 1.72 : 0.57, 0.13 + random('br' + i) * 0.08, random('bp' + i) * 6] as [number, number, number, number, number]), []);
 
-  let cam: [number, number, number] = [0, 0.2, 9], alvo: [number, number, number] = [0, 0, 0];
+  const PY = pers ? pers.alt / 2 : 0.85;                       // pés no chão (y = 0)
+  let cam: [number, number, number] = [0, 1.2, 9], alvo: [number, number, number] = [0, 1.0, 0];
   const baloes: Balao[] = [];
   let cena: React.ReactNode = null;
-  let pose: Record<string, [number, number, number]> = {'RightArm': [0, 0, -0.5], 'LeftArm': [0, 0, 0.5]};
-  let px = 0, py = 0, sc = 1, rotY = 0, tremor = 0;
+  let pose: Record<string, [number, number, number]> = {'RightArm': [0, 0, -0.35], 'LeftArm': [0, 0, 0.35]};
+  let px = 0, rotY = 0, treme = 0, mostraPers = true, macro = false;
+  let c1 = 0, c2 = 0, c3 = 0;                                   // progresso de cada camada (0 = sem roupa, 1 = vestida)
   const mao = (a: number) => Math.sin(f * 1.5) * a;
-  const TY = -0.15;                                   // centro do tronco do personagem (para as cascas)
+  const bob = Math.abs(Math.sin(f * 0.25)) * 0.02;
 
-  if (fase === 'termometro') {
-    const temp = Math.round(interpolate(f, [4, dur - 8], [0, -50], {...cl, easing: Easing.in(Easing.quad)}));
-    const frac = interpolate(f, [4, dur - 8], [0.62, 0.05], {...cl, easing: Easing.in(Easing.quad)});
-    px = 1.25; tremor = Math.sin(f * 2.2) * 0.04;
-    pose = {'RightArm': [0, 0, -0.9], 'LeftArm': [0, 0, 0.9]};
-    cam = [mao(0.02), 0.2, interpolate(k, [0, 1], [15, 12.5])]; alvo = [0, 0, 0];
+  if (fase === 'vestido') {
+    c1 = c2 = c3 = 1; px = 1.05; treme = Math.sin(f * 2.4) * 0.025;
+    const temp = Math.round(interpolate(f, [e('b1', 4), dur - 8], [0, -50], {...cl, easing: Easing.in(Easing.quad)}));
+    const frac = interpolate(f, [e('b1', 4), dur - 8], [0.62, 0.05], {...cl, easing: Easing.in(Easing.quad)});
+    pose = {'RightArm': [0, 0, -0.55], 'LeftArm': [0, 0, 0.55]};
+    cam = [interpolate(k, [0, 1], [-1.6, 0.6]) + mao(0.015), interpolate(k, [0, 1], [0.5, 1.35]), interpolate(k, [0, 1], [5.2, 9.5])]; alvo = [0.3, interpolate(k, [0, 1], [0.5, 1.05]), 0];
     cena = (
-      <group position={[-1.9, 0, 0]} scale={0.8}>
-        <mesh position={[0, 0.2, 0]}><cylinderGeometry args={[0.45, 0.45, 5.6, 20]} /><meshStandardMaterial color="#ffffff" transparent opacity={0.28} depthWrite={false} /></mesh>
-        <mesh position={[0, -3.0, 0]}><sphereGeometry args={[0.95, 22, 18]} /><meshStandardMaterial color={VERM} emissive="#ff2a20" emissiveIntensity={0.35} /></mesh>
-        <mesh position={[0, -2.9 + frac * 5.6 / 2, 0.05]} scale={[1, frac, 1]}><cylinderGeometry args={[0.28, 0.28, 5.6, 16]} /><meshStandardMaterial color={VERM} emissive="#ff2a20" emissiveIntensity={0.35} /></mesh>
-        {Array.from({length: 11}, (_, i) => <mesh key={i} position={[0.55, -2.7 + i * 0.5, 0]}><boxGeometry args={[i % 5 === 0 ? 0.45 : 0.25, 0.06, 0.06]} /><meshStandardMaterial color="#334" /></mesh>)}
+      <group position={[-1.5, 0, 0]} scale={0.62}>
+        <mesh position={[0, 2.8, 0]}><cylinderGeometry args={[0.45, 0.45, 5.6, 20]} /><meshStandardMaterial color="#ffffff" transparent opacity={0.28} depthWrite={false} /></mesh>
+        <mesh position={[0, 0.0, 0]}><sphereGeometry args={[0.95, 22, 18]} /><meshStandardMaterial color={VERM} emissive="#ff2a20" emissiveIntensity={0.35} /></mesh>
+        <mesh position={[0, 0.1 + frac * 5.6 / 2, 0.05]} scale={[1, frac, 1]}><cylinderGeometry args={[0.28, 0.28, 5.6, 16]} /><meshStandardMaterial color={VERM} emissive="#ff2a20" emissiveIntensity={0.35} /></mesh>
+        {Array.from({length: 11}, (_, i) => <mesh key={i} position={[0.55, 0.3 + i * 0.5, 0]}><boxGeometry args={[i % 5 === 0 ? 0.45 : 0.25, 0.06, 0.06]} /><meshStandardMaterial color="#334" /></mesh>)}
       </group>
     );
-    baloes.push({txt: `${temp} °C`, f0: 3, s: [0.5, 0.2], cor: 'b', tam: 1.5 + (Math.abs(temp) / 50) * 0.6});
+    baloes.push({txt: `${temp} °C`, f0: e('b1', 4), s: [0.5, 0.2], cor: 'b', tam: 1.5 + (Math.abs(temp) / 50) * 0.6});
   } else if (fase === 'globo') {
+    mostraPers = false;
     const rot = interpolate(f, [0, dur - 8], [Math.PI * 3.2, 0.9], {...cl, easing: Easing.out(Easing.cubic)});
-    px = 0; py = 0;
     cam = [mao(0.02), 1.2, interpolate(k, [0, 1], [15, 12.5])]; alvo = [0, 1.2, 0];
     cena = (
-      <group scale={0.62}>
+      <group scale={0.62} position={[0, 2.4, 0]}>
         <group rotation={[0.35, rot, 0]}>
           <mesh><icosahedronGeometry args={[3.2, 2]} /><meshStandardMaterial color="#3fa3ff" flatShading /></mesh>
           {[[0.9, 0.4, 0.5, 1.5], [-1.4, 0.8, 1.2, 1.25], [0.4, -1.1, 1.8, 1.0], [-0.6, 1.7, -1.8, 1.1], [1.7, -0.5, -1.9, 0.9]].map(([x, y, z, r], i) => (
             <mesh key={i} position={[x * 0.9, y * 0.9, z * 0.9]}><icosahedronGeometry args={[r, 1]} /><meshStandardMaterial color="#6fd36a" flatShading /></mesh>
           ))}
-          {/* pino da Sibéria (marcador) */}
           <group position={[0.2, 2.6, 1.7]} rotation={[-0.5, 0, 0]}>
             <mesh position={[0, 0.5, 0]}><cylinderGeometry args={[0.05, 0.05, 1, 8]} /><meshStandardMaterial color="#444" /></mesh>
             <mesh position={[0.35, 0.85, 0]}><boxGeometry args={[0.7, 0.4, 0.05]} /><meshStandardMaterial color={VERM} /></mesh>
@@ -81,99 +129,61 @@ export const FrioToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
         {pers && f > dur * 0.5 && <group position={[0.35, 4.3, 1.6]} scale={0.8}><primitive object={pers.cena} /></group>}
       </group>
     );
-    baloes.push({txt: 'ONDE MORA GENTE', f0: Math.round(dur * 0.45), s: [0.5, 0.18], cor: 'a', tam: 0.95});
-  } else if (fase === 'calor') {
-    tremor = Math.sin(f * 2.0) * 0.03;
-    cam = [interpolate(k, [0, 1], [-2.2, 2.2]) + mao(0.02), 0.5, interpolate(k, [0, 1], [10.5, 8.8])]; alvo = [0, 0, 0];
+    baloes.push({txt: 'ONDE MORA GENTE', f0: e('b1', Math.round(dur * 0.45)), s: [0.5, 0.18], cor: 'a', tam: 0.95});
+  } else if (fase === 'zoom1') {
+    c1 = c2 = c3 = 1; treme = Math.sin(f * 2.0) * 0.02;
+    const t = interpolate(f, [0, dur - 4], [0, 1], {...cl, easing: Easing.in(Easing.cubic)});
+    cam = [interpolate(t, [0, 1], [1.6, 0.1]) + mao(0.01), interpolate(t, [0, 1], [1.6, PY + 0.35]), interpolate(t, [0, 1], [6.5, 2.6])]; alvo = [0, interpolate(t, [0, 1], [1.2, PY + 0.3]), 0];
     cena = (
       <group>
-        {Array.from({length: 12}, (_, i) => {
-          const a = (i / 12) * Math.PI * 2, ciclo = ((f * 0.03 + i * 0.37) % 1);
-          const rr = 0.9 + ciclo * 2.6;
-          return <Calor key={i} x={Math.cos(a) * rr} y={TY + Math.sin(a) * rr * 1.15} z={0.4} rot={a - Math.PI / 2} esc={0.9} op={Math.max(0, 1 - ciclo)} />;
+        {Array.from({length: 10}, (_, i) => {
+          const a = (i / 10) * Math.PI * 2, ciclo = (f * 0.04 + i * 0.31) % 1, rr = 0.15 + ciclo * 0.5;
+          return <Seta key={i} p={[Math.cos(a) * rr, PY + 0.05 + Math.sin(a) * rr * 1.1, 0.5]} rot={[0, 0, a - Math.PI / 2]} esc={0.5} op={1 - ciclo * 0.4} />;
         })}
       </group>
     );
-    baloes.push({txt: 'O SEGREDO', f0: 4, s: [0.5, 0.18], cor: 'v', tam: 1.3});
-  } else if (fase === 'ar') {
-    cam = [interpolate(k, [0, 1], [2, -2]) + mao(0.02), 0.4, 9.2]; alvo = [0, 0, 0];
-    const n = Math.round(interpolate(f, [4, dur - 10], [0, 26], cl));
-    cena = (
-      <group>
-        <Casca r={0.8} cor={BRANCO} op={0.14} y={TY} />
-        <Casca r={1.0} cor={LARANJA} op={0.1} y={TY} />
-        {Array.from({length: n}, (_, i) => {
-          const a = (i / 26) * Math.PI * 2 * 2.3, rr = 0.88 + (i % 2) * 0.15;
-          return <Bolinha key={i} p={[Math.cos(a) * rr * 0.95, TY + Math.sin(a) * rr * 1.12, 0.35 * Math.cos(a * 1.7)]} s={0.09 + (i % 3) * 0.02} cor="#9ed8ff" />;
-        })}
-        {Array.from({length: 8}, (_, i) => { const a = (i / 8) * Math.PI * 2; return <Calor key={'c' + i} x={Math.cos(a) * 0.55} y={TY + Math.sin(a) * 0.62} z={0.5} rot={a - Math.PI / 2} esc={0.45} op={0.9} />; })}
-      </group>
-    );
-    baloes.push({txt: 'AR PARADO = ISOLANTE', f0: 6, s: [0.5, 0.17], cor: 'b', tam: 0.9});
-  } else if (fase === 'camadas') {
-    cam = [interpolate(k, [0, 1], [-2.5, 2.5]) + mao(0.02), 0.5, interpolate(k, [0, 1], [10, 8.6])]; alvo = [0, 0, 0];
-    const pop = (t0: number) => interpolate(f, [t0, t0 + 10], [0.2, 1], {...cl, easing: Easing.out(Easing.back(1.6))});
-    const op = (t0: number) => interpolate(f, [t0, t0 + 6], [0, 1], cl);
-    cena = (
-      <group>
-        <group scale={pop(2)}><Casca r={0.8} cor={BRANCO} op={0.3 * op(2)} y={TY} /></group>
-        <group scale={pop(20)}><Casca r={0.98} cor={LARANJA} op={0.26 * op(20)} y={TY} /></group>
-        <group scale={pop(38)}><Casca r={1.16} cor={AZUL} op={0.3 * op(38)} y={TY} /></group>
-      </group>
-    );
-    baloes.push({txt: '1ª BASE', f0: 3, s: [0.3, 0.2], cor: 'b', tam: 0.8}, {txt: '2ª ISOLANTE', f0: 21, s: [0.7, 0.2], cor: 'a', tam: 0.8}, {txt: '3ª CASCA', f0: 39, s: [0.5, 0.13], cor: 'g', tam: 0.8});
+    baloes.push({txt: 'O SEGREDO', f0: e('b1', 4), s: [0.5, 0.18], cor: 'v', tam: 1.3});
+  } else if (fase === 'macro_ar') {
+    macro = true; mostraPers = false;
+    const t = interpolate(f, [0, dur - 6], [0, 1], {...cl, easing: Easing.out(Easing.cubic)});
+    cam = [interpolate(t, [0, 1], [-1.5, 0]) + mao(0.02), interpolate(t, [0, 1], [3, 0.4]), interpolate(t, [0, 1], [20, 13.2])]; alvo = [0, 0, 0];
+    cena = <Corte f={f} modo="ar" prog={0} bolhas={bolhas} />;
+    baloes.push({txt: 'AR PARADO = ISOLANTE', f0: e('b1', 6), s: [0.5, 0.15], cor: 'b', tam: 0.95}, {txt: 'O CALOR FICA PRESO', f0: e('b2', 26), s: [0.5, 0.86], cor: 'v', tam: 0.85});
+  } else if (fase === 'vestir') {
+    const a = (n: string, d: number) => interpolate(f, [e(n, d), e(n, d) + 11], [0, 1], {...cl, easing: Easing.out(Easing.back(1.8))});
+    c1 = a('b1', 4); c2 = a('b2', 20); c3 = a('b3', 36);
+    treme = c3 > 0.9 ? 0 : Math.sin(f * 2.6) * 0.03;
+    pose = {'RightArm': [0, 0, -0.4], 'LeftArm': [0, 0, 0.4]};
+    rotY = interpolate(k, [0, 1], [-0.7, 0.5]);
+    cam = [mao(0.02), interpolate(k, [0, 1], [1.4, 1.1]), interpolate(k, [0, 1], [7.6, 5.8])]; alvo = [0, 0.95, 0];
+    baloes.push({txt: '1ª BASE', f0: e('b1', 4), s: [0.5, 0.66], cor: 'b', tam: 0.85}, {txt: '2ª ISOLANTE', f0: e('b2', 20), s: [0.5, 0.74], cor: 'a', tam: 0.85}, {txt: '3ª CASCA', f0: e('b3', 36), s: [0.5, 0.82], cor: 'g', tam: 0.85});
   } else if (fase === 'gota') {
+    c1 = c2 = c3 = 1;
     const tr = f < 10 ? Math.sin(f * 2.6) * 0.05 * (1 - f / 10) : 0;
-    cam = [tr, 1.35, interpolate(k, [0, 1], [7.5, 5.2])]; alvo = [0, 1.15, 0];
-    const gy = interpolate(f, [4, dur], [1.35, 0.72], cl);
-    cena = <Bolinha p={[0.1, gy, 1.0]} s={0.085} cor="#4aa8ff" />;
-    baloes.push({txt: '?!', f0: 3, s: [0.5, 0.2], cor: 'v', tam: 2.0});
-  } else if (fase === 'suor') {
-    cam = [interpolate(k, [0, 1], [2.5, -2.5]) + mao(0.02), 0.4, 9.4]; alvo = [0, 0, 0];
-    const molha = interpolate(f, [6, dur - 20], [0, 1], cl);
-    const sumiu = interpolate(f, [10, dur - 16], [1, 0], cl);
-    cena = (
-      <group>
-        <Casca r={0.8} cor={molha > 0.3 ? '#6fb8ff' : BRANCO} op={0.32} y={TY} />
-        <Casca r={0.98} cor={LARANJA} op={0.16} y={TY} />
-        <Casca r={1.16} cor={AZUL} op={0.18} y={TY} />
-        {Array.from({length: 26}, (_, i) => {
-          if (i / 26 > sumiu) return null;
-          const a = (i / 26) * Math.PI * 2 * 2.3, rr = 0.88 + (i % 2) * 0.15;
-          return <Bolinha key={i} p={[Math.cos(a) * rr * 0.95, TY + Math.sin(a) * rr * 1.12, 0.35 * Math.cos(a * 1.7)]} s={0.09} cor="#9ed8ff" />;
-        })}
-        {Array.from({length: 14}, (_, i) => { const a = (i / 14) * Math.PI * 2, c2 = ((f * 0.04 + i * 0.29) % 1); return <Bolinha key={'g' + i} p={[Math.cos(a) * 0.7, TY + Math.sin(a) * 0.82 - c2 * 0.15, 0.55]} s={0.09 + molha * 0.05} cor="#2f8fff" op={molha} />; })}
-        {Array.from({length: 10}, (_, i) => { const a = (i / 10) * Math.PI * 2, c2 = ((f * 0.035 + i * 0.41) % 1) * molha; return <Calor key={'h' + i} x={Math.cos(a) * (0.95 + c2 * 2.4)} y={TY + Math.sin(a) * (1.1 + c2 * 2.6)} z={0.4} rot={a - Math.PI / 2} esc={0.6} op={molha * (1 - c2)} />; })}
-      </group>
-    );
-    baloes.push({txt: 'SUOR = INIMIGO', f0: 8, s: [0.5, 0.17], cor: 'v', tam: 1.05});
-  } else if (fase === 'seca') {
-    cam = [interpolate(k, [0, 1], [-2.5, 2.5]) + mao(0.02), 0.4, 9.2]; alvo = [0, 0, 0];
-    const seca = interpolate(f, [6, dur - 12], [0, 1], cl);
-    cena = (
-      <group>
-        <Casca r={0.8} cor={seca > 0.5 ? BRANCO : '#6fb8ff'} op={0.32} y={TY} />
-        <Casca r={0.98} cor={LARANJA} op={0.16} y={TY} />
-        <Casca r={1.16} cor={AZUL} op={0.18} y={TY} />
-        {Array.from({length: 22}, (_, i) => {
-          if (i / 22 > seca) return null;
-          const a = (i / 22) * Math.PI * 2 * 2.3, rr = 0.88 + (i % 2) * 0.15;
-          return <Bolinha key={i} p={[Math.cos(a) * rr * 0.95, TY + Math.sin(a) * rr * 1.12, 0.35 * Math.cos(a * 1.7)]} s={0.09} cor="#9ed8ff" />;
-        })}
-        {Array.from({length: 14}, (_, i) => { const a = (i / 14) * Math.PI * 2, c2 = ((f * 0.05 + i * 0.29) % 1); return <Bolinha key={'g' + i} p={[Math.cos(a) * (0.75 + c2 * 2.0), TY + Math.sin(a) * (0.85 + c2 * 2.2), 0.6]} s={0.09 * (1 - c2 * 0.5)} cor="#2f8fff" op={(1 - seca * 0.7) * (1 - c2)} />; })}
-      </group>
-    );
-    baloes.push({txt: 'TIRA O SUOR', f0: 6, s: [0.5, 0.17], cor: 'g', tam: 1.1});
+    cam = [tr, PY + 0.78, interpolate(k, [0, 1], [5.2, 3.4])]; alvo = [0, PY + 0.7, 0];
+    const gy = interpolate(f, [4, dur], [PY + 0.95, PY + 0.45], cl);
+    cena = <Bolinha p={[0.12, gy, 1.02]} s={0.07} cor="#4aa8ff" />;
+    baloes.push({txt: '?!', f0: e('b1', 3), s: [0.5, 0.2], cor: 'v', tam: 2.0});
+  } else if (fase === 'macro_suor' || fase === 'macro_seca') {
+    macro = true; mostraPers = false;
+    const suor = fase === 'macro_suor';
+    const t = interpolate(f, [0, dur - 6], [0, 1], {...cl, easing: Easing.out(Easing.cubic)});
+    cam = [interpolate(t, [0, 1], [1.5, 0]) + mao(0.02), interpolate(t, [0, 1], [-2.5, -0.2]), interpolate(t, [0, 1], [20, 13.2])]; alvo = [0, 0, 0];
+    const prog = interpolate(f, [e('b1', 8), dur - 10], [0, 1], cl);
+    cena = <Corte f={f} modo={suor ? 'suor' : 'seca'} prog={prog} bolhas={bolhas} />;
+    if (suor) baloes.push({txt: 'SUOR = INIMIGO', f0: e('b1', 8), s: [0.5, 0.15], cor: 'v', tam: 1.05}, {txt: 'SEM AR, NÃO ISOLA', f0: e('b2', 34), s: [0.5, 0.86], cor: 'b', tam: 0.9});
+    else baloes.push({txt: 'TIRA O SUOR', f0: e('b1', 8), s: [0.5, 0.15], cor: 'g', tam: 1.1}, {txt: 'O AR VOLTA', f0: e('b2', 34), s: [0.5, 0.86], cor: 'g', tam: 0.95});
   }
   if (pers) posar(pers, pose);
+  if (roupa) { roupa.camada(0, c1); roupa.camada(1, c2); roupa.camada(2, c3); }
   const projeta = (v: THREE.Vector3): [number, number] => {
     const c = new THREE.PerspectiveCamera(40, width / height, 0.05, 400);
     c.position.set(...cam); c.lookAt(...alvo); c.updateMatrixWorld(true);
     const p = v.clone().project(c);
     return [p.x * 0.5 + 0.5, -p.y * 0.5 + 0.5];
   };
-  const pronta = pronto && !!pers;
-  const fundo = 'linear-gradient(180deg,#9fdcff 0%,#cdeeff 45%,#f1fbff 100%)';
+  const pronta = pronto && !!pers && !!roupa;
+  const fundo = macro ? 'linear-gradient(180deg,#bfe6ff 0%,#e7f6ff 100%)' : 'linear-gradient(180deg,#9fdcff 0%,#cdeeff 45%,#f1fbff 100%)';
   return (
     <div style={{position: 'absolute', inset: 0, background: fundo}}>
       <ThreeCanvas width={width} height={height} gl={{alpha: true}} camera={{fov: 40, position: cam, near: 0.05, far: 400}}>
@@ -182,15 +192,19 @@ export const FrioToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
         <Ambiente tex={tex.ceu_entardecer_hdri} fundo={false} forca={0.45} />
         <hemisphereLight args={['#ffffff', '#b6d8ff', 1.7]} />
         <directionalLight position={[6, 10, 14]} intensity={2.0} color="#ffffff" />
-        {/* chão de neve, montanhas e pinheiros de desenho ao fundo */}
-        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -3.6, -2]}><planeGeometry args={[80, 40]} /><meshStandardMaterial color="#ffffff" flatShading /></mesh>
-        {[[-7, -1.2, -9, 4.2], [6.5, -0.8, -11, 5.2], [-1.5, -1.6, -13, 4.6]].map(([x, y, z, s], i) => <mesh key={i} position={[x, y, z]}><coneGeometry args={[s, s * 1.6, 5]} /><meshStandardMaterial color={i % 2 ? '#bcd9f5' : '#d3e6fa'} flatShading /></mesh>)}
-        {[[-4.6, -3.1, -4], [4.8, -3.1, -5], [-5.8, -3.1, -7], [6.2, -3.1, -8]].map(([x, y, z], i) => (
-          <group key={i} position={[x, y, z]}><mesh position={[0, 0.5, 0]}><cylinderGeometry args={[0.15, 0.2, 1, 8]} /><meshStandardMaterial color="#8b5a2b" flatShading /></mesh><mesh position={[0, 1.7, 0]}><coneGeometry args={[0.9, 2.2, 8]} /><meshStandardMaterial color="#2fa66a" flatShading /></mesh><mesh position={[0, 2.1, 0]}><coneGeometry args={[0.55, 1.2, 8]} /><meshStandardMaterial color="#e8f6ff" flatShading /></mesh></group>
-        ))}
-        {neve.map(([x, y, z, r, v], i) => <mesh key={i} position={[x + Math.sin(f * 0.05 + i) * 0.3, ((y - f * v * 1.6) % 14 + 14) % 14 - 7, z]}><sphereGeometry args={[r, 6, 6]} /><meshBasicMaterial color="#ffffff" /></mesh>)}
+        {!macro && (
+          <group>
+            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, -2]}><planeGeometry args={[80, 40]} /><meshStandardMaterial color="#ffffff" flatShading /></mesh>
+            {Array.from({length: 14}, (_, i) => <mesh key={'pg' + i} rotation={[-Math.PI / 2, 0, 0]} position={[(random('fx' + i) - 0.5) * 4, 0.01, (random('fz' + i) - 0.3) * 2.5]}><circleGeometry args={[0.16, 10]} /><meshStandardMaterial color="#c9dff2" /></mesh>)}
+            {[[-7, 2.2, -9, 4.2], [6.5, 2.6, -11, 5.2], [-1.5, 2.3, -13, 4.6]].map(([x, y, z, s], i) => <mesh key={i} position={[x, y, z]}><coneGeometry args={[s, s * 1.6, 5]} /><meshStandardMaterial color={i % 2 ? '#bcd9f5' : '#d3e6fa'} flatShading /></mesh>)}
+            {[[-4.6, 0, -4], [4.8, 0, -5], [-5.8, 0, -7], [6.2, 0, -8]].map(([x, y, z], i) => (
+              <group key={i} position={[x, y, z]}><mesh position={[0, 0.5, 0]}><cylinderGeometry args={[0.15, 0.2, 1, 8]} /><meshStandardMaterial color="#8b5a2b" flatShading /></mesh><mesh position={[0, 1.7, 0]}><coneGeometry args={[0.9, 2.2, 8]} /><meshStandardMaterial color="#2fa66a" flatShading /></mesh><mesh position={[0, 2.1, 0]}><coneGeometry args={[0.55, 1.2, 8]} /><meshStandardMaterial color="#e8f6ff" flatShading /></mesh></group>
+            ))}
+            {neve.map(([x, y, z, r, v], i) => <mesh key={i} position={[x + Math.sin(f * 0.05 + i) * 0.3, ((y - f * v * 1.6) % 14 + 14) % 14 - 3, z]}><sphereGeometry args={[r, 6, 6]} /><meshBasicMaterial color="#ffffff" /></mesh>)}
+          </group>
+        )}
         {cena}
-        {fase !== 'globo' && pers && <group position={[px + tremor, py, 0.2]} scale={sc} rotation={[0, rotY, 0]}><primitive object={pers.cena} /></group>}
+        {mostraPers && pers && <group position={[px + treme, PY + bob, 0.2]} rotation={[0, rotY, 0]}><primitive object={pers.cena} /></group>}
       </ThreeCanvas>
       <Baloes lista={baloes} f={f} fps={fps} projeta={projeta} />
       <Cinema />
