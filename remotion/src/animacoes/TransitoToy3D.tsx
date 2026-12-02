@@ -265,7 +265,7 @@ export const TransitoToy3D: React.FC<{fase: string; dur: number; eventos: Record
         if (verde) c.corpo.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh && (m.material as any).name === 'Mat.1_3') (m.material as THREE.MeshStandardMaterial).color = new THREE.Color('#1fd05a'); });
       });
       const ang = interpolate(k, [0, 1], [0.6, 2.2]);
-      const alt = interpolate(k, [0, 1], [125, 82]);
+      const alt = interpolate(k, [0, 1], [102, 78]);
       cam = [Math.cos(ang) * 18, alt, Math.sin(ang) * 18];
       alvo = [R * Math.cos(th7) * 0.2 * k, 0, R * Math.sin(th7) * 0.2 * k];
       baloes.push({txt: 'UM CARRO SUAVE', f0: 6, w: new THREE.Vector3(R * Math.cos(th7), 4, R * Math.sin(th7)), cor: 'g', tam: 1.1}, {txt: 'A ONDA SOME', f0: 24, s: [0.5, 0.88], cor: 'g', tam: 1.1});
@@ -317,7 +317,6 @@ export const TransitoToy3D: React.FC<{fase: string; dur: number; eventos: Record
         {fase === 'anel' && (
           <group>
             {Array.from({length: 16}, (_, i) => { const a = (i / 16) * Math.PI * 2; const r = 31 + (i % 3) * 5; return i % 2 ? <Arvore key={i} x={Math.cos(a) * r} z={Math.sin(a) * r} s={1 + (i % 3) * 0.2} /> : <ArvoreRedonda key={i} x={Math.cos(a) * r} z={Math.sin(a) * r} s={1 + (i % 3) * 0.15} />; })}
-            {casas.slice(0, 5).map((c, i) => { const a = (i / 5) * Math.PI * 2 + 0.4; return <primitive key={'ac' + i} object={c} position={[Math.cos(a) * 44, 0, Math.sin(a) * 44]} rotation={[0, -a + Math.PI / 2, 0]} />; })}
             {[[-26, -18], [24, 22], [-20, 26], [27, -16]].map(([x, z], i) => <Poste key={'ap' + i} x={x} z={z} />)}
           </group>
         )}

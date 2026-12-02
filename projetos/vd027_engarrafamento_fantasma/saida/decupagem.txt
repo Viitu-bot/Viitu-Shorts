@@ -1,14 +1,14 @@
 # Decupagem vd027_engarrafamento_fantasma — formato motivo_oculto — música jogo_antigo/misterio/masmorra_kevin_macleod.mp3
 1. 0.0-2.2s [GANCHO] "Esse" — pixabay_140078.mp4 @4.0s — drone: mar de luzes de freio de um engarrafamento noturno, câmera avançando — sons: ['carro_marcha_lenta.mp3 @4.8s']
-2. 2.2-4.1s [INÍCIO] "Não teve" — 3D transito3d — 3D: o personagem do canal no volante, parado no trânsito, olhando pra frente sem entender (rosto/olhos no centro); câmera empurra devagar — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/carro_marcha_lenta.mp3']
-3. 4.1-5.9s [INÍCIO] "mesmo" — 3D transito3d — 3D: câmera alta atrás da fila; os carros param um a um, a pista à frente está livre — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/freio_pneu.mp3', 'assets/sfx/carro_freio_forte.mp3']
-4. 5.9-7.5s [MEIO] "Um" — 3D transito3d — 3D: câmera baixa colada na lanterna; a luz de freio acende e o carro dá o PULINHO (frente mergulha, traseira sobe, quica 2x e assenta) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/freio_pneu.mp3']
-5. 7.5-9.0s [MEIO] "O de trás" — 3D transito3d — 3D: 3/4 traseiro elevado; o carro de trás freia MAIS forte (mergulho e quique maiores) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/carro_freio_forte.mp3']
-6. 9.0-10.5s [MEIO] "lá atrás" — 3D transito3d — 3D: as luzes vermelhas acendem uma a uma e a onda de freadas CHEGA na câmera; cada carro pula — sons: ['assets/sfx/tensao.mp3', 'assets/sfx/carro_freio_forte.mp3']
-7. 10.5-11.7s [MEIO] "Mas" — 3D transito3d — 3D (degrau colado): o 1º carro ACELERA e sai livre; o personagem do canal dá de ombros no volante (reação) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/carro_acelera.mp3']
-8. 11.7-13.4s [MEIO] "a freada" — 3D transito3d — 3D: câmera voa para trás junto com a onda vermelha que anda contra o fluxo; carros pulando em sequência — sons: ['assets/sfx/gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3', 'assets/sfx/freio_pneu.mp3']
+2. 2.2-4.1s [INÍCIO] "Não teve" — 3D transitotoy3d — 3D: o personagem do canal no volante, parado no trânsito, olhando pra frente sem entender (rosto/olhos no centro); câmera empurra devagar — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/carro_marcha_lenta.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+3. 4.1-5.9s [INÍCIO] "mesmo" — 3D transitotoy3d — 3D: câmera alta atrás da fila; os carros param um a um, a pista à frente está livre — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/freio_pneu.mp3', 'assets/sfx/carro_freio_forte.mp3']
+4. 5.9-7.5s [MEIO] "Um" — 3D transitotoy3d — 3D: câmera baixa colada na lanterna; a luz de freio acende e o carro dá o PULINHO (frente mergulha, traseira sobe, quica 2x e assenta) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/freio_pneu.mp3']
+5. 7.5-9.0s [MEIO] "O de trás" — 3D transitotoy3d — 3D: 3/4 traseiro elevado; o carro de trás freia MAIS forte (mergulho e quique maiores) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/carro_freio_forte.mp3']
+6. 9.0-10.5s [MEIO] "lá atrás" — 3D transitotoy3d — 3D: as luzes vermelhas acendem uma a uma e a onda de freadas CHEGA na câmera; cada carro pula — sons: ['assets/sfx/tensao.mp3', 'assets/sfx/carro_freio_forte.mp3']
+7. 10.5-11.7s [MEIO] "Mas" — 3D transitotoy3d — 3D (degrau colado): o 1º carro ACELERA e sai livre; o personagem do canal dá de ombros no volante (reação) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/carro_acelera.mp3']
+8. 11.7-13.4s [MEIO] "a freada" — 3D transitotoy3d — 3D: câmera voa para trás junto com a onda vermelha que anda contra o fluxo; carros pulando em sequência — sons: ['assets/sfx/gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3', 'assets/sfx/freio_pneu.mp3']
 9. 13.4-15.3s [MEIO] "Num teste" — zenodo_anel_derendingen.mp4 @3.0s — drone sobre a pista circular do experimento de engarrafamento fantasma (TV suíça SRF) — sons: ['carro_marcha_lenta.mp3 @4.0s']
-10. 15.3-16.5s [MEIO] "amorteceu" — 3D transito3d — 3D: o anel de cima em órbita descendo; o carro VERDE anda suave e a onda vermelha se desmancha ao redor dele — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+10. 15.3-16.5s [MEIO] "amorteceu" — 3D transitotoy3d — 3D: o anel de cima em órbita descendo; o carro VERDE anda suave e a onda vermelha se desmancha ao redor dele — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
 11. 16.5-18.7s [CTA] "Quem dirige" — pixabay_87884.mp4 @6.0s — viaduto noturno com as luzes fluindo (destrava): relaxa e dá espanto — sons: ['carro_acelera.mp3 @7.0s']
 12. 18.7-20.3s [FINAL] "Quem se inscreve" — pixabay_140078.mp4 @4.0s — LOOP: volta ao mar de luzes de freio — sons: ['carro_marcha_lenta.mp3 @4.8s']
 
@@ -16,6 +16,8 @@
 ✅ cena 1: carro_marcha_lenta.mp3 — pedido "a car engine idling" → strong (z 3.7)
 ✅ cena 2: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
 ✅ cena 2: carro_marcha_lenta.mp3 — pedido "a car engine idling" → strong (z 3.7)
+✅ cena 2: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 2: tick.mp3 — pedido "a tick" → strong (z 3.4)
 ✅ cena 3: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
 ✅ cena 3: freio_pneu.mp3 — pedido "tires squealing" → strong (z 3.4)
 ⚠️ cena 3: carro_freio_forte.mp3 — pedido "a car braking hard" → plausible (z 3.0); soa como: a balloon squeak, a snare roll
