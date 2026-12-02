@@ -1,7 +1,7 @@
 {
  "voz_db": -15.0,
  "leito_db": -19.1,
- "efeitos_db": -26.8,
+ "efeitos_db": -26.7,
  "mp4": "remotion/out/vd027_engarrafamento_fantasma.mp4",
  "medidas": {
   "musica_sob_voz_db": {
@@ -13,7 +13,7 @@
    "ok": true
   },
   "efeitos_acao_audiveis": {
-   "valor": "22/22",
+   "valor": "24/24",
    "ok": true
   },
   "impacto_virada_db": {
