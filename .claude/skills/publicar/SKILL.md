@@ -57,3 +57,6 @@ Salvar `projetos/<p>/kit_publicacao.txt` E mostrar no chat, nesta ordem:
    (fato conferido, com fonte no arquivo).
 4. CAPA (dono 24/11) — `python3 -m viitu.capa <p> "LINHA 1|LINHA 2"` → `projetos/<p>/capa.jpg` (quadro forte do gancho,
    sem legenda, seta no alvo medido, título de 2–5 palavras no terço de cima). Abrir e conferir; mandar junto com o vídeo.
+
+## PACOTE DE ENTREGA (dono 02/12)
+No fim do /publicar: `python3 -m viitu.pacote <p>` e enviar os 3 arquivos (vídeo + capa + kit) juntos; reenviar a capa e o vídeo mesmo que já tenham ido antes, para o dono ter tudo numa mensagem só.

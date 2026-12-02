@@ -132,3 +132,6 @@ novo (segundos, sem novo render). Gemini fora do fluxo: só com `--gemini` (2ª 
 ## ENTREGA AO DONO (vd026, 01/12)
 Mandar SEMPRE juntos: o mp4, a `capa.jpg` (olhada antes: precisa mostrar o sujeito) e o `kit_publicacao.txt`. Render longo: ficar na mesma vez
 acompanhando (a máquina reinicia quando eu fico parado e mata o render em segundo plano). Cena real nova: medir o rosto no arquivo ORIGINAL antes de `foco`/`alvo`.
+
+## PACOTE DE ENTREGA (dono 02/12)
+Antes de mandar qualquer vídeo ao dono: `python3 -m viitu.pacote <p>` e enviar SEMPRE os 3 arquivos juntos (vídeo + capa.jpg + kit_publicacao.txt) numa só chamada de SendUserFile. Faltou algum = não entregar.

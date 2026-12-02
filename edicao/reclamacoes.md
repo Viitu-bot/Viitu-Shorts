@@ -86,3 +86,6 @@ Erros que custaram horas, e o que trava cada um:
 4. **Raio-X com músculo solto no ar**: posição do osso lida duas vezes com a altura do grupo (só aparecia no render em sequência, não no still). → testar 3D em sequência (`remotion render --frames=0-N` de 4 quadros), não só em still.
 5. **Capa sem o porco / metade cinza** e **kit TXT esquecido** na entrega. → conferir a capa ANTES de mandar e mandar SEMPRE vídeo + capa + kit_publicacao.txt juntos.
 6. Retrabalho de roteiro/storyboard antes disso (#36) já virou molde, linter e R20/R21.
+
+## #38 — vd027, 02/12: "faltou a capa, e antes tinha faltado o kit de postagem… não quero erros assim"
+Entregas incompletas (vídeo sem capa; vídeo sem kit). → `viitu/pacote.py` (`python3 -m viitu.pacote <p>`): confere vídeo + capa + kit e imprime os 3 caminhos; roda no fim do `viitu.pipeline final` e é exigido em /editar e /publicar. Entrega = SEMPRE os 3 arquivos juntos.

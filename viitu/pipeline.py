@@ -68,6 +68,8 @@ def final(p: str, titulo: str, cena: int = 0, t: float = 0.6) -> None:
     _rodar("3/4 capa", [PY, "-m", "viitu.capa", p, titulo, "--cena", str(cena), "--t", str(t), "--zoom", "1.0"], barra=None)
     shutil.copy(RAIZ / "remotion" / "out" / f"{p}.mp4", pasta / f"{p}.mp4")
     print(f"\n✅ 4/4 PRONTO: projetos/{p}/{p}.mp4 · capa.jpg · kit_publicacao.txt — olhar a prancha e a capa e mandar ao dono.")
+    import subprocess, sys as _s
+    subprocess.run([_s.executable, "-m", "viitu.pacote", p])
 
 
 if __name__ == "__main__":
