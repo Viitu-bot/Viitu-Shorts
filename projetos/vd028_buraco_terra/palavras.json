@@ -1,0 +1,347 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.181
+ },
+ {
+  "palavra": "buraco",
+  "inicio": 0.218,
+  "fim": 0.58
+ },
+ {
+  "palavra": "atravessa",
+  "inicio": 0.653,
+  "fim": 1.015
+ },
+ {
+  "palavra": "a",
+  "inicio": 1.051,
+  "fim": 1.088
+ },
+ {
+  "palavra": "Terra,",
+  "inicio": 1.16,
+  "fim": 1.74
+ },
+ {
+  "palavra": "e",
+  "inicio": 1.776,
+  "fim": 1.813
+ },
+ {
+  "palavra": "a",
+  "inicio": 1.849,
+  "fim": 1.885
+ },
+ {
+  "palavra": "queda",
+  "inicio": 1.967,
+  "fim": 2.257
+ },
+ {
+  "palavra": "é",
+  "inicio": 2.338,
+  "fim": 2.411
+ },
+ {
+  "palavra": "grátis.",
+  "inicio": 2.483,
+  "fim": 3.027
+ },
+ {
+  "palavra": "No",
+  "inicio": 3.109,
+  "fim": 3.181
+ },
+ {
+  "palavra": "meio,",
+  "inicio": 3.254,
+  "fim": 3.616
+ },
+ {
+  "palavra": "você",
+  "inicio": 3.689,
+  "fim": 3.906
+ },
+ {
+  "palavra": "passa",
+  "inicio": 3.979,
+  "fim": 4.196
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.232,
+  "fim": 4.269
+ },
+ {
+  "palavra": "28",
+  "inicio": 4.35,
+  "fim": 4.568
+ },
+ {
+  "palavra": "mil",
+  "inicio": 4.64,
+  "fim": 5.148
+ },
+ {
+  "palavra": "quilômetros",
+  "inicio": 5.229,
+  "fim": 5.737
+ },
+ {
+  "palavra": "por",
+  "inicio": 5.809,
+  "fim": 5.882
+ },
+ {
+  "palavra": "hora.",
+  "inicio": 5.954,
+  "fim": 6.317
+ },
+ {
+  "palavra": "Passando",
+  "inicio": 6.389,
+  "fim": 6.679
+ },
+ {
+  "palavra": "do",
+  "inicio": 6.752,
+  "fim": 6.824
+ },
+ {
+  "palavra": "centro,",
+  "inicio": 6.906,
+  "fim": 7.268
+ },
+ {
+  "palavra": "a",
+  "inicio": 7.305,
+  "fim": 7.341
+ },
+ {
+  "palavra": "gravidade",
+  "inicio": 7.413,
+  "fim": 7.848
+ },
+ {
+  "palavra": "te",
+  "inicio": 7.921,
+  "fim": 7.993
+ },
+ {
+  "palavra": "freia",
+  "inicio": 8.066,
+  "fim": 8.356
+ },
+ {
+  "palavra": "e",
+  "inicio": 8.437,
+  "fim": 8.51
+ },
+ {
+  "palavra": "você",
+  "inicio": 8.582,
+  "fim": 8.8
+ },
+ {
+  "palavra": "sobe.",
+  "inicio": 8.872,
+  "fim": 9.307
+ },
+ {
+  "palavra": "Em",
+  "inicio": 9.38,
+  "fim": 9.452
+ },
+ {
+  "palavra": "uns",
+  "inicio": 9.525,
+  "fim": 9.597
+ },
+ {
+  "palavra": "42",
+  "inicio": 9.67,
+  "fim": 10.178
+ },
+ {
+  "palavra": "minutos,",
+  "inicio": 10.25,
+  "fim": 10.758
+ },
+ {
+  "palavra": "você",
+  "inicio": 10.83,
+  "fim": 10.975
+ },
+ {
+  "palavra": "chega",
+  "inicio": 11.048,
+  "fim": 11.265
+ },
+ {
+  "palavra": "parado",
+  "inicio": 11.338,
+  "fim": 11.773
+ },
+ {
+  "palavra": "do",
+  "inicio": 11.845,
+  "fim": 11.918
+ },
+ {
+  "palavra": "outro",
+  "inicio": 11.999,
+  "fim": 12.18
+ },
+ {
+  "palavra": "lado.",
+  "inicio": 12.253,
+  "fim": 12.688
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 12.769,
+  "fim": 12.951
+ },
+ {
+  "palavra": "tem",
+  "inicio": 13.023,
+  "fim": 13.168
+ },
+ {
+  "palavra": "um",
+  "inicio": 13.204,
+  "fim": 13.241
+ },
+ {
+  "palavra": "porém:",
+  "inicio": 13.313,
+  "fim": 13.821
+ },
+ {
+  "palavra": "o",
+  "inicio": 13.857,
+  "fim": 13.893
+ },
+ {
+  "palavra": "ar",
+  "inicio": 13.966,
+  "fim": 14.111
+ },
+ {
+  "palavra": "lá",
+  "inicio": 14.183,
+  "fim": 14.256
+ },
+ {
+  "palavra": "embaixo",
+  "inicio": 14.328,
+  "fim": 14.763
+ },
+ {
+  "palavra": "vira",
+  "inicio": 14.836,
+  "fim": 14.981
+ },
+ {
+  "palavra": "parede.",
+  "inicio": 15.062,
+  "fim": 15.715
+ },
+ {
+  "palavra": "Com",
+  "inicio": 15.787,
+  "fim": 15.86
+ },
+ {
+  "palavra": "o",
+  "inicio": 15.896,
+  "fim": 15.932
+ },
+ {
+  "palavra": "ar,",
+  "inicio": 16.005,
+  "fim": 16.295
+ },
+ {
+  "palavra": "você",
+  "inicio": 16.392,
+  "fim": 16.585
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 16.666,
+  "fim": 16.884
+ },
+ {
+  "palavra": "chega:",
+  "inicio": 16.956,
+  "fim": 17.464
+ },
+ {
+  "palavra": "para",
+  "inicio": 17.546,
+  "fim": 17.654
+ },
+ {
+  "palavra": "no",
+  "inicio": 17.736,
+  "fim": 17.845
+ },
+ {
+  "palavra": "centro",
+  "inicio": 17.917,
+  "fim": 18.207
+ },
+ {
+  "palavra": "da",
+  "inicio": 18.28,
+  "fim": 18.352
+ },
+ {
+  "palavra": "Terra.",
+  "inicio": 18.388,
+  "fim": 18.86
+ },
+ {
+  "palavra": "E",
+  "inicio": 18.884,
+  "fim": 18.908
+ },
+ {
+  "palavra": "você,",
+  "inicio": 18.932,
+  "fim": 19.44
+ },
+ {
+  "palavra": "pularia",
+  "inicio": 19.476,
+  "fim": 19.802
+ },
+ {
+  "palavra": "nesse",
+  "inicio": 19.875,
+  "fim": 20.02
+ },
+ {
+  "palavra": "buraco?",
+  "inicio": 20.092,
+  "fim": 20.6
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 20.672,
+  "fim": 20.962
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 20.998,
+  "fim": 21.325
+ },
+ {
+  "palavra": "porque",
+  "inicio": 21.397,
+  "fim": 21.905
+ }
+]

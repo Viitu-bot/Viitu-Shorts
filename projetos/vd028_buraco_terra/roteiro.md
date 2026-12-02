@@ -2,7 +2,7 @@
 Clima: Especialista de Boteco · ciência "o que acontece se" (tipo 3) · MOLDE STUKA · estilo BRINQUEDO + BALÕES · CTA-ponte = **PERGUNTA** (vd027 foi elogio) · fio condutor: a QUEDA.
 Prova gringa: 171.221.332 views em 34 s (Angelo Motion, 416 mil inscritos, 413x a mediana) — API 24/11.
 
-## ✅ TEXTO FINAL PARA A VOZ (aguardando "ok" do dono)
+## ✅ TEXTO FINAL PARA A VOZ (APROVADO pelo dono 02/12 ao mandar o /clipes)
 Esse buraco atravessa a Terra, e a queda é grátis.
 No meio, você passa de 28 mil quilômetros por hora.
 Passando do centro, a gravidade te freia e você sobe.
