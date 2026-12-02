@@ -46,6 +46,8 @@ def previa(p: str) -> None:
     partes = list(dict.fromkeys(c.get("_parte", "GANCHO") for c in cfg["cenas"]))
     for nome in partes:
         _rodar(f"5/7 parte {nome}", [PY, "-m", "viitu.partes", p, nome], barra=None)
+    if any(c.get("animacao") for c in cfg["cenas"]):
+        _rodar("5b/7 NOTA DA ANIMAÇÃO 3D (vazia · câmera · vivo · balões+som)", [PY, "-m", "viitu.animacao_nota", p])
     _rodar("6/7 som final + SOM MEDIDO", [PY, "-m", "viitu.som_final", p, "--previa"])
     r = subprocess.run([PY, "-c", f"from viitu.entrega import _tarjas; print(_tarjas('{p}'))"], cwd=RAIZ,
                        capture_output=True, text=True).stdout.strip()

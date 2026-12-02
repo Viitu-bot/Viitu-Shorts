@@ -2,29 +2,29 @@
  "previa": "projetos/vd029_siberia/saida/previa.mp4",
  "medidas": {
   "musica_sob_voz_db": {
-   "valor": -14.6,
+   "valor": -14.5,
    "ok": true
   },
   "musica_respira_db": {
-   "valor": 5.3,
+   "valor": 3.6,
    "ok": true
   },
   "efeitos_acao_audiveis": {
-   "valor": "20/27",
+   "valor": "24/27",
    "ok": true
   },
   "impacto_virada_db": {
    "valor": [
-    -0.3
+    -0.5
    ],
    "ok": true
   },
   "efeito_sobre_voz_db": {
-   "valor": -3.2,
+   "valor": -3.1,
    "ok": true
   },
   "ding_frame0_db": {
-   "valor": 4.6,
+   "valor": 4.5,
    "ok": true
   }
  }

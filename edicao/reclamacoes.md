@@ -92,3 +92,6 @@ Entregas incompletas (vídeo sem capa; vídeo sem kit). → `viitu/pacote.py` (`
 
 ## #39 — vd029 "representativo, não demonstrativo" (dono 02/12)
 Camadas eram cascas translúcidas, personagem flutuando, balões sumiam rápido e sem som. Regra: explicar com a COISA REAL no personagem (roupa vestida de verdade), personagem com os pés no chão, ZOOM no detalhe + animação de corte explicando o mecanismo, balões ficam ≥ 1,2 s e entram com som amarrado a um evento (`b1`,`b2`…).
+
+## #40 — vd029 v2: personagem estático, roupa mal-feita, gota colada (dono 02/12)
+Personagem parado, roupa de bolas gigantes, gota por cima do rosto, texto "não esquenta, e segura" (certo: "mas segura"). Regras: (1) personagem SEMPRE com vida (respira, treme, bate os pés, esfrega as mãos, pula quando algo entra) — `vida()` em FrioToy3D; (2) roupa/objeto com medidas do modelo (ossos), acolchoado, acessórios (RoupaFrio.tsx); (3) suor/gota presa no osso da cabeça e escorrendo pela superfície do rosto (`criarGota`); (4) FILTRO DA ANIMAÇÃO `python3 -m viitu.animacao_nota <p>` (vazia · câmera viva · personagem vivo · balões+som, ≥ 75 e nenhum viés zerado) roda dentro do `pipeline previa`; (5) roteiro: conectivo certo entre ideias opostas ("não X, MAS Y").

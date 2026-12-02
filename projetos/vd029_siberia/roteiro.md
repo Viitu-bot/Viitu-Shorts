@@ -3,7 +3,7 @@ Clima: Especialista de Boteco · gente/sobrevivência (tipo 2) · MOLDE STUKA ·
 Prova gringa: 464.633.302 views em 60 s (Ruhi Cenet Documentaries, 20,2 mi inscritos, 57x a mediana) — API 24/11.
 
 ## ✅ TEXTO FINAL PARA A VOZ (APROVADO pelo dono 02/12 ao mandar o /clipes)
-Essa roupa não esquenta, e segura 50 graus negativos.
+Essa roupa não esquenta, mas segura 50 graus negativos.
 A Sibéria tem o lugar mais frio do mundo com gente morando.
 O segredo: ela só prende o ar parado perto do corpo.
 Por isso são três camadas soltas.
@@ -14,7 +14,7 @@ Quem veste camadas engana o frio. Quem se inscreve lembra que
 ## Mapa do espectador
 | # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |
 |---|---|---|---|---|---|
-| 1 | o paradoxo | a roupa não esquenta e segura 50 graus negativos | como assim, não esquenta? | GANCHO | — (abre o fio: o ar) |
+| 1 | o paradoxo | a roupa não esquenta mas segura 50 graus negativos | como assim, não esquenta? | GANCHO | — (abre o fio: o ar) |
 | 2 | o lugar | o lugar mais frio do mundo com gente morando fica na Sibéria | e como essa gente aguenta? | APOSTA | prova que o frio é real, sem responder |
 | 3 | o segredo | ela só prende o ar parado perto do corpo | e como prende bastante ar? | RESPOSTA | responde o "não esquenta": ela só guarda o seu calor no ar |
 | 4 | as camadas | por isso são três camadas soltas | e qual o problema de tanta camada? | RESPOSTA | camadas soltas = mais ar preso (continua o fio do ar) |
@@ -23,7 +23,7 @@ Quem veste camadas engana o frio. Quem se inscreve lembra que
 | 7 | o convite | quem veste camadas engana o frio; quem se inscreve lembra | (o fim emenda no gancho) | CTA | devolve o fio (a roupa que engana o frio) ao espectador; «lembra que» + «essa roupa não esquenta, e segura 50 graus negativos» = UMA frase |
 
 ## Partes
-[GANCHO] Essa roupa não esquenta, e segura 50 graus negativos.
+[GANCHO] Essa roupa não esquenta, mas segura 50 graus negativos.
 [INÍCIO] A Sibéria tem o lugar mais frio do mundo com gente morando.  (aposta: o frio é real, sem responder)
 [MEIO] O segredo: ela só prende o ar parado perto do corpo. Por isso são três camadas soltas.  (resposta, a ~28%)
        Mas tem um porém: suor molha a roupa e ela não isola.  (MAS colado, a ~52%)

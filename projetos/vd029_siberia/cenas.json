@@ -7,7 +7,7 @@
   "gancho_3d": "n/a (gancho real)"
  },
  "impacto_em": [
-  "Mas"
+  "Mas tem"
  ],
  "destaques": [
   "roupa",
@@ -60,7 +60,7 @@
    "velocidade": 0.8
   },
   {
-   "em": "e segura",
+   "em": "segura",
    "clipe": "base_neve.mp4",
    "inicio": 0,
    "manter": true,

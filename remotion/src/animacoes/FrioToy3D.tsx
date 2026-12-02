@@ -6,7 +6,7 @@ import {Ambiente, Camera, Liberar, useTexturas} from './comum3d';
 import {posar, usePersonagem} from './Personagem3D';
 import {Cinema} from './Porco3D';
 import {Baloes, Balao} from './Baloes';
-import {vestirFrio} from './RoupaFrio';
+import {vestirFrio, criarGota, rosto} from './RoupaFrio';
 
 // vd029 v2 (dono 02/12: "muito representativo e não demonstrativo": vestir as camadas NO personagem, dar zoom na roupa e explicar como funciona,
 // personagem com os pés no chão, mais dinamismo, balões que ficam e entram com som). Estilo BRINQUEDO + BALÕES.
@@ -80,6 +80,7 @@ export const FrioToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
   const {tex, pronto, h} = useTexturas(['ceu_entardecer_hdri']);
   const pers = usePersonagem('pers_chibi.glb', 1.7, true, 'padrao');
   const roupa = useMemo(() => (pers ? vestirFrio(pers) : null), [pers]);
+  const gotaSuor = useMemo(() => (pers ? criarGota(pers) : null), [pers]);
   const e = (k: string, d: number) => eventos[k] ?? d;
   const k = interpolate(f, [0, dur], [0, 1], suave);
   const neve = useMemo(() => Array.from({length: 90}, (_, i) => [(random('nx' + i) - 0.5) * 16, random('ny' + i) * 14, -3 + random('nz' + i) * 6, 0.04 + random('nr' + i) * 0.07, 0.04 + random('ns' + i) * 0.06] as [number, number, number, number, number]), []);
@@ -93,14 +94,32 @@ export const FrioToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
   let px = 0, rotY = 0, treme = 0, mostraPers = true, macro = false;
   let c1 = 0, c2 = 0, c3 = 0;                                   // progresso de cada camada (0 = sem roupa, 1 = vestida)
   const mao = (a: number) => Math.sin(f * 1.5) * a;
+  let dy = 0, vapor = true;
+  // VIDA do personagem (dono 02/12: "sempre estático… não parece vivo"): respira, treme de frio, bate os pés, esfrega as mãos, olha em volta.
+  const vida = (modo: string): Record<string, [number, number, number]> => {
+    const sh = (a: number) => Math.sin(f * 2.9) * a, rsp = Math.sin(f * 0.18) * 0.03;
+    const L = Math.max(0, Math.sin(f * 0.42)), R = Math.max(0, -Math.sin(f * 0.42));
+    dy = Math.abs(Math.sin(f * 0.42)) * 0.035;
+    const rub = Math.sin(f * 0.9) * 0.2;
+    if (modo === 'tada') {
+      const pops = [e('b1', 4), e('b2', 20), e('b3', 36)].map((t) => { const u = f - t; return u > 0 && u < 12 ? Math.sin((u / 12) * Math.PI) * 0.12 : 0; });
+      dy = pops[0] + pops[1] + pops[2];
+      return {'LeftArm': [-0.2, 0, 0.65 + dy * 2], 'RightArm': [-0.2, 0, -0.65 - dy * 2], 'LeftForeArm': [-0.5, 0, 0], 'RightForeArm': [-0.5, 0, 0], 'Spine1': [rsp, Math.sin(f * 0.12) * 0.12, 0], 'Head 05': [0.05, Math.sin(f * 0.15) * 0.3, Math.sin(f * 0.11) * 0.08], 'LeftUpLeg': [-0.5 * L, 0, 0], 'LeftLeg ': [0.7 * L, 0, 0], 'RightUpLeg': [-0.5 * R, 0, 0], 'RightLeg ': [0.7 * R, 0, 0]};
+    }
+    if (modo === 'gota') {
+      dy = 0;
+      return {'LeftArm': [-0.9 + sh(0.03), 0, -0.3], 'RightArm': [-0.9 + sh(0.03), 0, 0.3], 'LeftForeArm': [-1.7, 0, 0], 'RightForeArm': [-1.7, 0, 0], 'Spine1': [0.06 + rsp, 0, sh(0.02)], 'Head 05': [0.12 + Math.min(1, f / 18) * 0.12, 0, Math.sin(f * 0.2) * 0.05]};
+    }
+    return {'LeftArm': [-0.85, 0, -0.35], 'RightArm': [-0.85, 0, 0.35], 'LeftForeArm': [-1.6 + rub, 0, 0], 'RightForeArm': [-1.6 - rub, 0, 0], 'Spine1': [0.05 + rsp, 0, sh(0.03)], 'Head 05': [0.06, Math.sin(f * 0.1) * 0.35, sh(0.04)], 'LeftUpLeg': [-0.5 * L, 0, 0], 'LeftLeg ': [0.7 * L, 0, 0], 'RightUpLeg': [-0.5 * R, 0, 0], 'RightLeg ': [0.7 * R, 0, 0]};
+  };
   const bob = Math.abs(Math.sin(f * 0.25)) * 0.02;
 
   if (fase === 'vestido') {
-    c1 = c2 = c3 = 1; px = 1.05; treme = Math.sin(f * 2.4) * 0.025;
+    c1 = c2 = c3 = 1; px = 0.75; treme = Math.sin(f * 2.4) * 0.025;
     const temp = Math.round(interpolate(f, [e('b1', 4), dur - 8], [0, -50], {...cl, easing: Easing.in(Easing.quad)}));
     const frac = interpolate(f, [e('b1', 4), dur - 8], [0.62, 0.05], {...cl, easing: Easing.in(Easing.quad)});
-    pose = {'RightArm': [0, 0, -0.55], 'LeftArm': [0, 0, 0.55]};
-    cam = [interpolate(k, [0, 1], [-1.6, 0.6]) + mao(0.015), interpolate(k, [0, 1], [0.5, 1.35]), interpolate(k, [0, 1], [5.2, 9.5])]; alvo = [0.3, interpolate(k, [0, 1], [0.5, 1.05]), 0];
+    pose = vida('treme');
+    cam = [interpolate(k, [0, 1], [-0.1, 0.1]) + mao(0.015), interpolate(k, [0, 1], [0.8, 1.35]), interpolate(k, [0, 1], [5.6, 9.0])]; alvo = [0.1, interpolate(k, [0, 1], [0.8, 1.0]), 0];
     cena = (
       <group position={[-1.5, 0, 0]} scale={0.62}>
         <mesh position={[0, 2.8, 0]}><cylinderGeometry args={[0.45, 0.45, 5.6, 20]} /><meshStandardMaterial color="#ffffff" transparent opacity={0.28} depthWrite={false} /></mesh>
@@ -110,6 +129,12 @@ export const FrioToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
       </group>
     );
     baloes.push({txt: `${temp} °C`, f0: e('b1', 4), s: [0.5, 0.2], cor: 'b', tam: 1.5 + (Math.abs(temp) / 50) * 0.6});
+  } else if (fase === 'teste') {
+    c1 = eventos.c >= 1 ? 1 : 0; c2 = eventos.c >= 2 ? 1 : 0; c3 = eventos.c >= 3 ? 1 : 0; rotY = (eventos.ry ?? 0) / 100;
+    const PP: Record<number, any> = {1: {'LeftArm': [-1.2, 0, 0.3]}, 2: {'LeftForeArm': [-1.5, 0, 0]}, 3: {'LeftUpLeg': [-0.6, 0, 0]}, 4: {'Head': [0.3, 0, 0], 'Spine': [0.25, 0, 0]}, 5: {'LeftArm': [0, 0, 1.0]}, 6: {'LeftArm': [0, 1.0, 0]}, 7: {'Head': [0, 0.5, 0]}, 8: {'Head': [0, 0, 0.3]}};
+    pose = PP[eventos.p ?? 0] ?? {};
+    if (gotaSuor && eventos.g !== undefined) { const t = eventos.g / 100, y = 0.96 - t * 0.38, x = 0.17; gotaSuor.pos(x, y, rosto(x, y) + 0.005, 0.02, 1.4); }
+    cam = [0, PY + (eventos.y ?? 0) / 100, (eventos.z ?? 450) / 100]; alvo = [0, PY + (eventos.y ?? 0) / 100, 0];
   } else if (fase === 'globo') {
     mostraPers = false;
     const rot = interpolate(f, [0, dur - 8], [Math.PI * 3.2, 0.9], {...cl, easing: Easing.out(Easing.cubic)});
@@ -131,7 +156,7 @@ export const FrioToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
     );
     baloes.push({txt: 'ONDE MORA GENTE', f0: e('b1', Math.round(dur * 0.45)), s: [0.5, 0.18], cor: 'a', tam: 0.95});
   } else if (fase === 'zoom1') {
-    c1 = c2 = c3 = 1; treme = Math.sin(f * 2.0) * 0.02;
+    c1 = c2 = c3 = 1; vapor = false; treme = Math.sin(f * 2.0) * 0.02; pose = vida('treme');
     const t = interpolate(f, [0, dur - 4], [0, 1], {...cl, easing: Easing.in(Easing.cubic)});
     cam = [interpolate(t, [0, 1], [1.6, 0.1]) + mao(0.01), interpolate(t, [0, 1], [1.6, PY + 0.35]), interpolate(t, [0, 1], [6.5, 2.6])]; alvo = [0, interpolate(t, [0, 1], [1.2, PY + 0.3]), 0];
     cena = (
@@ -153,17 +178,22 @@ export const FrioToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
     const a = (n: string, d: number) => interpolate(f, [e(n, d), e(n, d) + 11], [0, 1], {...cl, easing: Easing.out(Easing.back(1.8))});
     c1 = a('b1', 4); c2 = a('b2', 20); c3 = a('b3', 36);
     treme = c3 > 0.9 ? 0 : Math.sin(f * 2.6) * 0.03;
-    pose = {'RightArm': [0, 0, -0.4], 'LeftArm': [0, 0, 0.4]};
+    pose = vida('tada');
     rotY = interpolate(k, [0, 1], [-0.7, 0.5]);
-    cam = [mao(0.02), interpolate(k, [0, 1], [1.4, 1.1]), interpolate(k, [0, 1], [7.6, 5.8])]; alvo = [0, 0.95, 0];
-    baloes.push({txt: '1ª BASE', f0: e('b1', 4), s: [0.5, 0.66], cor: 'b', tam: 0.85}, {txt: '2ª ISOLANTE', f0: e('b2', 20), s: [0.5, 0.74], cor: 'a', tam: 0.85}, {txt: '3ª CASCA', f0: e('b3', 36), s: [0.5, 0.82], cor: 'g', tam: 0.85});
+    cam = [mao(0.02), interpolate(k, [0, 1], [1.2, 1.0]), interpolate(k, [0, 1], [8.2, 6.6])]; alvo = [0, 0.4, 0];
+    baloes.push({txt: '1ª BASE', f0: e('b1', 4), s: [0.5, 0.7], cor: 'b', tam: 0.85}, {txt: '2ª ISOLANTE', f0: e('b2', 20), s: [0.5, 0.78], cor: 'a', tam: 0.85}, {txt: '3ª CASCA', f0: e('b3', 36), s: [0.5, 0.86], cor: 'g', tam: 0.85});
   } else if (fase === 'gota') {
-    c1 = c2 = c3 = 1;
-    const tr = f < 10 ? Math.sin(f * 2.6) * 0.05 * (1 - f / 10) : 0;
-    cam = [tr, PY + 0.78, interpolate(k, [0, 1], [5.2, 3.4])]; alvo = [0, PY + 0.7, 0];
-    const gy = interpolate(f, [4, dur], [PY + 0.95, PY + 0.45], cl);
-    cena = <Bolinha p={[0.12, gy, 1.02]} s={0.07} cor="#4aa8ff" />;
-    baloes.push({txt: '?!', f0: e('b1', 3), s: [0.5, 0.2], cor: 'v', tam: 2.0});
+    c1 = c2 = c3 = 1; vapor = false;
+    pose = vida('gota');
+    const t = interpolate(f, [3, dur - 2], [0, 1], cl);
+    cam = [interpolate(k, [0, 1], [0.5, -0.1]), PY + interpolate(k, [0, 1], [0.7, 0.62]), interpolate(k, [0, 1], [4.4, 2.9])]; alvo = [0, PY + interpolate(k, [0, 1], [0.66, 0.4]), 0];
+    if (gotaSuor) {
+      const nasce = interpolate(t, [0, 0.22], [0, 1], cl);                             // cresce na testa
+      const desce = interpolate(t, [0.22, 0.85], [0, 1], {...cl, easing: Easing.in(Easing.quad)});    // escorre pela bochecha
+      const y = 0.93 - desce * 0.33, x = 0.17 - desce * 0.03, cai = interpolate(t, [0.85, 1], [0, 1], cl);
+      gotaSuor.pos(x, y - cai * cai * 0.5, rosto(x, Math.max(y, 0.62)) + 0.006 + cai * 0.03, 0.024 * (0.25 + 0.75 * nasce), 1 + desce * 0.9, t > 0);
+    }
+    baloes.push({txt: '?!', f0: e('b1', 3), s: [0.5, 0.17], cor: 'v', tam: 2.0});
   } else if (fase === 'macro_suor' || fase === 'macro_seca') {
     macro = true; mostraPers = false;
     const suor = fase === 'macro_suor';
@@ -204,9 +234,11 @@ export const FrioToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
           </group>
         )}
         {cena}
-        {mostraPers && pers && <group position={[px + treme, PY + bob, 0.2]} rotation={[0, rotY, 0]}><primitive object={pers.cena} /></group>}
+        {!macro && vapor && mostraPers && Array.from({length: 6}, (_, i) => { const c = ((f * 0.03) + i / 6) % 1; return <mesh key={'v' + i} position={[px + 0.02 + c * 0.1, 0.97 + c * 0.12, 0.72 + c * 0.55]}><sphereGeometry args={[0.03 + c * 0.07, 8, 8]} /><meshBasicMaterial color="#ffffff" transparent opacity={0.8 * (1 - c)} /></mesh>; })}
+        {mostraPers && pers && <group position={[px + treme, PY + dy, 0.2]} rotation={[0, rotY, 0]}><primitive object={pers.cena} /></group>}
       </ThreeCanvas>
       <Baloes lista={baloes} f={f} fps={fps} projeta={projeta} />
+      {fase === 'teste' && pers && <div style={{position:'absolute',left:10,top:10,color:'#000',fontSize:22,background:'#fff'}}>{(()=>{const b=pers.ossos.find(o=>o.name.startsWith('Spine1_'))!;const o=b.children[b.children.length-1];const w=new THREE.Vector3(),sc=new THREE.Vector3();o.getWorldPosition(w);o.getWorldScale(sc);const h=pers.ossos.find(o=>o.name.startsWith('Head_05'))!.getWorldPosition(new THREE.Vector3());return `n=${b.children.length} vis=${o.visible} pos=${w.toArray().map(v=>v.toFixed(2))} sc=${sc.toArray().map(v=>v.toFixed(2))} head=${h.y.toFixed(2)}`;})()}</div>}
       <Cinema />
     </div>
   );
