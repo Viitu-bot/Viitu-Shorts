@@ -9,7 +9,7 @@ Passando do centro, a gravidade te freia e você sobe.
 Em uns 42 minutos, você chega parado do outro lado.
 Mas tem um porém: o ar lá embaixo vira parede.
 Com o ar, você nunca chega: para no centro da Terra.
-E você, pularia? Comenta aí, porque
+E você, pularia nesse buraco? Comenta aí, porque
 
 ## Mapa do espectador
 | # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |
@@ -20,7 +20,7 @@ E você, pularia? Comenta aí, porque
 | 4 | a chegada | em uns 42 minutos você chega parado do outro lado | então é só isso? | RESPOSTA | fecha a ida: o tempo e a chegada |
 | 5 | a virada | mas o ar lá embaixo vira parede | e aí, o que muda? | MAS/PAYOFF | contraria a chegada tranquila com um problema novo |
 | 6 | o twist | com ar você nunca chega: para no centro | (o espectador se imagina lá) | TWIST | conclui o "ar vira parede": sem chegar, para no meio |
-| 7 | o convite | — | (o espectador responde; o fim emenda no gancho) | CTA | devolve a QUEDA ao espectador (pularia?); «…porque» + «esse buraco atravessa a Terra, e a queda é grátis» = UMA frase |
+| 7 | o convite | — | (o espectador responde; o fim emenda no gancho) | CTA | devolve a QUEDA ao espectador; «…porque» + «esse buraco atravessa a Terra, e a queda é grátis» = UMA frase |
 
 ## Partes
 [GANCHO] Esse buraco atravessa a Terra, e a queda é grátis.
@@ -28,11 +28,11 @@ E você, pularia? Comenta aí, porque
 [MEIO] Passando do centro, a gravidade te freia e você sobe. Em uns 42 minutos, você chega parado do outro lado.  (resposta + payoff, a ~30%)
        Mas tem um porém: o ar lá embaixo vira parede.  (MAS colado, a ~61%)
        Com o ar, você nunca chega: para no centro da Terra.  (twist)
-[CTA] E você, pularia? Comenta aí, porque  (cta_tipo "pergunta")
+[CTA] E você, pularia nesse buraco? Comenta aí, porque  (cta_tipo "pergunta")
 [FINAL] (loop → «…Comenta aí, porque esse buraco atravessa a Terra, e a queda é grátis.» — UMA frase gramatical, sem eco)
 
 ## Revisor de português (Gemini, 02/12)
-- GRAVES: 0. Aceitos: «Com ar» → «Com o ar»; «E você, pularia nesse buraco?» → «E você, pularia?» (sem repetir «buraco» na emenda do loop).
+- GRAVES: 0. Aceitos: «Com ar» → «Com o ar»; «Com ar» → «Com o ar». O revisor sugeriu cortar «nesse buraco» do CTA, mas «E você, pularia?» vira enchimento (2 cláusulas de ≤2 palavras) e o verificador barra; ficou «E você, pularia nesse buraco?».
 
 ## Marcações
 - impacto_em: "Mas" · destaques: buraco, Terra, grátis, 28 mil, centro, 42 minutos, ar, parede
