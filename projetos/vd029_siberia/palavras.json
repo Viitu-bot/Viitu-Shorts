@@ -1,0 +1,347 @@
+[
+ {
+  "palavra": "Essa",
+  "inicio": 0.0,
+  "fim": 0.228
+ },
+ {
+  "palavra": "roupa",
+  "inicio": 0.304,
+  "fim": 0.531
+ },
+ {
+  "palavra": "não",
+  "inicio": 0.557,
+  "fim": 0.607
+ },
+ {
+  "palavra": "esquenta,",
+  "inicio": 0.683,
+  "fim": 1.442
+ },
+ {
+  "palavra": "e",
+  "inicio": 1.48,
+  "fim": 1.518
+ },
+ {
+  "palavra": "segura",
+  "inicio": 1.594,
+  "fim": 1.973
+ },
+ {
+  "palavra": "50",
+  "inicio": 2.059,
+  "fim": 2.476
+ },
+ {
+  "palavra": "graus",
+  "inicio": 2.561,
+  "fim": 2.789
+ },
+ {
+  "palavra": "negativos.",
+  "inicio": 2.865,
+  "fim": 3.662
+ },
+ {
+  "palavra": "A",
+  "inicio": 3.747,
+  "fim": 3.823
+ },
+ {
+  "palavra": "Sibéria",
+  "inicio": 3.899,
+  "fim": 4.278
+ },
+ {
+  "palavra": "tem",
+  "inicio": 4.354,
+  "fim": 4.43
+ },
+ {
+  "palavra": "o",
+  "inicio": 4.456,
+  "fim": 4.481
+ },
+ {
+  "palavra": "lugar",
+  "inicio": 4.506,
+  "fim": 4.81
+ },
+ {
+  "palavra": "mais",
+  "inicio": 4.886,
+  "fim": 5.189
+ },
+ {
+  "palavra": "frio",
+  "inicio": 5.265,
+  "fim": 5.493
+ },
+ {
+  "palavra": "do",
+  "inicio": 5.569,
+  "fim": 5.645
+ },
+ {
+  "palavra": "mundo",
+  "inicio": 5.683,
+  "fim": 5.948
+ },
+ {
+  "palavra": "com",
+  "inicio": 6.024,
+  "fim": 6.1
+ },
+ {
+  "palavra": "gente",
+  "inicio": 6.176,
+  "fim": 6.404
+ },
+ {
+  "palavra": "morando.",
+  "inicio": 6.479,
+  "fim": 7.087
+ },
+ {
+  "palavra": "O",
+  "inicio": 7.125,
+  "fim": 7.162
+ },
+ {
+  "palavra": "segredo:",
+  "inicio": 7.248,
+  "fim": 7.817
+ },
+ {
+  "palavra": "ela",
+  "inicio": 7.893,
+  "fim": 7.969
+ },
+ {
+  "palavra": "só",
+  "inicio": 8.045,
+  "fim": 8.196
+ },
+ {
+  "palavra": "prende",
+  "inicio": 8.272,
+  "fim": 8.576
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.614,
+  "fim": 8.652
+ },
+ {
+  "palavra": "ar",
+  "inicio": 8.728,
+  "fim": 8.804
+ },
+ {
+  "palavra": "parado",
+  "inicio": 8.88,
+  "fim": 9.335
+ },
+ {
+  "palavra": "perto",
+  "inicio": 9.411,
+  "fim": 9.638
+ },
+ {
+  "palavra": "do",
+  "inicio": 9.714,
+  "fim": 9.79
+ },
+ {
+  "palavra": "corpo.",
+  "inicio": 9.866,
+  "fim": 10.322
+ },
+ {
+  "palavra": "Por",
+  "inicio": 10.397,
+  "fim": 10.473
+ },
+ {
+  "palavra": "isso",
+  "inicio": 10.549,
+  "fim": 10.777
+ },
+ {
+  "palavra": "são",
+  "inicio": 10.862,
+  "fim": 10.976
+ },
+ {
+  "palavra": "três",
+  "inicio": 11.052,
+  "fim": 11.28
+ },
+ {
+  "palavra": "camadas",
+  "inicio": 11.356,
+  "fim": 11.735
+ },
+ {
+  "palavra": "soltas.",
+  "inicio": 11.773,
+  "fim": 12.418
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 12.503,
+  "fim": 12.655
+ },
+ {
+  "palavra": "tem",
+  "inicio": 12.731,
+  "fim": 12.807
+ },
+ {
+  "palavra": "um",
+  "inicio": 12.883,
+  "fim": 12.959
+ },
+ {
+  "palavra": "porém:",
+  "inicio": 13.035,
+  "fim": 13.49
+ },
+ {
+  "palavra": "suor",
+  "inicio": 13.604,
+  "fim": 13.945
+ },
+ {
+  "palavra": "molha",
+  "inicio": 14.021,
+  "fim": 14.325
+ },
+ {
+  "palavra": "a",
+  "inicio": 14.363,
+  "fim": 14.401
+ },
+ {
+  "palavra": "roupa",
+  "inicio": 14.477,
+  "fim": 14.856
+ },
+ {
+  "palavra": "e",
+  "inicio": 14.894,
+  "fim": 14.932
+ },
+ {
+  "palavra": "ela",
+  "inicio": 15.017,
+  "fim": 15.169
+ },
+ {
+  "palavra": "não",
+  "inicio": 15.219,
+  "fim": 15.321
+ },
+ {
+  "palavra": "isola.",
+  "inicio": 15.406,
+  "fim": 15.925
+ },
+ {
+  "palavra": "A",
+  "inicio": 15.95,
+  "fim": 15.976
+ },
+ {
+  "palavra": "de",
+  "inicio": 16.051,
+  "fim": 16.127
+ },
+ {
+  "palavra": "baixo",
+  "inicio": 16.203,
+  "fim": 16.583
+ },
+ {
+  "palavra": "tira",
+  "inicio": 16.659,
+  "fim": 16.81
+ },
+ {
+  "palavra": "o",
+  "inicio": 16.886,
+  "fim": 16.962
+ },
+ {
+  "palavra": "suor",
+  "inicio": 17.0,
+  "fim": 17.19
+ },
+ {
+  "palavra": "da",
+  "inicio": 17.266,
+  "fim": 17.342
+ },
+ {
+  "palavra": "pele.",
+  "inicio": 17.418,
+  "fim": 17.911
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 17.949,
+  "fim": 18.025
+ },
+ {
+  "palavra": "veste",
+  "inicio": 18.101,
+  "fim": 18.404
+ },
+ {
+  "palavra": "camadas",
+  "inicio": 18.48,
+  "fim": 19.011
+ },
+ {
+  "palavra": "engana",
+  "inicio": 19.087,
+  "fim": 19.467
+ },
+ {
+  "palavra": "o",
+  "inicio": 19.543,
+  "fim": 19.618
+ },
+ {
+  "palavra": "frio.",
+  "inicio": 19.656,
+  "fim": 20.188
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 20.226,
+  "fim": 20.302
+ },
+ {
+  "palavra": "se",
+  "inicio": 20.377,
+  "fim": 20.415
+ },
+ {
+  "palavra": "inscreve",
+  "inicio": 20.453,
+  "fim": 20.985
+ },
+ {
+  "palavra": "lembra",
+  "inicio": 21.07,
+  "fim": 21.374
+ },
+ {
+  "palavra": "que",
+  "inicio": 21.449,
+  "fim": 21.905
+ }
+]

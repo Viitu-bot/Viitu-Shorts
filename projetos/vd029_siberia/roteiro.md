@@ -2,7 +2,7 @@
 Clima: Especialista de Boteco · gente/sobrevivência (tipo 2) · MOLDE STUKA · estilo BRINQUEDO + BALÕES · CTA-ponte = **ELOGIO** (vd028 foi pergunta) · fio condutor: o AR.
 Prova gringa: 464.633.302 views em 60 s (Ruhi Cenet Documentaries, 20,2 mi inscritos, 57x a mediana) — API 24/11.
 
-## ✅ TEXTO FINAL PARA A VOZ (aguardando "ok" do dono)
+## ✅ TEXTO FINAL PARA A VOZ (APROVADO pelo dono 02/12 ao mandar o /clipes)
 Essa roupa não esquenta, e segura 50 graus negativos.
 A Sibéria tem o lugar mais frio do mundo com gente morando.
 O segredo: ela só prende o ar parado perto do corpo.
