@@ -80,3 +80,6 @@ se movem, batida de asa lenta, tamanho que não domina a tela.
    (`npx remotion still ... --frame=N --scale=0.3`) ANTES do render completo. Ajuste câmera/legibilidade.
 6. O 3D renderiza sem GPU (software): mais lento, funciona. Modelos/texturas extras: Poly Haven (CC0).
 7. Técnica nova que der certo → `edicao/manual_edicao.md` (seção animação).
+
+## ESTILO + MOTIONS (dono 02/12, vd027)
+Antes de construir o 3D, definir com o dono (ou mostrar 1 quadro de teste): ESTILO (realista × brinquedo/desenho que combine com o personagem) e MOTIONS na tela (balões/etiquetas, setas, contadores, gráfico). Padrão novo quando o tema for explicação de processo: brinquedo fofo + balões curtos amarrados às palavras (`remotion/src/animacoes/TransitoToy3D.tsx`). Toda fila de carros: conferir a folga entre pára-choques > 0.

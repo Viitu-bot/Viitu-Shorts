@@ -92,3 +92,5 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 - vd025: casco transparente por cima de tudo confunde → interior em corte limpo; cabeção tapa a ação → câmera de lado;
   modelos carregando depois da foto → `Liberar` com tudo carregado; cada cena só com os modelos dela.
 - 01/12 (dono): "falta vida" + câmera parada → §1–§3 deste manual (princípios, peso real, câmera personagem).
+- vd027 (dono 02/12): a 1ª versão saiu com carros REALISTAS e o dono "tinha visualizado de outra maneira": estilo que combine com o PERSONAGEM (brinquedo fofo), cenário com mais detalhe e MOTIONS na tela (balões/etiquetas) para explicar. Lição: no storyboard, perguntar/mostrar o ESTILO (realista × brinquedo) e os MOTIONS (balões, setas, contadores) ANTES de construir o 3D, e fazer 1 quadro de teste do estilo. Componente: `TransitoToy3D.tsx` (carro de brinquedo pintável, casas/prédios de desenho, árvores/nuvens/sol procedurais, balões projetados sobre os carros).
+- vd027: carro atravessando o da frente = todo carro da fila precisa frear (checar a folga entre pára-choques > 0 em TODAS as fases com conta numérica antes do render).

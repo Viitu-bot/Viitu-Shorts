@@ -1,5 +1,5 @@
 {
- "_versao": "v1: storyboard aprovado (02/12), 3D rodovia ao entardecer, clipes reais + experimento Zenodo",
+ "_versao": "v2: estilo BRINQUEDO (dono 02/12) + balões e etiquetas na tela; clipes reais mantidos",
  "formato": "motivo_oculto",
  "excecao_dono": {
   "3d_intercalado": "dono 02/12: storyboard v1 aprovado, reais entre as vistas 3D (molde Stuka)",
@@ -24,7 +24,7 @@
  },
  "cta_tipo": "elogio",
  "revisao_pt_ok": "dono aprovou o texto em 02/12 (final do CTA escrito por ele); revisor Gemini rodou e 3 apontamentos foram aceitos, 1 recusado (CTA de elogio sem pergunta)",
- "creditos_descricao": "Imagens: MagicTV (Pixabay); vídeo do anel: Riehl, K.; El-Baklish, S. K.; Kouvelas, A.; Makridis, M. A. (2025), \"Aerial Video & Trajectory Dataset Of Vehicles On Circular Road\", Zenodo, doi:10.5281/zenodo.15124431, CC BY 4.0 (recorte e correção de cor). Modelos 3D (Sketchfab, CC BY 4.0): \"Ace '11\" e \"Urban '10\" (DanielZhabotinsky); personagem \"Mini Chibi Kid\" (joaobaltieri). Céu: \"Evening Road 01\" (Poly Haven, CC0). Animação: Viitu Shorts. Música: \"8bit Dungeon Level\" — Kevin MacLeod (incompetech.com), CC BY 4.0.",
+ "creditos_descricao": "Imagens: MagicTV (Pixabay); vídeo do anel: Riehl, K.; El-Baklish, S. K.; Kouvelas, A.; Makridis, M. A. (2025), \"Aerial Video & Trajectory Dataset Of Vehicles On Circular Road\", Zenodo, doi:10.5281/zenodo.15124431, CC BY 4.0 (recorte e correção de cor). Modelos 3D (Sketchfab, CC BY 4.0): \"Cartoon Low Poly Car\" (antonmoek); \"Casa cartoon - lowpoly cartoon house\" (Harold.Llanos); \"Low Poly Building\" (roh3d); \"traffic cone\" (nize2k); personagem \"Mini Chibi Kid\" (joaobaltieri). Luz: \"Evening Road 01\" (Poly Haven, CC0). Animação: Viitu Shorts. Música: \"8bit Dungeon Level\" — Kevin MacLeod (incompetech.com), CC BY 4.0.",
  "cenas": [
   {
    "em": "Esse",
@@ -74,9 +74,12 @@
    "_funcao": "3D: o personagem do canal no volante, parado no trânsito, olhando pra frente sem entender (rosto/olhos no centro); câmera empurra devagar",
    "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
    "animacao": {
-    "nome": "transito3d",
+    "nome": "transitotoy3d",
     "fase": "motorista",
-    "eventos": {},
+    "eventos": {
+     "batida": "batida,",
+     "obra": "obra,"
+    },
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
@@ -89,6 +92,20 @@
       "db": -23,
       "dur": 1.7,
       "desc": "a car engine idling"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -20,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "batida"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -20,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "obra"
      }
     ]
    }
@@ -106,7 +123,7 @@
    "_funcao": "3D: câmera alta atrás da fila; os carros param um a um, a pista à frente está livre",
    "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
    "animacao": {
-    "nome": "transito3d",
+    "nome": "transitotoy3d",
     "fase": "parou",
     "eventos": {},
     "sfx": [
@@ -144,7 +161,7 @@
    "_funcao": "3D: câmera baixa colada na lanterna; a luz de freio acende e o carro dá o PULINHO (frente mergulha, traseira sobe, quica 2x e assenta)",
    "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
    "animacao": {
-    "nome": "transito3d",
+    "nome": "transitotoy3d",
     "fase": "freou",
     "eventos": {
      "freia": "freou"
@@ -179,7 +196,7 @@
    "_funcao": "3D: 3/4 traseiro elevado; o carro de trás freia MAIS forte (mergulho e quique maiores)",
    "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
    "animacao": {
-    "nome": "transito3d",
+    "nome": "transitotoy3d",
     "fase": "mais",
     "eventos": {},
     "sfx": [
@@ -211,7 +228,7 @@
    "_funcao": "3D: as luzes vermelhas acendem uma a uma e a onda de freadas CHEGA na câmera; cada carro pula",
    "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
    "animacao": {
-    "nome": "transito3d",
+    "nome": "transitotoy3d",
     "fase": "cascata",
     "eventos": {},
     "sfx": [
@@ -243,7 +260,7 @@
    "_funcao": "3D (degrau colado): o 1º carro ACELERA e sai livre; o personagem do canal dá de ombros no volante (reação)",
    "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
    "animacao": {
-    "nome": "transito3d",
+    "nome": "transitotoy3d",
     "fase": "mas",
     "eventos": {},
     "sfx": [
@@ -275,7 +292,7 @@
    "_funcao": "3D: câmera voa para trás junto com a onda vermelha que anda contra o fluxo; carros pulando em sequência",
    "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
    "animacao": {
-    "nome": "transito3d",
+    "nome": "transitotoy3d",
     "fase": "onda",
     "eventos": {},
     "sfx": [
@@ -340,7 +357,7 @@
    "_funcao": "3D: o anel de cima em órbita descendo; o carro VERDE anda suave e a onda vermelha se desmancha ao redor dele",
    "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
    "animacao": {
-    "nome": "transito3d",
+    "nome": "transitotoy3d",
     "fase": "anel",
     "eventos": {},
     "sfx": [

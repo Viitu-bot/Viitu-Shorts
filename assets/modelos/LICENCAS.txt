@@ -4,3 +4,7 @@ Modelos 3D usados nas animações (crédito na descrição do vídeo que usar):
 - pers_casual.glb — reserva: "Casual LowPoly Male Rig T-pose", denysalmaral (Sketchfab, Free Standard)
 - carro_a.glb — "Ace '11 - Low Poly model", DanielZhabotinsky (Sketchfab, CC BY 4.0) — vd027
 - carro_b.glb — "Urban '10 - Low poly model", DanielZhabotinsky (Sketchfab, CC BY 4.0) — vd027
+- toy_car.glb — "Cartoon Low Poly Car", antonmoek (Sketchfab, CC BY 4.0) — vd027 (versão brinquedo)
+- toy_house.glb — "Casa cartoon - lowpoly cartoon house", Harold.Llanos (Sketchfab, CC BY 4.0) — vd027
+- toy_building.glb — "Low Poly Building", roh3d (Sketchfab, CC BY 4.0) — vd027
+- toy_cone.glb — "traffic cone", nize2k (Sketchfab, CC BY 4.0) — vd027
