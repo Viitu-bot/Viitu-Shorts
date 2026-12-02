@@ -7,7 +7,9 @@ Imagens: MagicTV (Pixabay); vídeo do anel: Riehl, K.; El-Baklish, S. K.; Kouvel
 Fontes: Sugiyama et al., "Traffic jams without bottlenecks", New Journal of Physics 10:033001 (2008, Universidade de Nagoya); Stern et al., "Dissipation of stop-and-go waves via control of autonomous vehicles: Field experiments", Transportation Research Part C 89:205-221 (2018).
 
 2. COMENTÁRIO FIXADO
-Quando foi a última vez que você ficou preso no trânsito sem ter nenhum motivo à vista? Conta aí 👇🚗
+Quando foi a última vez que você ficou preso no trânsito sem motivo nenhum?
+O anel que aparece no vídeo foi gravado num teste de verdade na Suíça, em 2024, com 14 carros. Em 2008, no Japão, foram 22 carros a 30 km/h, e o engarrafamento nasceu sozinho.
+Conta aí onde você mais pega esse trânsito 🚗
 
 3. POST DE TRIVIA (aba Comunidade) — enquete
 O que causa um engarrafamento fantasma, aquele sem batida nem obra?
@@ -19,6 +21,8 @@ Explicação: num experimento da Universidade de Nagoya, 22 carros numa pista ci
 
 4. CAPA
 capa.jpg (engarrafamento noturno visto do alto + "POR QUE O TRÂNSITO TRAVA DO NADA?")
+
+   DIREITOS: o vídeo do anel é CC BY 4.0 (Zenodo 10.5281/zenodo.15124431): a licença já permite o uso com crédito; o crédito está na descrição. Clipes Pixabay: licença livre.
 
 5. HORÁRIO
 Terça 08/12 às 06:00 (o vd026 sai segunda às 18:00; segue a alternância 06:00 × 18:00).
