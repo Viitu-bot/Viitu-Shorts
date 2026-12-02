@@ -40,7 +40,7 @@ Quem dirige suave destrava o trânsito. Quem se inscreve lembra que
 - 3D com vida: carros em fila fazendo a onda de freadas para trás (reação em cadeia com atraso), câmera acompanhando a onda
 
 ## Fatos
-- [CONFIRMADO] Sugiyama (Univ. de Nagoya), New Journal of Physics 10:033001, 2008: 22 carros em pista circular de ~230 m, motoristas pedidos a manter ~30 km/h; em cerca de 1 minuto surgiu um engarrafamento sem obstáculo nenhum.
+- [CONFIRMADO] Sugiyama (Univ. de Nagoya), New Journal of Physics 10:033001, 2008: 22 carros em pista circular de ~230 m, motoristas pedidos a manter ~30 km/h; surgiu um engarrafamento sem obstáculo nenhum (fontes divergem sobre o tempo: de ~1 a ~10 min — NÃO entra no texto).
 - [CONFIRMADO] Mecanismo: a pequena mudança de velocidade de um motorista reverbera para trás pela fila e vira parada.
 - [CONFIRMADO] Stern et al., Transportation Research Part C 89 (2018), testes em Tucson: UM carro autônomo entre 20+ carros com gente amorteceu as ondas de para-e-anda. (No texto: "um carro suave" = o carro controlado do teste.)
 - [INCERTO — fora do texto] velocidade exata da onda para trás (~20 km/h), % de economia de combustível do teste de Tucson.
