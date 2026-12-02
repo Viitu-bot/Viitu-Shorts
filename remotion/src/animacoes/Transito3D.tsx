@@ -251,7 +251,7 @@ export const Transito3D: React.FC<{fase: string; dur: number; eventos: Record<st
       });
       const th7 = (7 / 14) * Math.PI * 2 + omega * f;
       const ang = interpolate(k, [0, 1], [0.6, 2.2]);
-      const alt = interpolate(k, [0, 1], [64, 36]);
+      const alt = interpolate(k, [0, 1], [96, 52]);
       cam = [Math.cos(ang) * 18, alt, Math.sin(ang) * 18];
       alvo = [R * Math.cos(th7) * 0.45 * k, 0, R * Math.sin(th7) * 0.45 * k];
     }
@@ -268,7 +268,7 @@ export const Transito3D: React.FC<{fase: string; dur: number; eventos: Record<st
         <fog attach="fog" args={['#d9b48f', 70, 280]} />
         <directionalLight position={[-14, 10, -22]} intensity={2.6} color="#ffb067" castShadow shadow-mapSize-width={1024} shadow-mapSize-height={1024}
           shadow-camera-left={-12} shadow-camera-right={12} shadow-camera-top={30} shadow-camera-bottom={-30} shadow-camera-near={1} shadow-camera-far={80} shadow-bias={-0.0006} />
-        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.02, 0]} receiveShadow><planeGeometry args={[400, 400]} /><meshStandardMaterial map={rep(tex.grass_path_2_diff, 60, 60)} color="#5f6e45" roughness={1} /></mesh>
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.02, 0]} receiveShadow><planeGeometry args={[400, 400]} /><meshStandardMaterial map={rep(tex.grass_path_2_diff, 60, 60)} color={fase === 'anel' ? '#8fa466' : '#5f6e45'} roughness={1} /></mesh>
         {emRodovia && (
           <group>
             <mesh rotation={[-Math.PI / 2, 0, 0]} position={[1.85, 0, 20]} receiveShadow><planeGeometry args={[11, 260]} /><meshStandardMaterial map={rep(tex.asphalt_02_diff, 3, 60)} roughness={0.95} /></mesh>
