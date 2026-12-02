@@ -774,5 +774,45 @@
    "a punchy impact hit",
    "a heavy thud"
   ]
+ },
+ "carro_marcha_lenta.mp3|1796175317964904246|a car engine idling": {
+  "verdict": "strong",
+  "z": 3.7,
+  "parece": [
+   "a motorcycle revving",
+   "a car engine starting"
+  ]
+ },
+ "freio_pneu.mp3|1796175323337222307|tires squealing": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "a snare roll",
+   "a balloon squeak"
+  ]
+ },
+ "carro_freio_forte.mp3|1796175317968662138|a car braking hard": {
+  "verdict": "plausible",
+  "z": 3.0,
+  "parece": [
+   "a balloon squeak",
+   "a snare roll"
+  ]
+ },
+ "carro_acelera.mp3|1796175317966966749|a car accelerating": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a motorcycle revving",
+   "a vacuum cleaner"
+  ]
+ },
+ "gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3|1795602587512777004|a deep air whoosh": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a body falling on the ground",
+   "cloth whipping through the air"
+  ]
  }
 }

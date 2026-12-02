@@ -54,7 +54,7 @@
     {
      "em": "culpado",
      "arquivo": "assets/sfx/carro_marcha_lenta.mp3",
-     "db": -15,
+     "db": -22,
      "dur": 1.8,
      "desc": "a car engine idling",
      "no_clipe": 4.8
@@ -62,7 +62,7 @@
    ]
   },
   {
-   "em": "Não",
+   "em": "Não teve",
    "clipe": "pixabay_254449.mp4",
    "inicio": 0,
    "manter": true,
@@ -80,13 +80,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -14,
+      "db": -18,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "assets/sfx/carro_marcha_lenta.mp3",
-      "db": -14,
+      "db": -23,
       "dur": 1.7,
       "desc": "a car engine idling"
      }
@@ -112,19 +112,19 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -14,
+      "db": -18,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "assets/sfx/freio_pneu.mp3",
-      "db": -17,
+      "db": -21,
       "dur": 1.0,
       "desc": "tires squealing"
      },
      {
       "arquivo": "assets/sfx/carro_freio_forte.mp3",
-      "db": -17,
+      "db": -21,
       "dur": 1.2,
       "desc": "a car braking hard"
      }
@@ -152,13 +152,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -14,
+      "db": -18,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "assets/sfx/freio_pneu.mp3",
-      "db": -9,
+      "db": -13,
       "dur": 1.0,
       "desc": "tires squealing",
       "evento": "freia"
@@ -185,13 +185,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -14,
+      "db": -18,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "assets/sfx/carro_freio_forte.mp3",
-      "db": -10,
+      "db": -14,
       "dur": 1.2,
       "desc": "a car braking hard"
      }
@@ -217,13 +217,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/tensao.mp3",
-      "db": -14,
+      "db": -18,
       "dur": 1.2,
       "desc": "a low tension hit"
      },
      {
       "arquivo": "assets/sfx/carro_freio_forte.mp3",
-      "db": -13,
+      "db": -17,
       "dur": 1.2,
       "desc": "a car braking hard"
      }
@@ -249,13 +249,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -12,
+      "db": -16,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "assets/sfx/carro_acelera.mp3",
-      "db": -10,
+      "db": -14,
       "dur": 1.6,
       "desc": "a car accelerating"
      }
@@ -281,13 +281,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3",
-      "db": -18,
+      "db": -22,
       "dur": 1.2,
       "desc": "a deep air whoosh"
      },
      {
       "arquivo": "assets/sfx/freio_pneu.mp3",
-      "db": -17,
+      "db": -21,
       "dur": 1.0,
       "desc": "tires squealing"
      }
@@ -319,7 +319,7 @@
     {
      "em": "carro",
      "arquivo": "assets/sfx/carro_marcha_lenta.mp3",
-     "db": -17,
+     "db": -23,
      "dur": 1.6,
      "desc": "a car engine idling",
      "no_clipe": 4.0
@@ -345,13 +345,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -14,
+      "db": -18,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -12,
+      "db": -16,
       "dur": 0.3,
       "desc": "a tick"
      }
@@ -386,7 +386,7 @@
     {
      "em": "destrava",
      "arquivo": "assets/sfx/carro_acelera.mp3",
-     "db": -18,
+     "db": -23,
      "dur": 1.6,
      "desc": "a car accelerating",
      "no_clipe": 7.0
@@ -421,7 +421,7 @@
     {
      "em": "lembra",
      "arquivo": "assets/sfx/carro_marcha_lenta.mp3",
-     "db": -15,
+     "db": -22,
      "dur": 1.4,
      "desc": "a car engine idling",
      "no_clipe": 4.8
