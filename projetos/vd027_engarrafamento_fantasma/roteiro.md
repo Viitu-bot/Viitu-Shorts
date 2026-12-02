@@ -1,14 +1,43 @@
-# vd027 — Por que o trânsito trava do nada? (TÍTULO, frase buscada: "engarrafamento fantasma") · terça 8/12 · RASCUNHO: escolher o gancho
-Tipo 4 (motivo que ninguém conta) · molde Stuka · CTA-ponte desta vez = ELOGIO (vd026 foi pergunta) · 3D com vida (carros em onda).
-Busca YouTube BR 02/12 (viitu.buscas_yt): "engarrafamento fantasma" aparece no autocompletar (68/100).
+# vd027 — Por que o trânsito trava do nada? (TÍTULO, frase buscada: "engarrafamento fantasma") · terça 8/12 · gancho A escolhido pelo dono
+Clima: Especialista de Boteco · Tipo 4 (motivo que ninguém conta) · MOLDE STUKA · CTA-ponte = **ELOGIO** (vd026 foi pergunta) · 3D com vida (carros em onda).
+Busca YouTube BR 02/12 (viitu.buscas_yt): "engarrafamento fantasma" no autocompletar (68/100). Fio condutor: o CULPADO (ninguém e, no fim, quem dirige suave).
 
-## 3 GANCHOS (aguardando o dono escolher; nenhum é pergunta — a pergunta buscada vai no título)
-A. "Esse engarrafamento não tem culpado nenhum." (7 p) — paradoxo · quadro 0: mar de luzes de freio, e o único carro parado no início da fila não tem nada na frente · par com o fim: «…se inscreve, porque» + A
-B. "Todo mundo dirigindo certo, e o trânsito parou." (8 p) — paradoxo · quadro 0: carros andando normal e a fila de luzes vermelhas acendendo um por um para trás · par: «…porque» + B
-C. "Olha a fila: ninguém bateu, ninguém quebrou." (7 p) — imperativo + "de propósito" do mistério · quadro 0: vista de cima da fila parada sem nenhum acidente · par: «…porque» + C
+## ✅ TEXTO FINAL PARA A VOZ (aguardando "ok" do dono)
+Esse engarrafamento não tem culpado nenhum.
+Não teve batida, nem obra, e mesmo assim a pista parou de vez.
+Um motorista freou de leve. O de trás freou mais, o outro mais, e lá atrás parou tudo.
+Mas o primeiro já foi, e a freada segue pra trás.
+Num teste, um carro suave amorteceu a onda.
+Quem dirige suave segura o trânsito, igual você, inscrito do canal. Se não é, se inscreve, porque
+
+## Mapa do espectador
+| # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |
+|---|---|---|---|---|---|
+| 1 | o paradoxo | engarrafamento sem culpado | como assim, sem culpado? | GANCHO | — (abre o fio: o culpado) |
+| 2 | a cena | não tem batida, obra nem obstáculo e todo mundo parou | então por que parou? | APOSTA | tira os culpados óbvios sem responder |
+| 3 | o mecanismo | um freou de leve, o de trás freou mais, e assim parou tudo lá atrás | e o primeiro, cadê? | RESPOSTA | responde o "por que parou" com a cadeia de freadas |
+| 4 | a virada | o primeiro já foi embora e a freada segue pra trás | então não dá pra desfazer? | MAS | mostra que o problema continua sem o "culpado" |
+| 5 | a saída | um carro dirigindo suave amorteceu a onda | e quem dirige suave? | PAYOFF | resolve o "não dá pra desfazer": dá, com um carro suave |
+| 6 | o convite | quem dirige suave segura o trânsito, igual o inscrito | (o espectador se vê; o fim emenda no gancho) | CTA | devolve o fio (o culpado/quem segura) ao espectador; «…porque» + «esse engarrafamento não tem culpado nenhum» = UMA frase |
+
+## Partes
+[GANCHO] Esse engarrafamento não tem culpado nenhum.
+[INÍCIO] Não teve batida, nem obra, e mesmo assim a pista parou de vez.
+[MEIO] Um motorista freou de leve. O de trás freou mais, o outro mais, e lá atrás parou tudo. (resposta, a 25%)
+       Mas o primeiro já foi, e a freada segue pra trás. (MAS colado, a 53%)
+       Num teste, um carro suave amorteceu a onda. (payoff)
+[CTA] Quem dirige suave segura o trânsito, igual você, inscrito do canal. Se não é, se inscreve, porque (cta_tipo "elogio")
+[FINAL] (loop → «…se inscreve, porque esse engarrafamento não tem culpado nenhum.» — UMA frase, sem eco)
+
+## Marcações
+- impacto_em: "Mas" · destaques: engarrafamento, culpado, freou, onda, suave, inscrito
+- música: jogo_antigo/<clima do gancho: mistério leve/humor> — escolher no /editar, sem repetir a polka do vd026
+- sensações (para o /clipes): estranheza → curiosidade → "ah, faz sentido" → tensão/surpresa → alívio → identificação/elogio
+- 3D com vida: carros em fila fazendo a onda de freadas para trás (reação em cadeia com atraso), câmera acompanhando a onda
 
 ## Fatos
-- [CONFIRMADO] Sugiyama (Univ. de Nagoya), New Journal of Physics 10:033001, 2008: 22 carros numa pista circular de ~230 m, motoristas pedidos a manter ~30 km/h; em cerca de 1 minuto surgiu um engarrafamento SEM obstáculo nenhum (fontes: IOP/ScienceDaily 2008 e HERE).
-- [CONFIRMADO] Mecanismo: a pequena mudança de velocidade de um motorista reverbera para trás pela fila e vira parada completa.
-- [CONFIRMADO] Stern et al., Transportation Research Part C 89 (2018), testes em Tucson: UM carro autônomo entre 20+ carros com gente amorteceu as ondas de para-e-anda.
+- [CONFIRMADO] Sugiyama (Univ. de Nagoya), New Journal of Physics 10:033001, 2008: 22 carros em pista circular de ~230 m, motoristas pedidos a manter ~30 km/h; em cerca de 1 minuto surgiu um engarrafamento sem obstáculo nenhum.
+- [CONFIRMADO] Mecanismo: a pequena mudança de velocidade de um motorista reverbera para trás pela fila e vira parada.
+- [CONFIRMADO] Stern et al., Transportation Research Part C 89 (2018), testes em Tucson: UM carro autônomo entre 20+ carros com gente amorteceu as ondas de para-e-anda. (No texto: "um carro suave" = o carro controlado do teste.)
 - [INCERTO — fora do texto] velocidade exata da onda para trás (~20 km/h), % de economia de combustível do teste de Tucson.
+- [A CONFERIR] "a freada segue pra trás depois que o primeiro já foi embora": é o fenômeno central do paper (a onda de parada anda contra o fluxo), mas a busca de hoje só confirmou "reverbera para trás"; conferir no paper antes do /clipes.
