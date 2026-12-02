@@ -8,7 +8,7 @@ Não teve batida, nem obra, e mesmo assim a pista toda parou.
 Um motorista freou de leve. O de trás freou mais, e lá atrás parou tudo.
 Mas o primeiro já foi, e a freada segue pra trás.
 Num teste, um carro dirigindo suave amorteceu a onda.
-Quem dirige suave destrava o trânsito, igual você, inscrito do canal. Se não é, se inscreve, e lembra que
+Quem dirige suave destrava o trânsito. Quem se inscreve lembra que
 
 ## Mapa do espectador
 | # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |
@@ -18,7 +18,7 @@ Quem dirige suave destrava o trânsito, igual você, inscrito do canal. Se não 
 | 3 | o mecanismo | um freou de leve, o de trás freou mais, e assim parou tudo lá atrás | e o primeiro, cadê? | RESPOSTA | responde o "por que parou" com a cadeia de freadas |
 | 4 | a virada | o primeiro já foi embora e a freada segue pra trás | então não dá pra desfazer? | MAS | mostra que o problema continua sem o "culpado" |
 | 5 | a saída | um carro dirigindo suave amorteceu a onda | e quem dirige suave? | PAYOFF | resolve o "não dá pra desfazer": dá, com um carro suave |
-| 6 | o convite | quem dirige suave destrava o trânsito, igual o inscrito | (o espectador se vê; o fim emenda no gancho) | CTA | devolve o fio (o culpado/quem segura) ao espectador; «…e lembra que» + «esse engarrafamento não tem culpado nenhum» = UMA frase |
+| 6 | o convite | quem dirige suave destrava o trânsito; quem se inscreve lembra disso (o inscrito é o motorista suave) | (o espectador se vê; o fim emenda no gancho) | CTA | devolve o fio (o culpado/quem segura) ao espectador; «Quem se inscreve lembra que» + «esse engarrafamento não tem culpado nenhum» = UMA frase |
 
 ## Partes
 [GANCHO] Esse engarrafamento não tem culpado nenhum.
@@ -26,11 +26,11 @@ Quem dirige suave destrava o trânsito, igual você, inscrito do canal. Se não 
 [MEIO] Um motorista freou de leve. O de trás freou mais, e lá atrás parou tudo. (resposta, a 25%)
        Mas o primeiro já foi, e a freada segue pra trás. (MAS colado, a 53%)
        Num teste, um carro dirigindo suave amorteceu a onda. (payoff)
-[CTA] Quem dirige suave destrava o trânsito, igual você, inscrito do canal. Se não é, se inscreve, e lembra que (cta_tipo "elogio")
-[FINAL] (loop → «…se inscreve, e lembra que esse engarrafamento não tem culpado nenhum.» — UMA frase, sem eco)
+[CTA] Quem dirige suave destrava o trânsito. Quem se inscreve lembra que (cta_tipo "elogio")
+[FINAL] (loop → «Quem se inscreve lembra que esse engarrafamento não tem culpado nenhum.» — UMA frase, sem eco; final escrito pelo dono 02/12)
 
 ## Revisor de português (Gemini, 02/12)
-- Aceitos: "segura o trânsito" (soava como atrasar) → "destrava"; "carro suave" → "carro dirigindo suave"; loop «porque» solto → «e lembra que».
+- Aceitos: "segura o trânsito" (soava como atrasar) → "destrava"; "carro suave" → "carro dirigindo suave"; loop «porque» solto → resolvido pelo final do dono: «Quem se inscreve lembra que».
 - Recusado: "CTA sem pergunta" — o CTA deste vídeo é de ELOGIO (alterna com a pergunta do vd026), por regra do canal.
 
 ## Marcações
