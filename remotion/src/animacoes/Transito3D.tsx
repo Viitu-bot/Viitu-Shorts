@@ -184,7 +184,7 @@ export const Transito3D: React.FC<{fase: string; dur: number; eventos: Record<st
       const tb = e('freia', 8);
       aplicar(fila[0], 0, f, 0, {tb, k: 0.45});
       aplicar(fila[1], 0, f, SP, {tb: tb + 8, k: 1.0});
-      aplicar(fila[2], 0, f, 2 * SP, {tb: 9999, k: 0});
+      aplicar(fila[2], 0, f, 2 * SP, {tb: tb + 13, k: 1.0});     // o terceiro também freia (com atraso), senão atravessa o carro da frente
       fila.slice(3).forEach((c) => { c.g.visible = false; });
       lado.forEach((c) => { c.g.visible = false; });
       const zc = (fila[0].g.position.z + fila[1].g.position.z) / 2;
