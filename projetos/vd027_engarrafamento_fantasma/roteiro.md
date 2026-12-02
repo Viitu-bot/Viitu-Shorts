@@ -4,8 +4,8 @@ Busca YouTube BR 02/12 (viitu.buscas_yt): "engarrafamento fantasma" no autocompl
 
 ## ✅ TEXTO FINAL PARA A VOZ (aguardando "ok" do dono)
 Esse engarrafamento não tem culpado nenhum.
-Não teve batida, nem obra, e mesmo assim a pista parou de vez.
-Um motorista freou de leve. O de trás freou mais, o outro mais, e lá atrás parou tudo.
+Não teve batida, nem obra, e mesmo assim a pista toda parou.
+Um motorista freou de leve. O de trás freou mais, e lá atrás parou tudo.
 Mas o primeiro já foi, e a freada segue pra trás.
 Num teste, um carro dirigindo suave amorteceu a onda.
 Quem dirige suave destrava o trânsito, igual você, inscrito do canal. Se não é, se inscreve, e lembra que
@@ -22,8 +22,8 @@ Quem dirige suave destrava o trânsito, igual você, inscrito do canal. Se não 
 
 ## Partes
 [GANCHO] Esse engarrafamento não tem culpado nenhum.
-[INÍCIO] Não teve batida, nem obra, e mesmo assim a pista parou de vez.
-[MEIO] Um motorista freou de leve. O de trás freou mais, o outro mais, e lá atrás parou tudo. (resposta, a 25%)
+[INÍCIO] Não teve batida, nem obra, e mesmo assim a pista toda parou.
+[MEIO] Um motorista freou de leve. O de trás freou mais, e lá atrás parou tudo. (resposta, a 25%)
        Mas o primeiro já foi, e a freada segue pra trás. (MAS colado, a 53%)
        Num teste, um carro dirigindo suave amorteceu a onda. (payoff)
 [CTA] Quem dirige suave destrava o trânsito, igual você, inscrito do canal. Se não é, se inscreve, e lembra que (cta_tipo "elogio")
