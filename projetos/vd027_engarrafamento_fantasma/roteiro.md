@@ -2,7 +2,7 @@
 Clima: Especialista de Boteco · Tipo 4 (motivo que ninguém conta) · MOLDE STUKA · CTA-ponte = **ELOGIO** (vd026 foi pergunta) · 3D com vida (carros em onda).
 Busca YouTube BR 02/12 (viitu.buscas_yt): "engarrafamento fantasma" no autocompletar (68/100). Fio condutor: o CULPADO (ninguém e, no fim, quem dirige suave).
 
-## ✅ TEXTO FINAL PARA A VOZ (aguardando "ok" do dono)
+## ✅ TEXTO FINAL PARA A VOZ (APROVADO pelo dono 02/12; final do CTA escrito por ele)
 Esse engarrafamento não tem culpado nenhum.
 Não teve batida, nem obra, e mesmo assim a pista toda parou.
 Um motorista freou de leve. O de trás freou mais, e lá atrás parou tudo.

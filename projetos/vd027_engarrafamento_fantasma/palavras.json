@@ -1,0 +1,322 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.176
+ },
+ {
+  "palavra": "engarrafamento",
+  "inicio": 0.211,
+  "fim": 0.915
+ },
+ {
+  "palavra": "não",
+  "inicio": 0.939,
+  "fim": 0.986
+ },
+ {
+  "palavra": "tem",
+  "inicio": 1.056,
+  "fim": 1.197
+ },
+ {
+  "palavra": "culpado",
+  "inicio": 1.302,
+  "fim": 1.619
+ },
+ {
+  "palavra": "nenhum.",
+  "inicio": 1.689,
+  "fim": 2.147
+ },
+ {
+  "palavra": "Não",
+  "inicio": 2.226,
+  "fim": 2.297
+ },
+ {
+  "palavra": "teve",
+  "inicio": 2.367,
+  "fim": 2.508
+ },
+ {
+  "palavra": "batida,",
+  "inicio": 2.578,
+  "fim": 3.212
+ },
+ {
+  "palavra": "nem",
+  "inicio": 3.247,
+  "fim": 3.353
+ },
+ {
+  "palavra": "obra,",
+  "inicio": 3.432,
+  "fim": 3.854
+ },
+ {
+  "palavra": "e",
+  "inicio": 3.924,
+  "fim": 3.995
+ },
+ {
+  "palavra": "mesmo",
+  "inicio": 4.074,
+  "fim": 4.25
+ },
+ {
+  "palavra": "assim",
+  "inicio": 4.329,
+  "fim": 4.576
+ },
+ {
+  "palavra": "a",
+  "inicio": 4.655,
+  "fim": 4.725
+ },
+ {
+  "palavra": "pista",
+  "inicio": 4.796,
+  "fim": 5.077
+ },
+ {
+  "palavra": "toda",
+  "inicio": 5.156,
+  "fim": 5.368
+ },
+ {
+  "palavra": "parou.",
+  "inicio": 5.438,
+  "fim": 5.86
+ },
+ {
+  "palavra": "Um",
+  "inicio": 5.939,
+  "fim": 5.975
+ },
+ {
+  "palavra": "motorista",
+  "inicio": 6.01,
+  "fim": 6.432
+ },
+ {
+  "palavra": "freou",
+  "inicio": 6.503,
+  "fim": 6.714
+ },
+ {
+  "palavra": "de",
+  "inicio": 6.784,
+  "fim": 6.855
+ },
+ {
+  "palavra": "leve.",
+  "inicio": 6.925,
+  "fim": 7.383
+ },
+ {
+  "palavra": "O",
+  "inicio": 7.462,
+  "fim": 7.497
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.532,
+  "fim": 7.603
+ },
+ {
+  "palavra": "trás",
+  "inicio": 7.673,
+  "fim": 8.025
+ },
+ {
+  "palavra": "freou",
+  "inicio": 8.095,
+  "fim": 8.306
+ },
+ {
+  "palavra": "mais,",
+  "inicio": 8.377,
+  "fim": 8.799
+ },
+ {
+  "palavra": "e",
+  "inicio": 8.87,
+  "fim": 8.94
+ },
+ {
+  "palavra": "lá",
+  "inicio": 9.01,
+  "fim": 9.081
+ },
+ {
+  "palavra": "atrás",
+  "inicio": 9.16,
+  "fim": 9.512
+ },
+ {
+  "palavra": "parou",
+  "inicio": 9.591,
+  "fim": 9.873
+ },
+ {
+  "palavra": "tudo.",
+  "inicio": 9.943,
+  "fim": 10.436
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 10.506,
+  "fim": 10.577
+ },
+ {
+  "palavra": "o",
+  "inicio": 10.612,
+  "fim": 10.647
+ },
+ {
+  "palavra": "primeiro",
+  "inicio": 10.726,
+  "fim": 10.937
+ },
+ {
+  "palavra": "já",
+  "inicio": 11.008,
+  "fim": 11.149
+ },
+ {
+  "palavra": "foi,",
+  "inicio": 11.219,
+  "fim": 11.571
+ },
+ {
+  "palavra": "e",
+  "inicio": 11.606,
+  "fim": 11.641
+ },
+ {
+  "palavra": "a",
+  "inicio": 11.677,
+  "fim": 11.712
+ },
+ {
+  "palavra": "freada",
+  "inicio": 11.782,
+  "fim": 12.345
+ },
+ {
+  "palavra": "segue",
+  "inicio": 12.425,
+  "fim": 12.565
+ },
+ {
+  "palavra": "pra",
+  "inicio": 12.601,
+  "fim": 12.636
+ },
+ {
+  "palavra": "trás.",
+  "inicio": 12.706,
+  "fim": 13.34
+ },
+ {
+  "palavra": "Num",
+  "inicio": 13.419,
+  "fim": 13.524
+ },
+ {
+  "palavra": "teste,",
+  "inicio": 13.604,
+  "fim": 13.92
+ },
+ {
+  "palavra": "um",
+  "inicio": 13.991,
+  "fim": 14.061
+ },
+ {
+  "palavra": "carro",
+  "inicio": 14.132,
+  "fim": 14.272
+ },
+ {
+  "palavra": "dirigindo",
+  "inicio": 14.343,
+  "fim": 14.695
+ },
+ {
+  "palavra": "suave",
+  "inicio": 14.765,
+  "fim": 15.258
+ },
+ {
+  "palavra": "amorteceu",
+  "inicio": 15.328,
+  "fim": 15.891
+ },
+ {
+  "palavra": "a",
+  "inicio": 15.927,
+  "fim": 15.962
+ },
+ {
+  "palavra": "onda.",
+  "inicio": 16.032,
+  "fim": 16.455
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 16.478,
+  "fim": 16.525
+ },
+ {
+  "palavra": "dirige",
+  "inicio": 16.595,
+  "fim": 16.877
+ },
+ {
+  "palavra": "suave",
+  "inicio": 16.947,
+  "fim": 17.37
+ },
+ {
+  "palavra": "destrava",
+  "inicio": 17.449,
+  "fim": 17.942
+ },
+ {
+  "palavra": "o",
+  "inicio": 17.977,
+  "fim": 18.012
+ },
+ {
+  "palavra": "trânsito.",
+  "inicio": 18.082,
+  "fim": 18.716
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 18.74,
+  "fim": 18.786
+ },
+ {
+  "palavra": "se",
+  "inicio": 18.857,
+  "fim": 18.927
+ },
+ {
+  "palavra": "inscreve",
+  "inicio": 19.006,
+  "fim": 19.464
+ },
+ {
+  "palavra": "lembra",
+  "inicio": 19.543,
+  "fim": 19.825
+ },
+ {
+  "palavra": "que",
+  "inicio": 19.895,
+  "fim": 20.317
+ }
+]
