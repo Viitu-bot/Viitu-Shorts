@@ -1,0 +1,432 @@
+{
+ "_versao": "v1: storyboard aprovado (02/12), 3D rodovia ao entardecer, clipes reais + experimento Zenodo",
+ "formato": "motivo_oculto",
+ "excecao_dono": {
+  "3d_intercalado": "dono 02/12: storyboard v1 aprovado, reais entre as vistas 3D (molde Stuka)",
+  "bloco_3d_longo": "dono 02/12: 3D com vida em 7 das 12 cenas (storyboard aprovado)"
+ },
+ "impacto_em": [
+  "Mas"
+ ],
+ "destaques": [
+  "engarrafamento",
+  "culpado",
+  "freou",
+  "mais",
+  "onda",
+  "suave",
+  "inscreve"
+ ],
+ "musica": "jogo_antigo/misterio/masmorra_kevin_macleod.mp3",
+ "cta": {
+  "em": "destrava",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "revisao_pt_ok": "dono aprovou o texto em 02/12 (final do CTA escrito por ele); revisor Gemini rodou e 3 apontamentos foram aceitos, 1 recusado (CTA de elogio sem pergunta)",
+ "creditos_descricao": "Imagens: MagicTV (Pixabay); vídeo do anel: Riehl, K.; El-Baklish, S. K.; Kouvelas, A.; Makridis, M. A. (2025), \"Aerial Video & Trajectory Dataset Of Vehicles On Circular Road\", Zenodo, doi:10.5281/zenodo.15124431, CC BY 4.0 (recorte e correção de cor). Modelos 3D (Sketchfab, CC BY 4.0): \"Ace '11\" e \"Urban '10\" (DanielZhabotinsky); personagem \"Mini Chibi Kid\" (joaobaltieri). Céu: \"Evening Road 01\" (Poly Haven, CC0). Animação: Viitu Shorts. Música: \"8bit Dungeon Level\" — Kevin MacLeod (incompetech.com), CC BY 4.0.",
+ "cenas": [
+  {
+   "em": "Esse",
+   "clipe": "pixabay_140078.mp4",
+   "inicio": 4.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "foley": "rodovia",
+   "_sensacao": "estranheza",
+   "_enquadramento": "ação: a fileira de luzes de freio vermelhas no centro (nada de fundo vazio)",
+   "_funcao": "drone: mar de luzes de freio de um engarrafamento noturno, câmera avançando",
+   "trecho_conferido": "drone: mar de luzes de freio de um engarrafamento noturno, câmera avançando",
+   "foco": [
+    0.78,
+    0.5
+   ],
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "culpado",
+     "arquivo": "assets/sfx/carro_marcha_lenta.mp3",
+     "db": -15,
+     "dur": 1.8,
+     "desc": "a car engine idling",
+     "no_clipe": 4.8
+    }
+   ]
+  },
+  {
+   "em": "Não",
+   "clipe": "pixabay_254449.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rodovia",
+   "_parte": "INÍCIO",
+   "_sensacao": "identificação",
+   "_funcao": "3D: o personagem do canal no volante, parado no trânsito, olhando pra frente sem entender (rosto/olhos no centro); câmera empurra devagar",
+   "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
+   "animacao": {
+    "nome": "transito3d",
+    "fase": "motorista",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/carro_marcha_lenta.mp3",
+      "db": -14,
+      "dur": 1.7,
+      "desc": "a car engine idling"
+     }
+    ]
+   }
+  },
+  {
+   "em": "mesmo",
+   "clipe": "pixabay_254449.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rodovia",
+   "_parte": "INÍCIO",
+   "_sensacao": "incômodo",
+   "_funcao": "3D: câmera alta atrás da fila; os carros param um a um, a pista à frente está livre",
+   "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
+   "animacao": {
+    "nome": "transito3d",
+    "fase": "parou",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/freio_pneu.mp3",
+      "db": -17,
+      "dur": 1.0,
+      "desc": "tires squealing"
+     },
+     {
+      "arquivo": "assets/sfx/carro_freio_forte.mp3",
+      "db": -17,
+      "dur": 1.2,
+      "desc": "a car braking hard"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Um",
+   "clipe": "pixabay_254449.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rodovia",
+   "_parte": "MEIO",
+   "_sensacao": "\"ué, só isso?\"",
+   "_funcao": "3D: câmera baixa colada na lanterna; a luz de freio acende e o carro dá o PULINHO (frente mergulha, traseira sobe, quica 2x e assenta)",
+   "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
+   "animacao": {
+    "nome": "transito3d",
+    "fase": "freou",
+    "eventos": {
+     "freia": "freou"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/freio_pneu.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "tires squealing",
+      "evento": "freia"
+     }
+    ]
+   }
+  },
+  {
+   "em": "O de trás",
+   "clipe": "pixabay_254449.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rodovia",
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: 3/4 traseiro elevado; o carro de trás freia MAIS forte (mergulho e quique maiores)",
+   "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
+   "animacao": {
+    "nome": "transito3d",
+    "fase": "mais",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/carro_freio_forte.mp3",
+      "db": -10,
+      "dur": 1.2,
+      "desc": "a car braking hard"
+     }
+    ]
+   }
+  },
+  {
+   "em": "lá atrás",
+   "clipe": "pixabay_254449.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rodovia",
+   "_parte": "MEIO",
+   "_sensacao": "impacto",
+   "_funcao": "3D: as luzes vermelhas acendem uma a uma e a onda de freadas CHEGA na câmera; cada carro pula",
+   "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
+   "animacao": {
+    "nome": "transito3d",
+    "fase": "cascata",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/tensao.mp3",
+      "db": -14,
+      "dur": 1.2,
+      "desc": "a low tension hit"
+     },
+     {
+      "arquivo": "assets/sfx/carro_freio_forte.mp3",
+      "db": -13,
+      "dur": 1.2,
+      "desc": "a car braking hard"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Mas",
+   "clipe": "pixabay_254449.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rodovia",
+   "_parte": "MEIO",
+   "_sensacao": "surpresa + humor",
+   "_funcao": "3D (degrau colado): o 1º carro ACELERA e sai livre; o personagem do canal dá de ombros no volante (reação)",
+   "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
+   "animacao": {
+    "nome": "transito3d",
+    "fase": "mas",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -12,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/carro_acelera.mp3",
+      "db": -10,
+      "dur": 1.6,
+      "desc": "a car accelerating"
+     }
+    ]
+   }
+  },
+  {
+   "em": "a freada",
+   "clipe": "pixabay_254449.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rodovia",
+   "_parte": "MEIO",
+   "_sensacao": "espanto",
+   "_funcao": "3D: câmera voa para trás junto com a onda vermelha que anda contra o fluxo; carros pulando em sequência",
+   "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
+   "animacao": {
+    "nome": "transito3d",
+    "fase": "onda",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3",
+      "db": -18,
+      "dur": 1.2,
+      "desc": "a deep air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/freio_pneu.mp3",
+      "db": -17,
+      "dur": 1.0,
+      "desc": "tires squealing"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Num teste",
+   "clipe": "zenodo_anel_derendingen.mp4",
+   "inicio": 3.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "foley": "rodovia",
+   "_sensacao": "credibilidade",
+   "_enquadramento": "ação: os carros em volta do anel visto de cima (experimento real, 14 carros)",
+   "_funcao": "drone sobre a pista circular do experimento de engarrafamento fantasma (TV suíça SRF)",
+   "trecho_conferido": "drone sobre a pista circular do experimento de engarrafamento fantasma (TV suíça SRF)",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "velocidade": 1.5,
+   "sfx_cena": [
+    {
+     "em": "carro",
+     "arquivo": "assets/sfx/carro_marcha_lenta.mp3",
+     "db": -17,
+     "dur": 1.6,
+     "desc": "a car engine idling",
+     "no_clipe": 4.0
+    }
+   ]
+  },
+  {
+   "em": "amorteceu",
+   "clipe": "pixabay_254449.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rodovia",
+   "_parte": "MEIO",
+   "_sensacao": "\"ah, faz sentido\" + alívio",
+   "_funcao": "3D: o anel de cima em órbita descendo; o carro VERDE anda suave e a onda vermelha se desmancha ao redor dele",
+   "trecho_conferido": "3D rodovia ao entardecer (base técnica escondida)",
+   "animacao": {
+    "nome": "transito3d",
+    "fase": "anel",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.3,
+      "desc": "a tick"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Quem dirige",
+   "clipe": "pixabay_87884.mp4",
+   "inicio": 6.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "CTA",
+   "foley": "rodovia",
+   "_sensacao": "relaxamento + espanto",
+   "_enquadramento": "POV/ação: faixas de luz laranja fluindo no viaduto, no centro",
+   "_funcao": "viaduto noturno com as luzes fluindo (destrava): relaxa e dá espanto",
+   "trecho_conferido": "viaduto noturno com as luzes fluindo (destrava): relaxa e dá espanto",
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "destrava",
+     "arquivo": "assets/sfx/carro_acelera.mp3",
+     "db": -18,
+     "dur": 1.6,
+     "desc": "a car accelerating",
+     "no_clipe": 7.0
+    }
+   ]
+  },
+  {
+   "em": "Quem se inscreve",
+   "clipe": "pixabay_140078.mp4",
+   "inicio": 4.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "foley": "rodovia",
+   "_sensacao": "curiosidade (loop)",
+   "_enquadramento": "ação: a fileira de luzes de freio vermelhas no centro (= cena 1)",
+   "_funcao": "LOOP: volta ao mar de luzes de freio",
+   "trecho_conferido": "LOOP: volta ao mar de luzes de freio",
+   "foco": [
+    0.78,
+    0.5
+   ],
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "lembra",
+     "arquivo": "assets/sfx/carro_marcha_lenta.mp3",
+     "db": -15,
+     "dur": 1.4,
+     "desc": "a car engine idling",
+     "no_clipe": 4.8
+    }
+   ]
+  }
+ ]
+}

@@ -2,3 +2,5 @@ Modelos 3D usados nas animações (crédito na descrição do vídeo que usar):
 - stuka.glb — "Junkers Ju 87", helijah (Sketchfab, CC BY 4.0)
 - pers_chibi.glb — PERSONAGEM DO CANAL: "Mini Chibi Kid (Free Demo)", joaobaltieri (Sketchfab, CC BY 4.0). Pintado com as cores do logo e com cabelo cacheado, barba, bigode, corrente e estampa feitos em código (Personagem3D.tsx). Crédito: "Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY)".
 - pers_casual.glb — reserva: "Casual LowPoly Male Rig T-pose", denysalmaral (Sketchfab, Free Standard)
+- carro_a.glb — "Ace '11 - Low Poly model", DanielZhabotinsky (Sketchfab, CC BY 4.0) — vd027
+- carro_b.glb — "Urban '10 - Low poly model", DanielZhabotinsky (Sketchfab, CC BY 4.0) — vd027

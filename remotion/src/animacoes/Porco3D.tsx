@@ -31,7 +31,7 @@ const Prop: React.FC<{m: THREE.Group | null; alvo: number; pos: [number, number,
 };
 
 // acabamento de cinema: vinheta + grão + leve tom quente
-const Cinema: React.FC = () => (
+export const Cinema: React.FC = () => (
   <div style={{position: 'absolute', inset: 0, pointerEvents: 'none'}}>
     <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.38) 100%)'}} />
     <div style={{position: 'absolute', inset: 0, background: 'rgba(255,170,90,0.05)', mixBlendMode: 'overlay'}} />

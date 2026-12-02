@@ -1,2 +1,3 @@
 Texturas: Poly Haven (polyhaven.com), licença CC0 — domínio público
 ceu_nuvens_hdri.jpg — Poly Haven 'Kloofendal 48d Partly Cloudy (Pure Sky)', CC0
+ceu_entardecer_hdri.jpg — 'Evening Road 01 (puresky)', Poly Haven (CC0), reduzido para 4096x2048
