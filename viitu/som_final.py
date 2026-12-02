@@ -151,7 +151,23 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
         sel = x if mascara is None else x[mascara]
         sel = sel[np.abs(sel) > 1e-5]
         return 0.0 if len(sel) == 0 else vref * 10 ** (alvo_db / 20) / rms(sel)
-    mus = L["musica"][:n] * para(L["musica"][:n], MD["musica_fala"] + 6, fala_m)   # o sidechain tira ~6 dB → trilha em musica_fala (−24) sob a voz
+    # ajuste de música por vídeo (arquivo à parte, para não invalidar as partes conferidas): projetos/<p>/som_ajuste.json {"musica_extra_db": 4}
+    try:
+        extra_mus = float(json.loads((pasta / "som_ajuste.json").read_text(encoding="utf-8")).get("musica_extra_db", 0))
+    except Exception:
+        extra_mus = 0.0
+    mus = L["musica"][:n] * para(L["musica"][:n], MD["musica_fala"] + 6 + extra_mus, fala_m)   # o sidechain tira ~6 dB → trilha em musica_fala (−24) sob a voz
+    # a música "respira": sobe nas pausas da voz (só com som_ajuste.json {"musica_pausa_extra_db": N}); rampa de 0,15 s para não dar clique
+    try:
+        ex_p = float(json.loads((pasta / "som_ajuste.json").read_text(encoding="utf-8")).get("musica_pausa_extra_db", 0))
+    except Exception:
+        ex_p = 0.0
+    if ex_p:
+        m_p = np.repeat(ev < vref * 10 ** (-25 / 20), win).astype(np.float32)[:n]
+        m_p = np.pad(m_p, (0, n - len(m_p)))
+        k_r = int(SR * 0.15)
+        m_p = np.convolve(m_p, np.ones(k_r, np.float32) / k_r, mode="same")
+        mus = mus * (1 + m_p * (10 ** (ex_p / 20) - 1)).astype(np.float32)
     amb = L["foley"][:n] + L["ambiente"][:n]
     # CHIADO (dono 25/11, vd017): mar/vento/multidão têm ruído até 20 kHz e, sob a voz, soam como chiado/chuva.
     # A ambiência fica só no corpo grave/médio (passa-baixa 3,5 kHz); o brilho é da voz e da música.
