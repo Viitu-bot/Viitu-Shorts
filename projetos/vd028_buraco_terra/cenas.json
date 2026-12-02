@@ -59,7 +59,7 @@
      "db": -19,
      "dur": 1.6,
      "desc": "strong wind rushing",
-     "no_clipe": 1.5
+     "no_clipe": 1.1
     }
    ]
   },
@@ -82,13 +82,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -14,
+      "db": -17,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -14,
+      "db": -17,
       "dur": 0.3,
       "desc": "a tick"
      }
@@ -114,13 +114,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/queda_vento.mp3",
-      "db": -20,
+      "db": -23,
       "dur": 1.6,
       "desc": "strong wind rushing"
      },
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -17,
+      "db": -20,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      }
@@ -146,13 +146,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/queda_vento.mp3",
-      "db": -15,
+      "db": -18,
       "dur": 1.8,
       "desc": "strong wind rushing"
      },
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -16,
+      "db": -19,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      }
@@ -178,13 +178,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/tensao.mp3",
-      "db": -17,
+      "db": -20,
       "dur": 1.2,
       "desc": "a low tension hit"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -14,
+      "db": -17,
       "dur": 0.3,
       "desc": "a tick"
      }
@@ -210,13 +210,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -18,
+      "db": -21,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "assets/sfx/swish_pano.mp3",
-      "db": -16,
+      "db": -19,
       "dur": 0.5,
       "desc": "a cloth swish"
      }
@@ -279,13 +279,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/swish_pano.mp3",
-      "db": -17,
+      "db": -20,
       "dur": 0.5,
       "desc": "a cloth swish"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -14,
+      "db": -17,
       "dur": 0.3,
       "desc": "a tick"
      }
@@ -311,13 +311,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/hit_enfase.mp3",
-      "db": -18,
+      "db": -21,
       "dur": 0.8,
       "desc": "a punchy impact hit"
      },
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -14,
+      "db": -17,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      }
@@ -345,13 +345,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -16,
+      "db": -19,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "assets/sfx/baque_capim.mp3",
-      "db": -12,
+      "db": -15,
       "dur": 0.8,
       "desc": "a thud",
       "evento": "bate"
@@ -378,13 +378,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/swish_pano.mp3",
-      "db": -15,
+      "db": -18,
       "dur": 0.5,
       "desc": "a cloth swish"
      },
      {
       "arquivo": "assets/sfx/swish_pano.mp3",
-      "db": -18,
+      "db": -21,
       "dur": 0.5,
       "desc": "a cloth swish"
      }
@@ -410,15 +410,15 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -17,
+      "db": -20,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
-      "arquivo": "assets/sfx/gen_two_tone_bright_chime_ding_dong_clean_and_crisp.mp3",
-      "db": -24,
+      "arquivo": "assets/sfx/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -27,
       "dur": 1.2,
-      "desc": "a soft chime"
+      "desc": "a glass ting"
      }
     ]
    }
@@ -442,13 +442,13 @@
     "sfx": [
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -14,
+      "db": -17,
       "dur": 0.3,
       "desc": "a tick"
      },
      {
       "arquivo": "assets/sfx/swish_pano.mp3",
-      "db": -17,
+      "db": -20,
       "dur": 0.5,
       "desc": "a cloth swish"
      }
@@ -486,7 +486,7 @@
      "db": -20,
      "dur": 1.4,
      "desc": "strong wind rushing",
-     "no_clipe": 1.5
+     "no_clipe": 1.1
     }
    ]
   }

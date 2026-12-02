@@ -814,5 +814,37 @@
    "a body falling on the ground",
    "cloth whipping through the air"
   ]
+ },
+ "queda_vento.mp3|1796219204183418561|strong wind rushing": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a fast whoosh",
+   "cloth whipping through the air"
+  ]
+ },
+ "hit_enfase.mp3|1795602587512777004|a punchy impact hit": {
+  "verdict": "strong",
+  "z": 3.5,
+  "parece": [
+   "a punchy kick drum pattern",
+   "a kick drum"
+  ]
+ },
+ "gen_two_tone_bright_chime_ding_dong_clean_and_crisp.mp3|1795602587512777004|a soft chime": {
+  "verdict": "no match",
+  "z": 1.4,
+  "parece": [
+   "a kalimba note",
+   "a success chime"
+  ]
+ },
+ "gen_single_crystal_glass_ting_bright_and_clear.mp3|1795602587508777004|a glass ting": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a triangle hit",
+   "a glass ting"
+  ]
  }
 }

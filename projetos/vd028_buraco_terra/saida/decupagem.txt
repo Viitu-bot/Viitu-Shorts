@@ -1,0 +1,42 @@
+# Decupagem vd028_buraco_terra — formato motivo_oculto — música jogo_antigo/aventura_descoberta/precisa_de_heroi_zanelittle.mp3
+1. 0.0-1.2s [GANCHO] "Esse" — pixabay_384405.mp4 @0.5s — drone descendo sobre um buraco gigante de mina a céu aberto — sons: ['queda_vento.mp3 @1.1s']
+2. 1.2-3.1s [GANCHO] "Terra" — 3D terratoy3d — 3D: a Terra de brinquedo cortada ao meio, túnel reto; o personagem pula na boca do buraco (balão QUEDA GRÁTIS) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+3. 3.1-4.6s [INÍCIO] "No meio" — 3D terratoy3d — 3D: câmera desce com o personagem caindo pelas camadas (etiquetas CROSTA, MANTO) — sons: ['assets/sfx/queda_vento.mp3', 'assets/sfx/cc0/whoosh_fs830856.ogg']
+4. 4.6-6.4s [INÍCIO] "mil" — 3D terratoy3d — 3D: faixas de velocidade e câmera tremendo; balão 28 MIL KM/H — sons: ['assets/sfx/queda_vento.mp3', 'assets/sfx/cc0/whoosh_fs830856.ogg']
+5. 6.4-8.6s [MEIO] "Passando" — 3D terratoy3d — 3D: o personagem cruza o núcleo e as setas de gravidade invertem (balão AGORA A GRAVIDADE FREIA) — sons: ['assets/sfx/tensao.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+6. 8.6-9.4s [MEIO] "você sobe" — 3D terratoy3d — 3D: câmera sobe pelo túnel junto com o personagem, que desacelera — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/swish_pano.mp3']
+7. 9.4-11.0s [MEIO] "Em uns" — pixabay_34855.mp4 @1.0s — macro do mecanismo de um relógio, o tempo passando (42 minutos) — sons: ['tick.mp3 @2.5s']
+8. 11.0-12.8s [MEIO] "chega parado" — 3D terratoy3d — 3D: o personagem emerge do outro lado e fica PARADO no ar (balão CHEGOU PARADO) — sons: ['assets/sfx/swish_pano.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+9. 12.8-13.9s [MEIO] "Mas" — 3D terratoy3d — 3D (degrau colado): close na cara de hã?! com tremida (balão ?!) — sons: ['assets/sfx/hit_enfase.mp3', 'assets/sfx/cc0/whoosh_fs830856.ogg']
+10. 13.9-15.8s [MEIO] "o ar" — 3D terratoy3d — 3D: o ar do túnel vira gelatina azul sólida; o personagem bate e fica preso (balão AR = PAREDE) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/baque_capim.mp3']
+11. 15.8-17.5s [MEIO] "Com o ar" — 3D terratoy3d — 3D: o personagem vai e volta como pêndulo, cada vez menos (balão NUNCA CHEGA) — sons: ['assets/sfx/swish_pano.mp3', 'assets/sfx/swish_pano.mp3']
+12. 17.5-18.9s [MEIO] "para no centro" — 3D terratoy3d — 3D: a câmera se afasta do personagem parado no centro e revela a Terra inteira (balão PAROU NO CENTRO) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/gen_single_crystal_glass_ting_bright_and_clear.mp3']
+13. 18.9-20.7s [CTA] "E você" — 3D terratoy3d — 3D: o personagem na beira do buraco olha pra câmera e aponta pro buraco (balão PULARIA?) + botão COMENTA — sons: ['biblioteca_sfx/03_foley_textura/tick.mp3', 'assets/sfx/swish_pano.mp3']
+14. 20.7-21.9s [FINAL] "Comenta" — pixabay_384405.mp4 @0.5s — LOOP: volta ao drone sobre o buraco gigante — sons: ['queda_vento.mp3 @1.1s']
+
+## OUVIDO (earshot)
+✅ cena 1: queda_vento.mp3 — pedido "strong wind rushing" → strong (z 3.2)
+✅ cena 2: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 2: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 3: queda_vento.mp3 — pedido "strong wind rushing" → strong (z 3.2)
+✅ cena 3: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 4: queda_vento.mp3 — pedido "strong wind rushing" → strong (z 3.2)
+✅ cena 4: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+⚠️ cena 5: tensao.mp3 — pedido "a low tension hit" → plausible (z 2.9); soa como: a sub bass drop, a deep sub bass
+✅ cena 5: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 6: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 6: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 7: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 8: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 8: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 9: hit_enfase.mp3 — pedido "a punchy impact hit" → strong (z 3.5)
+✅ cena 9: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 10: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 10: baque_capim.mp3 — pedido "a thud" → strong (z 3.2)
+✅ cena 11: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 11: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 12: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+⚠️ cena 12: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a glass ting" → plausible (z 2.6); soa como: a triangle hit, a glass ting
+✅ cena 13: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 13: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 14: queda_vento.mp3 — pedido "strong wind rushing" → strong (z 3.2)
