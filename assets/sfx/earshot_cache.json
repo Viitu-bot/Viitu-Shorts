@@ -846,5 +846,21 @@
    "a triangle hit",
    "a glass ting"
   ]
+ },
+ "passos_neve.mp3|1796227983888460787|footsteps on snow": {
+  "verdict": "strong",
+  "z": 5.4,
+  "parece": [
+   "digging in soil",
+   "footsteps on gravel"
+  ]
+ },
+ "gota_agua.mp3|1796227983890089064|a water drop": {
+  "verdict": "strong",
+  "z": 3.9,
+  "parece": [
+   "a dripping tap",
+   "a liquid bloop"
+  ]
  }
 }

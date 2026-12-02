@@ -1,0 +1,419 @@
+{
+ "_versao": "v1: storyboard aprovado (02/12), estilo BRINQUEDO + balões; 3D FrioToy3D; clipes reais de TikTok (CNN, 60 Minutes Australia, @latardesemuevetv)",
+ "formato": "motivo_oculto",
+ "excecao_dono": {
+  "3d_intercalado": "dono 02/12: storyboard v1 aprovado; reais no gancho, na vila, na pessoa e no loop; o resto é 3D explicativo",
+  "bloco_3d_longo": "dono 02/12: estilo brinquedo com balões em 8 das 12 cenas",
+  "gancho_3d": "n/a (gancho real)"
+ },
+ "impacto_em": [
+  "Mas"
+ ],
+ "destaques": [
+  "roupa",
+  "esquenta",
+  "50",
+  "Sibéria",
+  "ar",
+  "camadas",
+  "suor"
+ ],
+ "musica": "jogo_antigo/misterio/castelo_assombrado_wolfgang.mp3",
+ "cta": {
+  "em": "engana",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "revisao_pt_ok": "dono aprovou o texto em 02/12 (ao mandar o /clipes); revisor Gemini: 0 graves, 1 apontamento aceito",
+ "creditos_descricao": "Imagens (TikTok): @cnn (Reuters), @60minutes9 (60 Minutes Australia, arquivo de 2012), @latardesemuevetv. Modelos 3D (Sketchfab, CC BY 4.0): personagem \"Mini Chibi Kid\" (joaobaltieri). Luz: \"Evening Road 01\" (Poly Haven, CC0). Animação: Viitu Shorts. Música: \"Castelo Assombrado\" — Wolfgang_ (CC0).",
+ "cenas": [
+  {
+   "em": "Essa",
+   "clipe": "sessenta_homem_neve.mp4",
+   "inicio": 0.3,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "foley": "vento_gelado",
+   "_sensacao": "estranheza",
+   "_enquadramento": "rosto: o homem de chapéu de pele com vapor da respiração e gelo na barba, close no rosto",
+   "_funcao": "close no rosto encapotado com vapor da respiração (60 Minutes Australia, 2012)",
+   "trecho_conferido": "60 Minutes Australia: homem de chapéu de pele andando na neve, rosto com vapor",
+   "alvo": [
+    0.5,
+    0.32
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "esquenta",
+     "arquivo": "assets/sfx/passos_neve.mp3",
+     "db": -22,
+     "dur": 1.4,
+     "desc": "footsteps on snow",
+     "no_clipe": 1.2
+    }
+   ]
+  },
+  {
+   "em": "e segura",
+   "clipe": "base_neve.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "3D: termômetro de brinquedo gigante descendo até −50 °C com o personagem tremendo ao lado (balão −N °C)",
+   "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
+   "animacao": {
+    "nome": "friotoy3d",
+    "fase": "termometro",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -17,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -17,
+      "dur": 0.3,
+      "desc": "a tick"
+     }
+    ]
+   }
+  },
+  {
+   "em": "A Sibéria",
+   "clipe": "tarde_vila_nevada.mp4",
+   "inicio": 0.3,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "INÍCIO",
+   "foley": "vento_gelado",
+   "_sensacao": "contemplação",
+   "_enquadramento": "ação: a vila nevada vista de cima com a neblina de gelo, no centro",
+   "_funcao": "drone sobre uma vila nevada na Sibéria (TikTok @latardesemuevetv)",
+   "trecho_conferido": "drone sobre uma vila nevada na Sibéria (TikTok @latardesemuevetv)",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "sfx_cena": [
+    {
+     "em": "frio",
+     "arquivo": "assets/sfx/queda_vento.mp3",
+     "db": -24,
+     "dur": 1.6,
+     "desc": "strong wind rushing",
+     "no_clipe": 1.2
+    }
+   ]
+  },
+  {
+   "em": "do mundo",
+   "clipe": "base_neve.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "INÍCIO",
+   "_sensacao": "humor",
+   "_funcao": "3D: globo de brinquedo girando e parando na Sibéria; o personagem acena do pino (balão ONDE MORA GENTE)",
+   "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
+   "animacao": {
+    "nome": "friotoy3d",
+    "fase": "globo",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -19,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     },
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -20,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "em": "O segredo",
+   "clipe": "base_neve.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "MEIO",
+   "_sensacao": "\"ah, faz sentido\"",
+   "_funcao": "3D: o personagem em corte com ondas vermelhas de calor saindo do corpo (balão O SEGREDO)",
+   "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
+   "animacao": {
+    "nome": "friotoy3d",
+    "fase": "calor",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -18,
+      "dur": 0.3,
+      "desc": "a tick"
+     },
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -21,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "em": "o ar",
+   "clipe": "base_neve.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "MEIO",
+   "_sensacao": "clareza/satisfação",
+   "_funcao": "3D: bolinhas azuis de ar presas ao redor do corpo, o calor fica dentro (balão AR PARADO = ISOLANTE)",
+   "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
+   "animacao": {
+    "nome": "friotoy3d",
+    "fase": "ar",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -18,
+      "dur": 0.3,
+      "desc": "a tick"
+     },
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -21,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Por isso",
+   "clipe": "base_neve.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "MEIO",
+   "_sensacao": "organização",
+   "_funcao": "3D: as 3 camadas entram uma a uma (balões 1ª BASE, 2ª ISOLANTE, 3ª CASCA)",
+   "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
+   "animacao": {
+    "nome": "friotoy3d",
+    "fase": "camadas",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -20,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -20,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     },
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -22,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Mas",
+   "clipe": "base_neve.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "MEIO",
+   "_sensacao": "surpresa",
+   "_funcao": "3D (degrau colado): close na cara do personagem com uma gota de suor, flash e tremida (balão ?!)",
+   "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
+   "animacao": {
+    "nome": "friotoy3d",
+    "fase": "gota",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/hit_enfase.mp3",
+      "db": -22,
+      "dur": 0.8,
+      "desc": "a punchy impact hit"
+     },
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "em": "suor",
+   "clipe": "base_neve.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: o suor molha a camada de baixo, as bolinhas de ar somem e o calor foge (balão SUOR = INIMIGO)",
+   "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
+   "animacao": {
+    "nome": "friotoy3d",
+    "fase": "suor",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/gota_agua.mp3",
+      "db": -17,
+      "dur": 0.8,
+      "desc": "a water drop"
+     },
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -21,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "em": "A de baixo",
+   "clipe": "base_neve.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "3D: a camada de baixo puxa as gotas pra fora e seca (balão TIRA O SUOR)",
+   "trecho_conferido": "3D mundo de gelo de brinquedo (base técnica escondida)",
+   "animacao": {
+    "nome": "friotoy3d",
+    "fase": "seca",
+    "eventos": {},
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -20,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/swish_pano.mp3",
+      "db": -20,
+      "dur": 0.5,
+      "desc": "a cloth swish"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Quem veste",
+   "clipe": "cnn_rosto_gelo.mp4",
+   "inicio": 1.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "CTA",
+   "foley": "vento_gelado",
+   "_sensacao": "identificação/orgulho",
+   "_enquadramento": "rosto: o rosto sorrindo com a crosta de gelo na pele e no capuz, close",
+   "_funcao": "rosto sorrindo coberto de gelo (maratona a −40 °C, Reuters/CNN): quem veste camadas engana o frio",
+   "trecho_conferido": "TikTok @cnn (Reuters): corredora sorrindo com gelo no rosto",
+   "alvo": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "sfx_cena": [
+    {
+     "em": "camadas",
+     "arquivo": "assets/sfx/passos_neve.mp3",
+     "db": -22,
+     "dur": 1.8,
+     "desc": "footsteps on snow",
+     "no_clipe": 1.5
+    }
+   ],
+   "baixa_res_ok": "único close de rosto com crosta de gelo achado (TikTok @cnn); recorte de 664 px ampliado, 2,2 s",
+   "suave_ok": "pele lisa com neve/gelo: pouca textura; olhado quadro a quadro, rosto nítido nos olhos e na boca"
+  },
+  {
+   "em": "Quem se inscreve",
+   "clipe": "sessenta_homem_neve.mp4",
+   "inicio": 0.3,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "foley": "vento_gelado",
+   "_sensacao": "curiosidade (loop)",
+   "_enquadramento": "rosto: o homem de chapéu de pele com vapor da respiração, close no rosto (= cena 1)",
+   "_funcao": "LOOP: volta ao close do rosto com vapor",
+   "trecho_conferido": "LOOP: volta ao close do rosto coberto de gelo",
+   "alvo": [
+    0.5,
+    0.32
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "lembra",
+     "arquivo": "assets/sfx/passos_neve.mp3",
+     "db": -23,
+     "dur": 1.2,
+     "desc": "footsteps on snow",
+     "no_clipe": 1.2
+    }
+   ]
+  }
+ ]
+}

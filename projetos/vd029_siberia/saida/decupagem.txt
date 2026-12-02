@@ -1,0 +1,36 @@
+# Decupagem vd029_siberia — formato motivo_oculto — música jogo_antigo/misterio/castelo_assombrado_wolfgang.mp3
+1. 0.0-1.5s [GANCHO] "Essa" — sessenta_homem_neve.mp4 @0.3s — close no rosto encapotado com vapor da respiração (60 Minutes Australia, 2012) — sons: ['passos_neve.mp3 @1.2s']
+2. 1.5-3.7s [GANCHO] "e segura" — 3D friotoy3d — 3D: termômetro de brinquedo gigante descendo até −50 °C com o personagem tremendo ao lado (balão −N °C) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+3. 3.7-5.6s [INÍCIO] "A Sibéria" — tarde_vila_nevada.mp4 @0.3s — drone sobre uma vila nevada na Sibéria (TikTok @latardesemuevetv) — sons: ['queda_vento.mp3 @1.2s']
+4. 5.6-7.1s [INÍCIO] "do mundo" — 3D friotoy3d — 3D: globo de brinquedo girando e parando na Sibéria; o personagem acena do pino (balão ONDE MORA GENTE) — sons: ['assets/sfx/swish_pano.mp3', 'assets/sfx/cc0/whoosh_fs830856.ogg']
+5. 7.1-8.6s [MEIO] "O segredo" — 3D friotoy3d — 3D: o personagem em corte com ondas vermelhas de calor saindo do corpo (balão O SEGREDO) — sons: ['biblioteca_sfx/03_foley_textura/tick.mp3', 'assets/sfx/cc0/whoosh_fs830856.ogg']
+6. 8.6-10.4s [MEIO] "o ar" — 3D friotoy3d — 3D: bolinhas azuis de ar presas ao redor do corpo, o calor fica dentro (balão AR PARADO = ISOLANTE) — sons: ['biblioteca_sfx/03_foley_textura/tick.mp3', 'assets/sfx/swish_pano.mp3']
+7. 10.4-12.5s [MEIO] "Por isso" — 3D friotoy3d — 3D: as 3 camadas entram uma a uma (balões 1ª BASE, 2ª ISOLANTE, 3ª CASCA) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/swish_pano.mp3', 'assets/sfx/swish_pano.mp3']
+8. 12.5-13.6s [MEIO] "Mas" — 3D friotoy3d — 3D (degrau colado): close na cara do personagem com uma gota de suor, flash e tremida (balão ?!) — sons: ['assets/sfx/hit_enfase.mp3', 'assets/sfx/cc0/whoosh_fs830856.ogg']
+9. 13.6-15.9s [MEIO] "suor" — 3D friotoy3d — 3D: o suor molha a camada de baixo, as bolinhas de ar somem e o calor foge (balão SUOR = INIMIGO) — sons: ['assets/sfx/gota_agua.mp3', 'assets/sfx/cc0/whoosh_fs830856.ogg']
+10. 15.9-17.9s [MEIO] "A de baixo" — 3D friotoy3d — 3D: a camada de baixo puxa as gotas pra fora e seca (balão TIRA O SUOR) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/swish_pano.mp3']
+11. 17.9-20.2s [CTA] "Quem veste" — cnn_rosto_gelo.mp4 @1.0s — rosto sorrindo coberto de gelo (maratona a −40 °C, Reuters/CNN): quem veste camadas engana o frio — sons: ['passos_neve.mp3 @1.5s']
+12. 20.2-21.9s [FINAL] "Quem se inscreve" — sessenta_homem_neve.mp4 @0.3s — LOOP: volta ao close do rosto com vapor — sons: ['passos_neve.mp3 @1.2s']
+
+## OUVIDO (earshot)
+✅ cena 1: passos_neve.mp3 — pedido "footsteps on snow" → strong (z 5.4)
+✅ cena 2: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 2: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 3: queda_vento.mp3 — pedido "strong wind rushing" → strong (z 3.2)
+✅ cena 4: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 4: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 5: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 5: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 6: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 6: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 7: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 7: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 7: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 8: hit_enfase.mp3 — pedido "a punchy impact hit" → strong (z 3.5)
+✅ cena 8: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 9: gota_agua.mp3 — pedido "a water drop" → strong (z 3.9)
+✅ cena 9: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 10: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 10: swish_pano.mp3 — pedido "a cloth swish" → strong (z 3.2)
+✅ cena 11: passos_neve.mp3 — pedido "footsteps on snow" → strong (z 5.4)
+✅ cena 12: passos_neve.mp3 — pedido "footsteps on snow" → strong (z 5.4)
