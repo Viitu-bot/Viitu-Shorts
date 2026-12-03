@@ -1,0 +1,238 @@
+{
+ "_versao": "v1: storyboard aprovado 03/12, estilo BRINQUEDO + balões; 3D bombeirotoy3d (a construir no /animacao); clipes reais TikTok + Pexels",
+ "formato": "motivo_oculto",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "bombeiro",
+  "cabeça",
+  "não morrer",
+  "calor",
+  "janela",
+  "escada",
+  "treino",
+  "amarrados"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/complexo_mecanico_hydrogene.mp3",
+ "cta": {
+  "em": "Teria",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "revisao_pt_ok": "dono aprovou o texto em 03/12 (ok); revisor Gemini sem resposta",
+ "creditos_descricao": "Imagens (TikTok): @derekfye, @peachtreecityfr, @kccero, @tualatinvalleyfirerescue. Vídeo de incêndio: Pexels. Música e modelos 3D: ver /editar.",
+ "cenas": [
+  {
+   "em": "Esse",
+   "clipe": "tt_derekfye_bail.mp4",
+   "inicio": 0.8,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_enquadramento": "ação: bombeiro saindo de cabeça pela janela para a escada (centro = tronco/capacete no vão da janela)",
+   "_funcao": "gancho real: pessoa em risco, bail de cabeça (@derekfye)",
+   "foley": "fogo_crepitando"
+  },
+  {
+   "em": "Prédio",
+   "clipe": "pexels_apartamento_pegando_fogo.mp4",
+   "inicio": 0.3,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "INÍCIO",
+   "_sensacao": "aperto",
+   "_enquadramento": "fogo e fumaça no alto do prédio, bombeiros com mangueira em baixo",
+   "_funcao": "aposta: prédio pegando fogo real (Pexels)",
+   "foley": "fogo_rugido",
+   "espelhar": true
+  },
+  {
+   "em": "De pés",
+   "clipe": "pexels_apartamento_pegando_fogo.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "ah, faz sentido",
+   "_funcao": "3D brinquedo: janela com camada de calor no alto, personagem sai de pés e a cabeça fica no calor (balão CALOR SOBE)",
+   "animacao": {
+    "nome": "bombeirotoy3d",
+    "fase": "pes",
+    "eventos": {
+     "b1": "cabeça",
+     "b2": "calor"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b2"
+     }
+    ]
+   }
+  },
+  {
+   "em": "De cabeça",
+   "clipe": "pexels_apartamento_pegando_fogo.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "3D brinquedo: sai de cabeça rente ao chão e escorrega, fora do calor (balão FORA DO CALOR)",
+   "animacao": {
+    "nome": "bombeirotoy3d",
+    "fase": "cabeca",
+    "eventos": {
+     "b1": "rente",
+     "b2": "escorrega"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b2"
+     }
+    ]
+   },
+   "espelhar": true
+  },
+  {
+   "em": "pela escada",
+   "clipe": "tt_peachtree_bail.mp4",
+   "inicio": 10.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "emoção do degrau",
+   "_enquadramento": "ação: bombeiro de capacete vermelho deslizando de cabeça pela escada, escada vibrando (centro = capacete/corpo na escada)",
+   "_funcao": "degrau colado: imagem forte real do deslize (@peachtreecityfr)",
+   "velocidade": 1.0,
+   "espelhar": true
+  },
+  {
+   "em": "Mas tem",
+   "clipe": "kccero_recorte.mp4",
+   "inicio": 38.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_enquadramento": "ação: bombeiro virando o corpo no ar para entrar na escada (recorte acima da legenda)",
+   "_funcao": "MAS: o instante arriscado da manobra (@kccero)",
+   "zoom": [
+    1.0,
+    1.3
+   ]
+  },
+  {
+   "em": "Por isso",
+   "clipe": "pexels_apartamento_pegando_fogo.mp4",
+   "inicio": 0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "respeito",
+   "_funcao": "3D brinquedo: andar baixo + corda (balões ANDAR BAIXO e AMARRADO)",
+   "animacao": {
+    "nome": "bombeirotoy3d",
+    "fase": "andar_baixo",
+    "eventos": {
+     "b1": "andar",
+     "b2": "amarrados"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b2"
+     }
+    ]
+   }
+  },
+  {
+   "em": "amarrados",
+   "clipe": "tvfr_corda_treino.mp4",
+   "inicio": 7.8,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "respeito",
+   "_enquadramento": "mão/arnês/corda em close (centro = nó e corda)",
+   "_funcao": "prova real: corda e arnês no treino (@tualatinvalleyfirerescue)"
+  },
+  {
+   "em": "Teria",
+   "clipe": "tt_peachtree_bail.mp4",
+   "inicio": 52.8,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "CTA",
+   "_sensacao": "identificação",
+   "_enquadramento": "rosto do bombeiro olhando para baixo da janela, com corda",
+   "_funcao": "CTA-ponte: pergunta ao espectador (@peachtreecityfr)"
+  },
+  {
+   "em": "porque",
+   "clipe": "tt_derekfye_bail.mp4",
+   "inicio": 0.8,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "_sensacao": "espanto",
+   "_enquadramento": "igual ao quadro 1 (loop)",
+   "_funcao": "loop: volta ao quadro do gancho, a frase emenda no gancho (@derekfye)",
+   "espelhar": true
+  }
+ ]
+}
