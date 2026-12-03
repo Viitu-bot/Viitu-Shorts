@@ -32,3 +32,20 @@ O dono posta SÓ às 06:00 (03/12). Pico do público no Studio: 12–13 h e 18�
 3. No `/tema`, dar peso ao 1º quadro e ao objeto reconhecível (cadeira > canhão), não só à retenção.
 4. Mecanismo/explicação: sempre com imagem nova a cada ~2 s (3D com balões, vd029) — as quedas do meio vêm da explicação seca.
 5. Pedir ao dono um print do gráfico de retenção dos vd025–vd029 quando saírem.
+
+---
+# 2ª rodada (03/12): ganchos, estabilização, assuntos, público (IA do Studio — não conferido por print)
+## Ganchos: 5 melhores (77–81% ficaram) × 5 piores (43–60%)
+- Melhores: piso molhado «…devia ser um acidente fatal» 81,4% · dilúvio «arriscou tudo por 3 segundos» 79,5% · «meu cachorro tá diferente, engole com casca» 79,1% · «esquece fatiar carne, esse monstro engole a peça» 78,2% · «Você sobreviveria na selva só com um graveto?» 77,4% (1 pergunta).
+  → pessoa/bicho/corpo em RISCO ou reação, frase 9–14 palavras, tensão imediata (4 afirmações + 1 pergunta). Todos da fase antiga de humor/animal (o clima "Esquece… / Meu cachorro tá diferente" do DNA).
+- Piores: navio×mergulhador 43,1% · estrada 52,7% · «Repara nas rodas desse carro na curva» 58,1% · Starship «não tem perna pra pousar» 58,7% · «Ele subestimou a garota» 60%.
+  → DESCRIÇÃO de estrutura/máquina parada («Isso é um navio…», «Essa estrada passa…», «Repara…»), sem consequência para uma pessoa nos 2 s. Atenção: 3 dos 5 são da fase de teste (17–26/11), antes do molde Stuka; os ganchos atuais (Stuka 74%, eletricista 72,5%, trem 71,4%) já melhoraram.
+- Estabilização: melhores estabilizam em ~2 s (Stuka 2,1 s); piores continuam caindo até 6–13 s → depois do gancho a explicação sangra (imagem nova a cada ~2 s, "degrau colado").
+## Assunto (45 Shorts, 11 h, classificação da IA, n pequeno)
+Corpo e limites humanos: mediana 6.646 views · Natureza/sobrevivência 3.620 (maior insc/1k: 3,42) · Objeto de casa 3.243 · Guerra/avião 2.838 · Obra/engenharia 1.665 · **Carro/caminhão/bike 1.304 e 0,77 insc/1k (n = 3, o pior)** → NÃO apostar o pilar Carros/F1 de cara; 1 vídeo-teste no máximo. "Corpo e limites humanos" aqui = PESSOA no limite (tipo 2), diferente de corpo/saúde (que o clima_temas.md barra).
+## Loop/fim (últimos 2 s)
+- Quase perfeitos (−0,3 a −2,5): Stuka, torcedor, monstro de aço, tiozinho do truque. Queda forte: vd020 −23,8 · Starship −19,2 · «engoliu casca» −22,4 · funcionário −13,6 · barragem −13,3.
+- Conferido no projeto: Stuka e vd020 têm o MESMO tipo de emenda (conectivo + gancho), então o conectivo não explica. Hipótese testável (n = 3): o loop que volta para clipe REAL de rede (Stuka, linha viva, cadeira: −2 a −4) segura; vd020 volta para `ia_gancho.mp4` (clipe gerado por IA): −24. Conferir no próximo vídeo: gancho/loop sempre em clipe real.
+## Público (28 dias)
+Brasil 91,8% · 25–34 24,2% · 35–44 22,4% · 13–17 20,9% (!) · 45–54 12,4% · 18–24 11,5%. Feed: retenção 96,7%/23 s · Pesquisa (3,8% das views): 83,8%/20 s. Pesquisa: Stuka 3.089 views (título sem pergunta). Comentários: o público ADORA identificar o objeto («JU87 ou STUKA», «gaiola de faraday») e duvidar de escala ("é real?") → CTA tipo "adivinha qual é" / "você acha que é real?".
+Canais/vídeos que o público assiste (pistas de tema, SEM números conferidos — validar com `viitu.provar`/`/espiar`): tanque inflável, pneu colorido abandonado, caminhões com 4 pneus por eixo, caça entregue ao inimigo, trem sem água; canais de humor/zoeira de Shorts → o tom malandro encaixa.
