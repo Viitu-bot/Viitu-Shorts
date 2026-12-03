@@ -24,10 +24,10 @@ Tráfego: 95–98,8% Feed de Shorts. Últimos 28 dias: 99,7% das views são de n
 - ? Retenção NÃO explica sozinha o alcance (vd022 63% → 28,9 mil; vd017 70,6% → 1,8 mil): o que decide é o 1º quadro/tema no teste do Feed.
 
 ## Horário
-Quase tudo às 06:00. Pico do público: 12–13 h e 18–21 h (quinta até 22 h). O teste já está montado: vd026 18:00 · vd027 06:00 · vd028 18:00 · vd029 06:00 → comparar PAR a PAR (mesmo tipo de tema) em 11 h e 48 h.
+O dono posta SÓ às 06:00 (03/12). Pico do público no Studio: 12–13 h e 18–21 h. Sem teste de horário por ora: a variável testada é o GANCHO (1 por vez).
 
 ## Próximas decisões (dependem do dono — BÍBLIA não muda sem ok)
-1. Manter o teste 18:00 × 06:00 (já agendado).
+1. Postar só 06:00; testar 1 variável de gancho por vez (frase × 1º quadro).
 2. Só concluir sobre CTA com ≥ 5 vídeos com CTA-ponte (medir: curva dos últimos 3 s, inscritos/1k, % que ficaram).
 3. No `/tema`, dar peso ao 1º quadro e ao objeto reconhecível (cadeira > canhão), não só à retenção.
 4. Mecanismo/explicação: sempre com imagem nova a cada ~2 s (3D com balões, vd029) — as quedas do meio vêm da explicação seca.

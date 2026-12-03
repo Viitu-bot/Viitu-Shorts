@@ -5,6 +5,8 @@ description: Pesquisa e recomenda 3 temas de vídeo para o Viitu Shorts com núm
 
 # /tema <dia>
 
+> **GANCHO FORTE (dono 03/12 — dados do Studio, `dados/studio_diagnostico_2026-12-03.md`):** o alcance do Short é decidido pelo 1º quadro + 1ª frase no teste do Feed, não só pela retenção (cadeira 63% ficaram → 28,9 mil views; canhão 70,6% → 1,8 mil). Nenhum vídeo chegou à meta de 78%. Todo tema recomendado ganha, junto da nota 0–12, o **TESTE DO GANCHO** (precisa de 4 "sim" de 5): (1) o 1º quadro mostra um OBJETO/trabalho que qualquer brasileiro reconhece (cadeira, porta, moto, caminhão), não coisa técnica distante; (2) o 1º quadro tem ação, perigo ou absurdo SEM áudio; (3) a 1ª frase é afirmação de risco/absurdo com ≤ 8 palavras ("feito pra explodir", "sem paraquedas", "tranca melhor que a chave"); (4) quem não sabe nada do assunto sente medo ou espanto em 2 s; (5) a explicação não cabe no 1º quadro (a lacuna fica aberta). Cada tema mostra o gancho proposto (frase + quadro 0). Postagem: só 06:00 por ora — o teste é de gancho (1 variável por vez), não de horário.
+
 > **RADAR DO BRASIL PRIMEIRO (dono 01/12: "já pesquisar sabendo do que está sendo mais falado/pesquisado, tipo avião, e
 > recomendar com a maneira que a gente já faz: conteúdo gringo do mesmo nível ainda não postado no Brasil").** Antes de
 > escolher os 3 temas, montar a lista de ASSUNTOS QUENTES no Brasil e cruzar com os gringos validados:
