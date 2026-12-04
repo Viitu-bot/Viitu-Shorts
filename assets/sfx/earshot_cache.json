@@ -862,5 +862,53 @@
    "a dripping tap",
    "a liquid bloop"
   ]
+ },
+ "braco_metal.mp3|1795602587496777003|a metal ladder clank": {
+  "verdict": "weak",
+  "z": 2.4,
+  "parece": [
+   "a metal scrape",
+   "a triangle hit"
+  ]
+ },
+ "cadeira_metal_porta.mp3|1795872678362211917|a metal ladder clank": {
+  "verdict": "strong",
+  "z": 3.5,
+  "parece": [
+   "a metallic clang",
+   "a metal scrape"
+  ]
+ },
+ "impacto.mp3|1795602587512777004|a heavy body thud": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a kick drum",
+   "a sub bass drop"
+  ]
+ },
+ "batida_na_rede.mp3|1795717066302162513|a thud of a person falling": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a punchy impact hit",
+   "a heavy thud"
+  ]
+ },
+ "clique.mp3|1795602587504777003|a carabiner click": {
+  "verdict": "weak",
+  "z": 2.5,
+  "parece": [
+   "a can opening",
+   "a kalimba note"
+  ]
+ },
+ "macaneta_abre.mp3|1795872678365337419|a latch clicking shut": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a latch clicking shut",
+   "an enter key press"
+  ]
  }
 }

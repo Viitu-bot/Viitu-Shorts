@@ -193,7 +193,7 @@
      "db": -17,
      "dur": 1.2,
      "desc": "a metal ladder clank",
-     "no_clipe": 0.9
+     "no_clipe": 10.95
     }
    ]
   },
@@ -224,7 +224,7 @@
      "db": -18,
      "dur": 1.0,
      "desc": "a heavy body thud",
-     "no_clipe": 1.0
+     "no_clipe": 38.7
     }
    ]
   },
@@ -255,7 +255,7 @@
      "db": -18,
      "dur": 1.0,
      "desc": "a thud of a person falling",
-     "no_clipe": 1.4
+     "no_clipe": 13.8
     }
    ]
   },
@@ -327,7 +327,7 @@
      "db": -16,
      "dur": 0.6,
      "desc": "a latch clicking shut",
-     "no_clipe": 0.8
+     "no_clipe": 8.2
     }
    ]
   },
