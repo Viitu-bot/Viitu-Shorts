@@ -45,7 +45,7 @@
    "sfx_cena": [
     {
      "em": "cabeça",
-     "arquivo": "assets/sfx/braco_metal.mp3",
+     "arquivo": "assets/sfx/cadeira_metal_porta.mp3",
      "db": -16,
      "dur": 1.2,
      "desc": "a metal ladder clank",
@@ -323,10 +323,10 @@
    "sfx_cena": [
     {
      "em": "amarrados",
-     "arquivo": "assets/sfx/clique.mp3",
+     "arquivo": "assets/sfx/macaneta_abre.mp3",
      "db": -16,
      "dur": 0.6,
-     "desc": "a carabiner click",
+     "desc": "a latch clicking shut",
      "no_clipe": 0.8
     }
    ]
