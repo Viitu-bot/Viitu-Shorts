@@ -1,0 +1,28 @@
+# Decupagem vd030_bombeiro_janela — formato motivo_oculto — música jogo_antigo/tensao_perigo/complexo_mecanico_hydrogene.mp3
+1. 0.0-2.6s [GANCHO] "Esse" — tt_derekfye_bail.mp4 @0.8s — gancho real: pessoa em risco, bail de cabeça (@derekfye) — sons: ['cadeira_metal_porta.mp3 @1.9s']
+2. 2.6-5.0s [INÍCIO] "Prédio" — pexels_apartamento_pegando_f @0.3s — aposta: prédio pegando fogo real (Pexels) — sons: []
+3. 5.0-8.2s [MEIO] "De pés" — 3D bombeirotoy3d — 3D brinquedo: janela com camada de calor no alto, personagem sai de pés e a cabeça fica no calor (balão CALOR SOBE) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+4. 8.2-10.7s [MEIO] "De cabeça" — 3D bombeirotoy3d — 3D brinquedo: sai de cabeça rente ao chão e escorrega, fora do calor (balão FORA DO CALOR) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+5. 10.7-11.5s [MEIO] "pela escada" — tt_peachtree_bail.mp4 @10.5s — degrau colado: imagem forte real do deslize (@peachtreecityfr) — sons: ['cadeira_metal_porta.mp3 @10.95s']
+6. 11.5-13.8s [MEIO] "Mas tem" — kccero_recorte.mp4 @38.0s — MAS: o instante arriscado da manobra (@kccero) — sons: ['impacto.mp3 @38.7s']
+7. 13.8-15.2s [MEIO] "até" — tt_zoewillberich_treino.mp4 @13.2s — prova: no treino já machucou — a queda real (@zoewillberich) — sons: ['batida_na_rede.mp3 @13.8s']
+8. 15.2-17.0s [MEIO] "Por isso" — 3D bombeirotoy3d — 3D brinquedo: andar baixo + corda (balões ANDAR BAIXO e AMARRADO) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+9. 17.0-17.9s [MEIO] "amarrados" — tvfr_corda_treino.mp4 @7.8s — prova real: corda e arnês no treino (@tualatinvalleyfirerescue) — sons: ['macaneta_abre.mp3 @8.2s']
+10. 17.9-19.5s [CTA] "Teria" — pexels_lufkin_bombeiro_fogo. @2.6s — CTA-ponte: coragem de entrar no fogo (Pexels) — sons: []
+11. 19.5-20.0s [FINAL] "porque" — tt_derekfye_bail.mp4 @0.8s — loop: volta ao quadro do gancho, a frase emenda no gancho (@derekfye) — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: cadeira_metal_porta.mp3 — pedido "a metal ladder clank" → strong (z 3.5)
+✅ cena 3: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 3: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 3: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 4: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 4: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 4: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 5: cadeira_metal_porta.mp3 — pedido "a metal ladder clank" → strong (z 3.5)
+⚠️ cena 6: impacto.mp3 — pedido "a heavy body thud" → plausible (z 2.9); soa como: a kick drum, a sub bass drop
+⚠️ cena 7: batida_na_rede.mp3 — pedido "a thud of a person falling" → plausible (z 2.8); soa como: a punchy impact hit, a heavy thud
+✅ cena 8: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 8: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 8: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 9: macaneta_abre.mp3 — pedido "a latch clicking shut" → strong (z 3.2)
