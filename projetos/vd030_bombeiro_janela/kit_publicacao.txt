@@ -1,0 +1,32 @@
+KIT DE PUBLICAÇÃO — vd030 (sexta 11/12 às 06:00) · molde Stuka, estilo BRINQUEDO + BALÕES · tipo 2 (como esse cara não se ferra)
+
+PROVA DE VIEWS: nenhuma (YouTube API sem permissão e vidIQ sem créditos até 17/12). Tema veio de pesquisa na web e de artigos de treino de bombeiros. Conferir com viitu.provar depois do dia 17.
+
+1. TÍTULO E DESCRIÇÃO CURTA
+Título: Por que bombeiro sai de cabeça pela janela? 🔥
+Descrição: Por que bombeiro sai de cabeça pela janela? Porque o calor sobe: de pés, a cabeça fica no ponto mais quente da sala; de cabeça, ele sai rente ao chão e escorrega pela escada. Mas é último recurso e até no treino já machucou, por isso se treina num andar baixo, amarrado. Não tente em casa: só com treino.
+Imagens (TikTok): @derekfye, @peachtreecityfr, @kccero, @zoewillberich, @tualatinvalleyfirerescue. Vídeos de incêndio (Pexels): apartamento em chamas e incêndio de loja (Lufkin). Modelos 3D (Sketchfab, CC BY 4.0): personagem "Mini Chibi Kid" (joaobaltieri). Luz: "Kloofendal 48d Partly Cloudy" (Poly Haven, CC0). Animação: Viitu Shorts.
+Música: "Complexo Mecânico" — HydroGene (CC0).
+Fontes: Fire Engineering, "The Headfirst Ladder Slide: Three Methods" (Rick Lasky); Firehouse, "Emergency Egress on the Fireground: The Ladder Bail"; Fishers Fire Dept (X, ago/2025).
+
+2. COMENTÁRIO FIXADO
+Você teria coragem de sair de cabeça por uma janela? 🔥
+Isso é último recurso: só bombeiro treinado faz, com a escada logo abaixo do parapeito, e o treino começa no 1º andar, amarrado numa corda.
+Conta aí: de cabeça ou de pés? 👇
+
+3. POST DE TRIVIA (aba Comunidade) — enquete
+Por que o bombeiro sai de cabeça pela janela?
+A) Para cair mais rápido
+B) O calor sobe: de cabeça, ele fica rente ao chão, fora do calor  ✅ (correta)
+C) Porque a escada fica mais firme
+D) Para enxergar melhor a escada
+Explicação: o calor se acumula no alto da sala. De pés, a cabeça e o tronco ficam lá em cima; de cabeça, o corpo sai baixo e o perfil é menor (importa com o cilindro de ar nas costas). É último recurso e treinado em andar baixo, com corda.
+
+4. CAPA
+capa.jpg (prédio em chamas + "DE CABEÇA PRA NÃO MORRER")
+
+5. HORÁRIO
+Sexta 11/12 às 06:00 (horário que o dono já posta; testar uma variável por vez).
+
+DIREITOS — ATENÇÃO: os clipes reais do TikTok são de terceiros SEM permissão registrada (@derekfye, @peachtreecityfr, @kccero, @zoewillberich, @tualatinvalleyfirerescue): o crédito dos @ está na descrição; o ideal é pedir permissão por DM (texto em pesquisa/permissao_clipes.md). Se negarem, o 3D e a voz seguem; só os clipes reais trocam. O gancho (@derekfye) está em 576p por autorização do dono (único registro real do bail de cabeça).
+SEGURANÇA: o vídeo diz "último recurso" e "só treinado"; não ensina a técnica.
