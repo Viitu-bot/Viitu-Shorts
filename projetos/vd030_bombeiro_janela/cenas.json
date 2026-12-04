@@ -174,7 +174,7 @@
     "fase": "andar_baixo",
     "eventos": {
      "b1": "andar",
-     "b2": "amarrados"
+     "b2": "baixo"
     },
     "sfx": [
      {

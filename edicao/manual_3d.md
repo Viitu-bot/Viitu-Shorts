@@ -101,3 +101,9 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 - Eixos: braço x− = para a frente, z = abre; antebraço x− = dobra; cabeça x/y/z = acena/vira/pende; `Spine1`, `Head 05`, `LeftLeg ` (com espaço) para não girar ossos extras.
 - Gota: presa na cabeça, superfície do rosto elipsoide (centro y .78, raios .33/.31/.30).
 - Filtro `viitu.animacao_nota` (≈5 min) antes do render.
+
+### Diário 04/12 (vd030 bombeiro — ladder bail)
+- Corte lateral de prédio (piso, parede com janela, teto) funciona: o "vão" da janela tem que ficar ABERTO no lado da câmera (peça da parede na frente do personagem escondeu as pernas).
+- Corpo girando no plano: grupo externo no QUADRIL (posição + rotação z), grupo interno com rotY π/2 (personagem de perfil) e deslocado pelo quadril; rz=0 em pé, +0,9 senta de costas no peitoril, −1,5 deitado de cabeça p/ a janela, −2,75…−2,88 de cabeça descendo a escada a 75°.
+- Capacete do personagem precisa ser MAIOR que o cabelo cacheado (cúpula .45/.34/.46 em unidades do modelo) e farda pelos mesmos tubos do `RoupaFrio` (`RoupaBombeiro.tsx`).
+- Renders de teste em paralelo (4+) travam o `wait`: usar `run2.sh` sequencial com `timeout 120`.

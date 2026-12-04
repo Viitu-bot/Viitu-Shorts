@@ -42,7 +42,6 @@ const Predio: React.FC<{f: number; yChao: number; heatY: number; heat: boolean; 
       {/* parede da fachada com janela: abaixo, acima e dois lados */}
       <Caixa p={[0.12, (SILL + yChao) / 2, 0]} s={[0.28, SILL - yChao, 2.7]} c="#b5533c" />
       <Caixa p={[0.12, (2.1 + 2.86) / 2, 0]} s={[0.28, 2.86 - 2.1, 2.7]} c="#b5533c" />
-      <Caixa p={[0.12, (SILL + 2.1) / 2, 1.0]} s={[0.28, 2.1 - SILL, 0.7]} c="#b5533c" />
       <Caixa p={[0.12, (SILL + 2.1) / 2, -1.0]} s={[0.28, 2.1 - SILL, 0.7]} c="#b5533c" />
       <Caixa p={[0.12, SILL - 0.04, 0]} s={[0.4, 0.08, 1.3]} c="#e9e2d6" />
       {/* tijolinhos da fachada */}
@@ -98,7 +97,7 @@ export const BombeiroToy3D: React.FC<{fase: string; dur: number; eventos: Record
   let H: [number, number] = [-1.2, 1.0 - 0.08], rz = 0, rx = 0;
   let pose: Record<string, [number, number, number]> = {};
   let cam: [number, number, number] = [-1, 1.2, 9], alvo: [number, number, number] = [-0.5, 1.0, 0];
-  let heatY = 1.3, suor = 0, corda = 0, rope = false;
+  let heatY = 1.15, suor = 0, corda = 0, rope = false;
   const ESC = new THREE.Vector3(Math.cos(ESC_ANG), -Math.sin(ESC_ANG), 0);
   const topoE = new THREE.Vector3(0.5, SILL - 0.1, 0);
 
@@ -106,13 +105,13 @@ export const BombeiroToy3D: React.FC<{fase: string; dur: number; eventos: Record
     // anda até a janela (0-0.35), senta no peitoril e passa as pernas pra fora (0.35-0.6), fica com a cabeça no calor (0.6-1)
     const a = T(0, 0.38, true), s = T(0.38, 0.62, true);
     const hipsY = 0.62;                                                  // quadril em pé (pernas 0,62 m)
-    H = [interpolate(a, [0, 1], [-1.9, -0.25]) + interpolate(s, [0, 1], [0, 0.4]), interpolate(s, [0, 1], [hipsY, SILL + 0.1])];
-    rz = interpolate(s, [0, 1], [0, 0.42]);
+    H = [interpolate(a, [0, 1], [-1.9, -0.25]) + interpolate(s, [0, 1], [0, 0.55]), interpolate(s, [0, 1], [hipsY, SILL + 0.12])];
+    rz = interpolate(s, [0, 1], [0, 0.9]);
     const L = Math.max(0, Math.sin(f * 0.5)) * (1 - s), R = Math.max(0, -Math.sin(f * 0.5)) * (1 - s);
     pose = {'LeftArm': [-0.3 + 0.6 * passo * (1 - s), 0, 0.15], 'RightArm': [-0.3 - 0.6 * passo * (1 - s), 0, -0.15], 'LeftForeArm': [-0.6 - s * 0.9, 0, 0], 'RightForeArm': [-0.6 - s * 0.9, 0, 0],
       'LeftUpLeg': [-0.6 * L - s * 0.5, 0, 0], 'LeftLeg ': [0.8 * L + s * 0.5, 0, 0], 'RightUpLeg': [-0.6 * R - s * 0.5, 0, 0], 'RightLeg ': [0.8 * R + s * 0.5, 0, 0], 'Spine1': [0, 0, sh(0.01) * s], 'Head 05': [0.05, 0, Math.sin(f * 0.2) * 0.06 * s]};
     suor = T(0.55, 0.95);
-    cam = [-0.8, interpolate(k, [0, 1], [1.0, 1.5]), interpolate(k, [0, 1], [9.0, 5.6])]; alvo = [-0.7, interpolate(k, [0, 1], [0.9, 1.5]), 0];
+    cam = [-0.6, interpolate(k, [0, 1], [1.2, 1.5]), interpolate(k, [0, 1], [11.5, 8.0])]; alvo = [-0.5, interpolate(k, [0, 1], [1.0, 1.5]), 0];
     baloes.push({txt: 'CALOR SOBE', f0: e('b2', Math.round(dur * 0.55)), s: [0.5, 0.28], cor: 'v', tam: 1.35});
   } else if (fase === 'cabeca') {
     // rente ao chão: engatinha deitado (0-0.3), sobe no peitoril e mergulha (0.3-0.55), escorrega pela escada (0.55-1)
@@ -127,20 +126,20 @@ export const BombeiroToy3D: React.FC<{fase: string; dur: number; eventos: Record
     const braco = -2.9 + rastejo * 0.2;
     pose = {'LeftArm': [braco, 0, 0.12], 'RightArm': [braco, 0, -0.12], 'LeftForeArm': [-0.25, 0, 0], 'RightForeArm': [-0.25, 0, 0],
       'LeftUpLeg': [-0.1 + rastejo * 0.25 * (1 - b), 0, 0], 'RightUpLeg': [-0.1 - rastejo * 0.25 * (1 - b), 0, 0], 'LeftLeg ': [0.25 + rastejo * 0.2, 0, 0], 'RightLeg ': [0.25 - rastejo * 0.2, 0, 0], 'Head 05': [-0.35, 0, 0], 'Spine1': [-0.1, 0, 0]};
-    heatY = 1.3 - Math.sin(f * 0.1) * 0.03;
-    cam = [interpolate(k, [0, 0.4, 1], [-1.4, -0.2, 1.4]), interpolate(k, [0, 0.4, 1], [0.9, 1.1, -1.0]), interpolate(k, [0, 0.4, 1], [6.8, 5.6, 6.6])]; alvo = [interpolate(k, [0, 0.4, 1], [-1.2, 0.0, 1.0]), interpolate(k, [0, 0.4, 1], [0.6, 0.9, -0.9]), 0];
+    heatY = 1.15 - Math.sin(f * 0.1) * 0.03;
+    cam = [interpolate(k, [0, 0.4, 1], [-1.2, -0.5, 0.6]), interpolate(k, [0, 0.4, 1], [1.0, 1.0, -0.4]), interpolate(k, [0, 0.4, 1], [10.5, 9.5, 9.5])]; alvo = [interpolate(k, [0, 0.4, 1], [-1.2, -0.3, 0.8]), interpolate(k, [0, 0.4, 1], [0.7, 0.9, -0.7]), 0];
     baloes.push({txt: 'RENTE AO CHÃO', f0: e('b1', 4), s: [0.5, 0.2], cor: 'a', tam: 1.05}, {txt: 'FORA DO CALOR', f0: e('b2', Math.round(dur * 0.55)), s: [0.5, 0.3], cor: 'g', tam: 1.15});
   } else if (fase === 'andar_baixo') {
     // treino no 1º andar: sai de cabeça preso pela corda, escorrega até o chão baixo
     rope = true;
     const b = T(0.1, 0.4, true), c = T(0.4, 0.95, true);
-    const distE = interpolate(c, [0, 1], [0, 0.9]);
+    const distE = interpolate(c, [0, 1], [0, 0.06]);
     H = [-0.3 + interpolate(b, [0, 1], [0, 0.65]) + ESC.x * distE, interpolate(b, [0, 1], [0.35, SILL + 0.06]) + ESC.y * distE];
-    rz = interpolate(b, [0, 1], [-1.45, -2.88]);
+    rz = interpolate(b, [0, 1], [-1.45, -2.75]);
     const braco = -2.9;
     pose = {'LeftArm': [braco, 0, 0.12], 'RightArm': [braco, 0, -0.12], 'LeftForeArm': [-0.2, 0, 0], 'RightForeArm': [-0.2, 0, 0], 'LeftUpLeg': [-0.1, 0, 0], 'RightUpLeg': [-0.1, 0, 0], 'LeftLeg ': [0.3, 0, 0], 'RightLeg ': [0.3, 0, 0], 'Head 05': [-0.3, 0, 0]};
     corda = interpolate(c, [0, 1], [0.6, 1]);
-    cam = [interpolate(k, [0, 1], [-0.9, 1.5]), interpolate(k, [0, 1], [0.9, 0.35]), interpolate(k, [0, 1], [5.4, 4.3])]; alvo = [interpolate(k, [0, 1], [-0.2, 0.5]), interpolate(k, [0, 1], [0.6, 0.35]), 0];
+    cam = [interpolate(k, [0, 1], [-0.6, 0.4]), interpolate(k, [0, 1], [1.0, 0.6]), interpolate(k, [0, 1], [10.5, 8.0])]; alvo = [interpolate(k, [0, 1], [-0.3, 0.5]), interpolate(k, [0, 1], [0.8, 0.5]), 0];
     baloes.push({txt: 'ANDAR BAIXO', f0: e('b1', 6), s: [0.5, 0.2], cor: 'a', tam: 1.1}, {txt: 'AMARRADO', f0: e('b2', Math.round(dur * 0.6)), s: [0.5, 0.3], cor: 'g', tam: 1.25});
   } else if (fase === 'teste') {
     H = [(eventos.hx ?? -90) / 100, (eventos.hy ?? 60) / 100]; rz = (eventos.rz ?? 0) / 100; rope = !!eventos.rope;
