@@ -21,19 +21,37 @@
  },
  "cta_tipo": "pergunta",
  "revisao_pt_ok": "dono aprovou o texto em 03/12 (ok); revisor Gemini sem resposta",
- "creditos_descricao": "Imagens (TikTok): @derekfye, @peachtreecityfr, @kccero, @tualatinvalleyfirerescue. Vídeo de incêndio: Pexels. Música e modelos 3D: ver /editar.",
+ "creditos_descricao": "Imagens (TikTok): @derekfye, @peachtreecityfr, @kccero, @zoewillberich, @tualatinvalleyfirerescue. Vídeos de incêndio: Pexels (Lufkin Fire, apartamento). Música: ver kit.",
  "cenas": [
   {
    "em": "Esse",
-   "clipe": "tt_derekfye_bail.mp4",
-   "inicio": 0.8,
+   "clipe": "tt_derekfye_hd.mp4",
+   "inicio": 0.2,
    "som_original": false,
    "revisao": "manual",
    "_parte": "GANCHO",
    "_sensacao": "espanto",
    "_enquadramento": "ação: bombeiro saindo de cabeça pela janela para a escada (centro = tronco/capacete no vão da janela)",
    "_funcao": "gancho real: pessoa em risco, bail de cabeça (@derekfye)",
-   "foley": "fogo_crepitando"
+   "foley": "rua_cidade",
+   "alvo": [
+    0.55,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "sfx_cena": [
+    {
+     "em": "cabeça",
+     "arquivo": "assets/sfx/braco_metal.mp3",
+     "db": -16,
+     "dur": 1.2,
+     "desc": "a metal ladder clank",
+     "no_clipe": 1.9
+    }
+   ]
   },
   {
    "em": "Prédio",
@@ -43,10 +61,22 @@
    "revisao": "manual",
    "_parte": "INÍCIO",
    "_sensacao": "aperto",
-   "_enquadramento": "fogo e fumaça no alto do prédio, bombeiros com mangueira em baixo",
+   "_enquadramento": "ação: chamas e fumaça no alto do prédio com bombeiros e escada embaixo",
    "_funcao": "aposta: prédio pegando fogo real (Pexels)",
    "foley": "fogo_rugido",
-   "espelhar": true
+   "espelhar": true,
+   "alvo": [
+    0.5,
+    0.3
+   ],
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
   },
   {
    "em": "De pés",
@@ -87,7 +117,8 @@
       "evento": "b2"
      }
     ]
-   }
+   },
+   "foley": "rua_cidade"
   },
   {
    "em": "De cabeça",
@@ -129,7 +160,8 @@
      }
     ]
    },
-   "espelhar": true
+   "espelhar": true,
+   "foley": "rua_cidade"
   },
   {
    "em": "pela escada",
@@ -142,7 +174,27 @@
    "_enquadramento": "ação: bombeiro de capacete vermelho deslizando de cabeça pela escada, escada vibrando (centro = capacete/corpo na escada)",
    "_funcao": "degrau colado: imagem forte real do deslize (@peachtreecityfr)",
    "velocidade": 1.0,
-   "espelhar": true
+   "espelhar": true,
+   "foley": "rua_cidade",
+   "baixa_res_ok": "TikTok só tem 576p; é o único registro real da manobra (prova no meio)",
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "sfx_cena": [
+    {
+     "em": "escada",
+     "arquivo": "assets/sfx/cadeira_metal_porta.mp3",
+     "db": -17,
+     "dur": 1.2,
+     "desc": "a metal ladder clank",
+     "no_clipe": 0.9
+    }
+   ]
   },
   {
    "em": "Mas tem",
@@ -157,6 +209,53 @@
    "zoom": [
     1.0,
     1.3
+   ],
+   "foley": "rua_cidade",
+   "baixa_res_ok": "TikTok só tem 576p; é o único registro real da manobra (prova no meio)",
+   "alvo": [
+    0.5,
+    0.35
+   ],
+   "sfx_cena": [
+    {
+     "em": "porém",
+     "arquivo": "assets/sfx/impacto.mp3",
+     "db": -18,
+     "dur": 1.0,
+     "desc": "a heavy body thud",
+     "no_clipe": 1.0
+    }
+   ]
+  },
+  {
+   "em": "até",
+   "clipe": "tt_zoewillberich_treino.mp4",
+   "inicio": 13.2,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "foley": "rua_cidade",
+   "baixa_res_ok": "TikTok só tem 576p; é o único registro real da manobra (prova no meio)",
+   "_sensacao": "aperto",
+   "_enquadramento": "ação: bombeiro de treino escorregando e caindo da escada (centro = o tombo)",
+   "_funcao": "prova: no treino já machucou — a queda real (@zoewillberich)",
+   "alvo": [
+    0.7,
+    0.7
+   ],
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "sfx_cena": [
+    {
+     "em": "machucou",
+     "arquivo": "assets/sfx/batida_na_rede.mp3",
+     "db": -18,
+     "dur": 1.0,
+     "desc": "a thud of a person falling",
+     "no_clipe": 1.4
+    }
    ]
   },
   {
@@ -198,7 +297,8 @@
       "evento": "b2"
      }
     ]
-   }
+   },
+   "foley": "rua_cidade"
   },
   {
    "em": "amarrados",
@@ -207,32 +307,77 @@
    "som_original": false,
    "revisao": "manual",
    "_parte": "MEIO",
-   "_sensacao": "respeito",
+   "_sensacao": "confiança",
    "_enquadramento": "mão/arnês/corda em close (centro = nó e corda)",
-   "_funcao": "prova real: corda e arnês no treino (@tualatinvalleyfirerescue)"
+   "_funcao": "prova real: corda e arnês no treino (@tualatinvalleyfirerescue)",
+   "foley": "rua_cidade",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "sfx_cena": [
+    {
+     "em": "amarrados",
+     "arquivo": "assets/sfx/clique.mp3",
+     "db": -16,
+     "dur": 0.6,
+     "desc": "a carabiner click",
+     "no_clipe": 0.8
+    }
+   ]
   },
   {
    "em": "Teria",
-   "clipe": "tt_peachtree_bail.mp4",
-   "inicio": 52.8,
+   "clipe": "pexels_lufkin_bombeiro_fogo.mp4",
+   "inicio": 2.6,
    "som_original": false,
    "revisao": "manual",
    "_parte": "CTA",
+   "foley": "rua_cidade",
    "_sensacao": "identificação",
-   "_enquadramento": "rosto do bombeiro olhando para baixo da janela, com corda",
-   "_funcao": "CTA-ponte: pergunta ao espectador (@peachtreecityfr)"
+   "_enquadramento": "ação: bombeiro caminhando em direção à fumaça (centro = o bombeiro de costas)",
+   "_funcao": "CTA-ponte: coragem de entrar no fogo (Pexels)",
+   "alvo": [
+    0.4,
+    0.6
+   ],
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.2
+   ]
   },
   {
    "em": "porque",
-   "clipe": "tt_derekfye_bail.mp4",
-   "inicio": 0.8,
+   "clipe": "tt_derekfye_hd.mp4",
+   "inicio": 0.2,
    "som_original": false,
    "revisao": "manual",
    "_parte": "FINAL",
    "_sensacao": "espanto",
-   "_enquadramento": "igual ao quadro 1 (loop)",
+   "_enquadramento": "ação: bombeiro saindo de cabeça pela janela (igual ao quadro 1)",
    "_funcao": "loop: volta ao quadro do gancho, a frase emenda no gancho (@derekfye)",
-   "espelhar": true
+   "espelhar": true,
+   "foley": "rua_cidade",
+   "alvo": [
+    0.55,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ]
   }
- ]
+ ],
+ "excecao_dono": {
+  "3d_intercalado": "dono 03/12: aprovou o storyboard v1 com reais (deslize, risco) entre os blocos 3D; gancho, loop e CTA reais",
+  "gancho_3d": "n/a (gancho real)"
+ }
 }
