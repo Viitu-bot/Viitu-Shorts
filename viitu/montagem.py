@@ -359,7 +359,9 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
             lado = min(lado, int(h * 9 / 16) + 1)
         if lado < MIN_RES:
             msg = f"R4 BAIXA RESOLUÇÃO: {c['clipe']} tem {w}x{h} → {lado} px úteis na tela vertical (cena {k + 1})"
-            if k == 0:
+            if k == 0 and (cfg.get("excecao_dono") or {}).get("gancho_baixa_res"):       # autorização do dono por vídeo, com o motivo (vd030, 04/12)
+                avisos.append(msg + f" — EXCEÇÃO DO DONO no gancho: {(cfg.get('excecao_dono') or {}).get('gancho_baixa_res')}")
+            elif k == 0:
                 erros.append(msg + " — proibido no gancho.")
             elif not c.get("baixa_res_ok"):
                 erros.append(msg + " — trocar ou justificar com \"baixa_res_ok\".")

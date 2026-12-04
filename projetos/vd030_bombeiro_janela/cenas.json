@@ -51,7 +51,8 @@
      "desc": "a metal ladder clank",
      "no_clipe": 1.9
     }
-   ]
+   ],
+   "baixa_res_ok": "dono autorizou em 04/12 (resposta 1): único registro real do bail de cabeça; TikTok só tem 576p; ampliação por IA inviável (~2 min/quadro)"
   },
   {
    "em": "Prédio",
@@ -378,6 +379,7 @@
  ],
  "excecao_dono": {
   "3d_intercalado": "dono 03/12: aprovou o storyboard v1 com reais (deslize, risco) entre os blocos 3D; gancho, loop e CTA reais",
-  "gancho_3d": "n/a (gancho real)"
+  "gancho_3d": "n/a (gancho real)",
+  "gancho_baixa_res": "dono 04/12 (resposta 1): único registro real do bail de cabeça, TikTok só tem 576p; ampliação por IA inviável (~2 min/quadro)"
  }
 }
