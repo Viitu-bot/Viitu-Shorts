@@ -1014,5 +1014,21 @@
    "a heavy thud",
    "a soft thump"
   ]
+ },
+ "gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3|1796500451633232663|a short metallic rattle of a loose steel tape measure tip": {
+  "verdict": "strong",
+  "z": 5.4,
+  "parece": [
+   "a ratchet clicking",
+   "an old typewriter"
+  ]
+ },
+ "gen_a_single_dry_knock_of_a_wooden_board_being_tapped_.mp3|1796500456009344734|a dry wood knock": {
+  "verdict": "strong",
+  "z": 3.8,
+  "parece": [
+   "a wooden knock",
+   "a wooden block hit"
+  ]
  }
 }
