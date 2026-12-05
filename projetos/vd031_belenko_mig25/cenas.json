@@ -1,0 +1,193 @@
+{
+ "_versao": "v1 /clipes 05/12: gancho A (MiG-25 real genérico, sem vídeo do pouso em Hakodate); 3D migtoy3d a construir no /animacao",
+ "formato": "recorde_historia",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "piloto",
+  "caça",
+  "secreto",
+  "1976",
+  "Japão",
+  "asilo",
+  "interceptador",
+  "30 caixas",
+  "20 peças",
+  "10 milhões"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/chefe_masmorra_kevin_macleod.mp3",
+ "cta": {
+  "texto": "Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve pra ver como"
+ },
+ "cta_tipo": "elogio",
+ "revisao_pt_ok": "dono aprovou o texto em 05/12 (ok); revisor Gemini sem problema grave",
+ "creditos_descricao": "Imagens: TikTok @star_platinum046 e @aeroportrasdaaviacao. Vídeos de apoio: Pexels. Música: Kevin MacLeod (CC BY) — ver kit.",
+ "cenas": [
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Esse",
+   "clipe": "tt_star_platinum046_7661776794235833614.mp4",
+   "inicio": 0.5,
+   "layout": "inteiro",
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_enquadramento": "rosto: piloto de capacete e máscara no cockpit do MiG-25 (centro = capacete/rosto)",
+   "_funcao": "gancho real: o piloto no cockpit do caça (TikTok @star_platinum046)",
+   "foley": "cabine_aviao",
+   "baixa_res_ok": "dono autorizou em 05/12 (resposta A): único registro real do piloto no MiG-25 em fonte alcançável; TikTok só tem 576p"
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "mais secreto",
+   "clipe": "tt_aeroportrasdaaviacao_7614624147016011019.mp4",
+   "inicio": 11.8,
+   "_parte": "GANCHO",
+   "_sensacao": "curiosidade",
+   "_enquadramento": "ação: MiG-25 de trem baixado chegando para pouso (centro = fuselagem/trem)",
+   "_funcao": "o caça em si, voando baixo/pousando (@aeroportrasdaaviacao)",
+   "foley": "voo",
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "1976",
+   "clipe": "pexels_34892614.mp4",
+   "inicio": 0,
+   "_parte": "INÍCIO",
+   "_sensacao": "aperto",
+   "_enquadramento": "ação: avião pousando em pista de aeroporto (centro = avião tocando a pista)",
+   "_funcao": "aposta: o pouso no Japão (Pexels, ambientação)",
+   "foley": "pista_aeroporto",
+   "espelhar": true
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Os americanos",
+   "clipe": "pexels_39198680.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D brinquedo: mesa de desmontagem do MiG-25 (balão DESMONTADO)",
+   "animacao": {
+    "nome": "migtoy3d",
+    "fase": "desmonta",
+    "eventos": {
+     "b1": "desmontaram"
+    }
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "E descobriram",
+   "clipe": "pexels_39198680.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "ah, faz sentido",
+   "_funcao": "3D brinquedo: etiqueta SÓ INTERCEPTADOR sobre o caça",
+   "animacao": {
+    "nome": "migtoy3d",
+    "fase": "interceptador",
+    "eventos": {
+     "b1": "só"
+    }
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Mas tem",
+   "clipe": "pexels_37651089.mp4",
+   "inicio": 2,
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_enquadramento": "ação: empilhadeira movendo caixas no galpão (centro = caixas sendo levantadas)",
+   "_funcao": "quebra de padrão: caixas sendo carregadas (Pexels)",
+   "foley": "galpao"
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "devolveram",
+   "clipe": "pexels_10451891.mp4",
+   "inicio": 0,
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_enquadramento": "ação: contêineres sendo içados para o navio (centro = carga subindo)",
+   "_funcao": "o avião sai do Japão por navio (Pexels)",
+   "foley": "porto",
+   "espelhar": true
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Faltavam",
+   "clipe": "pexels_39198680.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "humor",
+   "_funcao": "3D brinquedo: 30 caixas, 20 vazias em vermelho e a conta de 10 milhões",
+   "animacao": {
+    "nome": "migtoy3d",
+    "fase": "conta",
+    "eventos": {
+     "b1": "peças",
+     "b2": "conta"
+    }
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Coragem",
+   "clipe": "tt_aeroportrasdaaviacao_7614624147016011019.mp4",
+   "inicio": 74.6,
+   "_parte": "CTA",
+   "_sensacao": "identificação",
+   "_enquadramento": "rosto: piloto de capacete no cockpit, olhando de lado (centro = rosto)",
+   "_funcao": "CTA-ponte (elogio): o piloto com a prova na tela (@aeroportrasdaaviacao)",
+   "foley": "cabine_aviao",
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "como",
+   "clipe": "tt_star_platinum046_7661776794235833614.mp4",
+   "inicio": 0.5,
+   "layout": "inteiro",
+   "_parte": "FINAL",
+   "_sensacao": "espanto",
+   "_enquadramento": "rosto: piloto de capacete no cockpit (igual ao quadro 1)",
+   "_funcao": "loop: volta ao quadro do gancho; a frase emenda no gancho",
+   "espelhar": true,
+   "foley": "cabine_aviao"
+  }
+ ],
+ "excecao_dono": {
+  "gancho_baixa_res": "dono autorizou em 05/12 (resposta A)",
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (desmonta, interceptador); a conta vem depois das caixas/navio"
+ }
+}
