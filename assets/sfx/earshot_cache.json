@@ -974,5 +974,45 @@
    "a zipper",
    "a rubber stretch"
   ]
+ },
+ "clique.mp3|1795602587504777003|a small metal click rattle": {
+  "verdict": "weak",
+  "z": 2.4,
+  "parece": [
+   "a can opening",
+   "a kalimba note"
+  ]
+ },
+ "clique.mp3|1795602587504777003|a small metal click": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a can opening",
+   "a kalimba note"
+  ]
+ },
+ "braco_metal.mp3|1795602587496777003|a metal slide": {
+  "verdict": "plausible",
+  "z": 2.5,
+  "parece": [
+   "a metal scrape",
+   "a triangle hit"
+  ]
+ },
+ "clique.mp3|1795602587504777003|a small click": {
+  "verdict": "no match",
+  "z": 1.2,
+  "parece": [
+   "a can opening",
+   "a kalimba note"
+  ]
+ },
+ "batida_seca_madeira.mp3|1795774680979400343|a dry wood knock": {
+  "verdict": "no match",
+  "z": 2.0,
+  "parece": [
+   "a heavy thud",
+   "a soft thump"
+  ]
  }
 }

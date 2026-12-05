@@ -50,10 +50,10 @@
    "sfx_cena": [
     {
      "em": "frouxa",
-     "arquivo": "biblioteca_sfx/03_foley_textura/clique.mp3",
+     "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
      "db": -12,
      "dur": 0.5,
-     "desc": "a small metal click rattle",
+     "desc": "a short metallic rattle of a loose steel tape measure tip",
      "no_clipe": 4.5
     }
    ]
@@ -81,10 +81,10 @@
    "sfx_cena": [
     {
      "em": "defeito",
-     "arquivo": "biblioteca_sfx/03_foley_textura/clique.mp3",
+     "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
      "db": -12,
      "dur": 0.5,
-     "desc": "a small metal click",
+     "desc": "a short metallic rattle of a loose steel tape measure tip",
      "no_clipe": 2.0
     }
    ]
@@ -187,10 +187,10 @@
       "evento": "b1"
      },
      {
-      "arquivo": "biblioteca_sfx/03_foley_textura/clique.mp3",
+      "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
       "db": -14,
       "dur": 0.4,
-      "desc": "a small click",
+      "desc": "a short metallic rattle of a loose steel tape measure tip",
       "evento": "b2"
      }
     ]
@@ -253,7 +253,7 @@
    "sfx_cena": [
     {
      "em": "porém",
-     "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+     "arquivo": "assets/sfx/gen_a_single_dry_knock_of_a_wooden_board_being_tapped_.mp3",
      "db": -10,
      "dur": 0.8,
      "desc": "a dry wood knock",
@@ -284,10 +284,10 @@
    "sfx_cena": [
     {
      "em": "depende",
-     "arquivo": "biblioteca_sfx/03_foley_textura/clique.mp3",
+     "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
      "db": -12,
      "dur": 0.5,
-     "desc": "a small click",
+     "desc": "a short metallic rattle of a loose steel tape measure tip",
      "no_clipe": 1.0
     }
    ]
@@ -346,10 +346,10 @@
    "sfx_cena": [
     {
      "em": "gancho",
-     "arquivo": "biblioteca_sfx/03_foley_textura/clique.mp3",
+     "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
      "db": -12,
      "dur": 0.5,
-     "desc": "a small click",
+     "desc": "a short metallic rattle of a loose steel tape measure tip",
      "no_clipe": 2.5
     }
    ]
