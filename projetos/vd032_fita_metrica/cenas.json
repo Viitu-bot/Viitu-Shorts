@@ -32,15 +32,15 @@
    "revisao": "manual",
    "em": "Essa ponta",
    "clipe": "pexels_9511487.mp4",
-   "inicio": 0.0,
+   "inicio": 3.1,
    "_parte": "GANCHO",
    "_sensacao": "estranheza",
-   "_enquadramento": "ação: trena pendurada na mão, a ponta de metal chega balançando (centro = a ponta)",
+   "_enquadramento": "close da ponta de metal da trena balançando (centro = a ponta do gancho)",
    "_funcao": "gancho real: a ponta frouxa balançando (Pexels)",
    "foley": "oficina",
    "alvo": [
     0.5,
-    0.6
+    0.68
    ],
    "zoom": [
     1.0,
@@ -54,7 +54,7 @@
      "db": -2,
      "dur": 0.5,
      "desc": "a metal clank",
-     "no_clipe": 1.8
+     "no_clipe": 4.9
     }
    ]
   },
@@ -327,15 +327,15 @@
    "som_original": false,
    "revisao": "manual",
    "em": "Já apertou",
-   "clipe": "pexels_7165754.mp4",
-   "inicio": 0.5,
+   "clipe": "pexels_5967527.mp4",
+   "inicio": 0.3,
    "_parte": "CTA",
    "_sensacao": "culpa engraçada",
-   "_enquadramento": "mãos medindo a madeira, a prova ainda na tela (centro = trena na madeira)",
+   "_enquadramento": "close da mão marcando a medida com lápis na fita (centro = a mão e a fita)",
    "_funcao": "CTA-ponte (pergunta): a própria trena do espectador (Pexels)",
    "foley": "oficina",
    "alvo": [
-    0.5,
+    0.2,
     0.6
    ],
    "zoom": [
@@ -350,8 +350,12 @@
      "db": -2,
      "dur": 0.5,
      "desc": "a metal clank",
-     "no_clipe": 2.5
+     "no_clipe": 1.0
     }
+   ],
+   "foco": [
+    0.12,
+    0.5
    ]
   },
   {
@@ -359,7 +363,7 @@
    "revisao": "manual",
    "em": "porque",
    "clipe": "pexels_9511487.mp4",
-   "inicio": 0.0,
+   "inicio": 3.1,
    "_parte": "FINAL",
    "_sensacao": "estranheza",
    "_enquadramento": "close da ponta de metal balançando (centro = a ponta do gancho)",
@@ -367,7 +371,7 @@
    "foley": "oficina",
    "alvo": [
     0.5,
-    0.6
+    0.68
    ],
    "zoom": [
     1.0,

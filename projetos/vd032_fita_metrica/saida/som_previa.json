@@ -10,8 +10,8 @@
    "ok": true
   },
   "efeitos_acao_audiveis": {
-   "valor": "8/14",
-   "ok": false
+   "valor": "12/14",
+   "ok": true
   },
   "impacto_virada_db": {
    "valor": [

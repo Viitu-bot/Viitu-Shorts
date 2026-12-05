@@ -1,28 +1,28 @@
 # Decupagem vd032_fita_metrica — formato motivo_oculto — música jogo_antigo/animado_humor/c64_animado_skrjablin.mp3
-1. 0.0-2.6s [GANCHO] "Essa ponta" — pexels_9511487.mp4 @0.0s — gancho real: a ponta frouxa balançando (Pexels) — sons: ['gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 @1.8s']
-2. 2.6-4.3s [INÍCIO] "Todo mundo" — pexels_8853461.mp4 @6.0s — aposta: a desconfiança de quem achou defeito (Pexels) — sons: ['gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 @6.8s']
+1. 0.0-2.6s [GANCHO] "Essa ponta" — pexels_9511487.mp4 @0.0s — gancho real: a ponta frouxa balançando (Pexels) — sons: ['cadeira_metal_porta.mp3 @1.8s']
+2. 2.6-4.3s [INÍCIO] "Todo mundo" — pexels_8853461.mp4 @6.0s — aposta: a desconfiança de quem achou defeito (Pexels) — sons: ['cadeira_metal_porta.mp3 @6.8s']
 3. 4.3-6.1s [INÍCIO] "É a parte" — pexels_8488353.mp4 @1.5s — aposta: a virada de ideia, a fita corre (Pexels) — sons: ['braco_metal.mp3 @2.0s']
 4. 6.1-8.8s [MEIO] "Essa folga" — 3D trenatoy3d — 3D brinquedo: corte do gancho, a folga = a grossura (balão FOLGA = GROSSURA) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
-5. 8.8-12.0s [MEIO] "Puxou" — 3D trenatoy3d — 3D brinquedo: POR FORA (gancho agarra na quina e abre) e POR DENTRO (chapa na parede, gancho recua) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3']
+5. 8.8-12.0s [MEIO] "Puxou" — 3D trenatoy3d — 3D brinquedo: POR FORA (gancho agarra na quina e abre) e POR DENTRO (chapa na parede, gancho recua) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3']
 6. 12.0-14.4s [MEIO] "Nos dois" — 3D trenatoy3d — 3D brinquedo: a trena real, o zero cai certo (balão ZERO CERTO ✓) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
 7. 14.4-15.6s [MEIO] "Mas tem" — pexels_5967528.mp4 @1.0s — quebra de padrão: a conta depende do gancho deslizar (Pexels) — sons: ['gen_a_single_dry_knock_of_a_wooden_board_being_tapped_.mp3 @1.6s']
-8. 15.6-17.7s [MEIO] "conta" — pexels_5972651.mp4 @0.3s — a conta depende do gancho: mãos medindo — sons: ['gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 @1.0s']
+8. 15.6-17.7s [MEIO] "conta" — pexels_5972651.mp4 @0.3s — a conta depende do gancho: mãos medindo — sons: ['cadeira_metal_porta.mp3 @1.0s']
 9. 17.7-20.2s [MEIO] "Travou" — pexels_8488371.mp4 @3.0s — payoff: travou ou entortou, mede errado (Pexels) — sons: ['cadeira_metal_porta.mp3 @4.0s']
-10. 20.2-22.9s [CTA] "Já apertou" — pexels_7165754.mp4 @0.5s — CTA-ponte (pergunta): a própria trena do espectador (Pexels) — sons: ['gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 @2.5s']
+10. 20.2-22.9s [CTA] "Já apertou" — pexels_7165754.mp4 @0.5s — CTA-ponte (pergunta): a própria trena do espectador (Pexels) — sons: ['cadeira_metal_porta.mp3 @2.5s']
 11. 22.9-23.5s [FINAL] "porque" — pexels_9511487.mp4 @0.0s — loop: volta ao quadro do gancho — sons: []
 
 ## OUVIDO (earshot)
-✅ cena 1: gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 — pedido "a short metallic rattle of a loose steel tape measure tip" → strong (z 5.4)
-✅ cena 2: gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 — pedido "a short metallic rattle of a loose steel tape measure tip" → strong (z 5.4)
+✅ cena 1: cadeira_metal_porta.mp3 — pedido "a metal clank" → strong (z 3.0)
+✅ cena 2: cadeira_metal_porta.mp3 — pedido "a metal clank" → strong (z 3.0)
 ⚠️ cena 3: braco_metal.mp3 — pedido "a metal slide" → plausible (z 2.5); soa como: a metal scrape, a triangle hit
 ✅ cena 4: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
 ✅ cena 4: tick.mp3 — pedido "a tick" → strong (z 3.4)
 ✅ cena 5: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
 ✅ cena 5: tick.mp3 — pedido "a tick" → strong (z 3.4)
-✅ cena 5: gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 — pedido "a short metallic rattle of a loose steel tape measure tip" → strong (z 5.4)
+✅ cena 5: cadeira_metal_porta.mp3 — pedido "a metal clank" → strong (z 3.0)
 ✅ cena 6: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
 ✅ cena 6: tick.mp3 — pedido "a tick" → strong (z 3.4)
 ✅ cena 7: gen_a_single_dry_knock_of_a_wooden_board_being_tapped_.mp3 — pedido "a dry wood knock" → strong (z 3.8)
-✅ cena 8: gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 — pedido "a short metallic rattle of a loose steel tape measure tip" → strong (z 5.4)
+✅ cena 8: cadeira_metal_porta.mp3 — pedido "a metal clank" → strong (z 3.0)
 ✅ cena 9: cadeira_metal_porta.mp3 — pedido "a metal clank" → strong (z 3.0)
-✅ cena 10: gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 — pedido "a short metallic rattle of a loose steel tape measure tip" → strong (z 5.4)
+✅ cena 10: cadeira_metal_porta.mp3 — pedido "a metal clank" → strong (z 3.0)
