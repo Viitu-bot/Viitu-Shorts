@@ -6,9 +6,9 @@ Ajuste no gancho escolhido: "o avião mais secreto do MUNDO" não dá para compr
 
 ## ✅ TEXTO FINAL PARA A VOZ (v2 05/12, reescrito após reclamação do dono; aguardando ok)
 Esse piloto roubou o caça mais secreto dos soviéticos.
-A mulher ameaçou ir embora com o filho, e o maluco fugiu pro Japão.
-Os americanos desmontaram o bicho e viram que o monstro era só um interceptador.
-Mas tem um porém: o Japão devolveu tudo em 30 caixas.
+A mulher dele ia largar ele, então ele voou pro Japão e entregou o avião.
+O Japão deixou os americanos desmontarem o bicho, e eles viram que era só um interceptador.
+Mas tem um porém: devolveram tudo em 30 caixas.
 Faltavam 20 peças, e os russos mandaram a conta pro Japão: dez milhões.
 Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque
 
@@ -24,9 +24,9 @@ Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque
 
 ## Partes
 [GANCHO] Esse piloto roubou o caça mais secreto dos soviéticos.
-[INÍCIO] A mulher ameaçou ir embora com o filho, e o maluco fugiu pro Japão.
-[MEIO] Os americanos desmontaram o bicho e viram que o monstro era só um interceptador.
-       Mas tem um porém: o Japão devolveu tudo em 30 caixas.
+[INÍCIO] A mulher dele ia largar ele, então ele voou pro Japão e entregou o avião.
+[MEIO] O Japão deixou os americanos desmontarem o bicho, e eles viram que era só um interceptador.
+       Mas tem um porém: devolveram tudo em 30 caixas.
        Faltavam 20 peças, e os russos mandaram a conta pro Japão: dez milhões.
 [CTA] Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque  (cta_tipo "elogio")
 [FINAL] (loop → «…se inscreve, porque esse piloto roubou o caça mais secreto dos soviéticos.»)
