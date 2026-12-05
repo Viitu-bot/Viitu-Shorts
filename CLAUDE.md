@@ -37,6 +37,9 @@ em `edicao/identidade.md`.
 pessoa/personalidade · invenção visual chocante. **Regra dos 75%+:** 1ª cena + 1ª fala seguram 75% sozinhas, senão o tema
 fica guardado. Assinatura (voz, ritmo, abertura, trilha) igual em qualquer assunto. Detalhe: BÍBLIA §0c.
 
+## História e cenas (dono 05/12, vd031)
+Roteiro = história com início, meio e fim, escrita JÁ para ~20–25 s (nunca um roteiro longo espremido), dividida em cenas; cada cena é escolhida pela EMOÇÃO que causa em quem assiste, não pela palavra. Sem projeto engessado: se a regra atrapalha a história, mostrar ao dono. Detalhe: skills `/escada`, `/clipes`.
+
 ## Retenção (dono 26/11 — caiu de 76–80% para 58%)
 Gancho nos primeiros 2 s + psicologia da retenção em todo o vídeo. **B-roll nunca sem o storyboard** de
 `edicao/retencao_storyboard.md` (§0 Diretor de Retenção Visual: 1º quadro = anomalia/perigo/ação no meio; quebra de
@@ -69,7 +72,7 @@ inteiro (voz, efeitos, transições, música) conferidos ANTES, na prévia `viit
 
 ## Fluxo (cada etapa é uma skill — dono 27/11: os vídeos andam POR COMANDO; toda resposta termina dizendo o próximo comando, ex.: `/roteiro`, `/clipes`, `/editar`)
 `/tema` → `/roteiro` → `/clipes` → `/animacao` → `/editar` (decupagem + ouvido → partes conferidas → render →
-`viitu.entrega` LIBERADA) → `/publicar` + **kit obrigatório** `projetos/<p>/kit_publicacao.txt` mostrado no chat + **capa** `projetos/<p>/capa.jpg` (`viitu.capa`)
+`viitu.entrega` LIBERADA → **pacote vídeo+capa+kit entregue aqui**) → `/publicar` (só REGISTRA no histórico, não reenvia; dono 05/12) · **kit obrigatório** `projetos/<p>/kit_publicacao.txt` mostrado no chat + **capa** `projetos/<p>/capa.jpg` (`viitu.capa`)
 (título/descrição do gancho · comentário fixado provocativo · trivia da Comunidade com 4 opções e a correta).
 `/analisar <link>` e `/espiar` (concorrência → `analises_concorrencia/`) viram conhecimento.
 

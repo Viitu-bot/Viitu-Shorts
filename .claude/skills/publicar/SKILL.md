@@ -5,6 +5,9 @@ description: Prepara a publicação do Short pronto — título, descrição com
 
 # /publicar
 
+## REGRA DO DONO 05/12 — o /publicar NÃO entrega de novo
+O pacote (vídeo + capa + kit) sai junto no fim do `/editar` (quando a entrega fica LIBERADA). O `/publicar` NÃO reenvia nada: ele só REGISTRA que o vídeo foi feito/publicado (memória do canal): adiciona em `dados/temas_feitos.md` (tema, projeto, data/horário), confere `viitu.direitos`, apaga `projetos/<p>/clipes` depois de publicado, commit + push e diz o próximo comando (`/tema`). Só mostra de novo título/descrição/horário se o dono pedir.
+
 O dono agenda no app do YouTube Studio (upload pela API trava em privado sem auditoria).
 
 ## 1. Título

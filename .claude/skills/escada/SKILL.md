@@ -5,6 +5,13 @@ description: Escreve E REVISA o roteiro em escada do Viitu Shorts — cada batid
 
 # /escada — como escrever (e revisar) o roteiro do Viitu
 
+## REGRAS DO DONO 05/12 (vd031) — valem sobre tudo abaixo
+- **É UMA HISTÓRIA** com início, meio e fim, uma corrente de causa → efeito. Ninguém entra sem apresentação ("a mulher DELE", nunca "a mulher" solta); cada frase responde "e daí?" da anterior; toda ligação de fato tem que estar no texto (ex.: o avião foi pro Japão → o Japão DEIXOU os americanos desmontarem). Linguagem de bar, não de jornal ("entregou o caça", não "pediu asilo").
+- **Escrever PARA o tempo final** (~20–25 s, 56–75 palavras): o roteiro já nasce desse tamanho, coeso. NUNCA escrever um roteiro de 1 minuto e espremer/cortar até caber (foi o erro do vd031). Se a história não cabe com início, meio e fim, o tema é guardado ou o recorte muda ANTES de escrever.
+- **O roteiro nasce dividido em CENAS:** cada trecho de frase é uma cena, com a emoção que ela precisa causar (ver `/clipes`). Escrever o texto já pensando na imagem de cada cena.
+- **Não ser engessado:** as regras servem à história; se uma regra atrapalha a história ficar clara, mostrar ao dono e perguntar, em vez de entregar um texto quebrado.
+- **Teste do bar:** ler como quem conta pro amigo. Se ele perguntar "quem?", "como assim?" ou "e daí?", reescrever.
+
 > **ANTES DE TUDO: ler `edicao/molde_roteiro.md`** (o molde medido no Stuka/vd004/vd016/vd017: gancho em AFIRMAÇÃO, explicação só a partir de 25%,
 > "Mas tem um porém" colado entre 48–68%, fim num conectivo que o gancho completa). Todo roteiro novo parte do esqueleto dele.
 > Depois de escrever: `python3 -m viitu.roteiro_lint <p>` (0 ❌) e `python3 -m viitu.roteiro_lint --calibrar` (✅ tudo) quando mexer no verificador.
