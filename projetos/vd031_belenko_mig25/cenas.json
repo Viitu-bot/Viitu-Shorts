@@ -1,5 +1,5 @@
 {
- "_versao": "v1 /clipes 05/12: gancho A (MiG-25 real genérico, sem vídeo do pouso em Hakodate); 3D migtoy3d a construir no /animacao",
+ "_versao": "v3 05/12: roteiro reescrito (história com corrente); voz nova",
  "formato": "motivo_oculto",
  "impacto_em": [
   "Mas tem"
@@ -8,13 +8,12 @@
   "piloto",
   "caça",
   "secreto",
-  "1976",
+  "Rússia",
   "Japão",
-  "asilo",
   "interceptador",
-  "30 caixas",
-  "20 peças",
-  "10 milhões"
+  "caixas",
+  "peças",
+  "milhões"
  ],
  "musica": "jogo_antigo/tensao_perigo/chefe_masmorra_kevin_macleod.mp3",
  "cta": {
@@ -22,7 +21,7 @@
   "texto": "🔔 SE INSCREVE"
  },
  "cta_tipo": "elogio",
- "revisao_pt_ok": "dono aprovou o texto em 05/12 (ok); revisor Gemini sem problema grave",
+ "revisao_pt_ok": "dono aprovou o texto em 05/12 (opção D, texto v3)",
  "creditos_descricao": "Imagens: TikTok @star_platinum046 e @zerstorer43. Vídeos de apoio: Pexels. Modelo 3D MiG-25: manilov.ap (CC BY). Música: Kevin MacLeod (CC BY) — ver kit.",
  "cenas": [
   {
@@ -91,14 +90,34 @@
   {
    "som_original": false,
    "revisao": "manual",
-   "em": "1976",
+   "em": "A mulher",
+   "clipe": "pexels_11992948.mp4",
+   "inicio": 0,
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_enquadramento": "ação: avião na pista de aeroporto (centro = avião)",
+   "_funcao": "o avião parado na pista, pronto pra sair (Pexels)",
+   "foley": "turbina",
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "então",
    "clipe": "pexels_34892614.mp4",
    "inicio": 0,
    "acao_continua": "avião tocando a pista",
    "_parte": "INÍCIO",
    "_sensacao": "aperto",
    "_enquadramento": "ação: avião pousando em pista de aeroporto (centro = avião tocando a pista)",
-   "_funcao": "aposta: o pouso no Japão (Pexels, ambientação)",
+   "_funcao": "ele voou pro Japão: o pouso (Pexels)",
    "foley": "turbina",
    "espelhar": true,
    "alvo": [
@@ -111,7 +130,7 @@
    ],
    "sfx_cena": [
     {
-     "em": "pousou",
+     "em": "entregou",
      "arquivo": "biblioteca_sfx/03_foley_textura/freio_pneu.mp3",
      "db": -12,
      "dur": 1.2,
@@ -123,7 +142,7 @@
   {
    "som_original": false,
    "revisao": "manual",
-   "em": "Os americanos",
+   "em": "O Japão",
    "clipe": "pexels_34415878.mp4",
    "inicio": 0,
    "manter": true,
@@ -135,7 +154,7 @@
     "nome": "migtoy3d",
     "fase": "desmonta",
     "eventos": {
-     "b1": "desmontaram"
+     "b1": "desmontarem"
     },
     "sfx": [
      {
@@ -164,7 +183,7 @@
   {
    "som_original": false,
    "revisao": "manual",
-   "em": "E descobriram",
+   "em": "eles viram",
    "clipe": "pexels_34415878.mp4",
    "inicio": 0,
    "manter": true,
@@ -216,7 +235,7 @@
    ],
    "sfx_cena": [
     {
-     "em": "caixas",
+     "em": "porém",
      "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
      "db": -10,
      "dur": 1.0,
@@ -293,7 +312,7 @@
   {
    "som_original": false,
    "revisao": "manual",
-   "em": "mandou",
+   "em": "mandaram",
    "clipe": "pexels_34415878.mp4",
    "inicio": 0,
    "manter": true,
@@ -347,27 +366,7 @@
   {
    "som_original": false,
    "revisao": "manual",
-   "em": "se inscreve",
-   "clipe": "pexels_11992948.mp4",
-   "inicio": 0,
-   "_parte": "CTA",
-   "_sensacao": "expectativa",
-   "_enquadramento": "ação: avião na pista de aeroporto (centro = avião)",
-   "_funcao": "CTA-ponte: avião rolando na pista, prepara o loop (Pexels)",
-   "foley": "turbina",
-   "alvo": [
-    0.5,
-    0.55
-   ],
-   "zoom": [
-    1.0,
-    1.15
-   ]
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "como",
+   "em": "porque",
    "clipe": "star_piloto_recorte.mp4",
    "inicio": 0.8,
    "_parte": "FINAL",

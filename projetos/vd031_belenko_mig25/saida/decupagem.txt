@@ -1,29 +1,29 @@
 # Decupagem vd031_belenko_mig25 — formato motivo_oculto — música jogo_antigo/tensao_perigo/chefe_masmorra_kevin_macleod.mp3
 1. 0.0-1.4s [GANCHO] "Esse" — star_piloto_recorte.mp4 @0.8s — gancho real: o piloto no cockpit do caça (TikTok @star_platinum046, recorte da área útil) — sons: ['gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 @1.3s']
-2. 1.4-3.4s [GANCHO] "mais secreto" — tt_zerstorer43_7638657740658 @16.4s — o caça em si, subindo (@zerstorer43) — sons: ['foguete_motor.mp3 @17.0s']
-3. 3.4-6.5s [INÍCIO] "1976" — pexels_34892614.mp4 @0s — aposta: o pouso no Japão (Pexels, ambientação) — sons: ['freio_pneu.mp3 @2.2s']
-4. 6.5-8.3s [MEIO] "Os americanos" — 3D migtoy3d — 3D brinquedo: hangar, as peças saem do MiG-25 (balão DESMONTADO) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3']
-5. 8.3-10.7s [MEIO] "E descobriram" — 3D migtoy3d — 3D brinquedo: etiqueta SÓ INTERCEPTADOR; técnico coça a cabeça — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
-6. 10.7-11.7s [MEIO] "Mas tem" — pexels_37651089.mp4 @2s — quebra de padrão: caixas sendo carregadas (Pexels) — sons: ['batida_seca_madeira.mp3 @2.5s']
-7. 11.7-13.7s [MEIO] "devolveram" — pexels_10451891.mp4 @0s — o avião sai do Japão por navio (Pexels) — sons: ['cadeira_metal_porta.mp3 @0.8s']
-8. 13.7-15.8s [MEIO] "Faltavam" — 3D migtoy3d — 3D brinquedo: 30 caixas, 20 viram vazias em vermelho (balão FALTAM 20 PEÇAS) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
-9. 15.8-18.3s [MEIO] "mandou" — 3D migtoy3d — 3D brinquedo: a conta de US$ 10 mi voa do navio soviético até o Japão (balão A CONTA) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
-10. 18.3-21.0s [CTA] "Coragem" — pexels_39198680.mp4 @0s — CTA-ponte (elogio): aviões de museu, a prova ainda na tela (Pexels) — sons: []
-11. 21.0-21.9s [CTA] "se inscreve" — pexels_11992948.mp4 @0s — CTA-ponte: avião rolando na pista, prepara o loop (Pexels) — sons: []
-12. 21.9-22.2s [FINAL] "como" — star_piloto_recorte.mp4 @0.8s — loop: volta ao quadro do gancho; a frase emenda no gancho — sons: []
+2. 1.4-2.9s [GANCHO] "mais secreto" — tt_zerstorer43_7638657740658 @16.4s — o caça em si, subindo (@zerstorer43) — sons: ['foguete_motor.mp3 @17.0s']
+3. 2.9-4.5s [INÍCIO] "A mulher" — pexels_11992948.mp4 @0s — o avião parado na pista, pronto pra sair (Pexels) — sons: []
+4. 4.5-7.0s [INÍCIO] "então" — pexels_34892614.mp4 @0s — ele voou pro Japão: o pouso (Pexels) — sons: ['freio_pneu.mp3 @2.2s']
+5. 7.0-9.4s [MEIO] "O Japão" — 3D migtoy3d — 3D brinquedo: hangar, as peças saem do MiG-25 (balão DESMONTADO) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3']
+6. 9.4-11.4s [MEIO] "eles viram" — 3D migtoy3d — 3D brinquedo: etiqueta SÓ INTERCEPTADOR; técnico coça a cabeça — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+7. 11.4-12.4s [MEIO] "Mas tem" — pexels_37651089.mp4 @2s — quebra de padrão: caixas sendo carregadas (Pexels) — sons: ['batida_seca_madeira.mp3 @2.5s']
+8. 12.4-14.5s [MEIO] "devolveram" — pexels_10451891.mp4 @0s — o avião sai do Japão por navio (Pexels) — sons: ['cadeira_metal_porta.mp3 @0.8s']
+9. 14.5-16.5s [MEIO] "Faltavam" — 3D migtoy3d — 3D brinquedo: 30 caixas, 20 viram vazias em vermelho (balão FALTAM 20 PEÇAS) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+10. 16.5-18.6s [MEIO] "mandaram" — 3D migtoy3d — 3D brinquedo: a conta de US$ 10 mi voa do navio soviético até o Japão (balão A CONTA) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+11. 18.6-21.1s [CTA] "Coragem" — pexels_39198680.mp4 @0s — CTA-ponte (elogio): aviões de museu, a prova ainda na tela (Pexels) — sons: []
+12. 21.1-21.6s [FINAL] "porque" — star_piloto_recorte.mp4 @0.8s — loop: volta ao quadro do gancho; a frase emenda no gancho — sons: []
 
 ## OUVIDO (earshot)
 ✅ cena 1: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a heavy metal clunk" → strong (z 3.4)
 ✅ cena 2: foguete_motor.mp3 — pedido "a rocket engine roar" → strong (z 4.3)
-✅ cena 3: freio_pneu.mp3 — pedido "tires screeching" → strong (z 3.0)
-✅ cena 4: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
-✅ cena 4: tick.mp3 — pedido "a tick" → strong (z 3.4)
-✅ cena 4: cadeira_metal_porta.mp3 — pedido "a metal clank" → strong (z 3.0)
+✅ cena 4: freio_pneu.mp3 — pedido "tires screeching" → strong (z 3.0)
 ✅ cena 5: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
 ✅ cena 5: tick.mp3 — pedido "a tick" → strong (z 3.4)
-⚠️ cena 6: batida_seca_madeira.mp3 — pedido "a dry wooden thud" → plausible (z 2.9); soa como: a heavy thud, a soft thump
-✅ cena 7: cadeira_metal_porta.mp3 — pedido "a metal clank" → strong (z 3.0)
-✅ cena 8: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
-✅ cena 8: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 5: cadeira_metal_porta.mp3 — pedido "a metal clank" → strong (z 3.0)
+✅ cena 6: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 6: tick.mp3 — pedido "a tick" → strong (z 3.4)
+⚠️ cena 7: batida_seca_madeira.mp3 — pedido "a dry wooden thud" → plausible (z 2.9); soa como: a heavy thud, a soft thump
+✅ cena 8: cadeira_metal_porta.mp3 — pedido "a metal clank" → strong (z 3.0)
 ✅ cena 9: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
 ✅ cena 9: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 10: whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 10: tick.mp3 — pedido "a tick" → strong (z 3.4)

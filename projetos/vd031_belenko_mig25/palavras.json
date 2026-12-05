@@ -2,351 +2,341 @@
  {
   "palavra": "Esse",
   "inicio": 0.0,
-  "fim": 0.197
+  "fim": 0.211
  },
  {
   "palavra": "piloto",
-  "inicio": 0.262,
-  "fim": 0.59
+  "inicio": 0.282,
+  "fim": 0.634
  },
  {
   "palavra": "roubou",
-  "inicio": 0.656,
-  "fim": 0.853
+  "inicio": 0.704,
+  "fim": 0.916
  },
  {
   "palavra": "o",
-  "inicio": 0.919,
-  "fim": 0.984
+  "inicio": 0.951,
+  "fim": 0.986
  },
  {
   "palavra": "caça",
-  "inicio": 1.05,
-  "fim": 1.312
+  "inicio": 1.057,
+  "fim": 1.338
  },
  {
   "palavra": "mais",
-  "inicio": 1.378,
-  "fim": 1.575
+  "inicio": 1.409,
+  "fim": 1.62
  },
  {
   "palavra": "secreto",
-  "inicio": 1.648,
-  "fim": 2.075
+  "inicio": 1.726,
+  "fim": 2.184
  },
  {
   "palavra": "da",
-  "inicio": 2.108,
-  "fim": 2.14
+  "inicio": 2.219,
+  "fim": 2.254
  },
  {
-  "palavra": "União",
-  "inicio": 2.206,
-  "fim": 2.403
+  "palavra": "Rússia.",
+  "inicio": 2.325,
+  "fim": 2.782
  },
  {
-  "palavra": "Soviética.",
-  "inicio": 2.468,
-  "fim": 3.157
+  "palavra": "A",
+  "inicio": 2.888,
+  "fim": 2.923
  },
  {
-  "palavra": "Em",
-  "inicio": 3.231,
-  "fim": 3.297
+  "palavra": "mulher",
+  "inicio": 2.958,
+  "fim": 3.17
  },
  {
-  "palavra": "1976,",
-  "inicio": 3.362,
-  "fim": 4.707
+  "palavra": "dele",
+  "inicio": 3.24,
+  "fim": 3.522
  },
  {
-  "palavra": "pousou",
-  "inicio": 4.781,
-  "fim": 5.044
+  "palavra": "ia",
+  "inicio": 3.592,
+  "fim": 3.663
  },
  {
-  "palavra": "no",
-  "inicio": 5.109,
-  "fim": 5.175
+  "palavra": "largar",
+  "inicio": 3.742,
+  "fim": 4.059
  },
  {
-  "palavra": "Japão",
-  "inicio": 5.208,
-  "fim": 5.503
+  "palavra": "ele,",
+  "inicio": 4.138,
+  "fim": 4.385
  },
  {
-  "palavra": "e",
-  "inicio": 5.577,
-  "fim": 5.642
+  "palavra": "então",
+  "inicio": 4.464,
+  "fim": 4.711
  },
  {
-  "palavra": "pediu",
-  "inicio": 5.708,
-  "fim": 5.905
+  "palavra": "ele",
+  "inicio": 4.79,
+  "fim": 4.931
  },
  {
-  "palavra": "asilo.",
-  "inicio": 5.97,
-  "fim": 6.495
- },
- {
-  "palavra": "Os",
-  "inicio": 6.528,
-  "fim": 6.561
- },
- {
-  "palavra": "americanos",
-  "inicio": 6.626,
-  "fim": 7.151
- },
- {
-  "palavra": "desmontaram",
-  "inicio": 7.25,
-  "fim": 7.742
- },
- {
-  "palavra": "o",
-  "inicio": 7.775,
-  "fim": 7.807
- },
- {
-  "palavra": "avião.",
-  "inicio": 7.881,
-  "fim": 8.308
- },
- {
-  "palavra": "E",
-  "inicio": 8.34,
-  "fim": 8.373
- },
- {
-  "palavra": "descobriram",
-  "inicio": 8.472,
-  "fim": 8.898
- },
- {
-  "palavra": "que",
-  "inicio": 8.931,
-  "fim": 8.964
- },
- {
-  "palavra": "o",
-  "inicio": 9.029,
-  "fim": 9.062
- },
- {
-  "palavra": "monstro",
-  "inicio": 9.095,
-  "fim": 9.423
- },
- {
-  "palavra": "era",
-  "inicio": 9.497,
-  "fim": 9.628
- },
- {
-  "palavra": "só",
-  "inicio": 9.661,
-  "fim": 9.759
- },
- {
-  "palavra": "interceptador.",
-  "inicio": 9.833,
-  "fim": 10.62
- },
- {
-  "palavra": "Mas",
-  "inicio": 10.694,
-  "fim": 10.858
- },
- {
-  "palavra": "tem",
-  "inicio": 10.924,
-  "fim": 11.055
- },
- {
-  "palavra": "um",
-  "inicio": 11.088,
-  "fim": 11.121
- },
- {
-  "palavra": "porém:",
-  "inicio": 11.186,
-  "fim": 11.645
- },
- {
-  "palavra": "devolveram",
-  "inicio": 11.711,
-  "fim": 12.17
- },
- {
-  "palavra": "tudo",
-  "inicio": 12.244,
-  "fim": 12.463
- },
- {
-  "palavra": "em",
-  "inicio": 12.537,
-  "fim": 12.635
- },
- {
-  "palavra": "30",
-  "inicio": 12.701,
-  "fim": 12.963
- },
- {
-  "palavra": "caixas.",
-  "inicio": 13.029,
-  "fim": 13.685
- },
- {
-  "palavra": "Faltavam",
-  "inicio": 13.728,
-  "fim": 14.144
- },
- {
-  "palavra": "20",
-  "inicio": 14.21,
-  "fim": 14.341
- },
- {
-  "palavra": "peças,",
-  "inicio": 14.407,
-  "fim": 14.932
- },
- {
-  "palavra": "e",
-  "inicio": 14.964,
-  "fim": 14.997
- },
- {
-  "palavra": "a",
-  "inicio": 15.03,
-  "fim": 15.063
- },
- {
-  "palavra": "União",
-  "inicio": 15.096,
-  "fim": 15.26
- },
- {
-  "palavra": "Soviética",
-  "inicio": 15.325,
-  "fim": 15.784
- },
- {
-  "palavra": "mandou",
-  "inicio": 15.85,
-  "fim": 16.112
- },
- {
-  "palavra": "a",
-  "inicio": 16.178,
-  "fim": 16.244
- },
- {
-  "palavra": "conta",
-  "inicio": 16.318,
-  "fim": 16.449
+  "palavra": "voou",
+  "inicio": 5.001,
+  "fim": 5.283
  },
  {
   "palavra": "pro",
-  "inicio": 16.482,
-  "fim": 16.613
+  "inicio": 5.353,
+  "fim": 5.424
  },
  {
-  "palavra": "Japão:",
-  "inicio": 16.678,
-  "fim": 17.138
+  "palavra": "Japão",
+  "inicio": 5.494,
+  "fim": 5.847
  },
  {
-  "palavra": "10",
-  "inicio": 17.203,
-  "fim": 17.4
+  "palavra": "e",
+  "inicio": 5.926,
+  "fim": 5.996
  },
  {
-  "palavra": "milhões.",
-  "inicio": 17.474,
-  "fim": 18.261
+  "palavra": "entregou",
+  "inicio": 6.067,
+  "fim": 6.348
  },
  {
-  "palavra": "Coragem",
-  "inicio": 18.335,
-  "fim": 18.565
+  "palavra": "o",
+  "inicio": 6.419,
+  "fim": 6.489
  },
  {
-  "palavra": "assim,",
-  "inicio": 18.63,
-  "fim": 19.089
+  "palavra": "caça.",
+  "inicio": 6.56,
+  "fim": 6.947
+ },
+ {
+  "palavra": "O",
+  "inicio": 7.026,
+  "fim": 7.097
+ },
+ {
+  "palavra": "Japão",
+  "inicio": 7.167,
+  "fim": 7.449
+ },
+ {
+  "palavra": "deixou",
+  "inicio": 7.484,
+  "fim": 7.707
+ },
+ {
+  "palavra": "os",
+  "inicio": 7.755,
+  "fim": 7.801
+ },
+ {
+  "palavra": "americanos",
+  "inicio": 7.881,
+  "fim": 8.162
+ },
+ {
+  "palavra": "desmontarem",
+  "inicio": 8.242,
+  "fim": 8.77
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.805,
+  "fim": 8.84
+ },
+ {
+  "palavra": "bicho,",
+  "inicio": 8.911,
+  "fim": 9.333
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.369,
+  "fim": 9.404
+ },
+ {
+  "palavra": "eles",
+  "inicio": 9.439,
+  "fim": 9.615
+ },
+ {
+  "palavra": "viram",
+  "inicio": 9.686,
+  "fim": 9.897
+ },
+ {
+  "palavra": "que",
+  "inicio": 9.967,
+  "fim": 10.003
+ },
+ {
+  "palavra": "era",
+  "inicio": 10.038,
+  "fim": 10.179
  },
  {
   "palavra": "só",
-  "inicio": 19.122,
-  "fim": 19.221
+  "inicio": 10.258,
+  "fim": 10.328
+ },
+ {
+  "palavra": "um",
+  "inicio": 10.399,
+  "fim": 10.469
+ },
+ {
+  "palavra": "interceptador.",
+  "inicio": 10.548,
+  "fim": 11.323
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 11.403,
+  "fim": 11.543
+ },
+ {
+  "palavra": "tem",
+  "inicio": 11.614,
+  "fim": 11.684
+ },
+ {
+  "palavra": "um",
+  "inicio": 11.72,
+  "fim": 11.755
+ },
+ {
+  "palavra": "porém:",
+  "inicio": 11.825,
+  "fim": 12.318
+ },
+ {
+  "palavra": "devolveram",
+  "inicio": 12.389,
+  "fim": 12.882
+ },
+ {
+  "palavra": "tudo",
+  "inicio": 12.961,
+  "fim": 13.196
+ },
+ {
+  "palavra": "em",
+  "inicio": 13.275,
+  "fim": 13.381
+ },
+ {
+  "palavra": "30",
+  "inicio": 13.451,
+  "fim": 13.733
+ },
+ {
+  "palavra": "caixas.",
+  "inicio": 13.812,
+  "fim": 14.446
+ },
+ {
+  "palavra": "Faltavam",
+  "inicio": 14.493,
+  "fim": 14.94
+ },
+ {
+  "palavra": "20",
+  "inicio": 15.01,
+  "fim": 15.151
+ },
+ {
+  "palavra": "peças,",
+  "inicio": 15.23,
+  "fim": 15.794
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.829,
+  "fim": 15.864
+ },
+ {
+  "palavra": "os",
+  "inicio": 15.934,
+  "fim": 16.005
+ },
+ {
+  "palavra": "russos",
+  "inicio": 16.04,
+  "fim": 16.357
+ },
+ {
+  "palavra": "mandaram",
+  "inicio": 16.463,
+  "fim": 16.78
  },
  {
   "palavra": "a",
-  "inicio": 19.286,
-  "fim": 19.352
+  "inicio": 16.826,
+  "fim": 16.874
  },
  {
-  "palavra": "sua,",
-  "inicio": 19.385,
-  "fim": 19.592
+  "palavra": "conta:",
+  "inicio": 16.921,
+  "fim": 17.414
  },
  {
-  "palavra": "inscrito",
-  "inicio": 19.636,
-  "fim": 19.877
+  "palavra": "dez",
+  "inicio": 17.484,
+  "fim": 17.695
  },
  {
-  "palavra": "do",
-  "inicio": 19.942,
-  "fim": 20.008
+  "palavra": "milhões.",
+  "inicio": 17.775,
+  "fim": 18.444
  },
  {
-  "palavra": "canal.",
-  "inicio": 20.074,
-  "fim": 20.467
+  "palavra": "Coragem",
+  "inicio": 18.55,
+  "fim": 18.902
+ },
+ {
+  "palavra": "assim,",
+  "inicio": 18.972,
+  "fim": 19.465
+ },
+ {
+  "palavra": "só",
+  "inicio": 19.501,
+  "fim": 19.606
+ },
+ {
+  "palavra": "a",
+  "inicio": 19.641,
+  "fim": 19.677
+ },
+ {
+  "palavra": "sua.",
+  "inicio": 19.756,
+  "fim": 20.249
  },
  {
   "palavra": "Se",
-  "inicio": 20.5,
-  "fim": 20.533
+  "inicio": 20.284,
+  "fim": 20.319
  },
  {
-  "palavra": "não",
-  "inicio": 20.598,
-  "fim": 20.664
+  "palavra": "inscreve,",
+  "inicio": 20.39,
+  "fim": 21.024
  },
  {
-  "palavra": "é,",
-  "inicio": 20.73,
-  "fim": 20.992
- },
- {
-  "palavra": "se",
-  "inicio": 21.025,
-  "fim": 21.058
- },
- {
-  "palavra": "inscreve",
-  "inicio": 21.123,
-  "fim": 21.517
- },
- {
-  "palavra": "pra",
-  "inicio": 21.583,
-  "fim": 21.648
- },
- {
-  "palavra": "ver",
-  "inicio": 21.722,
-  "fim": 21.82
- },
- {
-  "palavra": "como",
-  "inicio": 21.894,
-  "fim": 22.222
+  "palavra": "porque",
+  "inicio": 21.094,
+  "fim": 21.587
  }
 ]
