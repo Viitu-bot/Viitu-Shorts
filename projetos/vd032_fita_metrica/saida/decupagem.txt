@@ -1,5 +1,5 @@
 # Decupagem vd032_fita_metrica — formato motivo_oculto — música jogo_antigo/animado_humor/c64_animado_skrjablin.mp3
-1. 0.0-2.6s [GANCHO] "Essa ponta" — pexels_9511487.mp4 @0.0s — gancho real: a ponta frouxa balançando (Pexels) — sons: ['gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 @4.5s']
+1. 0.0-2.6s [GANCHO] "Essa ponta" — pexels_9511487.mp4 @0.0s — gancho real: a ponta frouxa balançando (Pexels) — sons: ['gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 @1.8s']
 2. 2.6-4.3s [INÍCIO] "Todo mundo" — pexels_8853461.mp4 @6.0s — aposta: a desconfiança de quem achou defeito (Pexels) — sons: ['gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3 @2.0s']
 3. 4.3-6.1s [INÍCIO] "É a parte" — pexels_8488353.mp4 @1.5s — aposta: a virada de ideia, a fita corre (Pexels) — sons: ['braco_metal.mp3 @2.0s']
 4. 6.1-8.8s [MEIO] "Essa folga" — 3D trenatoy3d — 3D brinquedo: corte do gancho, a folga = a grossura (balão FOLGA = GROSSURA) — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
