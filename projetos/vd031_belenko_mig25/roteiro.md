@@ -10,7 +10,7 @@ A mulher dele ia largar ele, então ele voou pro Japão e entregou o caça.
 O Japão deixou os americanos desmontarem o bicho, e eles viram que era só um interceptador.
 Mas tem um porém: devolveram tudo em 30 caixas.
 Faltavam 20 peças, e os russos mandaram a conta: dez milhões.
-Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque
+Coragem assim, só a sua. Se inscreve, porque
 
 ## Mapa do espectador
 | # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |
@@ -28,7 +28,7 @@ Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque
 [MEIO] O Japão deixou os americanos desmontarem o bicho, e eles viram que era só um interceptador.
        Mas tem um porém: devolveram tudo em 30 caixas.
        Faltavam 20 peças, e os russos mandaram a conta: dez milhões.
-[CTA] Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque  (cta_tipo "elogio")
+[CTA] Coragem assim, só a sua. Se inscreve, porque  (cta_tipo "elogio")
 [FINAL] (loop → «…se inscreve, porque esse piloto roubou o caça mais secreto dos soviéticos.»)
 
 ## Marcações
