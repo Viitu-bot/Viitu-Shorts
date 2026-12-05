@@ -1,0 +1,275 @@
+{
+ "_versao": "v1 /animacao 05/12: gancho A; 3D trenatoy3d (folga, casos, zero); clipes Pexels; voz a gerar no /editar",
+ "formato": "motivo_oculto",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "trena",
+  "frouxa",
+  "propósito",
+  "folga",
+  "grossura",
+  "gancho",
+  "zero",
+  "travou",
+  "entortou"
+ ],
+ "musica": "jogo_antigo/animado_humor/c64_animado_skrjablin.mp3",
+ "cta": {
+  "em": "apertou",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "revisao_pt_ok": "dono aprovou o texto em 05/12 (ok); revisor Gemini sem problema grave",
+ "creditos_descricao": "Vídeos: Pexels (clipes de apoio). Modelo 3D da trena: \"Tape Measure\" by Exact (Sketchfab, CC BY 4.0). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Música: \"C64 uptempo\" skrjablin (CC0).",
+ "excecao_dono": {
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (folga, casos, zero); o 'Mas tem um porém' vem depois"
+ },
+ "cenas": [
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Essa ponta",
+   "clipe": "pexels_9511487.mp4",
+   "inicio": 3.3,
+   "_parte": "GANCHO",
+   "_sensacao": "estranheza",
+   "_enquadramento": "ação: trena pendurada na mão, a ponta de metal chega balançando (centro = a ponta)",
+   "_funcao": "gancho real: a ponta frouxa balançando (Pexels)",
+   "foley": "oficina",
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Todo mundo",
+   "clipe": "pexels_3752421.mp4",
+   "inicio": 0.5,
+   "_parte": "INÍCIO",
+   "_sensacao": "identificação",
+   "_enquadramento": "close da fita vindo na direção da câmera (centro = fita/caixa amarela)",
+   "_funcao": "aposta: a desconfiança de quem achou defeito (Pexels)",
+   "foley": "oficina",
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "É a parte",
+   "clipe": "pexels_8488353.mp4",
+   "inicio": 1.5,
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_enquadramento": "operário puxando a fita pra fora (centro = fita correndo)",
+   "_funcao": "aposta: a virada de ideia, a fita corre (Pexels)",
+   "foley": "oficina",
+   "alvo": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Essa folga",
+   "clipe": "pexels_6790698.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "ahá",
+   "_funcao": "3D brinquedo: corte do gancho, a folga = a grossura (balão FOLGA = GROSSURA)",
+   "foley": "oficina",
+   "animacao": {
+    "nome": "trenatoy3d",
+    "fase": "folga",
+    "eventos": {
+     "b1": "folga"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Puxou",
+   "clipe": "pexels_6790698.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "entendimento",
+   "_funcao": "3D brinquedo: POR FORA (gancho agarra na quina e abre) e POR DENTRO (chapa na parede, gancho recua)",
+   "foley": "oficina",
+   "animacao": {
+    "nome": "trenatoy3d",
+    "fase": "casos",
+    "eventos": {
+     "b1": "Puxou",
+     "b2": "Mediu"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Nos dois",
+   "clipe": "pexels_6790698.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "satisfação",
+   "_funcao": "3D brinquedo: a trena real, o zero cai certo (balão ZERO CERTO ✓)",
+   "foley": "oficina",
+   "animacao": {
+    "nome": "trenatoy3d",
+    "fase": "zero",
+    "eventos": {
+     "b1": "certinho"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Mas tem",
+   "clipe": "pexels_5967528.mp4",
+   "inicio": 1.0,
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_enquadramento": "mãos marcando madeira com a trena, corte rápido (centro = a trena na madeira)",
+   "_funcao": "quebra de padrão: a conta depende do gancho deslizar (Pexels)",
+   "foley": "oficina",
+   "alvo": [
+    0.55,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Travou",
+   "clipe": "pexels_8488371.mp4",
+   "inicio": 3.0,
+   "_parte": "MEIO",
+   "_sensacao": "putz",
+   "_enquadramento": "homem medindo parede demolida com dúvida (centro = fita e rosto)",
+   "_funcao": "payoff: travou ou entortou, mede errado (Pexels)",
+   "foley": "oficina",
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Já apertou",
+   "clipe": "pexels_7165754.mp4",
+   "inicio": 0.5,
+   "_parte": "CTA",
+   "_sensacao": "culpa engraçada",
+   "_enquadramento": "mãos medindo a madeira, a prova ainda na tela (centro = trena na madeira)",
+   "_funcao": "CTA-ponte (pergunta): a própria trena do espectador (Pexels)",
+   "foley": "oficina",
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "porque",
+   "clipe": "pexels_9511487.mp4",
+   "inicio": 3.3,
+   "_parte": "FINAL",
+   "_sensacao": "estranheza",
+   "_enquadramento": "a mesma ponta balançando do gancho (loop)",
+   "_funcao": "loop: volta ao quadro do gancho",
+   "foley": "oficina",
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "espelhar": false
+  }
+ ]
+}

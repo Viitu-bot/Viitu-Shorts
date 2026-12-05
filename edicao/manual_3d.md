@@ -113,3 +113,7 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 - Nariz do modelo aponta para −x: girar o grupo em π. Peça fina e comprida (`kabina_vn`/`kab_`) sozinha parece agulha flutuando: não entra na desmontagem.
 - Retrato 9:16 estreito: a 15 de distância só cabem ~6 unidades; navio+cais+bandeira cabem comprimindo o cenário (navio escala 0,62) e a câmera panorâmica entre as ações. Técnico precisa seguir a câmera (x = câmera − 0,6) ou fica cortado.
 - Personagem sobre cais/plataforma: somar a altura do piso no y (senão só a cabeça aparece).
+
+### Diário — vd032 (05/12) trena
+- `TrenaToy3D.tsx`: vista lateral em corte (esquemática) para "folga = grossura do gancho"; modelo real da trena só na fase `zero`. Câmera perto demais e placa do gancho gigante deixavam ilegível: ESC 0.075, personagem em z=1.5 e x ±1.0–1.25.
+- Fases em bloco contínuo: folga → casos (por fora/por dentro) → zero. Conferido em stills antes do cenas.json.

@@ -9,3 +9,4 @@ Modelos 3D usados nas animações (crédito na descrição do vídeo que usar):
 - toy_building.glb — "Low Poly Building", roh3d (Sketchfab, CC BY 4.0) — vd027
 - toy_cone.glb — "traffic cone", nize2k (Sketchfab, CC BY 4.0) — vd027
 - mig25.glb — "Mig25", manilov.ap (Sketchfab, CC BY 4.0). Crédito: "Modelo 3D MiG-25: manilov.ap (CC BY)".
+trena.glb — "Tape Measure", Exact (Sketchfab, CC BY 4.0)
