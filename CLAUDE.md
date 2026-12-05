@@ -40,6 +40,9 @@ fica guardado. Assinatura (voz, ritmo, abertura, trilha) igual em qualquer assun
 ## História e cenas (dono 05/12, vd031)
 Roteiro = história com início, meio e fim, escrita JÁ para ~20–25 s (nunca um roteiro longo espremido), dividida em cenas; cada cena é escolhida pela EMOÇÃO que causa em quem assiste, não pela palavra. Sem projeto engessado: se a regra atrapalha a história, mostrar ao dono. Detalhe: skills `/escada`, `/clipes`.
 
+## Sem pedir permissão (dono 05/12)
+Daqui pra frente o dono NÃO manda mensagem pedindo nada a ninguém. Só entram imagens que dispensam permissão: Pexels/Pixabay, Commons/domínio público (NASA, forças armadas oficiais), CC com crédito, 3D nosso. NADA de clipe de TikTok/X de terceiro sem licença (o vd031 foi o último). Tema sem imagem livre boa vira 3D ou é guardado; `/tema` já checa isso.
+
 ## Retenção (dono 26/11 — caiu de 76–80% para 58%)
 Gancho nos primeiros 2 s + psicologia da retenção em todo o vídeo. **B-roll nunca sem o storyboard** de
 `edicao/retencao_storyboard.md` (§0 Diretor de Retenção Visual: 1º quadro = anomalia/perigo/ação no meio; quebra de
