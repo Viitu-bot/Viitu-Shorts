@@ -51,7 +51,7 @@
     {
      "em": "frouxa",
      "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
-     "db": -6,
+     "db": -2,
      "dur": 0.5,
      "desc": "a short metallic rattle of a loose steel tape measure tip",
      "no_clipe": 1.8
@@ -82,7 +82,7 @@
     {
      "em": "defeito",
      "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
-     "db": -6,
+     "db": -2,
      "dur": 0.5,
      "desc": "a short metallic rattle of a loose steel tape measure tip",
      "no_clipe": 6.8
@@ -113,7 +113,7 @@
     {
      "em": "esperta",
      "arquivo": "biblioteca_sfx/03_foley_textura/braco_metal.mp3",
-     "db": -6,
+     "db": -2,
      "dur": 1.0,
      "desc": "a metal slide",
      "no_clipe": 2.0
@@ -140,13 +140,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -11,
+      "db": -6,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -8,
+      "db": -3,
       "dur": 0.3,
       "desc": "a tick",
       "evento": "b1"
@@ -175,20 +175,20 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -11,
+      "db": -6,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -8,
+      "db": -3,
       "dur": 0.3,
       "desc": "a tick",
       "evento": "b1"
      },
      {
       "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
-      "db": -7,
+      "db": -3,
       "dur": 0.4,
       "desc": "a short metallic rattle of a loose steel tape measure tip",
       "evento": "b2"
@@ -216,13 +216,13 @@
     "sfx": [
      {
       "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
-      "db": -11,
+      "db": -6,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -8,
+      "db": -3,
       "dur": 0.3,
       "desc": "a tick",
       "evento": "b1"
@@ -254,7 +254,7 @@
     {
      "em": "porém",
      "arquivo": "assets/sfx/gen_a_single_dry_knock_of_a_wooden_board_being_tapped_.mp3",
-     "db": -6,
+     "db": -2,
      "dur": 0.8,
      "desc": "a dry wood knock",
      "no_clipe": 1.6
@@ -285,7 +285,7 @@
     {
      "em": "depende",
      "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
-     "db": -6,
+     "db": -2,
      "dur": 0.5,
      "desc": "a short metallic rattle of a loose steel tape measure tip",
      "no_clipe": 1.0
@@ -316,7 +316,7 @@
     {
      "em": "errada",
      "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
-     "db": -8,
+     "db": -2,
      "dur": 1.0,
      "desc": "a metal clank",
      "no_clipe": 4.0
@@ -347,7 +347,7 @@
     {
      "em": "gancho",
      "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
-     "db": -6,
+     "db": -2,
      "dur": 0.5,
      "desc": "a short metallic rattle of a loose steel tape measure tip",
      "no_clipe": 2.5
