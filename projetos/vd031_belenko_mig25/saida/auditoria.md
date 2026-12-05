@@ -3,7 +3,7 @@
 ## Medições
 - ✅ Loudness -14.5 LUFS (alvo −14)
 - ℹ️ Música 16 dB abaixo da voz sob a fala (definido pela especificação, não por esta medição)
-- ⚠️ Sons de função em cima de palavra: ['cena_sfx_0_0.mp3', 'cena_sfx_42_0.mp3', 'cena_sfx_134_0.mp3', 'cena_sfx_342_0.mp3']
+- ⚠️ Sons de função em cima de palavra: ['cena_sfx_0_0.mp3', 'cena_sfx_42_0.mp3', 'cena_sfx_87_0.mp3', 'cena_sfx_342_0.mp3']
 - ✅ Quadros muito escuros: 1 (em 1.5s)
 - ✅ Movimento nos 2 primeiros segundos: 66.9 (gancho precisa de ação)
 - ⚠️ Cenas curtas demais (<0,9 s, piscam): [0.23]

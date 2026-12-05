@@ -942,5 +942,37 @@
    "a heavy thud",
    "a soft thump"
   ]
+ },
+ "gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3|1795602587508777004|cloth being pressed into a suitcase": {
+  "verdict": "no match",
+  "z": 1.1,
+  "parece": [
+   "scissors cutting",
+   "a small animal running through grass"
+  ]
+ },
+ "foguete_motor.mp3|1795602587504777003|a jet engine roar taking off": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "an explosion",
+   "fireworks exploding"
+  ]
+ },
+ "clique.mp3|1795602587504777003|a click of a latch": {
+  "verdict": "no match",
+  "z": 1.1,
+  "parece": [
+   "a can opening",
+   "a kalimba note"
+  ]
+ },
+ "gen_a_suitcase_zipper_being_zipped_closed.mp3|1796484663122570816|a suitcase zipper closing": {
+  "verdict": "strong",
+  "z": 4.2,
+  "parece": [
+   "a zipper",
+   "a rubber stretch"
+  ]
  }
 }

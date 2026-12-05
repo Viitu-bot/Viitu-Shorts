@@ -91,51 +91,61 @@
    "som_original": false,
    "revisao": "manual",
    "em": "A mulher",
-   "clipe": "pexels_11992948.mp4",
+   "clipe": "pexels_7429314.mp4",
    "inicio": 0,
    "_parte": "INÍCIO",
    "_sensacao": "tensão",
-   "_enquadramento": "ação: avião na pista de aeroporto (centro = avião)",
-   "_funcao": "o avião parado na pista, pronto pra sair (Pexels)",
-   "foley": "turbina",
+   "_enquadramento": "ação: mulher dobrando roupa e enchendo a mala (centro = mãos/mala)",
+   "_funcao": "DRAMA HUMANO: uma mulher fazendo as malas = alguém indo embora (Pexels). O espectador entende a perda em 1 s",
+   "foley": "cabine",
    "alvo": [
     0.5,
-    0.55
+    0.62
    ],
    "zoom": [
     1.0,
-    1.15
+    1.2
+   ],
+   "espelhar": false,
+   "sfx_cena": [
+    {
+     "em": "largar",
+     "arquivo": "assets/sfx/gen_a_suitcase_zipper_being_zipped_closed.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "a suitcase zipper closing",
+     "no_clipe": 1.0
+    }
    ]
   },
   {
    "som_original": false,
    "revisao": "manual",
    "em": "então",
-   "clipe": "pexels_34892614.mp4",
-   "inicio": 0,
-   "acao_continua": "avião tocando a pista",
+   "clipe": "pexels_32298508.mp4",
+   "inicio": 3.0,
    "_parte": "INÍCIO",
-   "_sensacao": "aperto",
-   "_enquadramento": "ação: avião pousando em pista de aeroporto (centro = avião tocando a pista)",
-   "_funcao": "ele voou pro Japão: o pouso (Pexels)",
-   "foley": "turbina",
-   "espelhar": true,
+   "_sensacao": "espanto",
+   "_enquadramento": "ação: caça decolando e subindo no céu (centro = o jato)",
+   "_funcao": "FUGA: o caça decolando e subindo = ele indo embora (Pexels). Ação no meio, o espectador sente o \"foi!\"",
+   "foley": "voo",
+   "espelhar": false,
    "alvo": [
     0.5,
-    0.55
+    0.5
    ],
    "zoom": [
     1.0,
-    1.15
+    1.25
    ],
    "sfx_cena": [
     {
-     "em": "entregou",
-     "arquivo": "biblioteca_sfx/03_foley_textura/freio_pneu.mp3",
-     "db": -12,
-     "dur": 1.2,
-     "desc": "tires screeching",
-     "no_clipe": 2.2
+     "em": "voou",
+     "arquivo": "biblioteca_sfx/03_foley_textura/foguete_motor.mp3",
+     "db": -10,
+     "dur": 1.5,
+     "desc": "a jet engine roar taking off",
+     "no_clipe": 3.6
     }
    ]
   },
