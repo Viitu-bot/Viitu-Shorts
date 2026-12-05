@@ -56,7 +56,12 @@
      "desc": "a metal clank",
      "no_clipe": 4.9
     }
-   ]
+   ],
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "seguir": false
   },
   {
    "som_original": false,
@@ -335,7 +340,7 @@
    "_funcao": "CTA-ponte (pergunta): a própria trena do espectador (Pexels)",
    "foley": "oficina",
    "alvo": [
-    0.2,
+    0.5,
     0.6
    ],
    "zoom": [
@@ -354,9 +359,10 @@
     }
    ],
    "foco": [
-    0.12,
+    0.3,
     0.5
-   ]
+   ],
+   "seguir": false
   },
   {
    "som_original": false,
@@ -377,7 +383,12 @@
     1.0,
     1.0
    ],
-   "espelhar": false
+   "espelhar": false,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "seguir": false
   }
  ]
 }
