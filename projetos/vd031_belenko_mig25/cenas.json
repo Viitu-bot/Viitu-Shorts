@@ -1,6 +1,6 @@
 {
  "_versao": "v1 /clipes 05/12: gancho A (MiG-25 real genérico, sem vídeo do pouso em Hakodate); 3D migtoy3d a construir no /animacao",
- "formato": "recorde_historia",
+ "formato": "motivo_oculto",
  "impacto_em": [
   "Mas tem"
  ],
@@ -18,45 +18,75 @@
  ],
  "musica": "jogo_antigo/tensao_perigo/chefe_masmorra_kevin_macleod.mp3",
  "cta": {
-  "texto": "Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve pra ver como"
+  "em": "Coragem",
+  "texto": "🔔 SE INSCREVE"
  },
  "cta_tipo": "elogio",
  "revisao_pt_ok": "dono aprovou o texto em 05/12 (ok); revisor Gemini sem problema grave",
- "creditos_descricao": "Imagens: TikTok @star_platinum046 e @aeroportrasdaaviacao. Vídeos de apoio: Pexels. Música: Kevin MacLeod (CC BY) — ver kit.",
+ "creditos_descricao": "Imagens: TikTok @star_platinum046 e @zerstorer43. Vídeos de apoio: Pexels. Modelo 3D MiG-25: manilov.ap (CC BY). Música: Kevin MacLeod (CC BY) — ver kit.",
  "cenas": [
   {
    "som_original": false,
    "revisao": "manual",
    "em": "Esse",
-   "clipe": "tt_star_platinum046_7661776794235833614.mp4",
-   "inicio": 0.5,
-   "layout": "inteiro",
+   "clipe": "star_piloto_recorte.mp4",
+   "inicio": 0.8,
    "_parte": "GANCHO",
    "_sensacao": "espanto",
-   "_enquadramento": "rosto: piloto de capacete e máscara no cockpit do MiG-25 (centro = capacete/rosto)",
-   "_funcao": "gancho real: o piloto no cockpit do caça (TikTok @star_platinum046)",
+   "_enquadramento": "rosto: piloto de capacete e máscara de oxigênio no cockpit do MiG-25 (centro = capacete/rosto)",
+   "_funcao": "gancho real: o piloto no cockpit do caça (TikTok @star_platinum046, recorte da área útil)",
    "foley": "cabine",
-   "baixa_res_ok": "dono autorizou em 05/12 (resposta A): único registro real do piloto no MiG-25 em fonte alcançável; TikTok só tem 576p"
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "piloto",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
+     "db": -12,
+     "dur": 1.0,
+     "desc": "a heavy metal clunk",
+     "no_clipe": 1.3
+    }
+   ],
+   "layout": "inteiro",
+   "baixa_res_ok": "dono autorizou em 05/12 (resposta A)"
   },
   {
    "som_original": false,
    "revisao": "manual",
    "em": "mais secreto",
-   "clipe": "tt_aeroportrasdaaviacao_7614624147016011019.mp4",
-   "inicio": 11.8,
+   "clipe": "tt_zerstorer43_7638657740658707719.mp4",
+   "inicio": 16.4,
    "_parte": "GANCHO",
    "_sensacao": "curiosidade",
-   "_enquadramento": "ação: MiG-25 de trem baixado chegando para pouso (centro = fuselagem/trem)",
-   "_funcao": "o caça em si, voando baixo/pousando (@aeroportrasdaaviacao)",
+   "_enquadramento": "ação: silhueta do MiG-25 subindo no pôr do sol, afterburner aceso (centro = caça)",
+   "_funcao": "o caça em si, subindo (@zerstorer43)",
    "foley": "voo",
    "alvo": [
     0.5,
-    0.45
+    0.5
    ],
    "zoom": [
     1.0,
     1.15
-   ]
+   ],
+   "sfx_cena": [
+    {
+     "em": "secreto",
+     "arquivo": "biblioteca_sfx/03_foley_textura/foguete_motor.mp3",
+     "db": -12,
+     "dur": 1.5,
+     "desc": "a rocket engine roar",
+     "no_clipe": 17.0
+    }
+   ],
+   "baixa_res_ok": "dono autorizou em 05/12 (resposta A): gancho com imagem real em baixa resolução (silhueta do MiG-25 no pôr do sol, TikTok @zerstorer43 só tem 720p)"
   },
   {
    "som_original": false,
@@ -64,23 +94,43 @@
    "em": "1976",
    "clipe": "pexels_34892614.mp4",
    "inicio": 0,
+   "acao_continua": "avião tocando a pista",
    "_parte": "INÍCIO",
    "_sensacao": "aperto",
    "_enquadramento": "ação: avião pousando em pista de aeroporto (centro = avião tocando a pista)",
    "_funcao": "aposta: o pouso no Japão (Pexels, ambientação)",
    "foley": "turbina",
-   "espelhar": true
+   "espelhar": true,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "pousou",
+     "arquivo": "biblioteca_sfx/03_foley_textura/freio_pneu.mp3",
+     "db": -12,
+     "dur": 1.2,
+     "desc": "tires screeching",
+     "no_clipe": 2.2
+    }
+   ]
   },
   {
    "som_original": false,
    "revisao": "manual",
    "em": "Os americanos",
-   "clipe": "pexels_39198680.mp4",
+   "clipe": "pexels_34415878.mp4",
    "inicio": 0,
    "manter": true,
    "_parte": "MEIO",
    "_sensacao": "curiosidade",
-   "_funcao": "3D brinquedo: mesa de desmontagem do MiG-25 (balão DESMONTADO)",
+   "_funcao": "3D brinquedo: hangar, as peças saem do MiG-25 (balão DESMONTADO)",
+   "foley": "hangar",
    "animacao": {
     "nome": "migtoy3d",
     "fase": "desmonta",
@@ -109,24 +159,24 @@
       "evento": "b1"
      }
     ]
-   },
-   "foley": "hangar"
+   }
   },
   {
    "som_original": false,
    "revisao": "manual",
    "em": "E descobriram",
-   "clipe": "pexels_39198680.mp4",
+   "clipe": "pexels_34415878.mp4",
    "inicio": 0,
    "manter": true,
    "_parte": "MEIO",
    "_sensacao": "ah, faz sentido",
-   "_funcao": "3D brinquedo: etiqueta SÓ INTERCEPTADOR sobre o caça",
+   "_funcao": "3D brinquedo: etiqueta SÓ INTERCEPTADOR; técnico coça a cabeça",
+   "foley": "hangar",
    "animacao": {
     "nome": "migtoy3d",
     "fase": "interceptador",
     "eventos": {
-     "b1": "só"
+     "b1": "interceptador"
     },
     "sfx": [
      {
@@ -143,8 +193,7 @@
       "evento": "b1"
      }
     ]
-   },
-   "foley": "hangar"
+   }
   },
   {
    "som_original": false,
@@ -156,7 +205,25 @@
    "_sensacao": "tensão",
    "_enquadramento": "ação: empilhadeira movendo caixas no galpão (centro = caixas sendo levantadas)",
    "_funcao": "quebra de padrão: caixas sendo carregadas (Pexels)",
-   "foley": "oficina"
+   "foley": "oficina",
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "caixas",
+     "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+     "db": -10,
+     "dur": 1.0,
+     "desc": "a dry wooden thud",
+     "no_clipe": 2.5
+    }
+   ]
   },
   {
    "som_original": false,
@@ -169,24 +236,42 @@
    "_enquadramento": "ação: contêineres sendo içados para o navio (centro = carga subindo)",
    "_funcao": "o avião sai do Japão por navio (Pexels)",
    "foley": "mar_costa",
-   "espelhar": true
+   "espelhar": true,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "tudo",
+     "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
+     "db": -12,
+     "dur": 1.0,
+     "desc": "a metal clank",
+     "no_clipe": 0.8
+    }
+   ]
   },
   {
    "som_original": false,
    "revisao": "manual",
    "em": "Faltavam",
-   "clipe": "pexels_39198680.mp4",
+   "clipe": "pexels_34415878.mp4",
    "inicio": 0,
    "manter": true,
    "_parte": "MEIO",
    "_sensacao": "humor",
-   "_funcao": "3D brinquedo: 30 caixas, 20 vazias em vermelho e a conta de 10 milhões",
+   "_funcao": "3D brinquedo: 30 caixas, 20 viram vazias em vermelho (balão FALTAM 20 PEÇAS)",
+   "foley": "mar_costa",
    "animacao": {
     "nome": "migtoy3d",
-    "fase": "conta",
+    "fase": "caixas",
     "eventos": {
-     "b1": "peças",
-     "b2": "conta"
+     "b1": "peças"
     },
     "sfx": [
      {
@@ -201,51 +286,106 @@
       "dur": 0.3,
       "desc": "a tick",
       "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "mandou",
+   "clipe": "pexels_34415878.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "surpresa",
+   "_funcao": "3D brinquedo: a conta de US$ 10 mi voa do navio soviético até o Japão (balão A CONTA)",
+   "foley": "mar_costa",
+   "animacao": {
+    "nome": "migtoy3d",
+    "fase": "conta",
+    "eventos": {
+     "b1": "conta"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
       "db": -15,
       "dur": 0.3,
       "desc": "a tick",
-      "evento": "b2"
+      "evento": "b1"
      }
     ]
-   },
-   "foley": "mar_costa"
+   }
   },
   {
    "som_original": false,
    "revisao": "manual",
    "em": "Coragem",
-   "clipe": "tt_aeroportrasdaaviacao_7614624147016011019.mp4",
-   "inicio": 74.6,
+   "clipe": "pexels_39198680.mp4",
+   "inicio": 0,
    "_parte": "CTA",
    "_sensacao": "identificação",
-   "_enquadramento": "rosto: piloto de capacete no cockpit, olhando de lado (centro = rosto)",
-   "_funcao": "CTA-ponte (elogio): o piloto com a prova na tela (@aeroportrasdaaviacao)",
-   "foley": "cabine",
+   "_enquadramento": "ação: aviões antigos expostos num museu de aviação (centro = nariz do avião)",
+   "_funcao": "CTA-ponte (elogio): aviões de museu, a prova ainda na tela (Pexels)",
+   "foley": "hangar",
    "alvo": [
     0.5,
-    0.4
+    0.5
    ],
    "zoom": [
     1.0,
-    1.12
+    1.15
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "se inscreve",
+   "clipe": "pexels_11992948.mp4",
+   "inicio": 0,
+   "_parte": "CTA",
+   "_sensacao": "expectativa",
+   "_enquadramento": "ação: avião na pista de aeroporto (centro = avião)",
+   "_funcao": "CTA-ponte: avião rolando na pista, prepara o loop (Pexels)",
+   "foley": "turbina",
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
    ]
   },
   {
    "som_original": false,
    "revisao": "manual",
    "em": "como",
-   "clipe": "tt_star_platinum046_7661776794235833614.mp4",
-   "inicio": 0.5,
-   "layout": "inteiro",
+   "clipe": "star_piloto_recorte.mp4",
+   "inicio": 0.8,
    "_parte": "FINAL",
    "_sensacao": "espanto",
-   "_enquadramento": "rosto: piloto de capacete no cockpit (igual ao quadro 1)",
+   "_enquadramento": "rosto: piloto de capacete e máscara de oxigênio no cockpit do MiG-25 (centro = capacete/rosto)",
    "_funcao": "loop: volta ao quadro do gancho; a frase emenda no gancho",
-   "espelhar": true,
-   "foley": "cabine"
+   "espelhar": false,
+   "foley": "cabine",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "layout": "inteiro",
+   "baixa_res_ok": "mesma imagem do gancho (loop), exceção do dono 05/12 (resposta A)"
   }
  ],
  "excecao_dono": {

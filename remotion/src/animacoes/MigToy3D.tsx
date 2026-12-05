@@ -118,7 +118,8 @@ export const MigToy3D: React.FC<{fase: string; dur: number; eventos: Record<stri
   const f = useCurrentFrame();
   const {width, height, fps} = useVideoConfig();
   const {tex, pronto, h} = useTexturas(['ceu_nuvens_hdri']);
-  const usaAviao = fase !== 'conta';
+  const noCais = fase === 'conta' || fase === 'caixas';
+  const usaAviao = !noCais;
   const mig = useModelo(usaAviao ? 'mig25.glb' : '');
   const pers = usePersonagem('pers_chibi.glb', 1.5, true, 'padrao');
   const e = (k: string, d: number) => eventos[k] ?? d;
@@ -184,16 +185,24 @@ export const MigToy3D: React.FC<{fase: string; dur: number; eventos: Record<stri
     Hp = [cam[0] - 0.6, 0.74, 2.9]; ryP = 0.5;
     pose = {'RightArm': [-2.4 + sh * 0.12 * c, 0, -0.1], 'RightForeArm': [-1.7 * c - 0.3, 0, 0], 'LeftArm': [-0.2, 0, 0.1], 'Head 05': [0.05, 0.25 * Math.sin(f * 0.12) * c, 0]};
     baloes.push({txt: 'SÓ INTERCEPTADOR', f0: e('b1', Math.round(dur * 0.4)), s: [0.5, 0.22], cor: 'a', tam: 1.1});
+  } else if (fase === 'caixas') {
+    // vista 1 do cais: 30 caixas, 20 viram vazias em vermelho; câmera chega devagar nas caixas
+    crates = 30;
+    falta = T(0.15, 0.85);
+    cam = [interpolate(k, [0, 1], [3.6, 3.0]), interpolate(k, [0, 1], [4.6, 3.6]), interpolate(k, [0, 1], [17.0, 14.0])]; alvo = [interpolate(k, [0, 1], [3.4, 3.0]), 1.4, 0];
+    Hp = [0.5, 1.46, 3.2]; ryP = 0.9;
+    pose = {'RightArm': [-1.2 + sh * 0.06, 0, -0.2], 'RightForeArm': [-0.3, 0, 0]};
+    baloes.push({txt: 'FALTAM 20 PEÇAS', f0: e('b1', Math.round(dur * 0.2)), s: [0.5, 0.2], cor: 'v', tam: 1.1});
   } else if (fase === 'conta') {
     // cais: 30 caixas em fila no cais do Japão, 20 viram vazias vermelhas, o papel da conta voa do navio soviético até o Japão
     crates = 30;
-    falta = T(0.2, 0.55);
-    conta = T(0.55, 0.95, true);
-    const cx = interpolate(k, [0, 0.5, 0.64, 1], [3.2, 3.2, 0.2, 5.6], suave);
+    falta = 1;
+    conta = T(0.15, 0.95, true);
+    const cx = interpolate(k, [0, 0.3, 1], [0.4, 0.2, 5.6], suave);
     cam = [cx, interpolate(k, [0, 1], [4.4, 3.4]), interpolate(k, [0, 1], [17.5, 15.0])]; alvo = [cx - 0.2, 1.5, 0];
     Hp = [0.5, 1.46, 3.2]; ryP = 0.9;
     pose = {'RightArm': [-1.2 + sh * 0.06, 0, -0.2], 'RightForeArm': [-0.3, 0, 0]};
-    baloes.push({txt: 'FALTAM 20 PEÇAS', f0: e('b1', Math.round(dur * 0.25)), s: [0.5, 0.2], cor: 'v', tam: 1.1}, {txt: 'A CONTA', f0: e('b2', Math.round(dur * 0.62)), s: [0.5, 0.3], cor: 'a', tam: 1.3});
+    baloes.push({txt: 'A CONTA', f0: e('b1', Math.round(dur * 0.3)), s: [0.5, 0.3], cor: 'a', tam: 1.3});
   } else if (fase === 'teste') {
     cam = [(eventos.cx ?? 0) / 100, (eventos.cy ?? 300) / 100, (eventos.cz ?? 1200) / 100]; alvo = [(eventos.ax ?? 0) / 100, (eventos.ay ?? 100) / 100, 0];
   }
@@ -216,18 +225,18 @@ export const MigToy3D: React.FC<{fase: string; dur: number; eventos: Record<stri
   const pap = (() => { const t = conta; const x = interpolate(t, [0, 1], [-3.4, 6.4]); const y = 3.4 + Math.sin(t * Math.PI) * 2.4 - t * 0.6; return [x, y, 0.4] as [number, number, number]; })();
 
   return (
-    <div style={{position: 'absolute', inset: 0, background: fase === 'conta' ? 'linear-gradient(180deg,#8fd3ff 0%,#cdeeff 60%,#eaf8ff 100%)' : 'linear-gradient(180deg,#cfd6df 0%,#e8ecf1 100%)'}}>
+    <div style={{position: 'absolute', inset: 0, background: noCais ? 'linear-gradient(180deg,#8fd3ff 0%,#cdeeff 60%,#eaf8ff 100%)' : 'linear-gradient(180deg,#cfd6df 0%,#e8ecf1 100%)'}}>
       <ThreeCanvas width={width} height={height} gl={{alpha: true}} camera={{fov: 40, position: cam, near: 0.05, far: 400}}>
         <Camera pos={cam} alvo={alvo} />
         <Liberar pronto={pronta} h={h} />
         <Ambiente tex={tex.ceu_nuvens_hdri} fundo={false} forca={0.55} />
         <hemisphereLight args={['#ffffff', '#b9b2a0', 1.6]} />
         <directionalLight position={[6, 12, 14]} intensity={2.2} color="#ffffff" />
-        {fase === 'conta' ? <Cais f={f} /> : <Hangar f={f} />}
+        {noCais ? <Cais f={f} /> : <Hangar f={f} />}
         {aviao && usaAviao && (
           <group position={[0, 1.3, 0]} rotation={[0, -0.4, 0]}><primitive object={aviao.pivo} /></group>
         )}
-        {fase === 'conta' && (
+        {noCais && (
           <group>
             {caixas.map((c, i) => (
               <group key={i} position={c.p}>
