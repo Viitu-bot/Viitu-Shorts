@@ -50,10 +50,10 @@
    "sfx_cena": [
     {
      "em": "frouxa",
-     "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
      "db": -2,
      "dur": 0.5,
-     "desc": "a short metallic rattle of a loose steel tape measure tip",
+     "desc": "a metal clank",
      "no_clipe": 1.8
     }
    ]
@@ -81,10 +81,10 @@
    "sfx_cena": [
     {
      "em": "defeito",
-     "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
      "db": -2,
      "dur": 0.5,
-     "desc": "a short metallic rattle of a loose steel tape measure tip",
+     "desc": "a metal clank",
      "no_clipe": 6.8
     }
    ]
@@ -187,10 +187,10 @@
       "evento": "b1"
      },
      {
-      "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
       "db": -3,
       "dur": 0.4,
-      "desc": "a short metallic rattle of a loose steel tape measure tip",
+      "desc": "a metal clank",
       "evento": "b2"
      }
     ]
@@ -284,10 +284,10 @@
    "sfx_cena": [
     {
      "em": "depende",
-     "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
      "db": -2,
      "dur": 0.5,
-     "desc": "a short metallic rattle of a loose steel tape measure tip",
+     "desc": "a metal clank",
      "no_clipe": 1.0
     }
    ]
@@ -346,10 +346,10 @@
    "sfx_cena": [
     {
      "em": "gancho",
-     "arquivo": "assets/sfx/gen_a_short_metallic_rattle_of_a_loose_steel_tape_meas.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
      "db": -2,
      "dur": 0.5,
-     "desc": "a short metallic rattle of a loose steel tape measure tip",
+     "desc": "a metal clank",
      "no_clipe": 2.5
     }
    ]
