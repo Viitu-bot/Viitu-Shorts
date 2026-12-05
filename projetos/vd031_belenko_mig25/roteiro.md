@@ -9,7 +9,7 @@ Esse piloto roubou o caça mais secreto dos soviéticos.
 A mulher dele ia largar ele, então ele voou pro Japão e entregou o avião.
 O Japão deixou os americanos desmontarem o bicho, e eles viram que era só um interceptador.
 Mas tem um porém: devolveram tudo em 30 caixas.
-Faltavam 20 peças, e os russos mandaram a conta pro Japão: dez milhões.
+Faltavam 20 peças, e os russos mandaram a conta: dez milhões.
 Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque
 
 ## Mapa do espectador
@@ -27,7 +27,7 @@ Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque
 [INÍCIO] A mulher dele ia largar ele, então ele voou pro Japão e entregou o avião.
 [MEIO] O Japão deixou os americanos desmontarem o bicho, e eles viram que era só um interceptador.
        Mas tem um porém: devolveram tudo em 30 caixas.
-       Faltavam 20 peças, e os russos mandaram a conta pro Japão: dez milhões.
+       Faltavam 20 peças, e os russos mandaram a conta: dez milhões.
 [CTA] Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque  (cta_tipo "elogio")
 [FINAL] (loop → «…se inscreve, porque esse piloto roubou o caça mais secreto dos soviéticos.»)
 
