@@ -107,3 +107,9 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 - Corpo girando no plano: grupo externo no QUADRIL (posição + rotação z), grupo interno com rotY π/2 (personagem de perfil) e deslocado pelo quadril; rz=0 em pé, +0,9 senta de costas no peitoril, −1,5 deitado de cabeça p/ a janela, −2,75…−2,88 de cabeça descendo a escada a 75°.
 - Capacete do personagem precisa ser MAIOR que o cabelo cacheado (cúpula .45/.34/.46 em unidades do modelo) e farda pelos mesmos tubos do `RoupaFrio` (`RoupaBombeiro.tsx`).
 - Renders de teste em paralelo (4+) travam o `wait`: usar `run2.sh` sequencial com `timeout 120`.
+
+### Diário 05/12 (vd031 Belenko MiG-25 — desmontagem, interceptador, conta)
+- Modelo real de caça (`mig25.glb`, 434 nós) já vem em peças nomeadas (ROKET_*, soplo_*, vozd_dvig_*, kabina_*): dá para "desmontar" movendo nós pelo nome. Deslocamento em MUNDO → local: `dm.applyQuaternion(paiQuat.invert()).divide(paiEscala)`.
+- Nariz do modelo aponta para −x: girar o grupo em π. Peça fina e comprida (`kabina_vn`/`kab_`) sozinha parece agulha flutuando: não entra na desmontagem.
+- Retrato 9:16 estreito: a 15 de distância só cabem ~6 unidades; navio+cais+bandeira cabem comprimindo o cenário (navio escala 0,62) e a câmera panorâmica entre as ações. Técnico precisa seguir a câmera (x = câmera − 0,6) ou fica cortado.
+- Personagem sobre cais/plataforma: somar a altura do piso no y (senão só a cabeça aparece).

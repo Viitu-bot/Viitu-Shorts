@@ -35,7 +35,7 @@
    "_sensacao": "espanto",
    "_enquadramento": "rosto: piloto de capacete e máscara no cockpit do MiG-25 (centro = capacete/rosto)",
    "_funcao": "gancho real: o piloto no cockpit do caça (TikTok @star_platinum046)",
-   "foley": "cabine_aviao",
+   "foley": "cabine",
    "baixa_res_ok": "dono autorizou em 05/12 (resposta A): único registro real do piloto no MiG-25 em fonte alcançável; TikTok só tem 576p"
   },
   {
@@ -68,7 +68,7 @@
    "_sensacao": "aperto",
    "_enquadramento": "ação: avião pousando em pista de aeroporto (centro = avião tocando a pista)",
    "_funcao": "aposta: o pouso no Japão (Pexels, ambientação)",
-   "foley": "pista_aeroporto",
+   "foley": "turbina",
    "espelhar": true
   },
   {
@@ -86,8 +86,31 @@
     "fase": "desmonta",
     "eventos": {
      "b1": "desmontaram"
-    }
-   }
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
+      "db": -14,
+      "dur": 1.0,
+      "desc": "a metal clank",
+      "evento": "b1"
+     }
+    ]
+   },
+   "foley": "hangar"
   },
   {
    "som_original": false,
@@ -104,8 +127,24 @@
     "fase": "interceptador",
     "eventos": {
      "b1": "só"
-    }
-   }
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b1"
+     }
+    ]
+   },
+   "foley": "hangar"
   },
   {
    "som_original": false,
@@ -117,7 +156,7 @@
    "_sensacao": "tensão",
    "_enquadramento": "ação: empilhadeira movendo caixas no galpão (centro = caixas sendo levantadas)",
    "_funcao": "quebra de padrão: caixas sendo carregadas (Pexels)",
-   "foley": "galpao"
+   "foley": "oficina"
   },
   {
    "som_original": false,
@@ -129,7 +168,7 @@
    "_sensacao": "alívio",
    "_enquadramento": "ação: contêineres sendo içados para o navio (centro = carga subindo)",
    "_funcao": "o avião sai do Japão por navio (Pexels)",
-   "foley": "porto",
+   "foley": "mar_costa",
    "espelhar": true
   },
   {
@@ -148,8 +187,31 @@
     "eventos": {
      "b1": "peças",
      "b2": "conta"
-    }
-   }
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -15,
+      "dur": 0.3,
+      "desc": "a tick",
+      "evento": "b2"
+     }
+    ]
+   },
+   "foley": "mar_costa"
   },
   {
    "som_original": false,
@@ -161,7 +223,7 @@
    "_sensacao": "identificação",
    "_enquadramento": "rosto: piloto de capacete no cockpit, olhando de lado (centro = rosto)",
    "_funcao": "CTA-ponte (elogio): o piloto com a prova na tela (@aeroportrasdaaviacao)",
-   "foley": "cabine_aviao",
+   "foley": "cabine",
    "alvo": [
     0.5,
     0.4
@@ -183,7 +245,7 @@
    "_enquadramento": "rosto: piloto de capacete no cockpit (igual ao quadro 1)",
    "_funcao": "loop: volta ao quadro do gancho; a frase emenda no gancho",
    "espelhar": true,
-   "foley": "cabine_aviao"
+   "foley": "cabine"
   }
  ],
  "excecao_dono": {
