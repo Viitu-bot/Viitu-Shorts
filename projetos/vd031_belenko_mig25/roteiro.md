@@ -5,12 +5,12 @@ Prova de views: NENHUMA (API do YouTube sem permissão e vidIQ sem créditos at�
 Ajuste no gancho escolhido: "o avião mais secreto do MUNDO" não dá para comprovar → "o caça mais secreto da União Soviética" (fica a mesma ideia, sem exagero).
 
 ## ✅ TEXTO FINAL PARA A VOZ (v2 05/12, reescrito após reclamação do dono; aguardando ok)
-Esse piloto roubou o caça mais secreto dos soviéticos.
-A mulher dele ia largar ele, então ele voou pro Japão e entregou o avião.
+Esse piloto roubou o caça mais secreto da Rússia.
+A mulher dele ia largar ele, então ele voou pro Japão e entregou o caça.
 O Japão deixou os americanos desmontarem o bicho, e eles viram que era só um interceptador.
 Mas tem um porém: devolveram tudo em 30 caixas.
 Faltavam 20 peças, e os russos mandaram a conta: dez milhões.
-Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque
+Coragem assim, só a sua, inscrito do canal. porque
 
 ## Mapa do espectador
 | # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |
@@ -24,11 +24,11 @@ Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque
 
 ## Partes
 [GANCHO] Esse piloto roubou o caça mais secreto dos soviéticos.
-[INÍCIO] A mulher dele ia largar ele, então ele voou pro Japão e entregou o avião.
+[INÍCIO] A mulher dele ia largar ele, então ele voou pro Japão e entregou o caça.
 [MEIO] O Japão deixou os americanos desmontarem o bicho, e eles viram que era só um interceptador.
        Mas tem um porém: devolveram tudo em 30 caixas.
        Faltavam 20 peças, e os russos mandaram a conta: dez milhões.
-[CTA] Coragem assim, só a sua, inscrito do canal. Se não é, se inscreve, porque  (cta_tipo "elogio")
+[CTA] Coragem assim, só a sua, inscrito do canal. porque  (cta_tipo "elogio")
 [FINAL] (loop → «…se inscreve, porque esse piloto roubou o caça mais secreto dos soviéticos.»)
 
 ## Marcações

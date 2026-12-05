@@ -1,6 +1,6 @@
-# Revisão de português — vd031_belenko_mig25 — 05/12 14:47
+# Revisão de português — vd031_belenko_mig25 — 05/12 14:50
 
-LEVE — «Mas tem um porém: devolveram tudo em 30 caixas.» — Contradição de nexo com a frase seguinte ("devolveram tudo" contraria "faltavam 20 peças") — Mude para: «devolveram o avião em 30 caixas.»
+- `GRAVE` — «Coragem assim, só a sua, inscrito do canal. porque» — Nexo e Loop: a emenda («...inscrito do canal, porque esse piloto roubou...») cria uma relação de causa sem sentido lógico, pois o roubo do caça não é o motivo da coragem do inscrito. — Sugestão: «Quer mais histórias insanas como essa? Se inscreve aí, porque» (assim o "porque" justifica o motivo de se inscrever).
 
-GRAVES: 0
+GRAVES: 1
 
