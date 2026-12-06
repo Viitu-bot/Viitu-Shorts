@@ -17,6 +17,10 @@ exatamente quais imagens usar, segundo por segundo, com estes critérios:
 4. **Retenção do meio e antecipação (loop aberto):** onde o roteiro explica a causa, usar imagem que AUMENTA a tensão ou
    mostra a reação de surpresa de alguém, em vez de entregar a resposta completa de imediato.
 5. **Desfecho e repetição:** o último clipe conecta visualmente com o 1º elemento do vídeo (transição suave → loop).
+   **(dono 06/12, vd034, #41)** a última cena é o mesmo clipe da 1ª e TERMINA no segundo em que a 1ª começa (mesmo zoom e
+   alvo): o último quadro vira o primeiro. Os segundos do CTA levam o clipe MAIS FORTE do fim (movimento, aflição, POV),
+   nunca gente parada. Altura/perigo = ângulo que dá aflição (POV na beira, pernas no vazio, câmera mergulhando), não drone
+   de longe. Trava automática: `viitu.retencao` (L1 loop · M1 marca no lugar · V1 clipe que se mexe).
 **Saída obrigatória (storyboard.md):** tabela com **Tempo aproximado (00:00–00:02) · Trecho da narração · Tipo de imagem /
 ação específica na tela · Gatilho psicológico** (curiosidade, quebra de padrão, tensão, clímax…) — mais as colunas de
 fonte, corte e som do §3.

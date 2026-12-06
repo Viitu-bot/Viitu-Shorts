@@ -44,6 +44,7 @@ def previa(p: str) -> None:
     _rodar("2b/7 DIRETOR DE EDIÇÃO (voz · balões · som · marcas · cenas)", [PY, "-m", "viitu.diretor", p])
     _rodar("3/7 decupagem + ouvido", [PY, "-m", "viitu.decupagem", p])
     _rodar("4/7 editor (Remotion)", [PY, "-m", "viitu.editar", p, "--remotion"])
+    _rodar("4b/7 DIRETOR DE RETENÇÃO (loop · marcas · clipe que se mexe)", [PY, "-m", "viitu.retencao", p])
     partes = list(dict.fromkeys(c.get("_parte", "GANCHO") for c in cfg["cenas"]))
     for nome in partes:
         _rodar(f"5/7 parte {nome}", [PY, "-m", "viitu.partes", p, nome], barra=None)

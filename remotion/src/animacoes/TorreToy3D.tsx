@@ -84,11 +84,11 @@ const vestirEscalador = (pers: Pers) => {
 };
 
 // posição no MUNDO de um objeto preso no personagem: o grupo do personagem é (C, giro em y); a parte de dentro vem da cena
-const mundo = (pers: Pers, obj: THREE.Object3D, C: THREE.Vector3, ry: number) => {
+const mundo = (pers: Pers, obj: THREE.Object3D, C: THREE.Vector3, ry: number, rx = 0) => {
   pers.cena.updateMatrixWorld(true);
   const pai = pers.cena.parent ? pers.cena.parent.matrixWorld.clone().invert() : new THREE.Matrix4();
   const rel = pai.multiply(obj.matrixWorld);
-  const g = new THREE.Matrix4().compose(C, new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), ry), new THREE.Vector3(1, 1, 1));
+  const g = new THREE.Matrix4().compose(C, new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, 0, 'YXZ')), new THREE.Vector3(1, 1, 1));
   return new THREE.Vector3().setFromMatrixPosition(g.multiply(rel));
 };
 
@@ -142,6 +142,7 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
   let pose: Record<string, [number, number, number]> = {};
   let cam: [number, number, number] = [2.6, YP + 2.4, ZC + 3.6], alvo: [number, number, number] = [0.3, YP + 1.2, ZF];
   let treme = 0, regua = 0, olhar = 0;
+  let quedaY = 0, quedaZ = 0, gira = 0;              // queda (dono 06/12: «animar o bonequinho caindo, sem mostrar ele se espatifando»)
   // braços: x− levanta pra frente, z abre pro lado (direito z−, esquerdo z+)
   const braco = (lado: 'Left' | 'Right', ergue: number, abre: number, dobra: number) => {
     const s = lado === 'Left' ? 1 : -1;
@@ -210,20 +211,29 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     alvo = [wx(cx + 0.05), YP + 0.8, ZC];
     baloes.push({txt: '✗ DOIS SOLTOS', f0: b1, w: new THREE.Vector3(wx(0.3), YB - 0.22, ZF), cor: 'v', tam: 1.15});
   } else if (fase === 'regua') {
-    // chicote pra trás: a torre inteira (80 m) com a régua; ele lá em cima com os ganchos soltos (nunca a queda)
-    const b1 = e('b1', Math.round(dur * 0.35));
+    // chicote pra trás: a torre inteira (80 m) com a régua; em b0 («caiu») ele escorrega pra fora da barra e CAI em queda
+    // livre de verdade (½·g·t², 9,81 m/s²) — a cena corta muito antes do chão (≈ 16 m de queda em 1,8 s): nunca o impacto
+    const b1 = e('b1', Math.round(dur * 0.35)), b0 = e('b0', Math.round(dur * 0.15));
+    const tq = Math.max(0, (f - b0) / fps);
+    quedaY = 0.5 * 9.81 * tq * tq;
+    quedaZ = 2.2 * T(b0 - 2, b0 + 9);                              // tomba pra fora da barra antes de despencar
+    gira = 0.45 * T(b0 - 2, b0 + 10) + 0.12 * Math.sin(tq * 6);       // tomba pra trás de leve (o rosto continua pra câmera)
+    const deb = tq > 0 ? Math.sin(f * 0.9) : 0;                       // braços e pernas se debatendo
     cx = CX1;
     A = {x: XA1, preso: false, mao: 1, pulso: 0};
     B = {x: XB1, preso: false, mao: 1, pulso: 0};
-    alcanca('Right', XA1 - cx, 0.35, 0.85); alcanca('Left', XB1 - cx, 0.35, 0.85);
+    if (tq > 0) { braco('Right', 0.9 + 0.25 * deb, 0.9, 0.3); braco('Left', 0.9 - 0.25 * deb, 0.9, 0.3); pernas(deb); }
+    else { alcanca('Right', XA1 - cx, 0.35, 0.85); alcanca('Left', XB1 - cx, 0.35, 0.85); pernas(0); }
     pose['Head 05'] = [-0.25, 0, 0];
-    pernas(0);
-    const k = T(0, Math.min(dur, 30));
-    regua = T(b1 - 6, b1 + 10);
-    cam = [interpolate(k, [0, 1], [wx(cx + 0.3), 44]), interpolate(k, [0, 1], [YP + 1.3, 44]), interpolate(k, [0, 1], [ZF + 3.5, 165])];
-    alvo = [interpolate(k, [0, 1], [wx(cx + 0.05), 9]), interpolate(k, [0, 1], [YP + 0.8, 42]), interpolate(k, [0, 1], [ZC, 0])];
-    treme = 0.4 * (1 - k);
-    baloes.push({txt: '80 m', f0: b1, w: new THREE.Vector3(LARG / 2 + 5, YP * 0.55, ZF), cor: 'v', tam: 1.6});
+    // câmera ACOMPANHA a queda: afasta um pouco e desce junto, atrasada (ele vai escorregando pra baixo no quadro e a
+    // treliça passa voando); a régua amarela corre ao lado com as marcas de 10 m passando
+    const pb = T(b0 - 4, b0 + 14);
+    const Cy = YP + 0.85 - quedaY;
+    cam = [wx(cx) + interpolate(pb, [0, 1], [-0.3, -3.2]), Cy + interpolate(pb, [0, 1], [0.45, 1.0]) + Math.min(quedaY * 0.25, 3), ZF + quedaZ + interpolate(pb, [0, 1], [3.5, 9])];
+    alvo = [wx(cx) - 0.2 * pb, Cy - 0.05 + Math.min(quedaY * 0.18, 2.2), ZC + quedaZ];
+    regua = 1;
+    treme = 0.3 + 0.5 * pb;
+    baloes.push({txt: '80 m', f0: b1, w: new THREE.Vector3(wx(cx) - 2.2, Cy + 1.2 + Math.min(quedaY * 0.18, 2.2), ZF + quedaZ + 0.6), cor: 'v', tam: 1.5});
   }
   if (fase === 'teste') {
     cam = [wx((eventos.cx ?? 0) / 100), YP + (eventos.cy ?? 140) / 100, ZF + (eventos.cz ?? 450) / 100];
@@ -234,14 +244,14 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
   const sh = 0.02 + treme * 0.07;
   cam = [cam[0] + Math.sin(f * 1.7) * sh, cam[1] + Math.sin(f * 2.3 + 1) * sh, cam[2]];
 
-  const C = new THREE.Vector3(wx(cx), YP + 0.85, ZC);
+  const C = new THREE.Vector3(wx(cx), YP + 0.85 - quedaY, ZC + quedaZ);
   if (pers) posar(pers, pose);
   const ancora = (u: number) => new THREE.Vector3(wx(u), YB, ZF - 0.03);
   let argW = new THREE.Vector3(wx(cx), YP + 0.75, ZC + 0.18), maoD = ancora(0.4), maoE = ancora(0);
   if (pers && roupa) {
-    argW = mundo(pers, roupa.argola, C, ry);
-    maoD = mundo(pers, roupa.maoD, C, ry);
-    maoE = mundo(pers, roupa.maoE, C, ry);
+    argW = mundo(pers, roupa.argola, C, ry, gira);
+    maoD = mundo(pers, roupa.maoD, C, ry, gira);
+    maoE = mundo(pers, roupa.maoE, C, ry, gira);
   }
   const posG = (g: typeof A, mao: THREE.Vector3) => ancora(g.x).lerp(mao.clone().add(new THREE.Vector3(0, 0.05, 0)), g.mao);
   const pA = posG(A, maoD), pB = posG(B, maoE);
@@ -300,18 +310,18 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
         <Gancho p={pA} preso={A.preso} pulso={A.pulso} />
         <Gancho p={pB} preso={B.preso} pulso={B.pulso} />
         {pers && (
-          <group position={C.toArray()} rotation={[0, ry, 0]}><primitive object={pers.cena} /></group>
+          <group position={C.toArray()} rotation={[gira, ry, 0, 'YXZ']}><primitive object={pers.cena} /></group>
         )}
         {/* marcador do escalador no plano aberto (anel vermelho) */}
-        {fase === 'regua' && <mesh position={[wx(cx), YP + 1, ZF + 0.5]} rotation={[0, 0.25, 0]}><torusGeometry args={[2.6, 0.25, 8, 40]} /><meshBasicMaterial color={VERM} /></mesh>}
+        {fase === 'regua' && <mesh position={[wx(cx), YP + 1 - quedaY, ZF + 0.5 + quedaZ]} rotation={[0, 0.25, 0]}><torusGeometry args={[1.5, 0.12, 8, 40]} /><meshBasicMaterial color={VERM} /></mesh>}
         {/* RÉGUA de 80 m ao lado da torre: barra amarela que cresce do chão até o escalador, marcas a cada 10 m */}
         {regua > 0 && (
-          <group position={[LARG / 2 + 3.5, 0, ZF]}>
-            <mesh position={[0, (YP + 1) * regua / 2, 0]}><boxGeometry args={[0.9, (YP + 1) * regua + 0.01, 0.4]} /><meshBasicMaterial color="#ffd23f" /></mesh>
-            {Array.from({length: 7}, (_, i) => (i + 1) * 10).filter((y) => y <= (YP + 1) * regua).map((y) => (
-              <mesh key={y} position={[0.9, y, 0]}><boxGeometry args={[1.6, 0.35, 0.42]} /><meshBasicMaterial color="#1a1a1a" /></mesh>
+          <group position={[wx(cx) + 2.4, 0, ZF + 1.6]}>
+            <mesh position={[0, (YP + 1) * regua / 2, 0]}><boxGeometry args={[0.35, (YP + 1) * regua + 0.01, 0.2]} /><meshBasicMaterial color="#ffd23f" /></mesh>
+            {Array.from({length: 14}, (_, i) => (i + 1) * 5).filter((y) => y <= (YP + 1) * regua).map((y) => (
+              <mesh key={y} position={[-0.35, y, 0]}><boxGeometry args={[0.8, y % 10 ? 0.12 : 0.22, 0.22]} /><meshBasicMaterial color="#1a1a1a" /></mesh>
             ))}
-            <mesh position={[0, (YP + 1) * regua, 0]}><boxGeometry args={[3, 0.5, 0.42]} /><meshBasicMaterial color={VERM} /></mesh>
+            <mesh position={[0, (YP + 1) * regua, 0]}><boxGeometry args={[1.2, 0.2, 0.22]} /><meshBasicMaterial color={VERM} /></mesh>
           </group>
         )}
         {/* riscos de vento passando (sobem com a tensão) */}

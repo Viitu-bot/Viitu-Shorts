@@ -84,7 +84,7 @@ inteiro (voz, efeitos, transições, música) conferidos ANTES, na prévia `viit
 `python3 -m viitu.pipeline final <p> "TÍTULO"` (render → entrega → capa).
 **Segundo cérebro (dono 06/12):** especialistas que checam SOZINHOS e barram o render — **Diretor de Edição**
 `viitu.diretor` (voz corrida/emendada/cortada, balão fora da cena ou sem tempo de leitura, cena muda, cena sem emoção;
-dentro da prévia) · **Normas do YouTube** `viitu.normas` (título/gancho de ato perigoso imitável; dentro do
+dentro da prévia) · **Diretor de Retenção** `viitu.retencao` (loop de verdade: último quadro = primeiro · círculo/seta no lugar · clipe do CTA que se mexe; dono 06/12, prévia passo 4b) · **Normas do YouTube** `viitu.normas` (título/gancho de ato perigoso imitável; dentro do
 `roteiro_lint` e do `pacote`; base em `edicao/conhecimento_youtube.md` §6) · roteiro `roteiro_lint` · montagem R0–R22 ·
 3D `animacao_nota` · som `som_final`. Erro novo do dono → vira checagem num desses, nunca só texto. Decisão nova do dono → `/conselho` antes de gravar.
 Travas: R0–R19 em `viitu/montagem.py` (cada reclamação de `edicao/reclamacoes.md` aponta a sua). Ambiente: o script de

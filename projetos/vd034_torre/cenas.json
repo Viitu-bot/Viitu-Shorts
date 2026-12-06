@@ -269,6 +269,7 @@
     "nome": "torretoy3d",
     "fase": "regua",
     "eventos": {
+     "b0": "caiu",
      "b1": "oitenta"
     },
     "sfx": [
@@ -284,6 +285,13 @@
       "dur": 1.5,
       "desc": "a deep cinematic boom",
       "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/vento_queda_livre.mp3",
+      "db": -4,
+      "dur": 1.6,
+      "desc": "wind rushing past a falling body",
+      "evento": "b0"
      }
     ]
    },
@@ -326,7 +334,7 @@
   {
    "em": "porque",
    "clipe": "pexels_33089559.mp4",
-   "inicio": 0.5,
+   "inicio": 0.27,
    "som_original": false,
    "revisao": "manual",
    "_parte": "FINAL",
