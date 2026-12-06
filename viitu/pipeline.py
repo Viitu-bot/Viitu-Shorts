@@ -41,6 +41,7 @@ def previa(p: str) -> None:
     cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
     _rodar("1/7 triagem dos clipes", [PY, "-m", "viitu.triagem", p], barra=None)
     _rodar("2/7 montagem (travas R0–R17)", [PY, "-m", "viitu.montagem", p])
+    _rodar("2b/7 DIRETOR DE EDIÇÃO (voz · balões · som · marcas · cenas)", [PY, "-m", "viitu.diretor", p])
     _rodar("3/7 decupagem + ouvido", [PY, "-m", "viitu.decupagem", p])
     _rodar("4/7 editor (Remotion)", [PY, "-m", "viitu.editar", p, "--remotion"])
     partes = list(dict.fromkeys(c.get("_parte", "GANCHO") for c in cfg["cenas"]))
@@ -49,7 +50,6 @@ def previa(p: str) -> None:
     if any(c.get("animacao") for c in cfg["cenas"]):
         _rodar("5b/7 NOTA DA ANIMAÇÃO 3D (vazia · câmera · vivo · balões+som)", [PY, "-m", "viitu.animacao_nota", p])
     _rodar("6/7 som final + SOM MEDIDO", [PY, "-m", "viitu.som_final", p, "--previa"])
-    _rodar("6b/7 DIRETOR DE EDIÇÃO (voz · balões · som · cenas)", [PY, "-m", "viitu.diretor", p])
     r = subprocess.run([PY, "-c", f"from viitu.entrega import _tarjas; print(_tarjas('{p}'))"], cwd=RAIZ,
                        capture_output=True, text=True).stdout.strip()
     print(f"\n▶ 7/7 faixa preta: {r or '[]'}")

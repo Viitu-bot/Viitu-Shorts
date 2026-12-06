@@ -6,7 +6,8 @@ Olha o vídeo INTEIRO como o dono olhava quando editava, antes do render, e barr
   2. BALÕES   — cada balão (evento b0/b1/b2 da animação) nasce DENTRO da sua cena, com tempo de ser lido antes do corte,
                 e sem nascer colado no balão anterior ("balões e stickers não aparecem no lugar certo").
   3. SOM      — todo balão/evento tem efeito; toda cena real tem foley ou efeito; nada mudo ("sem animação em SFX").
-  4. CENAS    — toda cena diz a EMOÇÃO (_sensacao) e a FUNÇÃO (_funcao) (dono 05/12: cena escolhida pela emoção);
+  4. MARCAS   — círculo/seta vermelha no detalhe: mín. 2 por vídeo (1 a cada ~8 s); todo clipe real com alvo decidido.
+  5. CENAS    — toda cena diz a EMOÇÃO (_sensacao) e a FUNÇÃO (_funcao) (dono 05/12: cena escolhida pela emoção);
                 nenhuma cena pisca (< 0,8 s) nem arrasta (> 3,0 s sem acao_continua); gancho entra no 0,0 s.
 Base: reclamacoes.md #21 (voz lenta) · #32 (fala) · #39/#40 (balões e som) · CLAUDE.md "História e cenas" e "Visual".
 Uso: python3 -m viitu.diretor <projeto>   (entra no `viitu.pipeline previa`, depois do som final; sai 1 se houver ❌)
@@ -78,7 +79,7 @@ def _voz(pasta: Path, pal: list[dict]) -> tuple[list[str], list[str]]:
     return err, av
 
 
-def _cenas(cfg: dict, pal: list[dict]) -> tuple[list[str], list[str]]:
+def _cenas(cfg: dict, pal: list[dict], PASTAS_CLIPE: list[Path]) -> tuple[list[str], list[str]]:
     err, av = [], []
     cenas = cfg["cenas"]
     idx, ultimo = [], 0
@@ -102,8 +103,15 @@ def _cenas(cfg: dict, pal: list[dict]) -> tuple[list[str], list[str]]:
             err.append(f"{nome}: dura {d:.2f} s — pisca na tela (mín. 0,8 s).")
         elif d > 3.0 and not c.get("acao_continua") and not c.get("animacao"):
             av.append(f"{nome}: dura {d:.2f} s sem acao_continua — o editor vai partir; conferir se o corte cai bem.")
-        # 3) som
+        # clipe real: arquivo existe, enquadramento/alvo decididos (o olho vai onde o diretor quer)
         a = c.get("animacao")
+        if not a and c.get("clipe"):
+            if not any((pasta_clipes / c["clipe"]).exists() for pasta_clipes in PASTAS_CLIPE):
+                err.append(f"{nome}: clipe {c['clipe']} não está na pasta do projeto.")
+            if not c.get("alvo"):
+                err.append(f"{nome}: sem 'alvo' — ninguém decidiu onde o olho vai (R16).")
+        # 3) som
+
         if not a and not (c.get("sfx_cena") or c.get("foley")):
             av.append(f"{nome}: cena real sem foley nem efeito — fica muda sob a voz (Imersão, dono 27/11).")
         if not a:
@@ -131,6 +139,12 @@ def _cenas(cfg: dict, pal: list[dict]) -> tuple[list[str], list[str]]:
         sem = [ev for ev in a.get("eventos", {}) if ev not in com_ev]
         if sem and len(sfx) < len(a.get("eventos", {})) + 1:
             err.append(f"{nome}: evento(s) {', '.join(sem)} sem efeito sonoro amarrado — balão/ação muda (#39).")
+    # círculo/seta vermelha no detalhe (CLAUDE.md "Visual"; dono 06/12: "falta círculos, setas… parece amador")
+    marcas = sum(1 for c in cenas if c.get("marca_auto") or c.get("seta_auto") or c.get("marca"))
+    minimo = max(2, round(t1s[-1] / 8))
+    if marcas < minimo:
+        err.append(f"MARCAS: {marcas} círculo/seta no vídeo (mín. {minimo}: 1 a cada ~8 s). Pôr \"marca_auto\" ou "
+                   f"\"seta_auto\" {{\"texto\": \"<objeto em inglês>\"}} nas cenas reais onde está o detalhe que a voz cita.")
     return err, av
 
 
@@ -139,7 +153,7 @@ def dirigir(p: str) -> int:
     cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
     pal = json.loads((pasta / "palavras.json").read_text(encoding="utf-8"))
     e1, a1 = _voz(pasta, pal)
-    e2, a2 = _cenas(cfg, pal)
+    e2, a2 = _cenas(cfg, pal, [pasta / "clipes", pasta, RAIZ / "clipes"])
     err, av = e1 + e2, a1 + a2
     print(f"🎬 DIRETOR DE EDIÇÃO — {p}: {len(cfg['cenas'])} cenas, {len(pal)} palavras, {pal[-1]['fim']:.1f} s")
     for a in av:
