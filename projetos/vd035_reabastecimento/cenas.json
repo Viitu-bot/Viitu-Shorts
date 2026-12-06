@@ -53,7 +53,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
      "db": -2,
      "dur": 0.8,
-     "desc": "a deep metal clunk",
+     "desc": "a latch clicking shut",
      "em": "bebendo",
      "no_clipe": 7.8
     }
@@ -83,7 +83,7 @@
      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
      "db": -8,
      "dur": 1.0,
-     "desc": "a deep jet pass whoosh",
+     "desc": "a deep cinematic whoosh",
      "em": "voa",
      "no_clipe": 7.8
     }
@@ -118,7 +118,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/braco_metal.mp3",
      "db": -6,
      "dur": 0.8,
-     "desc": "a metal arm creak",
+     "desc": "a metal scrape",
      "em": "pendurada",
      "no_clipe": 5.0
     }
@@ -181,7 +181,7 @@
    ],
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/02_transicoes_sutis/woosh2.mp3",
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
      "db": -8,
      "dur": 0.7,
      "desc": "a soft air whoosh",
@@ -219,14 +219,14 @@
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
       "db": 0,
       "dur": 0.8,
-      "desc": "a deep metal clunk",
+      "desc": "a latch clicking shut",
       "evento": "b0"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3",
       "db": -6,
       "dur": 1.4,
-      "desc": "fuel rushing through a pipe",
+      "desc": "pouring water",
       "evento": "b1"
      }
     ]
@@ -301,7 +301,7 @@
       "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
       "db": -8,
       "dur": 0.8,
-      "desc": "a deep whoosh"
+      "desc": "a deep cinematic whoosh"
      },
      {
       "arquivo": "biblioteca_sfx/01_gancho_impacto/boom.mp3",
@@ -311,17 +311,17 @@
       "evento": "b0"
      },
      {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/woosh3.mp3",
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
       "db": -6,
       "dur": 0.9,
-      "desc": "bombs falling whoosh",
+      "desc": "a deep cinematic whoosh",
       "evento": "b1"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
       "db": -8,
       "dur": 1.2,
-      "desc": "a muffled distant explosion",
+      "desc": "an explosion",
       "evento": "b2"
      }
     ],
@@ -363,7 +363,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
      "db": -3,
      "dur": 0.8,
-     "desc": "a deep metal clunk",
+     "desc": "a latch clicking shut",
      "em": "firme",
      "no_clipe": 1.1
     }
@@ -393,7 +393,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
      "db": -6,
      "dur": 0.6,
-     "desc": "a deep metal clunk",
+     "desc": "a latch clicking shut",
      "em": "inscreve",
      "no_clipe": 19.3
     }
