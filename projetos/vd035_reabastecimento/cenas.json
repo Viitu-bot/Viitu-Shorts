@@ -41,7 +41,7 @@
    ],
    "zoom": [
     1.0,
-    1.08
+    1.13
    ],
    "seta": [
     560,
@@ -75,8 +75,18 @@
     0.5
    ],
    "zoom": [
-    1.05,
-    1.15
+    1.03,
+    1.16
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+     "db": -8,
+     "dur": 1.0,
+     "desc": "a deep jet pass whoosh",
+     "em": "voa",
+     "no_clipe": 7.8
+    }
    ]
   },
   {
@@ -88,7 +98,7 @@
    "_parte": "INÍCIO",
    "_sensacao": "curiosidade",
    "_enquadramento": "ação: a lança pendurada com as asinhas e o caça lá atrás (centro)",
-   "_funcao": "a mangueira pendurada esperando o caça",
+   "_funcao": "a mangueira pendurada esperando o caça (o «O segredo:» já entra aqui, segurando a imagem)",
    "foley": "voo",
    "alvo": [
     0.5,
@@ -96,24 +106,34 @@
    ],
    "zoom": [
     1.0,
-    1.1
+    1.13
    ],
    "seta": [
     540,
     860,
     110
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/braco_metal.mp3",
+     "db": -6,
+     "dur": 0.8,
+     "desc": "a metal arm creak",
+     "em": "pendurada",
+     "no_clipe": 5.0
+    }
    ]
   },
   {
-   "em": "O segredo",
+   "em": "um cara",
    "clipe": "dvids_1024964.mp4",
-   "inicio": 8.0,
+   "inicio": 8.26,
    "som_original": false,
    "revisao": "manual",
    "_parte": "MEIO",
    "_sensacao": "surpresa",
    "_enquadramento": "rosto: o operador de perfil olhando pela janela do rabo do tanque",
-   "_funcao": "resposta: o cara deitado no rabo do tanque (operador da lança, USAF)",
+   "_funcao": "resposta: o cara deitado no rabo do tanque (operador da lança, USAF) — em câmera um pouco lenta (0,8×)",
    "foley": "voo",
    "alvo": [
     0.45,
@@ -130,9 +150,10 @@
      "dur": 0.6,
      "desc": "a soft cloth swish",
      "em": "deitado",
-     "no_clipe": 8.9
+     "no_clipe": 8.7
     }
-   ]
+   ],
+   "velocidade": 0.8
   },
   {
    "em": "pilota",
@@ -151,12 +172,22 @@
    ],
    "zoom": [
     1.0,
-    1.1
+    1.13
    ],
    "seta": [
     430,
     330,
     110
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/woosh2.mp3",
+     "db": -8,
+     "dur": 0.7,
+     "desc": "a soft air whoosh",
+     "em": "asinhas",
+     "no_clipe": 11.4
+    }
    ]
   },
   {
@@ -293,6 +324,16 @@
       "desc": "a muffled distant explosion",
       "evento": "b2"
      }
+    ],
+    "cortes": [
+     {
+      "em": "quatro",
+      "zoom": 1.1,
+      "foco": [
+       0.5,
+       0.45
+      ]
+     }
     ]
    },
    "legenda_y": 1500,
@@ -301,7 +342,7 @@
   {
    "em": "Mão firme",
    "clipe": "dvids_950273.mp4",
-   "inicio": 44.2,
+   "inicio": 46.6,
    "som_original": false,
    "revisao": "manual",
    "_parte": "CTA",
@@ -324,20 +365,50 @@
      "dur": 0.8,
      "desc": "a deep metal clunk",
      "em": "firme",
-     "no_clipe": 45.4
+     "no_clipe": 47.6
     }
    ]
   },
   {
    "em": "Não é",
+   "clipe": "dvids_964197.mp4",
+   "inicio": 18.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "CTA",
+   "_sensacao": "provocação",
+   "_enquadramento": "ação: o A-10 colado na lança, close, areia passando lá embaixo",
+   "_funcao": "CTA-ponte (2º corte): outro piloto de mão firme encaixado (USAF, tempestade de areia)",
+   "foley": "voo",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
+     "db": -6,
+     "dur": 0.6,
+     "desc": "a deep metal clunk",
+     "em": "inscreve",
+     "no_clipe": 19.3
+    }
+   ]
+  },
+  {
+   "em": "porque",
    "clipe": "dvids_1025832.mp4",
-   "inicio": 5.1,
+   "inicio": 6.72,
    "som_original": false,
    "revisao": "manual",
    "_parte": "FINAL",
    "_sensacao": "volta ao gancho",
    "_enquadramento": "ação: o F-16 colado na lança (mesmo quadro da cena 1)",
-   "_funcao": "loop: termina no quadro em que a cena 1 começa («…porque esse caça…»)",
+   "_funcao": "loop: só a palavra «porque», terminando no quadro exato em que a cena 1 começa («…porque esse caça…»)",
    "foley": "voo",
    "alvo": [
     0.5,
@@ -346,7 +417,8 @@
    "zoom": [
     1.0,
     1.0
-   ]
+   ],
+   "velocidade": 0.6
   }
  ]
 }
