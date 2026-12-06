@@ -6,6 +6,7 @@ import {Ambiente, Camera, Liberar, rep, useModelo, useTexturas} from './comum3d'
 import {posar, usePersonagem} from './Personagem3D';
 import {Cinema} from './Porco3D';
 import {Baloes, Balao} from './Baloes';
+import {faixaCapacete, useAssinatura} from './Assinatura';
 
 // vd034 — escalador de torre que nunca solta os dois ganchos (corda dupla / talabarte em Y).
 // Torre REAL (torre_telecom.glb, unmanned.lifemail, Sketchfab CC BY) esticada para 80 m + céu HDRI + capim com textura.
@@ -73,7 +74,13 @@ const vestirEscalador = (pers: Pers) => {
   crista.position.copy(P(0, 1.39, -0.03)); prender(osso('Head_05'), crista);
   // jugular
   for (const s of [1, -1]) tubo(osso('Head_05'), P(s * 0.5, 1.0, 0.02), P(s * 0.25, 0.62, 0.15), 0.008, mat('#222'));
-  return {argola, maoD: osso('RightHand'), maoE: osso('LeftHand')};
+  // ASSINATURA: "VIITU SHORTS" na frente do capacete (chamada quando a fonte carrega)
+  const assinar = (tex: THREE.Texture) => {
+    const fx = faixaCapacete(tex, cup.scale.clone(), new THREE.Vector3());
+    cup.add(fx); fx.scale.set(1.012, 1.012, 1.012);                  // filho da cúpula: herda centro, raios e osso
+    return fx;
+  };
+  return {argola, maoD: osso('RightHand'), maoE: osso('LeftHand'), assinar};
 };
 
 // posição no MUNDO de um objeto preso no personagem: o grupo do personagem é (C, giro em y); a parte de dentro vem da cena
@@ -121,6 +128,8 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
   const torre = useModelo('torre_telecom.glb');
   const pers = usePersonagem('pers_chibi.glb', 1.7, true, 'padrao');
   const roupa = useMemo(() => (pers ? vestirEscalador(pers) : null), [pers]);
+  const ass = useAssinatura();
+  const marca = useMemo(() => (roupa && ass ? roupa.assinar(ass) : null), [roupa, ass]);
   const e = (k: string, d: number) => eventos[k] ?? d;
   const T = (a: number, b: number, ease = true) => interpolate(f, [a, b], [0, 1], ease ? suave : cl);
   const baloes: Balao[] = [];
@@ -248,7 +257,7 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
   const alto = Math.max(tam.y, tam.z), deitado = tam.z > tam.y;
   const sY = ALT / alto, sXZ = sY;
   const grama = rep(tex.grass_path_2_diff, 120, 120);
-  const pronta = pronto && !!pers && !!roupa && !!torre;
+  const pronta = pronto && !!pers && !!roupa && !!torre && !!marca;
   return (
     <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg,#7cc4ff 0%,#cdeeff 60%,#eaf8ff 100%)'}}>
       <ThreeCanvas width={width} height={height} camera={{fov: 40, position: cam, near: 0.05, far: 600}}>

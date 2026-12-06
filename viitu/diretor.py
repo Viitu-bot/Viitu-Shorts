@@ -28,7 +28,7 @@ from viitu.editar import _norm
 RAIZ = Path(__file__).resolve().parent.parent
 FPS = 30
 PAL_S_MAX = 3.7          # acima disso a fala atropela (medido: dono 2,70–3,50; alvo 3,15 — fontes_das_regras)
-RESPIRO_PONTO = 0.15     # s mínimos de pausa depois de . ? ! (voz.PAUSA_PONTO = 0,30 após o auto-cut)
+RESPIRO_PONTO = 0.20     # s mínimos de silêncio REAL depois de . ? ! (voz.respirar abre 0,25)
 BALAO_LEITURA = 0.8      # s mínimos entre o balão nascer e a cena cortar
 BALAO_INTERVALO = 0.6    # s mínimos entre dois balões da mesma cena
 
@@ -57,12 +57,24 @@ def _voz(pasta: Path, pal: list[dict]) -> tuple[list[str], list[str]]:
         if n / 3 > 4.3:
             av.append(f"VOZ: {n} palavras entre {t:.0f}–{t + 3:.0f} s ({n / 3:.1f}/s) — trecho corrido, conferir no ouvido.")
             break
-    colados = [f"«{a['palavra']}» → «{b['palavra']}» ({b['inicio'] - a['fim']:.2f} s)"
-               for a, b in zip(pal, pal[1:]) if a["palavra"].rstrip("\"'”»)").endswith((".", "?", "!", "…"))
-               and b["inicio"] - a["fim"] < RESPIRO_PONTO]
+    # respiro medido no ÁUDIO (o carimbo da ElevenLabs marca o fim da palavra tarde e acusava pausa que existe)
+    mp3v = pasta / "voz.mp3"
+    medir = None
+    if mp3v.exists():
+        import librosa
+        from viitu.voz import _silencio_real
+        yv, srv = librosa.load(str(mp3v), sr=16000)
+        medir = lambda a, b: _silencio_real(yv, srv, a["inicio"], b["inicio"] + 0.05)[1]
+    gap = (lambda a, b: medir(a, b)) if medir else (lambda a, b: b["inicio"] - a["fim"])
+    colados = []
+    for a, b in zip(pal, pal[1:]):
+        if a["palavra"].rstrip("\"'”»)").endswith((".", "?", "!", "…")):
+            g = gap(a, b)
+            if g < RESPIRO_PONTO:
+                colados.append(f"«{a['palavra']}» → «{b['palavra']}» ({g:.2f} s)")
     if colados:
         av.append(f"VOZ: {len(colados)} frase(s) emendada(s) sem respiro: " + "; ".join(colados[:4]) +
-                  " — gerar a voz de novo (o auto-cut novo guarda 0,30 s no ponto).")
+                  " — rodar viitu.voz de novo (a etapa respirar abre 0,25 s no ponto).")
     engolidas = [p["palavra"] for p in pal if len(_norm(p["palavra"])) >= 4 and p["fim"] - p["inicio"] < 0.09]
     if engolidas:
         av.append(f"VOZ: palavra(s) que podem ter saído engolidas: {', '.join(engolidas[:6])} — ouvir.")
@@ -142,7 +154,7 @@ def _cenas(cfg: dict, pal: list[dict], PASTAS_CLIPE: list[Path]) -> tuple[list[s
         if sem and len(sfx) < len(a.get("eventos", {})) + 1:
             err.append(f"{nome}: evento(s) {', '.join(sem)} sem efeito sonoro amarrado — balão/ação muda (#39).")
     # círculo/seta vermelha no detalhe (CLAUDE.md "Visual"; dono 06/12: "falta círculos, setas… parece amador")
-    marcas = sum(1 for c in cenas if c.get("marca_auto") or c.get("seta_auto") or c.get("marca"))
+    marcas = sum(1 for c in cenas if c.get("marca_auto") or c.get("seta_auto") or c.get("marca") or c.get("seta"))
     minimo = max(2, round(t1s[-1] / 8))
     if marcas < minimo:
         err.append(f"MARCAS: {marcas} círculo/seta no vídeo (mín. {minimo}: 1 a cada ~8 s). Pôr \"marca_auto\" ou "
@@ -184,7 +196,7 @@ def plano(p: str) -> Path:
         ultimo = i if i is not None else ultimo
         a = c.get("animacao")
         img = f"3D {a['nome']}/{a.get('fase', '')}" if a else c.get("clipe", "?")
-        marca = "círculo" if c.get("marca_auto") or c.get("marca") else "seta" if c.get("seta_auto") else "—"
+        marca = "círculo" if c.get("marca_auto") or c.get("marca") else "seta" if c.get("seta_auto") or c.get("seta") else "—"
         bal = ", ".join(f"{k}={v}" for k, v in (a or {}).get("eventos", {}).items()) or "—"
         som = ", ".join([s.get("desc", "efeito") for s in (c.get("sfx_cena") or (a or {}).get("sfx", []))][:2] +
                         ([f"foley {c['foley']}"] if c.get("foley") else [])) or "—"

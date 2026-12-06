@@ -18,7 +18,7 @@ em `edicao/identidade.md`.
   atrito extremo") → virada → fecho que emenda no começo (loop: "…vendo que", "…porque").
 - **Som:** música "sans." (Toby Fox) em 7/12 (só pelo app). **No arquivo: biblioteca de música de JOGO ANTIGO livre** (`assets/musica/jogo_antigo/`, clima escolhido pelo gatilho — dono 27/11) · abertura = DING (hoje em 2 toques
   com eco estéreo) · whoosh nas trocas · riser antes da revelação.
-- **3D (dono 29/11, BÍBLIA §0f):** "simples e bem feito" — modelo real (padrão vd018 Stuka), céu HDRI + texturas, física em escala real; gente = PERSONAGEM DO CANAL, o cara do LOGO em versão caricata low poly de cabeção (cabelo cacheado, barba, roupa preta, corrente prateada, lua no peito — `Personagem3D.tsx`, logo em `assets/identidade/`). Trava R19; sem modelo bom → perguntar ao dono.
+- **3D (dono 29/11, BÍBLIA §0f):** "simples e bem feito" — modelo real (padrão vd018 Stuka), céu HDRI + texturas, física em escala real; gente = PERSONAGEM DO CANAL, o cara do LOGO em versão caricata low poly de cabeção (cabelo cacheado, barba, roupa preta, corrente prateada, lua no peito — `Personagem3D.tsx`, logo em `assets/identidade/`). **Assinatura (dono 06/12):** "VIITU SHORTS" na frente do capacete/boné, preto com contorno azul, em todo 3D (`Assinatura.tsx`). Trava R19; sem modelo bom → perguntar ao dono.
 - **Visual:** legenda de 1 palavra, amarela (às vezes branca), contorno preto forte, grande (30% assiste na TV);
   círculo/seta vermelha no detalhe; corte a cada 2–3 s (ação que precisa terminar: até 4,5 s com `acao_continua`); clipe real em movimento; cada fonte UMA vez,
   perto/longe intercalado (travas R1, R9, R10 da `viitu.montagem`).

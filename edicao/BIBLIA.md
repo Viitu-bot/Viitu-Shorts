@@ -136,6 +136,10 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
   poly"): boneco low-poly de CABEÇÃO ("Mini Chibi Kid", joaobaltieri, Sketchfab CC BY) com esqueleto, cabelo
   CACHEADO preto, barba preta curta SEM bigode, pele morena clara, OLHOS GRANDES e marcados (dono 01/12), moletom/jaqueta PRETO, corrente PRATEADA grossa, lua crescente com
   nuvens no peito, tênis branco — `usePersonagem()` + `posar()` em `remotion/src/animacoes/Personagem3D.tsx`.
+- **ASSINATURA DO CANAL (dono 06/12, autorizado no chat depois do /conselho `dados/conselho/2026-12-06_1831_*`):** em TODO
+  3D com o personagem, "VIITU SHORTS" na FRENTE do capacete/boné (ou da roupa, quando não houver chapéu), letra preta
+  Anton com contorno AZUL — escolha do dono (o conselho sugeriu discreto/lateral; o dono preferiu legível na frente).
+  Código: `remotion/src/animacoes/Assinatura.tsx` (`useAssinatura` + `faixaCapacete`).
 - **/conselho 01/12** (`dados/conselho/2026-12-01_1045_*`): 5 de 5 aprovaram o personagem caricato com ajuste — alerta de
   que "infantilizado" encosta no "nunca infantil" (risco de parecer conteúdo para criança); sugeriram atitude malandra e
   cenário sempre realista. **Dono decidiu manter o visual como está** (sem sobrancelha/sorriso); o cenário realista (R19)

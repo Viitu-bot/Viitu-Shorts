@@ -19,7 +19,7 @@ palavras.json (tempos reais da voz) e os arquivos dos clipes. Com qualquer ❌ o
   R9 RITMO      cena real > 3 s (sem "acao_continua") e vista 3D > 3,5 s barram: corte a cada 2–3 s (vd004).
   R10 PARECIDAS duas cenas seguidas com quadro parecido (forma+cor ≥ 0,85) barram — intercalar perto/longe (dono 24/11).
   R11 VOZ LENTA < 3,0 palavras/s barra (dono 24/11, mediana 3,07 nos vídeos dele).
-  R18 MÚSICA     trilha ausente, fora da biblioteca de jogo antigo ou igual à do vídeo anterior barra — dono 27/11.
+  R18 MÚSICA     trilha ausente, fora da biblioteca (jogo_antigo/estilo_jogos/famosas_livres) ou igual à do vídeo anterior barra — dono 27/11.
   R16 OLHAR      cena real sem "alvo" medido ou com câmera parada (zoom < 0,12) barra — dono 28/11.
   R17 3D         vídeo sem bloco 3D do mecanismo barra (exceção: "sem_3d" com o motivo do dono) — dono 28/11.
   R20 ROTEIRO    (vd026+) roteiro reprovado pelo verificador viitu/roteiro_lint.py (enchimento, resposta cedo, sem Mapa do espectador…) — dono 01/12.
@@ -323,8 +323,9 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
         arq_m = RAIZ_PROJ / "assets" / "musica" / mus if mus else None
         if not mus or not arq_m.exists():
             erros.append(f"R18 MÚSICA: \"musica\" ausente ou arquivo inexistente ({mus or 'vazio'}).")
-        elif not mus.startswith("jogo_antigo/"):
-            erros.append(f"R18 MÚSICA: {mus} não é da biblioteca de jogo antigo (assets/musica/jogo_antigo/LEIA.md).")
+        elif not mus.startswith(("jogo_antigo/", "estilo_jogos/", "famosas_livres/")):
+            # dono 06/12: biblioteca nova aprovada (estilo_jogos = Mario/Zelda/Mega Man…, famosas_livres = Kevin MacLeod)
+            erros.append(f"R18 MÚSICA: {mus} não é da biblioteca (assets/musica/jogo_antigo, estilo_jogos ou famosas_livres).")
         else:
             outros = sorted((x for x in (RAIZ_PROJ / "projetos").glob("vd*/cenas.json") if x.parent != pasta),
                             key=lambda x: x.parent.name)

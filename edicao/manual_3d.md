@@ -65,6 +65,7 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 ## 5. Personagem do canal no 3D (BÍBLIA §0f)
 - Sempre o mesmo (rosto, olhos grandes, barba, pele, cachos); a ROUPA muda com o tema (`usePersonagem(…, roupa)`:
   'padrao', 'soldado'; criar nova roupa quando o tema pedir: fazendeiro, operário, piloto…).
+- **Assinatura (dono 06/12, BÍBLIA §0f):** todo personagem 3D leva "VIITU SHORTS" na frente do capacete/boné (preto, contorno azul) — `useAssinatura()` + `faixaCapacete()` de `Assinatura.tsx`, filho da cúpula; esperar a textura antes do `Liberar`.
 - Usos: operador da máquina, escala humana, tripulação, REAÇÃO forte depois de uma resposta (§0d do storyboard).
 - Câmera: de LADO/3⁄4 e um pouco de cima, para o cabeção não tampar a ação (lição do vd025); ele à esquerda, a ação à direita.
 - Poses pelo esqueleto (`posar`): braço do chibi abaixa no eixo z; nunca dancinha; gestos de adulto (apontar, mão no

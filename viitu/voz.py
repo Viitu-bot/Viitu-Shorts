@@ -140,6 +140,75 @@ def ritmo(arq: Path, palavras: list[dict], alvo: float = RITMO_ALVO) -> list[dic
     return [{**p, "inicio": round(p["inicio"] / f, 3), "fim": round(p["fim"] / f, 3)} for p in palavras]
 
 
+RESPIRO_PONTO = 0.25   # s de silêncio REAL depois de . ? ! (dono 06/12: "palavras rápidas em sequência")
+RESPIRO_VIRGULA = 0.14
+
+
+def _silencio_real(y, sr, t0: float, t1: float) -> tuple[float, float]:
+    """Maior trecho de silêncio (−38 dB do pico) entre t0 e t1: devolve (início, duração) em s."""
+    import numpy as np
+    import librosa
+    hop = 160
+    seg = y[max(int(t0 * sr), 0):int(t1 * sr)]
+    if len(seg) < 800:
+        return t0, 0.0
+    rms = librosa.feature.rms(y=seg, frame_length=400, hop_length=hop)[0]
+    db = 20 * np.log10(rms + 1e-6)
+    sil = db < (20 * np.log10(np.abs(y).max() + 1e-6) - 38)
+    best, cur, ini, best_ini = 0, 0, 0, 0
+    for i, v in enumerate(sil):
+        if v:
+            if cur == 0:
+                ini = i
+            cur += 1
+            if cur > best:
+                best, best_ini = cur, ini
+        else:
+            cur = 0
+    return t0 + best_ini * hop / sr, best * hop / sr
+
+
+def respirar(arq: Path, palavras: list[dict]) -> list[dict]:
+    """Garante o respiro da pontuação no ÁUDIO (não no carimbo da ElevenLabs, que marca o fim da palavra tarde):
+    mede o silêncio real depois de cada ponto/vírgula e insere silêncio até RESPIRO_PONTO / RESPIRO_VIRGULA."""
+    import subprocess
+    import librosa
+    y, sr = librosa.load(str(arq), sr=16000)
+    inserir = []                                     # (instante no áudio, segundos a inserir)
+    for a, b in zip(palavras, palavras[1:]):
+        p = a["palavra"].rstrip("\"'”»)")
+        alvo = RESPIRO_PONTO if p.endswith(("...", "…", ".", "?", "!")) else RESPIRO_VIRGULA if p.endswith((",", ";", ":")) else 0
+        if not alvo:
+            continue
+        ini, dur = _silencio_real(y, sr, a["inicio"], b["inicio"] + 0.05)
+        if dur < alvo - 0.02:
+            inserir.append((ini + dur / 2, alvo - dur))
+    if not inserir:
+        return palavras
+    cortes = [0.0] + [t for t, _ in inserir] + [None]
+    partes = []
+    for i in range(len(cortes) - 1):
+        a0, a1 = cortes[i], cortes[i + 1]
+        trim = f"atrim=start={a0:.3f}" + (f":end={a1:.3f}" if a1 is not None else "")
+        partes.append(f"[0:a]{trim},asetpts=PTS-STARTPTS,aformat=sample_rates=44100:channel_layouts=mono[p{i}];")
+        if i < len(inserir):
+            partes.append(f"aevalsrc=0:d={inserir[i][1]:.3f}:s=44100:c=mono,aformat=sample_rates=44100:channel_layouts=mono[z{i}];")
+    ordem = "".join(f"[p{i}]" + (f"[z{i}]" if i < len(inserir) else "") for i in range(len(cortes) - 1))
+    n = len(cortes) - 1 + len(inserir)
+    filtro = "".join(partes) + f"{ordem}concat=n={n}:v=0:a=1[s]"
+    tmp = arq.with_name("voz_respiro.mp3")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(arq), "-filter_complex", filtro, "-map", "[s]", "-ac", "1",
+                    "-b:a", "192k", str(tmp)], check=True)
+    tmp.replace(arq)
+    novos = []
+    for w in palavras:
+        d = sum(s for t, s in inserir if t < w["inicio"])
+        novos.append({**w, "inicio": round(w["inicio"] + d, 3), "fim": round(w["fim"] + d, 3)})
+    print(f"Respiro: +{sum(s for _, s in inserir):.2f} s em {len(inserir)} pausas → {novos[-1]['fim']:.1f} s, "
+          f"{len(novos) / novos[-1]['fim']:.2f} pal/s")
+    return novos
+
+
 def gerar(projeto: str, voz: str, estabilidade: float, velocidade: float, modelo: str = MODELO) -> None:
     texto = texto_do_roteiro(projeto, com_tags=(modelo == "eleven_v3"))
     r = requests.post(
@@ -164,6 +233,7 @@ def gerar(projeto: str, voz: str, estabilidade: float, velocidade: float, modelo
     palavras = caracteres_para_palavras(d.get("normalized_alignment") or d["alignment"])
     palavras = auto_cut(pasta / "voz.mp3", palavras)
     palavras = ritmo(pasta / "voz.mp3", palavras)
+    palavras = respirar(pasta / "voz.mp3", palavras)
     (pasta / "palavras.json").write_text(json.dumps(palavras, ensure_ascii=False, indent=1), encoding="utf-8")
     dur = palavras[-1]["fim"] if palavras else 0
     print(f"Voz gerada: {len(texto)} caracteres, {len(palavras)} palavras, {dur:.1f} s")

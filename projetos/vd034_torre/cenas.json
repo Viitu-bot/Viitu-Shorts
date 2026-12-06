@@ -1,0 +1,342 @@
+{
+ "_versao": "v1 06/12: storyboard aprovado; 3D torretoy3d (torre real CC BY + personagem com 2 ganchos)",
+ "formato": "erro_perigo",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "vacilo",
+  "Homem-Aranha",
+  "torre",
+  "dupla",
+  "prende",
+  "solto",
+  "duas",
+  "oitenta"
+ ],
+ "musica": "estilo_jogos/acao_mega_man/megasong.mp3",
+ "cta": {
+  "em": "Comenta",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "creditos_descricao": "Vídeos: Erasmo Feijoli, Ulrich Scharwächter e Tima Miroshnichenko (Pexels); N4DRR (Pixabay). Modelo 3D da torre: \"telecom tower\" por unmanned.lifemail (Sketchfab, CC BY 4.0). Música: \"Megasong\" por Emma_MA (CC0).",
+ "permissoes": [],
+ "cenas": [
+  {
+   "em": "Um vacilo",
+   "clipe": "pexels_33089559.mp4",
+   "inicio": 0.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "_sensacao": "frio na barriga",
+   "_enquadramento": "ação: o escalador sentado no TOPO da torre verde, pernas no vazio (terço de cima), céu atrás",
+   "_funcao": "gancho real: homem no alto da torre, pernas no vazio (Pexels, Erasmo Feijoli)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.52,
+    0.33
+   ],
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "seta_auto": {
+    "texto": "person"
+   },
+   "sfx_cena": [
+    {
+     "arquivo": "assets/sfx/gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3",
+     "db": -14,
+     "dur": 0.6,
+     "desc": "a tiny metallic tick of a steel hook",
+     "em": "cima",
+     "no_clipe": 1.2
+    }
+   ]
+  },
+  {
+   "em": "Esse",
+   "clipe": "pixabay_58484.mp4",
+   "inicio": 22,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "INÍCIO",
+   "_sensacao": "espanto + riso",
+   "_enquadramento": "ação: o operário minúsculo de pé na plataforma da torre vermelha, floresta lá embaixo",
+   "_funcao": "aposta: quebra de escala, o cara pequenininho lá no topo (Pixabay, N4DRR)",
+   "foley": "vento_alto",
+   "foco": [
+    0.27,
+    0.4
+   ],
+   "alvo": [
+    0.25,
+    0.23
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+     "db": -16,
+     "dur": 1.2,
+     "desc": "a deep wind gust whoosh",
+     "em": "topo",
+     "no_clipe": 23.6
+    }
+   ]
+  },
+  {
+   "em": "O segredo",
+   "clipe": "pexels_1249414.mp4",
+   "inicio": 0.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade → ahá",
+   "_enquadramento": "close: o mosquetão e a fita laranja do cinto nas costas do operário (centro)",
+   "_funcao": "resposta começa: o cinto com a corda de verdade (Pexels, Ulrich Scharwächter)",
+   "foley": "vento_alto",
+   "foco": [
+    0.6,
+    0.45
+   ],
+   "alvo": [
+    0.62,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "marca_auto": {
+    "texto": "carabiner"
+   },
+   "sfx_cena": [
+    {
+     "arquivo": "assets/sfx/gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3",
+     "db": -10,
+     "dur": 0.8,
+     "desc": "a steel carabiner gate clack",
+     "em": "corda",
+     "no_clipe": 1.5
+    }
+   ]
+  },
+  {
+   "em": "Solta uma",
+   "clipe": "pixabay_58484.mp4",
+   "inicio": 1.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "MEIO",
+   "_sensacao": "entendimento",
+   "_funcao": "3D: personagem do canal dentro da torre solta o gancho 1, leva pra frente e PRENDE (verde, balão PRESO ✓); só depois solta o 2 (balão AGORA SOLTA)",
+   "animacao": {
+    "nome": "torretoy3d",
+    "fase": "troca",
+    "eventos": {
+     "b0": "prende",
+     "b1": "só"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/gen_a_steel_carabiner_snapping_shut_single_sharp_metal.mp3",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a steel carabiner snapping shut",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "assets/sfx/gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a steel carabiner gate opening",
+      "evento": "b1"
+     }
+    ],
+    "cortes": [
+     {
+      "em": "só depois",
+      "zoom": 1.25,
+      "foco": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "em": "Ele nunca",
+   "clipe": "pixabay_58484.mp4",
+   "inicio": 1.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "3D: os dois ganchos verdes presos piscando, joinha, câmera em órbita (balão SEMPRE 1 PRESO)",
+   "animacao": {
+    "nome": "torretoy3d",
+    "fase": "preso",
+    "eventos": {
+     "b1": "nunca"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -18,
+      "dur": 0.5,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/gen_a_steel_carabiner_snapping_shut_single_sharp_metal.mp3",
+      "db": -12,
+      "dur": 0.6,
+      "desc": "a steel carabiner snapping shut",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Mas tem",
+   "clipe": "pixabay_58484.mp4",
+   "inicio": 1.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: «Mas» colado — câmera fecha e treme, ele tira OS DOIS ganchos da barra (vermelhos, balão ✗ DOIS SOLTOS)",
+   "animacao": {
+    "nome": "torretoy3d",
+    "fase": "soltos",
+    "eventos": {
+     "b1": "duas"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -16,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3",
+      "db": -6,
+      "dur": 0.7,
+      "desc": "a steel carabiner gate opening",
+      "evento": "b1"
+     }
+    ]
+   },
+   "marca_erro": "x",
+   "marca_em": "duas"
+  },
+  {
+   "em": "Um cara",
+   "clipe": "pixabay_58484.mp4",
+   "inicio": 1.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "MEIO",
+   "_sensacao": "choque (sem mostrar queda)",
+   "_funcao": "3D: chicote pra trás até a torre inteira, régua amarela até ele e balão 80 m — a queda NUNCA aparece",
+   "animacao": {
+    "nome": "torretoy3d",
+    "fase": "regua",
+    "eventos": {
+     "b1": "oitenta"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whip.mp3",
+      "db": -12,
+      "dur": 0.6,
+      "desc": "a fast whip whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/01_gancho_impacto/boom.mp3",
+      "db": -8,
+      "dur": 1.5,
+      "desc": "a deep cinematic boom",
+      "evento": "b1"
+     }
+    ]
+   },
+   "acao_continua": "pull-back de 1 s + régua até o fim da frase"
+  },
+  {
+   "em": "E você",
+   "clipe": "pexels_5916192.mp4",
+   "inicio": 3.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "CTA",
+   "_sensacao": "provocação (espelho)",
+   "_enquadramento": "rapaz de cinto olhando PRA CIMA, segurando a corda (rosto no terço de cima)",
+   "_funcao": "CTA-ponte pergunta: o espectador se vê no lugar dele (Pexels, Tima Miroshnichenko)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.62,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "marca_auto": {
+    "texto": "rope"
+   },
+   "sfx_cena": [
+    {
+     "arquivo": "assets/sfx/gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3",
+     "db": -16,
+     "dur": 0.6,
+     "desc": "a tiny metallic tick of a steel hook",
+     "em": "subia",
+     "no_clipe": 3.8
+    }
+   ]
+  },
+  {
+   "em": "porque",
+   "clipe": "pexels_33089559.mp4",
+   "inicio": 0.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "_sensacao": "volta ao gancho",
+   "_funcao": "loop: mesmo quadro da cena 1 (emenda «…porque um vacilo lá em cima…»)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.52,
+    0.33
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "_enquadramento": "ação: o escalador no topo da torre (mesmo quadro da cena 1)"
+  }
+ ],
+ "revisao_pt_ok": "dono liberou o texto em 06/12 (AskUserQuestion): Gemini sem cota grátis do dia (429)"
+}
