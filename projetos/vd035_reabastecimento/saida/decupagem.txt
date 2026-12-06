@@ -1,0 +1,31 @@
+# Decupagem vd035_reabastecimento — formato por_dentro — música estilo_jogos/militar_metal_slug/war_theme.mp3
+1. 0.0-2.7s [GANCHO] "Esse" — dvids_1025832.mp4 @7.0s — gancho real: caça bebendo combustível em pleno voo (USAF/DVIDS, domínio público) — sons: ['gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 @7.8s']
+2. 2.7-4.6s [INÍCIO] "Na frente" — dvids_1017933.mp4 @7.0s — aposta: o posto de gasolina voador (barriga do KC-135 e o caça chegando) — sons: ['whoosh_grave.mp3 @7.8s']
+3. 4.6-6.6s [INÍCIO] "com mangueira" — dvids_1027392.mp4 @4.3s — a mangueira pendurada esperando o caça (o «O segredo:» já entra aqui, segurando a imagem) — sons: ['braco_metal.mp3 @5.0s']
+4. 6.6-8.3s [MEIO] "um cara" — dvids_1024964_op.mp4 @0.02s — resposta: o cara deitado no rabo do tanque (operador da lança, USAF) — em câmera um pouco lenta (0,68×) — sons: ['swish_pano.mp3 @0.5s']
+5. 8.3-10.1s [MEIO] "pilota" — dvids_1027568.mp4 @10.3s — ele pilota a mangueira com asinhas (seta nas asinhas) — sons: ['cc0_whoosh_fs830856.ogg @11.4s']
+6. 10.1-12.9s [MEIO] "Encaixou" — 3D cacatanque3d — 3D: o piloto (personagem do canal, capacete VIITU SHORTS) olha pra cima, a lança encaixa no bocal das costas (anel vermelho), o combustível passa; balão TANQUE DE CARRO EM 1 s — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3', 'biblioteca_sfx/03_foley_textura/gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3']
+7. 12.9-16.0s [MEIO] "Mas tem" — 3D cacatanque3d — 3D: «Mas» colado — o caça avança demais (balão PERTO DEMAIS!), a lança escorrega do bocal e bate no canopi: faísca e tremida — sons: ['biblioteca_sfx/01_gancho_impacto/riser.mp3', 'biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/03_foley_textura/martelada_metal.mp3']
+8. 16.0-20.3s [MEIO] "Em sessenta" — 3D cacatanque3d — 3D: 1966 — o B-52 sobe por trás, bate no tanque (clarão, bola de fogo), cai soltando fumaça; 4 bombas caem (2 de paraquedas) até a costa da Espanha — ÁPICE VISÍVEL — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/01_gancho_impacto/boom.mp3', 'biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/explosao_abafada.mp3']
+9. 20.3-22.8s [CTA] "Mão firme" — dvids_950273_a10.mp4 @0.1s — CTA-ponte elogio: a mão firme do piloto que acabou de aparecer (A-10 encaixando) — sons: ['gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 @1.1s']
+10. 22.8-24.1s [CTA] "Não é" — dvids_964197.mp4 @18.5s — CTA-ponte (2º corte): outro piloto de mão firme encaixado (USAF, tempestade de areia) — sons: ['gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 @19.3s']
+11. 24.1-24.6s [FINAL] "porque" — dvids_1025832.mp4 @6.72s — loop: só a palavra «porque», terminando no quadro exato em que a cena 1 começa («…porque esse caça…») — sons: []
+
+## OUVIDO (earshot)
+⚠️ cena 1: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a latch clicking shut" → plausible (z 2.9); soa como: a door slam, a latch clicking shut
+✅ cena 2: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 3: braco_metal.mp3 — pedido "a metal scrape" → strong (z 3.5)
+⚠️ cena 4: swish_pano.mp3 — pedido "a soft cloth swish" → plausible (z 2.7); soa como: cloth whipping through the air, an apple falling on grass
+✅ cena 5: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 6: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+⚠️ cena 6: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a latch clicking shut" → plausible (z 2.9); soa como: a door slam, a latch clicking shut
+✅ cena 6: gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3 — pedido "pouring water" → strong (z 3.2)
+⚠️ cena 7: riser.mp3 — pedido "a short riser" → plausible (z 2.8); soa como: a reverse cymbal swell, a whip pan transition
+✅ cena 7: whoosh_rapido.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+⚠️ cena 7: martelada_metal.mp3 — pedido "a hard metal hit" → plausible (z 2.6); soa como: a triangle hit, a glass ting
+✅ cena 8: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+⚠️ cena 8: boom.mp3 — pedido "a deep cinematic boom" → plausible (z 2.6); soa como: a kick drum, a sub bass drop
+✅ cena 8: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 8: explosao_abafada.mp3 — pedido "an explosion" → strong (z 4.5)
+⚠️ cena 9: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a latch clicking shut" → plausible (z 2.9); soa como: a door slam, a latch clicking shut
+⚠️ cena 10: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a latch clicking shut" → plausible (z 2.9); soa como: a door slam, a latch clicking shut
