@@ -64,18 +64,41 @@ def caracteres_para_palavras(al: dict) -> list[dict]:
     return palavras
 
 
+# Margens do auto-cut (dono 06/12: "cortando muito o espaço… palavras rápidas em sequência ou faltando o começo").
+# O carimbo de tempo da ElevenLabs marca a letra, não o ataque do som: consoante (p, t, k, s, ch) começa ANTES dele.
+# Antes: 0,03 s antes da palavra e 0,06 s depois → comia o início e emendava as frases. A pausa da pontuação
+# fica (é ela que guia a entonação, CLAUDE.md "Voz"); o silêncio longo continua cortado (BÍBLIA: auto-cut).
+PRE_ROLL = 0.09     # s de áudio mantido antes de cada palavra que vem depois de um corte
+CAUDA = 0.10        # s mantido depois da última palavra do bloco (sem cortar o fim da sílaba)
+PAUSA_PONTO = 0.30  # pausa máxima depois de . ? ! … (respira e muda de frase)
+PAUSA_VIRGULA = 0.18
+
+
+def _pausa_max(palavra: str, max_pausa: float) -> float:
+    p = palavra.rstrip("\"'”»)")
+    if p.endswith(("...", "…", ".", "?", "!")):
+        return PAUSA_PONTO
+    if p.endswith((",", ";", ":", "—", "-")):
+        return PAUSA_VIRGULA
+    return max_pausa
+
+
 def auto_cut(arq: Path, palavras: list[dict], max_pausa: float = 0.12) -> list[dict]:
-    """AUTO-CUT (formato do dono): toda pausa entre palavras maior que `max_pausa` vira `max_pausa`.
-    Corta o áudio e reajusta os tempos das palavras (legenda continua sincronizada)."""
+    """AUTO-CUT (formato do dono): pausa maior que o limite vira o limite — `max_pausa` entre palavras soltas,
+    PAUSA_VIRGULA depois de vírgula, PAUSA_PONTO depois de ponto. Cada corte guarda PRE_ROLL antes da palavra
+    seguinte e CAUDA depois da anterior. Reajusta os tempos das palavras (legenda continua sincronizada)."""
     import subprocess
     if not palavras:
         return palavras
     blocos, ini = [], 0.0
     for a, b in zip(palavras, palavras[1:] + [None]):
         fim = a["fim"]
-        if b is None or b["inicio"] - fim > max_pausa:
-            blocos.append((ini, fim + (0.06 if b else 0.15)))
-            ini = (b["inicio"] - 0.03) if b else 0
+        lim = _pausa_max(a["palavra"], max_pausa)
+        if b is None or b["inicio"] - fim > lim + PRE_ROLL:
+            # o que sobra de silêncio entre os blocos = CAUDA + PRE_ROLL; ajusta a cauda para dar `lim`
+            cauda = max(lim - PRE_ROLL, CAUDA) if b else 0.15
+            blocos.append((ini, fim + cauda))
+            ini = max(b["inicio"] - PRE_ROLL, fim + cauda) if b else 0
     # novos tempos
     novos, deslocado, bi = [], 0.0, 0
     cortes = []
@@ -88,7 +111,8 @@ def auto_cut(arq: Path, palavras: list[dict], max_pausa: float = 0.12) -> list[d
             if b0 - 1e-6 <= w["inicio"] <= b1 + 1e-6:
                 novos.append({**w, "inicio": round(ts + w["inicio"] - b0, 3), "fim": round(ts + min(w["fim"], b1) - b0, 3)})
                 break
-    filtros = "".join(f"[0:a]atrim={b0:.3f}:{b1:.3f},asetpts=PTS-STARTPTS[a{i}];" for i, (b0, b1) in enumerate(blocos))
+    filtros = "".join(f"[0:a]atrim={b0:.3f}:{b1:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.004,"
+                      f"afade=t=out:st={max(b1 - b0 - 0.006, 0):.3f}:d=0.006[a{i}];" for i, (b0, b1) in enumerate(blocos))
     filtros += "".join(f"[a{i}]" for i in range(len(blocos))) + f"concat=n={len(blocos)}:v=0:a=1[s]"
     tmp = arq.with_name("voz_autocut.mp3")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(arq), "-filter_complex", filtros, "-map", "[s]", str(tmp)], check=True)

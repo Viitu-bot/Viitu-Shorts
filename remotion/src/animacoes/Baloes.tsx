@@ -6,17 +6,57 @@ import {interpolate, spring} from 'remotion';
 export type Balao = {txt: string; f0: number; f1?: number; w?: THREE.Vector3; s?: [number, number]; cor?: 'v' | 'b' | 'g' | 'a'; tam?: number};
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
-export const Baloes: React.FC<{lista: Balao[]; f: number; fps: number; projeta: (v: THREE.Vector3) => [number, number]}> = ({lista, f, fps, projeta}) => (
+// Quadro 1080×1920. Tamanho do balão estimado pela fonte Anton (~0,5 da altura por letra) + borda/padding/rabicho.
+const W = 1080, H = 1920, MARGEM = 36;
+const caixa = (b: Balao) => {
+  const tam = (b.tam ?? 1) * 64;
+  return {w: [...b.txt].length * tam * 0.52 + 52 + 14, h: tam * 1.05 + 18 + 14 + 23};
+};
+// Fim de cada balão: o que foi pedido (≥ 1,2 s) ou, sem f1, quando o próximo balão entra (+ 0,4 s) — antes ficavam
+// todos empilhados até o fim da cena (dono 06/12: "balões fora do lugar").
+const fimDe = (lista: Balao[], i: number) => {
+  const b = lista[i];
+  if (b.f1 !== undefined) return Math.max(b.f1, b.f0 + 36);
+  const prox = lista.filter((o) => o.f0 > b.f0).map((o) => o.f0).sort((x, y) => x - y)[0];
+  return prox !== undefined ? Math.max(prox + 12, b.f0 + 36) : undefined;
+};
+
+export const Baloes: React.FC<{lista: Balao[]; f: number; fps: number; projeta: (v: THREE.Vector3) => [number, number]}> = ({lista, f, fps, projeta}) => {
+  // 1) posição desejada (ponta do rabicho) em px, já com a caixa INTEIRA dentro do quadro (antes: só o centro era preso)
+  const pos = lista.map((b) => {
+    const {w, h} = caixa(b);
+    const [x0, y0] = b.w ? projeta(b.w) : b.s!;
+    const x = Math.min(W - MARGEM - w / 2, Math.max(MARGEM + w / 2, x0 * W));
+    const y = Math.min(H * 0.9, Math.max(MARGEM + h, y0 * H));
+    return {x, y, w, h};
+  });
+  // 2) balões visíveis ao mesmo tempo não se cobrem: o que entrou depois desce (ou sobe, se não cabe embaixo)
+  const vivos = lista.map((b, i) => i).filter((i) => {
+    const f1 = fimDe(lista, i);
+    return f >= lista[i].f0 && (f1 === undefined || f <= f1);
+  }).sort((a, c) => lista[a].f0 - lista[c].f0);
+  for (let k = 1; k < vivos.length; k++) {
+    const a = pos[vivos[k]];
+    for (let j = 0; j < k; j++) {
+      const o = pos[vivos[j]];
+      const cobreX = Math.abs(a.x - o.x) < (a.w + o.w) / 2 + 12;
+      const cobreY = a.y > o.y - o.h - 12 && a.y - a.h < o.y + 12;
+      if (cobreX && cobreY) {
+        const baixo = o.y + a.h + 16;
+        a.y = baixo <= H * 0.9 ? baixo : Math.max(MARGEM + a.h, o.y - o.h - 16);
+      }
+    }
+  }
+  return (
   <>
     {lista.map((b, i) => {
-      const f1 = b.f1 !== undefined ? Math.max(b.f1, b.f0 + 36) : undefined;      // legível: nunca some antes de 1,2 s (dono 02/12)
+      const f1 = fimDe(lista, i);                                                  // legível: nunca some antes de 1,2 s (dono 02/12)
       const t = f - b.f0;
       if (t < 0 || (f1 !== undefined && f > f1)) return null;
       const pop = spring({frame: t, fps, config: {damping: 9, stiffness: 160, mass: 0.7}});
       const sai = f1 !== undefined ? interpolate(f, [f1 - 4, f1], [1, 0], cl) : 1;
       const bal = 1 + Math.sin(t * 0.35) * Math.exp(-t / 14) * 0.08;               // balançadinha ao entrar
-      const [px0, py0] = b.w ? projeta(b.w) : b.s!;
-      const px = Math.min(0.72, Math.max(0.28, px0)), py = Math.min(0.9, Math.max(0.1, py0));
+      const px = pos[i].x / W, py = pos[i].y / H;
       const cor = b.cor === 'v' ? {bg: '#ff3b30', fg: '#fff'} : b.cor === 'g' ? {bg: '#2fcf6a', fg: '#fff'} : b.cor === 'a' ? {bg: '#ffd23f', fg: '#111'} : {bg: '#fff', fg: '#111'};
       const tam = (b.tam ?? 1) * 64;
       return (
@@ -27,4 +67,5 @@ export const Baloes: React.FC<{lista: Balao[]; f: number; fps: number; projeta: 
       );
     })}
   </>
-);
+  );
+};
