@@ -85,9 +85,11 @@
     0.5,
     0.35
    ],
-   "marca_auto": {
-    "texto": "sneaker shoe"
-   }
+   "seta": [
+    760,
+    560,
+    130
+   ]
   },
   {
    "em": "O segredo",
