@@ -126,14 +126,14 @@
   },
   {
    "em": "um cara",
-   "clipe": "dvids_1024964.mp4",
-   "inicio": 8.26,
+   "clipe": "dvids_1024964_op.mp4",
+   "inicio": 0.02,
    "som_original": false,
    "revisao": "manual",
    "_parte": "MEIO",
    "_sensacao": "surpresa",
    "_enquadramento": "rosto: o operador de perfil olhando pela janela do rabo do tanque",
-   "_funcao": "resposta: o cara deitado no rabo do tanque (operador da lança, USAF) — em câmera um pouco lenta (0,8×)",
+   "_funcao": "resposta: o cara deitado no rabo do tanque (operador da lança, USAF) — em câmera um pouco lenta (0,68×)",
    "foley": "voo",
    "alvo": [
     0.45,
@@ -150,10 +150,10 @@
      "dur": 0.6,
      "desc": "a soft cloth swish",
      "em": "deitado",
-     "no_clipe": 8.7
+     "no_clipe": 0.5
     }
    ],
-   "velocidade": 0.8
+   "velocidade": 0.68
   },
   {
    "em": "pilota",
@@ -341,8 +341,8 @@
   },
   {
    "em": "Mão firme",
-   "clipe": "dvids_950273.mp4",
-   "inicio": 46.6,
+   "clipe": "dvids_950273_a10.mp4",
+   "inicio": 0.1,
    "som_original": false,
    "revisao": "manual",
    "_parte": "CTA",
@@ -365,7 +365,7 @@
      "dur": 0.8,
      "desc": "a deep metal clunk",
      "em": "firme",
-     "no_clipe": 47.6
+     "no_clipe": 1.1
     }
    ]
   },
