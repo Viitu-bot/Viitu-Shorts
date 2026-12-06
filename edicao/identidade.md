@@ -36,7 +36,7 @@ abertura). Views: YouTube Data API. Os 8 vídeos mais vistos do canal são desta
 | lv_1108_1953 39,2 s | Como ele sobreviveu? | 5.664 | som do mar (Nur.foryou) |
 - **"sans." está em 7 dos 12** e em 6 dos 8 de maior audiência; mediana com "sans." ≈ 17k, sem ≈ 9k (n pequeno: pista
   forte, não prova). É a familiaridade que o dono citou ("eu usava sempre a música Undertale").
-- Direitos: usar **pelo app do YouTube** (Adicionar som → "sans." Toby Fox, volume ~10–15%), nunca embutida no arquivo
+- Direitos (vale só para música de TERCEIRO, como "sans."; a trilha de jogo antigo livre vai SEMPRE dentro do arquivo): usar **pelo app do YouTube** (Adicionar som → "sans." Toby Fox, volume ~10–15%), nunca embutida no arquivo
   (Content ID), igual à regra da BÍBLIA §4 para música conhecida.
 
 ## 2. Abertura = um DING (sino/notificação) — a marca dos primeiros 1,5 s

@@ -6,7 +6,7 @@
 
 
 ## 0. ATUALIZAÇÃO DO DONO — 24/11/2026 (autorizada por ele no chat; vale sobre o que conflitar abaixo)
-- **Padrão-ouro = vd004 bombeiros** (90,8% de retenção média): duração ~~35–45 s~~ [superado 26/11 → alvo 12–18 s, teto 30 s, §0c], ritmo de ~1,8 s por cena, narração
+- **Padrão-ouro = vd004 bombeiros** (90,8% de retenção média): duração alvo ~20 s, máx. 25 s (§0e, dono 28/11), ritmo de ~1,8 s por cena, narração
   adulta (25+), legenda grande (30% assiste na TV).
 - **Gancho:** sem introdução; a 1ª frase abre o loop de curiosidade em 1,5–2 s, no quadro mais chamativo.
 - **Final:** termina na última palavra da revelação ou emenda no gancho. **O CTA de inscrição/like no fim sai** (substitui
@@ -17,8 +17,7 @@
 
 ## 0b. ATUALIZAÇÃO DO DONO — 26/11/2026 (autorizada por ele no chat; vale sobre o 24/11 e o resto)
 Motivo: a retenção caiu de 76–80% para 58%.
-- **[superado 26/11 → alvo 12–18 s, teto 30 s, §0c]** ~~Duração: 25–30 s NO MÁXIMO.~~ Quem decide é o tema: se dá para explicar rápido, explica rápido (pode ficar abaixo de 25).
-  ~75–90 palavras a ~3,0 palavras/s. Substitui os 35–45 s do §0.
+- **Duração: alvo ~20 s, máx. 25 s (§0e, dono 28/11).** Quem decide é o tema: se dá para explicar rápido, explica rápido.
 - **Gancho nos primeiros 2 s** e psicologia da retenção no vídeo INTEIRO (micro-gancho a cada corte, ouro parcelado,
   payoff no terço final) — método em `edicao/retencao_storyboard.md`.
 - **Loop narrativo:** a última frase não precisa ser a mesma palavra da primeira, mas tem que fazer SENTIDO ao emendar
@@ -44,7 +43,7 @@ torcedor entregou o invasor (24.870). O que eles têm em comum é a DINÂMICA do
   2. habilidades e trabalhos extremos (profissional rápido, máquina perigosa, corte preciso);
   3. histórias curtas de pessoas e personalidades (superação, atitude, tensão nos bastidores);
   4. invenções/engenharia visual chocante (o que já fazíamos), quando passar na regra dos 75%.
-- **[superado 28/11 → alvo ~20 s, máx. 25 s, §0e] Duração ágil: alvo 12–18 s.** O teto de 30 s (0b) só quando o tema realmente exige; se precisa de muita explicação
+- **Duração: alvo ~20 s, máx. 25 s (§0e, dono 28/11).** O teto de 30 s (0b) só quando o tema realmente exige; se precisa de muita explicação
   prévia, o tema fica guardado.
 - **Regra dos 75%+:** o tema só entra se a 1ª cena e a 1ª fala, sozinhas, seguram 75% sem deslizar (reação imediata:
   tensão, surpresa, riso ou indignação).
@@ -66,9 +65,9 @@ torcedor entregou o invasor (24.870). O que eles têm em comum é a DINÂMICA do
 | **2. INÍCIO DO DESENVOLVIMENTO** | desmistificação: "a maioria acha X, mas o motivo real é Y" | fato com fonte; nada [INCERTO] |
 | **3. MEIO DO DESENVOLVIMENTO** | OURO PARCELADO: a explicação aos poucos enquanto a ação acontece; aqui entra "mas tem um porém…" (2º problema/virada) | 1 ideia por frase; é o trecho do 3D |
 | **4. FINAL DO DESENVOLVIMENTO** | eureka / clímax: a recompensa cognitiva | o som original do clipe SOBE aqui |
-| **5. CTA INTERATIVO** | ligado a um ACONTECIMENTO do vídeo: o elogio/comparação nasce do que acabou de acontecer (martim-pescador: "uma maravilha da natureza, igual você, inscrito do canal; se não é, já se inscreve") ou pergunta provocativa para comentar | ~~OBRIGATÓRIO~~ [superado 24/11 → PROIBIDO CTA no fim; loop no lugar, §0]; nunca a mesma frase de outro vídeo; curto |
+| **5. CTA INTERATIVO** | ligado a um ACONTECIMENTO do vídeo: o elogio/comparação nasce do que acabou de acontecer (martim-pescador: "uma maravilha da natureza, igual você, inscrito do canal; se não é, já se inscreve") ou pergunta provocativa para comentar | **CTA-PONTE** (§0e, do vd024 em diante): entra a 75–90% com a prova na tela e emenda no loop; alterna pergunta × elogio; nunca a mesma frase de outro vídeo; curto |
 | **LOOP** | termina em conjunção suspensa ("…porque quando", "…vendo que") que emenda na 1ª palavra | nunca ponto final |
-Formatos: **Tiro Curto** 12–15 s (30–38 palavras, re-hook aos 6 s) · **Bastidor** 20–28 s (50–65 palavras; com CTA até ~30 s/72 palavras).
+Formatos: todos dentro de alvo ~20 s, máx. 25 s (§0e, dono 28/11), ~55–75 palavras a ≥ 3,0 pal/s (re-hook perto dos 6 s).
 O roteiro.md marca cada parte com o rótulo `[GANCHO]`, `[INÍCIO]`, `[MEIO]`, `[FINAL]`, `[CTA]` (a trava confere).
 
 ## 2. Identidade (o que faz reconhecer o canal) — sempre, em todo vídeo
