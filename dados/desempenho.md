@@ -38,3 +38,10 @@ Fonte: dono no chat (dados do Studio). Retenção média recente: 58% (antes 76�
 | 26/11 qui | Barragem joga água pro alto (E-wK_utQHf0) | 24 s | 6.145 | 52 | 0 |
 | 25/11 qua | Bola na frente do navio (5dTGaXrlf3g) | 27 s | 2.119 | 57 | 3 |
 Fonte: `viitu.canal.coletar("@viitushorts")`, 06/12. Os números do vd024 (1 dia) e do vd021 (horas) ainda são cedo.
+
+## vd024 caminhão (IY-Jv7qBPVc) — prints do Studio do dono, 06/12 09:27 (~27 h)
+- 26 views (faixa normal do canal na mesma hora: ~2,3 mil a 10,8 mil) · 10 visualizações intencionais · 2 likes · 0 compart. · 0 inscritos
+- continuaram assistindo 52,6% (vd018: 70,2%) · duração média 0:22 num vídeo de 0:21 (>100%)
+- tráfego: Feed dos Shorts 80,8% (21) · Pesquisa 15,4% (4; "caminhão bateu" 50%) · Externa 3,9%
+- tempo de exibição: 92,1% de inscritos · celular 89,2% / tablet 10,8% · retenção ainda processando
+- Leitura (hipótese, falta confirmar): o feed quase não testou o vídeo fora dos inscritos. Suspeita: limitação por "ato perigoso" (título e cena de pular de veículo a 80 km/h). O vd021 (serra no dedo) estava com 0 views 3 h depois de sair.
