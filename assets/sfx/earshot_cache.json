@@ -1046,5 +1046,77 @@
    "a ratchet clicking",
    "coins dropping"
   ]
+ },
+ "gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3|1796559618577062017|a tiny metallic tick of a steel hook": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a bicycle bell",
+   "a triangle hit"
+  ]
+ },
+ "whoosh_grave.mp3|1796559618581062018|a deep wind gust whoosh": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a deep cinematic whoosh",
+   "a sub bass drop"
+  ]
+ },
+ "gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3|1796581694885535606|a steel carabiner gate clack": {
+  "verdict": "strong",
+  "z": 3.8,
+  "parece": [
+   "an old typewriter",
+   "coins dropping"
+  ]
+ },
+ "cc0_whoosh_fs830856.ogg|1796559265901118441|a soft air whoosh": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "a soft air whoosh",
+   "a fast whoosh"
+  ]
+ },
+ "gen_a_steel_carabiner_snapping_shut_single_sharp_metal.mp3|1796581693355673936|a steel carabiner snapping shut": {
+  "verdict": "strong",
+  "z": 3.7,
+  "parece": [
+   "a can opening",
+   "a ratchet clicking"
+  ]
+ },
+ "gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3|1796581694885535606|a steel carabiner gate opening": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "an old typewriter",
+   "coins dropping"
+  ]
+ },
+ "cc0_whoosh_fs-683101-quick-woosh.ogg|1796559265901118441|a quick soft whoosh": {
+  "verdict": "no match",
+  "z": 1.4,
+  "parece": [
+   "a snare hit",
+   "a fast whoosh"
+  ]
+ },
+ "whip.mp3|1796559265909118441|a fast whip whoosh": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a can opening",
+   "a wooden block hit"
+  ]
+ },
+ "boom.mp3|1796559265897420866|a deep cinematic boom": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a kick drum",
+   "a sub bass drop"
+  ]
  }
 }
