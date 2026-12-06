@@ -57,14 +57,11 @@ GANCHO real (1 sujeito, 2–3 cenas de fontes diferentes, ação na palavra)
 ```
 Tiro Curto 12–15 s: igual, com o bloco 3D de 3–5 s (ou sem 3D se o clipe real explicar sozinho).
 
-## De onde tirar clipe sem repetir (ordem; desde 18/11 o vidIQ só renova no mês seguinte)
-1. **Busca web direcionada** (Claude, `WebSearch` com `allowed_domains: ["tiktok.com", "x.com", "instagram.com"]`,
-   termo da AÇÃO em inglês) → `yt-dlp <link>` baixa direto. Contas oficiais (militares dos EUA, NASA, SpaceX,
-   fabricantes) = melhor fonte. Ex.: CENTCOM no X tem reabastecimento oficial.
-2. Pixabay / Pexels (API) — stock limpo.
-3. Internet Archive (NARA = domínio público, mas costuma ser 480p: só como prova, nunca gancho).
-4. vidIQ TikTok/IG (quando houver crédito).
-5. Dono manda link — último recurso.
+## De onde tirar clipe sem repetir (dono 05/12: só imagem que dispensa permissão)
+1. Pexels / Pixabay (API) — stock livre.
+2. Commons / domínio público: NASA, forças armadas oficiais (DVIDS), Internet Archive (NARA costuma ser 480p: prova, nunca gancho).
+3. CC com crédito (ex.: YouTube CC-BY) e 3D nosso (Sketchfab CC-BY + Personagem do canal).
+4. TikTok/X/Instagram de terceiro: NÃO (o vd031 foi o último). Conta OFICIAL de governo/forças armadas só se a obra for domínio público.
 - Bilibili: a busca funciona (`yt-dlp "bilisearch8:<termo em chinês>"`), mas o download é bloqueado na nuvem.
 - DVIDS (vídeo militar oficial em HD): precisa de chave grátis do dono (`api.dvidshub.net`).
 - **Meta por vídeo:** ≥ 7 fontes reais diferentes antes de abrir o editor. Menos que isso → continuar buscando.

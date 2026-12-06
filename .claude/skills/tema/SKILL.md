@@ -14,9 +14,10 @@ em tudo). Começar por `edicao/reclamacoes.md`.
    os que bombaram (Stuka 111 mil, cadeira 28 mil, piso molhado 28 mil, "piscou perdeu o dedo" 25 mil, paraquedas 15,7 mil,
    volts 12,6 mil) e os que travaram. Parecido com o que travou (carro/caminhão/marcha — mediana 1,3 mil; objeto PARADO
    explicado: trena, porca, estrada, barragem) → só se o dono pedir.
-2. **GANCHO COM CONSEQUÊNCIA** (Studio 03/12: estrutura parada 43–59% × pessoa/bicho em risco 77–81%): a 1ª cena mostra
-   PESSOA ou BICHO em risco, reação ou absurdo, em clipe REAL e em movimento; a 1ª frase (≤ 8 palavras) é afirmação de
-   risco/absurdo com consequência para alguém. Teste do gancho, precisa de 4 "sim" em 5: objeto/trabalho que todo
+2. **GANCHO = AÇÃO OU ABSURDO EM MOVIMENTO, COM CONSEQUÊNCIA** (Studio 03/12: estrutura parada 43–59% × pessoa/bicho em
+   risco 77–81%; conselho 06/12 ajustou para não matar os temas de máquina — o Stuka é máquina): a 1ª cena mostra a coisa
+   ACONTECENDO (pessoa/bicho em risco ou reagindo, máquina explodindo/ejetando/caindo, absurdo em ação), em clipe REAL e em
+   movimento — NUNCA objeto parado sendo explicado; a 1ª frase (≤ 8 palavras) é afirmação de risco/absurdo com consequência. Teste do gancho, precisa de 4 "sim" em 5: objeto/trabalho que todo
    brasileiro reconhece · ação/perigo/absurdo sem áudio · frase curta de risco · quem não sabe nada sente medo/espanto em
    2 s · a explicação não cabe no 1º quadro (lacuna aberta).
 3. **NORMAS DO YOUTUBE** — título e gancho passam no `viitu.normas` (nada de ato perigoso imitável contado como façanha;
