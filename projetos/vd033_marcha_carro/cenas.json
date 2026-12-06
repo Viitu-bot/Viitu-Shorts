@@ -49,8 +49,8 @@
     {
      "em": "morrer",
      "arquivo": "assets/sfx/gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3",
-     "db": -9,
-     "dur": 1.4,
+     "db": -15,
+     "dur": 1.0,
      "desc": "an engine sputtering and dying",
      "no_clipe": 1.6
     }
@@ -289,8 +289,8 @@
      },
      {
       "arquivo": "assets/sfx/gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3",
-      "db": -12,
-      "dur": 1.2,
+      "db": -18,
+      "dur": 1.0,
       "desc": "an engine sputtering and dying",
       "evento": "b1"
      },
