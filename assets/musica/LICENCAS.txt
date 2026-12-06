@@ -16,3 +16,26 @@ CC BY 4.0 (Kevin MacLeod, incompetech.com) — CRÉDITO OBRIGATÓRIO (texto exat
 Investigations, Sneaky Snitch, Sneaky Adventure, Spy Glass, Volatile Reaction, Hitman, Ossuary 5 - Rest, Darkling,
 Fluffing a Duck, Scheming Weasel faster, Run Amok, Monkeys Spinning Monkeys, Inspired, Touching Moments Two - Higher,
 Wallpaper, Heroic Age, Five Armies, Crusade - Heavy Industry, Movement Proposition, Rocket, Galway, Carefree, Pamgaea, Amazing Plan.
+
+== Biblioteca estilo_jogos/ (06/12) — ver estilo_jogos/LEIA.md ==
+estilo_jogos/plataforma_mario/jump_and_run_8_bit.mp3 — "Jump and Run (8-bit)", bart, CC-BY 3.0, https://opengameart.org/content/jump-and-run-8-bit
+estilo_jogos/plataforma_mario/raining_bits.mp3 — "Raining Bits", Gundatsch, CC-BY 3.0/OGA-BY 3.0, https://opengameart.org/content/raining-bits
+estilo_jogos/aventura_zelda/zelda_style_8_bit_boss_theme.mp3 — "Zelda Style 8-bit Boss Theme", HydroGene, CC0, https://opengameart.org/content/zelda-style-8-bit-boss-theme
+estilo_jogos/aventura_zelda/long_away_home_8bit.mp3 — "Long Away Home [8bit]", nene, CC0, https://opengameart.org/content/long-away-home-8bit
+estilo_jogos/aventura_zelda/dubious_dungeon.mp3 — "Dubious Dungeon", Bogart VGM, CC-BY 4.0, https://opengameart.org/content/dubious-dungeon
+estilo_jogos/aventura_zelda/approaching_the_tower.mp3 — "Approaching the Tower", Viktor Kraus, CC-BY 3.0, https://opengameart.org/content/approaching-the-tower
+estilo_jogos/selva_donkey_kong/jungle_jumpin.mp3 — "Jungle Jumpin'", Scrabbit, CC-BY 4.0, https://opengameart.org/content/jungle-jumpin
+estilo_jogos/selva_donkey_kong/revenge_of_the_jungle.mp3 — "revenge of the jungle", oglsdl, CC0, https://opengameart.org/content/revenge-of-the-jungle
+estilo_jogos/selva_donkey_kong/jungle_music.mp3 — "Jungle music", enprogames, CC-BY 3.0/CC0, https://opengameart.org/content/jungle-music
+estilo_jogos/acao_mega_man/megasong.mp3 — "Megasong", Emma_MA, CC0, https://opengameart.org/content/megasong
+estilo_jogos/acao_mega_man/crow_mans_stage.mp3 — ""Crow Man's Stage"", Spring Spring, CC0, https://opengameart.org/content/crow-mans-stage
+estilo_jogos/maluco_crash/wacky_workings.mp3 — "Wacky Workings", Fupi, CC0, https://opengameart.org/content/wacky-workings
+estilo_jogos/maluco_crash/wacky_wobblings.mp3 — "Wacky Wobblings", Fupi, CC0, https://opengameart.org/content/wacky-wobblings
+estilo_jogos/maluco_crash/rhythm_factory.mp3 — "Rhythm Factory", Zane Little Music, CC0, https://opengameart.org/content/rhythm-factory
+estilo_jogos/maluco_crash/melvin_and_waldorf.mp3 — "Melvin and Waldorf", professorlamp, CC-BY 3.0, https://opengameart.org/content/melvin-and-waldorf
+estilo_jogos/militar_metal_slug/war_theme.mp3 — "War Theme", Spring Spring, CC0, https://opengameart.org/content/war-theme
+estilo_jogos/militar_metal_slug/intense_digital_rock_theme.mp3 — "Intense Digital Rock Theme", ISAo, OGA-BY 3.0, https://opengameart.org/content/intense-digital-rock-theme
+estilo_jogos/corrida_need_for_speed/hyper_ultra_racing.mp3 — "Hyper Ultra-Racing", cynicmusic, CC0, https://opengameart.org/content/hyper-ultra-racing
+estilo_jogos/corrida_need_for_speed/winning_the_race.mp3 — "Winning the Race", section31, CC0, https://opengameart.org/content/winning-the-race
+estilo_jogos/corrida_need_for_speed/hyperflight_racing.mp3 — "Hyperflight Racing", cynicmusic, CC0, https://opengameart.org/content/hyperflight-racing
+estilo_jogos/corrida_need_for_speed/awake_megawall_10.mp3 — "Awake! (Megawall-10)", cynicmusic, CC0, https://opengameart.org/content/awake-megawall-10

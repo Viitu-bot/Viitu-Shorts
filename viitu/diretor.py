@@ -157,7 +157,7 @@ def _musica(cfg: dict, p: str) -> tuple[list[str], list[str]]:
     if mus.startswith("app:"):
         return err, ["MÚSICA: pelo app do YouTube — lembrar no kit."]
     if not mus or not (RAIZ / "assets" / "musica" / mus).exists():
-        return [f"MÚSICA: «{mus}» não existe em assets/musica/ (escolher em jogo_antigo/ ou famosas_livres/ pela emoção)."], []
+        return [f"MÚSICA: «{mus}» não existe em assets/musica/ (escolher em jogo_antigo/, estilo_jogos/ ou famosas_livres/ pela emoção)."], []
     proj = sorted(d.name for d in (RAIZ / "projetos").iterdir() if d.is_dir() and d.name[:2] == "vd")
     ant = [d for d in proj if d < p]
     if ant:

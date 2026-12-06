@@ -196,4 +196,4 @@ Depois de escrever o cenas.json (antes de baixar tudo e antes da prévia): `pyth
 - Barra (❌): cena sem `_sensacao`/`_funcao`, clipe real sem `alvo`, menos de 2 círculos/setas (1 a cada ~8 s: `marca_auto`/`seta_auto`
   com o objeto em inglês, na cena em que a voz cita o detalhe), balão fora da cena ou sem 0,8 s de leitura, evento sem som,
   música inexistente/repetida, voz atropelada. Também roda sozinho no `pipeline previa` (etapa 2b).
-- Música pela EMOÇÃO dominante: `assets/musica/jogo_antigo/` (assinatura) ou `assets/musica/famosas_livres/` (LEIA.md de cada pasta).
+- Música pela EMOÇÃO dominante: `assets/musica/jogo_antigo/` (assinatura), `assets/musica/estilo_jogos/` (estilo Mario/Zelda/DK/Mega Man/Crash/Metal Slug/NFS) ou `assets/musica/famosas_livres/` (LEIA.md de cada pasta).
