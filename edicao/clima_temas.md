@@ -33,7 +33,7 @@ o 3D consegue mostrar por dentro. Usado pelo `/tema` ANTES da nota de views.
 | Por que moto grande não usa corrente | 3 | 10,4 mi (BR) | cardã/correia: sem lubrificar, sem esticar |
 | A roda do trator tem garras tortas de propósito | 1 | 3,5 mi, 8 s | o "V" empurra a lama pra fora e não entope |
 | Por que a bola de futebol americano sem ar foi abandonada | 4 | 6,8 mi | — conferir o motivo antes |
-| Trocar lâmpada no topo da torre (US$ 50 mil) | 2 | 2,5 mi, 16 s | — conferir o truque de segurança |
+| ~~Trocar lâmpada no topo da torre~~ → feito como vd034 (escalador de torre, 06/12) | 2 | 29,9 mi | talabarte duplo: nunca solta os dois ganchos |
 | Como fazem o buraco da agulha | 3 | 1,4 mi (BR) | — conferir o processo |
 | A janela de 10 cm da prisão mais segura dos EUA | 4 | 6,0 mi | — conferir; tema pesado, usar com cuidado |
 Atualizar esta fila a cada `/tema`/`/espiar` (o que for feito vai para dados/temas_feitos.md).
