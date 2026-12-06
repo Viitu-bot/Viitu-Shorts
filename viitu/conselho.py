@@ -59,7 +59,7 @@ CONSELHEIROS = [
 ]
 LIMITE_CTX = {"gemma-4-31b-it": 300000}     # modelo de contexto menor recebe o contexto cortado
 PRESIDENTE = "gemini-3.6-flash"   # os modelos "pro" e o gemma estão sem cota/indisponíveis na chave grátis (28/11)
-RESERVA = ["gemini-3.6-flash", "gemini-3.5-flash", "gemini-3-flash-preview"]
+RESERVA = ["gemini-3.6-flash", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite"]   # lite: reserva quando a cota grátis do dia acaba (06/12)
 
 
 def _chave() -> str:
