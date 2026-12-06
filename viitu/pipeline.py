@@ -49,6 +49,7 @@ def previa(p: str) -> None:
     if any(c.get("animacao") for c in cfg["cenas"]):
         _rodar("5b/7 NOTA DA ANIMAÇÃO 3D (vazia · câmera · vivo · balões+som)", [PY, "-m", "viitu.animacao_nota", p])
     _rodar("6/7 som final + SOM MEDIDO", [PY, "-m", "viitu.som_final", p, "--previa"])
+    _rodar("6b/7 DIRETOR DE EDIÇÃO (voz · balões · som · cenas)", [PY, "-m", "viitu.diretor", p])
     r = subprocess.run([PY, "-c", f"from viitu.entrega import _tarjas; print(_tarjas('{p}'))"], cwd=RAIZ,
                        capture_output=True, text=True).stdout.strip()
     print(f"\n▶ 7/7 faixa preta: {r or '[]'}")

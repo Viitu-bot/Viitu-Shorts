@@ -81,7 +81,12 @@ inteiro (voz, efeitos, transições, música) conferidos ANTES, na prévia `viit
 
 ## Automático (auditoria 28/11)
 `python3 -m viitu.pipeline previa <p>` (todas as etapas técnicas até a prévia, para no 1º ❌) → Claude olha as pranchas →
-`python3 -m viitu.pipeline final <p> "TÍTULO"` (render → entrega → capa). Decisão nova do dono → `/conselho` antes de gravar.
+`python3 -m viitu.pipeline final <p> "TÍTULO"` (render → entrega → capa).
+**Segundo cérebro (dono 06/12):** especialistas que checam SOZINHOS e barram o render — **Diretor de Edição**
+`viitu.diretor` (voz corrida/emendada/cortada, balão fora da cena ou sem tempo de leitura, cena muda, cena sem emoção;
+dentro da prévia) · **Normas do YouTube** `viitu.normas` (título/gancho de ato perigoso imitável; dentro do
+`roteiro_lint` e do `pacote`; base em `edicao/conhecimento_youtube.md` §6) · roteiro `roteiro_lint` · montagem R0–R22 ·
+3D `animacao_nota` · som `som_final`. Erro novo do dono → vira checagem num desses, nunca só texto. Decisão nova do dono → `/conselho` antes de gravar.
 Travas: R0–R19 em `viitu/montagem.py` (cada reclamação de `edicao/reclamacoes.md` aponta a sua). Ambiente: o script de
 instalação do ambiente reinstala ffmpeg, torch, librosa, Remotion e o ouvido (earshot) a cada sessão nova.
 

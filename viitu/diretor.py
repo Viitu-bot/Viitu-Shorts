@@ -1,0 +1,156 @@
+"""DIRETOR DE EDIÇÃO (dono 06/12: "falta uma direção de edição").
+
+Olha o vídeo INTEIRO como o dono olhava quando editava, antes do render, e barra o que as travas soltas não pegam:
+  1. VOZ      — fala corrida demais, frases emendadas (sem respiro no ponto), palavra engolida, começo da fala cortado
+                ("as palavras saem rápidas em sequência ou faltando o começo").
+  2. BALÕES   — cada balão (evento b0/b1/b2 da animação) nasce DENTRO da sua cena, com tempo de ser lido antes do corte,
+                e sem nascer colado no balão anterior ("balões e stickers não aparecem no lugar certo").
+  3. SOM      — todo balão/evento tem efeito; toda cena real tem foley ou efeito; nada mudo ("sem animação em SFX").
+  4. CENAS    — toda cena diz a EMOÇÃO (_sensacao) e a FUNÇÃO (_funcao) (dono 05/12: cena escolhida pela emoção);
+                nenhuma cena pisca (< 0,8 s) nem arrasta (> 3,0 s sem acao_continua); gancho entra no 0,0 s.
+Base: reclamacoes.md #21 (voz lenta) · #32 (fala) · #39/#40 (balões e som) · CLAUDE.md "História e cenas" e "Visual".
+Uso: python3 -m viitu.diretor <projeto>   (entra no `viitu.pipeline previa`, depois do som final; sai 1 se houver ❌)
+"""
+from __future__ import annotations
+
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+
+from viitu.editar import _norm
+
+RAIZ = Path(__file__).resolve().parent.parent
+FPS = 30
+PAL_S_MAX = 3.7          # acima disso a fala atropela (medido: dono 2,70–3,50; alvo 3,15 — fontes_das_regras)
+RESPIRO_PONTO = 0.15     # s mínimos de pausa depois de . ? ! (voz.PAUSA_PONTO = 0,30 após o auto-cut)
+BALAO_LEITURA = 0.8      # s mínimos entre o balão nascer e a cena cortar
+BALAO_INTERVALO = 0.6    # s mínimos entre dois balões da mesma cena
+
+
+def _achar(palavras: list[dict], trecho: str, de: int, ate: int | None = None) -> int | None:
+    alvo = [_norm(x) for x in trecho.split() if _norm(x)]
+    nomes = [_norm(p["palavra"]) for p in palavras]
+    fim = (ate if ate is not None else len(palavras)) - len(alvo) + 1
+    for i in range(de, max(fim, de)):
+        if nomes[i:i + len(alvo)] == alvo:
+            return i
+    return None
+
+
+def _voz(pasta: Path, pal: list[dict]) -> tuple[list[str], list[str]]:
+    err, av = [], []
+    if not pal:
+        return ["VOZ: palavras.json vazio"], []
+    dur = pal[-1]["fim"]
+    ritmo = len(pal) / dur
+    if ritmo > PAL_S_MAX:
+        err.append(f"VOZ: {ritmo:.2f} pal/s no vídeo todo (máx. {PAL_S_MAX}) — fala atropelada. Cortar texto, não acelerar.")
+    # janelas de 3 s: trecho corrido demais
+    for t in np.arange(0, max(dur - 3, 0.01), 1.0):
+        n = sum(1 for p in pal if t <= p["inicio"] < t + 3)
+        if n / 3 > 4.3:
+            av.append(f"VOZ: {n} palavras entre {t:.0f}–{t + 3:.0f} s ({n / 3:.1f}/s) — trecho corrido, conferir no ouvido.")
+            break
+    colados = [f"«{a['palavra']}» → «{b['palavra']}» ({b['inicio'] - a['fim']:.2f} s)"
+               for a, b in zip(pal, pal[1:]) if a["palavra"].rstrip("\"'”»)").endswith((".", "?", "!", "…"))
+               and b["inicio"] - a["fim"] < RESPIRO_PONTO]
+    if colados:
+        av.append(f"VOZ: {len(colados)} frase(s) emendada(s) sem respiro: " + "; ".join(colados[:4]) +
+                  " — gerar a voz de novo (o auto-cut novo guarda 0,30 s no ponto).")
+    engolidas = [p["palavra"] for p in pal if len(_norm(p["palavra"])) >= 4 and p["fim"] - p["inicio"] < 0.09]
+    if engolidas:
+        av.append(f"VOZ: palavra(s) que podem ter saído engolidas: {', '.join(engolidas[:6])} — ouvir.")
+    if pal[0]["inicio"] > 0.25:
+        err.append(f"VOZ: a 1ª palavra entra em {pal[0]['inicio']:.2f} s — o gancho tem de começar no 0,0 s (BÍBLIA).")
+    # começo da fala cortado: o áudio já começa no volume cheio, sem ataque
+    mp3 = pasta / "voz.mp3"
+    if mp3.exists():
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp3), "-t", "0.2", "-ac", "1", "-ar", "16000", "-f",
+                              "f32le", "-"], capture_output=True).stdout
+        a = np.frombuffer(raw, np.float32)
+        if a.size > 800:
+            pico = float(np.abs(a).max()) + 1e-9
+            if float(np.abs(a[:48]).max()) > 0.5 * pico:     # 3 ms iniciais já com metade do pico = cortou o ataque
+                av.append("VOZ: o áudio começa no volume cheio — a 1ª sílaba pode ter sido cortada. Ouvir o 0,0 s.")
+    return err, av
+
+
+def _cenas(cfg: dict, pal: list[dict]) -> tuple[list[str], list[str]]:
+    err, av = [], []
+    cenas = cfg["cenas"]
+    idx, ultimo = [], 0
+    for c in cenas:
+        i = _achar(pal, c["em"], ultimo)
+        if i is None:
+            err.append(f"CENA «{c['em']}»: a palavra não está na narração (depois da palavra {ultimo}).")
+            return err, av
+        idx.append(i)
+        ultimo = i
+    t0s = [0.0] + [pal[i]["inicio"] for i in idx[1:]]
+    t1s = t0s[1:] + [pal[-1]["fim"]]
+    for n, (c, i, t0, t1) in enumerate(zip(cenas, idx, t0s, t1s), 1):
+        nome = f"CENA {n} «{c['em']}»"
+        d = t1 - t0
+        if not c.get("_sensacao") or not c.get("_funcao"):
+            err.append(f"{nome}: sem _sensacao/_funcao — cena tem de ser escolhida pela EMOÇÃO (dono 05/12).")
+        if d < 0.8 and n == len(cenas):
+            av.append(f"{nome}: última cena com {d:.2f} s — ok se for a emenda do loop; senão some antes de ser vista.")
+        elif d < 0.8:
+            err.append(f"{nome}: dura {d:.2f} s — pisca na tela (mín. 0,8 s).")
+        elif d > 3.0 and not c.get("acao_continua") and not c.get("animacao"):
+            av.append(f"{nome}: dura {d:.2f} s sem acao_continua — o editor vai partir; conferir se o corte cai bem.")
+        # 3) som
+        a = c.get("animacao")
+        if not a and not (c.get("sfx_cena") or c.get("foley")):
+            av.append(f"{nome}: cena real sem foley nem efeito — fica muda sob a voz (Imersão, dono 27/11).")
+        if not a:
+            continue
+        # 2) balões: cada evento nasce DENTRO desta cena, legível, sem colar no anterior
+        fim_cena = idx[n] if n < len(idx) else len(pal)
+        tempos = []
+        for ev, w in a.get("eventos", {}).items():
+            j = _achar(pal, w, i, fim_cena)
+            if j is None:
+                fora = _achar(pal, w, i)
+                onde = f"só aparece em {pal[fora]['inicio']:.1f} s, DEPOIS do corte" if fora is not None else "não está na fala"
+                err.append(f"{nome}: balão {ev} amarrado a «{w}», que {onde} (cena {t0:.1f}–{t1:.1f} s) — balão fora do lugar.")
+                continue
+            t = pal[j]["inicio"]
+            tempos.append((t, ev))
+            if t1 - t < BALAO_LEITURA:
+                err.append(f"{nome}: balão {ev} («{w}») nasce {t1 - t:.2f} s antes do corte — não dá para ler (mín. {BALAO_LEITURA} s).")
+        tempos.sort()
+        for (ta, ea), (tb, eb) in zip(tempos, tempos[1:]):
+            if tb - ta < BALAO_INTERVALO:
+                av.append(f"{nome}: balões {ea} e {eb} nascem com {tb - ta:.2f} s de diferença — um cobre o outro.")
+        sfx = a.get("sfx", [])
+        com_ev = {s.get("evento") for s in sfx if s.get("evento")}
+        sem = [ev for ev in a.get("eventos", {}) if ev not in com_ev]
+        if sem and len(sfx) < len(a.get("eventos", {})) + 1:
+            err.append(f"{nome}: evento(s) {', '.join(sem)} sem efeito sonoro amarrado — balão/ação muda (#39).")
+    return err, av
+
+
+def dirigir(p: str) -> int:
+    pasta = RAIZ / "projetos" / p
+    cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
+    pal = json.loads((pasta / "palavras.json").read_text(encoding="utf-8"))
+    e1, a1 = _voz(pasta, pal)
+    e2, a2 = _cenas(cfg, pal)
+    err, av = e1 + e2, a1 + a2
+    print(f"🎬 DIRETOR DE EDIÇÃO — {p}: {len(cfg['cenas'])} cenas, {len(pal)} palavras, {pal[-1]['fim']:.1f} s")
+    for a in av:
+        print("  ⚠️ ", a)
+    for e in err:
+        print("  ❌", e)
+    print("  ✅ direção aprovada" if not err else f"  ⛔ {len(err)} problema(s) — corrigir antes do render")
+    return 1 if err else 0
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        raise SystemExit(__doc__)
+    raise SystemExit(dirigir(sys.argv[1]))
