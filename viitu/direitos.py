@@ -24,7 +24,9 @@ RAIZ = Path(__file__).resolve().parent.parent
 def revisar(projeto: str) -> bool:
     pasta = RAIZ / "projetos" / projeto
     cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
-    permissoes = cfg.get("permissoes", {})        # {"tiktok_1.mp4": "@user autorizou em 16/11 (print no Drive)"}
+    permissoes = cfg.get("permissoes") or {}
+    if not isinstance(permissoes, dict):          # lista vazia [] em projetos antigos
+        permissoes = {}        # {"tiktok_1.mp4": "@user autorizou em 16/11 (print no Drive)"}
     creditos = cfg.get("creditos_descricao", "")
     linhas, bloqueia = [], False
     L = lambda st, item, origem: linhas.append(f"| {st} | {item} | {origem} |")
@@ -33,7 +35,8 @@ def revisar(projeto: str) -> bool:
     if musica.startswith("app:"):              # arquivo SEM trilha; o dono adiciona a faixa licenciada no app do YouTube
         L("✅", f"Trilha: {musica[4:]}", "fora do arquivo; adicionada pelo dono no app do YouTube (licenciada para Shorts)")
     elif (RAIZ / "assets" / "musica" / musica).exists():
-        L("✅", f"Trilha: {musica}", "gerada no ElevenLabs Music (própria)")
+        livre = musica.startswith(("jogo_antigo/", "estilo_jogos/", "famosas_livres/"))
+        L("✅", f"Trilha: {musica}", "biblioteca livre (CC0/domínio público, crédito na descrição)" if livre else "gerada no ElevenLabs Music (própria)")
     else:
         L("❌", f"Trilha: {musica}", "arquivo fora da biblioteca própria"); bloqueia = True
     L("✅", "Efeitos sonoros e foley", "assets/sfx e assets/foley, gerados no ElevenLabs (próprios)")
@@ -49,8 +52,8 @@ def revisar(projeto: str) -> bool:
         if cl in vistos:
             continue
         vistos.add(cl)
-        if cl.startswith(("pixabay_", "commons_", "proprio_")):
-            L("✅", cl, "Pixabay (licença livre)" if cl.startswith("pixabay") else ("Wikimedia Commons (ver creditos.txt)" if cl.startswith("commons") else "gravação própria"))
+        if cl.startswith(("pixabay_", "pexels_", "commons_", "proprio_")):   # dono 05/12: Pexels/Pixabay dispensam permissão
+            L("✅", cl, "Pixabay (licença livre)" if cl.startswith("pixabay") else "Pexels (licença livre, crédito na descrição)" if cl.startswith("pexels") else ("Wikimedia Commons (ver creditos.txt)" if cl.startswith("commons") else "gravação própria"))
         else:
             perm = permissoes.get(cl)
             if perm:

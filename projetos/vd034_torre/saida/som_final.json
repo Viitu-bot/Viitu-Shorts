@@ -1,0 +1,34 @@
+{
+ "voz_db": -16.2,
+ "leito_db": -24.5,
+ "efeitos_db": -29.1,
+ "mp4": "remotion/out/vd034_torre.mp4",
+ "medidas": {
+  "musica_sob_voz_db": {
+   "valor": -15.5,
+   "ok": true
+  },
+  "musica_respira_db": {
+   "valor": 7.1,
+   "ok": true
+  },
+  "efeitos_acao_audiveis": {
+   "valor": "17/17",
+   "ok": true
+  },
+  "impacto_virada_db": {
+   "valor": [
+    -0.8
+   ],
+   "ok": true
+  },
+  "efeito_sobre_voz_db": {
+   "valor": -2.6,
+   "ok": true
+  },
+  "ding_frame0_db": {
+   "valor": 4.5,
+   "ok": true
+  }
+ }
+}
