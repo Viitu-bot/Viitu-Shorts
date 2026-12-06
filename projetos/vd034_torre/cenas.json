@@ -77,7 +77,8 @@
      "db": -10,
      "dur": 1.2,
      "desc": "a deep wind gust whoosh",
-     "em": "topo"
+     "em": "topo",
+     "no_clipe": 14.1
     }
    ],
    "alvo": [
@@ -321,7 +322,8 @@
      "db": -1,
      "dur": 0.6,
      "desc": "a tiny metallic tick of a steel hook",
-     "em": "subia"
+     "em": "subia",
+     "no_clipe": 2.2
     }
    ]
   },
