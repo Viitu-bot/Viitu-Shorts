@@ -1,0 +1,34 @@
+{
+ "voz_db": -14.8,
+ "leito_db": -21.9,
+ "efeitos_db": -27.9,
+ "mp4": "remotion/out/vd033_marcha_carro.mp4",
+ "medidas": {
+  "musica_sob_voz_db": {
+   "valor": -12.5,
+   "ok": true
+  },
+  "musica_respira_db": {
+   "valor": 4.6,
+   "ok": true
+  },
+  "efeitos_acao_audiveis": {
+   "valor": "17/18",
+   "ok": true
+  },
+  "impacto_virada_db": {
+   "valor": [
+    -0.3
+   ],
+   "ok": true
+  },
+  "efeito_sobre_voz_db": {
+   "valor": -0.2,
+   "ok": true
+  },
+  "ding_frame0_db": {
+   "valor": 5.1,
+   "ok": true
+  }
+ }
+}
