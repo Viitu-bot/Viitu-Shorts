@@ -7,7 +7,9 @@ Olha o vídeo INTEIRO como o dono olhava quando editava, antes do render, e barr
                 e sem nascer colado no balão anterior ("balões e stickers não aparecem no lugar certo").
   3. SOM      — todo balão/evento tem efeito; toda cena real tem foley ou efeito; nada mudo ("sem animação em SFX").
   4. MARCAS   — círculo/seta vermelha no detalhe: mín. 2 por vídeo (1 a cada ~8 s); todo clipe real com alvo decidido.
-  5. CENAS    — toda cena diz a EMOÇÃO (_sensacao) e a FUNÇÃO (_funcao) (dono 05/12: cena escolhida pela emoção);
+  5. MÚSICA   — existe, escolhida pela emoção (jogo_antigo/ ou famosas_livres/), não repete a do vídeo anterior.
+  + PLANO      — grava projetos/<p>/direcao.md: o vídeo do início ao fim (tempo, emoção, imagem, marca, balão, som).
+  6. CENAS    — toda cena diz a EMOÇÃO (_sensacao) e a FUNÇÃO (_funcao) (dono 05/12: cena escolhida pela emoção);
                 nenhuma cena pisca (< 0,8 s) nem arrasta (> 3,0 s sem acao_continua); gancho entra no 0,0 s.
 Base: reclamacoes.md #21 (voz lenta) · #32 (fala) · #39/#40 (balões e som) · CLAUDE.md "História e cenas" e "Visual".
 Uso: python3 -m viitu.diretor <projeto>   (entra no `viitu.pipeline previa`, depois do som final; sai 1 se houver ❌)
@@ -148,13 +150,59 @@ def _cenas(cfg: dict, pal: list[dict], PASTAS_CLIPE: list[Path]) -> tuple[list[s
     return err, av
 
 
+def _musica(cfg: dict, p: str) -> tuple[list[str], list[str]]:
+    """Trilha: existe, não repete a do vídeo anterior, crédito CC BY lembrado (o pacote barra sem crédito)."""
+    err, av = [], []
+    mus = str(cfg.get("musica", ""))
+    if mus.startswith("app:"):
+        return err, ["MÚSICA: pelo app do YouTube — lembrar no kit."]
+    if not mus or not (RAIZ / "assets" / "musica" / mus).exists():
+        return [f"MÚSICA: «{mus}» não existe em assets/musica/ (escolher em jogo_antigo/ ou famosas_livres/ pela emoção)."], []
+    proj = sorted(d.name for d in (RAIZ / "projetos").iterdir() if d.is_dir() and d.name[:2] == "vd")
+    ant = [d for d in proj if d < p]
+    if ant:
+        try:
+            m_ant = json.loads((RAIZ / "projetos" / ant[-1] / "cenas.json").read_text(encoding="utf-8")).get("musica")
+            if m_ant == mus:
+                err.append(f"MÚSICA: a mesma faixa do {ant[-1]} — não repetir em 2 vídeos seguidos.")
+        except (OSError, ValueError):
+            pass
+    return err, av
+
+
+def plano(p: str) -> Path:
+    """O vídeo do início ao fim numa tabela só (o que o diretor decidiu) → projetos/<p>/direcao.md."""
+    pasta = RAIZ / "projetos" / p
+    cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
+    pal = json.loads((pasta / "palavras.json").read_text(encoding="utf-8")) if (pasta / "palavras.json").exists() else []
+    linhas = [f"# Direção — {p}", "", f"Música: `{cfg.get('musica', '?')}` · CTA: {cfg.get('cta_tipo', '?')}", "",
+              "| # | Tempo | Fala começa em | Emoção | Função | Imagem | Marca | Balões | Som |", "|---|---|---|---|---|---|---|---|---|"]
+    ultimo = 0
+    for n, c in enumerate(cfg["cenas"], 1):
+        i = _achar(pal, c["em"], ultimo) if pal else None
+        t = f"{pal[i]['inicio']:.1f} s" if i is not None else "?"
+        ultimo = i if i is not None else ultimo
+        a = c.get("animacao")
+        img = f"3D {a['nome']}/{a.get('fase', '')}" if a else c.get("clipe", "?")
+        marca = "círculo" if c.get("marca_auto") or c.get("marca") else "seta" if c.get("seta_auto") else "—"
+        bal = ", ".join(f"{k}={v}" for k, v in (a or {}).get("eventos", {}).items()) or "—"
+        som = ", ".join([s.get("desc", "efeito") for s in (c.get("sfx_cena") or (a or {}).get("sfx", []))][:2] +
+                        ([f"foley {c['foley']}"] if c.get("foley") else [])) or "—"
+        linhas.append(f"| {n} | {t} | «{c['em']}» | {c.get('_sensacao', '❌')} | {c.get('_funcao', '❌')} | {img} | {marca} | {bal} | {som} |")
+    arq = pasta / "direcao.md"
+    arq.write_text("\n".join(linhas) + "\n", encoding="utf-8")
+    return arq
+
+
 def dirigir(p: str) -> int:
     pasta = RAIZ / "projetos" / p
     cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
     pal = json.loads((pasta / "palavras.json").read_text(encoding="utf-8"))
     e1, a1 = _voz(pasta, pal)
     e2, a2 = _cenas(cfg, pal, [pasta / "clipes", pasta, RAIZ / "clipes"])
-    err, av = e1 + e2, a1 + a2
+    e3, a3 = _musica(cfg, p)
+    err, av = e1 + e2 + e3, a1 + a2 + a3
+    print(f"  📋 plano do vídeo: {plano(p).relative_to(RAIZ)}")
     print(f"🎬 DIRETOR DE EDIÇÃO — {p}: {len(cfg['cenas'])} cenas, {len(pal)} palavras, {pal[-1]['fim']:.1f} s")
     for a in av:
         print("  ⚠️ ", a)

@@ -29,6 +29,14 @@ def conferir(projeto: str) -> int:
         for e in e_n:
             print(f"❌ NORMAS: {e}")
         ok = not e_n
+        # crédito de música CC BY (Kevin MacLeod) é obrigatório na descrição (dono 06/12, biblioteca famosas_livres)
+        import json as _j
+        cfg = _j.loads(cenas.read_text(encoding="utf-8")) if cenas.exists() else {}
+        cred = _j.loads((RAIZ / "assets" / "musica" / "creditos_obrigatorios.json").read_text(encoding="utf-8"))
+        mus = str(cfg.get("musica", ""))
+        if mus in cred and "Kevin MacLeod" not in (p / "kit_publicacao.txt").read_text(encoding="utf-8"):
+            print(f"❌ CRÉDITO DA MÚSICA faltando no kit: {cred[mus]}")
+            ok = False
     if ok:
         print("✅ PACOTE COMPLETO — enviar os 3 de uma vez (SendUserFile com os 3 caminhos):")
         for nome, arq in itens:

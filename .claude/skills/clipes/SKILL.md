@@ -189,3 +189,11 @@ Montagem, verificações e prancha: `/editar`.
 
 ## Trava de números
 Antes de mostrar qualquer vídeo ao dono: `python3 -m viitu.provar <link> --papel validacao|bruto` e copiar a linha (rótulo + views conferidas + link).
+
+## Diretor de Edição decide e garante (dono 06/12: "ele deve decidir a escolha dos clipes, como o vídeo vai ser do início ao fim, e garantir que isso acontece sem erro")
+Depois de escrever o cenas.json (antes de baixar tudo e antes da prévia): `python3 -m viitu.diretor <p>`.
+- Grava `projetos/<p>/direcao.md` = o vídeo do início ao fim (tempo, emoção, imagem, círculo/seta, balão, som, música) → mostrar ao dono.
+- Barra (❌): cena sem `_sensacao`/`_funcao`, clipe real sem `alvo`, menos de 2 círculos/setas (1 a cada ~8 s: `marca_auto`/`seta_auto`
+  com o objeto em inglês, na cena em que a voz cita o detalhe), balão fora da cena ou sem 0,8 s de leitura, evento sem som,
+  música inexistente/repetida, voz atropelada. Também roda sozinho no `pipeline previa` (etapa 2b).
+- Música pela EMOÇÃO dominante: `assets/musica/jogo_antigo/` (assinatura) ou `assets/musica/famosas_livres/` (LEIA.md de cada pasta).

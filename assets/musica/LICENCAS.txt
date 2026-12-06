@@ -1,6 +1,6 @@
 Trilhas próprias (ElevenLabs Music, plano com licença comercial): curioso_documentario, descoberta_leve, epico_engenharia, natureza_calma, tensao_documentario, phonk_processo, lofi_curioso, misterio_sombrio, emocional_piano, upbeat_brincalhao.
 classica_chopin_noturno.mp3 — Chopin, Noturno Op. 9 nº 2, gravação de Frank Lévy, Wikimedia Commons, DOMÍNIO PÚBLICO (obra e gravação).
-brincalhao_kevin_monkeys.mp3 — "Monkeys Spinning Monkeys", Kevin MacLeod (incompetech.com), CC BY 4.0. CRÉDITO OBRIGATÓRIO na descrição:
+famosas_livres/humor_malandro/monkeys_spinning_monkeys.mp3 (era brincalhao_kevin_monkeys.mp3) — "Monkeys Spinning Monkeys", Kevin MacLeod (incompetech.com), CC BY 4.0. CRÉDITO OBRIGATÓRIO na descrição:
   Monkeys Spinning Monkeys Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
 bit_shift_kevin_macleod.mp3 — "Bit Shift", Kevin MacLeod (incompetech.com), CC BY 4.0. CRÉDITO OBRIGATÓRIO na descrição:
   Bit Shift Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
@@ -10,3 +10,9 @@ itty_bitty_8bit_kevin_macleod.mp3 — "Itty Bitty 8 Bit", Kevin MacLeod (incompe
 == Biblioteca jogo_antigo/ (27/11) — ver jogo_antigo/LEIA.md ==
 CC0 (OpenGameArt): Wolfgang_ (hauntedcastle), SpiderDave (A Wonderful Nightmare chiptune), SketchyLogic (NES Shooter Music: Boss, Map), HydroGene (8-bit Mechanical Complex, 8-bit Slay the Evil), Spring Spring (Great Boss), Juhani Junkala/SubspaceAudio (5 Action Chiptunes, Chiptune Adventures), Pro Sensory (Talking Cute Chiptune), TinyWorlds (Happy Adventure), skrjablin (C64 uptempo), Zane Little (It Takes a Hero), obscure music (Moon Chime).
 CC BY 4.0 (Kevin MacLeod, incompetech.com) — CRÉDITO OBRIGATÓRIO: 8bit Dungeon Level, 8bit Dungeon Boss, Mega Hyper Ultrastorm, Pixel Peeker Polka - faster, Pixelland, Arcadia.
+
+== Biblioteca famosas_livres/ (06/12) — ver famosas_livres/LEIA.md ==
+CC BY 4.0 (Kevin MacLeod, incompetech.com) — CRÉDITO OBRIGATÓRIO (texto exato por faixa em creditos_obrigatorios.json):
+Investigations, Sneaky Snitch, Sneaky Adventure, Spy Glass, Volatile Reaction, Hitman, Ossuary 5 - Rest, Darkling,
+Fluffing a Duck, Scheming Weasel faster, Run Amok, Monkeys Spinning Monkeys, Inspired, Touching Moments Two - Higher,
+Wallpaper, Heroic Age, Five Armies, Crusade - Heavy Industry, Movement Proposition, Rocket, Galway, Carefree, Pamgaea, Amazing Plan.
