@@ -71,7 +71,7 @@ Formatos: todos dentro de alvo ~20 s, máx. 25 s (§0e, dono 28/11), ~55–75 pa
 O roteiro.md marca cada parte com o rótulo `[GANCHO]`, `[INÍCIO]`, `[MEIO]`, `[FINAL]`, `[CTA]` (a trava confere).
 
 ## 2. Identidade (o que faz reconhecer o canal) — sempre, em todo vídeo
-- **Frame 0: FLASH branco→amarelo (0,2 s) + DING** — o ding tem que ser OUVIDO (nível da voz, fora do abaixamento).
+- **Frame 0: FLASH TRANSPARENTE branco→amarelo (0,2 s, no máx. 55% por cima da imagem — dono 06/12, `dados/conselho/2026-12-06_2146_*`: o branco opaco escondia o gancho e quebrava o loop) + DING** — o ding tem que ser OUVIDO (nível da voz, fora do abaixamento).
   **Desde 20/11 (escolha do dono, opção D):** o ding toca em DOIS toques colados (0,12 s) com eco estéreo que atravessa
   a cabeça e some em ~1,3 s (`assets/sfx/abertura_viitu.wav`; o áudio final sai em estéreo). Só em vídeos NOVOS.
   É a nossa marca, como o estalo de dedos + piscar branco da "A vida é uma maravilha".

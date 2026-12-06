@@ -67,12 +67,13 @@ export type Plano = {
 
 const AMARELO = '#FFD400';
 
-// ---------- identidade: flash branco → amarelo nos primeiros 0,2 s ----------
+// ---------- identidade: flash TRANSPARENTE branco → amarelo nos primeiros 0,2 s (dono 06/12, conselho 2026-12-06_2146:
+// a imagem do gancho aparece desde o quadro 0 e o loop emenda liso; antes o branco opaco escondia o 1º quadro) ----------
 const FlashIdentidade: React.FC = () => {
   const frame = useCurrentFrame();
   if (frame > 7) return null;
-  const branco = interpolate(frame, [0, 2, 4], [1, 0.85, 0], {extrapolateRight: 'clamp'});
-  const amarelo = interpolate(frame, [1, 3, 7], [0, 0.75, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const branco = interpolate(frame, [0, 2, 4], [0.55, 0.4, 0], {extrapolateRight: 'clamp'});
+  const amarelo = interpolate(frame, [1, 3, 7], [0, 0.5, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
     <>
       <AbsoluteFill style={{backgroundColor: AMARELO, opacity: amarelo, mixBlendMode: 'screen'}} />
