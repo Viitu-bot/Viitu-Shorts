@@ -84,7 +84,10 @@
    "alvo": [
     0.5,
     0.35
-   ]
+   ],
+   "marca_auto": {
+    "texto": "sneaker shoe"
+   }
   },
   {
    "em": "O segredo",
