@@ -1126,5 +1126,101 @@
    "a gust of wind rushing past",
    "a fast whoosh"
   ]
+ },
+ "gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3|1796559265901118441|a deep metal clunk": {
+  "verdict": "weak",
+  "z": 2.4,
+  "parece": [
+   "a door slam",
+   "a latch clicking shut"
+  ]
+ },
+ "whoosh_grave.mp3|1796559618581062018|a deep jet pass whoosh": {
+  "verdict": "weak",
+  "z": 2.1,
+  "parece": [
+   "a deep cinematic whoosh",
+   "a sub bass drop"
+  ]
+ },
+ "braco_metal.mp3|1796559265897420866|a metal arm creak": {
+  "verdict": "no match",
+  "z": 1.2,
+  "parece": [
+   "a metal scrape",
+   "a triangle hit"
+  ]
+ },
+ "swish_pano.mp3|1796559618581062018|a soft cloth swish": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "cloth whipping through the air",
+   "an apple falling on grass"
+  ]
+ },
+ "woosh2.mp3|1796559265909118441|a soft air whoosh": {
+  "verdict": "no match",
+  "z": -0.1,
+  "parece": [
+   "crisp hi-hats",
+   "a snare roll"
+  ]
+ },
+ "gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3|1796559265905118441|fuel rushing through a pipe": {
+  "verdict": "no match",
+  "z": 1.6,
+  "parece": [
+   "an object plunging into water",
+   "pouring water"
+  ]
+ },
+ "riser.mp3|1796559265909118441|a short riser": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a reverse cymbal swell",
+   "a whip pan transition"
+  ]
+ },
+ "whoosh_rapido.mp3|1796559618585062018|a fast whoosh": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a fast whoosh",
+   "a stick swung fast through the air"
+  ]
+ },
+ "martelada_metal.mp3|1796559618577062017|a hard metal hit": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a triangle hit",
+   "a glass ting"
+  ]
+ },
+ "whoosh_grave.mp3|1796559618581062018|a deep whoosh": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "a deep cinematic whoosh",
+   "a sub bass drop"
+  ]
+ },
+ "woosh3.mp3|1796559265909118441|bombs falling whoosh": {
+  "verdict": "no match",
+  "z": 1.3,
+  "parece": [
+   "a rubber stretch",
+   "an error buzz"
+  ]
+ },
+ "explosao_abafada.mp3|1796559618573062017|a muffled distant explosion": {
+  "verdict": "weak",
+  "z": 2.4,
+  "parece": [
+   "an explosion",
+   "a deep cinematic boom"
+  ]
  }
 }
