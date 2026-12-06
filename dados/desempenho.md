@@ -21,3 +21,20 @@ Fonte: dono no chat (dados do Studio). Retenção média recente: 58% (antes 76�
   acima de 100%, cai só nos 2 primeiros segundos e depois desce reto até ~93% no fim (sem degrau no meio) · visualizações
   intencionais 41,9 mil · views por hora em queda depois de ~1,5 dia (2 ondas no início).
 
+
+## Views pela YouTube Data API (06/12, ~manhã) — canal 715 inscritos, 48 vídeos
+| Postado (06:00) | Vídeo | Duração | Views | Likes | Coment. |
+|---|---|---|---|---|---|
+| 06/12 dom | vd021 Ele enfiou o dedo na serra ligada (ShjwFkOv0W4) | 17 s | 0 | 0 | 0 |
+| 05/12 sáb | vd024 Pulou do caminhão a 80 km/h (IY-Jv7qBPVc) | 21 s | 26 | 2 | 0 |
+| 04/12 sex | vd023 Essa porca é torta de propósito (6-iaCoGgqlM) | 17 s | 1.745 | 22 | 0 |
+| 03/12 qui | Essa cadeira tranca a porta (Hl7BD3bjwWE) | 19 s | 28.382 | 148 | 1 |
+| 02/12 qua | vd025 Esse tanque foi feito pra explodir (76GnaJw0dL0) | 23 s | 2.181 | 28 | 0 |
+| 01/12 ter | Pulou de 7.600 m sem paraquedas (FQGEv9tq5OE) | 18 s | 15.733 | 100 | 0 |
+| 30/11 seg | Meio milhão de volts (XeP2KfSXjg4) | 19 s | 12.646 | 202 | 2 |
+| 29/11 dom | vd018 Stuka (w70aLoKmfXc) | 18 s | 111.883 | 1.110 | 8 |
+| 28/11 sáb | O canhão que sumia (dJEqSXY-6SA) | 43 s | 3.262 | 73 | 0 |
+| 27/11 sex | Estrada a 625 m do chão (BNIXfyhXeN4) | 26 s | 2.159 | 42 | 0 |
+| 26/11 qui | Barragem joga água pro alto (E-wK_utQHf0) | 24 s | 6.145 | 52 | 0 |
+| 25/11 qua | Bola na frente do navio (5dTGaXrlf3g) | 27 s | 2.119 | 57 | 3 |
+Fonte: `viitu.canal.coletar("@viitushorts")`, 06/12. Os números do vd024 (1 dia) e do vd021 (horas) ainda são cedo.
