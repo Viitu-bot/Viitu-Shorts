@@ -122,3 +122,10 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 - `MarchaToy3D.tsx`: engrenagens desenhadas em código (dentes reais, malha encaixada: fase do dente = π/N, ângulos opostos na razão Ns/Nb); fases primeira/forca/terceira/morreu. Retrato 9:16 pede engrenagens EMPILHADAS (pequena em cima, grande embaixo), não lado a lado.
 - Peso (caixa) pendurado por corda em um tambor no eixo da engrenagem grande mostra força × velocidade sem texto; na 3ª o peso quase não sobe e treme.
 - Personagem: origem no meio do corpo; em fase de engrenagem coloquei abaixo/ao lado da engrenagem (y≈-1.6 a -2.2, z=1.6) para não cortar na borda. Carro: modelo toy_car rotacionado -90° em Y para subir a ladeira (+x), pitch pelo grupo externo.
+
+### Diário — vd034 (06/12) escalador de torre
+- `TorreToy3D.tsx`: torre REAL (`torre_telecom.glb`) em escala UNIFORME (88 m; esticar só na altura entorta as antenas). Personagem DENTRO da torre, de frente pra câmera: de costas o cabeção tapa tudo (só cabelo na tela).
+- Braço do chibi alcança ~1 m do pé: o que ele segura/prende fica na altura do PEITO, na frente do corpo, nunca acima da cabeça.
+- Objeto na mão = posição do osso da mão no mundo (`mundo()`: grupo do personagem × matriz relativa da cena); o gancho mistura âncora ↔ mão.
+- Capacete por cima do cabelo cacheado: cúpula .52/.40/.54 em y 1.0 (unidades do modelo).
+- `remotion/public` precisa de `tex/` e `modelos/` para o still (`viitu.editar` copia; no teste manual copiar antes, senão trava em delayRender "personagem").
