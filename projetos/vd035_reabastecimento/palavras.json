@@ -1,0 +1,377 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.209
+ },
+ {
+  "palavra": "caça",
+  "inicio": 0.279,
+  "fim": 0.559
+ },
+ {
+  "palavra": "tá",
+  "inicio": 0.628,
+  "fim": 0.698
+ },
+ {
+  "palavra": "bebendo",
+  "inicio": 0.768,
+  "fim": 0.978
+ },
+ {
+  "palavra": "combustível",
+  "inicio": 1.082,
+  "fim": 1.536
+ },
+ {
+  "palavra": "em",
+  "inicio": 1.641,
+  "fim": 1.746
+ },
+ {
+  "palavra": "pleno",
+  "inicio": 1.78,
+  "fim": 2.025
+ },
+ {
+  "palavra": "voo.",
+  "inicio": 2.095,
+  "fim": 2.479
+ },
+ {
+  "palavra": "Na",
+  "inicio": 2.683,
+  "fim": 2.753
+ },
+ {
+  "palavra": "frente",
+  "inicio": 2.823,
+  "fim": 3.033
+ },
+ {
+  "palavra": "dele",
+  "inicio": 3.102,
+  "fim": 3.312
+ },
+ {
+  "palavra": "voa",
+  "inicio": 3.382,
+  "fim": 3.521
+ },
+ {
+  "palavra": "um",
+  "inicio": 3.591,
+  "fim": 3.661
+ },
+ {
+  "palavra": "posto",
+  "inicio": 3.731,
+  "fim": 3.975
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.01,
+  "fim": 4.045
+ },
+ {
+  "palavra": "gasolina",
+  "inicio": 4.08,
+  "fim": 4.499
+ },
+ {
+  "palavra": "com",
+  "inicio": 4.569,
+  "fim": 4.638
+ },
+ {
+  "palavra": "mangueira",
+  "inicio": 4.673,
+  "fim": 4.988
+ },
+ {
+  "palavra": "pendurada.",
+  "inicio": 5.057,
+  "fim": 5.651
+ },
+ {
+  "palavra": "O",
+  "inicio": 5.836,
+  "fim": 5.871
+ },
+ {
+  "palavra": "segredo:",
+  "inicio": 5.905,
+  "fim": 6.534
+ },
+ {
+  "palavra": "um",
+  "inicio": 6.569,
+  "fim": 6.604
+ },
+ {
+  "palavra": "cara",
+  "inicio": 6.674,
+  "fim": 6.883
+ },
+ {
+  "palavra": "deitado",
+  "inicio": 6.953,
+  "fim": 7.302
+ },
+ {
+  "palavra": "no",
+  "inicio": 7.372,
+  "fim": 7.442
+ },
+ {
+  "palavra": "rabo",
+  "inicio": 7.511,
+  "fim": 7.721
+ },
+ {
+  "palavra": "do",
+  "inicio": 7.756,
+  "fim": 7.791
+ },
+ {
+  "palavra": "tanque",
+  "inicio": 7.93,
+  "fim": 8.21
+ },
+ {
+  "palavra": "pilota",
+  "inicio": 8.349,
+  "fim": 8.698
+ },
+ {
+  "palavra": "a",
+  "inicio": 8.733,
+  "fim": 8.768
+ },
+ {
+  "palavra": "mangueira",
+  "inicio": 8.803,
+  "fim": 9.117
+ },
+ {
+  "palavra": "com",
+  "inicio": 9.187,
+  "fim": 9.257
+ },
+ {
+  "palavra": "asinhas.",
+  "inicio": 9.327,
+  "fim": 9.92
+ },
+ {
+  "palavra": "Encaixou,",
+  "inicio": 10.125,
+  "fim": 10.753
+ },
+ {
+  "palavra": "enche",
+  "inicio": 10.823,
+  "fim": 11.033
+ },
+ {
+  "palavra": "um",
+  "inicio": 11.103,
+  "fim": 11.172
+ },
+ {
+  "palavra": "tanque",
+  "inicio": 11.242,
+  "fim": 11.382
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.452,
+  "fim": 11.521
+ },
+ {
+  "palavra": "carro",
+  "inicio": 11.591,
+  "fim": 11.801
+ },
+ {
+  "palavra": "num",
+  "inicio": 11.871,
+  "fim": 12.01
+ },
+ {
+  "palavra": "segundo.",
+  "inicio": 12.08,
+  "fim": 12.674
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 12.868,
+  "fim": 13.148
+ },
+ {
+  "palavra": "tem",
+  "inicio": 13.217,
+  "fim": 13.357
+ },
+ {
+  "palavra": "um",
+  "inicio": 13.392,
+  "fim": 13.427
+ },
+ {
+  "palavra": "porém:",
+  "inicio": 13.497,
+  "fim": 13.985
+ },
+ {
+  "palavra": "se",
+  "inicio": 14.055,
+  "fim": 14.195
+ },
+ {
+  "palavra": "um",
+  "inicio": 14.265,
+  "fim": 14.335
+ },
+ {
+  "palavra": "vacilar,",
+  "inicio": 14.439,
+  "fim": 15.033
+ },
+ {
+  "palavra": "eles",
+  "inicio": 15.068,
+  "fim": 15.312
+ },
+ {
+  "palavra": "batem.",
+  "inicio": 15.382,
+  "fim": 15.801
+ },
+ {
+  "palavra": "Em",
+  "inicio": 15.99,
+  "fim": 16.06
+ },
+ {
+  "palavra": "sessenta",
+  "inicio": 16.165,
+  "fim": 16.409
+ },
+ {
+  "palavra": "e",
+  "inicio": 16.479,
+  "fim": 16.549
+ },
+ {
+  "palavra": "seis,",
+  "inicio": 16.584,
+  "fim": 16.898
+ },
+ {
+  "palavra": "uma",
+  "inicio": 17.038,
+  "fim": 17.108
+ },
+ {
+  "palavra": "batida",
+  "inicio": 17.213,
+  "fim": 17.387
+ },
+ {
+  "palavra": "assim",
+  "inicio": 17.457,
+  "fim": 17.666
+ },
+ {
+  "palavra": "derrubou",
+  "inicio": 17.736,
+  "fim": 18.155
+ },
+ {
+  "palavra": "quatro",
+  "inicio": 18.225,
+  "fim": 18.504
+ },
+ {
+  "palavra": "bombas",
+  "inicio": 18.644,
+  "fim": 18.923
+ },
+ {
+  "palavra": "atômicas",
+  "inicio": 19.028,
+  "fim": 19.482
+ },
+ {
+  "palavra": "na",
+  "inicio": 19.517,
+  "fim": 19.552
+ },
+ {
+  "palavra": "Espanha.",
+  "inicio": 19.586,
+  "fim": 20.075
+ },
+ {
+  "palavra": "Mão",
+  "inicio": 20.27,
+  "fim": 20.41
+ },
+ {
+  "palavra": "firme",
+  "inicio": 20.479,
+  "fim": 20.689
+ },
+ {
+  "palavra": "dessas,",
+  "inicio": 20.759,
+  "fim": 21.317
+ },
+ {
+  "palavra": "só",
+  "inicio": 21.487,
+  "fim": 21.627
+ },
+ {
+  "palavra": "inscrito",
+  "inicio": 21.732,
+  "fim": 22.046
+ },
+ {
+  "palavra": "do",
+  "inicio": 22.081,
+  "fim": 22.116
+ },
+ {
+  "palavra": "canal.",
+  "inicio": 22.185,
+  "fim": 22.534
+ },
+ {
+  "palavra": "Não",
+  "inicio": 22.814,
+  "fim": 22.884
+ },
+ {
+  "palavra": "é?",
+  "inicio": 22.954,
+  "fim": 23.163
+ },
+ {
+  "palavra": "Se",
+  "inicio": 23.343,
+  "fim": 23.413
+ },
+ {
+  "palavra": "inscreve,",
+  "inicio": 23.482,
+  "fim": 23.971
+ },
+ {
+  "palavra": "porque",
+  "inicio": 24.076,
+  "fim": 24.6
+ }
+]

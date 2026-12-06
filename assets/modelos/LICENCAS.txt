@@ -12,3 +12,7 @@ Modelos 3D usados nas animações (crédito na descrição do vídeo que usar):
 trena.glb — "Tape Measure", Exact (Sketchfab, CC BY 4.0)
 - MarchaToy3D (engrenagens em código) + toy_car.glb já listado acima (antonmoek, CC BY)
 - torre_telecom.glb — "telecom tower", unmanned.lifemail (Sketchfab, CC BY 4.0) — vd034. Crédito: "Modelo 3D da torre: unmanned.lifemail (CC BY)".
+- kc135.glb — "KC-135R Stratotanker", MirzaArrafiERV_45 (Sketchfab, CC BY 4.0) — vd009, vd035
+- boeing747.glb — "Boeing 747-100", rd.palaciosdeleon26 (Sketchfab, CC BY 4.0) — vd009
+- b52.glb — "Boeing B-52 Stratofortress", bohmerang (Sketchfab, CC BY 4.0) — vd035. Crédito: "Modelo 3D B-52: bohmerang (CC BY)".
+- f16.glb — "F-16 Fighter Jet", iedalton (Sketchfab, CC BY 4.0) — vd035. Crédito: "Modelo 3D F-16: iedalton (CC BY)".

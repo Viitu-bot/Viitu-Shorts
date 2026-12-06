@@ -6,7 +6,7 @@ Regras:
   - Voz: ElevenLabs (plano pago = uso comercial) ✅
   - Trilha, SFX e foley: gerados no ElevenLabs (assets/) ✅ · qualquer outro arquivo de áudio ❌
   - Fonte: Anton (licença OFL) ✅
-  - Clipes: pixabay_* ✅ (licença Pixabay) · commons_* ✅ (ver creditos.txt) · próprio_* ✅
+  - Clipes: pixabay_* ✅ (licença Pixabay) · commons_* ✅ (ver creditos.txt) · dvids_* ✅ (domínio público, forças armadas dos EUA) · próprio_* ✅
             tiktok_*/bruto_*/ancora_* ⚠️ terceiro: precisa de crédito na descrição e, de preferência, permissão
   - Áudio ORIGINAL de clipe de terceiro ligado ❌ (risco de música com Content ID)
 Uso: python -m viitu.direitos <projeto>
@@ -52,8 +52,10 @@ def revisar(projeto: str) -> bool:
         if cl in vistos:
             continue
         vistos.add(cl)
-        if cl.startswith(("pixabay_", "pexels_", "commons_", "proprio_")):   # dono 05/12: Pexels/Pixabay dispensam permissão
-            L("✅", cl, "Pixabay (licença livre)" if cl.startswith("pixabay") else "Pexels (licença livre, crédito na descrição)" if cl.startswith("pexels") else ("Wikimedia Commons (ver creditos.txt)" if cl.startswith("commons") else "gravação própria"))
+        if cl.startswith(("pixabay_", "pexels_", "commons_", "proprio_", "dvids_")):   # dono 05/12: Pexels/Pixabay dispensam permissão
+            L("✅", cl, "Pixabay (licença livre)" if cl.startswith("pixabay") else "Pexels (licença livre, crédito na descrição)" if cl.startswith("pexels")
+              else "DVIDS — forças armadas dos EUA, domínio público (obra do governo federal; crédito na descrição)" if cl.startswith("dvids")
+              else ("Wikimedia Commons (ver creditos.txt)" if cl.startswith("commons") else "gravação própria"))
         else:
             perm = permissoes.get(cl)
             if perm:
