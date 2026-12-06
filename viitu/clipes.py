@@ -179,9 +179,12 @@ def pexels_baixar(vid: str, destino: Path) -> tuple[Path, str]:
     v = requests.get(f"https://api.pexels.com/videos/videos/{vid}", timeout=30,
                      headers={"Authorization": chave}).json()
     arquivos = [f for f in v["video_files"] if f.get("file_type") == "video/mp4" and f.get("height")]
-    # o menor arquivo com altura >= 1080 (ou o maior disponível)
-    bons = sorted([f for f in arquivos if max(f["width"], f["height"]) >= 1080],
-                  key=lambda f: f["width"] * f["height"])
+    # o menor arquivo que AGUENTA o recorte vertical 9:16 com ≥ 1080 px de largura útil (06/12: pegava 1280x720 porque
+    # olhava o lado MAIOR; deitado de 720p recortado vira ~400 px e barra na R4): em pé, lado menor ≥ 1080; deitado,
+    # altura ≥ 1920 (4K). Sem isso, o maior disponível.
+    def _aguenta(f):
+        return f["width"] >= 1080 if f["height"] >= f["width"] else f["height"] >= 1920
+    bons = sorted([f for f in arquivos if _aguenta(f)], key=lambda f: f["width"] * f["height"])
     f = bons[0] if bons else max(arquivos, key=lambda f: f["width"] * f["height"])
     arq = destino / f"pexels_{vid}.mp4"
     arq.write_bytes(requests.get(f["link"], timeout=300).content)
