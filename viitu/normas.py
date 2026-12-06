@@ -43,6 +43,10 @@ MENOR = r"\b(crianca|criancas|bebe|menino|menina|garoto|garota|filho de \d|adole
 CONTEXTO = r"\b(por que|porque|como|segredo|truque|fisica|sensor|freia|protege|seguranca|treinad|profission|equipamento|" \
            r"tecnica|explica|engenharia|feito pra|de proposito)\b"
 CHOQUE = r"\b(morreu|morte|mutil|decep|arranc|sangue|esmag|perdeu o dedo)\b"
+# ORDEM ao espectador pra fazer o ato perigoso ou tirar a proteção (dono 06/12: "você deve saber o que infringe") — é o
+# "INCENTIVA" da norma (2801964). Só o imperativo ("solte", "pule", "tente"); "solta"/"pula" de 3ª pessoa contam a história.
+IMPERA = r"\b(solte|soltem|tire|tirem|pule|pulem|tente|tentem|experimente|suba|subam|se jogue|faca isso|facam isso|desafio)\b"
+PROTECAO = r"\b(gancho|ganchos|corda|cordas|cinto|capacete|protecao|trava|mosquetao|equipamento|freio)\b"
 
 
 def checar(texto: str, onde: str = "título") -> tuple[list[str], list[str]]:
@@ -63,6 +67,10 @@ def checar(texto: str, onde: str = "título") -> tuple[list[str], list[str]]:
     elif acao and risco:
         avs.append(f"{onde}: ato perigoso com explicação («{acao.group(0)} … {risco.group(0)}»). Conferir que o risco "
                    f"e o porquê aparecem NA VOZ/IMAGEM, não só no título.")
+    imp = re.search(IMPERA, t)
+    if imp and (risco or re.search(PROTECAO, t)):
+        err.append(f"{onde}: «{imp.group(0)}» manda o espectador fazer o ato perigoso/tirar a proteção — é o que a norma "
+                   f"proíbe (incentivar). Contar o que ACONTECE ou o PORQUÊ, nunca dar a ordem.")
     if re.search(CHOQUE, t):
         avs.append(f"{onde}: palavra de choque/ferimento («{re.search(CHOQUE, t).group(0)}») — evitar no título e na 1ª fala.")
     return err, avs
