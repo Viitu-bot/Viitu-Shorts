@@ -48,7 +48,7 @@
    "sfx_cena": [
     {
      "arquivo": "assets/sfx/gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3",
-     "db": -14,
+     "db": -8,
      "dur": 0.6,
      "desc": "a tiny metallic tick of a steel hook",
      "em": "cima",
@@ -82,7 +82,7 @@
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-     "db": -16,
+     "db": -10,
      "dur": 1.2,
      "desc": "a deep wind gust whoosh",
      "em": "topo",
@@ -113,9 +113,6 @@
     1.0,
     1.15
    ],
-   "marca_auto": {
-    "texto": "carabiner"
-   },
    "sfx_cena": [
     {
      "arquivo": "assets/sfx/gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3",
@@ -125,6 +122,11 @@
      "em": "corda",
      "no_clipe": 1.5
     }
+   ],
+   "seta": [
+    520,
+    620,
+    120
    ]
   },
   {
@@ -148,7 +150,7 @@
     "sfx": [
      {
       "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
-      "db": -18,
+      "db": -10,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
@@ -177,7 +179,8 @@
       ]
      }
     ]
-   }
+   },
+   "legenda_y": 1340
   },
   {
    "em": "Ele nunca",
@@ -199,19 +202,20 @@
     "sfx": [
      {
       "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
-      "db": -18,
+      "db": -10,
       "dur": 0.5,
       "desc": "a soft air whoosh"
      },
      {
       "arquivo": "assets/sfx/gen_a_steel_carabiner_snapping_shut_single_sharp_metal.mp3",
-      "db": -12,
+      "db": -6,
       "dur": 0.6,
       "desc": "a steel carabiner snapping shut",
       "evento": "b1"
      }
     ]
-   }
+   },
+   "legenda_y": 1340
   },
   {
    "em": "Mas tem",
@@ -233,7 +237,7 @@
     "sfx": [
      {
       "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
-      "db": -16,
+      "db": -10,
       "dur": 0.6,
       "desc": "a soft air whoosh"
      },
@@ -247,7 +251,8 @@
     ]
    },
    "marca_erro": "x",
-   "marca_em": "duas"
+   "marca_em": "duas",
+   "legenda_y": 1340
   },
   {
    "em": "Um cara",
@@ -269,7 +274,7 @@
     "sfx": [
      {
       "arquivo": "biblioteca_sfx/02_transicoes_sutis/whip.mp3",
-      "db": -12,
+      "db": -6,
       "dur": 0.6,
       "desc": "a fast whip whoosh"
      },
@@ -282,7 +287,8 @@
      }
     ]
    },
-   "acao_continua": "pull-back de 1 s + régua até o fim da frase"
+   "acao_continua": "pull-back de 1 s + régua até o fim da frase",
+   "legenda_y": 1340
   },
   {
    "em": "E você",
@@ -309,7 +315,7 @@
    "sfx_cena": [
     {
      "arquivo": "assets/sfx/gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3",
-     "db": -16,
+     "db": -10,
      "dur": 0.6,
      "desc": "a tiny metallic tick of a steel hook",
      "em": "subia",

@@ -174,7 +174,7 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     pernas(Math.sin(T(b0 + 2, b1 - 2, false) * Math.PI * 3) * (f > b0 && f < b1 ? 1 : 0));
     const k = T(0, dur);
     cam = [wx(cx + interpolate(k, [0, 1], [-0.5, 0.25])), YP + interpolate(k, [0, 1], [1.6, 1.3]), ZF + interpolate(k, [0, 1], [5.0, 3.9])];
-    alvo = [wx(cx + 0.15), YP + 0.72, ZC];
+    alvo = [wx(cx + 0.15), YP + 0.5, ZC];
     baloes.push({txt: 'PRESO ✓', f0: b0, w: new THREE.Vector3(wx(XA1), YB + 0.15, ZF), cor: 'g', tam: 1.25});
     baloes.push({txt: 'AGORA SOLTA', f0: b1, w: new THREE.Vector3(wx(XB0), YB + 0.15, ZF), cor: 'a', tam: 1.05});
   } else if (fase === 'preso') {
@@ -190,7 +190,7 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     pernas(0);
     const k = T(0, dur);
     cam = [wx(cx + interpolate(k, [0, 1], [0.25, 1.6])), YP + interpolate(k, [0, 1], [1.3, 1.05]), ZF + interpolate(k, [0, 1], [3.9, 3.6])];
-    alvo = [wx(cx + 0.05), YP + 0.75, ZC];
+    alvo = [wx(cx + 0.05), YP + 0.53, ZC];
     baloes.push({txt: 'SEMPRE 1 PRESO', f0: b1, w: new THREE.Vector3(wx(0.4), YB + 0.2, ZF), cor: 'g', tam: 1.1});
   } else if (fase === 'soltos') {
     // «Mas…»: câmera fecha, vento sobe; em b1 («duas») ele tira OS DOIS da barra — ganchos vermelhos nas mãos, longe da barra
@@ -207,7 +207,7 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     treme = T(b1 - 8, b1 + 4, false);
     const k = T(0, dur);
     cam = [wx(cx + interpolate(k, [0, 1], [1.6, 0.3])), YP + interpolate(k, [0, 1], [1.05, 1.3]), ZF + interpolate(k, [0, 1], [3.6, 3.5])];
-    alvo = [wx(cx + 0.05), YP + 0.92, ZC];
+    alvo = [wx(cx + 0.05), YP + 0.8, ZC];
     baloes.push({txt: '✗ DOIS SOLTOS', f0: b1, w: new THREE.Vector3(wx(0.3), YB + 0.25, ZF), cor: 'v', tam: 1.15});
   } else if (fase === 'regua') {
     // chicote pra trás: a torre inteira (80 m) com a régua; ele lá em cima com os ganchos soltos (nunca a queda)
@@ -221,7 +221,7 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     const k = T(0, Math.min(dur, 30));
     regua = T(b1 - 6, b1 + 10);
     cam = [interpolate(k, [0, 1], [wx(cx + 0.3), 44]), interpolate(k, [0, 1], [YP + 1.3, 44]), interpolate(k, [0, 1], [ZF + 3.5, 165])];
-    alvo = [interpolate(k, [0, 1], [wx(cx + 0.05), 9]), interpolate(k, [0, 1], [YP + 0.92, 42]), interpolate(k, [0, 1], [ZC, 0])];
+    alvo = [interpolate(k, [0, 1], [wx(cx + 0.05), 9]), interpolate(k, [0, 1], [YP + 0.8, 42]), interpolate(k, [0, 1], [ZC, 0])];
     treme = 0.4 * (1 - k);
     baloes.push({txt: '80 m', f0: b1, w: new THREE.Vector3(LARG / 2 + 5, YP * 0.55, ZF), cor: 'v', tam: 1.6});
   }

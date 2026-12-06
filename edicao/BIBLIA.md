@@ -75,7 +75,7 @@ O roteiro.md marca cada parte com o rótulo `[GANCHO]`, `[INÍCIO]`, `[MEIO]`, `
   **Desde 20/11 (escolha do dono, opção D):** o ding toca em DOIS toques colados (0,12 s) com eco estéreo que atravessa
   a cabeça e some em ~1,3 s (`assets/sfx/abertura_viitu.wav`; o áudio final sai em estéreo). Só em vídeos NOVOS.
   É a nossa marca, como o estalo de dedos + piscar branco da "A vida é uma maravilha".
-- Legenda 1 palavra, amarelo ouro #FFD700, contorno preto forte, terço superior. Zero fisheye. Seta no frame 0.
+- Legenda 1 palavra, amarelo ouro #FFD700, contorno preto forte + anel azul #2f8fff por fora (dono 06/12, `dados/conselho/2026-12-06_1924_*`: azul = marca; amarelo/vermelho = atenção), terço superior. Zero fisheye. Seta no frame 0.
 - Voz do Otto no máximo, silêncios cortados (auto-cut), começando no 0,0 s.
 
 ## 3. Edição (o que os canais analisados fazem — logica_editor.md)

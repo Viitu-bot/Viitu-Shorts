@@ -43,6 +43,7 @@ import {Reabastece3D} from './animacoes/Reabastece3D';
 
 // fonte local (o navegador do render não baixa do Google Fonts atrás do proxy)
 const fontFamily = 'Anton';
+const AZUL_CANAL = '#2f8fff';           // azul da paleta do canal (dono 06/12) — mesmo da assinatura do capacete
 loadFont({family: fontFamily, url: staticFile('Anton-Regular.ttf')});
 
 // Corte seco de enquadramento dentro do 3D (perto/longe), sem reiniciar a animação — montagem R9.
@@ -166,12 +167,13 @@ const PalavraNaTela: React.FC<{p: Palavra}> = ({p}) => {
   return (
     <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', paddingTop: p.y - 80}}>
       <div style={{
-        fontFamily, fontSize: p.destaque ? 138 : 124, letterSpacing: 2,
-        color: '#FFD700',                       // formato do dono: toda palavra em amarelo ouro
-        WebkitTextStroke: '14px black', paintOrder: 'stroke fill',
-        textShadow: '0 8px 18px rgba(0,0,0,0.55)',
+        position: 'relative', fontFamily, fontSize: p.destaque ? 138 : 124, letterSpacing: 2,
         transform: `translateY(${subida}px) scale(${escala}) rotate(${p.destaque ? -2 : 0}deg)`,
-      }}>{p.texto}</div>
+      }}>
+        {/* PALETA DO CANAL (dono 06/12, /conselho): amarelo ouro + contorno PRETO + ANEL AZUL por fora (lua amarela no céu azul do logo) */}
+        <div style={{color: AZUL_CANAL, WebkitTextStroke: `30px ${AZUL_CANAL}`, paintOrder: 'stroke fill', textShadow: '0 8px 18px rgba(0,0,0,0.55)'}}>{p.texto}</div>
+        <div style={{position: 'absolute', inset: 0, color: '#FFD700', WebkitTextStroke: '14px black', paintOrder: 'stroke fill'}}>{p.texto}</div>
+      </div>
     </AbsoluteFill>
   );
 };
@@ -210,9 +212,11 @@ const Contador: React.FC<{de: number; ate: number; prefixo: string; sufixo: stri
   const pulo = interpolate(f, [24, 28, 32], [1, 1.1, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', paddingBottom: 220}}>
-      <div style={{fontFamily: 'Anton, Impact, sans-serif', fontSize: 150, color: '#FFD700', WebkitTextStroke: '10px black',
-        paintOrder: 'stroke fill', transform: `scale(${pulo})`, letterSpacing: 2}}>
-        {prefixo}{ano ? String(Math.round(v)) : Math.round(v).toLocaleString('pt-BR')}{sufixo}
+      <div style={{position: 'relative', fontFamily: 'Anton, Impact, sans-serif', fontSize: 150, transform: `scale(${pulo})`, letterSpacing: 2}}>
+        <div style={{color: AZUL_CANAL, WebkitTextStroke: `26px ${AZUL_CANAL}`, paintOrder: 'stroke fill'}}>{prefixo}{ano ? String(Math.round(v)) : Math.round(v).toLocaleString('pt-BR')}{sufixo}</div>
+        <div style={{position: 'absolute', inset: 0, color: '#FFD700', WebkitTextStroke: '10px black', paintOrder: 'stroke fill'}}>
+          {prefixo}{ano ? String(Math.round(v)) : Math.round(v).toLocaleString('pt-BR')}{sufixo}
+        </div>
       </div>
     </AbsoluteFill>
   );

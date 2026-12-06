@@ -857,6 +857,8 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
     def y_legenda(f: int) -> int:
         """Legenda longe do ponto de atenção: sujeito na metade de cima → legenda embaixo."""
         seg = next((g for g in segs if g["f0"] <= f < g["f1"]), segs[-1])
+        if seg.get("legenda_y"):                       # cena escolhe (ex.: 3D com a assinatura no capacete em cima)
+            return int(seg["legenda_y"])
         if seg.get("layout") == "inteiro":
             alvo = H / 2
         elif "_alvo_y_out" in seg:
