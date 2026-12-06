@@ -2,341 +2,341 @@
  {
   "palavra": "Um",
   "inicio": 0.0,
-  "fim": 0.076
+  "fim": 0.138
  },
  {
   "palavra": "vacilo",
-  "inicio": 0.152,
-  "fim": 0.532
+  "inicio": 0.276,
+  "fim": 0.553
  },
  {
   "palavra": "lá",
-  "inicio": 0.608,
-  "fim": 0.684
+  "inicio": 0.622,
+  "fim": 0.76
  },
  {
   "palavra": "em",
-  "inicio": 0.76,
-  "fim": 0.836
+  "inicio": 0.829,
+  "fim": 0.898
  },
  {
   "palavra": "cima",
-  "inicio": 0.912,
-  "fim": 1.216
+  "inicio": 0.967,
+  "fim": 1.243
  },
  {
   "palavra": "e",
-  "inicio": 1.368,
-  "fim": 1.444
+  "inicio": 1.382,
+  "fim": 1.451
  },
  {
   "palavra": "acabou",
   "inicio": 1.52,
-  "fim": 1.9
+  "fim": 1.796
  },
  {
   "palavra": "o",
-  "inicio": 1.938,
-  "fim": 1.976
+  "inicio": 1.831,
+  "fim": 1.865
  },
  {
   "palavra": "serviço.",
-  "inicio": 2.128,
-  "fim": 2.622
+  "inicio": 2.003,
+  "fim": 2.487
  },
  {
   "palavra": "Esse",
-  "inicio": 2.766,
-  "fim": 2.956
+  "inicio": 2.746,
+  "fim": 2.919
  },
  {
   "palavra": "Homem-Aranha",
-  "inicio": 2.994,
-  "fim": 3.527
+  "inicio": 2.953,
+  "fim": 3.437
  },
  {
   "palavra": "de",
-  "inicio": 3.565,
-  "fim": 3.603
+  "inicio": 3.471,
+  "fim": 3.506
  },
  {
   "palavra": "capacete",
-  "inicio": 3.679,
-  "fim": 4.211
+  "inicio": 3.609,
+  "fim": 4.127
  },
  {
   "palavra": "tá",
-  "inicio": 4.287,
-  "fim": 4.363
+  "inicio": 4.197,
+  "fim": 4.266
  },
  {
   "palavra": "no",
-  "inicio": 4.477,
-  "fim": 4.591
+  "inicio": 4.369,
+  "fim": 4.473
  },
  {
   "palavra": "topo",
-  "inicio": 4.667,
-  "fim": 4.895
+  "inicio": 4.542,
+  "fim": 4.749
  },
  {
   "palavra": "da",
-  "inicio": 4.933,
-  "fim": 4.971
+  "inicio": 4.784,
+  "fim": 4.818
  },
  {
   "palavra": "torre.",
-  "inicio": 5.123,
-  "fim": 5.579
+  "inicio": 4.956,
+  "fim": 5.302
  },
  {
   "palavra": "O",
-  "inicio": 5.677,
-  "fim": 5.715
+  "inicio": 5.578,
+  "fim": 5.647
  },
  {
   "palavra": "segredo",
-  "inicio": 5.791,
-  "fim": 6.323
+  "inicio": 5.716,
+  "fim": 6.2
  },
  {
   "palavra": "é",
-  "inicio": 6.361,
-  "fim": 6.399
+  "inicio": 6.269,
+  "fim": 6.338
  },
  {
   "palavra": "a",
-  "inicio": 6.437,
-  "fim": 6.475
+  "inicio": 6.373,
+  "fim": 6.407
  },
  {
   "palavra": "corda",
-  "inicio": 6.627,
-  "fim": 6.931
+  "inicio": 6.476,
+  "fim": 6.753
  },
  {
   "palavra": "dupla",
-  "inicio": 7.083,
-  "fim": 7.311
+  "inicio": 6.891,
+  "fim": 7.167
  },
  {
   "palavra": "na",
-  "inicio": 7.387,
-  "fim": 7.463
+  "inicio": 7.202,
+  "fim": 7.236
  },
  {
   "palavra": "cintura.",
-  "inicio": 7.501,
-  "fim": 8.147
+  "inicio": 7.305,
+  "fim": 7.789
  },
  {
   "palavra": "Solta",
-  "inicio": 8.361,
-  "fim": 8.627
+  "inicio": 8.048,
+  "fim": 8.393
  },
  {
   "palavra": "uma,",
-  "inicio": 8.741,
-  "fim": 9.083
+  "inicio": 8.497,
+  "fim": 8.808
  },
  {
   "palavra": "prende",
-  "inicio": 9.121,
-  "fim": 9.387
+  "inicio": 8.917,
+  "fim": 9.124
  },
  {
   "palavra": "lá",
-  "inicio": 9.463,
-  "fim": 9.539
+  "inicio": 9.193,
+  "fim": 9.331
  },
  {
   "palavra": "na",
-  "inicio": 9.615,
-  "fim": 9.767
+  "inicio": 9.4,
+  "fim": 9.469
  },
  {
   "palavra": "frente,",
-  "inicio": 9.894,
-  "fim": 10.376
+  "inicio": 9.538,
+  "fim": 10.022
  },
  {
   "palavra": "só",
-  "inicio": 10.474,
-  "fim": 10.588
+  "inicio": 10.171,
+  "fim": 10.309
  },
  {
   "palavra": "depois",
-  "inicio": 10.664,
-  "fim": 11.12
+  "inicio": 10.413,
+  "fim": 10.655
  },
  {
   "palavra": "solta",
-  "inicio": 11.196,
-  "fim": 11.348
+  "inicio": 10.724,
+  "fim": 10.931
  },
  {
   "palavra": "a",
-  "inicio": 11.386,
-  "fim": 11.424
+  "inicio": 10.965,
+  "fim": 11.0
  },
  {
   "palavra": "outra.",
-  "inicio": 11.5,
-  "fim": 11.88
+  "inicio": 11.069,
+  "fim": 11.345
  },
  {
   "palavra": "Ele",
-  "inicio": 12.122,
-  "fim": 12.274
+  "inicio": 11.553,
+  "fim": 11.691
  },
  {
   "palavra": "nunca",
-  "inicio": 12.35,
-  "fim": 12.578
+  "inicio": 11.829,
+  "fim": 12.036
  },
  {
   "palavra": "fica",
-  "inicio": 12.654,
-  "fim": 12.882
+  "inicio": 12.105,
+  "fim": 12.313
  },
  {
   "palavra": "solto.",
-  "inicio": 12.958,
-  "fim": 13.414
+  "inicio": 12.382,
+  "fim": 12.9
  },
  {
   "palavra": "Mas",
-  "inicio": 13.578,
-  "fim": 13.692
+  "inicio": 13.072,
+  "fim": 13.211
  },
  {
   "palavra": "tem",
-  "inicio": 13.768,
-  "fim": 13.844
+  "inicio": 13.28,
+  "fim": 13.349
  },
  {
   "palavra": "um",
-  "inicio": 13.882,
-  "fim": 13.92
+  "inicio": 13.383,
+  "fim": 13.418
  },
  {
   "palavra": "porém:",
-  "inicio": 14.034,
-  "fim": 14.528
+  "inicio": 13.521,
+  "fim": 14.109
  },
  {
   "palavra": "basta",
-  "inicio": 14.63,
-  "fim": 14.832
+  "inicio": 14.178,
+  "fim": 14.454
  },
  {
   "palavra": "soltar",
-  "inicio": 14.87,
-  "fim": 15.136
+  "inicio": 14.489,
+  "fim": 14.799
  },
  {
   "palavra": "as",
-  "inicio": 15.25,
-  "fim": 15.364
+  "inicio": 14.868,
+  "fim": 14.938
  },
  {
   "palavra": "duas",
-  "inicio": 15.44,
-  "fim": 15.668
+  "inicio": 15.007,
+  "fim": 15.214
  },
  {
   "palavra": "por",
-  "inicio": 15.744,
-  "fim": 15.896
+  "inicio": 15.283,
+  "fim": 15.421
  },
  {
   "palavra": "um",
-  "inicio": 15.934,
-  "fim": 15.972
+  "inicio": 15.49,
+  "fim": 15.559
  },
  {
   "palavra": "segundo.",
-  "inicio": 16.048,
-  "fim": 16.732
+  "inicio": 15.628,
+  "fim": 16.112
  },
  {
   "palavra": "Um",
-  "inicio": 16.861,
-  "fim": 16.899
+  "inicio": 16.388,
+  "fim": 16.457
  },
  {
   "palavra": "cara",
-  "inicio": 16.975,
-  "fim": 17.203
+  "inicio": 16.526,
+  "fim": 16.665
  },
  {
   "palavra": "caiu",
-  "inicio": 17.241,
-  "fim": 17.431
+  "inicio": 16.734,
+  "fim": 16.941
  },
  {
   "palavra": "de",
-  "inicio": 17.507,
-  "fim": 17.545
+  "inicio": 16.975,
+  "fim": 17.01
  },
  {
   "palavra": "oitenta",
-  "inicio": 17.583,
-  "fim": 18.039
+  "inicio": 17.114,
+  "fim": 17.424
  },
  {
   "palavra": "metros",
-  "inicio": 18.191,
-  "fim": 18.495
+  "inicio": 17.563,
+  "fim": 17.839
  },
  {
   "palavra": "assim.",
-  "inicio": 18.571,
-  "fim": 19.027
+  "inicio": 17.908,
+  "fim": 18.322
  },
  {
   "palavra": "E",
-  "inicio": 19.125,
-  "fim": 19.163
+  "inicio": 18.53,
+  "fim": 18.599
  },
  {
   "palavra": "você,",
-  "inicio": 19.239,
-  "fim": 19.771
+  "inicio": 18.633,
+  "fim": 19.013
  },
  {
   "palavra": "subia",
-  "inicio": 19.885,
-  "fim": 20.075
+  "inicio": 19.22,
+  "fim": 19.497
  },
  {
   "palavra": "com",
-  "inicio": 20.151,
-  "fim": 20.227
+  "inicio": 19.566,
+  "fim": 19.635
  },
  {
   "palavra": "uma",
-  "inicio": 20.303,
-  "fim": 20.379
+  "inicio": 19.704,
+  "fim": 19.773
  },
  {
   "palavra": "só?",
-  "inicio": 20.455,
-  "fim": 20.835
+  "inicio": 19.842,
+  "fim": 20.118
  },
  {
   "palavra": "Comenta",
-  "inicio": 20.953,
-  "fim": 21.219
+  "inicio": 20.395,
+  "fim": 20.671
  },
  {
   "palavra": "aí,",
-  "inicio": 21.257,
-  "fim": 21.599
+  "inicio": 20.74,
+  "fim": 21.086
  },
  {
   "palavra": "porque",
-  "inicio": 21.713,
-  "fim": 22.207
+  "inicio": 21.189,
+  "fim": 21.707
  }
 ]
