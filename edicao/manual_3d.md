@@ -117,3 +117,8 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 ### Diário — vd032 (05/12) trena
 - `TrenaToy3D.tsx`: vista lateral em corte (esquemática) para "folga = grossura do gancho"; modelo real da trena só na fase `zero`. Câmera perto demais e placa do gancho gigante deixavam ilegível: ESC 0.075, personagem em z=1.5 e x ±1.0–1.25.
 - Fases em bloco contínuo: folga → casos (por fora/por dentro) → zero. Conferido em stills antes do cenas.json.
+
+### Diário — vd033 (06/12) marcha do carro
+- `MarchaToy3D.tsx`: engrenagens desenhadas em código (dentes reais, malha encaixada: fase do dente = π/N, ângulos opostos na razão Ns/Nb); fases primeira/forca/terceira/morreu. Retrato 9:16 pede engrenagens EMPILHADAS (pequena em cima, grande embaixo), não lado a lado.
+- Peso (caixa) pendurado por corda em um tambor no eixo da engrenagem grande mostra força × velocidade sem texto; na 3ª o peso quase não sobe e treme.
+- Personagem: origem no meio do corpo; em fase de engrenagem coloquei abaixo/ao lado da engrenagem (y≈-1.6 a -2.2, z=1.6) para não cortar na borda. Carro: modelo toy_car rotacionado -90° em Y para subir a ladeira (+x), pitch pelo grupo externo.

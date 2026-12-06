@@ -23,6 +23,7 @@ import {TerraToy3D} from './animacoes/TerraToy3D';
 import {BombeiroToy3D} from './animacoes/BombeiroToy3D';
 import {MigToy3D} from './animacoes/MigToy3D';
 import {TrenaToy3D} from './animacoes/TrenaToy3D';
+import {MarchaToy3D} from './animacoes/MarchaToy3D';
 import {FrioToy3D} from './animacoes/FrioToy3D';
 import {Personagem3D} from './animacoes/Personagem3D';
 import {Galeria3D} from './animacoes/Galeria3D';
@@ -30,7 +31,7 @@ import {Galeria3D} from './animacoes/Galeria3D';
 // Teste3D: confere quadros soltos de uma animação sem montar o Short inteiro
 // npx remotion still src/index.ts Teste3D x.png --frame=N --props='{"fase":"completo","dur":180,"eventos":{"tanque":60,"lanca":110}}'
 const Teste3D: React.FC<{nome?: string; fase: string; dur: number; eventos: Record<string, number>; debug?: boolean}> = (p) =>
-  p.nome === 'abrams3d' ? <Abrams3D {...p} /> : p.nome === 'bola3d' ? <Bola3D {...p} /> : p.nome === 'prensa3d' ? <Prensa3D {...p} /> : p.nome === 'gude3d' ? <Gude3D {...p} /> : p.nome === 'bulbo3d' ? <Bulbo3D {...p} /> : p.nome === 'porta3d' ? <Porta3D {...p} /> : p.nome === 'porca3d' ? <Porca3D {...p} /> : p.nome === 'caminhao3d' ? <Caminhao3D {...p} /> : p.nome === 'vertedouro3d' ? <Vertedouro3D {...p} /> : p.nome === 'estrada3d' ? <Estrada3D {...p} /> : p.nome === 'banheiro3d' ? <BanheiroTrem3D {...p} /> : p.nome === 'canhao3d' ? <Canhao3D {...p} /> : p.nome === 'stuka3d' ? <Stuka3D {...p} /> : p.nome === 'tanque3d_v25' ? <TanqueExplode3D {...p} /> : p.nome === 'porco3d' ? <Porco3D {...p} /> : p.nome === 'transito3d' ? <Transito3D {...p} /> : p.nome === 'transitotoy3d' ? <TransitoToy3D {...p} /> : p.nome === 'terratoy3d' ? <TerraToy3D {...p} /> : p.nome === 'friotoy3d' ? <FrioToy3D {...p} /> : p.nome === 'bombeirotoy3d' ? <BombeiroToy3D {...p} /> : p.nome === 'migtoy3d' ? <MigToy3D {...p} /> : p.nome === 'trenatoy3d' ? <TrenaToy3D {...p} /> : p.nome === 'personagem3d' ? <Personagem3D {...p} /> : p.nome === 'galeria3d' ? <Galeria3D {...p} /> : <Reabastece3D {...p} />;
+  p.nome === 'abrams3d' ? <Abrams3D {...p} /> : p.nome === 'bola3d' ? <Bola3D {...p} /> : p.nome === 'prensa3d' ? <Prensa3D {...p} /> : p.nome === 'gude3d' ? <Gude3D {...p} /> : p.nome === 'bulbo3d' ? <Bulbo3D {...p} /> : p.nome === 'porta3d' ? <Porta3D {...p} /> : p.nome === 'porca3d' ? <Porca3D {...p} /> : p.nome === 'caminhao3d' ? <Caminhao3D {...p} /> : p.nome === 'vertedouro3d' ? <Vertedouro3D {...p} /> : p.nome === 'estrada3d' ? <Estrada3D {...p} /> : p.nome === 'banheiro3d' ? <BanheiroTrem3D {...p} /> : p.nome === 'canhao3d' ? <Canhao3D {...p} /> : p.nome === 'stuka3d' ? <Stuka3D {...p} /> : p.nome === 'tanque3d_v25' ? <TanqueExplode3D {...p} /> : p.nome === 'porco3d' ? <Porco3D {...p} /> : p.nome === 'transito3d' ? <Transito3D {...p} /> : p.nome === 'transitotoy3d' ? <TransitoToy3D {...p} /> : p.nome === 'terratoy3d' ? <TerraToy3D {...p} /> : p.nome === 'friotoy3d' ? <FrioToy3D {...p} /> : p.nome === 'bombeirotoy3d' ? <BombeiroToy3D {...p} /> : p.nome === 'migtoy3d' ? <MigToy3D {...p} /> : p.nome === 'trenatoy3d' ? <TrenaToy3D {...p} /> : p.nome === 'marchatoy3d' ? <MarchaToy3D {...p} /> : p.nome === 'personagem3d' ? <Personagem3D {...p} /> : p.nome === 'galeria3d' ? <Galeria3D {...p} /> : <Reabastece3D {...p} />;
 
 export const RemotionRoot: React.FC = () => (
   <>

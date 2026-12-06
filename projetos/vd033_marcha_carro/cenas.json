@@ -1,0 +1,340 @@
+{
+ "_versao": "v1 /animacao 06/12: gancho C; 3D marchatoy3d (primeira, forca, terceira, morreu); clipes Pexels; voz a gerar no /editar",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "morrer",
+  "motor",
+  "primeira",
+  "engrenagem",
+  "força",
+  "velocidade",
+  "terceira",
+  "apaga"
+ ],
+ "musica": "jogo_antigo/animado_humor/fofo_falante_prosensory.mp3",
+ "cta": {
+  "em": "inscreve",
+  "texto": "SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "revisao_pt_ok": "revisor Gemini sem problema grave (0 GRAVES); dono aprovou o roteiro ao seguir com /clipes em 06/12",
+ "creditos_descricao": "Vídeos: Pexels (clipes de apoio). Carro 3D: \"Cartoon Low Poly Car\" by antonmoek (Sketchfab, CC BY). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Engrenagens: animação Viitu Shorts. Música: \"Fofo Falante\" Pro Sensory (CC0).",
+ "excecao_dono": {
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (primeira, força, terceira, morreu)"
+ },
+ "cenas": [
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Todo mundo",
+   "clipe": "pexels_4118586.mp4",
+   "inicio": 0.0,
+   "_parte": "GANCHO",
+   "_sensacao": "vergonha",
+   "_enquadramento": "ROSTO do motorista com olhar de 'opa' (centro = o rosto)",
+   "_funcao": "gancho real: o motorista que deixou o carro morrer (Pexels)",
+   "foley": "carro",
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "sfx_cena": [
+    {
+     "em": "morrer",
+     "arquivo": "assets/sfx/gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3",
+     "db": -2,
+     "dur": 1.4,
+     "desc": "an engine sputtering and dying",
+     "no_clipe": 1.6
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "O motor",
+   "clipe": "pexels_32329385.mp4",
+   "inicio": 3.0,
+   "_parte": "INÍCIO",
+   "_sensacao": "perplexidade",
+   "_enquadramento": "close do motor aberto, em ação (centro = o motor)",
+   "_funcao": "aposta: o motor está bom (Pexels)",
+   "foley": "oficina",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "perfeito",
+     "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
+     "db": -2,
+     "dur": 1.0,
+     "desc": "a metal clank",
+     "no_clipe": 3.8
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "apagou",
+   "clipe": "pexels_35585177.mp4",
+   "inicio": 1.0,
+   "_parte": "INÍCIO",
+   "_sensacao": "suspense",
+   "_enquadramento": "close do ponteiro do painel (centro = o ponteiro)",
+   "_funcao": "aposta: apagou do nada, o painel (Pexels)",
+   "foley": "carro",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "apagou",
+     "arquivo": "assets/sfx/gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3",
+     "db": -2,
+     "dur": 1.4,
+     "desc": "an engine sputtering and dying",
+     "no_clipe": 2.0
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "O segredo",
+   "clipe": "pexels_32329385.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade → ahá",
+   "_funcao": "3D brinquedo: engrenagem pequena (motor) gira a grande; balão 1ª = FORÇA",
+   "foley": "oficina",
+   "animacao": {
+    "nome": "marchatoy3d",
+    "fase": "primeira",
+    "eventos": {
+     "b0": "pequena",
+     "b1": "grande"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -4,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/gen_small_mechanical_gears_turning_with_soft_ratchet_c.mp3",
+      "db": -4,
+      "dur": 1.5,
+      "desc": "small mechanical gears turning with ratchet clicks",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Isso multiplica",
+   "clipe": "pexels_32329385.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "entendimento",
+   "_funcao": "3D: a engrenagem grande levanta o peso: FORÇA ↑ VELOCIDADE ↓",
+   "foley": "oficina",
+   "animacao": {
+    "nome": "marchatoy3d",
+    "fase": "forca",
+    "eventos": {
+     "b1": "força",
+     "b2": "velocidade"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -4,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/gen_small_mechanical_gears_turning_with_soft_ratchet_c.mp3",
+      "db": -4,
+      "dur": 1.5,
+      "desc": "small mechanical gears turning with ratchet clicks",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Mas tem",
+   "clipe": "pexels_32329385.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: as duas engrenagens do mesmo tamanho, o peso não sobe",
+   "foley": "oficina",
+   "animacao": {
+    "nome": "marchatoy3d",
+    "fase": "terceira",
+    "eventos": {
+     "b1": "terceira",
+     "b2": "igualam"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -4,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/gen_small_mechanical_gears_turning_with_soft_ratchet_c.mp3",
+      "db": -4,
+      "dur": 1.5,
+      "desc": "small mechanical gears turning with ratchet clicks",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Sem força",
+   "clipe": "pexels_32329385.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "putz",
+   "_funcao": "3D: carro na ladeira, o personagem reage, o motor apaga",
+   "foley": "carro",
+   "animacao": {
+    "nome": "marchatoy3d",
+    "fase": "morreu",
+    "eventos": {
+     "b0": "extra",
+     "b1": "apaga"
+    },
+    "sfx": [
+     {
+      "arquivo": "assets/sfx/cc0/whoosh_fs830856.ogg",
+      "db": -4,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3",
+      "db": -3,
+      "dur": 1.6,
+      "desc": "an engine sputtering and dying",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Quem entendeu",
+   "clipe": "pexels_4612660.mp4",
+   "inicio": 2.0,
+   "_parte": "CTA",
+   "_sensacao": "orgulho",
+   "_enquadramento": "ROSTO sorrindo ao volante (centro = o rosto)",
+   "_funcao": "CTA-ponte (elogio): quem entendeu sai na frente (Pexels)",
+   "foley": "carro",
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "entendeu",
+     "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
+     "db": -3,
+     "dur": 1.0,
+     "desc": "a metal clank",
+     "no_clipe": 2.8
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Se inscreve",
+   "clipe": "pexels_4707185.mp4",
+   "inicio": 1.5,
+   "_parte": "CTA",
+   "_sensacao": "alívio",
+   "_enquadramento": "a MÃO engatando a marcha, números 1–6 (centro = a mão e a manopla)",
+   "_funcao": "CTA: a mão no câmbio, sem passar vergonha (Pexels)",
+   "foley": "carro",
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "inscreve",
+     "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
+     "db": -3,
+     "dur": 1.0,
+     "desc": "a metal clank",
+     "no_clipe": 2.3
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "porque",
+   "clipe": "pexels_4118586.mp4",
+   "inicio": 0.0,
+   "_parte": "FINAL",
+   "_sensacao": "vergonha",
+   "_enquadramento": "ROSTO do motorista (mesmo quadro do gancho)",
+   "_funcao": "loop: volta ao gancho",
+   "foley": "carro",
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}
