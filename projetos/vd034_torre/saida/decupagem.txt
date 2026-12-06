@@ -1,13 +1,13 @@
 # Decupagem vd034_torre — formato erro_perigo — música estilo_jogos/acao_mega_man/megasong.mp3
 1. 0.0-2.7s [GANCHO] "Um vacilo" — pexels_33089559.mp4 @0.5s — gancho real: homem no alto da torre, pernas no vazio (Pexels, Erasmo Feijoli) — sons: ['gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3 @1.2s']
-2. 2.7-5.6s [INÍCIO] "Esse" — pixabay_58484.mp4 @22s — aposta: quebra de escala, o cara pequenininho lá no topo (Pixabay, N4DRR) — sons: ['whoosh_grave.mp3 @23.6s']
+2. 2.7-5.6s [INÍCIO] "Esse" — pexels_35756713.mp4 @12.3s — aposta: aflição pelo ângulo — você no lugar dele, pernas no vazio (Pexels, Alejandro De Roa) — sons: ['whoosh_grave.mp3 @23.6s']
 3. 5.6-8.0s [MEIO] "O segredo" — pexels_1249414.mp4 @0.5s — resposta começa: o cinto com a corda de verdade (Pexels, Ulrich Scharwächter) — sons: ['gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3 @1.5s']
 4. 8.0-11.6s [MEIO] "Solta uma" — 3D torretoy3d — 3D: personagem do canal dentro da torre solta o gancho 1, leva pra frente e PRENDE (verde, balão PRESO ✓); só depois solta o 2 (balão AGORA SOLTA) — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'assets/sfx/gen_a_steel_carabiner_snapping_shut_single_sharp_metal.mp3', 'assets/sfx/gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3']
 5. 11.6-13.1s [MEIO] "Ele nunca" — 3D torretoy3d — 3D: os dois ganchos verdes presos piscando, joinha, câmera em órbita (balão SEMPRE 1 PRESO) — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'assets/sfx/gen_a_steel_carabiner_snapping_shut_single_sharp_metal.mp3']
 6. 13.1-16.4s [MEIO] "Mas tem" — 3D torretoy3d — 3D: «Mas» colado — câmera fecha e treme, ele tira OS DOIS ganchos da barra (vermelhos, balão ✗ DOIS SOLTOS) — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'assets/sfx/gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3']
-7. 16.4-18.5s [MEIO] "Um cara" — 3D torretoy3d — 3D: chicote pra trás até a torre inteira, régua amarela até ele e balão 80 m — a queda NUNCA aparece — sons: ['biblioteca_sfx/02_transicoes_sutis/whip.mp3', 'biblioteca_sfx/01_gancho_impacto/boom.mp3']
-8. 18.5-21.2s [CTA] "E você" — pexels_5916192.mp4 @3.0s — CTA-ponte pergunta: o espectador se vê no lugar dele (Pexels, Tima Miroshnichenko) — sons: ['gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3 @3.8s']
-9. 21.2-21.7s [FINAL] "porque" — pexels_33089559.mp4 @0.5s — loop: mesmo quadro da cena 1 (emenda «…porque um vacilo lá em cima…») — sons: []
+7. 16.4-18.5s [MEIO] "Um cara" — 3D torretoy3d — 3D: chicote pra trás até a torre inteira, régua amarela até ele e balão 80 m — a queda NUNCA aparece — sons: ['biblioteca_sfx/02_transicoes_sutis/whip.mp3', 'biblioteca_sfx/01_gancho_impacto/boom.mp3', 'biblioteca_sfx/03_foley_textura/vento_queda_livre.mp3']
+8. 18.5-21.2s [CTA] "E você" — pexels_18575679.mp4 @1.5s — CTA-ponte pergunta: o espectador na beira, olhando o vão (Pexels, Aleks Magnusson) — sons: ['gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3 @3.8s']
+9. 21.2-21.7s [FINAL] "porque" — pexels_33089559.mp4 @0.27s — loop: mesmo quadro da cena 1 (emenda «…porque um vacilo lá em cima…») — sons: []
 
 ## OUVIDO (earshot)
 ⚠️ cena 1: gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3 — pedido "a tiny metallic tick of a steel hook" → plausible (z 2.9); soa como: a bicycle bell, a triangle hit
@@ -22,4 +22,5 @@
 ⚠️ cena 6: gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3 — pedido "a steel carabiner gate opening" → plausible (z 2.9); soa como: an old typewriter, coins dropping
 ⚠️ cena 7: whip.mp3 — pedido "a fast whip whoosh" → plausible (z 2.6); soa como: a can opening, a wooden block hit
 ⚠️ cena 7: boom.mp3 — pedido "a deep cinematic boom" → plausible (z 2.6); soa como: a kick drum, a sub bass drop
+⚠️ cena 7: vento_queda_livre.mp3 — pedido "wind rushing past a falling body" → plausible (z 2.9); soa como: a gust of wind rushing past, a fast whoosh
 ⚠️ cena 8: gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3 — pedido "a tiny metallic tick of a steel hook" → plausible (z 2.9); soa como: a bicycle bell, a triangle hit
