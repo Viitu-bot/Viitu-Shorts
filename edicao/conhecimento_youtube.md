@@ -49,3 +49,16 @@ algo daqui no conselho, citar o grau. Atualizar quando sair mudança (data + fon
 Fontes: TechCrunch (2023/08/25 "YouTube demystifies the Shorts algorithm"; 2025/03/26 "changing how Shorts views are
 counted"); blog.youtube "Engaged views explained"; ajuda do YouTube 15424877, 6013276, 13486873; Search Engine Journal e
 Social Media Today (07/2025, inauthentic content); vidIQ/Buffer (terceiros).
+
+## 6. Normas: conteúdo perigoso (06/12) — trava `viitu.normas` (roteiro_lint + pacote)
+OFICIAL (support.google.com/youtube/answer/2801964 · /6345162 · /6162278, lido 06/12):
+- Proibido o que INCENTIVA atividade perigosa com risco real de ferimento grave (desafios, pegadinhas, acrobacias).
+- Exceção educativa/documental/científica (EDSA): o contexto tem de estar NA IMAGEM ou NO ÁUDIO; título/descrição
+  sozinhos não bastam; "não tente em casa" sozinho não é contexto (tem de explicar o risco ou o preparo).
+- Menor de idade em risco (acrobacia, desafio, pegadinha): proibido, sem exceção educativa.
+- Anúncio: acrobacia leve em ambiente PROFISSIONAL e controlado = anúncio pleno; amadora/descontrolada = limitado.
+CANAL (hipótese, falta confirmar "Restrições" no Studio): vd024 "Pulou do caminhão a 80 km/h" 26 views em 27 h, 92% do
+tempo de inscritos; vd021 "Ele enfiou o dedo na serra ligada" ~0–1 view em 3 h. Profissional em ambiente controlado
+passou bem: "7.600 m sem paraquedas" 15,7 mil, "meio milhão de volts" 12,6 mil (API 06/12).
+→ Regra prática: título e gancho contam o MECANISMO/SEGURANÇA (o porquê), nunca a façanha imitável; parte do corpo em
+risco + verbo de ação = barra.

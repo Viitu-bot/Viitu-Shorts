@@ -22,6 +22,14 @@ def conferir(projeto: str) -> int:
         print("❌ VÍDEO mais velho que o cenas.json (rodar o final de novo)")
         ok = False
     if ok:
+        from viitu import normas                         # dono 06/12: título que quebra norma do YouTube não sai
+        e_n, a_n = normas.checar_projeto(projeto)
+        for a in a_n:
+            print(f"⚠️  NORMAS: {a}")
+        for e in e_n:
+            print(f"❌ NORMAS: {e}")
+        ok = not e_n
+    if ok:
         print("✅ PACOTE COMPLETO — enviar os 3 de uma vez (SendUserFile com os 3 caminhos):")
         for nome, arq in itens:
             print(f"   {nome}: {arq}")

@@ -209,6 +209,11 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
                                f"{m_[0] - r[-1] - 1} batida(s) de enchimento — o «Mas» vem COLADO na resposta (§0d).")
                 if m_[0] < r[0]:
                     err.append("MAPA: o MAS vem antes de qualquer RESPOSTA.")
+    # NORMAS DO YOUTUBE (dono 06/12): o gancho não pode ser ato perigoso imitável contado como façanha
+    from viitu import normas
+    e_n, a_n = normas.checar(linhas[0], "gancho (1ª fala)")
+    err += [f"NORMAS: {x}" for x in e_n]
+    av += [f"NORMAS: {x}" for x in a_n]
     return err, av, info
 
 
