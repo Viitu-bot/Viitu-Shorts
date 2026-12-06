@@ -48,7 +48,7 @@
    "sfx_cena": [
     {
      "arquivo": "assets/sfx/gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3",
-     "db": -8,
+     "db": 0,
      "dur": 0.6,
      "desc": "a tiny metallic tick of a steel hook",
      "em": "cima",
@@ -116,7 +116,7 @@
    "sfx_cena": [
     {
      "arquivo": "assets/sfx/gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3",
-     "db": -10,
+     "db": -1,
      "dur": 0.8,
      "desc": "a steel carabiner gate clack",
      "em": "corda",
@@ -156,14 +156,14 @@
      },
      {
       "arquivo": "assets/sfx/gen_a_steel_carabiner_snapping_shut_single_sharp_metal.mp3",
-      "db": -8,
+      "db": 0,
       "dur": 0.6,
       "desc": "a steel carabiner snapping shut",
       "evento": "b0"
      },
      {
       "arquivo": "assets/sfx/gen_a_steel_carabiner_gate_opening_short_metal_clack.mp3",
-      "db": -9,
+      "db": -1,
       "dur": 0.6,
       "desc": "a steel carabiner gate opening",
       "evento": "b1"
@@ -172,10 +172,10 @@
     "cortes": [
      {
       "em": "só depois",
-      "zoom": 1.25,
+      "zoom": 1.12,
       "foco": [
        0.5,
-       0.5
+       0.4
       ]
      }
     ]
@@ -252,7 +252,7 @@
    },
    "marca_erro": "x",
    "marca_em": "duas",
-   "legenda_y": 1340
+   "legenda_y": 1520
   },
   {
    "em": "Um cara",
@@ -315,7 +315,7 @@
    "sfx_cena": [
     {
      "arquivo": "assets/sfx/gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3",
-     "db": -10,
+     "db": -1,
      "dur": 0.6,
      "desc": "a tiny metallic tick of a steel hook",
      "em": "subia",

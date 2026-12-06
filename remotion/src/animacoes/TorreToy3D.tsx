@@ -176,7 +176,7 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     cam = [wx(cx + interpolate(k, [0, 1], [-0.5, 0.25])), YP + interpolate(k, [0, 1], [1.6, 1.3]), ZF + interpolate(k, [0, 1], [5.0, 3.9])];
     alvo = [wx(cx + 0.15), YP + 0.5, ZC];
     baloes.push({txt: 'PRESO ✓', f0: b0, w: new THREE.Vector3(wx(XA1), YB + 0.15, ZF), cor: 'g', tam: 1.25});
-    baloes.push({txt: 'AGORA SOLTA', f0: b1, w: new THREE.Vector3(wx(XB0), YB + 0.15, ZF), cor: 'a', tam: 1.05});
+    baloes.push({txt: 'AGORA SOLTA', f0: b1, w: new THREE.Vector3(wx(XB0 + 0.22), YB + 0.15, ZF), cor: 'a', tam: 1.05});
   } else if (fase === 'preso') {
     // os dois presos; ele vira a cabeça pra câmera e faz joinha; a câmera abre em órbita pro outro lado
     const b1 = e('b1', Math.round(dur * 0.3));
@@ -208,7 +208,7 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     const k = T(0, dur);
     cam = [wx(cx + interpolate(k, [0, 1], [1.6, 0.3])), YP + interpolate(k, [0, 1], [1.05, 1.3]), ZF + interpolate(k, [0, 1], [3.6, 3.5])];
     alvo = [wx(cx + 0.05), YP + 0.8, ZC];
-    baloes.push({txt: '✗ DOIS SOLTOS', f0: b1, w: new THREE.Vector3(wx(0.3), YB + 0.25, ZF), cor: 'v', tam: 1.15});
+    baloes.push({txt: '✗ DOIS SOLTOS', f0: b1, w: new THREE.Vector3(wx(0.3), YB - 0.22, ZF), cor: 'v', tam: 1.15});
   } else if (fase === 'regua') {
     // chicote pra trás: a torre inteira (80 m) com a régua; ele lá em cima com os ganchos soltos (nunca a queda)
     const b1 = e('b1', Math.round(dur * 0.35));
