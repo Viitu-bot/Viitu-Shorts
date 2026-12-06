@@ -138,8 +138,8 @@ export const MarchaToy3D: React.FC<{fase: string; dur: number; eventos: Record<s
   const yCar = Math.tan(ALFA) * xCar;
   const tremor = f > tPara - 14 ? Math.sin(f * 1.9) * 0.025 * Math.max(0, 1 - (f - tPara) / 24) : 0;
   if (fase === 'morreu') {
-    cam = [interpolate(k, [0, 1], [-0.2, 0.2]), 0.55, interpolate(k, [0, 1], [8.8, 7.6])]; alvo = [-0.1, 0.35, 0];
-    persPos = [0.95, 0.0, 1.4];
+    cam = [interpolate(k, [0, 1], [-0.1, 0.25]), 0.45, interpolate(k, [0, 1], [10.6, 9.4])]; alvo = [-0.05, 0.3, 0];
+    persPos = [1.15, 0.0, 1.4];
     pose = {'RightArm': [-2.5 + sh * 0.08, 0, -0.5], 'RightForeArm': [-0.9, 0, 0], 'LeftArm': [-2.5 + sh * 0.08, 0, 0.5], 'LeftForeArm': [-0.9, 0, 0]};
     baloes.push({txt: 'SEM FORÇA EXTRA', f0: e('b0', 6), w: new THREE.Vector3(-0.1, 1.9, 0.6), cor: 'a', tam: 0.95});
     baloes.push({txt: 'MOTOR APAGOU', f0: e('b1', tPara), w: new THREE.Vector3(-0.1, 1.5, 0.6), cor: 'v', tam: 1.0});

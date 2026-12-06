@@ -1030,5 +1030,21 @@
    "a wooden knock",
    "a wooden block hit"
   ]
+ },
+ "gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3|1796518205366103445|an engine sputtering and dying": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "a motorcycle revving",
+   "a power drill"
+  ]
+ },
+ "gen_small_mechanical_gears_turning_with_soft_ratchet_c.mp3|1796518084378233020|small mechanical gears turning with ratchet clicks": {
+  "verdict": "strong",
+  "z": 4.4,
+  "parece": [
+   "a ratchet clicking",
+   "coins dropping"
+  ]
  }
 }

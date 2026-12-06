@@ -483,5 +483,15 @@
   "id": 5041,
   "nome": "SculpTunes - HHDoors - Household Doors and furnitures/HHDoors - Window Wooden Shutter Open and close - Close Perspective XY.mp3",
   "nota": 0.367
+ },
+ "car driving by on asphalt": {
+  "id": 7193,
+  "nome": "InMotionAudio - Car Interior Driving Ambience/VEHCar_TownDrivingAmbience06_InMotionAudio_CarInteriorDrivingAmbience.mp3",
+  "nota": 0.099
+ },
+ "car tires rolling on asphalt": {
+  "id": 2727,
+  "nome": "Pole Position - Skids & Screeches Tarmac/Skids_Tarmac_t5_exterior_rolling_with_flat_tire_RSM191_XY_handheld.mp3",
+  "nota": 0.129
  }
 }
