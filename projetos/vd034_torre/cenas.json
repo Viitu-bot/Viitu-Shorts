@@ -1,5 +1,5 @@
 {
- "_versao": "v1 06/12: storyboard aprovado; 3D torretoy3d (torre real CC BY + personagem com 2 ganchos)",
+ "_versao": "v2 06/12: dono trocou cena 2 e CTA por POV de aflição, queda no 3D, loop emendado (#41)",
  "formato": "erro_perigo",
  "impacto_em": [
   "Mas tem"
@@ -20,7 +20,7 @@
   "texto": "💬 COMENTA"
  },
  "cta_tipo": "pergunta",
- "creditos_descricao": "Vídeos: Erasmo Feijoli, Ulrich Scharwächter e Tima Miroshnichenko (Pexels); N4DRR (Pixabay). Modelo 3D da torre: \"telecom tower\" por unmanned.lifemail (Sketchfab, CC BY 4.0). Música: \"Megasong\" por Emma_MA (CC0).",
+ "creditos_descricao": "Vídeos: Erasmo Feijoli, Ulrich Scharwächter, Alejandro De Roa e Aleks Magnusson (Pexels). Modelo 3D da torre: \"telecom tower\" por unmanned.lifemail (Sketchfab, CC BY 4.0). Música: \"Megasong\" por Emma_MA (CC0).",
  "permissoes": [],
  "cenas": [
   {
@@ -58,26 +58,18 @@
   },
   {
    "em": "Esse",
-   "clipe": "pixabay_58484.mp4",
-   "inicio": 22,
+   "clipe": "pexels_35756713.mp4",
+   "inicio": 0.3,
    "som_original": false,
    "revisao": "manual",
    "_parte": "INÍCIO",
-   "_sensacao": "espanto + riso",
-   "_enquadramento": "ação: o operário minúsculo de pé na plataforma da torre vermelha, floresta lá embaixo",
-   "_funcao": "aposta: quebra de escala, o cara pequenininho lá no topo (Pixabay, N4DRR)",
+   "_sensacao": "aflição",
+   "_enquadramento": "ação: POV no alto da torre, as pernas balançando no vazio, o rio do cânion lá embaixo",
+   "_funcao": "aposta: aflição pelo ângulo — você no lugar dele, pernas no vazio (Pexels, Alejandro De Roa)",
    "foley": "vento_alto",
-   "foco": [
-    0.27,
-    0.4
-   ],
-   "alvo": [
-    0.25,
-    0.23
-   ],
    "zoom": [
     1.0,
-    1.14
+    1.12
    ],
    "sfx_cena": [
     {
@@ -88,6 +80,10 @@
      "em": "topo",
      "no_clipe": 23.6
     }
+   ],
+   "alvo": [
+    0.5,
+    0.45
    ]
   },
   {
@@ -300,26 +296,23 @@
   },
   {
    "em": "E você",
-   "clipe": "pexels_5916192.mp4",
-   "inicio": 3.0,
+   "clipe": "pexels_18575679.mp4",
+   "inicio": 1.5,
    "som_original": false,
    "revisao": "manual",
    "_parte": "CTA",
-   "_sensacao": "provocação (espelho)",
-   "_enquadramento": "rapaz de cinto olhando PRA CIMA, segurando a corda (rosto no terço de cima)",
-   "_funcao": "CTA-ponte pergunta: o espectador se vê no lugar dele (Pexels, Tima Miroshnichenko)",
+   "_sensacao": "vertigem (espelho)",
+   "_enquadramento": "ação: POV na beira do prédio, a câmera mergulha das pernas pro vão até a rua",
+   "_funcao": "CTA-ponte pergunta: o espectador na beira, olhando o vão (Pexels, Aleks Magnusson)",
    "foley": "vento_alto",
    "alvo": [
-    0.62,
-    0.3
+    0.5,
+    0.45
    ],
    "zoom": [
     1.0,
-    1.14
+    1.1
    ],
-   "marca_auto": {
-    "texto": "rope"
-   },
    "sfx_cena": [
     {
      "arquivo": "assets/sfx/gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3",
