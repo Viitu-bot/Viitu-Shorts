@@ -59,7 +59,7 @@
   {
    "em": "Esse",
    "clipe": "pexels_35756713.mp4",
-   "inicio": 0.3,
+   "inicio": 12.3,
    "som_original": false,
    "revisao": "manual",
    "_parte": "INÍCIO",
@@ -68,8 +68,8 @@
    "_funcao": "aposta: aflição pelo ângulo — você no lugar dele, pernas no vazio (Pexels, Alejandro De Roa)",
    "foley": "vento_alto",
    "zoom": [
-    1.0,
-    1.12
+    1.25,
+    1.38
    ],
    "sfx_cena": [
     {
@@ -83,7 +83,7 @@
    ],
    "alvo": [
     0.5,
-    0.45
+    0.35
    ]
   },
   {
@@ -311,7 +311,7 @@
    ],
    "zoom": [
     1.0,
-    1.1
+    1.13
    ],
    "sfx_cena": [
     {
