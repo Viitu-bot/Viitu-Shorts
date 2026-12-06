@@ -230,10 +230,10 @@ export const TorreToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     const pb = T(b0 - 4, b0 + 14);
     const Cy = YP + 0.85 - quedaY;
     cam = [wx(cx) + interpolate(pb, [0, 1], [-0.3, -3.2]), Cy + interpolate(pb, [0, 1], [0.45, 1.0]) + Math.min(quedaY * 0.25, 3), ZF + quedaZ + interpolate(pb, [0, 1], [3.5, 9])];
-    alvo = [wx(cx) - 0.2 * pb, Cy - 0.05 + Math.min(quedaY * 0.18, 2.2), ZC + quedaZ];
+    alvo = [wx(cx) - 0.2 * pb, Cy + 0.1 + Math.min(quedaY * 0.05, 0.6), ZC + quedaZ];
     regua = 1;
     treme = 0.3 + 0.5 * pb;
-    baloes.push({txt: '80 m', f0: b1, w: new THREE.Vector3(wx(cx) - 2.2, Cy + 1.2 + Math.min(quedaY * 0.18, 2.2), ZF + quedaZ + 0.6), cor: 'v', tam: 1.5});
+    baloes.push({txt: '80 m', f0: b1, w: new THREE.Vector3(wx(cx) - 2.2, Cy + 1.2 + Math.min(quedaY * 0.05, 0.6), ZF + quedaZ + 0.6), cor: 'v', tam: 1.5});
   }
   if (fase === 'teste') {
     cam = [wx((eventos.cx ?? 0) / 100), YP + (eventos.cy ?? 140) / 100, ZF + (eventos.cz ?? 450) / 100];

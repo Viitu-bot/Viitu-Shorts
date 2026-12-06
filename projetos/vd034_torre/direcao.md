@@ -5,7 +5,7 @@ Música: `estilo_jogos/acao_mega_man/megasong.mp3` · CTA: pergunta
 | # | Tempo | Fala começa em | Emoção | Função | Imagem | Marca | Balões | Som |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 0.0 s | «Um vacilo» | frio na barriga | gancho real: homem no alto da torre, pernas no vazio (Pexels, Erasmo Feijoli) | pexels_33089559.mp4 | seta | — | a tiny metallic tick of a steel hook, foley vento_alto |
-| 2 | 2.7 s | «Esse» | aflição | aposta: aflição pelo ângulo — você no lugar dele, pernas no vazio (Pexels, Alejandro De Roa) | pexels_35756713.mp4 | círculo | — | a deep wind gust whoosh, foley vento_alto |
+| 2 | 2.7 s | «Esse» | aflição | aposta: aflição pelo ângulo — você no lugar dele, pernas no vazio (Pexels, Alejandro De Roa) | pexels_35756713.mp4 | seta | — | a deep wind gust whoosh, foley vento_alto |
 | 3 | 5.6 s | «O segredo» | curiosidade → ahá | resposta começa: o cinto com a corda de verdade (Pexels, Ulrich Scharwächter) | pexels_1249414.mp4 | seta | — | a steel carabiner gate clack, foley vento_alto |
 | 4 | 8.0 s | «Solta uma» | entendimento | 3D: personagem do canal dentro da torre solta o gancho 1, leva pra frente e PRENDE (verde, balão PRESO ✓); só depois solta o 2 (balão AGORA SOLTA) | 3D torretoy3d/troca | — | b0=prende, b1=só | a soft air whoosh, a steel carabiner snapping shut, foley vento_alto |
 | 5 | 11.6 s | «Ele nunca» | alívio | 3D: os dois ganchos verdes presos piscando, joinha, câmera em órbita (balão SEMPRE 1 PRESO) | 3D torretoy3d/preso | — | b1=nunca | a soft air whoosh, a steel carabiner snapping shut, foley vento_alto |
