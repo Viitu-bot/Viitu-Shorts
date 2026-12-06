@@ -1,5 +1,5 @@
 # Decupagem vd033_marcha_carro — formato por_dentro — música jogo_antigo/animado_humor/fofo_falante_prosensory.mp3
-1. 0.0-2.4s [GANCHO] "Todo mundo" — pexels_4118586.mp4 @1.0s — gancho real: o motorista que deixou o carro morrer (Pexels) — sons: ['gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3 @2.0s']
+1. 0.0-2.4s [GANCHO] "Todo mundo" — pexels_4118586.mp4 @0.0s — gancho real: o motorista que deixou o carro morrer (Pexels) — sons: ['gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3 @1.6s']
 2. 2.4-3.8s [INÍCIO] "O motor" — pexels_32329385.mp4 @3.0s — aposta: o motor está bom (Pexels) — sons: ['cadeira_metal_porta.mp3 @3.8s']
 3. 3.8-5.5s [INÍCIO] "apagou" — pexels_35585177.mp4 @1.0s — aposta: apagou do nada, o painel (Pexels) — sons: ['gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3 @2.0s']
 4. 5.5-9.7s [MEIO] "O segredo" — 3D marchatoy3d — 3D brinquedo: engrenagem pequena (motor) gira a grande; balão 1ª = FORÇA — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/gen_small_mechanical_gears_turning_with_soft_ratchet_c.mp3', 'biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3']
@@ -8,7 +8,7 @@
 7. 15.9-18.6s [MEIO] "Sem força" — 3D marchatoy3d — 3D: carro na ladeira, o personagem reage, o motor apaga — sons: ['assets/sfx/cc0/whoosh_fs830856.ogg', 'assets/sfx/gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3', 'biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3']
 8. 18.6-20.3s [CTA] "Quem entendeu" — pexels_4612660.mp4 @2.0s — CTA-ponte (elogio): quem entendeu sai na frente (Pexels) — sons: ['cadeira_metal_porta.mp3 @2.8s']
 9. 20.3-22.2s [CTA] "Se inscreve" — pexels_4707185.mp4 @1.5s — CTA: a mão no câmbio, sem passar vergonha (Pexels) — sons: ['cadeira_metal_porta.mp3 @2.3s']
-10. 22.2-22.9s [FINAL] "porque" — pexels_4118586.mp4 @1.0s — loop: volta ao gancho — sons: []
+10. 22.2-22.9s [FINAL] "porque" — pexels_4118586.mp4 @0.0s — loop: volta ao gancho — sons: []
 
 ## OUVIDO (earshot)
 ✅ cena 1: gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3 — pedido "an engine sputtering and dying" → strong (z 3.4)

@@ -31,7 +31,7 @@
    "revisao": "manual",
    "em": "Todo mundo",
    "clipe": "pexels_4118586.mp4",
-   "inicio": 0.0,
+   "inicio": 0.4,
    "_parte": "GANCHO",
    "_sensacao": "vergonha",
    "_enquadramento": "ROSTO do motorista com olhar de 'opa' (centro = o rosto)",
@@ -39,7 +39,7 @@
    "foley": "carro",
    "alvo": [
     0.5,
-    0.3
+    0.4
    ],
    "zoom": [
     1.0,
@@ -52,7 +52,7 @@
      "db": -15,
      "dur": 1.0,
      "desc": "an engine sputtering and dying",
-     "no_clipe": 1.6
+     "no_clipe": 2.0
     }
    ]
   },
@@ -369,7 +369,7 @@
    "revisao": "manual",
    "em": "porque",
    "clipe": "pexels_4118586.mp4",
-   "inicio": 0.0,
+   "inicio": 0.4,
    "_parte": "FINAL",
    "_sensacao": "vergonha",
    "_enquadramento": "ROSTO do motorista (mesmo quadro do gancho)",
