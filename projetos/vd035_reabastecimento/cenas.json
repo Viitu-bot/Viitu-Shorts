@@ -206,7 +206,7 @@
     "fase": "encaixe",
     "eventos": {
      "b0": "Encaixou",
-     "b1": "segundo"
+     "b1": "tanque"
     },
     "sfx": [
      {
@@ -249,7 +249,7 @@
     "fase": "vacilo",
     "eventos": {
      "b0": "vacilar",
-     "b1": "batem"
+     "b1": "eles"
     },
     "sfx": [
      {
@@ -293,8 +293,8 @@
     "fase": "palomares",
     "eventos": {
      "b0": "batida",
-     "b1": "bombas",
-     "b2": "Espanha"
+     "b1": "derrubou",
+     "b2": "atômicas"
     },
     "sfx": [
      {

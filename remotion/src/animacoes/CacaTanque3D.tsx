@@ -252,7 +252,7 @@ export const CacaTanque3D: React.FC<{fase: string; dur: number; eventos: Record<
     fogo = f >= b0 ? T(b0, b0 + 10, false) : 0;
     kcVis = f < b0 + 4;
     // 4 bombas soltam do B-52 e caem; 2 abrem paraquedas
-    const solta = b1 - 16;
+    const solta = b1 + 2;
     if (f >= solta) {
       const t = (f - solta) / fps;
       const p0 = new THREE.Vector3(0, interpolate(1, [0, 1], [-8.5, -8.5]) - 160 * ((solta - b0) / (dur - b0)) ** 2 - 4, 18 + 10 * ((solta - b0) / (dur - b0)));
@@ -269,7 +269,7 @@ export const CacaTanque3D: React.FC<{fase: string; dur: number; eventos: Record<
     alvo = new THREE.Vector3(0, interpolate(costa, [0, 1], [-10, yb - 9]), interpolate(costa, [0, 1], [20, 26]));
     treme = T(b0, b0 + 2, false) * (1 - T(b0 + 8, b0 + 22, false));
     baloes.push({txt: '1966', f0: 2, f1: b0 + 6, s: [0.5, 0.17], cor: 'a', tam: 1.3});
-    baloes.push({txt: '4 BOMBAS ATÔMICAS', f0: b1 - 2, f1: b2, s: [0.5, 0.18], cor: 'v', tam: 1.0});
+    baloes.push({txt: '4 BOMBAS ATÔMICAS', f0: b1 + 4, f1: b2, s: [0.5, 0.18], cor: 'v', tam: 1.0});
     baloes.push({txt: 'ESPANHA', f0: b2, s: [0.5, 0.18], cor: 'a', tam: 1.3});
   }
 
