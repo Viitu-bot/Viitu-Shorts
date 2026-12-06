@@ -49,7 +49,7 @@
     {
      "em": "morrer",
      "arquivo": "assets/sfx/gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3",
-     "db": -7,
+     "db": -9,
      "dur": 1.4,
      "desc": "an engine sputtering and dying",
      "no_clipe": 1.6
@@ -289,8 +289,8 @@
      },
      {
       "arquivo": "assets/sfx/gen_engine_stall_rough_engine_rumble_that_shudders_and.mp3",
-      "db": -7,
-      "dur": 1.6,
+      "db": -12,
+      "dur": 1.2,
       "desc": "an engine sputtering and dying",
       "evento": "b1"
      },
@@ -327,7 +327,7 @@
     {
      "em": "entendeu",
      "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
-     "db": -8,
+     "db": -12,
      "dur": 1.0,
      "desc": "a metal clank",
      "no_clipe": 2.8
