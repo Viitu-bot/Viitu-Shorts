@@ -1,0 +1,362 @@
+[
+ {
+  "palavra": "Todo",
+  "inicio": 0.0,
+  "fim": 0.221
+ },
+ {
+  "palavra": "mundo",
+  "inicio": 0.295,
+  "fim": 0.516
+ },
+ {
+  "palavra": "já",
+  "inicio": 0.59,
+  "fim": 0.663
+ },
+ {
+  "palavra": "deixou",
+  "inicio": 0.737,
+  "fim": 0.958
+ },
+ {
+  "palavra": "o",
+  "inicio": 0.995,
+  "fim": 1.032
+ },
+ {
+  "palavra": "carro",
+  "inicio": 1.106,
+  "fim": 1.253
+ },
+ {
+  "palavra": "morrer",
+  "inicio": 1.327,
+  "fim": 1.621
+ },
+ {
+  "palavra": "na",
+  "inicio": 1.695,
+  "fim": 1.769
+ },
+ {
+  "palavra": "subida.",
+  "inicio": 1.843,
+  "fim": 2.322
+ },
+ {
+  "palavra": "O",
+  "inicio": 2.405,
+  "fim": 2.441
+ },
+ {
+  "palavra": "motor",
+  "inicio": 2.478,
+  "fim": 2.773
+ },
+ {
+  "palavra": "tava",
+  "inicio": 2.847,
+  "fim": 2.994
+ },
+ {
+  "palavra": "perfeito",
+  "inicio": 3.077,
+  "fim": 3.519
+ },
+ {
+  "palavra": "e",
+  "inicio": 3.602,
+  "fim": 3.676
+ },
+ {
+  "palavra": "apagou",
+  "inicio": 3.75,
+  "fim": 4.044
+ },
+ {
+  "palavra": "mesmo",
+  "inicio": 4.118,
+  "fim": 4.413
+ },
+ {
+  "palavra": "assim,",
+  "inicio": 4.487,
+  "fim": 4.855
+ },
+ {
+  "palavra": "do",
+  "inicio": 4.929,
+  "fim": 5.003
+ },
+ {
+  "palavra": "nada.",
+  "inicio": 5.076,
+  "fim": 5.445
+ },
+ {
+  "palavra": "O",
+  "inicio": 5.528,
+  "fim": 5.601
+ },
+ {
+  "palavra": "segredo",
+  "inicio": 5.712,
+  "fim": 6.044
+ },
+ {
+  "palavra": "tá",
+  "inicio": 6.117,
+  "fim": 6.265
+ },
+ {
+  "palavra": "na",
+  "inicio": 6.338,
+  "fim": 6.412
+ },
+ {
+  "palavra": "primeira",
+  "inicio": 6.495,
+  "fim": 6.716
+ },
+ {
+  "palavra": "marcha:",
+  "inicio": 6.79,
+  "fim": 7.38
+ },
+ {
+  "palavra": "uma",
+  "inicio": 7.453,
+  "fim": 7.527
+ },
+ {
+  "palavra": "engrenagem",
+  "inicio": 7.601,
+  "fim": 8.043
+ },
+ {
+  "palavra": "pequena",
+  "inicio": 8.117,
+  "fim": 8.632
+ },
+ {
+  "palavra": "gira",
+  "inicio": 8.715,
+  "fim": 8.863
+ },
+ {
+  "palavra": "uma",
+  "inicio": 8.936,
+  "fim": 9.084
+ },
+ {
+  "palavra": "grande.",
+  "inicio": 9.158,
+  "fim": 9.637
+ },
+ {
+  "palavra": "Isso",
+  "inicio": 9.747,
+  "fim": 9.968
+ },
+ {
+  "palavra": "multiplica",
+  "inicio": 10.051,
+  "fim": 10.383
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.457,
+  "fim": 10.53
+ },
+ {
+  "palavra": "força,",
+  "inicio": 10.641,
+  "fim": 11.046
+ },
+ {
+  "palavra": "mas",
+  "inicio": 11.157,
+  "fim": 11.267
+ },
+ {
+  "palavra": "gasta",
+  "inicio": 11.304,
+  "fim": 11.562
+ },
+ {
+  "palavra": "velocidade.",
+  "inicio": 11.636,
+  "fim": 12.225
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 12.308,
+  "fim": 12.456
+ },
+ {
+  "palavra": "tem",
+  "inicio": 12.53,
+  "fim": 12.603
+ },
+ {
+  "palavra": "um",
+  "inicio": 12.64,
+  "fim": 12.677
+ },
+ {
+  "palavra": "porém:",
+  "inicio": 12.787,
+  "fim": 13.193
+ },
+ {
+  "palavra": "na",
+  "inicio": 13.267,
+  "fim": 13.34
+ },
+ {
+  "palavra": "terceira,",
+  "inicio": 13.423,
+  "fim": 13.976
+ },
+ {
+  "palavra": "as",
+  "inicio": 14.05,
+  "fim": 14.123
+ },
+ {
+  "palavra": "engrenagens",
+  "inicio": 14.197,
+  "fim": 14.713
+ },
+ {
+  "palavra": "quase",
+  "inicio": 14.796,
+  "fim": 15.091
+ },
+ {
+  "palavra": "se",
+  "inicio": 15.164,
+  "fim": 15.238
+ },
+ {
+  "palavra": "igualam.",
+  "inicio": 15.312,
+  "fim": 15.828
+ },
+ {
+  "palavra": "Sem",
+  "inicio": 15.911,
+  "fim": 16.021
+ },
+ {
+  "palavra": "força",
+  "inicio": 16.095,
+  "fim": 16.316
+ },
+ {
+  "palavra": "extra,",
+  "inicio": 16.39,
+  "fim": 16.832
+ },
+ {
+  "palavra": "o",
+  "inicio": 16.869,
+  "fim": 16.906
+ },
+ {
+  "palavra": "peso",
+  "inicio": 16.989,
+  "fim": 17.283
+ },
+ {
+  "palavra": "vence",
+  "inicio": 17.32,
+  "fim": 17.652
+ },
+ {
+  "palavra": "e",
+  "inicio": 17.735,
+  "fim": 17.808
+ },
+ {
+  "palavra": "o",
+  "inicio": 17.845,
+  "fim": 17.882
+ },
+ {
+  "palavra": "motor",
+  "inicio": 17.965,
+  "fim": 18.113
+ },
+ {
+  "palavra": "apaga.",
+  "inicio": 18.186,
+  "fim": 18.555
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 18.638,
+  "fim": 18.711
+ },
+ {
+  "palavra": "entendeu",
+  "inicio": 18.785,
+  "fim": 19.227
+ },
+ {
+  "palavra": "já",
+  "inicio": 19.31,
+  "fim": 19.384
+ },
+ {
+  "palavra": "sai",
+  "inicio": 19.467,
+  "fim": 19.614
+ },
+ {
+  "palavra": "na",
+  "inicio": 19.688,
+  "fim": 19.762
+ },
+ {
+  "palavra": "frente.",
+  "inicio": 19.798,
+  "fim": 20.241
+ },
+ {
+  "palavra": "Se",
+  "inicio": 20.324,
+  "fim": 20.397
+ },
+ {
+  "palavra": "inscreve",
+  "inicio": 20.471,
+  "fim": 20.84
+ },
+ {
+  "palavra": "pra",
+  "inicio": 20.913,
+  "fim": 20.987
+ },
+ {
+  "palavra": "não",
+  "inicio": 21.07,
+  "fim": 21.217
+ },
+ {
+  "palavra": "passar",
+  "inicio": 21.3,
+  "fim": 21.448
+ },
+ {
+  "palavra": "vergonha,",
+  "inicio": 21.484,
+  "fim": 22.074
+ },
+ {
+  "palavra": "porque",
+  "inicio": 22.157,
+  "fim": 22.857
+ }
+]
