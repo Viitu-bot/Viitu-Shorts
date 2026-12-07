@@ -83,7 +83,7 @@ def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float =
         topo.putpixel((0, y), int(150 * max(0, 1 - y / 900)))
     im = Image.composite(Image.new("RGB", im.size, (0, 0, 0)), im, topo.resize(im.size))
     camada = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    seta = cfg["cenas"][cena].get("seta")
+    seta = cfg.get("capa_seta") or cfg["cenas"][cena].get("seta")       # "capa_seta": [x, y, r] no quadro da capa
     if seta:
         x, y, r = seta
         _seta(ImageDraw.Draw(camada), (x - 540) * zoom + 540, (y - oy) * zoom + oy, r * zoom)
