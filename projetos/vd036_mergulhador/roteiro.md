@@ -12,23 +12,23 @@ Escrito JÁ para ~22 s (70 palavras), dividido em cenas (regra do dono 05/12).
 
 ## ✅ TEXTO FINAL PARA A VOZ
 Esse mergulhador se joga de costas do barco de propósito.
-São vinte quilos nas costas, num bote que balança.
+São vinte quilos de equipamento, num bote que balança.
 De pé, esse peso vira o bote igual gangorra.
 Sentado, ele tomba pra trás e o cilindro bate primeiro.
-Mas a pancada arranca a máscara, então uma mão segura máscara e respirador.
-Já em barco grande, ele pula de pé, passo de gigante.
-E você, ia de costas? Comenta aí, porque
+Mas a pancada pode arrancar a máscara, então uma mão segura a máscara e o respirador.
+Já em barco grande, ele pula de pé, no passo de gigante.
+Você teria coragem? Comenta aí, porque
 
 ## Cenas: o que cada trecho faz o espectador SENTIR → imagem
 | # | Trecho | Sentir | Imagem que causa isso em 1 s |
 |---|---|---|---|
 | 1 | Esse mergulhador se joga de costas do barco de propósito. | espanto ("vai cair!") | REAL: mergulhador (o protagonista) tombando de costas da borda do bote, no meio da queda |
-| 2 | São vinte quilos nas costas, num bote que balança. | peso / aflição | 3D: close no cilindro (anel vermelho, balão 20 KG) do Personagem do canal sentado na borda; a câmera sobe e mostra o bote pequeno balançando (sem clipe real livre com o cilindro num bote pequeno) |
+| 2 | São vinte quilos de equipamento, num bote que balança. | peso / aflição | 3D: close no cilindro (anel vermelho, balão 20 KG) do Personagem do canal sentado na borda; a câmera sobe e mostra o bote pequeno balançando (sem clipe real livre com o cilindro num bote pequeno) |
 | 3 | De pé, esse peso vira o bote igual gangorra. | riso + "ahá" | 3D: Personagem do canal fica de pé no bote com o cilindro, o bote inclina e quase vira (balão ✗ VIRA!) — câmera recua mostrando o bote pequeno |
 | 4 | Sentado, ele tomba pra trás e o cilindro bate primeiro. | alívio / curiosidade | 3D: sentado na borda, tomba pra trás, o cilindro bate na água primeiro (círculo no cilindro), splash — câmera mergulha junto — ÁPICE VISÍVEL: sim |
-| 5 | Mas a pancada arranca a máscara, então uma mão segura máscara e respirador. | tensão → solução | REAL: mão do mergulhador apertando a máscara e o respirador antes de cair (seta na mão) |
-| 6 | Já em barco grande, ele pula de pé, passo de gigante. | surpresa (virada) | REAL: mergulhador saltando de pé de um barco grande, perna aberta (passo de gigante) |
-| 7 | E você, ia de costas? Comenta aí, porque | provocação | REAL: mergulhador caindo de costas de outro ângulo/perto (prova ainda na tela) |
+| 5 | Mas a pancada pode arrancar a máscara, então uma mão segura a máscara e o respirador. | tensão → solução | REAL: mão do mergulhador apertando a máscara e o respirador antes de cair (seta na mão) |
+| 6 | Já em barco grande, ele pula de pé, no passo de gigante. | surpresa (virada) | REAL: mergulhador saltando de pé de um barco grande, perna aberta (passo de gigante) |
+| 7 | Você teria coragem? Comenta aí, porque | provocação | REAL: mergulhador caindo de costas de outro ângulo/perto (prova ainda na tela) |
 | 8 | (loop) | volta ao gancho | REAL: mesmo quadro da cena 1 |
 
 ## Mapa do espectador
@@ -40,14 +40,14 @@ E você, ia de costas? Comenta aí, porque
 | 4 | sentado, tomba pra trás e o cilindro bate primeiro | cair de costas é o jeito seguro; o cilindro protege | só vantagem? | RESPOSTA | é a saída para o problema do bote |
 | 5 | a pancada arranca a máscara → mão segura | problema novo e o truque da mão | e sempre é assim? | MAS | contraria o "só vantagem" da queda de costas |
 | 6 | barco grande: pula de pé | o motivo é o bote pequeno | (e você?) | PAYOFF | prova que o segredo era o barco pequeno |
-| 7 | CTA: e você, ia de costas? | pergunta do mesmo fio | (emenda no gancho) | CTA | volta ao mergulhador caindo de costas do começo |
+| 7 | CTA: você teria coragem? | pergunta do mesmo fio | (emenda no gancho) | CTA | volta ao mergulhador caindo de costas do começo |
 
 ## Partes
 [GANCHO] Esse mergulhador se joga de costas do barco de propósito.
-[INÍCIO] São vinte quilos nas costas, num bote que balança.
+[INÍCIO] São vinte quilos de equipamento, num bote que balança.
 [MEIO] De pé, esse peso vira o bote igual gangorra. Sentado, ele tomba pra trás e o cilindro bate primeiro.
-       Mas a pancada arranca a máscara, então uma mão segura máscara e respirador. Já em barco grande, ele pula de pé, passo de gigante.
-[CTA] E você, ia de costas? Comenta aí, porque  (cta_tipo "pergunta")
+       Mas a pancada pode arrancar a máscara, então uma mão segura a máscara e o respirador. Já em barco grande, ele pula de pé, no passo de gigante.
+[CTA] Você teria coragem? Comenta aí, porque  (cta_tipo "pergunta")
 [FINAL] (loop → «…Comenta aí, porque esse mergulhador se joga de costas do barco de propósito.»)
 
 ## Marcações

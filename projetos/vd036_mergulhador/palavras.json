@@ -2,351 +2,361 @@
  {
   "palavra": "Esse",
   "inicio": 0.0,
-  "fim": 0.206
+  "fim": 0.212
  },
  {
   "palavra": "mergulhador",
-  "inicio": 0.274,
-  "fim": 0.754
+  "inicio": 0.283,
+  "fim": 0.85
  },
  {
   "palavra": "se",
-  "inicio": 0.823,
-  "fim": 0.891
+  "inicio": 0.92,
+  "fim": 0.991
  },
  {
   "palavra": "joga",
-  "inicio": 0.96,
-  "fim": 1.166
+  "inicio": 1.062,
+  "fim": 1.274
  },
  {
   "palavra": "de",
-  "inicio": 1.2,
-  "fim": 1.234
+  "inicio": 1.381,
+  "fim": 1.487
  },
  {
   "palavra": "costas",
-  "inicio": 1.372,
-  "fim": 1.714
+  "inicio": 1.628,
+  "fim": 1.841
  },
  {
   "palavra": "do",
-  "inicio": 1.783,
-  "fim": 1.852
+  "inicio": 1.911,
+  "fim": 1.982
  },
  {
   "palavra": "barco",
-  "inicio": 1.954,
-  "fim": 2.194
+  "inicio": 2.053,
+  "fim": 2.336
  },
  {
   "palavra": "de",
-  "inicio": 2.263,
-  "fim": 2.332
+  "inicio": 2.407,
+  "fim": 2.442
  },
  {
   "palavra": "propósito.",
-  "inicio": 2.469,
-  "fim": 3.12
+  "inicio": 2.478,
+  "fim": 3.292
  },
  {
   "palavra": "São",
-  "inicio": 3.293,
-  "fim": 3.499
+  "inicio": 3.428,
+  "fim": 3.641
  },
  {
   "palavra": "vinte",
-  "inicio": 3.567,
-  "fim": 3.773
+  "inicio": 3.711,
+  "fim": 3.924
  },
  {
   "palavra": "quilos",
-  "inicio": 3.936,
-  "fim": 4.21
+  "inicio": 4.065,
+  "fim": 4.278
  },
  {
-  "palavra": "nas",
-  "inicio": 4.279,
-  "fim": 4.347
+  "palavra": "de",
+  "inicio": 4.313,
+  "fim": 4.349
  },
  {
-  "palavra": "costas,",
-  "inicio": 4.416,
-  "fim": 4.965
+  "palavra": "equipamento,",
+  "inicio": 4.455,
+  "fim": 5.056
  },
  {
   "palavra": "num",
-  "inicio": 5.118,
-  "fim": 5.22
+  "inicio": 5.243,
+  "fim": 5.349
  },
  {
   "palavra": "bote",
-  "inicio": 5.358,
-  "fim": 5.495
- },
- {
-  "palavra": "que",
-  "inicio": 5.563,
+  "inicio": 5.42,
   "fim": 5.632
  },
  {
+  "palavra": "que",
+  "inicio": 5.703,
+  "fim": 5.774
+ },
+ {
   "palavra": "balança.",
-  "inicio": 5.735,
-  "fim": 6.386
+  "inicio": 5.88,
+  "fim": 6.552
  },
  {
   "palavra": "De",
-  "inicio": 6.54,
-  "fim": 6.575
+  "inicio": 6.698,
+  "fim": 6.733
  },
  {
   "palavra": "pé,",
-  "inicio": 6.643,
-  "fim": 7.055
+  "inicio": 6.875,
+  "fim": 7.229
  },
  {
   "palavra": "esse",
-  "inicio": 7.123,
-  "fim": 7.192
+  "inicio": 7.355,
+  "fim": 7.461
  },
  {
   "palavra": "peso",
-  "inicio": 7.261,
-  "fim": 7.603
+  "inicio": 7.567,
+  "fim": 7.815
  },
  {
   "palavra": "vira",
-  "inicio": 7.638,
-  "fim": 7.809
+  "inicio": 7.85,
+  "fim": 8.027
  },
  {
   "palavra": "o",
-  "inicio": 7.878,
-  "fim": 7.946
+  "inicio": 8.063,
+  "fim": 8.098
  },
  {
   "palavra": "bote",
-  "inicio": 8.083,
-  "fim": 8.221
+  "inicio": 8.24,
+  "fim": 8.381
  },
  {
   "palavra": "igual",
-  "inicio": 8.289,
-  "fim": 8.495
+  "inicio": 8.452,
+  "fim": 8.665
  },
  {
   "palavra": "gangorra.",
-  "inicio": 8.632,
-  "fim": 9.181
+  "inicio": 8.735,
+  "fim": 9.373
  },
  {
   "palavra": "Sentado,",
-  "inicio": 9.442,
-  "fim": 9.888
+  "inicio": 9.65,
+  "fim": 10.11
  },
  {
   "palavra": "ele",
-  "inicio": 10.085,
-  "fim": 10.222
+  "inicio": 10.271,
+  "fim": 10.413
  },
  {
   "palavra": "tomba",
-  "inicio": 10.314,
-  "fim": 10.496
+  "inicio": 10.484,
+  "fim": 10.625
  },
  {
   "palavra": "pra",
-  "inicio": 10.565,
-  "fim": 10.634
+  "inicio": 10.696,
+  "fim": 10.767
  },
  {
   "palavra": "trás",
-  "inicio": 10.702,
-  "fim": 11.045
+  "inicio": 10.838,
+  "fim": 11.192
  },
  {
   "palavra": "e",
-  "inicio": 11.079,
-  "fim": 11.114
+  "inicio": 11.262,
+  "fim": 11.298
  },
  {
   "palavra": "o",
-  "inicio": 11.159,
-  "fim": 11.205
+  "inicio": 11.333,
+  "fim": 11.369
  },
  {
   "palavra": "cilindro",
-  "inicio": 11.251,
-  "fim": 11.662
+  "inicio": 11.404,
+  "fim": 11.9
  },
  {
   "palavra": "bate",
-  "inicio": 11.765,
-  "fim": 11.868
+  "inicio": 12.041,
+  "fim": 12.183
  },
  {
   "palavra": "primeiro.",
-  "inicio": 12.005,
-  "fim": 12.417
+  "inicio": 12.324,
+  "fim": 12.749
  },
  {
   "palavra": "Mas",
-  "inicio": 12.605,
-  "fim": 12.674
+  "inicio": 12.92,
+  "fim": 12.991
  },
  {
   "palavra": "a",
-  "inicio": 12.708,
-  "fim": 12.742
+  "inicio": 13.026,
+  "fim": 13.062
  },
  {
   "palavra": "pancada",
-  "inicio": 12.811,
-  "fim": 13.291
+  "inicio": 13.132,
+  "fim": 13.557
  },
  {
-  "palavra": "arranca",
-  "inicio": 13.428,
-  "fim": 13.702
+  "palavra": "pode",
+  "inicio": 13.628,
+  "fim": 13.77
+ },
+ {
+  "palavra": "arrancar",
+  "inicio": 13.84,
+  "fim": 14.194
  },
  {
   "palavra": "a",
-  "inicio": 13.737,
-  "fim": 13.771
+  "inicio": 14.23,
+  "fim": 14.265
  },
  {
   "palavra": "máscara,",
-  "inicio": 13.84,
-  "fim": 14.32
+  "inicio": 14.336,
+  "fim": 14.831
  },
  {
   "palavra": "então",
-  "inicio": 14.462,
-  "fim": 14.771
+  "inicio": 15.003,
+  "fim": 15.357
  },
  {
   "palavra": "uma",
-  "inicio": 14.874,
-  "fim": 14.977
+  "inicio": 15.463,
+  "fim": 15.569
  },
  {
   "palavra": "mão",
-  "inicio": 15.011,
-  "fim": 15.183
+  "inicio": 15.64,
+  "fim": 15.782
  },
  {
   "palavra": "segura",
-  "inicio": 15.251,
-  "fim": 15.457
+  "inicio": 15.853,
+  "fim": 16.136
+ },
+ {
+  "palavra": "a",
+  "inicio": 16.171,
+  "fim": 16.207
  },
  {
   "palavra": "máscara",
-  "inicio": 15.525,
-  "fim": 16.005
+  "inicio": 16.253,
+  "fim": 16.631
  },
  {
   "palavra": "e",
-  "inicio": 16.04,
-  "fim": 16.074
+  "inicio": 16.702,
+  "fim": 16.773
+ },
+ {
+  "palavra": "o",
+  "inicio": 16.797,
+  "fim": 16.82
  },
  {
   "palavra": "respirador.",
-  "inicio": 16.177,
-  "fim": 16.897
+  "inicio": 16.844,
+  "fim": 17.622
  },
  {
   "palavra": "Já",
-  "inicio": 17.021,
-  "fim": 17.124
+  "inicio": 17.708,
+  "fim": 17.814
  },
  {
   "palavra": "em",
-  "inicio": 17.158,
-  "fim": 17.193
+  "inicio": 17.885,
+  "fim": 17.956
  },
  {
   "palavra": "barco",
-  "inicio": 17.261,
-  "fim": 17.467
+  "inicio": 17.991,
+  "fim": 18.168
  },
  {
   "palavra": "grande,",
-  "inicio": 17.536,
-  "fim": 17.947
+  "inicio": 18.239,
+  "fim": 18.664
  },
  {
   "palavra": "ele",
-  "inicio": 18.134,
-  "fim": 18.271
+  "inicio": 18.845,
+  "fim": 18.987
  },
  {
   "palavra": "pula",
-  "inicio": 18.34,
-  "fim": 18.477
+  "inicio": 19.058,
+  "fim": 19.199
  },
  {
   "palavra": "de",
-  "inicio": 18.546,
-  "fim": 18.614
+  "inicio": 19.305,
+  "fim": 19.412
  },
  {
   "palavra": "pé,",
-  "inicio": 18.683,
-  "fim": 18.957
+  "inicio": 19.518,
+  "fim": 19.766
+ },
+ {
+  "palavra": "no",
+  "inicio": 19.892,
+  "fim": 19.998
  },
  {
   "palavra": "passo",
-  "inicio": 19.094,
-  "fim": 19.3
+  "inicio": 20.104,
+  "fim": 20.281
  },
  {
   "palavra": "de",
-  "inicio": 19.334,
-  "fim": 19.369
+  "inicio": 20.316,
+  "fim": 20.352
  },
  {
   "palavra": "gigante.",
-  "inicio": 19.437,
-  "fim": 20.191
+  "inicio": 20.423,
+  "fim": 21.06
  },
  {
-  "palavra": "E",
-  "inicio": 20.276,
-  "fim": 20.31
+  "palavra": "Você",
+  "inicio": 21.226,
+  "fim": 21.332
  },
  {
-  "palavra": "você,",
-  "inicio": 20.344,
-  "fim": 20.859
+  "palavra": "teria",
+  "inicio": 21.403,
+  "fim": 21.615
  },
  {
-  "palavra": "ia",
-  "inicio": 20.927,
-  "fim": 20.996
- },
- {
-  "palavra": "de",
-  "inicio": 21.064,
-  "fim": 21.133
- },
- {
-  "palavra": "costas?",
-  "inicio": 21.27,
-  "fim": 21.75
+  "palavra": "coragem?",
+  "inicio": 21.686,
+  "fim": 22.182
  },
  {
   "palavra": "Comenta",
-  "inicio": 21.919,
-  "fim": 22.193
+  "inicio": 22.333,
+  "fim": 22.616
  },
  {
   "palavra": "aí,",
-  "inicio": 22.227,
-  "fim": 22.467
+  "inicio": 22.651,
+  "fim": 22.97
  },
  {
   "palavra": "porque",
-  "inicio": 22.63,
-  "fim": 23.122
+  "inicio": 23.076,
+  "fim": 23.597
  }
 ]

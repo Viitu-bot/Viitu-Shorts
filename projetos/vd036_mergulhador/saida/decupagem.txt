@@ -1,0 +1,27 @@
+# Decupagem vd036_mergulhador — formato por_dentro — música jogo_antigo/aventura_descoberta/pixelland_kevin_macleod.mp3
+1. 0.0-2.1s [GANCHO] "Esse" — pexels_30330824.mp4 @3.6s — gancho real: a pancada do mergulhador na água, vista por baixo (Pexels, Stephen Martin, 4K) — sons: ['gen_water_jet_splashing_down_into_a_pool.mp3 @3.75s']
+2. 2.1-3.4s [GANCHO] "barco" — pexels_30953511.mp4 @0.5s — mostra o «de costas do barco»: sentados de costas pro mar, prontos pra cair (Pexels, György Lakatos) — sons: ['boat engine idle on sea @0.6s']
+3. 3.4-6.7s [INÍCIO] "São" — 3D mergulho3d — 3D: o personagem do canal (capuz VIITU SHORTS) sentado na borda do bote; close no cilindro com anel vermelho e balão 20 KG; a câmera sobe e mostra o bote pequeno balançando — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/01_gancho_impacto/cc0_impact_fs-222517-dramatic-hit.ogg', 'biblioteca_sfx/03_foley_textura/gen_sea_wave_swell_deep_water_surge.mp3']
+4. 6.7-9.7s [MEIO] "De pé" — 3D mergulho3d — 3D: o personagem fica DE PÉ na borda; o peso alto inclina o bote como gangorra, a água entra (balão VIRA!); a câmera recua mostrando o bote pequeno — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3', 'biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3']
+5. 9.7-12.9s [MEIO] "Sentado" — 3D mergulho3d — 3D: sentado na borda, de costas pro mar, ele tomba pra trás; o cilindro bate primeiro na água (anel vermelho), splash; a câmera mergulha junto até a linha d'água — ÁPICE VISÍVEL — sons: ['biblioteca_sfx/01_gancho_impacto/riser.mp3', 'biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_heavy_water_slamming_into_ground_deep_rumble_and_c.mp3']
+6. 12.9-15.0s [MEIO] "Mas a" — pexels_8823222.mp4 @4.75s — «Mas» colado: a máscara, a peça que a pancada arranca (Pexels, Kindel Media) — o mesmo mergulhador da mão de luva — sons: ['gen_water_jet_splashing_down_into_a_pool.mp3 @5.2s']
+7. 15.0-17.7s [MEIO] "então" — pexels_8823224.mp4 @0.4s — a mão que segura máscara e respirador (Pexels, Kindel Media) — seta na mão — sons: ['swish_pano.mp3 @1.0s']
+8. 17.7-21.2s [MEIO] "Já em" — pexels_27364784.mp4 @0.7s — virada: no barco grande ele pula de pé — passo de gigante (Pexels, Hilmi Işılak) — sons: ['gen_heavy_water_slamming_into_ground_deep_rumble_and_c.mp3 @2.0s']
+9. 21.2-23.1s [CTA] "Você teria" — pexels_8822666.mp4 @0.9s — CTA-pergunta com a prova na tela: o mergulhador na borda entra na água bem no «Comenta» (Pexels, Kindel Media) — sons: ['gen_water_jet_splashing_down_into_a_pool.mp3 @2.5s']
+10. 23.1-23.6s [FINAL] "porque" — pexels_30330824.mp4 @3.31s — loop: «porque», terminando no quadro exato em que a cena 1 começa («…porque esse mergulhador…») — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: gen_water_jet_splashing_down_into_a_pool.mp3 — pedido "an object plunging into water" → strong (z 3.9)
+✅ cena 3: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 3: cc0_impact_fs-222517-dramatic-hit.ogg — pedido "a cinematic hit with a long tail" → strong (z 4.2)
+✅ cena 3: gen_sea_wave_swell_deep_water_surge.mp3 — pedido "a sea wave swell" → strong (z 3.8)
+✅ cena 4: whoosh_rapido.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+⚠️ cena 4: swish_pano.mp3 — pedido "a soft cloth swish" → plausible (z 2.7); soa como: cloth whipping through the air, an apple falling on grass
+✅ cena 4: gen_wave_crest_breaking_with_a_water_splash.mp3 — pedido "water splashing" → strong (z 3.4)
+⚠️ cena 5: riser.mp3 — pedido "a short riser" → plausible (z 2.8); soa como: a reverse cymbal swell, a whip pan transition
+✅ cena 5: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 5: gen_heavy_water_slamming_into_ground_deep_rumble_and_c.mp3 — pedido "a heavy water splash" → strong (z 3.0)
+✅ cena 6: gen_water_jet_splashing_down_into_a_pool.mp3 — pedido "an object plunging into water" → strong (z 3.9)
+⚠️ cena 7: swish_pano.mp3 — pedido "a soft cloth swish" → plausible (z 2.7); soa como: cloth whipping through the air, an apple falling on grass
+✅ cena 8: gen_heavy_water_slamming_into_ground_deep_rumble_and_c.mp3 — pedido "a heavy water splash" → strong (z 3.0)
+✅ cena 9: gen_water_jet_splashing_down_into_a_pool.mp3 — pedido "an object plunging into water" → strong (z 3.9)

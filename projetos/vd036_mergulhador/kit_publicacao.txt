@@ -5,8 +5,8 @@ PROVA DE VIEWS: 3,6 mi ShowerThinkerz https://youtube.com/shorts/bK-FtimSqLE · 
 1. TÍTULO E DESCRIÇÃO CURTA
 Título: Por que o mergulhador cai de costas? 🤿
 (Passou no filtro de normas do YouTube.)
-Descrição: Esse mergulhador se joga de costas do barco de propósito. Com uns 20 quilos nas costas num bote pequeno, ficar de pé desequilibra e pode virar o bote; sentado na borda, ele tomba pra trás e o cilindro leva a pancada da água. Como a pancada pode arrancar a máscara, uma mão segura máscara e respirador. Em barco grande, a entrada é de pé: o passo de gigante.
-Vídeos: Marinha dos EUA (U.S. Navy, RIMPAC 2010) e Força Aérea dos EUA (1st Combat Camera Squadron, 2005), via DVIDS, domínio público; o uso não implica apoio do Departamento de Defesa dos EUA. Kindel Media e Hilmi Işılak (Pexels). Modelo 3D do bote: "Zodiac boat" por RedC130 (Sketchfab, CC BY 4.0). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Animação: Viitu Shorts.
+Descrição: Esse mergulhador se joga de costas do barco de propósito. Com uns 20 quilos de equipamento num bote pequeno, ficar de pé desequilibra e pode virar o bote; sentado na borda, ele tomba pra trás e o cilindro leva a pancada da água. Como a pancada pode arrancar a máscara, uma mão segura máscara e respirador. Em barco grande, a entrada é de pé: o passo de gigante.
+Vídeos: Stephen Martin, György Lakatos, Kindel Media e Hilmi Işılak (Pexels). Modelo 3D do bote: "Zodiac boat" por RedC130 (Sketchfab, CC BY 4.0). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Animação: Viitu Shorts.
 Música: "Pixelland" Kevin MacLeod (incompetech.com), licença CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/).
 Fontes dos fatos: Dive Training Magazine "Entering From a Small Boat: The Backroll" · Wikipedia "Scuba skills" · ScubaDiving.com "How to make a perfect back roll entry" · Scuba.com "4 Methods of Water Entry for Scuba Divers".
 
@@ -24,12 +24,13 @@ D) Pra não assustar os peixes
 Explicação: de pé, o peso alto do equipamento desequilibra o bote pequeno; sentado na borda, ele só tomba pra trás e o cilindro entra primeiro. Fontes: Dive Training Magazine, Wikipedia "Scuba skills".
 
 4. CAPA
-capa.jpg (o mergulhador caindo de costas do bote, seta nele, título "CAI DE | COSTAS?").
+capa.jpg (o mergulhador entrando na água no meio das bolhas, título "CAI DE | COSTAS?").
 
 5. AVISOS PARA O DONO
 - MODO AUTOMÁTICO: tema, gancho, roteiro, clipes, 3D, título e capa foram decididos pelo Claude, sem a sua aprovação no meio (pedido seu 07/12).
-- Direitos: vídeos das forças armadas dos EUA (domínio público), Pexels, 3D CC BY e música CC BY (crédito obrigatório já na descrição). Não precisa pedir permissão a ninguém.
-- Os vídeos militares são antigos (480p): foram ampliados por IA (Real-ESRGAN) para o gancho, o "Mas" e o CTA. Ficam um pouco mais macios que os da Pexels.
+- Direitos: Pexels, 3D CC BY e música CC BY (crédito obrigatório já na descrição). Não precisa pedir permissão a ninguém.
+- Os vídeos militares (480p, ampliados por IA) foram TIRADOS: ficaram borrados e não passaram na trava de nitidez. No lugar entraram clipes 4K da Pexels. Não existe clipe livre em HD de alguém caindo de costas de um bote, então o "de costas" aparece no 3D (cena 4) e o gancho mostra a pancada vista de baixo d'água.
+- Revisor de português pediu 3 ajustes (aplicados, voz regravada): "vinte quilos de equipamento", "a pancada PODE arrancar a máscara", CTA "Você teria coragem? Comenta aí, porque…".
 - Voz: Otto (padrão), loop com entonação de começo de frase (C3).
 - "Vinte quilos" é conta por baixo: cilindro de alumínio cheio (~15 kg) + colete + lastro.
 - Regras novas aplicadas: protagonista na tela em toda fala que cita o mergulhador, marca sempre no detalhe (cilindro, mão, máscara), câmera do 3D se mexendo o tempo todo.
