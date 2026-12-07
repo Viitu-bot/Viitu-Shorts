@@ -35,7 +35,7 @@
   {
    "em": "Esse",
    "clipe": "dvids_8736_amp.mp4",
-   "inicio": 1.35,
+   "inicio": 1.05,
    "som_original": false,
    "revisao": "manual",
    "_parte": "GANCHO",
@@ -59,7 +59,7 @@
      "dur": 1.2,
      "desc": "a big water splash",
      "em": "barco",
-     "no_clipe": 3.3
+     "no_clipe": 2.9
     }
    ],
    "acao_continua": "a queda de costas inteira, do tombo ao splash"
@@ -317,18 +317,19 @@
    "marca_auto": {
     "texto": "diving mask"
    },
-   "_marca_em": "a máscara no rosto do mergulhador"
+   "_marca_em": "a máscara no rosto do mergulhador",
+   "velocidade": 0.85
   },
   {
-   "em": "Comenta",
+   "em": "aí,",
    "clipe": "dvids_8736_amp.mp4",
-   "inicio": 0.2,
+   "inicio": 0.1,
    "som_original": false,
    "revisao": "manual",
    "_parte": "FINAL",
    "_sensacao": "volta ao gancho",
    "_enquadramento": "ação: o mergulhador sentado na borda segurando a máscara (mesmo quadro da cena 1)",
-   "_funcao": "loop: «Comenta aí, porque», terminando no quadro exato em que a cena 1 começa («…porque esse mergulhador…»)",
+   "_funcao": "loop: «aí, porque», terminando no quadro exato em que a cena 1 começa («…porque esse mergulhador…»)",
    "foley": "mar_costa",
    "alvo": [
     0.5,
