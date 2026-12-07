@@ -37,3 +37,7 @@ o 3D consegue mostrar por dentro. Usado pelo `/tema` ANTES da nota de views.
 | Como fazem o buraco da agulha | 3 | 1,4 mi (BR) | — conferir o processo |
 | A janela de 10 cm da prisão mais segura dos EUA | 4 | 6,0 mi | — conferir; tema pesado, usar com cuidado |
 Atualizar esta fila a cada `/tema`/`/espiar` (o que for feito vai para dados/temas_feitos.md).
+| ~~Roda cônica do trem~~ → escolhido 07/12 como vd037 (qua 16/12) | 3 | 4,13 mi (Thai) · 6,56 mi · PT 295 mil | a roda é um cone: a de fora anda mais e o trem se endireita sozinho |
+| Piloto de helicóptero ejeta sem bater no rotor (Ka-50/52) — GUARDADO 07/12 | 2 | 36,4 mi OddFrame · 28,4 mi BrainHook | explosivos soltam as pás ANTES do assento disparar; falta clipe real livre (só 3D) |
+| Por que entortam a goiabeira até o chão — GUARDADO 07/12 | 1 | 1,75 mi (PT, 5 dias) · O Kinha | falta clipe real livre da ação (só árvore parada) |
+| Pneu de trator com garras em V/espiral — GUARDADO 07/12 | 1 | 3,48 mi · 529 mil | confirmar o sentido das garras antes (fontes discordam) |
