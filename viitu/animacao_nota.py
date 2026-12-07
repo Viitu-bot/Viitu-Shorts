@@ -2,7 +2,7 @@
 
 Para cada cena 3D do plano (remotion/public/plano.json, escrito pelo viitu.editar) renderiza quadros de teste (Teste3D) e dá nota por 4 vieses:
   1. NÃO VAZIA     — nenhum quadro é uma parede de cor só (câmera dentro do objeto, modelo fora de quadro)            [25]
-  2. CÂMERA VIVA   — o enquadramento muda ao longo da cena (travelling/órbita/zoom), não é foto parada                [25]
+  2. CÂMERA VIVA   — o enquadramento muda nas DUAS metades da cena (travelling/órbita/zoom; dono 07/12: câmera independente) [25]
   3. PERSONAGEM/OBJETO VIVO — com a câmera "parada" (2 quadros a 0,17 s), alguma coisa se mexe (respirar, tremer, andar) [25]
   4. BALÕES + SOM  — todo evento da cena (b1, b2…) tem som amarrado e os balões ficam ≥ 1,2 s (Baloes.tsx)            [25]
 Nota ≥ 75 por cena (e nenhum viés zerado) para passar. Uso: python3 -m viitu.animacao_nota <projeto> [--so N]
@@ -55,9 +55,11 @@ def nota_cena(a, sfx_cena, tmp, idx):
     motivos += vazios
     # 2) câmera viva: mudança grande entre os 3 quadros espaçados
     mud = [float((np.abs(im[i] - im[i + 1]).sum(axis=2) > 60).mean()) for i in range(2)]
-    v[1] = 25 if max(mud) >= 0.10 else (12 if max(mud) >= 0.04 else 0)
+    # dono 07/12 (BÍBLIA §0f câmera independente): a câmera se mexe do começo ao FIM, não para esperando a ação → as DUAS metades
+    v[1] = 25 if min(mud) >= 0.10 else (12 if min(mud) >= 0.04 else 0)
     if v[1] < 25:
-        motivos.append(f"câmera quase parada (mudança {max(mud):.0%} entre quadros; mínimo 10%)")
+        metade = "1ª" if mud[0] < mud[1] else "2ª"
+        motivos.append(f"câmera parada na {metade} metade da cena (mudança {min(mud):.0%}; mínimo 10% nas duas metades)")
     # 3) vivo: 2 quadros colados (0,17 s)
     viv = float((np.abs(im[1] - im[3]).sum(axis=2) > 45).mean())
     v[2] = 25 if viv >= 0.004 else 0

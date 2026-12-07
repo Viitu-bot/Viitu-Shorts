@@ -99,7 +99,7 @@ do vídeo (filme antigo borrado) e o "Mas…" só veio 0,9 s depois; o piloto co
 
 ## 3. Storyboard obrigatório (antes de buscar/baixar clipes) — salvar em `projetos/<p>/storyboard.md`
 Tabela, uma linha por cena:
-| Tempo aproximado | Trecho da narração | Tipo de imagem / ação específica na tela (no ápice) | **Sensação que causa** + **Enquadramento exigido (centro do 9:16: rosto/focinho/mão/ação/POV)** | Gatilho psicológico | Degrau (resposta → "Mas" colado, §0d) | Escala (fechado/aberto) | Fonte (real/UGC ou 3D) | Corte (em que movimento sai) | Som (só de `biblioteca_sfx/`) |
+| Tempo aproximado | Trecho da narração | Tipo de imagem / ação específica na tela (no ápice) | **Sensação que causa** + **Enquadramento exigido (centro do 9:16: rosto/focinho/mão/ação/POV)** | Gatilho psicológico | Degrau (resposta → "Mas" colado, §0d) | Escala (fechado/aberto) | Fonte (real/UGC ou 3D) | **Movimento de câmera no 3D** (recua revelando a escala / mergulha no detalhe — a ação segue sozinha, BÍBLIA §0f) | Corte (em que movimento sai) | Som (só de `biblioteca_sfx/`) |
 Depois da tabela:
 - **Termos de busca (inglês):** `[sujeito] + [verbo de ação] + [ângulo/modificador]` (ex.: "stuka dive bomb release
   cockpit view").

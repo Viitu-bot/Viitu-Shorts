@@ -149,6 +149,11 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
   parada olhando de longe; REAÇÃO EM CADEIA visível (ex.: engarrafamento: um carro freia e os de trás mergulham a frente e
   quicam na SUSPENSÃO, um depois do outro, formando uma onda); PESO REAL (inércia, suspensão, balanço ao parar).
   Vetado (conselho + dono): deformar objetos (squash & stretch, carro de borracha) — parece desenho infantil.
+- **CÂMERA INDEPENDENTE (dono 07/12, /conselho `dados/conselho/2026-12-07_1025_*`):** a câmera se MOVE enquanto a ação
+  acontece sozinha (ex.: vd034, o recuo que subia mostrando a altura da torre enquanto o boneco se desequilibrava e caía) —
+  a cena parece viva, acontecendo sem depender de quem filma. Movimento escolhido CENA A CENA (detalhe → recua revelando a
+  escala, ou escala → mergulha no detalhe), mas a câmera NUNCA fica parada esperando a ação, do começo ao fim da cena; o
+  alvo continua no que a voz explica e fora da zona morta (§0a). Trava: `viitu.animacao_nota` viés CÂMERA (muda nas duas metades).
 - **Cenário:** céu HDRI real + texturas reais (asfalto, grama, concreto). Nada de chão liso nem caixa no lugar de objeto.
 - **Física em escala real** (metros, velocidade e tempo coerentes; o que cai não flutua, o que rola gira pelo centro).
 - **Trava R19** (`viitu.montagem`, vd025+): barra 3D sem modelo real, sem céu HDRI ou com gente de cápsula.

@@ -83,6 +83,7 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 - [ ] Nada deformando (sem squash & stretch em objeto); gravidade e escala reais
 - [ ] Reação em cadeia visível quando o mecanismo tem cadeia
 - [ ] Cada vista tem UM movimento de câmera com intenção; ângulo muda entre vistas; clímax em close
+- [ ] Câmera INDEPENDENTE: se move o tempo todo enquanto a ação acontece sozinha (recuo que revela a escala ou mergulho no detalhe, por cena) — BÍBLIA §0f, dono 07/12
 - [ ] Sujeito no centro, fora da área do YouTube; 1º quadro já em movimento
 - [ ] Personagem com a roupa do tema, sem tampar a ação
 - [ ] Som em cada evento (R8) e o ápice cai na palavra
