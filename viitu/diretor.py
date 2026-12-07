@@ -6,7 +6,9 @@ Olha o vídeo INTEIRO como o dono olhava quando editava, antes do render, e barr
   2. BALÕES   — cada balão (evento b0/b1/b2 da animação) nasce DENTRO da sua cena, com tempo de ser lido antes do corte,
                 e sem nascer colado no balão anterior ("balões e stickers não aparecem no lugar certo").
   3. SOM      — todo balão/evento tem efeito; toda cena real tem foley ou efeito; nada mudo ("sem animação em SFX").
-  4. MARCAS   — círculo/seta vermelha no detalhe: mín. 2 por vídeo (1 a cada ~8 s); todo clipe real com alvo decidido.
+  4. MARCAS   — círculo/seta vermelha no detalhe: mín. 2 por vídeo (1 a cada ~8 s); todo clipe real com alvo decidido;
+               a marca diz o que marca ("_marca_em") e nunca é cenário (rio, céu, chão — #43).
+  5. PROTAGONISTA — frase que fala dele («o cara», «ele», «homem-aranha»…) mostra ELE ("_quem": "protagonista: …"), #43.
   5. MÚSICA   — existe, escolhida pela emoção (jogo_antigo/ ou famosas_livres/), não repete a do vídeo anterior.
   + PLANO      — grava projetos/<p>/direcao.md: o vídeo do início ao fim (tempo, emoção, imagem, marca, balão, som).
   6. CENAS    — toda cena diz a EMOÇÃO (_sensacao) e a FUNÇÃO (_funcao) (dono 05/12: cena escolhida pela emoção);
@@ -93,6 +95,10 @@ def _voz(pasta: Path, pal: list[dict]) -> tuple[list[str], list[str]]:
     return err, av
 
 
+CENARIO = ("rio", "céu", "ceu", "mar", "chão", "chao", "paisagem", "altura", "cidade", "fundo", "horizonte", "vale",
+           "cânion", "canion", "nuvem", "nuvens", "river", "sky", "sea", "ground", "city", "valley", "cloud", "landscape", "canyon")
+
+
 def _cenas(cfg: dict, pal: list[dict], PASTAS_CLIPE: list[Path]) -> tuple[list[str], list[str]]:
     err, av = [], []
     cenas = cfg["cenas"]
@@ -153,6 +159,31 @@ def _cenas(cfg: dict, pal: list[dict], PASTAS_CLIPE: list[Path]) -> tuple[list[s
         sem = [ev for ev in a.get("eventos", {}) if ev not in com_ev]
         if sem and len(sfx) < len(a.get("eventos", {})) + 1:
             err.append(f"{nome}: evento(s) {', '.join(sem)} sem efeito sonoro amarrado — balão/ação muda (#39).")
+    # PROTAGONISTA + MARCA NO DETALHE (dono 07/12, reclamação #43, vd034: "esse Homem-Aranha de capacete" em cima de um
+    # amador na beira do prédio, e a seta apontando o rio)
+    prot = cfg.get("protagonista") or {}
+    nomes = [x.lower() for x in prot.get("chamado", [])]
+    if not prot.get("quem") or not nomes:
+        err.append('PROTAGONISTA: cenas.json sem "protagonista": {"quem": "<quem é, como aparece>", "chamado": '
+                   '["<como a voz chama: o cara, ele, homem-aranha…>"]} — o clipe da frase que fala dele tem de mostrar ELE (#43).')
+    for n, (c, i) in enumerate(zip(cenas, idx), 1):
+        nome = f"CENA {n} «{c['em']}»"
+        fim_cena = idx[n] if n < len(idx) else len(pal)
+        fala = " " + " ".join(w["palavra"].lower().strip(".,!?…:;\"'") for w in pal[i:fim_cena]) + " "
+        cita = [x for x in nomes if f" {x} " in fala]
+        if cita and not c.get("animacao") and c.get("clipe"):
+            quem = (c.get("_quem") or "").lower()
+            if not quem.startswith("protagonista"):
+                err.append(f"{nome}: a voz fala do protagonista («{cita[0]}») e o clipe não diz que mostra ELE — "
+                           f'"_quem": "protagonista: <como ele aparece>" ou trocar o clipe (#43: outra pessoa = incoerente).')
+        if c.get("seta") or c.get("marca") or c.get("seta_auto") or c.get("marca_auto"):
+            auto = (c.get("seta_auto") or c.get("marca_auto") or {}).get("texto", "") if isinstance(c.get("seta_auto") or c.get("marca_auto"), dict) else ""
+            em = f"{c.get('_marca_em', '')} {auto}".lower()
+            if not em.strip():
+                err.append(f'{nome}: círculo/seta sem "_marca_em" (o detalhe marcado: o pé na beira, o gancho, a asinha).')
+            elif any(f" {w}" in f" {em}" for w in CENARIO):
+                err.append(f"{nome}: círculo/seta no CENÁRIO («{em.strip()}») — a imagem já mostra; marcar o detalhe da "
+                           f"pessoa/objeto que a voz cita (#43: seta no rio, o certo era no pé dele).")
     # círculo/seta vermelha no detalhe (CLAUDE.md "Visual"; dono 06/12: "falta círculos, setas… parece amador")
     marcas = sum(1 for c in cenas if c.get("marca_auto") or c.get("seta_auto") or c.get("marca") or c.get("seta"))
     minimo = max(2, round(t1s[-1] / 8))

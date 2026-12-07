@@ -36,6 +36,13 @@ de pupila) ou para uma demonstração com efeito, no máximo 2 vezes por vídeo.
 **Clipe-âncora primeiro:** se existir um vídeo real do fenômeno (Reddit/TikTok/Douyin, enviado
 pelo usuário via link do Drive ou TikTok), ele é a espinha do vídeo e o stock só completa.
 
+## PROTAGONISTA E MARCA (dono 07/12, reclamação #43 — vd034)
+- Quando a fala cita o protagonista ("esse Homem-Aranha de capacete", "o cara", "ele"), o clipe mostra ELE (o profissional do
+  tema, com o equipamento do tema), não outra pessoa numa situação parecida. A aflição tem de vir do protagonista.
+  cenas.json: `"protagonista": {"quem": "...", "chamado": [...]}` e, na cena, `"_quem": "protagonista: <como aparece>"`.
+- Círculo/seta marca o DETALHE da pessoa/objeto que a voz cita (o pé na beira, o gancho), com `"_marca_em"`; nunca o cenário
+  (rio, céu, chão) — a imagem já mostra a altura. Trava: `viitu.diretor`.
+
 ## AUDITORIA DE CENA (dono 01/12, reclamação #36 — vd026: clipes sem sensação, corpo no lugar do rosto)
 ANTES de buscar clipe: a corrente de SENSAÇÕES. No storyboard, por cena: **Sensação** (o que o espectador SENTE: curiosidade, graça,
 suspense, tensão, "ah, faz sentido", humor, alívio, surpresa, ternura) e **Enquadramento exigido** (o que fica no CENTRO do 9:16:
