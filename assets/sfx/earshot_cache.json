@@ -1262,5 +1262,69 @@
    "an explosion",
    "a deep cinematic boom"
   ]
+ },
+ "gen_big_ocean_wave_crashing_on_a_ship_bow.mp3|1796559265901118441|a big water splash": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "bubbles underwater",
+   "a waterfall"
+  ]
+ },
+ "hit_enfase.mp3|1796559265905118441|a heavy hit": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "a punchy kick drum pattern",
+   "a kick drum"
+  ]
+ },
+ "gen_sea_wave_swell_deep_water_surge.mp3|1796559265905118441|a sea wave swell": {
+  "verdict": "strong",
+  "z": 3.8,
+  "parece": [
+   "bubbles underwater",
+   "ocean waves"
+  ]
+ },
+ "gen_big_ocean_wave_crashing_on_a_ship_bow.mp3|1796559265901118441|a wave crashing on a boat": {
+  "verdict": "weak",
+  "z": 2.1,
+  "parece": [
+   "bubbles underwater",
+   "a waterfall"
+  ]
+ },
+ "gen_heavy_water_slamming_into_ground_deep_rumble_and_c.mp3|1796559265901118441|a heavy water splash": {
+  "verdict": "strong",
+  "z": 3.0,
+  "parece": [
+   "bubbles underwater",
+   "a punchy impact hit"
+  ]
+ },
+ "gen_water_jet_splashing_down_into_a_pool.mp3|1796559265905118441|an object plunging into water": {
+  "verdict": "strong",
+  "z": 3.9,
+  "parece": [
+   "an object plunging into water",
+   "a squishy wet squelch"
+  ]
+ },
+ "cc0_impact_fs-222517-dramatic-hit.ogg|1796559265898470918|a cinematic hit with a long tail": {
+  "verdict": "strong",
+  "z": 4.2,
+  "parece": [
+   "a cinematic hit with a long tail",
+   "a deep cinematic boom"
+  ]
+ },
+ "gen_wave_crest_breaking_with_a_water_splash.mp3|1796559265905118441|water splashing": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "water splashing",
+   "an object plunging into water"
+  ]
  }
 }
