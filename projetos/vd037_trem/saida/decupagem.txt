@@ -1,0 +1,18 @@
+# Decupagem vd037_trem — formato por_dentro — música jogo_antigo/tensao_perigo/complexo_mecanico_hydrogene.mp3
+1. 0.0-3.0s [GANCHO] "Esse" — pexels_40721201.mp4 @2.4s — gancho real: o trem fazendo a curva sozinho, sem ninguém virando nada (Pexels, Clinton Weaver) — sons: ['train passing on railway tracks clickety clack @2.6s']
+2. 3.0-6.7s [INÍCIO] "As" — 3D trem3d — 3D: o truque real do trem na curva; a câmera sai do close na roda e sobe mostrando os dois trilhos medidos: o de fora, mais comprido (faixa vermelha × amarela) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'train wheels rolling on railway tracks', 'biblioteca_sfx/01_gancho_impacto/tensao.mp3']
+3. 6.7-9.2s [MEIO] "O segredo" — 3D trem3d — 3D: o rodeiro girando, câmera orbita a roda e aparecem os anéis: vermelho na parte LARGA, amarelo na FINA — a roda é um cone — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/01_gancho_impacto/hit_enfase.mp3']
+4. 9.2-12.7s [MEIO] "Na curva" — 3D trem3d — 3D: na curva o rodeiro escorrega pra fora, a roda de fora sobe na parte larga e deixa a faixa vermelha (mais comprida) — ÁPICE VISÍVEL — sons: ['biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3', 'biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3', 'train wheels rolling on railway tracks']
+5. 12.7-15.3s [MEIO] "Mas na" — pexels_38548897.mp4 @9.4s — «Mas» colado: as rodas de perto, o vai e volta do vagão (Pexels, WeenyBeany, 4K) — sons: ['train wheels squealing on rails metal screech @10.4s']
+6. 15.3-17.6s [MEIO] "É isso" — pexels_39957229.mp4 @3.0s — payoff: o trem reto, no meio do trilho (Pexels, Jude Okafor) — sons: ['heavy train wheels rolling on rails @4.0s']
+7. 17.6-21.8s [CTA] "Esperteza" — pexels_35858844.mp4 @1.5s — CTA-ponte com a prova na tela: o trem fazendo a curva enquanto o elogio é dito (Pexels, indianrailwayvibes) — sons: ['gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 @3.2s']
+8. 21.8-22.2s [FINAL] "porque" — pexels_40721201.mp4 @2.11s — loop: «porque», terminando no quadro exato em que a cena 1 começa («…porque esse trem…») — sons: []
+
+## OUVIDO (earshot)
+✅ cena 2: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 2: tensao.mp3 — pedido "a deep sub bass drop" → strong (z 3.6)
+✅ cena 3: whoosh_rapido.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+✅ cena 3: hit_enfase.mp3 — pedido "a punchy kick drum hit" → strong (z 4.7)
+✅ cena 4: swish_pano.mp3 — pedido "cloth whipping through the air" → strong (z 3.0)
+✅ cena 4: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a heavy metal clunk" → strong (z 3.4)
+✅ cena 7: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a heavy metal clunk" → strong (z 3.4)

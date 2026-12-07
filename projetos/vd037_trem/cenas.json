@@ -243,9 +243,11 @@
     }
    ],
    "_marca_em": "a roda do vagão que rebola no trilho",
-   "seta_auto": {
-    "texto": "train wheel"
-   }
+   "seta": [
+    575,
+    1100,
+    150
+   ]
   },
   {
    "em": "É isso",
@@ -278,9 +280,11 @@
     }
    ],
    "_marca_em": "o trilho por onde o trem segue centrado",
-   "seta_auto": {
-    "texto": "railway track"
-   }
+   "seta": [
+    540,
+    1150,
+    170
+   ]
   },
   {
    "em": "Esperteza",

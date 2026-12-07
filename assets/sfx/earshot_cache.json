@@ -1366,5 +1366,29 @@
    "a plastic object falling on a table",
    "an old typewriter"
   ]
+ },
+ "tensao.mp3|1796559265909118441|a deep sub bass drop": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "a sub bass drop",
+   "a deep sub bass"
+  ]
+ },
+ "hit_enfase.mp3|1796559265905118441|a punchy kick drum hit": {
+  "verdict": "strong",
+  "z": 4.7,
+  "parece": [
+   "a punchy kick drum pattern",
+   "a kick drum"
+  ]
+ },
+ "swish_pano.mp3|1796559618581062018|cloth whipping through the air": {
+  "verdict": "strong",
+  "z": 3.0,
+  "parece": [
+   "cloth whipping through the air",
+   "an apple falling on grass"
+  ]
  }
 }
