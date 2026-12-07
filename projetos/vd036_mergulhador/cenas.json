@@ -46,7 +46,7 @@
    "_funcao": "gancho real: a pancada do mergulhador na água, vista por baixo (Pexels, Stephen Martin, 4K)",
    "foley": "mar_costa",
    "alvo": [
-    0.8,
+    0.5,
     0.45
    ],
    "zoom": [
@@ -63,7 +63,11 @@
      "no_clipe": 3.75
     }
    ],
-   "acao_continua": "o mergulho no meio das bolhas, do impacto até ele afundar"
+   "acao_continua": "o mergulho no meio das bolhas, do impacto até ele afundar",
+   "foco": [
+    0.91,
+    0.5
+   ]
   },
   {
    "em": "barco",
@@ -78,7 +82,7 @@
    "_funcao": "mostra o «de costas do barco»: sentados de costas pro mar, prontos pra cair (Pexels, György Lakatos)",
    "foley": "mar_costa",
    "alvo": [
-    0.72,
+    0.5,
     0.4
    ],
    "zoom": [
@@ -94,6 +98,10 @@
      "em": "barco",
      "no_clipe": 0.6
     }
+   ],
+   "foco": [
+    0.82,
+    0.5
    ]
   },
   {
@@ -255,7 +263,11 @@
      "em": "pancada",
      "no_clipe": 5.2
     }
-   ]
+   ],
+   "marca_auto": {
+    "texto": "diving mask"
+   },
+   "_marca_em": "a máscara que a pancada pode arrancar"
   },
   {
    "em": "então",
@@ -322,9 +334,6 @@
      "no_clipe": 2.0
     }
    ],
-   "marca_auto": {
-    "texto": "scuba diver jumping into water"
-   },
    "_marca_em": "o mergulhador pulando de pé na água"
   },
   {
@@ -339,7 +348,7 @@
    "_funcao": "CTA-pergunta com a prova na tela: o mergulhador na borda entra na água bem no «Comenta» (Pexels, Kindel Media)",
    "foley": "mar_costa",
    "alvo": [
-    0.42,
+    0.5,
     0.35
    ],
    "zoom": [
@@ -359,6 +368,10 @@
      "em": "Comenta",
      "no_clipe": 2.5
     }
+   ],
+   "foco": [
+    0.398,
+    0.5
    ]
   },
   {
@@ -374,12 +387,16 @@
    "_funcao": "loop: «porque», terminando no quadro exato em que a cena 1 começa («…porque esse mergulhador…»)",
    "foley": "mar_costa",
    "alvo": [
-    0.8,
+    0.5,
     0.45
    ],
    "zoom": [
     1.0,
     1.0
+   ],
+   "foco": [
+    0.91,
+    0.5
    ]
   }
  ]
