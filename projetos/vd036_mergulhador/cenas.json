@@ -1,0 +1,343 @@
+{
+ "_versao": "v1 07/12 MODO AUTOMÁTICO (o Claude decidiu tudo)",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "Mas a"
+ ],
+ "destaques": [
+  "mergulhador",
+  "costas",
+  "quilos",
+  "bote",
+  "gangorra",
+  "cilindro",
+  "máscara",
+  "mão",
+  "gigante",
+  "comenta"
+ ],
+ "musica": "jogo_antigo/aventura_descoberta/pixelland_kevin_macleod.mp3",
+ "cta": {
+  "em": "Comenta",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "protagonista": {
+  "quem": "o mergulhador de roupa de neoprene, máscara e cilindro nas costas, num bote inflável",
+  "chamado": [
+   "mergulhador",
+   "ele"
+  ]
+ },
+ "creditos_descricao": "Vídeos: Marinha dos EUA (U.S. Navy, RIMPAC 2010) e Força Aérea dos EUA (1st Combat Camera Squadron, 2005), via DVIDS — domínio público; o uso não implica apoio do Departamento de Defesa dos EUA. Kindel Media e Hilmi Işılak (Pexels). Modelo 3D do bote: \"Zodiac boat\" por RedC130 (Sketchfab, CC BY 4.0). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: \"Pixelland\" Kevin MacLeod (incompetech.com), licença CC BY 4.0. Animação: Viitu Shorts.",
+ "permissoes": [],
+ "cenas": [
+  {
+   "em": "Esse",
+   "clipe": "dvids_8736_amp.mp4",
+   "inicio": 1.35,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_quem": "protagonista: o mergulhador sentado na borda do bote, mão na máscara, caindo de costas de pés pro alto",
+   "_enquadramento": "ação: o mergulhador tombando de costas da borda do bote, pés pro alto (centro)",
+   "_funcao": "gancho real: o mergulhador se joga de costas do bote (Força Aérea dos EUA/DVIDS, domínio público, ampliado por IA)",
+   "foley": "mar_costa",
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_big_ocean_wave_crashing_on_a_ship_bow.mp3",
+     "db": -4,
+     "dur": 1.2,
+     "desc": "a big water splash",
+     "em": "barco",
+     "no_clipe": 3.3
+    }
+   ],
+   "acao_continua": "a queda de costas inteira, do tombo ao splash"
+  },
+  {
+   "em": "São",
+   "clipe": "pexels_8823224.mp4",
+   "inicio": 0.5,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "mar_costa",
+   "_parte": "INÍCIO",
+   "_sensacao": "peso / aflição",
+   "_funcao": "3D: o personagem do canal (capuz VIITU SHORTS) sentado na borda do bote; close no cilindro com anel vermelho e balão 20 KG; a câmera sobe e mostra o bote pequeno balançando",
+   "animacao": {
+    "nome": "mergulho3d",
+    "fase": "peso",
+    "eventos": {
+     "b0": "vinte",
+     "b1": "balança"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.8,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/01_gancho_impacto/hit_enfase.mp3",
+      "db": -6,
+      "dur": 0.8,
+      "desc": "a heavy hit",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_sea_wave_swell_deep_water_surge.mp3",
+      "db": -6,
+      "dur": 1.4,
+      "desc": "a sea wave swell",
+      "evento": "b1"
+     }
+    ]
+   },
+   "legenda_y": 1500
+  },
+  {
+   "em": "De pé",
+   "clipe": "pexels_8823224.mp4",
+   "inicio": 0.5,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "mar_costa",
+   "_parte": "MEIO",
+   "_sensacao": "riso + ahá",
+   "_funcao": "3D: o personagem fica DE PÉ na borda; o peso alto inclina o bote como gangorra, a água entra (balão VIRA!); a câmera recua mostrando o bote pequeno",
+   "animacao": {
+    "nome": "mergulho3d",
+    "fase": "gangorra",
+    "eventos": {
+     "b0": "pé",
+     "b1": "gangorra"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a fast whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+      "db": -6,
+      "dur": 0.6,
+      "desc": "a soft cloth swish",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_big_ocean_wave_crashing_on_a_ship_bow.mp3",
+      "db": -5,
+      "dur": 1.3,
+      "desc": "a wave crashing on a boat",
+      "evento": "b1"
+     }
+    ]
+   },
+   "legenda_y": 1500,
+   "acao_continua": "ele levanta e o bote vai inclinando até a água entrar"
+  },
+  {
+   "em": "Sentado",
+   "clipe": "pexels_8823224.mp4",
+   "inicio": 0.5,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "mar_costa",
+   "_parte": "MEIO",
+   "_sensacao": "alívio / curiosidade",
+   "_funcao": "3D: sentado na borda, de costas pro mar, ele tomba pra trás; o cilindro bate primeiro na água (anel vermelho), splash; a câmera mergulha junto até a linha d'água — ÁPICE VISÍVEL",
+   "animacao": {
+    "nome": "mergulho3d",
+    "fase": "tomba",
+    "eventos": {
+     "b0": "tomba",
+     "b1": "bate"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/01_gancho_impacto/riser.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "a short riser"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -7,
+      "dur": 0.8,
+      "desc": "a deep cinematic whoosh",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_water_slamming_into_ground_deep_rumble_and_c.mp3",
+      "db": -3,
+      "dur": 1.4,
+      "desc": "a heavy water splash",
+      "evento": "b1"
+     }
+    ]
+   },
+   "legenda_y": 1500,
+   "acao_continua": "a queda de costas inteira até o splash"
+  },
+  {
+   "em": "Mas a",
+   "clipe": "dvids_90874_rolo.mp4",
+   "inicio": 0.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_enquadramento": "ação: mergulhador da Marinha tombando de costas do bote, a pancada na água (centro)",
+   "_funcao": "«Mas» colado: a pancada de costas na água (Marinha dos EUA/DVIDS, ampliado por IA) — a imagem mais forte logo depois da resposta",
+   "foley": "mar_costa",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_big_ocean_wave_crashing_on_a_ship_bow.mp3",
+     "db": -5,
+     "dur": 1.0,
+     "desc": "a big water splash",
+     "em": "pancada",
+     "no_clipe": 0.9
+    }
+   ]
+  },
+  {
+   "em": "então",
+   "clipe": "pexels_8823224.mp4",
+   "inicio": 0.4,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "solução / ahá",
+   "_enquadramento": "mão: a mão de luva azul apertando a máscara no rosto do mergulhador (centro)",
+   "_funcao": "a mão que segura máscara e respirador (Pexels, Kindel Media) — seta na mão",
+   "foley": "mar_costa",
+   "alvo": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "seta_auto": {
+    "texto": "blue glove hand on diving mask"
+   },
+   "_marca_em": "a mão de luva segurando a máscara",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+     "db": -8,
+     "dur": 0.6,
+     "desc": "a soft cloth swish",
+     "em": "mão",
+     "no_clipe": 1.0
+    }
+   ]
+  },
+  {
+   "em": "Já em",
+   "clipe": "pexels_27364784.mp4",
+   "inicio": 0.7,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "surpresa",
+   "_quem": "protagonista: mergulhador pulando DE PÉ da plataforma de um barco grande de mergulho (visto de cima, drone)",
+   "_enquadramento": "ação: o barco grande de mergulho e o mergulhador pulando de pé na água, splash (centro)",
+   "_funcao": "virada: no barco grande ele pula de pé — passo de gigante (Pexels, Hilmi Işılak)",
+   "foley": "mar_costa",
+   "alvo": [
+    0.6,
+    0.35
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "acao_continua": "o mergulhador pula e afunda no splash",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_water_slamming_into_ground_deep_rumble_and_c.mp3",
+     "db": -6,
+     "dur": 1.0,
+     "desc": "a heavy water splash",
+     "em": "pula",
+     "no_clipe": 2.0
+    }
+   ],
+   "marca_auto": {
+    "texto": "scuba diver jumping into water"
+   },
+   "_marca_em": "o mergulhador pulando de pé na água"
+  },
+  {
+   "em": "E você",
+   "clipe": "dvids_90874_sobe.mp4",
+   "inicio": 0.05,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "CTA",
+   "_sensacao": "provocação",
+   "_enquadramento": "rosto: o mergulhador com máscara e respirador emergindo no meio da espuma (centro)",
+   "_funcao": "CTA-pergunta com a prova na tela: o mergulhador da Marinha logo depois de cair de costas, no meio da espuma",
+   "foley": "mar_costa",
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "marca_auto": {
+    "texto": "diving mask"
+   },
+   "_marca_em": "a máscara no rosto do mergulhador"
+  },
+  {
+   "em": "Comenta",
+   "clipe": "dvids_8736_amp.mp4",
+   "inicio": 0.2,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "_sensacao": "volta ao gancho",
+   "_enquadramento": "ação: o mergulhador sentado na borda segurando a máscara (mesmo quadro da cena 1)",
+   "_funcao": "loop: «Comenta aí, porque», terminando no quadro exato em que a cena 1 começa («…porque esse mergulhador…»)",
+   "foley": "mar_costa",
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

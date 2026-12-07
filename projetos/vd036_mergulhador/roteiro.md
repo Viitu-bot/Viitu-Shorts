@@ -23,7 +23,7 @@ E você, ia de costas? Comenta aí, porque
 | # | Trecho | Sentir | Imagem que causa isso em 1 s |
 |---|---|---|---|
 | 1 | Esse mergulhador se joga de costas do barco de propósito. | espanto ("vai cair!") | REAL: mergulhador (o protagonista) tombando de costas da borda do bote, no meio da queda |
-| 2 | São vinte quilos nas costas, num bote que balança. | peso / aflição | REAL: close do cilindro nas costas de quem está sentado na borda, bote balançando nas ondas |
+| 2 | São vinte quilos nas costas, num bote que balança. | peso / aflição | 3D: close no cilindro (anel vermelho, balão 20 KG) do Personagem do canal sentado na borda; a câmera sobe e mostra o bote pequeno balançando (sem clipe real livre com o cilindro num bote pequeno) |
 | 3 | De pé, esse peso vira o bote igual gangorra. | riso + "ahá" | 3D: Personagem do canal fica de pé no bote com o cilindro, o bote inclina e quase vira (balão ✗ VIRA!) — câmera recua mostrando o bote pequeno |
 | 4 | Sentado, ele tomba pra trás e o cilindro bate primeiro. | alívio / curiosidade | 3D: sentado na borda, tomba pra trás, o cilindro bate na água primeiro (círculo no cilindro), splash — câmera mergulha junto — ÁPICE VISÍVEL: sim |
 | 5 | Mas a pancada arranca a máscara, então uma mão segura máscara e respirador. | tensão → solução | REAL: mão do mergulhador apertando a máscara e o respirador antes de cair (seta na mão) |
@@ -52,7 +52,7 @@ E você, ia de costas? Comenta aí, porque
 
 ## Marcações
 - impacto_em: "Mas a" · destaques: mergulhador, costas, quilos, bote, gangorra, cilindro, máscara, mão, gigante, comenta
-- círculo/seta (Diretor: mín. 3; `_marca_em` sempre no detalhe, nunca no mar/céu): cena 2 círculo no cilindro nas costas · cena 4 círculo no cilindro batendo na água (3D) · cena 5 seta na mão que segura a máscara
+- círculo/seta (Diretor: mín. 3; `_marca_em` sempre no detalhe, nunca no mar/céu): anel vermelho no cilindro (3D, cenas 2 e 4) · seta na mão que segura a máscara · círculo no mergulhador que pula de pé · círculo na máscara do CTA
 - animação 3D (Personagem do canal com cilindro + bote inflável no mar com HDRI; balões amarrados às palavras; CÂMERA INDEPENDENTE em toda cena): (a) de pé, o bote inclina tipo gangorra (b0 «pé», b1 «gangorra») — câmera recua revelando o bote pequeno; (b) sentado na borda, tomba de costas, cilindro bate primeiro, splash (b0 «sentado», b1 «primeiro») — câmera mergulha junto com ele.
 - música: aventura — `jogo_antigo/aventura_descoberta/pixelland_kevin_macleod.mp3` (CC BY, crédito na descrição; nunca usada).
 - som: ambiência de mar/ondas batendo no bote (ambiência) · borracha do bote rangendo + splash grande na queda (foley) · whoosh em toda troca · riser antes do "Mas".
