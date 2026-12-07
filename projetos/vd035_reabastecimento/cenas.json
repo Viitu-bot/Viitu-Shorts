@@ -341,18 +341,18 @@
   },
   {
    "em": "Mão firme",
-   "clipe": "dvids_950273_a10.mp4",
-   "inicio": 0.1,
+   "clipe": "dvids_1027568.mp4",
+   "inicio": 13.6,
    "som_original": false,
    "revisao": "manual",
    "_parte": "CTA",
    "_sensacao": "orgulho",
-   "_enquadramento": "ação: o A-10 de boca de tubarão subindo até a lança, bem perto",
-   "_funcao": "CTA-ponte elogio: a mão firme do piloto que acabou de aparecer (A-10 encaixando)",
+   "_enquadramento": "perto: F-16 de cima, o piloto visível na cabine, inclinando pra sair (USAF)",
+   "_funcao": "CTA-ponte elogio: «mão firme dessas» em cima do piloto de verdade, com o caça manobrando",
    "foley": "voo",
    "alvo": [
     0.5,
-    0.45
+    0.35
    ],
    "zoom": [
     1.0,
@@ -365,19 +365,19 @@
      "dur": 0.8,
      "desc": "a latch clicking shut",
      "em": "firme",
-     "no_clipe": 1.1
+     "no_clipe": 14.4
     }
    ]
   },
   {
    "em": "Não é",
    "clipe": "dvids_964197.mp4",
-   "inicio": 18.5,
+   "inicio": 47.8,
    "som_original": false,
    "revisao": "manual",
    "_parte": "CTA",
    "_sensacao": "provocação",
-   "_enquadramento": "ação: o A-10 colado na lança, close, areia passando lá embaixo",
+   "_enquadramento": "ação: o A-10 inclinando, colado no tanque, areia lá embaixo",
    "_funcao": "CTA-ponte (2º corte): outro piloto de mão firme encaixado (USAF, tempestade de areia)",
    "foley": "voo",
    "alvo": [
@@ -395,7 +395,7 @@
      "dur": 0.6,
      "desc": "a latch clicking shut",
      "em": "inscreve",
-     "no_clipe": 19.3
+     "no_clipe": 48.5
     }
    ]
   },

@@ -1,0 +1,36 @@
+KIT DE PUBLICAÇÃO — vd035 (segunda 14/12 às 06:00, no lugar do vd033) · MODO AUTOMÁTICO (o Claude escolheu tudo) · tipo 3 (o truque dentro da máquina) · formato por_dentro · CTA = ELOGIO (inscrição)
+
+PROVA DE VIEWS: 46,5 mi OddFrame https://youtube.com/shorts/qwwf2Dp-DTw · 32,5 mi Endless Love https://youtube.com/shorts/8M9v2z89zqc · 15,9 mi Zack D. Films https://youtube.com/shorts/wLROttHc0qA · busca BR "reabastecimento aéreo" 62/100 · em português só vídeo fraco no mesmo ângulo (97 mil).
+
+1. TÍTULO E DESCRIÇÃO CURTA
+Título: O caça que bebe combustível em pleno voo ✈️
+(Passou no filtro de normas do YouTube.)
+Descrição: Esse caça abastece sem pousar: na frente dele voa um avião-tanque, e um operador deitado na cauda guia a mangueira com asinhas até o bocal nas costas do caça. Encaixou, passa combustível que enche um tanque de carro em cerca de um segundo. Mas colados assim, um erro vira batida: em 1966, em Palomares (Espanha), um B-52 bateu num avião-tanque e quatro bombas atômicas caíram (nenhuma explodiu como bomba nuclear).
+Vídeos: Força Aérea dos EUA (U.S. Air Force, via DVIDS — domínio público; o uso não implica apoio do Departamento de Defesa dos EUA). Modelos 3D: KC-135R (MirzaArrafiERV_45), B-52 (bohmerang) e F-16 (iedalton), Sketchfab, CC BY 4.0. Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Animação: Viitu Shorts.
+Música: "War Theme" por Spring Spring (CC0).
+Fontes dos fatos: Wikipedia "Boom operator (military)" · National Museum of the USAF "Nerves of Steel: Boom Operators" · Air & Space Forces Magazine · relatório do Congresso dos EUA (vazão de ~6.000 libras/min) · Wikipedia "1966 Palomares B-52 crash" · HISTORY.com · Aviation Safety Network.
+
+2. COMENTÁRIO FIXADO
+E a bomba que caiu no mar, acharam? 🤔
+Levou uns 80 dias. Quem ajudou foi um pescador da região que viu o paraquedas afundar, e a Marinha americana tirou a bomba de quase 900 metros de fundo com um minissubmarino.
+Você teria coragem de ficar deitado na cauda guiando essa mangueira? 👇
+
+3. POST DE TRIVIA (aba Comunidade) — enquete
+Quem acerta a mangueira no caça durante o reabastecimento em voo?
+A) O piloto do caça, sozinho
+B) Um operador DEITADO na cauda do avião-tanque, guiando a mangueira com asinhas  ✅ (correta)
+C) Um robô automático
+D) O piloto do avião-tanque
+Explicação: no KC-135 o operador fica de bruços olhando por uma janela na cauda e "pilota" a lança com pequenas asas até o bocal nas costas do caça. Fontes: Wikipedia "Boom operator (military)", National Museum of the USAF.
+
+4. CAPA
+capa.jpg (o caça colado na mangueira do avião-tanque, no céu).
+
+5. AVISOS PARA O DONO
+- MODO AUTOMÁTICO: tema, gancho, roteiro, clipes, 3D, título e capa foram decididos pelo Claude, sem a sua aprovação no meio (pedido seu 06/12).
+- Direitos: só vídeos da Força Aérea dos EUA (domínio público), 3D CC BY e música CC0. Não precisa pedir permissão a ninguém.
+- Voz: Otto (padrão).
+- As bombas de Palomares aparecem só no 3D (sem gente, sem morte mostrada). O fato é histórico e confirmado em 3 fontes.
+- "Enche um tanque de carro num segundo" é conta: ~6.000 libras/min ≈ 57 litros por segundo (fonte: relatório do Congresso dos EUA).
+- O 3D fica entre 40% e 75% do vídeo (a meta pede o meio; não bloqueia).
+- Os clipes de voo em formação se mexem pouco (aviso do Diretor de Retenção; não bloqueia).
