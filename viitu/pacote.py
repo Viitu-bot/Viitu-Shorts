@@ -18,7 +18,12 @@ def conferir(projeto: str) -> int:
             ok = False
     cenas = p / "cenas.json"
     mp4 = p / f"{projeto}.mp4"
-    if ok and cenas.exists() and mp4.stat().st_mtime < cenas.stat().st_mtime - 5:
+    import json
+    from viitu.montagem import hash_cenas
+    plano = RAIZ / "remotion" / "public" / "plano.json"
+    h = json.loads(plano.read_text(encoding="utf-8")).get("_cenas_hash") if plano.exists() else None
+    mudou = (h != hash_cenas(json.loads(cenas.read_text(encoding="utf-8")))) if h else (mp4.stat().st_mtime < cenas.stat().st_mtime - 5)
+    if ok and cenas.exists() and (mudou or (h and plano.stat().st_mtime > mp4.stat().st_mtime + 5)):   # conteúdo, como a entrega
         print("❌ VÍDEO mais velho que o cenas.json (rodar o final de novo)")
         ok = False
     if ok:
