@@ -165,7 +165,7 @@ export const CacaTanque3D: React.FC<{fase: string; dur: number; eventos: Record<
   const b52 = usarAviao(b52M, 48.5, (eventos.b52ry ?? 0) / 100);
 
   const e = (k: string, d: number) => eventos[k] ?? d;
-  const T = (a: number, b: number, ease = true) => interpolate(f, [a, b], [0, 1], ease ? suave : cl);
+  const T = (a: number, b: number, ease = true) => (b <= a ? (f >= a ? 1 : 0) : interpolate(f, [a, b], [0, 1], ease ? suave : cl));
   const k = interpolate(f, [0, dur], [0, 1], suave);
   const baloes: Balao[] = [];
   const bal = Math.sin(f * 0.09) * 0.18;
