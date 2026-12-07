@@ -1,0 +1,342 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.23
+ },
+ {
+  "palavra": "trem",
+  "inicio": 0.307,
+  "fim": 0.536
+ },
+ {
+  "palavra": "faz",
+  "inicio": 0.613,
+  "fim": 0.766
+ },
+ {
+  "palavra": "a",
+  "inicio": 0.805,
+  "fim": 0.843
+ },
+ {
+  "palavra": "curva",
+  "inicio": 0.92,
+  "fim": 1.226
+ },
+ {
+  "palavra": "sem",
+  "inicio": 1.303,
+  "fim": 1.456
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 1.609,
+  "fim": 1.916
+ },
+ {
+  "palavra": "virar",
+  "inicio": 1.993,
+  "fim": 2.223
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.248,
+  "fim": 2.273
+ },
+ {
+  "palavra": "volante.",
+  "inicio": 2.299,
+  "fim": 2.874
+ },
+ {
+  "palavra": "As",
+  "inicio": 3.039,
+  "fim": 3.192
+ },
+ {
+  "palavra": "rodas",
+  "inicio": 3.307,
+  "fim": 3.499
+ },
+ {
+  "palavra": "giram",
+  "inicio": 3.575,
+  "fim": 3.805
+ },
+ {
+  "palavra": "juntas,",
+  "inicio": 3.882,
+  "fim": 4.495
+ },
+ {
+  "palavra": "mas",
+  "inicio": 4.61,
+  "fim": 4.725
+ },
+ {
+  "palavra": "por",
+  "inicio": 4.802,
+  "fim": 4.878
+ },
+ {
+  "palavra": "fora",
+  "inicio": 4.955,
+  "fim": 5.261
+ },
+ {
+  "palavra": "a",
+  "inicio": 5.415,
+  "fim": 5.491
+ },
+ {
+  "palavra": "curva",
+  "inicio": 5.645,
+  "fim": 5.875
+ },
+ {
+  "palavra": "é",
+  "inicio": 5.951,
+  "fim": 6.002
+ },
+ {
+  "palavra": "maior.",
+  "inicio": 6.054,
+  "fim": 6.564
+ },
+ {
+  "palavra": "O",
+  "inicio": 6.718,
+  "fim": 6.794
+ },
+ {
+  "palavra": "segredo:",
+  "inicio": 6.871,
+  "fim": 7.561
+ },
+ {
+  "palavra": "a",
+  "inicio": 7.599,
+  "fim": 7.637
+ },
+ {
+  "palavra": "roda",
+  "inicio": 7.791,
+  "fim": 8.174
+ },
+ {
+  "palavra": "é",
+  "inicio": 8.212,
+  "fim": 8.25
+ },
+ {
+  "palavra": "um",
+  "inicio": 8.327,
+  "fim": 8.48
+ },
+ {
+  "palavra": "cone.",
+  "inicio": 8.672,
+  "fim": 9.093
+ },
+ {
+  "palavra": "Na",
+  "inicio": 9.162,
+  "fim": 9.2
+ },
+ {
+  "palavra": "curva,",
+  "inicio": 9.353,
+  "fim": 9.813
+ },
+ {
+  "palavra": "a",
+  "inicio": 9.851,
+  "fim": 9.89
+ },
+ {
+  "palavra": "de",
+  "inicio": 9.966,
+  "fim": 10.043
+ },
+ {
+  "palavra": "fora",
+  "inicio": 10.12,
+  "fim": 10.426
+ },
+ {
+  "palavra": "sobe",
+  "inicio": 10.465,
+  "fim": 10.733
+ },
+ {
+  "palavra": "na",
+  "inicio": 10.809,
+  "fim": 10.886
+ },
+ {
+  "palavra": "parte",
+  "inicio": 11.001,
+  "fim": 11.193
+ },
+ {
+  "palavra": "larga",
+  "inicio": 11.231,
+  "fim": 11.576
+ },
+ {
+  "palavra": "e",
+  "inicio": 11.652,
+  "fim": 11.729
+ },
+ {
+  "palavra": "anda",
+  "inicio": 11.844,
+  "fim": 11.959
+ },
+ {
+  "palavra": "mais.",
+  "inicio": 12.036,
+  "fim": 12.496
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 12.692,
+  "fim": 12.769
+ },
+ {
+  "palavra": "na",
+  "inicio": 12.845,
+  "fim": 12.922
+ },
+ {
+  "palavra": "reta,",
+  "inicio": 12.999,
+  "fim": 13.459
+ },
+ {
+  "palavra": "esse",
+  "inicio": 13.614,
+  "fim": 13.728
+ },
+ {
+  "palavra": "cone",
+  "inicio": 13.805,
+  "fim": 14.112
+ },
+ {
+  "palavra": "faz",
+  "inicio": 14.15,
+  "fim": 14.342
+ },
+ {
+  "palavra": "ele",
+  "inicio": 14.418,
+  "fim": 14.495
+ },
+ {
+  "palavra": "rebolar.",
+  "inicio": 14.572,
+  "fim": 15.185
+ },
+ {
+  "palavra": "É",
+  "inicio": 15.321,
+  "fim": 15.398
+ },
+ {
+  "palavra": "isso",
+  "inicio": 15.513,
+  "fim": 15.666
+ },
+ {
+  "palavra": "que",
+  "inicio": 15.704,
+  "fim": 15.781
+ },
+ {
+  "palavra": "mantém",
+  "inicio": 15.858,
+  "fim": 16.164
+ },
+ {
+  "palavra": "ele",
+  "inicio": 16.279,
+  "fim": 16.394
+ },
+ {
+  "palavra": "no",
+  "inicio": 16.471,
+  "fim": 16.547
+ },
+ {
+  "palavra": "meio",
+  "inicio": 16.586,
+  "fim": 16.777
+ },
+ {
+  "palavra": "do",
+  "inicio": 16.816,
+  "fim": 16.854
+ },
+ {
+  "palavra": "trilho.",
+  "inicio": 16.931,
+  "fim": 17.467
+ },
+ {
+  "palavra": "Esperteza",
+  "inicio": 17.582,
+  "fim": 18.08
+ },
+ {
+  "palavra": "dessas,",
+  "inicio": 18.157,
+  "fim": 18.77
+ },
+ {
+  "palavra": "só",
+  "inicio": 18.927,
+  "fim": 19.08
+ },
+ {
+  "palavra": "inscrito",
+  "inicio": 19.195,
+  "fim": 19.54
+ },
+ {
+  "palavra": "do",
+  "inicio": 19.578,
+  "fim": 19.616
+ },
+ {
+  "palavra": "canal.",
+  "inicio": 19.693,
+  "fim": 20.23
+ },
+ {
+  "palavra": "Não",
+  "inicio": 20.406,
+  "fim": 20.483
+ },
+ {
+  "palavra": "é?",
+  "inicio": 20.559,
+  "fim": 20.866
+ },
+ {
+  "palavra": "Se",
+  "inicio": 20.984,
+  "fim": 21.023
+ },
+ {
+  "palavra": "inscreve,",
+  "inicio": 21.099,
+  "fim": 21.636
+ },
+ {
+  "palavra": "porque",
+  "inicio": 21.812,
+  "fim": 22.247
+ }
+]

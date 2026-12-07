@@ -17,3 +17,4 @@ trena.glb — "Tape Measure", Exact (Sketchfab, CC BY 4.0)
 - b52.glb — "Boeing B-52 Stratofortress", bohmerang (Sketchfab, CC BY 4.0) — vd035. Crédito: "Modelo 3D B-52: bohmerang (CC BY)".
 - f16.glb — "F-16 Fighter Jet", iedalton (Sketchfab, CC BY 4.0) — vd035. Crédito: "Modelo 3D F-16: iedalton (CC BY)".
 bote_rib.glb — "Zodiac boat" por RedC130 (Sketchfab a10b7997f1514bd7829ece74f68c681c), CC BY 4.0 — vd036
+truque_vintage.glb — "Vintage Train Bogie" por Sassiska (Sketchfab 9d446fa31b4b4b7886b9f7383c928c7f), CC BY 4.0 — vd037. Crédito: "Modelo 3D do truque: Sassiska (CC BY)".

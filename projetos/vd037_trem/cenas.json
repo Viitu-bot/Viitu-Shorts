@@ -1,0 +1,343 @@
+{
+ "_versao": "v1 07/12 MODO AUTOMÁTICO (o Claude decidiu tudo)",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "Mas na"
+ ],
+ "destaques": [
+  "trem",
+  "curva",
+  "volante",
+  "cone",
+  "parte larga",
+  "anda mais",
+  "rebolar",
+  "meio",
+  "trilho"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/complexo_mecanico_hydrogene.mp3",
+ "cta": {
+  "em": "inscrito",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "protagonista": {
+  "quem": "o trem (vagões na curva) e o rodeiro de roda cônica",
+  "chamado": [
+   "trem",
+   "ele",
+   "roda"
+  ]
+ },
+ "creditos_descricao": "Vídeos: Clinton Weaver, indianrailwayvibes, WeenyBeany e Jude Okafor (Pexels). Modelo 3D do truque: \"Vintage Train Bogie\" por Sassiska (Sketchfab, CC BY 4.0). Música: \"Complexo mecânico\" Hydrogene (CC0). Animação: Viitu Shorts.",
+ "permissoes": [],
+ "cenas": [
+  {
+   "em": "Esse",
+   "clipe": "pexels_40721201.mp4",
+   "inicio": 2.4,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_quem": "protagonista: o trem de vagões entrando numa curva em velocidade (POV da janela)",
+   "_enquadramento": "ação: o trem inteiro encurvando na pista, vagões à esquerda (esquerda)",
+   "_funcao": "gancho real: o trem fazendo a curva sozinho, sem ninguém virando nada (Pexels, Clinton Weaver)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.3,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "sfx_cena": [
+    {
+     "busca": "train passing on railway tracks clickety clack",
+     "db": -10,
+     "dur": 1.6,
+     "desc": "a train passing on railway tracks",
+     "em": "trem",
+     "no_clipe": 2.6
+    }
+   ],
+   "acao_continua": "a curva do trem se abrindo no trilho"
+  },
+  {
+   "em": "As",
+   "clipe": "pexels_10375200.mp4",
+   "inicio": 2.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "oficina",
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "3D: o truque real do trem na curva; a câmera sai do close na roda e sobe mostrando os dois trilhos medidos: o de fora, mais comprido (faixa vermelha × amarela)",
+   "animacao": {
+    "nome": "trem3d",
+    "fase": "curva",
+    "eventos": {
+     "b0": "giram",
+     "b1": "fora"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.8,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "busca": "train wheels rolling on railway tracks",
+      "db": -9,
+      "dur": 1.6,
+      "desc": "train wheels rolling on railway tracks",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/01_gancho_impacto/tensao.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "a rising tension sound",
+      "evento": "b1"
+     }
+    ],
+    "cortes": [
+     {
+      "em": "mas",
+      "zoom": 1.2,
+      "foco": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "legenda_y": 1500,
+   "acao_continua": "o truque andando na curva e as faixas se desenhando"
+  },
+  {
+   "em": "O segredo",
+   "clipe": "pexels_10375200.mp4",
+   "inicio": 2.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "oficina",
+   "_parte": "MEIO",
+   "_sensacao": "ahá",
+   "_funcao": "3D: o rodeiro girando, câmera orbita a roda e aparecem os anéis: vermelho na parte LARGA, amarelo na FINA — a roda é um cone",
+   "animacao": {
+    "nome": "trem3d",
+    "fase": "cone",
+    "eventos": {
+     "b0": "roda"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a fast whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/01_gancho_impacto/hit_enfase.mp3",
+      "db": -7,
+      "dur": 0.8,
+      "desc": "a short impact hit",
+      "evento": "b0"
+     }
+    ]
+   },
+   "legenda_y": 1500,
+   "acao_continua": "a câmera dando a volta na roda enquanto ela gira"
+  },
+  {
+   "em": "Na curva",
+   "clipe": "pexels_10375200.mp4",
+   "inicio": 2.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "oficina",
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "3D: na curva o rodeiro escorrega pra fora, a roda de fora sobe na parte larga e deixa a faixa vermelha (mais comprida) — ÁPICE VISÍVEL",
+   "animacao": {
+    "nome": "trem3d",
+    "fase": "desliza",
+    "eventos": {
+     "b0": "sobe",
+     "b1": "anda"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a soft swish"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a heavy metal clunk",
+      "evento": "b0"
+     },
+     {
+      "busca": "train wheels rolling on railway tracks",
+      "db": -9,
+      "dur": 1.6,
+      "desc": "train wheels rolling on railway tracks",
+      "evento": "b1"
+     }
+    ],
+    "cortes": [
+     {
+      "em": "e anda",
+      "zoom": 1.2,
+      "foco": [
+       0.5,
+       0.55
+      ]
+     }
+    ]
+   },
+   "legenda_y": 1500,
+   "acao_continua": "o rodeiro escorregando pra fora e girando pela curva"
+  },
+  {
+   "em": "Mas na",
+   "clipe": "pexels_38548897.mp4",
+   "inicio": 9.4,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "riso / tensão",
+   "_quem": "protagonista: os truques e rodas do vagão de carga passando de perto",
+   "_enquadramento": "ação: as rodas do vagão enferrujado balançando no trilho, bem de perto (centro)",
+   "_funcao": "«Mas» colado: as rodas de perto, o vai e volta do vagão (Pexels, WeenyBeany, 4K)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "sfx_cena": [
+    {
+     "busca": "train wheels squealing on rails metal screech",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "train wheels squealing on metal rails",
+     "em": "rebolar",
+     "no_clipe": 10.4
+    }
+   ],
+   "_marca_em": "a roda do vagão que rebola no trilho",
+   "seta_auto": {
+    "texto": "train wheel"
+   }
+  },
+  {
+   "em": "É isso",
+   "clipe": "pexels_39957229.mp4",
+   "inicio": 3.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "satisfação",
+   "_quem": "protagonista: o trem seguindo reto, centrado nos trilhos (POV da frente)",
+   "_enquadramento": "ação: os dois trilhos retos e paralelos, o trem no meio (centro)",
+   "_funcao": "payoff: o trem reto, no meio do trilho (Pexels, Jude Okafor)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "busca": "heavy train wheels rolling on rails",
+     "db": -10,
+     "dur": 1.4,
+     "desc": "heavy train wheels rolling on rails",
+     "em": "meio",
+     "no_clipe": 4.0
+    }
+   ],
+   "_marca_em": "o trilho por onde o trem segue centrado",
+   "seta_auto": {
+    "texto": "railway track"
+   }
+  },
+  {
+   "em": "Esperteza",
+   "clipe": "pexels_35858844.mp4",
+   "inicio": 1.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "CTA",
+   "_sensacao": "afeto / provocação",
+   "_quem": "protagonista: o trem de vagões na curva (a prova ainda na tela)",
+   "_enquadramento": "ação: os vagões encurvando no trilho (esquerda)",
+   "_funcao": "CTA-ponte com a prova na tela: o trem fazendo a curva enquanto o elogio é dito (Pexels, indianrailwayvibes)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.3,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/trava_metal_solta.mp3",
+     "db": -8,
+     "dur": 0.6,
+     "desc": "a metal latch clicking",
+     "em": "inscreve",
+     "no_clipe": 3.2
+    }
+   ],
+   "_marca_em": "os vagões do trem encurvando",
+   "seta_auto": {
+    "texto": "train carriages"
+   },
+   "acao_continua": "o trem curvando no trilho"
+  },
+  {
+   "em": "porque",
+   "clipe": "pexels_40721201.mp4",
+   "inicio": 2.11,
+   "velocidade": 0.65,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "_sensacao": "volta ao gancho",
+   "_enquadramento": "ação: o trem encurvando (mesmo quadro da cena 1)",
+   "_funcao": "loop: «porque», terminando no quadro exato em que a cena 1 começa («…porque esse trem…»)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.3,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}
