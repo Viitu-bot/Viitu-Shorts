@@ -1,0 +1,34 @@
+KIT DE PUBLICAÇÃO — vd037 (quarta 16/12 às 06:00) · MODO AUTOMÁTICO (o Claude escolheu tudo) · tipo 3 (o truque dentro da máquina) · formato por_dentro · CTA = ELOGIO (inscrição)
+
+PROVA DE VIEWS: 6,56 mi G 3D Visual https://youtube.com/shorts/Ywsk9PuJ58o · 4,13 mi ELF WISDOM https://youtube.com/shorts/BZNLHhRaF5o · em português o melhor é 295 mil (Sabe Disso?) https://youtube.com/shorts/rIpMSDpzjW4 · busca BR "como funcionam as rodas do trem" 64/100.
+
+1. TÍTULO E DESCRIÇÃO CURTA
+Título: Por que o trem não sai do trilho na curva? 🚆
+(Passou no filtro de normas do YouTube.)
+Descrição: Esse trem faz a curva sem ninguém virar o volante. O truque está na roda: ela é um cone. Na curva, a roda de fora sobe na parte larga e anda mais, e o trem vira. Na reta, o mesmo cone faz ele rebolar de leve, e é isso que mantém ele no meio do trilho.
+Vídeos: Clinton Weaver, indianrailwayvibes, WeenyBeany e Jude Okafor (Pexels). Modelo 3D do truque: "Vintage Train Bogie" por Sassiska (Sketchfab, CC BY 4.0). Animação: Viitu Shorts.
+Música: "8-bit Mechanical Complex" HydroGene (OpenGameArt, CC0).
+Fontes dos fatos: Wikipedia "Wheelset (rail transport)" · Wikipedia "Hunting oscillation" · Wikipedia "Train wheel" · Practical Engineering "Why are rails shaped like that".
+
+2. COMENTÁRIO FIXADO
+E se a roda fosse reta, igual a de um carrinho? 🤔
+Aí o trem teria que ser empurrado pelo ressalto da roda a cada curva, raspando no trilho. O cone faz o trabalho sozinho: a roda de fora rola num diâmetro maior e percorre mais chão. Por isso o trilho dura mais e o trem anda mais macio.
+Qual outro truque de máquina você quer que eu explique? 👇
+
+3. POST DE TRIVIA (aba Comunidade) — enquete
+Por que a roda do trem tem formato de cone?
+A) Pra ficar mais bonita
+B) Pra a roda de fora andar mais que a de dentro e o trem fazer a curva sozinho  ✅ (correta)
+C) Pra o trem andar mais rápido na reta
+D) Pra o trilho esquentar menos
+Explicação: as duas rodas giram juntas no mesmo eixo; na curva o trilho de fora é mais comprido, e o cone deixa a roda de fora rolar num diâmetro maior. Fontes: Wikipedia "Wheelset (rail transport)" e "Hunting oscillation".
+
+4. CAPA
+capa.jpg (o trem encurvando na pista, título "POR QUE O TREM | NÃO SAI DO TRILHO?").
+
+5. AVISOS PARA O DONO
+- MODO AUTOMÁTICO: tema, gancho, roteiro, clipes, 3D, título e capa foram decididos pelo Claude, sem a sua aprovação no meio (pedido seu 07/12).
+- Direitos: Pexels, 3D CC BY (crédito já na descrição) e música CC0. Não precisa pedir permissão a ninguém.
+- O cone da roda no 3D está EXAGERADO de propósito para dar para ver (o real é bem mais suave, cerca de 1 para 20). O truque de trem que aparece é um modelo antigo (vintage) de truque.
+- O Diretor barrou 2 vezes: balões sem tempo de leitura (eventos movidos) e setas do detector fora do quadro (viraram setas fixas nas cenas 5 e 6); a seta da cena 5 acompanha só o começo da roda, que passa rápido.
+- Regras novas aplicadas: câmera do 3D se mexendo o tempo todo, protagonista (trem/roda) na tela, marca no detalhe, loop com voz de começo de frase (C3), CTA = elogio (o vd036 foi pergunta).
