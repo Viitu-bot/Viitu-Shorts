@@ -86,6 +86,7 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 - [ ] Sujeito no centro, fora da área do YouTube; 1º quadro já em movimento
 - [ ] Personagem com a roupa do tema, sem tampar a ação
 - [ ] Som em cada evento (R8) e o ápice cai na palavra
+- [ ] Objeto preso a outro aparece com o "pai" no quadro (lança com a cauda do tanque) e a consequência que a voz conta ACONTECE antes do corte (cair → bater no chão) — #42, vd035
 
 ## Diário (lições de cada vídeo)
 - vd018 Stuka (padrão): modelo real + HDRI + câmera de filme → 90 mil views em 48 h.
@@ -96,6 +97,8 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 - vd027 (dono 02/12): a 1ª versão saiu com carros REALISTAS e o dono "tinha visualizado de outra maneira": estilo que combine com o PERSONAGEM (brinquedo fofo), cenário com mais detalhe e MOTIONS na tela (balões/etiquetas) para explicar. Lição: no storyboard, perguntar/mostrar o ESTILO (realista × brinquedo) e os MOTIONS (balões, setas, contadores) ANTES de construir o 3D, e fazer 1 quadro de teste do estilo. Componente: `TransitoToy3D.tsx` (carro de brinquedo pintável, casas/prédios de desenho, árvores/nuvens/sol procedurais, balões projetados sobre os carros).
 - vd027: carro atravessando o da frente = todo carro da fila precisa frear (checar a folga entre pára-choques > 0 em TODAS as fases com conta numérica antes do render).
 - vd027 (dono 02/12, depois de ver a versão brinquedo): "Gostei do 3D, gostei do estilo." → o estilo BRINQUEDO (carros/objetos de desenho pintáveis, cenário detalhado de desenho, personagem do canal, BALÕES e etiquetas na tela amarrados às palavras) é o padrão para vídeos de EXPLICAÇÃO de processo/mecanismo. Realista (Stuka) fica para tema de guerra/máquina real. Receita: `TransitoToy3D.tsx` (carro de brinquedo, balões projetados, órbita/dolly, pulinho da suspensão).
+
+- vd035 (dono 07/12): lança "conectada no nada" (câmera de baixo cortou o tanque) e bombas que só caíam → câmera de lado com a cauda no quadro; bombas caem até a costa com explosões em terra, respingo no mar e vilarejo ao fundo, no tempo da mesma cena. "Gostei do vídeo", faltou criatividade no fim da ação.
 
 ### Diário 02/12 (vd029 v3) — vida, roupa, gota, nota
 - Medidas do chibi (unidades do .glb, altura 1,126): quadril y .236 · pescoço .465 · cabeça .533 · ombro x ±.142; origem do personagem no CENTRO do corpo (some `alt/2`). Roupa em tubos acolchoados (Lathe) presos nos ossos; cabelo afro não aceita gorro (usar protetor de orelha).

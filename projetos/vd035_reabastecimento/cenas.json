@@ -321,9 +321,10 @@
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
       "db": -8,
-      "dur": 1.2,
+      "dur": 1.4,
       "desc": "an explosion",
-      "evento": "b2"
+      "evento": "b2",
+      "desloc": 0.43
      }
     ],
     "cortes": [

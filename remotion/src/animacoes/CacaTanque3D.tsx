@@ -146,11 +146,71 @@ const Bomba: React.FC<{p: THREE.Vector3; rot: number; para: number}> = ({p, rot,
   </group>
 );
 
+const CHAO = -260;
+const CASAS = Array.from({length: 14}, (_, i) => [-70 + random(`cx${i}`) * 140, 95 + random(`cz${i}`) * 120, random(`cr${i}`) * 0.6] as [number, number, number]);
+const MATO = Array.from({length: 40}, (_, i) => [-90 + random(`mx${i}`) * 180, 32 + random(`mz${i}`) * 170, 0.8 + random(`ms${i}`) * 1.6] as [number, number, number]);
+// onde cada bomba cai (costa em z=25: mar antes, areia depois) — 3 em terra, 1 no mar; 2 explodem (explosivo comum, sem explosão nuclear)
+const QUEDAS = [
+  {x: -9, z: 58, para: true, atraso: 16, tipo: 'pousa'},
+  {x: -3, z: 44, para: false, atraso: 0, tipo: 'explode'},
+  {x: -6, z: 2, para: true, atraso: 10, tipo: 'mar'},
+  {x: 7, z: 72, para: false, atraso: 5, tipo: 'explode'},
+];
+
+const Impacto: React.FC<{p: THREE.Vector3; t: number; tipo: string}> = ({p, t, tipo}) => {
+  if (tipo === 'explode') {
+    const fogo = Math.min(1, t * 4), apaga = Math.max(0, 1 - t / 1.1);
+    return (
+      <group position={p}>
+        {Array.from({length: 12}, (_, i) => {
+          const d = new THREE.Vector3(random(`ix${i}`) - 0.5, 0.25 + random(`iy${i}`) * 0.9, random(`iz${i}`) - 0.5).normalize().multiplyScalar(2 + 9 * fogo * random(`ir${i}`));
+          return <mesh key={i} position={d} scale={(2.5 + 4 * random(`is${i}`)) * (0.4 + 0.6 * fogo)}><sphereGeometry args={[1, 12, 9]} /><meshBasicMaterial color={i % 3 === 0 ? '#fff1a8' : i % 3 === 1 ? '#ff9a2e' : '#ff5a1f'} transparent opacity={0.95 * apaga} depthWrite={false} /></mesh>;
+        })}
+        {Array.from({length: 14}, (_, i) => {
+          const a = (i / 14) * Math.PI * 2, r = 3 + 16 * Math.min(1, t * 1.6);
+          return <mesh key={`p${i}`} position={[Math.cos(a) * r, 1.5 + t * 3 * random(`pp${i}`), Math.sin(a) * r]} scale={3 + 3 * t}><sphereGeometry args={[1, 10, 8]} /><meshStandardMaterial color="#b9a27a" transparent opacity={0.75 * Math.max(0, 1 - t / 2.4)} depthWrite={false} /></mesh>;
+        })}
+        {Array.from({length: 8}, (_, i) => (
+          <mesh key={`f${i}`} position={[random(`fx${i}`) * 4 - 2, 4 + t * (9 + i * 2.5), random(`fz${i}`) * 4 - 2]} scale={3 + i * 0.7 + t * 2}><sphereGeometry args={[1, 10, 8]} /><meshStandardMaterial color="#3a3633" transparent opacity={0.6 * Math.min(1, t * 3)} depthWrite={false} /></mesh>
+        ))}
+        {Array.from({length: 12}, (_, i) => {
+          const v = new THREE.Vector3(random(`tx${i}`) - 0.5, 0.6 + random(`ty${i}`), random(`tz${i}`) - 0.5).multiplyScalar(26);
+          return <mesh key={`t${i}`} position={v.clone().multiplyScalar(t).add(new THREE.Vector3(0, -0.5 * 30 * t * t, 0))} rotation={[t * 5 + i, t * 3, 0]}><boxGeometry args={[0.9, 0.6, 0.7]} /><meshStandardMaterial color="#6b5a3e" /></mesh>;
+        })}
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.6, 0]}><circleGeometry args={[4 + 3 * Math.min(1, t * 3), 24]} /><meshBasicMaterial color="#2a2420" transparent opacity={0.8} /></mesh>
+      </group>
+    );
+  }
+  if (tipo === 'mar') {
+    const sobe = Math.min(1, t * 3), cai = Math.max(0, 1 - t / 1.4);
+    return (
+      <group position={p}>
+        <mesh position={[0, 7 * sobe * cai, 0]} scale={[1.6 + t, 7 * sobe * cai + 0.1, 1.6 + t]}><cylinderGeometry args={[0.6, 1.4, 2, 12]} /><meshBasicMaterial color="#f4fbff" transparent opacity={0.9 * cai} depthWrite={false} /></mesh>
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.7, 0]}><ringGeometry args={[2 + 10 * t, 3 + 10 * t, 32]} /><meshBasicMaterial color="#ffffff" transparent opacity={0.85 * cai} /></mesh>
+      </group>
+    );
+  }
+  return (
+    <group position={p}>
+      {Array.from({length: 8}, (_, i) => {
+        const a = (i / 8) * Math.PI * 2, r = 1.5 + 5 * Math.min(1, t * 2);
+        return <mesh key={i} position={[Math.cos(a) * r, -1.2, Math.sin(a) * r]} scale={1.4 + t}><sphereGeometry args={[1, 8, 6]} /><meshStandardMaterial color="#cdb88d" transparent opacity={0.7 * Math.max(0, 1 - t / 1.5)} depthWrite={false} /></mesh>;
+      })}
+    </group>
+  );
+};
+
 export const CacaTanque3D: React.FC<{fase: string; dur: number; eventos: Record<string, number>}> = ({fase, dur, eventos}) => {
   const f = useCurrentFrame();
   const {width, height, fps} = useVideoConfig();
   const {tex, pronto, h} = useTexturas(['ceu_nuvens_hdri', 'coast_sand_01_diff']);
   const pal = fase === 'palomares';
+  const areia = useMemo(() => {
+    const t0 = tex.coast_sand_01_diff;
+    if (!t0) return t0;
+    const t1 = t0.clone(); t1.wrapS = t1.wrapT = THREE.RepeatWrapping; t1.repeat.set(1500, 1000); t1.needsUpdate = true;
+    return t1;
+  }, [tex.coast_sand_01_diff]);
   const kcM = useModelo('kc135.glb');
   const f16M = useModelo(pal ? '' : 'f16.glb');
   const b52M = useModelo(pal ? 'b52.glb' : '');
@@ -233,13 +293,15 @@ export const CacaTanque3D: React.FC<{fase: string; dur: number; eventos: Record<
     pose = {'RightArm': [-2.6, 0, 0.6], 'LeftArm': [-2.6, 0, -0.6], 'RightForeArm': [-1.4, 0, 0], 'LeftForeArm': [-1.4, 0, 0]};
     pose = Object.fromEntries(Object.entries(pose).map(([n, v]) => [n, v.map((x) => x * T(b1 - 6, b1)) as [number, number, number]])) as typeof pose;
     cabRx = -0.4 * T(b0, b1);
-    cam = new THREE.Vector3(interpolate(k, [0, 1], [-16, -12]), interpolate(k, [0, 1], [-14, -10]), interpolate(k, [0, 1], [14, 10]));
-    alvo = new THREE.Vector3(0, raiz.y - 7, raiz.z + 9);
-    baloes.push({txt: 'PERTO DEMAIS!', f0: b0, f1: b1 + 4, w: pF.clone().add(new THREE.Vector3(0, 3, -6)), cor: 'v', tam: 1.1});
+    // de lado e de baixo: a CAUDA do tanque segurando a lança aparece no quadro (dono 07/12: lança «presa no nada»)
+    cam = new THREE.Vector3(interpolate(k, [0, 1], [-34, -29]), interpolate(k, [0, 1], [-16.5, -17]), interpolate(k, [0, 1], [39, 36]));
+    alvo = new THREE.Vector3(0, -5.5, 23);
+    baloes.push({txt: 'PERTO DEMAIS!', f0: b0, f1: b1 + 4, w: pF.clone().add(new THREE.Vector3(0, 5.5, 7)), cor: 'v', tam: 1.1});
   }
 
   // ---- PALOMARES 1966
   let pB = new THREE.Vector3(0, -30, 70), rotB = 0, rolB = 0, fogo = 0, kcVis = true, bombas: {p: THREE.Vector3; rot: number; para: number}[] = [];
+  const impactos: {p: THREE.Vector3; t: number; tipo: string}[] = [];
   let costa = 0;
   if (pal) {
     const b0 = e('b0', 37), b1 = e('b1', 80), b2 = e('b2', 108);
@@ -251,28 +313,41 @@ export const CacaTanque3D: React.FC<{fase: string; dur: number; eventos: Record<
     rotB = -0.55 * T(b0, b0 + 40); rolB = 0.5 * T(b0, b0 + 50);
     fogo = f >= b0 ? T(b0, b0 + 10, false) : 0;
     kcVis = f < b0 + 4;
-    // 4 bombas soltam do B-52 e caem; 2 abrem paraquedas
+    // 4 bombas soltam do B-52 e caem ATÉ a costa (fato: 3 em terra, 1 no mar; 2 explodiram só o explosivo comum)
     const solta = b1 + 2;
-    if (f >= solta) {
-      const t = (f - solta) / fps;
-      const p0 = new THREE.Vector3(0, interpolate(1, [0, 1], [-8.5, -8.5]) - 160 * ((solta - b0) / (dur - b0)) ** 2 - 4, 18 + 10 * ((solta - b0) / (dur - b0)));
-      bombas = [0, 1, 2, 3].map((i) => {
-        const comPara = i % 2 === 0;
-        const g = comPara ? 25 : 27;
-        return {p: p0.clone().add(new THREE.Vector3((i - 1.5) * 4.5 + Math.sin(t * 2 + i) * 0.5, -0.5 * g * t * t * 6, i * 3)), rot: comPara ? 0.4 + (Math.PI / 2 - 0.4) * T(solta + 8, solta + 24) : 0.4 + t * 0.6, para: comPara ? T(solta + 8, solta + 20) : 0};
-      });
-    }
+    const imp = b2 + 13;                                   // 1ª batida no chão logo depois de «atômicas» (na palavra «Espanha»)
+    const p0 = new THREE.Vector3(0, -8.5 - 160 * ((solta - b0) / (dur - b0)) ** 2 - 4, 18 + 10 * ((solta - b0) / (dur - b0)));
+    QUEDAS.forEach((q, i) => {
+      if (f < solta) return;
+      const fi = imp + q.atraso;
+      const ini = p0.clone().add(new THREE.Vector3((i - 1.5) * 4.5, 0, i * 3));
+      const fim = new THREE.Vector3(q.x, CHAO + (q.para ? 1.8 : 0.4), q.z);
+      const u = Math.min(1, (f - solta) / (fi - solta));
+      const pos = ini.clone().lerp(fim, q.para ? u ** 1.5 : u * u);
+      if (q.para && u < 1) pos.x += Math.sin((f - solta) * 0.12 + i) * 0.6;
+      const para = q.para ? T(solta + 8, solta + 20) * (1 - 0.8 * T(fi, fi + 12)) : 0;
+      const some = !q.para && f >= fi;                   // a que explode / afunda some no impacto
+      if (!some) bombas.push({p: pos, rot: q.para ? -Math.PI / 2 + 0.5 * T(fi, fi + 14) : -0.4 - (Math.PI / 2 - 0.4) * T(solta, solta + 20), para});
+      if (f >= fi) impactos.push({p: fim, t: (f - fi) / fps, tipo: q.tipo});
+    });
     costa = T(b1 - 4, b2 + 4);
-    // câmera: plano lateral largo → acompanha as bombas descendo até ver a costa
-    const yb = bombas.length ? (bombas[0].p.y + bombas[2].p.y) / 2 - 2 : pB.y;     // segue as de paraquedas (mais lentas); as outras passam por baixo
-    cam = new THREE.Vector3(interpolate(costa, [0, 1], [-120, -58]), interpolate(costa, [0, 1], [-6, yb + 10]), interpolate(costa, [0, 1], [10, 30]));
-    alvo = new THREE.Vector3(0, interpolate(costa, [0, 1], [-10, yb - 9]), interpolate(costa, [0, 1], [20, 26]));
+    const desce = T(b2 + 2, imp + 4);                    // a câmera desce com as bombas até ver a costa e os impactos
+    const yb = bombas.length ? bombas.reduce((a, b) => a + b.p.y, 0) / bombas.length - 2 : pB.y;
+    const camQ = new THREE.Vector3(interpolate(costa, [0, 1], [-120, -58]), interpolate(costa, [0, 1], [-6, Math.max(yb, CHAO + 40) + 10]), interpolate(costa, [0, 1], [10, 30]));
+    const alvoQ = new THREE.Vector3(0, interpolate(costa, [0, 1], [-10, Math.max(yb, CHAO + 40) - 9]), interpolate(costa, [0, 1], [20, 26]));
+    const camC = new THREE.Vector3(-95 + 10 * k, CHAO + 62, -38), alvoC = new THREE.Vector3(0, CHAO + 4, 34);
+    cam = camQ.clone().lerp(camC, desce); alvo = alvoQ.clone().lerp(alvoC, desce);
     treme = T(b0, b0 + 2, false) * (1 - T(b0 + 8, b0 + 22, false));
+    for (const m of impactos) if (m.tipo === 'explode') treme = Math.max(treme, Math.max(0, 1 - m.t * 2.2) * 0.8);
     baloes.push({txt: '1966', f0: 2, f1: b0 + 6, s: [0.5, 0.17], cor: 'a', tam: 1.3});
     baloes.push({txt: '4 BOMBAS ATÔMICAS', f0: b1 + 4, f1: b2, s: [0.5, 0.18], cor: 'v', tam: 1.0});
     baloes.push({txt: 'ESPANHA', f0: b2, s: [0.5, 0.18], cor: 'a', tam: 1.3});
   }
 
+  if (eventos.cx !== undefined && fase !== 'teste') {
+    cam = new THREE.Vector3(eventos.cx / 100, (eventos.cy ?? 0) / 100, (eventos.cz ?? 0) / 100);
+    alvo = new THREE.Vector3((eventos.ax ?? 0) / 100, (eventos.ay ?? 0) / 100, (eventos.az ?? 0) / 100);
+  }
   if (treme > 0) { cam = cam.clone().add(new THREE.Vector3(Math.sin(f * 2.3) * 0.9 * treme, Math.cos(f * 3.1) * 0.7 * treme, 0)); }
   if (pers) posar(pers, {...pose, 'Head 05': [cabRx, cabRy, 0]});
 
@@ -344,12 +419,23 @@ export const CacaTanque3D: React.FC<{fase: string; dur: number; eventos: Record<
           </group>
         )}
         {bombas.map((b, i) => <Bomba key={i} p={b.p} rot={b.rot} para={b.para} />)}
+        {impactos.map((m, j) => <Impacto key={j} p={m.p} t={m.t} tipo={m.tipo} />)}
         {/* costa da Espanha lá embaixo: mar + areia */}
         {pal && (
-          <group position={[0, -900, 0]}>
-            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, -9900]}><planeGeometry args={[30000, 20000]} /><meshStandardMaterial color="#14466b" roughness={0.4} metalness={0.1} /></mesh>
-            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.3, 112]}><planeGeometry args={[30000, 26]} /><meshBasicMaterial color="#eef6f8" /></mesh>
-            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.5, 10125]}><planeGeometry args={[30000, 20000]} /><meshStandardMaterial map={tex.coast_sand_01_diff} color="#e8d6a6" roughness={0.95} /></mesh>
+          <group position={[0, CHAO, -87]}>
+            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, -9888]}><planeGeometry args={[30000, 20000]} /><meshStandardMaterial color="#14466b" roughness={0.4} metalness={0.1} /></mesh>
+            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.3, 111]}><planeGeometry args={[30000, 3.5]} /><meshBasicMaterial color="#eef6f8" /></mesh>
+            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.4, 116]}><planeGeometry args={[30000, 7]} /><meshStandardMaterial color="#b49a6c" roughness={0.6} /></mesh>
+            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.5, 10118]}><planeGeometry args={[30000, 20000]} /><meshStandardMaterial map={areia} color="#e8d6a6" roughness={0.95} /></mesh>
+            {/* vilarejo de Palomares: casinhas brancas de telhado de barro, mato baixo e uma estrada de terra */}
+            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[-30, 0.6, 125 + 110]}><planeGeometry args={[5, 220]} /><meshStandardMaterial color="#a88f63" roughness={1} /></mesh>
+            {CASAS.map((c, i) => (
+              <group key={i} position={[c[0], 0, c[1] + 87]} rotation={[0, c[2], 0]}>
+                <mesh position={[0, 2.2, 0]}><boxGeometry args={[7, 4.4, 5.5]} /><meshStandardMaterial color="#f3efe6" roughness={0.9} /></mesh>
+                <mesh position={[0, 4.6, 0]}><boxGeometry args={[7.4, 0.5, 5.9]} /><meshStandardMaterial color="#b5562f" roughness={0.8} /></mesh>
+              </group>
+            ))}
+            {MATO.map((m, i) => <mesh key={`m${i}`} position={[m[0], 0.9, m[1] + 87]} scale={[m[2], m[2] * 0.6, m[2]]}><sphereGeometry args={[1, 8, 6]} /><meshStandardMaterial color="#5f6b3a" roughness={1} /></mesh>)}
           </group>
         )}
       </ThreeCanvas>
