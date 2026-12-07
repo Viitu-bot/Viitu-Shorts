@@ -157,26 +157,26 @@
   },
   {
    "em": "pilota",
-   "clipe": "dvids_1027568.mp4",
-   "inicio": 10.3,
+   "clipe": "dvids_1027401.mp4",
+   "inicio": 21.0,
    "som_original": false,
    "revisao": "manual",
    "_parte": "MEIO",
    "_sensacao": "\"ahá\"",
-   "_enquadramento": "ação: a lança com as asinhas descendo e o caça chegando embaixo",
+   "_enquadramento": "ação: a lança com as asinhas pretas descendo bem em cima da cabine do F-16 (visão do operador)",
    "_funcao": "ele pilota a mangueira com asinhas (seta nas asinhas)",
    "foley": "voo",
    "alvo": [
     0.5,
-    0.35
+    0.4
    ],
    "zoom": [
     1.0,
     1.13
    ],
    "seta": [
-    430,
-    330,
+    540,
+    700,
     110
    ],
    "sfx_cena": [
@@ -186,7 +186,7 @@
      "dur": 0.7,
      "desc": "a soft air whoosh",
      "em": "asinhas",
-     "no_clipe": 11.4
+     "no_clipe": 22.1
     }
    ]
   },
@@ -347,7 +347,7 @@
    "revisao": "manual",
    "_parte": "CTA",
    "_sensacao": "orgulho",
-   "_enquadramento": "perto: F-16 de cima, o piloto visível na cabine, inclinando pra sair (USAF)",
+   "_enquadramento": "close: o caça de perto, a cabine com o piloto no centro, inclinando pra sair",
    "_funcao": "CTA-ponte elogio: «mão firme dessas» em cima do piloto de verdade, com o caça manobrando",
    "foley": "voo",
    "alvo": [
