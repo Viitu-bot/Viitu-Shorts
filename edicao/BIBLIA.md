@@ -66,7 +66,7 @@ torcedor entregou o invasor (24.870). O que eles têm em comum é a DINÂMICA do
 | **3. MEIO DO DESENVOLVIMENTO** | OURO PARCELADO: a explicação aos poucos enquanto a ação acontece; aqui entra "mas tem um porém…" (2º problema/virada) | 1 ideia por frase; é o trecho do 3D |
 | **4. FINAL DO DESENVOLVIMENTO** | eureka / clímax: a recompensa cognitiva | o som original do clipe SOBE aqui |
 | **5. CTA INTERATIVO** | ligado a um ACONTECIMENTO do vídeo: o elogio/comparação nasce do que acabou de acontecer (martim-pescador: "uma maravilha da natureza, igual você, inscrito do canal; se não é, já se inscreve") ou pergunta provocativa para comentar | **CTA-PONTE** (§0e, do vd024 em diante): entra a 75–90% com a prova na tela e emenda no loop; alterna pergunta × elogio; nunca a mesma frase de outro vídeo; curto |
-| **LOOP** | termina em conjunção suspensa ("…porque quando", "…vendo que") que emenda na 1ª palavra | nunca ponto final |
+| **LOOP** | termina em conjunção suspensa ("…porque quando", "…vendo que") que emenda na 1ª palavra. **Entonação de COMEÇO de frase (dono 07/12, teste C3 aprovado):** a voz gera o fim JUNTO com o gancho ("…se inscreve, porque… esse caça…") e corta no último som do "porque" (`viitu/voz.py`, automático) — sem tom de pergunta, sem pedaço do gancho, sem buraco | nunca ponto final |
 Formatos: todos dentro de alvo ~20 s, máx. 25 s (§0e, dono 28/11), ~55–75 palavras a ≥ 3,0 pal/s (re-hook perto dos 6 s).
 O roteiro.md marca cada parte com o rótulo `[GANCHO]`, `[INÍCIO]`, `[MEIO]`, `[FINAL]`, `[CTA]` (a trava confere).
 

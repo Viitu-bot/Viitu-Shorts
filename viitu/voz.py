@@ -209,8 +209,57 @@ def respirar(arq: Path, palavras: list[dict]) -> list[dict]:
     return novos
 
 
+def _texto_com_gancho(texto: str) -> tuple[str, int | None]:
+    """LOOP COM ENTONAÇÃO DE COMEÇO DE FRASE (dono 07/12, teste C3): se o texto termina numa palavra de loop sem ponto
+    ("…se inscreve, porque"), gera junto "… <1ª frase do gancho>" para a voz falar o "porque" NO MEIO da frase (entonação
+    de quem vai explicar, não de pergunta) e depois corta. Devolve o texto a gerar e quantas palavras são do roteiro."""
+    t = texto.strip()
+    if not t or t[-1] in ".!?…\"'":
+        return texto, None
+    gancho = re.split(r"(?<=[.!?])\s", t, maxsplit=1)[0].strip()
+    n = len(t.split())
+    return f"{t}… {gancho[0].lower() + gancho[1:]}", n
+
+
+def _corte_do_loop(arq: Path, palavras: list[dict], n: int) -> list[dict]:
+    """Corta o áudio no ÚLTIMO SOM da palavra de loop: maior trecho quieto entre ela e a 1ª palavra do gancho (as
+    reticências dão uma pausa limpa; sem pausa, a vogal gruda no gancho — "porqu'esse" — e não tem onde cortar)."""
+    import subprocess
+    import librosa
+    import numpy as np
+    sr = 44100
+    y, _ = librosa.load(str(arq), sr=sr)
+    h = 110
+    r = librosa.feature.rms(y=y, frame_length=441, hop_length=h)[0]
+    pico = float(r.max())
+    ult, prox = palavras[n - 1], palavras[n] if n < len(palavras) else None
+    k0 = int(max(ult["inicio"] + 0.1, ult["fim"] - 0.5) * sr / h)
+    k1 = int(((prox["inicio"] + 0.1) if prox else ult["fim"] + 0.6) * sr / h)
+    melhor, ini, run = (0, None), None, 0
+    for k in range(k0, min(k1, len(r))):
+        if r[k] < 0.04 * pico:
+            ini = k if run == 0 else ini
+            run += 1
+            if run > melhor[0]:
+                melhor = (run, ini)
+        else:
+            run = 0
+    if melhor[1] is None or melhor[0] * h / sr < 0.05:
+        raise SystemExit("LOOP: a palavra de loop grudou no gancho (sem pausa para cortar) — gerar a voz de novo")
+    corte = melhor[1] * h / sr + 0.015
+    tmp = arq.with_suffix(".tmp.mp3")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(arq), "-t", f"{corte:.3f}",
+                    "-af", f"afade=t=out:st={corte - 0.012:.3f}:d=0.012", "-b:a", "192k", str(tmp)], check=True)
+    tmp.replace(arq)
+    out = palavras[:n]
+    out[-1] = {**out[-1], "palavra": out[-1]["palavra"].rstrip("…."), "fim": round(min(out[-1]["fim"], corte), 3)}
+    print(f"LOOP: «{out[-1]['palavra']}» gerada no meio da frase e cortada em {corte:.2f} s (entonação de começo de frase)")
+    return out
+
+
 def gerar(projeto: str, voz: str, estabilidade: float, velocidade: float, modelo: str = MODELO) -> None:
-    texto = texto_do_roteiro(projeto, com_tags=(modelo == "eleven_v3"))
+    texto_roteiro = texto_do_roteiro(projeto, com_tags=(modelo == "eleven_v3"))
+    texto, n_loop = _texto_com_gancho(texto_roteiro)
     r = requests.post(
         f"https://api.elevenlabs.io/v1/text-to-speech/{voz}/with-timestamps",
         headers={"xi-api-key": "proxy-injected", "Content-Type": "application/json"},
@@ -231,12 +280,14 @@ def gerar(projeto: str, voz: str, estabilidade: float, velocidade: float, modelo
     pasta = RAIZ / "projetos" / projeto
     (pasta / "voz.mp3").write_bytes(base64.b64decode(d["audio_base64"]))
     palavras = caracteres_para_palavras(d.get("normalized_alignment") or d["alignment"])
+    if n_loop:
+        palavras = _corte_do_loop(pasta / "voz.mp3", palavras, n_loop)
     palavras = auto_cut(pasta / "voz.mp3", palavras)
     palavras = ritmo(pasta / "voz.mp3", palavras)
     palavras = respirar(pasta / "voz.mp3", palavras)
     (pasta / "palavras.json").write_text(json.dumps(palavras, ensure_ascii=False, indent=1), encoding="utf-8")
     dur = palavras[-1]["fim"] if palavras else 0
-    print(f"Voz gerada: {len(texto)} caracteres, {len(palavras)} palavras, {dur:.1f} s")
+    print(f"Voz gerada: {len(texto_roteiro)} caracteres, {len(palavras)} palavras, {dur:.1f} s")
     print(f"Arquivos: projetos/{projeto}/voz.mp3 e palavras.json")
 
 

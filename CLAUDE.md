@@ -10,7 +10,7 @@ em `edicao/identidade.md`.
 - **Humor:** malandro e adulto, com duplo sentido pontual quando a cena entrega ("antes que ele corte a tua…", "quem não
   der like vai cair no cone"); comparação pop exagerada ("falha na Matrix", "mini Godzilla", "dinossauro aposentado",
   "transformou a moto num caça de guerra", "míssil teleguiado"). Nunca infantil.
-- **Voz:** OTTO na ElevenLabs (`viitu/voz.py`, padrão de novo desde 28/11 — dono: o clone "Minha voz" tinha eco da gravação e pouca entonação). A pontuação do texto guia a entonação: o loop final termina em suspensão ("…e pra provar… o maluco do inventor…") para emendar no gancho.
+- **Voz:** OTTO na ElevenLabs (`viitu/voz.py`, padrão de novo desde 28/11 — dono: o clone "Minha voz" tinha eco da gravação e pouca entonação). O loop final sai com entonação de COMEÇO de frase (dono 07/12): `viitu/voz.py` gera o fim junto com o gancho ("…porque… esse caça…") e corta no último som do "porque" — sem tom de pergunta nem buraco.
 - **Fala:** narrador que conversa com o espectador ("Olha o nó que esse cara deu…", "Esquece…", "Meu cachorro tá
   diferente"); gírias leves (maluco, tiozinho, caboclo, paradão, cara de sonso, a parada, todo santo dia); frases curtas,
   ritmo rápido; pergunta direta ao espectador ("Você pegou o truque de primeira ou também bugou?").
