@@ -100,7 +100,7 @@
       "arquivo": "biblioteca_sfx/01_gancho_impacto/tensao.mp3",
       "db": -9,
       "dur": 1.2,
-      "desc": "a rising tension sound",
+      "desc": "a deep sub bass drop",
       "evento": "b1"
      }
     ],
@@ -146,7 +146,7 @@
       "arquivo": "biblioteca_sfx/01_gancho_impacto/hit_enfase.mp3",
       "db": -7,
       "dur": 0.8,
-      "desc": "a short impact hit",
+      "desc": "a punchy kick drum hit",
       "evento": "b0"
      }
     ]
@@ -177,7 +177,7 @@
       "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
       "db": -8,
       "dur": 0.6,
-      "desc": "a soft swish"
+      "desc": "cloth whipping through the air"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
@@ -304,10 +304,10 @@
    ],
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/trava_metal_solta.mp3",
-     "db": -8,
-     "dur": 0.6,
-     "desc": "a metal latch clicking",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
+     "db": -9,
+     "dur": 0.7,
+     "desc": "a heavy metal clunk",
      "em": "inscreve",
      "no_clipe": 3.2
     }

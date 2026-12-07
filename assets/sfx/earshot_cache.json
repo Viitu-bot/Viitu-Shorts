@@ -1326,5 +1326,45 @@
    "water splashing",
    "an object plunging into water"
   ]
+ },
+ "tensao.mp3|1796559265909118441|a rising tension sound": {
+  "verdict": "no match",
+  "z": 0.6,
+  "parece": [
+   "a sub bass drop",
+   "a deep sub bass"
+  ]
+ },
+ "hit_enfase.mp3|1796559265905118441|a short impact hit": {
+  "verdict": "no match",
+  "z": 1.3,
+  "parece": [
+   "a punchy kick drum pattern",
+   "a kick drum"
+  ]
+ },
+ "swish_pano.mp3|1796559618581062018|a soft swish": {
+  "verdict": "no match",
+  "z": 0.7,
+  "parece": [
+   "cloth whipping through the air",
+   "an apple falling on grass"
+  ]
+ },
+ "gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3|1796559265901118441|a heavy metal clunk": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "a door slam",
+   "a latch clicking shut"
+  ]
+ },
+ "trava_metal_solta.mp3|1796559618581062018|a metal latch clicking": {
+  "verdict": "no match",
+  "z": 1.9,
+  "parece": [
+   "a plastic object falling on a table",
+   "an old typewriter"
+  ]
  }
 }
