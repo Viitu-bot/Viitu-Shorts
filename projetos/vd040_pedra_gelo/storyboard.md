@@ -10,7 +10,7 @@
 | 5 | Molhado, o gelo escorrega: bastaram cinquenta caras. | alívio / graça (payoff com humor) | 3D: só 50 homens puxando, pedra deslizando rápido, personagem do canal sorrindo ("moleza"); 2º pós-resposta = imagem mais forte | pedra deslizando no gelo |
 | 6 | Mas tem um porém: só no inverno. | tensão | REAL: lago congelado/gelo (Pexels/Pixabay), depois gelo rachando ou neve; seta no gelo | gelo |
 | 7 | Em vinte e oito dias, a pedra chegou na Cidade Proibida. | satisfação / conquista | REAL: Cidade Proibida (Pixabay Pequim timelapse ou Commons) | Cidade Proibida |
-| 8 | Engenharia de gênio, igual você… se inscreve pra ver como | orgulho / volta ao gancho | REAL que se mexe (CTA com a prova ainda na tela): homem puxando trenó na neve (mesmo quadro da cena 1) | trenó |
+| 8 | Engenharia de gênio, igual você. E o mais louco é que | orgulho / volta ao gancho | REAL que se mexe (CTA com a prova ainda na tela): homem puxando trenó na neve (mesmo quadro da cena 1) | trenó |
 | 9 | (loop) | volta ao gancho | REAL: mesmo quadro da cena 1 | trenó puxado |
 
 

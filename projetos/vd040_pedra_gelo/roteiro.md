@@ -1,5 +1,5 @@
 # vd040 — Como moveram uma pedra de mais de 100 toneladas sem guindaste? · sábado 19/12 06:00
-Dono escolheu o TEMA (opção 3, nota 8/12) e o GANCHO 1 (08/12). Clima: Especialista de Boteco · Tipo 4 (motivo que ninguém conta; vd039 foi tipo 3) · Formato: por_dentro (3D mostra o truque) · CTA = ELOGIO (vd038 foi pergunta; vd039 foi sem CTA) · fio condutor: A ÁGUA NO GELO FAZ A PEDRA ESCORREGAR.
+Dono escolheu o TEMA (opção 3, nota 8/12) e o GANCHO 1 (08/12). Clima: Especialista de Boteco · Tipo 4 (motivo que ninguém conta; vd039 foi tipo 3) · Formato: por_dentro (3D mostra o truque) · CTA = ELOGIO curto, sem «inscrito do canal / se inscreve» (dono 08/12) (vd038 foi pergunta; vd039 foi sem CTA) · fio condutor: A ÁGUA NO GELO FAZ A PEDRA ESCORREGAR.
 Protagonista: **os homens que puxam o trenó** (no 3D, o personagem do canal puxando a corda; no quadro 0, homem puxando trenó na neve).
 Objeto-chave (imagem literal, regra 08/12): **pedra, gelo, água, trenó** — cada um aparece na tela quando a voz diz.
 Imagens: livres (Pexels/Pixabay/Commons) + 3D nosso. Prova: 5,69 mi Zack D. Films «How Ice Helped Place Heavy Stones» https://youtube.com/shorts/7WyuUxQSu6s (provar 08/12) · PT-BR: lacuna ABERTA (nenhum Short ≥ 100 mil; maior 6 mil) · ÂNGULO: o fato histórico documentado (Pequim, 1557) em vez de hipótese de Stonehenge.
@@ -17,7 +17,7 @@ O segredo: estrada de gelo e poços pra molhar na frente do trenó.
 Molhado, o gelo escorrega: bastaram cinquenta caras.
 Mas tem um porém: só no inverno.
 Em vinte e oito dias, a pedra chegou na Cidade Proibida.
-Engenharia de gênio, igual você, inscrito do canal. Se não é, se inscreve pra ver como
+Engenharia de gênio, igual você. E o mais louco é que
 
 ## Cenas: o que cada trecho faz o espectador SENTIR → imagem (imagem LITERAL do objeto-chave, regra 08/12)
 | # | Trecho | Sentir | Imagem que causa isso em 1 s | `_mostra` |
@@ -29,7 +29,7 @@ Engenharia de gênio, igual você, inscrito do canal. Se não é, se inscreve pr
 | 5 | Molhado, o gelo escorrega: bastaram cinquenta caras. | alívio / graça (payoff com humor) | 3D: só 50 homens puxando, pedra deslizando rápido, personagem do canal sorrindo ("moleza"); 2º pós-resposta = imagem mais forte | pedra deslizando no gelo |
 | 6 | Mas tem um porém: só no inverno. | tensão | REAL: lago congelado/gelo (Pexels/Pixabay), depois gelo rachando ou neve; seta no gelo | gelo |
 | 7 | Em vinte e oito dias, a pedra chegou na Cidade Proibida. | satisfação / conquista | REAL: Cidade Proibida (Pixabay Pequim timelapse ou Commons) | Cidade Proibida |
-| 8 | Engenharia de gênio, igual você… se inscreve pra ver como | orgulho / volta ao gancho | REAL que se mexe (CTA com a prova ainda na tela): homem puxando trenó na neve (mesmo quadro da cena 1) | trenó |
+| 8 | Engenharia de gênio, igual você. E o mais louco é que | orgulho / volta ao gancho | REAL que se mexe (CTA com a prova ainda na tela): homem puxando trenó na neve (mesmo quadro da cena 1) | trenó |
 | 9 | (loop) | volta ao gancho | REAL: mesmo quadro da cena 1 | trenó puxado |
 
 ## Mapa do espectador
@@ -41,13 +41,13 @@ Engenharia de gênio, igual você, inscrito do canal. Se não é, se inscreve pr
 | 4 | molhado, o gelo escorrega tanto que bastaram cinquenta caras | de 1.500 para 50 homens | e a pegadinha? | RESPOSTA/PAYOFF | mostra o tamanho do ganho do truque |
 | 5 | mas tem um porém: só no inverno | o limite do truque: precisa de frio | (conclusão) | MAS | o "só que" do truque |
 | 6 | em vinte e oito dias, chegou na Cidade Proibida | o resultado real: a pedra chegou | (emenda no gancho) | TWIST | fecha o fio: gelo → pedra chegou |
-| 7 | engenharia de gênio, igual você… se inscreve pra ver como | elogio ao espectador (CTA) | (emenda no gancho) | CTA | o gênio é a estrada de gelo |
+| 7 | engenharia de gênio, igual você. E o mais louco é que | elogio curto ao espectador + frase que NÃO parece fim (dono 08/12: sem "inscrito do canal / se inscreve") | (emenda no gancho: «o mais louco é que arrastaram…») | CTA | o gênio é a estrada de gelo; «o mais louco» puxa o número do gancho |
 
 ## Partes
 [GANCHO] Arrastaram mais de cem toneladas de pedra por setenta quilômetros.
 [INÍCIO] No chão, precisava de mil e quinhentos homens.
 [MEIO] O segredo: estrada de gelo e poços pra molhar na frente do trenó. Molhado, o gelo escorrega: bastaram cinquenta caras. Mas tem um porém: só no inverno. Em vinte e oito dias, a pedra chegou na Cidade Proibida.
-[CTA] Engenharia de gênio, igual você, inscrito do canal. Se não é, se inscreve pra ver como (loop → «…se inscreve pra ver como arrastaram mais de cem toneladas de pedra por setenta quilômetros.»; `cta_tipo` = elogio)
+[CTA] Engenharia de gênio, igual você. E o mais louco é que (loop → «…o mais louco é que arrastaram mais de cem toneladas de pedra por setenta quilômetros.»; `cta_tipo` = elogio, versão CURTA sem pedir inscrição — dono 08/12: o fim não deve parecer fim)
 
 ## Marcações
 - impacto_em: "Mas tem" · destaques: pedra, cem toneladas, setenta, gelo, água, poços, cinquenta, inverno, Cidade Proibida
