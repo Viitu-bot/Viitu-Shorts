@@ -112,7 +112,43 @@
     "eventos": {
      "b0": "forro",
      "b1": "pinhão"
-    }
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "busca": "chainsaw running engine",
+      "db": -12,
+      "dur": 2.6,
+      "desc": "a chainsaw engine running"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/clique.mp3",
+      "db": -9,
+      "dur": 0.5,
+      "desc": "a soft click",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
+      "db": -7,
+      "dur": 0.9,
+      "desc": "a heavy metal clunk",
+      "evento": "b1"
+     },
+     {
+      "busca": "chainsaw engine stalling and dying",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "a chainsaw engine stalling",
+      "evento": "b1",
+      "desloc": 0.1
+     }
+    ]
    },
    "legenda_y": 1500,
    "acao_continua": "a câmera mergulhando da perna até o pinhão com as fibras enroladas"
@@ -134,7 +170,37 @@
     "eventos": {
      "b0": "óleo",
      "b1": "grudam"
-    }
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a fast whoosh"
+     },
+     {
+      "busca": "oil dripping liquid splash",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "oil dripping and splashing",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/clique.mp3",
+      "db": -9,
+      "dur": 0.5,
+      "desc": "a soft click",
+      "evento": "b1"
+     },
+     {
+      "busca": "man gasp surprised short",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "a man gasping in surprise",
+      "evento": "b1",
+      "desloc": 0.5
+     }
+    ]
    },
    "legenda_y": 1500,
    "acao_continua": "a câmera recuando da fibra grudada até a calça suja inteira"
