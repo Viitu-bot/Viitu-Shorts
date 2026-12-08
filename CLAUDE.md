@@ -93,6 +93,7 @@ Travas: R0–R19 em `viitu/montagem.py` (cada reclamação de `edicao/reclamacoe
 instalação do ambiente reinstala ffmpeg, torch, librosa, Remotion e o ouvido (earshot) a cada sessão nova.
 
 ## Mapa
+**Análise (dono 08/12):** antes de opinar sobre canal/vídeo/retenção, ler `edicao/conhecimento_analise.md` (protocolo + grau OFICIAL/PESQUISA/CANAL/NÃO SABEMOS); sem base = dizer "hipótese".
 BÍBLIA `edicao/BIBLIA.md` · **molde do roteiro `edicao/molde_roteiro.md`** (skill `/escada`, trava R20) · manual do 3D `edicao/manual_3d.md` · identidade `edicao/identidade.md` · ganchos `edicao/ganchos_gatilhos.md` · nicho `edicao/biblioteca_nicho.md` · formatos
 `edicao/formatos.json` · reclamações `edicao/reclamacoes.md` · base das regras `edicao/fontes_das_regras.md` · sons
 `biblioteca_sfx/` · projetos `projetos/<vdNNN>/` · código `viitu/` e `remotion/src/`.

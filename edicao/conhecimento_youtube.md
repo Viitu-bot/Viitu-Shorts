@@ -4,7 +4,7 @@ reportada por veículo sério. **TERCEIROS** = blogs de ferramentas (vidIQ, Buff
 algo daqui no conselho, citar o grau. Atualizar quando sair mudança (data + fonte).
 
 ## 1. Como o Shorts distribui (o algoritmo)
-- **OFICIAL:** o feed de Shorts é diferente do vídeo longo: a pessoa não escolhe clicar, o vídeo aparece e ela decide
+- **OFICIAL (TechCrunch 2023):** o feed de Shorts é diferente do vídeo longo: a pessoa não escolhe clicar, o vídeo aparece e ela decide
   assistir ou passar. O YouTube Studio mostra **"Mostrado no feed"** e **"Quantos escolheram assistir"** (% que viu × % que
   passou). O YouTube NÃO publica limites/pesos para não ser "burlado". (TechCrunch 25/08/2023, entrevista com o time de
   Shorts; ajuda do YouTube Studio.)
@@ -20,8 +20,7 @@ algo daqui no conselho, citar o grau. Atualizar quando sair mudança (data + fon
 - **OFICIAL:** desde 31/03/2025 a view de Short conta quando ele começa ou repete, sem tempo mínimo; a métrica antiga
   virou **"visualizações engajadas"**. Monetização (YPP) e elegibilidade continuam pelas engajadas. Para comparar com vídeos
   antes de 31/03/2025, usar engajadas. (TechCrunch 26/03/2025; blog.youtube "engaged views explained".)
-- **OFICIAL:** desde 24/08/2026 todas as views (Shorts, longos, lives) contam a partir do 1º quadro; **sem mudança na
-  recomendação nem no YPP** (blog do YouTube, 2026).
+- **OFICIAL (reconferido 08/12, answer/12220281):** views contam quando o vídeo começa a tocar; a página cita mudança "a partir de nov/2026" (co-views nas views públicas); YPP segue por engajadas. A data "24/08/2026" anterior NÃO foi confirmada.
 - Consequência prática: view alta com engajada baixa = gente passando rápido → o gancho falhou.
 
 ## 3. Duração e música / direitos
@@ -62,3 +61,6 @@ tempo de inscritos; vd021 "Ele enfiou o dedo na serra ligada" ~0–1 view em 3 h
 passou bem: "7.600 m sem paraquedas" 15,7 mil, "meio milhão de volts" 12,6 mil (API 06/12).
 → Regra prática: título e gancho contam o MECANISMO/SEGURANÇA (o porquê), nunca a façanha imitável; parte do corpo em
 risco + verbo de ação = barra.
+
+## 7. Análise de canal/vídeo e retenção
+Ver `edicao/conhecimento_analise.md` (definições oficiais, protocolo de diagnóstico, lacunas). Correção 08/12: título não é alavanca comprovada do "ficaram para assistir" em Short.
