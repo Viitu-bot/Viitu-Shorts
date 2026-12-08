@@ -26,7 +26,7 @@
    "ele"
   ]
  },
- "creditos_descricao": "Vídeos: blackmarketmusic e KlausHausmann (Pixabay). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Modelo 3D da motosserra: evan4129 (Sketchfab). Música: NES Shooter Music – Boss, SketchyLogic (OpenGameArt, CC0). Animação: Viitu Shorts.",
+ "creditos_descricao": "Vídeos: blackmarketmusic e KlausHausmann (Pixabay). Fotos da calça: Hustvedt e Gohnarch (Wikimedia Commons, CC BY-SA 3.0). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Modelo 3D da motosserra: evan4129 (Sketchfab). Música: NES Shooter Music – Boss, SketchyLogic (OpenGameArt, CC0). Animação: Viitu Shorts.",
  "permissoes": [],
  "cenas": [
   {
@@ -39,7 +39,7 @@
    "_sensacao": "espanto",
    "_quem": "protagonista: o lenhador com a motosserra rodando colada na perna",
    "_enquadramento": "ação: a mão e a motosserra rodando junto da perna sobre o tronco (centro)",
-   "_funcao": "gancho real: a corrente rodando a centímetros da perna do lenhador (Pixabay, blackmarketmusic)",
+   "_funcao": "gancho real em movimento: a motosserra rodando junto da perna (Essa…)",
    "foley": "vento_alto",
    "alvo": [
     0.55,
@@ -53,16 +53,51 @@
     {
      "busca": "chainsaw running engine",
      "db": -9,
-     "dur": 1.6,
+     "dur": 1.8,
      "desc": "a chainsaw engine running",
-     "em": "motosserra",
-     "no_clipe": 1.0
+     "em": "Essa",
+     "no_clipe": 0.5
     }
    ],
    "acao_continua": "a motosserra cortando o tronco ao lado da perna",
    "seta_auto": {
     "texto": "chainsaw"
    }
+  },
+  {
+   "em": "calça",
+   "clipe": "commons_Chainsaw_cutting_tree.jpg",
+   "inicio": 0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_quem": "protagonista: lenhador de calça de proteção laranja com a motosserra",
+   "_enquadramento": "a calça laranja do lenhador (parte de baixo à direita)",
+   "_funcao": "MOSTRA A CALÇA: foto real do lenhador de calça de proteção cortando (Hustvedt, CC BY-SA 3.0, Commons)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.78,
+    0.8
+   ],
+   "zoom": [
+    1.0,
+    1.45
+   ],
+   "sfx_cena": [
+    {
+     "busca": "camera shutter click",
+     "db": -9,
+     "dur": 0.6,
+     "desc": "a camera shutter click",
+     "em": "calça",
+     "no_clipe": 0
+    }
+   ],
+   "seta_auto": {
+    "texto": "orange chainsaw pants"
+   },
+   "acao_continua": "a câmera entrando na calça laranja do lenhador"
   },
   {
    "em": "A corrente rasga",
@@ -74,7 +109,7 @@
    "_sensacao": "tensão",
    "_quem": "protagonista: a corrente da motosserra mordendo a madeira, serragem voando",
    "_enquadramento": "ação: a barra e a corrente cortando o galho, serragem (centro)",
-   "_funcao": "aposta: o tecido de fora rasga e a corrente segue (close nos dentes cortando)",
+   "_funcao": "a corrente rasgando (close dos dentes cortando); o tecido de fora vem na foto seguinte",
    "foley": "vento_alto",
    "alvo": [
     0.72,
@@ -100,36 +135,39 @@
    "_marca_em": "a motosserra"
   },
   {
-   "em": "nem assim",
-   "clipe": "pixabay_150367.mp4",
-   "inicio": 4.0,
+   "em": "tecido",
+   "clipe": "commons_Schnittschutzhose_2008.jpg",
+   "inicio": 0,
    "som_original": false,
    "revisao": "manual",
    "_parte": "INÍCIO",
    "_sensacao": "suspense",
-   "_quem": "protagonista: a motosserra rodando sobre o galho, sem chegar na perna",
-   "_enquadramento": "ação: a motosserra e a mão do lenhador cortando (centro)",
-   "_funcao": "aposta (2ª metade): o corte continua e a perna segue intacta (Pixabay, blackmarketmusic)",
+   "_quem": "a calça de proteção: tecido de fora verde e o forro bege aparecendo",
+   "_enquadramento": "o forro bege que aparece dentro da perna da calça (centro-direita)",
+   "_funcao": "MOSTRA A CALÇA POR DENTRO: tecido de fora e o forro (Gohnarch, CC BY-SA 3.0, Commons)",
    "foley": "vento_alto",
    "alvo": [
-    0.55,
-    0.5
+    0.66,
+    0.55
    ],
    "zoom": [
     1.0,
-    1.16
+    1.5
    ],
    "sfx_cena": [
     {
-     "busca": "chainsaw revving short",
-     "db": -10,
-     "dur": 1.2,
-     "desc": "a chainsaw revving",
-     "em": "perna",
-     "no_clipe": 5.0
+     "busca": "camera shutter click",
+     "db": -9,
+     "dur": 0.6,
+     "desc": "a camera shutter click",
+     "em": "tecido",
+     "no_clipe": 0
     }
    ],
-   "_marca_em": "a corrente"
+   "seta_auto": {
+    "texto": "inner lining"
+   },
+   "acao_continua": "a câmera entrando no forro da calça"
   },
   {
    "em": "O segredo",

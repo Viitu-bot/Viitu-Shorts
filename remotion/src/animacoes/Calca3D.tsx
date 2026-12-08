@@ -46,12 +46,38 @@ const vestirCalca = (pers: Pers) => {
   };
   const r = pers.alt / 1.6;
   (['Left', 'Right'] as const).forEach((l) => {
-    liga(`${l}UpLeg`, `${l}Leg `, 0.125 * r);
-    liga(`${l}Leg `, `${l}Foot`, 0.1 * r);
+    liga(`${l}UpLeg`, `${l}Leg `, 0.19 * r);
+    liga(`${l}Leg `, `${l}Foot`, 0.15 * r);
   });
+  const quad = osso('Hips');
+  if (quad) {
+    const q = new THREE.Mesh(new THREE.CylinderGeometry(0.26 * r, 0.24 * r, 0.2 * r, 16), lar);
+    q.position.copy(W('Hips')).add(new THREE.Vector3(0, -0.02 * r, 0));
+    prender(quad, q);
+  }
   const cap = new THREE.Mesh(new THREE.SphereGeometry(0.2 * r, 16, 12, 0, Math.PI * 2, 0, Math.PI * 0.55), new THREE.MeshStandardMaterial({color: '#ff8a1f', roughness: 0.5}));
   const cab = W('Head'); cap.position.copy(cab).add(new THREE.Vector3(0, 0.05 * r, 0));
   prender(osso('Head')!, cap);
+};
+
+// a calça de proteção inteira (modelo próprio): cós preto, 2 pernas laranja, bolso, faixa refletiva e barra escura
+const CalcaInteira: React.FC<{f: number}> = ({f}) => {
+  const lar = <meshStandardMaterial color={LARANJA} roughness={0.7} />;
+  const preto = <meshStandardMaterial color="#1e1f22" roughness={0.8} />;
+  return (
+    <group position={[0.25, 0.95, 0]} rotation={[0, 0.28 + Math.sin(f * 0.04) * 0.16, 0]}>
+      <mesh position={[0, 0.5, 0]}><boxGeometry args={[0.78, 0.09, 0.4]} />{preto}</mesh>
+      <mesh position={[0, 0.34, 0]}><boxGeometry args={[0.76, 0.26, 0.38]} />{lar}</mesh>
+      {[-1, 1].map((l) => (
+        <group key={l} position={[l * 0.19, 0, 0]}>
+          <mesh position={[0, -0.18, 0]}><cylinderGeometry args={[0.185, 0.15, 0.95, 18]} />{lar}</mesh>
+          <mesh position={[0, -0.62, 0]}><cylinderGeometry args={[0.152, 0.155, 0.1, 18]} />{preto}</mesh>
+          <mesh position={[0, -0.3, 0.1]} rotation={[0, 0, 0]}><cylinderGeometry args={[0.156, 0.156, 0.045, 18]} /><meshStandardMaterial color="#f2d23c" roughness={0.4} /></mesh>
+        </group>
+      ))}
+      <mesh position={[0.22, 0.28, 0.2]}><boxGeometry args={[0.22, 0.2, 0.02]} /><meshStandardMaterial color="#cf611c" roughness={0.8} /></mesh>
+    </group>
+  );
 };
 
 const Arvore: React.FC<{x: number; z: number; s?: number}> = ({x, z, s = 1}) => (
@@ -72,7 +98,7 @@ const Tronco: React.FC = () => (
 // fibra: pontos ao longo do caminho (lupa, coordenadas locais). Cada fibra sai do forro, corre junto da barra até o pinhão e enrola nele.
 const caminhoFibra = (i: number, n: number) => {
   const dy = (i / (n - 1) - 0.5) * 0.5, dz = ((i * 7) % n / n - 0.5) * 0.3;
-  const pts: THREE.Vector3[] = [new THREE.Vector3(0.62, dy * 1.3, dz), new THREE.Vector3(0.1, dy * 0.45 + 0.07, dz * 0.6 + 0.08)];
+  const pts: THREE.Vector3[] = [new THREE.Vector3(0.75, dy * 1.3, dz), new THREE.Vector3(0.1, dy * 0.45 + 0.07, dz * 0.6 + 0.08)];
   pts.push(new THREE.Vector3(SPX + 0.55, 0.06 + (i % 3) * 0.02, 0.1));
   for (let k = 0; k < 14; k++) {                         // voltas no pinhão
     const th = Math.PI * 0.8 + k * 0.55, rr = 0.3 + (i % 4) * 0.012 + k * 0.004;
@@ -119,10 +145,11 @@ const Lupa: React.FC<{u: number; p: number; fibraCor: string; grudada: boolean; 
   const tx = Math.sin(f * 2.3) * tremor, ty = Math.cos(f * 2.9) * tremor;
   return (
     <group position={[LX + tx, LY + ty, LZ]} rotation={[0, 0, Math.PI / 2]}>
-      {/* calça em corte: casca laranja por cima, forro, camada de dentro */}
-      <mesh position={[0.62, 0, 0.0]}><boxGeometry args={[0.12, 0.8, 0.5]} /><meshStandardMaterial color="#8a919a" roughness={0.9} /></mesh>
-      <mesh position={[0.72, 0, 0.0]}><boxGeometry args={[0.06, 0.8, 0.5]} /><meshStandardMaterial color={LARANJA} roughness={0.7} /></mesh>
-      <mesh position={[0.66, 0, 0.26]}><boxGeometry args={[0.2, 0.8, 0.02]} /><meshStandardMaterial color={oleo > 0.3 ? '#3a2b1a' : '#f4f1ea'} roughness={1} /></mesh>
+      {/* calça em corte (camadas, de baixo p/ cima = de fora p/ dentro): tecido de fora (laranja), forro de fibras, perna */}
+      <mesh position={[0.63, 0, 0]}><boxGeometry args={[0.07, 0.8, 0.5]} /><meshStandardMaterial color={LARANJA} roughness={0.7} /></mesh>
+      <mesh position={[0.77, 0, 0]}><boxGeometry args={[0.2, 0.8, 0.5]} /><meshStandardMaterial color={oleo > 0.3 ? '#3a2b1a' : '#f4f1ea'} roughness={1} /></mesh>
+      <mesh position={[1.0, 0, 0]}><boxGeometry args={[0.26, 0.8, 0.5]} /><meshStandardMaterial color="#e0ac8a" roughness={0.8} /></mesh>
+      {p > 0.08 && <mesh position={[0.63, 0, 0.0]}><boxGeometry args={[0.08, 0.16, 0.52]} /><meshStandardMaterial color="#1a1a1a" roughness={1} /></mesh>}
       {/* barra */}
       <mesh position={[-0.15, 0, 0]}><boxGeometry args={[1.35, 0.1, 0.09]} />{aco}</mesh>
       {/* corrente: dentes percorrendo a barra */}
@@ -142,10 +169,9 @@ const Lupa: React.FC<{u: number; p: number; fibraCor: string; grudada: boolean; 
       {/* caixa da serra */}
       <mesh position={[SPX - 0.35, 0, 0]}><boxGeometry args={[0.7, 0.62, 0.34]} /><meshStandardMaterial color="#e87a1e" roughness={0.5} /></mesh>
       <Fibras p={p} cor={fibraCor} grudada={grudada} />
-      {oleo > 0.01 && Array.from({length: 7}).map((_, i) => {
-        const x = 1.0 - ((oleo * 2.4 + i * 0.37) % 1) * 0.55;
-        return <mesh key={i} position={[x, (i % 4 - 1.5) * 0.12, 0.3]} scale={[1.6, 1, 1]}><sphereGeometry args={[0.035, 10, 8]} /><meshStandardMaterial color="#17120d" roughness={0.2} metalness={0.3} /></mesh>;
-      })}
+      {oleo > 0.01 && Array.from({length: 9}).map((_, i) => (
+        <mesh key={i} position={[0.77 + ((i * 3) % 4 - 1.5) * 0.04, ((i % 5) - 2) * 0.15, 0.27]} scale={[1.7 * oleo, 1 * oleo, 0.4]}><sphereGeometry args={[0.07, 12, 10]} /><meshStandardMaterial color="#17120d" roughness={0.2} metalness={0.3} /></mesh>
+      ))}
     </group>
   );
 };
@@ -176,17 +202,24 @@ export const Calca3D: React.FC<{fase: string; dur: number; eventos: Record<strin
 
   if (fase === 'forro') {
     const b0 = e('b0', 25), b1 = e('b1', 85);
-    cam = mix(mix(V(0.9, 1.0, 5.6), V(1.2, 1.05, 4.2), T(0, dur * 0.35)), mix(V(LX - 0.45, LY + 0.45, LZ + 3.1), V(LX + 0.3, LY - 0.35, LZ + 2.1), T(dur * 0.5, dur)), T(dur * 0.3, dur * 0.6));
-    alvo = mix(mix(V(0.9, 0.8, 0.2), V(1.3, 0.9, 0.2), T(0, dur * 0.4)), mix(V(LX, LY + 0.35, LZ), V(LX, LY - 0.6, LZ), T(dur * 0.55, dur)), T(dur * 0.3, dur * 0.65));
-    const ini = e('i0', 8);
-    p = interpolate(f, [ini + 6, b1 + 6], [0, 1], cl);
+    // abre no lenhador de calça (o que é a calça), voa até o corte ampliado (camadas), desce até o pinhão
+    const W0 = V(0.4, 0.95, 4.2), A0 = V(0.4, 0.85, 0.2);
+    const W1 = V(LX - 0.35, LY + 0.75, LZ + 3.4), A1 = V(LX, LY + 0.55, LZ);
+    const W2 = V(LX + 0.3, LY - 0.35, LZ + 2.1), A2 = V(LX, LY - 0.6, LZ);
+    const t1 = T(b0 - 4, b0 + 22), t2 = T(b0 + 46, b1 + 6);
+    cam = mix(mix(W0, W1, t1), W2, t2);
+    alvo = mix(mix(A0, A1, t1), A2, t2);
+    p = interpolate(f, [b0 + 26, b1 + 4], [0, 1], cl);
     const parada = b1 + 10;
     u = Math.min(f, parada) * 0.05;
     trava = interpolate(f, [parada - 2, parada + 5], [0, 1], cl);
     tremor = f >= parada - 4 && f < parada + 10 ? 0.02 * Math.max(0, 1 - (f - parada) / 10) : 0;
-    baloes.push({txt: 'FORRO DE FIBRAS', f0: b0, f1: b1 - 2, s: [0.5, 0.2], cor: 'a', tam: 0.8});
+    baloes.push({txt: 'CALÇA DE PROTEÇÃO', f0: 2, f1: b0 + 6, s: [0.5, 0.15], cor: 'a', tam: 0.9});
+    baloes.push({txt: 'FORRO DE FIBRAS', f0: b0 + 14, f1: b1 - 2, w: V(LX + 0.65, LY + 0.77, LZ + 0.3), cor: 'a', tam: 0.8});
+    baloes.push({txt: 'TECIDO DE FORA', f0: b0 + 24, f1: b1 - 2, w: V(LX - 0.65, LY + 0.63, LZ + 0.3), cor: 'a', tam: 0.8});
+    baloes.push({txt: 'PERNA', f0: b0 + 32, f1: b1 - 2, w: V(LX + 0.6, LY + 1.0, LZ + 0.3), cor: 'v', tam: 0.8});
     baloes.push({txt: 'ENROLA NO PINHÃO', f0: b1, w: V(LX, LY - 0.45, LZ), cor: 'v', tam: 0.8});
-    pose = {'LeftArm': [-0.9, 0, 0.2], 'RightArm': [-0.9, 0, -0.2], 'LeftForeArm': [-0.5, 0, 0], 'RightForeArm': [-0.5, 0, 0]};
+    pose = {'LeftArm': [-0.5, 0, 0.25], 'RightArm': [-0.5, 0, -0.25], 'LeftForeArm': [-0.3, 0, 0], 'RightForeArm': [-0.3, 0, 0]};
   }
 
   if (fase === 'suja') {
@@ -195,8 +228,8 @@ export const Calca3D: React.FC<{fase: string; dur: number; eventos: Record<strin
     oleo = interpolate(f, [b0, b1 + 20], [0.15, 0.9], cl);
     p = 0.3 + 0.1 * Math.sin(f * 0.3);
     u = f * 0.05;                                    // a corrente NÃO para
-    cam = mix(mix(V(LX - 0.3, LY + 0.5, LZ + 2.0), V(LX + 0.2, LY + 0.2, LZ + 3.0), T(0, dur * 0.4)), V(0.85, 1.0, 4.8), T(dur * 0.4, dur));
-    alvo = mix(V(LX, LY + 0.45, LZ), V(0.8, 0.75, 0.2), T(dur * 0.4, dur));
+    cam = mix(mix(V(LX - 0.3, LY + 0.6, LZ + 3.0), V(LX + 0.2, LY + 0.3, LZ + 3.3), T(0, dur * 0.4)), V(0.85, 1.0, 4.8), T(dur * 0.4, dur));
+    alvo = mix(V(LX, LY + 0.6, LZ), V(0.8, 0.75, 0.2), T(dur * 0.4, dur));
     baloes.push({txt: 'ÓLEO', f0: b0, f1: b1 - 2, w: V(LX, LY + 1.0, LZ), cor: 'a', tam: 0.9});
     baloes.push({txt: 'FIBRA GRUDA', f0: b1, w: V(LX, LY - 0.3, LZ), cor: 'v', tam: 0.8});
     baloes.push({txt: 'EITA!', f0: b1 + 14, f1: b1 + 50, s: [0.3, 0.42], cor: 'a', tam: 0.9});
@@ -234,12 +267,14 @@ export const Calca3D: React.FC<{fase: string; dur: number; eventos: Record<strin
         <directionalLight position={[20, 40, 25]} intensity={2.4} color="#fff4e2" />
         <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[800, 800]} /><meshStandardMaterial map={g} color="#8fa070" roughness={1} /></mesh>
         {[[-6, -4, 1.1], [-3, -9, 1.3], [5, -8, 1.2], [8, -3, 1], [-8, 2, 1.1], [10, 4, 1.3], [0, -12, 1.4], [-11, -8, 1.2]].map(([x, z, s], i) => <Arvore key={i} x={x} z={z} s={s} />)}
-        <Tronco />
-        {pers && <group position={[0, ALT / 2 + hop, 0]} rotation={[0, 0.1, 0]}><primitive object={pers.cena} /></group>}
-        {serraObj && <group position={[0.5, 0.42 + Math.sin(f * 0.8) * 0.004 * (1 - trava), 0.3]} rotation={[0, Math.PI / 2 + 0.15, 0]}><primitive object={serraObj} /></group>}
+        {fase !== 'forro' && <Tronco />}
+        {fase === 'forro' && <CalcaInteira f={f} />}
+        {pers && <group position={[fase === 'forro' ? -2.2 : 0, ALT / 2 + hop, 0]} rotation={[0, 0.1, 0]}><primitive object={pers.cena} /></group>}
+        {serraObj && <group position={fase === 'forro' ? [0.95, 1.0 + Math.sin(f * 0.8) * 0.006, 0.3] : [0.5, 0.42 + Math.sin(f * 0.8) * 0.004 * (1 - trava), 0.3]} rotation={[0, Math.PI / 2 + 0.15, 0]}><primitive object={serraObj} /></group>}
         <Lupa u={u} p={p} fibraCor={fibraCor} grudada={grudada} trava={trava} tremor={tremor} oleo={oleo} f={f} />
+        {(fase === 'forro' && f < e('b0', 25) + 6) && <mesh position={[0.28, 0.9, 0.36]}><torusGeometry args={[0.42, 0.025, 10, 40]} /><meshBasicMaterial color={VERM} /></mesh>}
         {(fase === 'forro' && f > e('b1', 85) + 8) && <mesh position={[LX, LY + SPX, LZ + 0.2]}><torusGeometry args={[0.3, 0.02, 10, 40]} /><meshBasicMaterial color={VERM} /></mesh>}
-        {(fase === 'suja' && f > e('b0', 15) + 4) && <mesh position={[LX, LY + 0.66, LZ + 0.3]}><torusGeometry args={[0.2, 0.025, 10, 40]} /><meshBasicMaterial color={VERM} /></mesh>}
+        {(fase === 'suja' && f > e('b0', 15) + 4) && <mesh position={[LX, LY + 0.77, LZ + 0.3]}><torusGeometry args={[0.28, 0.025, 10, 40]} /><meshBasicMaterial color={VERM} /></mesh>}
       </ThreeCanvas>
       <Baloes lista={baloes} f={f} fps={fps} projeta={projeta} />
     </div>
