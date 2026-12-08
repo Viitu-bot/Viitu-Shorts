@@ -335,7 +335,11 @@
     }
    ],
    "_marca_em": "o rosto",
-   "sujeito": "man's face"
+   "sujeito": "man's face",
+   "alvo": [
+    0.5,
+    0.42
+   ]
   },
   {
    "em": "Lenhador",
