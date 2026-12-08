@@ -49,3 +49,12 @@ Regra: toda resposta sobre "por que o vídeo foi bem/mal" cita o GRAU abaixo. Se
 - Quantos segundos é "além dos segundos iniciais": NÃO SABEMOS.
 - Efeito de título/capa em Short: NÃO SABEMOS; testar só se o dono usar o teste de miniatura do Studio.
 - Pendente: pesquisa de fontes para edição, animação e pesquisa de tema (próximas rodadas, mesmo formato).
+
+## 8. Guia vazado do MrBeast ("How to Succeed in MrBeast Production", set/2024) — TERCEIROS, não verificado
+Fonte lida 08/12: alexanderjarvis.com (texto, parte resumida por IA) e tubefilter.com 17/09/2024. Nenhuma das duas confirma que é autêntico; Tubefilter diz "parece ter escrito". É para vídeo LONGO (média 13 min 37 s), não Short.
+- 1º minuto = "o minuto mais importante"; é onde mais gente sai ("go look" no gráfico). "Pare de dizer o que vão ver e comece a mostrar."
+- Título e miniatura criam a expectativa; o vídeo precisa entregar o que prometeram, senão saem (exemplo do castelo vermelho × amarelo).
+- Mede CTR, duração média e % média assistida; olha o gráfico de retenção segundo a segundo; cena que cai vira lição.
+- Muitas trocas rápidas, "sem momentos mortos", re-engajar a cada ~6 min, finais abruptos, nunca anunciar o fim.
+- "Se a primeira metade é vista, há alta chance de ir até o fim."
+Uso no canal: só o PRINCÍPIO (mostrar em vez de contar; promessa do 1º quadro = entrega; olhar a curva por segundo; sem sinalizar o fim — já é o loop). Números e prazos (1º minuto, 6 min) NÃO se aplicam a Short de 20 s.
