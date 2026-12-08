@@ -1,0 +1,185 @@
+{
+ "meta": {
+  "id": "hZi0ni55XPg",
+  "link": "https://youtube.com/shorts/hZi0ni55XPg",
+  "titulo": "O trilho que se mexe sozinho na China 🚝",
+  "canal": "A vida é uma maravilha",
+  "handle": "@avidamaravilha",
+  "inscritos_canal": 531000,
+  "publicado": "2026-12-08T15:00",
+  "duracao_s": 72,
+  "views": 5185,
+  "likes": 580,
+  "comentarios": 17,
+  "origem": "enviado pelo dono: vídeo inteiro recortado e reposicionado"
+ },
+ "raiox": {
+  "duracao_s": 71,
+  "gancho": {
+   "frase_falada": "Na China, até a estrutura do trilho se mexe sozinha.",
+   "o_que_aparece_no_frame_0": "Visão elevada da via de monotrilho com uma grande seta vermelha 3D apontando para a junção dos trilhos móveis.",
+   "texto_na_tela": "China",
+   "por_que_prende": "Combina uma afirmação curiosa sobre tecnologia de grande escala ('estrutura se mexe sozinha') com uma seta visual apontando para um mecanismo incomum em movimento, gerando fascínio imediato por engenharia."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:12",
+    "funcao": "gancho",
+    "narracao": "Na China, até a estrutura do trilho se mexe sozinha. E cada viga dessas pesa cerca de 120 toneladas. Isso fica em Chongqing, e é assim que o monotrilho da cidade muda de rota.",
+    "imagem": "Trilhos de monotrilho se movendo lateralmente sob mecanismo hidráulico/mecânico enquanto trens se aproximam ao longe."
+   },
+   {
+    "inicio": "00:12",
+    "fim": "00:34",
+    "funcao": "explicacao",
+    "narracao": "Em vez de mover apenas uma pequena lâmina de aço como nos trens comuns, a estrutura inteira desliza para os lados: devagar, de forma suave e quase sem vibrar. Uma seção sai do caminho, outra desliza para a posição e, em poucos segundos, um caminho totalmente novo se forma. As pontas se alinham quase com perfeição, e travas mecânicas prendem tudo no lugar.",
+    "imagem": "Diferentes ângulos em close-up e plano geral mostrando o alinhamento das vigas maciças de concreto e aço."
+   },
+   {
+    "inicio": "00:34",
+    "fim": "00:55",
+    "funcao": "explicacao",
+    "narracao": "Mesmo com todo esse peso, o mecanismo se desloca vários metros para o lado com precisão de poucos milímetros. Com a linha travada, o trem se aproxima, entra na seção recém-conectada e passa direto, sem curvas bruscas nem manobras complicadas. Assim que ele cruza, o sistema desliza de volta para preparar a rota do próximo trem, repetindo esse movimento o dia inteiro.",
+    "imagem": "Trem passando suavemente sobre a seção recém-alinhada, seguido pelo mecanismo trocando de rota novamente."
+   },
+   {
+    "inicio": "00:55",
+    "fim": "01:11",
+    "funcao": "virada",
+    "narracao": "Numa cidade montanhosa como Chongqing, onde falta espaço e os trilhos precisam serpentear entre prédios e morros, a engenharia teve que se reinventar. Eles não construíram apenas um trem que atravessa a cidade: criaram um trilho que literalmente se mexe junto com ela.",
+    "imagem": "Cenas aéreas icônicas do monotrilho de Chongqing passando por viadutos altos, curvas fechadas entre morros e cruzando prédios residenciais."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:04",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:08",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:10",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:12",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:15",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:20",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:22",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:24",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:28",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:33",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:36",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:37",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:40",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:45",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:49",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:52",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:55",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:58",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:01",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:04",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:06",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:08",
+    "tipo": "seco"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:00",
+    "efeito": "seta",
+    "em_qual_palavra": "China",
+    "para_que": "Direcionar a atenção do espectador para a junção móvel do trilho logo nos primeiros milissegundos."
+   },
+   {
+    "tempo": "00:00",
+    "efeito": "texto animado",
+    "em_qual_palavra": "China",
+    "para_que": "Legendas dinâmicas estilo TikTok/Shorts com palavras destacadas para reter a atenção."
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:00",
+    "som": "woosh",
+    "momento": "Entrada da seta indicativa e início da locução."
+   }
+  ],
+  "musica": "Trilha sonora eletrônica/ambiente sutil com batida progressiva, mantida em volume baixo para dar total destaque à clareza da locução.",
+  "legenda": {
+   "estilo": "Palavra por palavra ou pequenas frases centrais, fonte sans-serif grossa com contorno preto e sombra.",
+   "posicao": "Centro-inferior",
+   "palavras_por_vez": 1,
+   "cores": "Texto branco com realces em amarelo e ciano."
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 3.2,
+   "observacao": "Cortes frequentes alternando entre closes do maquinário em ação e tomadas abertas do trem operando na paisagem urbana."
+  },
+  "cta": "Não há CTA verbal explícito nem na tela; foco total na retenção e conclusão da história.",
+  "loop": "Termina falando 'se mexe junto com ela', o que conecta conceitualmente de volta ao início onde diz 'até a estrutura do trilho se mexe sozinha'.",
+  "origem_das_imagens": "Compilação de vídeos de banco de imagens e gravações urbanas/turísticas de Chongqing e do sistema de monotrilho chinês (Douyin/Bilibili/YouTube).",
+  "licoes_para_copiar": [
+   "Usar uma seta visual chamativa no segundo 0 para focar o olhar exatamente no detalhe inusitado.",
+   "Dar números grandiosos logo no início ('120 toneladas', 'precisão de milímetros') para amplificar o senso de impressionismo.",
+   "Explicar a utilidade prática da engenharia conectando o mecanismo curioso com o contexto geográfico da cidade no final."
+  ]
+ }
+}

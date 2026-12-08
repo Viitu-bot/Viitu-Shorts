@@ -41,3 +41,15 @@ No canal, os vídeos > 20 mil views tinham < 16 s (CANAL, BÍBLIA §0c) — as d
 2. A emoção só escolhe ENTRE as opções literais.
 3. Sem imagem literal livre → 3D, foto, IA (créditos vidIQ renovam 17/12) ou o tema fica guardado (/tema já checa imagem livre: incluir "a imagem LITERAL de cada frase existe?").
 4. Trava no Diretor de Edição: cena que fala o objeto-chave e não o mostra = ❌.
+
+## 2º exemplo (dono 08/12): «O trilho que se mexe sozinho na China 🚝» — A vida é uma maravilha
+Números (API, 08/12): 72 s, **5.185 views**, 580 likes (11,2%), 17 comentários; canal com 531 mil inscritos. Publicado **hoje 15:00** → ainda sem prova de desempenho; serve como exemplo de FORMATO, não de sucesso.
+Gemini: gancho «Na China, até a estrutura do trilho se mexe sozinha» + seta vermelha 3D na junção no frame 0; 22 cortes (3,2 s/cena); alterna close do mecanismo em ação × plano aberto do trem passando; números grandes cedo («120 toneladas», «precisão de milímetros»); fecha ligando o mecanismo ao lugar (Chongqing, cidade montanhosa) e emenda no gancho. Sem CTA.
+Origem: o Gemini diz "compilação de bancos de imagem e gravações de Chongqing"; o dono vê **um vídeo inteiro recortado e reposicionado**. Sem o arquivo não dá para conferir qual dos dois é.
+
+## Dois TIPOS de montagem (dono 08/12) — não confundir com os 7 formatos de `formatos.json`
+| Tipo | Como nasce | Onde já existe no canal |
+|---|---|---|
+| **A. Montagem de vários clipes** | tema → roteiro → 1 clipe por frase (Pixabay/Pexels/3D) | padrão atual (vd018…vd039) |
+| **B. Bruto único recortado** | acha UM vídeo longo (a ação inteira) → o roteiro é escrito EM CIMA dele → os trechos são cortados e reordenados para contar de outro ângulo | formato `processo` (`bruto_cronologico`, exemplo «buraco da agulha» 1,4 mi) + `viitu.tema brutos` + skill `/brutos` (vídeos que o dono sobe no Drive) |
+O B pede pesquisa diferente no `/tema`: primeiro o BRUTO livre (≥ 45 s, ação contínua, com direito de uso), depois o tema. Direito: bruto de TikTok/Douyin/YouTube de terceiro NÃO entra (regra de 05/12); só bruto livre (Commons, NASA, forças armadas, Pexels longo) ou arquivo do próprio dono.

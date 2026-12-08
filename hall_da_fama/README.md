@@ -18,16 +18,17 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 | 344,704 | 4.9% | 63s | 2.5 | Andre Shorts Br | [Esse peixe RESPIRA fora d'água!? 😮🐟](https://youtube.com/shorts/uKT5iq4_YMY) | enviado pelo dono |
 | 305,747 | 2.1% | 63s | 2.5 | De Bico Aberto | [Essa máquina some com o toco sem cavar 🪵](https://youtube.com/shorts/hXcI4ML_njY) | enviado pelo dono |
 | 68,168 | 3.8% | 44s | 2.3 | GeneralTV | [A massa que está VIVA há anos 😱](https://youtube.com/shorts/5R-S3kGLeJ8) | enviado pelo dono |
+| 5,185 | 11.2% | 72s | 3.2 | A vida é uma maravilha | [O trilho que se mexe sozinho na China 🚝](https://youtube.com/shorts/hZi0ni55XPg) | enviado pelo dono: vídeo inteiro recortado e reposicionado |
 
 ## 📊 Lições consolidadas (calculadas sobre todos os vídeos do Hall)
 
-- Vídeos analisados: **12**
-- **Seta vermelha no frame 0:** 9/12 (75%) · círculo em algum momento: 5/12
+- Vídeos analisados: **13**
+- **Seta vermelha no frame 0:** 10/13 (76%) · círculo em algum momento: 5/13
 - **Ritmo:** mediana de **2.5 s por cena**
-- **Legenda — posição:** centro-inferior (5), centro inferior (2), centro da tela (2), centro da tela / centro inferior (1)
-- **Legenda — palavras por vez:** 1 (11), 2 (1)
-- **Efeitos visuais mais usados:** texto animado (8), seta (8), zoom rápido (3), seta animada vermelha (3), círculo (3), seta animada (2), círculo vermelho animado (2), seta vermelha animada (2), zoom (1), câmera lenta/close-up macro (1)
-- **Sons mais usados:** woosh (5), pop (4), ding (3), whoosh (3), woosh suave (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
+- **Legenda — posição:** centro-inferior (6), centro inferior (2), centro da tela (2), centro da tela / centro inferior (1)
+- **Legenda — palavras por vez:** 1 (12), 2 (1)
+- **Efeitos visuais mais usados:** texto animado (9), seta (9), zoom rápido (3), seta animada vermelha (3), círculo (3), seta animada (2), círculo vermelho animado (2), seta vermelha animada (2), zoom (1), câmera lenta/close-up macro (1)
+- **Sons mais usados:** woosh (6), pop (4), ding (3), whoosh (3), woosh suave (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
 
 ## 🎵 Músicas observadas
 
@@ -40,6 +41,7 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - **KSO Descobre** — Trilha instrumental de suspense e curiosidade em andamento médio, mixada em volume secundário abaixo da narração clara de locução.
 - **KSO Descobre** — Trilha rítmica com percussão tribal/étnica moderna e batida envolvente em volume médio-baixo, servindo de cama para a locução gerada por IA.
 - **De Bico Aberto** — Trilha sonora instrumental rítmica e moderna em segundo plano, volume moderado deixando a narração bem clara e destacada.
+- **A vida é uma maravilha** — Trilha sonora eletrônica/ambiente sutil com batida progressiva, mantida em volume baixo para dar total destaque à clareza da locução.
 - **A vida é uma maravilha** — Trilha de suspense/curiosidade tecnológica, volume baixo para priorizar a narração clara.
 - **A vida é uma maravilha** — Trilha sonora ambiente misteriosa, tensa e científica em volume moderado, mantendo a voz em primeiro plano com clareza.
 - **Andre Shorts Br** — Trilha sonora calma, acústica e curiosa em segundo plano, mantida em volume suave sem competir com a locução.
@@ -110,3 +112,8 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - Usar texturas altamente sensoriais ('satisfying videos') no início para reter o olhar antes mesmo do espectador processar o áudio.
 - Contar uma história de curiosidade concreta (ex: o pão feito com a mesma massa desde 1932) em vez de apenas explicar o conceito biológico abstrato.
 - Legendas de 1 palavra por vez no centro da tela sincronizadas à fala mantêm os olhos do usuário fixados no ponto focal do vídeo.
+
+**O trilho que se mexe sozinho na China 🚝** (A vida é uma maravilha)
+- Usar uma seta visual chamativa no segundo 0 para focar o olhar exatamente no detalhe inusitado.
+- Dar números grandiosos logo no início ('120 toneladas', 'precisão de milímetros') para amplificar o senso de impressionismo.
+- Explicar a utilidade prática da engenharia conectando o mecanismo curioso com o contexto geográfico da cidade no final.
