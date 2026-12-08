@@ -9,11 +9,12 @@
 | ✅ | Fonte da legenda | Anton, licença SIL Open Font License |
 | ✅ | Animações explicativas | desenhadas em código no Remotion (próprias) |
 | ✅ | pixabay_118593.mp4 | Pixabay (licença livre) |
+| ✅ | commons_Chainsaw_cutting_tree.jpg | Wikimedia Commons (ver creditos.txt) |
 | ✅ | pixabay_150368.mp4 | Pixabay (licença livre) |
-| ✅ | pixabay_150367.mp4 | Pixabay (licença livre) |
+| ✅ | commons_Schnittschutzhose_2008.jpg | Wikimedia Commons (ver creditos.txt) |
 | ✅ | pixabay_7375.mp4 | Pixabay (licença livre) |
 | ✅ | pixabay_118591.mp4 | Pixabay (licença livre) |
 
 **RESULTADO:** ✅ liberado (⚠️ = crédito na descrição + pedir permissão)
 
-**Créditos para a descrição:** Vídeos: blackmarketmusic e KlausHausmann (Pixabay). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Modelo 3D da motosserra: evan4129 (Sketchfab). Música: NES Shooter Music – Boss, SketchyLogic (OpenGameArt, CC0). Animação: Viitu Shorts.
+**Créditos para a descrição:** Vídeos: blackmarketmusic e KlausHausmann (Pixabay). Fotos da calça: Hustvedt e Gohnarch (Wikimedia Commons, CC BY-SA 3.0). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Modelo 3D da motosserra: evan4129 (Sketchfab). Música: NES Shooter Music – Boss, SketchyLogic (OpenGameArt, CC0). Animação: Viitu Shorts.
