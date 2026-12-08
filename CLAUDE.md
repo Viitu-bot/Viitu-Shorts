@@ -77,6 +77,7 @@ inteiro (voz, efeitos, transições, música) conferidos ANTES, na prévia `viit
 `/tema` → `/roteiro` → `/clipes` → `/animacao` → `/editar` (decupagem + ouvido → partes conferidas → render →
 `viitu.entrega` LIBERADA → **pacote vídeo+capa+kit entregue aqui**) → `/publicar` (só REGISTRA no histórico, não reenvia; dono 05/12) · **kit obrigatório** `projetos/<p>/kit_publicacao.txt` mostrado no chat + **capa** `projetos/<p>/capa.jpg` (`viitu.capa`)
 (título/descrição do gancho · comentário fixado provocativo · trivia da Comunidade com 4 opções e a correta).
+**Trava 0 do `/tema` (dono 08/12, vd038 repetiu o vd019):** `viitu.jafeito` barra tema que o canal já fez (qualquer ângulo; radar, `espelho tema` e `roteiro_lint` rodam sozinhos; sinônimos em `edicao/assuntos_equivalentes.json`).
 `/analisar <link>` e `/espiar` (concorrência → `analises_concorrencia/`) viram conhecimento.
 
 ## Automático (auditoria 28/11)

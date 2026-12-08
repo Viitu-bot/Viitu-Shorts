@@ -77,6 +77,13 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
     dur = total / VEL
     info = {"palavras": total, "segundos": round(dur, 1), "linhas": len(linhas)}
 
+    # 0) JÁ FIZEMOS? (dono 08/12: o vd038 repetiu o vd019) — compara com tudo que o canal já fez, menos este próprio projeto
+    if arq.parent.parent.name == "projetos":
+        from viitu import jafeito
+        e0, a0 = jafeito.veredito(f"{md.splitlines()[0]} {linhas[0]}", ignorar=arq.parent.name.split("_")[0])
+        err += e0
+        av += a0
+
     # 1) tamanho / ritmo (alvo ~20 s, máx. 25 s — BÍBLIA §0e)
     if total > 75 or dur > 24.5:
         err.append(f"TAMANHO: {total} palavras ≈ {dur:.1f} s — passa do máximo (≤ 75 palavras / 25 s). Cortar informação, nunca acelerar.")

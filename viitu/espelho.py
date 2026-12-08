@@ -56,9 +56,16 @@ def _sketchfab(q: str) -> int:
         return -1
 
 
-def tema(pt: str, ens: list[str], titulo: str = "", gancho: str = "") -> int:
+def tema(pt: str, ens: list[str], titulo: str = "", gancho: str = "", dono_pediu: bool = False) -> int:
     from viitu import clipes, normas
     err, av = [], []
+    from viitu import jafeito                     # TRAVA 0 — JÁ FIZEMOS ISSO? (dono 08/12, vd038 repetiu o vd019)
+    e0, a0 = jafeito.veredito(f"{pt} {titulo} {gancho}")
+    if dono_pediu:
+        a0 += [f"{x} [dono pediu para repetir]" for x in e0]
+        e0 = []
+    err += e0
+    av += a0
     for nome, rx in FRACOS.items():
         if re.search(rx, f"{pt} {titulo} {gancho}", re.I):
             err.append(f"ESPELHO: parece com o que travou no canal ({nome}) — só entra se o dono pedir.")
@@ -87,7 +94,7 @@ def tema(pt: str, ens: list[str], titulo: str = "", gancho: str = "") -> int:
     for e in err:
         print("  ❌", e)
     if not err:
-        print("  ✅ passa no espelho, nas normas e na imagem livre (falta: teste do gancho, detalhe para círculo/seta, música)")
+        print("  ✅ passa no já-feito, no espelho, nas normas e na imagem livre (falta: teste do gancho, detalhe para círculo/seta, música)")
     return 1 if err else 0
 
 
@@ -101,11 +108,12 @@ def main() -> None:
     t.add_argument("--en", action="append", default=[])
     t.add_argument("--titulo", default="")
     t.add_argument("--gancho", default="")
+    t.add_argument("--dono-pediu", action="store_true", help="o dono pediu para repetir o assunto (JÁ FIZEMOS vira aviso)")
     a = p.parse_args()
     if a.cmd == "canal":
         canal(a.n)
     else:
-        raise SystemExit(tema(a.pt, a.en, a.titulo, a.gancho))
+        raise SystemExit(tema(a.pt, a.en, a.titulo, a.gancho, a.dono_pediu))
 
 
 if __name__ == "__main__":

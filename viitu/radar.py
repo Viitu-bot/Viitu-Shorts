@@ -134,13 +134,17 @@ def radar(top: int = 8, com_lacuna: bool = True) -> list[dict]:
     vids = vids[:60]                                    # os 60 que mais sobem: classificar e medir canal
     cls = _classificar([v["titulo"] for v in vids])
     trends, feitos = _trends(), _feitos()
-    bons = []
+    bons, repetidos = [], []
     for v, c in zip(vids, cls):
         if not c or c.get("descartar"):
             continue
         v.update({k: c.get(k) for k in ("categoria", "gatilho", "tema_pt", "buscas_pt", "porque", "cara_do_canal")})
-        if any(w in feitos for w in re.findall(r"\w{6,}", (v["tema_pt"] or "").lower())[:2]):
-            continue                                    # tema já feito
+        from viitu import jafeito
+        rep, _ = jafeito.veredito(f"{v['tema_pt'] or ''} {v['titulo']} {' '.join(v.get('buscas_pt') or [])}")
+        if rep:                                         # TRAVA 0: o canal já fez este assunto (sinônimos incluídos)
+            v["repete"] = rep[0]
+            repetidos.append(v)
+            continue
         med = (yt.perfil_canal(v["canal_id"]).get("mediana_views") or 0)
         v["x_canal"] = round(v["views"] / med, 1) if med else None
         frescor = 25 if v["dias"] <= 7 else 18 if v["dias"] <= 14 else 10 if v["dias"] <= 45 else 4
@@ -175,6 +179,8 @@ def radar(top: int = 8, com_lacuna: bool = True) -> list[dict]:
                    f"- {v['categoria']} / {v['gatilho']} · fontes: {', '.join(v['fontes'])}" + (" · Google Trends" if v["hype"] else ""),
                    f"- frescor {c['frescor']}/25 · força {c['forca']}/25 · categoria {c['categoria']}/20 · lacuna {c['lacuna']}/20 · canal {c['canal']}/10",
                    f"- PT-BR: maior {v.get('pt_maior', '?'):,} — " + " ; ".join(v.get("pt_titulos", [])) if com_lacuna else "", ""]
+    if repetidos:
+        linhas += ["## Barrados: o canal JÁ FEZ (trava JÁ FIZEMOS)"] + [f"- {v['tema_pt']} ({v['views']:,} views) — {v['repete']}" for v in repetidos] + [""]
     txt = "\n".join(linhas)
     (PASTA / f"{hoje}_radar.md").write_text(txt, encoding="utf-8")
     print(txt)

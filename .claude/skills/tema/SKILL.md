@@ -9,6 +9,17 @@ Entrega **3 temas** verificados, curtos de ler no celular. O dono escolhe um →
 Versão 06/12 (dono: "a qualidade tava só descendo, vamos refazer do /tema"). Regras do dono: `edicao/BIBLIA.md` (manda
 em tudo). Começar por `edicao/reclamacoes.md`.
 
+## TRAVA 0 — JÁ FIZEMOS ISSO? (dono 08/12: o vd038 repetiu o vd019; automática, roda ANTES de tudo)
+`python3 -m viitu.jafeito "<tema em português + título + gancho>"` compara com TUDO que o canal já fez (`dados/temas_feitos.md` +
+título/roteiro de cada `projetos/vdNNN/`), com sinônimos de assunto (`edicao/assuntos_equivalentes.json`: eletricista = linha viva =
+fio de alta tensão = traje de metal…). ❌ = mesmo assunto → o tema SAI da lista, **mesmo com ângulo novo** (só volta se o dono pedir:
+`viitu.espelho tema … --dono-pediu`). ⚠️ = parecido → mostrar ao dono o vídeo antigo e dizer em 1 linha o que muda.
+- Rodar em CADA candidato antes de mostrar (o radar já barra sozinho e lista os barrados no fim do `_radar.md`; o `espelho tema` e o
+  `roteiro_lint` rodam a trava de novo, como segunda e terceira rede).
+- Todo tema escolhido entra no `temas_feitos.md` com o número `vdNNN` e as palavras do assunto; assunto novo que as palavras não pegam →
+  acrescentar em `assuntos_equivalentes.json` (`forte: true` = repetir é ❌).
+- No começo do /tema, olhar o que o canal JÁ cobriu (`python3 -m viitu.jafeito --mapa`) para procurar assunto NOVO, não variar o antigo.
+
 ## As 7 travas do tema (todas precisam passar; ❌ em qualquer uma = tema guardado)
 1. **ESPELHO DO CANAL** — `python3 -m viitu.espelho canal` no começo (views reais da API). Cada candidato é comparado com
    os que bombaram (Stuka 111 mil, cadeira 28 mil, piso molhado 28 mil, "piscou perdeu o dedo" 25 mil, paraquedas 15,7 mil,
@@ -46,7 +57,7 @@ em tudo). Começar por `edicao/reclamacoes.md`.
 6. **Lacuna/ângulo PT-BR:** `python3 -m viitu.tema lacuna "<frase>"` com 3 frases diferentes (ler os títulos: mesmo tema
    E mesmo ângulo?). Já existe em PT → `python3 -m viitu.tema angulo "<tema>" "<busca PT>"` (lacuna não é obrigatória).
 
-Descartar: temas em `dados/temas_feitos.md`, sem porquê, que dependem de idioma falado, datas de outros países.
+Descartar: temas que a TRAVA 0 barrou (já feitos, qualquer ângulo), sem porquê, que dependem de idioma falado, datas de outros países.
 Preferir (625 vídeos BR, `hall_da_fama/logica_temas.md`): motivo oculto de objeto · recorde/escala · perigo/erro/segurança.
 Fracos: animal sem porquê, comida, corpo/saúde, "olha isso", título com pergunta vaga.
 
