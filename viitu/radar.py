@@ -77,6 +77,16 @@ def _classificar(titulos: list[str]) -> list[dict]:
         # PADRÃO SEM GEMINI (dono 18/11: "não dependa tanto do Gemini"): o Claude classifica na própria sessão.
         hoje = dt.date.today().isoformat()
         arq = PASTA / f"{hoje}_classificacao.json"
+        cand = PASTA / f"{hoje}_candidatos.json"
+        if arq.exists() and cand.exists():
+            # TRAVA (08/12): classificação feita para outra lista de títulos trocava tema e vídeo (motosserra x ônibus blindado)
+            try:
+                antigos = [t["titulo"] for t in json.loads(cand.read_text(encoding="utf-8"))["titulos"]]
+            except (ValueError, KeyError):
+                antigos = None
+            if antigos != list(titulos):
+                arq.rename(arq.with_suffix(".json.velha"))
+                print("⚠ a classificação guardada era de outra lista de títulos: descartada (índices não batiam).")
         if not arq.exists():
             PASTA.mkdir(parents=True, exist_ok=True)
             (PASTA / f"{hoje}_candidatos.json").write_text(json.dumps(

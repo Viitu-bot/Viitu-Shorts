@@ -1,0 +1,144 @@
+{
+ "itens": [
+  {
+   "i": 1,
+   "categoria": "truque/hack do dia a dia",
+   "gatilho": "mito desmentido",
+   "tema_pt": "blocos equilibrados além da borda da mesa (centro de massa)",
+   "buscas_pt": [
+    "blocos empilhados equilibrio",
+    "por que os blocos não caem da mesa",
+    "como equilibrar blocos na beira da mesa"
+   ],
+   "porque": 2,
+   "cara_do_canal": 1,
+   "descartar": false
+  },
+  {
+   "i": 10,
+   "categoria": "recorde/escala/mais caro do mundo",
+   "gatilho": "processo revelado (como fazem)",
+   "tema_pt": "como o gelo ajudou a mover pedras gigantes",
+   "buscas_pt": [
+    "pedras gigantes e gelo",
+    "como moveram pedras enormes",
+    "por que usavam gelo para mover pedras"
+   ],
+   "porque": 2,
+   "cara_do_canal": 1,
+   "descartar": false
+  },
+  {
+   "i": 17,
+   "categoria": "perigo/erro/segurança",
+   "gatilho": "perigo/medo",
+   "tema_pt": "calça de motosserra que trava a corrente",
+   "buscas_pt": [
+    "calça de motosserra",
+    "por que a motosserra não corta a calça",
+    "como funciona a calça de proteção de motosserra"
+   ],
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 21,
+   "categoria": "motivo oculto de objeto/design",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "por que a porta giratória tem porta ao lado",
+   "buscas_pt": [
+    "porta giratória",
+    "por que a porta giratória tem uma porta do lado",
+    "como funciona a porta giratória"
+   ],
+   "porque": 2,
+   "cara_do_canal": 1,
+   "descartar": false
+  },
+  {
+   "i": 20,
+   "categoria": "perigo/erro/segurança",
+   "gatilho": "perigo/medo",
+   "tema_pt": "preso em carro sem freio: como parar",
+   "buscas_pt": [
+    "carro sem freio",
+    "o que fazer se o freio do carro falhar",
+    "como parar um carro sem freio"
+   ],
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 25,
+   "categoria": "invenção/tecnologia",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "carro blindado de executivo por dentro",
+   "buscas_pt": [
+    "carro blindado por dentro",
+    "como é feito um carro blindado",
+    "por que o vidro blindado aguenta tiro"
+   ],
+   "porque": 1,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 38,
+   "categoria": "natureza/fenômeno",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "como uma vara mostra o formato da Terra",
+   "buscas_pt": [
+    "como Eratóstenes mediu a Terra",
+    "vara e sombra formato da Terra",
+    "por que a sombra prova que a Terra é redonda"
+   ],
+   "porque": 2,
+   "cara_do_canal": 1,
+   "descartar": false
+  },
+  {
+   "i": 40,
+   "categoria": "truque/hack do dia a dia",
+   "gatilho": "utilidade (truque)",
+   "tema_pt": "como tirar um trator atolado na lama",
+   "buscas_pt": [
+    "trator atolado",
+    "como tirar trator do atoleiro",
+    "por que o trator atola"
+   ],
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 59,
+   "categoria": "natureza/fenômeno",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "floresta plantada para fazer navios de guerra",
+   "buscas_pt": [
+    "floresta para navios de guerra",
+    "Dinamarca plantou floresta carvalhos",
+    "por que plantaram carvalhos para os navios"
+   ],
+   "porque": 2,
+   "cara_do_canal": 1,
+   "descartar": false
+  },
+  {
+   "i": 6,
+   "categoria": "animal com comportamento estranho",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "como funciona a tromba do elefante",
+   "buscas_pt": [
+    "tromba do elefante",
+    "por que o elefante tem tromba",
+    "como o elefante usa a tromba"
+   ],
+   "porque": 1,
+   "cara_do_canal": 1,
+   "descartar": false
+  }
+ ]
+}
