@@ -1,343 +1,358 @@
 {
- "_leia": "Assuntos que contam como o MESMO para a trava JÁ FIZEMOS (viitu/jafeito.py), mesmo com outras palavras. forte=true: repetir é ❌ (o tema não entra); forte=false: só ⚠️ (mostrar o que muda). Crescer sempre que um assunto repetir com outras palavras.",
- "eletricista_linha_viva": {
-  "forte": true,
-  "termos": [
-   "eletricista",
-   "linha viva",
-   "alta tensao",
-   "fio de alta tensao",
-   "nao leva choque",
-   "levar choque",
-   "tomar choque",
-   "traje de metal",
-   "roupa de aco",
-   "roupa de metal",
-   "gaiola de faraday",
-   "torre de energia",
-   "poste de luz",
-   "linheiro",
-   "fio ligado",
-   "fio energizado",
-   "fio com energia",
-   "cabo energizado",
-   "mao nua"
-  ]
- },
- "eletricidade_geral": {
-  "forte": false,
-  "termos": [
-   "volts",
-   "voltagem",
-   "corrente eletrica",
-   "choque eletrico",
-   "tomada",
-   "rede eletrica"
-  ]
- },
- "trem_roda_trilho": {
-  "forte": true,
-  "termos": [
-   "roda conica",
-   "trem sai do trilho",
-   "truque do trem",
-   "trem faz a curva",
-   "roda do trem curva"
-  ]
- },
- "trem": {
-  "forte": false,
-  "termos": [
-   "trem",
-   "ferrovia",
-   "locomotiva",
-   "vagao"
-  ]
- },
- "tanque_de_guerra": {
-  "forte": true,
-  "termos": [
-   "tanque de guerra",
-   "abrams",
-   "blindado",
-   "carro de combate",
-   "tanque explode",
-   "tanque feito para explodir",
-   "tanque feito pra explodir"
-  ]
- },
- "caminhao_tanque": {
-  "forte": true,
-  "termos": [
-   "caminhao tanque",
-   "quebra ondas",
-   "tanque meio cheio"
-  ]
- },
- "paraquedas_queda": {
-  "forte": true,
-  "termos": [
-   "sem paraquedas",
-   "paraquedas",
-   "queda livre",
-   "pular de aviao",
-   "saltar de aviao"
-  ]
- },
- "stuka_aviao_bomba": {
-  "forte": true,
-  "termos": [
-   "stuka",
-   "garfo da bomba",
-   "bombardeiro de mergulho"
-  ]
- },
- "bombeiro": {
-  "forte": false,
-  "termos": [
-   "bombeiro",
-   "incendio"
-  ]
- },
- "mergulhador": {
-  "forte": true,
-  "termos": [
-   "mergulhador",
-   "mergulho",
-   "cilindro de mergulho",
-   "cai de costas do barco"
-  ]
- },
- "reabastecimento_aereo": {
-  "forte": true,
-  "termos": [
-   "reabastecimento",
-   "reabastecer",
-   "abastecer em voo",
-   "bebe combustivel",
-   "combustivel em pleno voo",
-   "lanca de abastecimento",
-   "palomares"
-  ]
- },
- "serra_sawstop": {
-  "forte": true,
-  "termos": [
-   "sawstop",
-   "serra freia",
-   "dedo na serra",
-   "serra de mesa"
-  ]
- },
- "engarrafamento": {
-  "forte": true,
-  "termos": [
-   "engarrafamento",
-   "transito fantasma",
-   "congestionamento"
-  ]
- },
- "navio_bulbo": {
-  "forte": true,
-  "termos": [
-   "bulbo",
-   "proa do navio",
-   "bola na frente do navio"
-  ]
- },
- "barragem_vertedouro": {
-  "forte": true,
-  "termos": [
-   "barragem",
-   "vertedouro",
-   "represa"
-  ]
- },
- "torre_escalador": {
-  "forte": true,
-  "termos": [
-   "escalador de torre",
-   "talabarte",
-   "dois ganchos",
-   "trabalho em altura"
-  ]
- },
- "fita_metrica": {
-  "forte": true,
-  "termos": [
-   "fita metrica",
-   "trena"
-  ]
- },
- "porca_hardlock": {
-  "forte": true,
-  "termos": [
-   "hard lock",
-   "porca que nunca solta",
-   "porca torta",
-   "porca"
-  ]
- },
- "pupila_olho": {
-  "forte": true,
-  "termos": [
-   "pupila",
-   "olho da cabra"
-  ]
- },
- "galinha_ovo": {
-  "forte": true,
-  "termos": [
-   "galinha",
-   "ovo sem galo"
-  ]
- },
- "porco": {
-  "forte": true,
-  "termos": [
-   "porco",
-   "olhar para o ceu"
-  ]
- },
- "buraco_terra": {
-  "forte": true,
-  "termos": [
-   "buraco ate o outro lado",
-   "centro da terra",
-   "cavar um buraco"
-  ]
- },
- "air_force_one": {
-  "forte": true,
-  "termos": [
-   "air force one",
-   "aviao presidencial"
-  ]
- },
- "siberia_frio": {
-  "forte": true,
-  "termos": [
-   "siberia",
-   "graus negativos",
-   "50 graus negativos"
-  ]
- },
- "mig25_belenko": {
-  "forte": true,
-  "termos": [
-   "belenko",
-   "mig 25",
-   "mig25"
-  ]
- },
- "estrada_viaduto_china": {
-  "forte": true,
-  "termos": [
-   "estrada chinesa",
-   "viaduto",
-   "625 metros"
-  ]
- },
- "contrafogo": {
-  "forte": true,
-  "termos": [
-   "contrafogo",
-   "fogo na floresta",
-   "fogo contra fogo"
-  ]
- },
- "bombeiro_janela_escada": {
-  "forte": true,
-  "termos": [
-   "bombeiro de cabeca",
-   "janela de predio em chamas",
-   "ladder"
-  ]
- },
- "diferencial": {
-  "forte": true,
-  "termos": [
-   "diferencial",
-   "peca do carro que voce nunca viu"
-  ]
- },
- "marcha_cambio": {
-  "forte": true,
-  "termos": [
-   "marcha do carro",
-   "cambio",
-   "embreagem",
-   "troca de marcha"
-  ]
- },
- "bola_de_tenis": {
-  "forte": true,
-  "termos": [
-   "bola de tenis"
-  ]
- },
- "bola_de_gude": {
-  "forte": true,
-  "termos": [
-   "bola de gude"
-  ]
- },
- "bird_strike": {
-  "forte": true,
-  "termos": [
-   "bird strike",
-   "passaro no motor",
-   "passaro e aviao",
-   "passaros e avioes",
-   "colisao com passaros"
-  ]
- },
- "starship_torre": {
-  "forte": true,
-  "termos": [
-   "starship",
-   "torre que pegou",
-   "foguete da spacex",
-   "super heavy"
-  ]
- },
- "canhao_desaparecimento": {
-  "forte": true,
-  "termos": [
-   "canhao que sumia",
-   "canhao de desaparecimento",
-   "canhao que se escondia"
-  ]
- },
- "truque_professor_cadeira": {
-  "forte": true,
-  "termos": [
-   "truque de seguranca que professores",
-   "cadeira na porta",
-   "professores aprendem",
-   "trava de porta"
-  ]
- },
- "pular_de_caminhao": {
-  "forte": true,
-  "termos": [
-   "pula de caminhao",
-   "pular de caminhao",
-   "pular pra tras",
-   "pular de carro andando",
-   "pular de veiculo em movimento"
-  ]
- },
- "calca_motosserra": {
-  "forte": true,
-  "termos": [
-   "calça de motosserra",
-   "calça anticorte",
-   "calça de proteção motosserra",
-   "motosserra trava",
-   "motosserra encosta na perna",
-   "proteção de motosserra",
-   "lenhador"
-  ]
- }
+  "_leia": "Assuntos que contam como o MESMO para a trava JÁ FIZEMOS (viitu/jafeito.py), mesmo com outras palavras. forte=true: repetir é ❌ (o tema não entra); forte=false: só ⚠️ (mostrar o que muda). Crescer sempre que um assunto repetir com outras palavras.",
+  "eletricista_linha_viva": {
+    "forte": true,
+    "termos": [
+      "eletricista",
+      "linha viva",
+      "alta tensao",
+      "fio de alta tensao",
+      "nao leva choque",
+      "levar choque",
+      "tomar choque",
+      "traje de metal",
+      "roupa de aco",
+      "roupa de metal",
+      "gaiola de faraday",
+      "torre de energia",
+      "poste de luz",
+      "linheiro",
+      "fio ligado",
+      "fio energizado",
+      "fio com energia",
+      "cabo energizado",
+      "mao nua"
+    ]
+  },
+  "eletricidade_geral": {
+    "forte": false,
+    "termos": [
+      "volts",
+      "voltagem",
+      "corrente eletrica",
+      "choque eletrico",
+      "tomada",
+      "rede eletrica"
+    ]
+  },
+  "trem_roda_trilho": {
+    "forte": true,
+    "termos": [
+      "roda conica",
+      "trem sai do trilho",
+      "truque do trem",
+      "trem faz a curva",
+      "roda do trem curva"
+    ]
+  },
+  "trem": {
+    "forte": false,
+    "termos": [
+      "trem",
+      "ferrovia",
+      "locomotiva",
+      "vagao"
+    ]
+  },
+  "tanque_de_guerra": {
+    "forte": true,
+    "termos": [
+      "tanque de guerra",
+      "abrams",
+      "blindado",
+      "carro de combate",
+      "tanque explode",
+      "tanque feito para explodir",
+      "tanque feito pra explodir"
+    ]
+  },
+  "caminhao_tanque": {
+    "forte": true,
+    "termos": [
+      "caminhao tanque",
+      "quebra ondas",
+      "tanque meio cheio"
+    ]
+  },
+  "paraquedas_queda": {
+    "forte": true,
+    "termos": [
+      "sem paraquedas",
+      "paraquedas",
+      "queda livre",
+      "pular de aviao",
+      "saltar de aviao"
+    ]
+  },
+  "stuka_aviao_bomba": {
+    "forte": true,
+    "termos": [
+      "stuka",
+      "garfo da bomba",
+      "bombardeiro de mergulho"
+    ]
+  },
+  "bombeiro": {
+    "forte": false,
+    "termos": [
+      "bombeiro",
+      "incendio"
+    ]
+  },
+  "mergulhador": {
+    "forte": true,
+    "termos": [
+      "mergulhador",
+      "mergulho",
+      "cilindro de mergulho",
+      "cai de costas do barco"
+    ]
+  },
+  "reabastecimento_aereo": {
+    "forte": true,
+    "termos": [
+      "reabastecimento",
+      "reabastecer",
+      "abastecer em voo",
+      "bebe combustivel",
+      "combustivel em pleno voo",
+      "lanca de abastecimento",
+      "palomares"
+    ]
+  },
+  "serra_sawstop": {
+    "forte": true,
+    "termos": [
+      "sawstop",
+      "serra freia",
+      "dedo na serra",
+      "serra de mesa"
+    ]
+  },
+  "engarrafamento": {
+    "forte": true,
+    "termos": [
+      "engarrafamento",
+      "transito fantasma",
+      "congestionamento"
+    ]
+  },
+  "navio_bulbo": {
+    "forte": true,
+    "termos": [
+      "bulbo",
+      "proa do navio",
+      "bola na frente do navio"
+    ]
+  },
+  "barragem_vertedouro": {
+    "forte": true,
+    "termos": [
+      "barragem",
+      "vertedouro",
+      "represa"
+    ]
+  },
+  "torre_escalador": {
+    "forte": true,
+    "termos": [
+      "escalador de torre",
+      "talabarte",
+      "dois ganchos",
+      "trabalho em altura"
+    ]
+  },
+  "fita_metrica": {
+    "forte": true,
+    "termos": [
+      "fita metrica",
+      "trena"
+    ]
+  },
+  "porca_hardlock": {
+    "forte": true,
+    "termos": [
+      "hard lock",
+      "porca que nunca solta",
+      "porca torta",
+      "porca"
+    ]
+  },
+  "pupila_olho": {
+    "forte": true,
+    "termos": [
+      "pupila",
+      "olho da cabra"
+    ]
+  },
+  "galinha_ovo": {
+    "forte": true,
+    "termos": [
+      "galinha",
+      "ovo sem galo"
+    ]
+  },
+  "porco": {
+    "forte": true,
+    "termos": [
+      "porco",
+      "olhar para o ceu"
+    ]
+  },
+  "buraco_terra": {
+    "forte": true,
+    "termos": [
+      "buraco ate o outro lado",
+      "centro da terra",
+      "cavar um buraco"
+    ]
+  },
+  "air_force_one": {
+    "forte": true,
+    "termos": [
+      "air force one",
+      "aviao presidencial"
+    ]
+  },
+  "siberia_frio": {
+    "forte": true,
+    "termos": [
+      "siberia",
+      "graus negativos",
+      "50 graus negativos"
+    ]
+  },
+  "mig25_belenko": {
+    "forte": true,
+    "termos": [
+      "belenko",
+      "mig 25",
+      "mig25"
+    ]
+  },
+  "estrada_viaduto_china": {
+    "forte": true,
+    "termos": [
+      "estrada chinesa",
+      "viaduto",
+      "625 metros"
+    ]
+  },
+  "contrafogo": {
+    "forte": true,
+    "termos": [
+      "contrafogo",
+      "fogo na floresta",
+      "fogo contra fogo"
+    ]
+  },
+  "bombeiro_janela_escada": {
+    "forte": true,
+    "termos": [
+      "bombeiro de cabeca",
+      "janela de predio em chamas",
+      "ladder"
+    ]
+  },
+  "diferencial": {
+    "forte": true,
+    "termos": [
+      "diferencial",
+      "peca do carro que voce nunca viu"
+    ]
+  },
+  "marcha_cambio": {
+    "forte": true,
+    "termos": [
+      "marcha do carro",
+      "cambio",
+      "embreagem",
+      "troca de marcha"
+    ]
+  },
+  "bola_de_tenis": {
+    "forte": true,
+    "termos": [
+      "bola de tenis"
+    ]
+  },
+  "bola_de_gude": {
+    "forte": true,
+    "termos": [
+      "bola de gude"
+    ]
+  },
+  "bird_strike": {
+    "forte": true,
+    "termos": [
+      "bird strike",
+      "passaro no motor",
+      "passaro e aviao",
+      "passaros e avioes",
+      "colisao com passaros"
+    ]
+  },
+  "starship_torre": {
+    "forte": true,
+    "termos": [
+      "starship",
+      "torre que pegou",
+      "foguete da spacex",
+      "super heavy"
+    ]
+  },
+  "canhao_desaparecimento": {
+    "forte": true,
+    "termos": [
+      "canhao que sumia",
+      "canhao de desaparecimento",
+      "canhao que se escondia"
+    ]
+  },
+  "truque_professor_cadeira": {
+    "forte": true,
+    "termos": [
+      "truque de seguranca que professores",
+      "cadeira na porta",
+      "professores aprendem",
+      "trava de porta"
+    ]
+  },
+  "pular_de_caminhao": {
+    "forte": true,
+    "termos": [
+      "pula de caminhao",
+      "pular de caminhao",
+      "pular pra tras",
+      "pular de carro andando",
+      "pular de veiculo em movimento"
+    ]
+  },
+  "calca_motosserra": {
+    "forte": true,
+    "termos": [
+      "calça de motosserra",
+      "calça anticorte",
+      "calça de proteção motosserra",
+      "motosserra trava",
+      "motosserra encosta na perna",
+      "proteção de motosserra",
+      "lenhador"
+    ]
+  },
+  "pedra_gigante_gelo": {
+    "forte": true,
+    "termos": [
+      "pedras gigantes",
+      "pedra gigante",
+      "mover pedras",
+      "moveram pedras",
+      "estrada de gelo",
+      "gelo pedra",
+      "pedra de 100 toneladas",
+      "megalito",
+      "stonehenge",
+      "cidade proibida pedra"
+    ]
+  }
 }
