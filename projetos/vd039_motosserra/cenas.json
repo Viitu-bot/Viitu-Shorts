@@ -309,24 +309,20 @@
   },
   {
    "em": "Aí",
-   "clipe": "pixabay_7375.mp4",
-   "inicio": 9.0,
+   "clipe": "pixabay_7375_key.mp4",
+   "inicio": 1.0,
    "velocidade": 1.0,
    "som_original": false,
    "revisao": "manual",
    "_parte": "MEIO",
    "_sensacao": "humor",
    "_quem": "reação: o homem de terno fazendo careta de dor/susto (humor, payoff)",
-   "_enquadramento": "rosto: careta de dor com a mão na bochecha (centro)",
-   "_funcao": "payoff com humor (dono 08/12): «Aí é só um pano» = a cara de quem descobriu (Pixabay, KlausHausmann)",
+   "_enquadramento": "rosto: careta de dor com a mão na bochecha, câmera acompanhando o rosto (centro)",
+   "_funcao": "payoff com humor (dono 08/12): «Aí é só um pano» = a cara de quem descobriu; fundo verde trocado por floresta desfocada, rosto sempre no centro (Pixabay, KlausHausmann)",
    "foley": "vento_alto",
-   "alvo": [
-    0.5,
-    0.45
-   ],
    "zoom": [
-    1.0,
-    1.18
+    1.3,
+    1.45
    ],
    "sfx_cena": [
     {
@@ -335,10 +331,11 @@
      "dur": 1.2,
      "desc": "a man groaning in pain",
      "em": "só",
-     "no_clipe": 9.4
+     "no_clipe": 1.4
     }
    ],
-   "_marca_em": "o rosto"
+   "_marca_em": "o rosto",
+   "sujeito": "man's face"
   },
   {
    "em": "Lenhador",
