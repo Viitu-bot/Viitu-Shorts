@@ -55,3 +55,9 @@ Fonte: `viitu.canal.coletar("@viitushorts")`, 06/12. Os números do vd024 (1 dia
 - Acima de 10 mil na fase nova: Stuka 117 mil · cadeira 28,5 mil · paraquedas 15,9 mil · volts 12,7 mil · bombeiros 12 mil · bola de gude 10,1 mil.
 - Últimos postados (≤ 2,2 mil): tanque 2.211 · porca 1.841 · serra 1.214 · porco 1.132 · trânsito 828 · caminhão 42.
 - Hipótese (NÃO confirmada, falta retenção do Studio): os que passam de 10 mil têm pessoa ou objeto que todo mundo tem em casa e uma promessa clara no título; os de 1–2 mil são máquina/mecanismo abstrato. Confirmar com prints "continuaram assistindo" da cadeira × porco/serra/trânsito.
+
+## IA do Studio (texto colado pelo dono, 08/12) — números de "continuaram assistindo"
+- Stuka (117 mil): **70,6%** continuaram assistindo · porca (1,8 mil): **57,1%** · porco (1,1 mil): **59,1%** · (vd024 caminhão, 06/12: 52,6% · vd018 em 01/12: 70,2%).
+- Leitura que SE SUSTENTA nos nossos dados: a faixa de 1–2 mil trava no deslize do começo (~40% desliza); a de 100 mil+ passa de 70%.
+- Leitura da IA que NÃO se sustenta: (a) "objeto pequeno do cotidiano vai pior" — a cadeira (objeto de casa) fez 28,5 mil; (b) "17–20 s é o que funciona" — porca e serra também têm 17 s e ficaram em 1–2 mil, a duração sozinha não separa; (c) "aviação/engenharia extrema" — Starship 1,5 mil, tanque 2,2 mil, bird strike 7 mil. O que sobra com base: **o gancho precisa ganhar o deslize nos 2 primeiros segundos (meta ≥ 70%)**.
+- Falta (pedir ao Studio): continuaram assistindo + % visualizada + origem do tráfego de cada um dos últimos 25 vídeos, incluindo a cadeira.

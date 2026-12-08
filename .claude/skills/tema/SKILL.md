@@ -25,7 +25,7 @@ fio de alta tensão = traje de metal…). ❌ = mesmo assunto → o tema SAI da 
    os que bombaram (Stuka 111 mil, cadeira 28 mil, piso molhado 28 mil, "piscou perdeu o dedo" 25 mil, paraquedas 15,7 mil,
    volts 12,6 mil) e os que travaram. Parecido com o que travou (carro/caminhão/marcha — mediana 1,3 mil; objeto PARADO
    explicado: trena, porca, estrada, barragem) → só se o dono pedir.
-2. **GANCHO = AÇÃO OU ABSURDO EM MOVIMENTO, COM CONSEQUÊNCIA** (Studio 03/12: estrutura parada 43–59% × pessoa/bicho em
+2. **GANCHO = AÇÃO OU ABSURDO EM MOVIMENTO, COM CONSEQUÊNCIA** (medido 08/12 no Studio: Stuka 70,6% continuaram assistindo = 117 mil views; porca 57,1% e porco 59,1% = 1–2 mil. O título + a 1ª frase têm que ganhar o deslize; título vago como «Ele enfiou o dedo» ou «80 km/h e caiu em pé» não diz quem corre risco) (Studio 03/12: estrutura parada 43–59% × pessoa/bicho em
    risco 77–81%; conselho 06/12 ajustou para não matar os temas de máquina — o Stuka é máquina): a 1ª cena mostra a coisa
    ACONTECENDO (pessoa/bicho em risco ou reagindo, máquina explodindo/ejetando/caindo, absurdo em ação), em clipe REAL e em
    movimento — NUNCA objeto parado sendo explicado; a 1ª frase (≤ 8 palavras) é afirmação de risco/absurdo com consequência. Teste do gancho, precisa de 4 "sim" em 5: objeto/trabalho que todo
