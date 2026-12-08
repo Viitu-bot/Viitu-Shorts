@@ -5,7 +5,11 @@ description: Escolhe e baixa os VÍDEOS que representam cada frase do roteiro do
 
 # /clipes: escolher cenas como um editor
 
-## REGRA DO DONO 05/12 (vd031) — escolher pela EMOÇÃO da cena, não pela palavra
+## REGRA DO DONO 08/12 — IMAGEM LITERAL do objeto-chave (vale sobre a de 05/12 abaixo)
+- Todo objeto/pessoa-chave que a voz diz aparece na tela naquele trecho (clipe, foto, 3D ou IA). Declarar em `cenas.json`: topo `"objeto_chave": {"chamado": ["calça", "calças"]}` e em cada cena `"_mostra": "<objeto visível>"`. O `viitu.diretor` barra cena que fala o objeto e não o mostra. A emoção só escolhe ENTRE imagens literais (ângulo, instante).
+- Sem imagem literal livre: 3D, foto (Commons/Pexels), IA (créditos vidIQ; marcar "Uso de IA" no upload) ou guardar o tema.
+
+## REGRA DO DONO 05/12 (vd031) — escolher pela EMOÇÃO da cena (agora só para o ângulo; o objeto é literal, ver acima)
 - O roteiro é dividido em CENAS (cada trecho de frase = uma cena). Para cada cena, ANTES de buscar, escrever 2 linhas: **o que o espectador deve SENTIR** e **a imagem que causa isso em 1 s** (ex.: "ia largar ele" → mulher fazendo a mala = perda; "voou pro Japão" → caça decolando = fuga). Palavra literal + imagem neutra (pista vazia, pouso pela janela) = reprovado.
 - Buscar o clipe que causa a emoção; se não houver clipe real, usar 3D com o personagem do canal ou perguntar ao dono. Mostrar no storyboard a coluna "sentir → imagem".
 

@@ -36,7 +36,7 @@ Causa: regra de 05/12 (vd031) «cena escolhida pela EMOÇÃO, não pela palavra�
 Este vídeo tem 63 s (~150+ palavras) e não parece linguiça porque **cada frase traz um fato novo E uma imagem nova do que ela diz**. Linguiça = frase sem fato novo OU frase com imagem que não é a dela. Os dois problemas são separados: tamanho do roteiro não é a causa (hipótese; amostra de 1).
 No canal, os vídeos > 20 mil views tinham < 16 s (CANAL, BÍBLIA §0c) — as duas coisas podem ser verdade ao mesmo tempo; teste: manter ~20 s e subir a literalidade.
 
-## Proposta (aguarda conselho + "sim" do dono)
+## Proposta — APROVADA pelo dono em 08/12 ("1" = gravar a regra + trava do Diretor); conselho `dados/conselho/2026-12-08_1801_*` (aprovar com ajuste)
 1. Cada palavra-chave dita aparece literalmente na tela naquele momento (clipe, foto, 3D ou IA).
 2. A emoção só escolhe ENTRE as opções literais.
 3. Sem imagem literal livre → 3D, foto, IA (créditos vidIQ renovam 17/12) ou o tema fica guardado (/tema já checa imagem livre: incluir "a imagem LITERAL de cada frase existe?").
@@ -53,3 +53,8 @@ Origem: o Gemini diz "compilação de bancos de imagem e gravações de Chongqin
 | **A. Montagem de vários clipes** | tema → roteiro → 1 clipe por frase (Pixabay/Pexels/3D) | padrão atual (vd018…vd039) |
 | **B. Bruto único recortado** | acha UM vídeo longo (a ação inteira) → o roteiro é escrito EM CIMA dele → os trechos são cortados e reordenados para contar de outro ângulo | formato `processo` (`bruto_cronologico`, exemplo «buraco da agulha» 1,4 mi) + `viitu.tema brutos` + skill `/brutos` (vídeos que o dono sobe no Drive) |
 O B pede pesquisa diferente no `/tema`: primeiro o BRUTO livre (≥ 45 s, ação contínua, com direito de uso), depois o tema. Direito: bruto de TikTok/Douyin/YouTube de terceiro NÃO entra (regra de 05/12); só bruto livre (Commons, NASA, forças armadas, Pexels longo) ou arquivo do próprio dono.
+
+## Gravado em 08/12
+CLAUDE.md (História e cenas) · BIBLIA §3 · `retencao_storyboard.md` §0 item 3 · skills `/clipes` e `/tema` (trava 4) · `viitu.diretor` (`objeto_chave` no topo do cenas.json + `_mostra` em cada cena que fala o objeto).
+vd039: o Diretor acusa cena 1 (gancho sem a calça) e cena 8 (lenhador sem calça de proteção visível) — a 1 vira o gancho de IA (`gancho_ia.md`); a 8 precisa de imagem da calça antes de re-renderizar.
+Ajuste do conselho que fica em aberto: literalidade só para o OBJETO-CHAVE (ideia abstrata continua por emoção), para não virar "manual de instruções".

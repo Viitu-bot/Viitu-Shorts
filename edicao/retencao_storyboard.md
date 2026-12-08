@@ -12,8 +12,9 @@ exatamente quais imagens usar, segundo por segundo, com estes critérios:
    perguntar na hora: "o que está acontecendo aqui?".
 2. **Quebra de padrão a cada 1,5–2 s:** alternar a escala (detalhe/fechado → aberto; movimento rápido → zoom dinâmico).
    NUNCA duas cenas estáticas ou do mesmo ângulo em sequência.
-3. **Associação indireta (complementar, não legendar):** nada de imagem literal óbvia (dinheiro ≠ alguém segurando
-   cédulas; = fila caótica no banco, cofre sendo trancado). A imagem sugere o que vem a seguir antes da frase terminar.
+3. **Imagem literal do objeto-chave + ângulo que antecipa (dono 08/12, substitui a "associação indireta"):** o objeto que a voz
+   cita aparece na tela (calça = a calça; broca = a broca). A emoção escolhe o ÂNGULO e o INSTANTE (a calça no momento em que a
+   corrente trava), não outro objeto. Ideia abstrata ("perigo", "atrito") continua por emoção/ação no ápice.
 4. **Retenção do meio e antecipação (loop aberto):** onde o roteiro explica a causa, usar imagem que AUMENTA a tensão ou
    mostra a reação de surpresa de alguém, em vez de entregar a resposta completa de imediato.
 5. **Desfecho e repetição:** o último clipe conecta visualmente com o 1º elemento do vídeo (transição suave → loop).

@@ -184,6 +184,19 @@ def _cenas(cfg: dict, pal: list[dict], PASTAS_CLIPE: list[Path]) -> tuple[list[s
             elif any(f" {w}" in f" {em}" for w in CENARIO):
                 err.append(f"{nome}: círculo/seta no CENÁRIO («{em.strip()}») — a imagem já mostra; marcar o detalhe da "
                            f"pessoa/objeto que a voz cita (#43: seta no rio, o certo era no pé dele).")
+    # IMAGEM LITERAL (dono 08/12, vd039: a voz dizia "essa calça" e a tela mostrava serra e perna pelada)
+    ok_ = [x.lower() for x in (cfg.get("objeto_chave") or {}).get("chamado", [])]
+    if not ok_:
+        err.append('OBJETO-CHAVE: cenas.json sem "objeto_chave": {"chamado": ["<como a voz chama o objeto>"]} — '
+                   'o objeto que a voz diz tem de aparecer na tela (imagem literal, 08/12).')
+    else:
+        for n, (c, i) in enumerate(zip(cenas, idx), 1):
+            fim_cena = idx[n] if n < len(idx) else len(pal)
+            fala = " " + " ".join(w["palavra"].lower().strip(".,!?…:;\"'") for w in pal[i:fim_cena]) + " "
+            cita = [x for x in ok_ if f" {x} " in fala]
+            if cita and not any(x in (c.get("_mostra") or "").lower() for x in ok_):
+                err.append(f"CENA {n} «{c['em']}»: a voz diz «{cita[0]}» e a cena não declara mostrá-lo "
+                           f'("_mostra": "<{cita[0]} visível, onde>") — trocar a imagem por uma que mostre o objeto (imagem literal, 08/12).')
     # círculo/seta vermelha no detalhe (CLAUDE.md "Visual"; dono 06/12: "falta círculos, setas… parece amador")
     marcas = sum(1 for c in cenas if c.get("marca_auto") or c.get("seta_auto") or c.get("marca") or c.get("seta"))
     minimo = max(2, round(t1s[-1] / 8))

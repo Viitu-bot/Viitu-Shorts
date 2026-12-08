@@ -38,7 +38,7 @@ pessoa/personalidade · invenção visual chocante. **Regra dos 75%+:** 1ª cena
 fica guardado. Assinatura (voz, ritmo, abertura, trilha) igual em qualquer assunto. Detalhe: BÍBLIA §0c.
 
 ## História e cenas (dono 05/12, vd031)
-Roteiro = história com início, meio e fim, escrita JÁ para ~20–25 s (nunca um roteiro longo espremido), dividida em cenas; cada cena é escolhida pela EMOÇÃO que causa em quem assiste, não pela palavra. Sem projeto engessado: se a regra atrapalha a história, mostrar ao dono. Detalhe: skills `/escada`, `/clipes`.
+Roteiro = história com início, meio e fim, escrita JÁ para ~20–25 s (nunca um roteiro longo espremido), dividida em cenas; **IMAGEM LITERAL (dono 08/12, conselho `dados/conselho/2026-12-08_1801_*`, vd039 disse "essa calça" e não mostrou a calça):** o objeto-chave que a voz diz aparece LITERALMENTE na tela naquele momento (clipe, foto, 3D ou IA); a EMOÇÃO escolhe o ângulo/momento dessa imagem, nunca troca o objeto. Sem imagem literal livre → 3D/foto/IA ou o tema é guardado. Trava no `viitu.diretor` (`objeto_chave` + `_mostra`). Sem projeto engessado: se a regra atrapalha a história, mostrar ao dono. Detalhe: skills `/escada`, `/clipes`.
 
 ## Sem pedir permissão (dono 05/12)
 Daqui pra frente o dono NÃO manda mensagem pedindo nada a ninguém. Só entram imagens que dispensam permissão: Pexels/Pixabay, Commons/domínio público (NASA, forças armadas oficiais), CC com crédito, 3D nosso. NADA de clipe de TikTok/X de terceiro sem licença (o vd031 foi o último). Tema sem imagem livre boa vira 3D ou é guardado; `/tema` já checa isso.

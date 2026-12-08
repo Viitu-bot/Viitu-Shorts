@@ -33,7 +33,7 @@ fio de alta tensão = traje de metal…). ❌ = mesmo assunto → o tema SAI da 
    2 s · a explicação não cabe no 1º quadro (lacuna aberta).
 3. **NORMAS DO YOUTUBE** — título e gancho passam no `viitu.normas` (nada de ato perigoso imitável contado como façanha;
    profissional em ambiente controlado pode; o porquê vai na voz/imagem).
-4. **IMAGEM LIVRE** (dono 05/12, sem pedir permissão) — ≥ 7 clipes/fotos livres (Pexels, Pixabay, Commons/domínio
+4. **IMAGEM LIVRE + LITERAL** (dono 05/12 e 08/12: a imagem LITERAL do objeto-chave de cada frase tem de existir — clipe, foto, 3D ou IA; sem ela o tema é guardado) (sem pedir permissão) — ≥ 7 clipes/fotos livres (Pexels, Pixabay, Commons/domínio
    público, NASA, forças armadas) e/ou modelo 3D bom e baixável no Sketchfab. TikTok/X de terceiro NÃO conta.
    Travas 1, 3 e 4 de uma vez: `python3 -m viitu.espelho tema "<tema PT>" --en "<busca EN>" [--en …] --titulo "…" --gancho "…"`.
 5. **DETALHE PARA CÍRCULO/SETA** — o tema tem uma peça/ponto visível que a voz cita e o círculo/seta marca (a trava, a

@@ -79,7 +79,7 @@ O roteiro.md marca cada parte com o rótulo `[GANCHO]`, `[INÍCIO]`, `[MEIO]`, `
 - Voz do Otto no máximo, silêncios cortados (auto-cut), começando no 0,0 s.
 
 ## 3. Edição (o que os canais analisados fazem — logica_editor.md)
-- A imagem mostra EXATAMENTE o que a voz diz naquele segundo (sincronia semântica).
+- A imagem mostra EXATAMENTE o que a voz diz naquele segundo (sincronia semântica). **(dono 08/12, vd039)** vale para o OBJETO-CHAVE: se a voz diz "calça", a tela mostra a calça (clipe, foto, 3D ou IA); a emoção escolhe só o ângulo e o instante. Trava: `viitu.diretor`.
 - **Tomada que prende fica** (dono, 19/11): se a ação é satisfatória/hipnotizante (processo, máquina, ASMR), NÃO trocar a
   imagem só por tempo — ela é o que segura a pessoa. Corte seco quando a ideia ou a etapa muda; a média de 1,5–2 s dos
   canais é descrição, não obrigação por tomada.
