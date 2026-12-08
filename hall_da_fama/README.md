@@ -16,17 +16,18 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 | 1,436,776 | 2.3% | 67s | 1.8 | A vida é uma maravilha | [Como fazem o buraco da agulha? 💉](https://youtube.com/shorts/73OqaZt1lKU) | enviado pelo dono: processo de um bruto só |
 | 783,337 | 3.4% | 32s | 2.9 | Polaco sem Polônia | [A engenharia milenar para conservar carne sem geladeira! 🥩🇹🇷](https://youtube.com/shorts/-qFObICKecA) | enviado pelo dono |
 | 344,704 | 4.9% | 63s | 2.5 | Andre Shorts Br | [Esse peixe RESPIRA fora d'água!? 😮🐟](https://youtube.com/shorts/uKT5iq4_YMY) | enviado pelo dono |
+| 305,747 | 2.1% | 63s | 2.5 | De Bico Aberto | [Essa máquina some com o toco sem cavar 🪵](https://youtube.com/shorts/hXcI4ML_njY) | enviado pelo dono |
 | 68,168 | 3.8% | 44s | 2.3 | GeneralTV | [A massa que está VIVA há anos 😱](https://youtube.com/shorts/5R-S3kGLeJ8) | enviado pelo dono |
 
 ## 📊 Lições consolidadas (calculadas sobre todos os vídeos do Hall)
 
-- Vídeos analisados: **11**
-- **Seta vermelha no frame 0:** 9/11 (81%) · círculo em algum momento: 4/11
+- Vídeos analisados: **12**
+- **Seta vermelha no frame 0:** 9/12 (75%) · círculo em algum momento: 5/12
 - **Ritmo:** mediana de **2.5 s por cena**
-- **Legenda — posição:** centro-inferior (5), centro inferior (2), centro da tela / centro inferior (1), centro da tela (1)
-- **Legenda — palavras por vez:** 1 (10), 2 (1)
-- **Efeitos visuais mais usados:** texto animado (8), seta (8), zoom rápido (3), seta animada vermelha (3), círculo (3), seta animada (2), zoom (1), câmera lenta/close-up macro (1), legenda cinética com pop-in (1), círculo vermelho pulsante (1)
-- **Sons mais usados:** woosh (4), pop (4), ding (3), woosh suave (2), whoosh (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
+- **Legenda — posição:** centro-inferior (5), centro inferior (2), centro da tela (2), centro da tela / centro inferior (1)
+- **Legenda — palavras por vez:** 1 (11), 2 (1)
+- **Efeitos visuais mais usados:** texto animado (8), seta (8), zoom rápido (3), seta animada vermelha (3), círculo (3), seta animada (2), círculo vermelho animado (2), seta vermelha animada (2), zoom (1), câmera lenta/close-up macro (1)
+- **Sons mais usados:** woosh (5), pop (4), ding (3), whoosh (3), woosh suave (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
 
 ## 🎵 Músicas observadas
 
@@ -38,6 +39,7 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - **KSO Descobre** — Trilha sonora eletrônica de suspense/curiosidade em ritmo constante, em volume moderado logo abaixo da narração, mantendo a tensão da revelação.
 - **KSO Descobre** — Trilha instrumental de suspense e curiosidade em andamento médio, mixada em volume secundário abaixo da narração clara de locução.
 - **KSO Descobre** — Trilha rítmica com percussão tribal/étnica moderna e batida envolvente em volume médio-baixo, servindo de cama para a locução gerada por IA.
+- **De Bico Aberto** — Trilha sonora instrumental rítmica e moderna em segundo plano, volume moderado deixando a narração bem clara e destacada.
 - **A vida é uma maravilha** — Trilha de suspense/curiosidade tecnológica, volume baixo para priorizar a narração clara.
 - **A vida é uma maravilha** — Trilha sonora ambiente misteriosa, tensa e científica em volume moderado, mantendo a voz em primeiro plano com clareza.
 - **Andre Shorts Br** — Trilha sonora calma, acústica e curiosa em segundo plano, mantida em volume suave sem competir com a locução.
@@ -97,6 +99,12 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - Uso de ganchos visuais e verbais com comportamentos animais pouco conhecidos (peixe 'dormindo' em cama de folha).
 - Elementos de direcionamento de atenção (seta e círculo vermelho) nos primeiros segundos para prender a atenção imediata.
 - CTA disfarçado de mágica interativa ('dê dois cliques na tela e um peixinho aparece') para alavancar taxa de curtida.
+
+**Essa máquina some com o toco sem cavar 🪵** (De Bico Aberto)
+- Começar com afirmações negativas instigantes ('não serra, não puxa, nem desenterra') para gerar curiosidade.
+- Usar setas e círculos vermelhos animados para guiar o olhar do espectador para o ponto exato da ação.
+- Explicar conceitos técnicos por analogia simples do cotidiano (ex: 'tipo um apontador de lápis').
+- Terminar com uma frase de efeito marcante que resuma a solução e estimule a reflexão / replay.
 
 **A massa que está VIVA há anos 😱** (GeneralTV)
 - Usar texturas altamente sensoriais ('satisfying videos') no início para reter o olhar antes mesmo do espectador processar o áudio.

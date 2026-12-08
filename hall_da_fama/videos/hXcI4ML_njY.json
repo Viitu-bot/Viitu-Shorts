@@ -1,0 +1,235 @@
+{
+ "meta": {
+  "id": "hXcI4ML_njY",
+  "link": "https://youtube.com/shorts/hXcI4ML_njY",
+  "titulo": "Essa máquina some com o toco sem cavar 🪵",
+  "canal": "De Bico Aberto",
+  "handle": "@debicoaberto",
+  "inscritos_canal": 342,
+  "publicado": "2026-12-03T21:00",
+  "duracao_s": 63,
+  "views": 305747,
+  "likes": 6343,
+  "comentarios": 41,
+  "origem": "enviado pelo dono"
+ },
+ "raiox": {
+  "duracao_s": 62,
+  "gancho": {
+   "frase_falada": "Essa máquina ela não serra, não puxa e nem desenterra esse toco. Mesmo assim, em segundos, ele vai sumir do chão.",
+   "o_que_aparece_no_frame_0": "Close de um triturador cilíndrico laranja em cima de um toco de árvore com círculo vermelho destacando as lâminas",
+   "texto_na_tela": "MÁQUINA",
+   "por_que_prende": "Cria curiosidade imediata por negação ('não serra, não puxa, não desenterra') acompanhada de uma ação mecânica hipnotizante e destrutiva."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:05",
+    "funcao": "gancho",
+    "narracao": "Essa máquina ela não serra, não puxa e nem desenterra esse toco. Mesmo assim, em segundos, ele vai sumir do chão.",
+    "imagem": "Equipamento cilíndrico laranja triturando toco de árvore com lascas saltando."
+   },
+   {
+    "inicio": "00:05",
+    "fim": "00:19",
+    "funcao": "desmistificacao",
+    "narracao": "O normal é tirar toco de dois jeitos: ou você cava em volta e arranca com raiz e tudo e fica um buraco enorme no terreno, ou um disco de serra rói pelo lado e espirra lasca pra todo canto. E deixar ele lá é pior...",
+    "imagem": "Exemplos de métodos tradicionais (escavadeira arrancando raiz, serra lateral) e problemas de deixar o toco (cupins, apodrecimento)."
+   },
+   {
+    "inicio": "00:19",
+    "fim": "00:43",
+    "funcao": "explicacao",
+    "narracao": "Então uma empresa da Estônia inventou outro jeito: atacar o toco por cima. Isso é um triturador de tocos pendurado no braço de uma escavadeira... ela foi feita pra furar o tronco igual uma broca, de dentro pra fora...",
+    "imagem": "Apresentação da máquina Dipperfox trabalhando no campo, feira de exibição e demonstração detalhada das lâminas tipo broca."
+   },
+   {
+    "inicio": "00:43",
+    "fim": "00:56",
+    "funcao": "virada",
+    "narracao": "Mas o toco que você vê é só a metade. Se as raízes ficam embaixo da terra, a árvore pode voltar. Por isso ele continua descendo até uns 90 cm abaixo do chão moendo raiz por raiz. Segundo o fabricante, ela é até 10 vezes mais rápida...",
+    "imagem": "Demonstração da máquina penetrando fundo na terra abaixo do nível da grama."
+   },
+   {
+    "inicio": "00:56",
+    "fim": "01:02",
+    "funcao": "loop",
+    "narracao": "E esse monte de lascas? Ninguém recolhe, cara. Fica ali mesmo e vira adubo pra terra. No fim, o toco não sai do terreno: ele vira o terreno.",
+    "imagem": "Madeira triturada misturada com a terra e o cabeçote terminando o serviço."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:05",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:07",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:09",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:14",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:15",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:16",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:18",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:19",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:23",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:25",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:27",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:30",
+    "tipo": "corte seco com split screen"
+   },
+   {
+    "tempo": "00:32",
+    "tipo": "corte seco com split screen"
+   },
+   {
+    "tempo": "00:35",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:38",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:43",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:45",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:47",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:48",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:52",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:54",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:57",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "00:59",
+    "tipo": "corte seco"
+   },
+   {
+    "tempo": "01:00",
+    "tipo": "corte seco"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:00",
+    "efeito": "círculo vermelho animado",
+    "em_qual_palavra": "MÁQUINA",
+    "para_que": "Destacar a lâmina em contato com a madeira"
+   },
+   {
+    "tempo": "00:23",
+    "efeito": "seta vermelha animada",
+    "em_qual_palavra": "TOCOS",
+    "para_que": "Chamar atenção para a ponta perfuradora central"
+   },
+   {
+    "tempo": "00:30",
+    "efeito": "split screen",
+    "em_qual_palavra": "LARGURA",
+    "para_que": "Comparar largura do trator com a porta da casa"
+   },
+   {
+    "tempo": "00:38",
+    "efeito": "círculo vermelho animado",
+    "em_qual_palavra": "ENROLADAS",
+    "para_que": "Evidenciar o formato espiral das lascas cortadas"
+   },
+   {
+    "tempo": "00:49",
+    "efeito": "seta vermelha animada",
+    "em_qual_palavra": "CENTÍMETROS",
+    "para_que": "Apontar o nível do solo sendo penetrado"
+   },
+   {
+    "tempo": "00:00",
+    "efeito": "texto animado palavra por palavra",
+    "em_qual_palavra": "todas",
+    "para_que": "Manter a retenção e dinamismo da fala"
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:00",
+    "som": "woosh / punch",
+    "momento": "Aparecimento da marcação visual no início"
+   },
+   {
+    "tempo": "00:23",
+    "som": "swoosh rápido",
+    "momento": "Surgimento da seta indicando o toco"
+   },
+   {
+    "tempo": "00:49",
+    "som": "whoosh",
+    "momento": "Indicação da profundidade com a seta"
+   }
+  ],
+  "musica": "Trilha sonora instrumental rítmica e moderna em segundo plano, volume moderado deixando a narração bem clara e destacada.",
+  "legenda": {
+   "estilo": "Palavra única ou duplas centralizadas, fonte grossa sem serifa, caixa alta, com sombra e destaque colorido",
+   "posicao": "centro da tela",
+   "palavras_por_vez": 1,
+   "cores": "Branco com palavras-chave alternando em amarelo e vermelho"
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 2.5,
+   "observacao": "Ritmo acelerado com alternância constante de takes demonstrativos (cortes a cada 1.5 a 3 segundos), sustentado por narração sem pausas mortas."
+  },
+  "cta": "Não há CTA explícito verbal, apenas a marca d'água '@debicoaberto' fixa no vídeo.",
+  "loop": "Perfeito conceitual e auditivo: a última frase ('ele vira o terreno') conecta-se com o início ('Essa máquina ela não serra...').",
+  "origem_das_imagens": "Compilação de vídeos promocionais da empresa Dipperfox, vídeos demonstrativos de jardinagem/remoção de tocos da internet e stock footage de cupins/natureza.",
+  "licoes_para_copiar": [
+   "Começar com afirmações negativas instigantes ('não serra, não puxa, nem desenterra') para gerar curiosidade.",
+   "Usar setas e círculos vermelhos animados para guiar o olhar do espectador para o ponto exato da ação.",
+   "Explicar conceitos técnicos por analogia simples do cotidiano (ex: 'tipo um apontador de lápis').",
+   "Terminar com uma frase de efeito marcante que resuma a solução e estimule a reflexão / replay."
+  ]
+ }
+}
