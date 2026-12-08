@@ -1390,5 +1390,29 @@
    "cloth whipping through the air",
    "an apple falling on grass"
   ]
+ },
+ "clique.mp3|1796559265901118441|a soft click": {
+  "verdict": "no match",
+  "z": 0.6,
+  "parece": [
+   "a can opening",
+   "a kalimba note"
+  ]
+ },
+ "tick.mp3|1796559265909118441|a clock ticking": {
+  "verdict": "no match",
+  "z": 1.8,
+  "parece": [
+   "a scroll wheel tick",
+   "a ratchet clicking"
+  ]
+ },
+ "tick.mp3|1796559265909118441|a scroll wheel tick": {
+  "verdict": "strong",
+  "z": 3.3,
+  "parece": [
+   "a scroll wheel tick",
+   "a ratchet clicking"
+  ]
  }
 }

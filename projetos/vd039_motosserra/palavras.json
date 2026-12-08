@@ -1,0 +1,322 @@
+[
+ {
+  "palavra": "Essa",
+  "inicio": 0.0,
+  "fim": 0.316
+ },
+ {
+  "palavra": "calça",
+  "inicio": 0.395,
+  "fim": 0.711
+ },
+ {
+  "palavra": "faz",
+  "inicio": 0.751,
+  "fim": 0.948
+ },
+ {
+  "palavra": "a",
+  "inicio": 0.975,
+  "fim": 1.0
+ },
+ {
+  "palavra": "motosserra",
+  "inicio": 1.027,
+  "fim": 1.501
+ },
+ {
+  "palavra": "parar",
+  "inicio": 1.58,
+  "fim": 1.896
+ },
+ {
+  "palavra": "na",
+  "inicio": 2.015,
+  "fim": 2.133
+ },
+ {
+  "palavra": "hora.",
+  "inicio": 2.212,
+  "fim": 2.647
+ },
+ {
+  "palavra": "A",
+  "inicio": 2.805,
+  "fim": 2.884
+ },
+ {
+  "palavra": "corrente",
+  "inicio": 2.963,
+  "fim": 3.358
+ },
+ {
+  "palavra": "rasga",
+  "inicio": 3.437,
+  "fim": 3.832
+ },
+ {
+  "palavra": "o",
+  "inicio": 3.872,
+  "fim": 3.911
+ },
+ {
+  "palavra": "tecido",
+  "inicio": 3.99,
+  "fim": 4.227
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.306,
+  "fim": 4.385
+ },
+ {
+  "palavra": "fora",
+  "inicio": 4.464,
+  "fim": 4.82
+ },
+ {
+  "palavra": "e",
+  "inicio": 4.938,
+  "fim": 5.017
+ },
+ {
+  "palavra": "nem",
+  "inicio": 5.175,
+  "fim": 5.333
+ },
+ {
+  "palavra": "assim",
+  "inicio": 5.412,
+  "fim": 5.728
+ },
+ {
+  "palavra": "chega",
+  "inicio": 5.807,
+  "fim": 6.044
+ },
+ {
+  "palavra": "na",
+  "inicio": 6.123,
+  "fim": 6.202
+ },
+ {
+  "palavra": "perna.",
+  "inicio": 6.281,
+  "fim": 6.637
+ },
+ {
+  "palavra": "O",
+  "inicio": 6.796,
+  "fim": 6.875
+ },
+ {
+  "palavra": "segredo",
+  "inicio": 6.993,
+  "fim": 7.428
+ },
+ {
+  "palavra": "é",
+  "inicio": 7.586,
+  "fim": 7.665
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.704,
+  "fim": 7.744
+ },
+ {
+  "palavra": "forro:",
+  "inicio": 7.902,
+  "fim": 8.455
+ },
+ {
+  "palavra": "a",
+  "inicio": 8.494,
+  "fim": 8.534
+ },
+ {
+  "palavra": "corrente",
+  "inicio": 8.613,
+  "fim": 9.008
+ },
+ {
+  "palavra": "enrola",
+  "inicio": 9.087,
+  "fim": 9.455
+ },
+ {
+  "palavra": "as",
+  "inicio": 9.508,
+  "fim": 9.561
+ },
+ {
+  "palavra": "fibras",
+  "inicio": 9.64,
+  "fim": 9.877
+ },
+ {
+  "palavra": "no",
+  "inicio": 9.956,
+  "fim": 10.035
+ },
+ {
+  "palavra": "pinhão,",
+  "inicio": 10.114,
+  "fim": 10.588
+ },
+ {
+  "palavra": "igual",
+  "inicio": 10.667,
+  "fim": 10.825
+ },
+ {
+  "palavra": "cabelo",
+  "inicio": 10.904,
+  "fim": 11.259
+ },
+ {
+  "palavra": "na",
+  "inicio": 11.299,
+  "fim": 11.378
+ },
+ {
+  "palavra": "escova.",
+  "inicio": 11.457,
+  "fim": 11.97
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 12.129,
+  "fim": 12.208
+ },
+ {
+  "palavra": "se",
+  "inicio": 12.287,
+  "fim": 12.326
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.366,
+  "fim": 12.405
+ },
+ {
+  "palavra": "calça",
+  "inicio": 12.445,
+  "fim": 12.682
+ },
+ {
+  "palavra": "tá",
+  "inicio": 12.801,
+  "fim": 12.919
+ },
+ {
+  "palavra": "suja",
+  "inicio": 12.998,
+  "fim": 13.235
+ },
+ {
+  "palavra": "de",
+  "inicio": 13.275,
+  "fim": 13.314
+ },
+ {
+  "palavra": "óleo,",
+  "inicio": 13.393,
+  "fim": 13.788
+ },
+ {
+  "palavra": "as",
+  "inicio": 13.887,
+  "fim": 13.966
+ },
+ {
+  "palavra": "fibras",
+  "inicio": 14.045,
+  "fim": 14.361
+ },
+ {
+  "palavra": "grudam",
+  "inicio": 14.44,
+  "fim": 14.835
+ },
+ {
+  "palavra": "e",
+  "inicio": 14.914,
+  "fim": 15.072
+ },
+ {
+  "palavra": "não",
+  "inicio": 15.151,
+  "fim": 15.309
+ },
+ {
+  "palavra": "saem.",
+  "inicio": 15.467,
+  "fim": 16.02
+ },
+ {
+  "palavra": "Aí",
+  "inicio": 16.159,
+  "fim": 16.317
+ },
+ {
+  "palavra": "é",
+  "inicio": 16.505,
+  "fim": 16.663
+ },
+ {
+  "palavra": "só",
+  "inicio": 16.702,
+  "fim": 16.821
+ },
+ {
+  "palavra": "um",
+  "inicio": 16.86,
+  "fim": 16.9
+ },
+ {
+  "palavra": "pano.",
+  "inicio": 16.979,
+  "fim": 17.295
+ },
+ {
+  "palavra": "Lenhador",
+  "inicio": 17.562,
+  "fim": 18.036
+ },
+ {
+  "palavra": "de",
+  "inicio": 18.076,
+  "fim": 18.115
+ },
+ {
+  "palavra": "verdade",
+  "inicio": 18.194,
+  "fim": 18.668
+ },
+ {
+  "palavra": "troca",
+  "inicio": 18.826,
+  "fim": 19.063
+ },
+ {
+  "palavra": "a",
+  "inicio": 19.103,
+  "fim": 19.142
+ },
+ {
+  "palavra": "calça",
+  "inicio": 19.221,
+  "fim": 19.458
+ },
+ {
+  "palavra": "suja,",
+  "inicio": 19.537,
+  "fim": 20.011
+ },
+ {
+  "palavra": "porque",
+  "inicio": 20.13,
+  "fim": 20.587
+ }
+]

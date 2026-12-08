@@ -538,5 +538,40 @@
   "id": 3617,
   "nome": "Matt Script - Squeaks & Creaks/Grinding_plastic_bending_tension_squeaking_creaking_under_pressure_11.mp3",
   "nota": 0.237
+ },
+ "chainsaw running engine": {
+  "id": 1222,
+  "nome": "SoundHolder - Chainsaw/chainsaw gas small engine on and off mono.mp3",
+  "nota": 0.238
+ },
+ "chainsaw engine stalling and dying": {
+  "id": 1221,
+  "nome": "SoundHolder - Chainsaw/chainsaw gas small engine gas pressing and sawing high rpm mono.mp3",
+  "nota": 0.255
+ },
+ "oil dripping liquid splash": {
+  "id": 2868,
+  "nome": "Soundrangers - Hydrology Bubbles and Splashes/cave_drips_05_30_loop.mp3",
+  "nota": 0.72
+ },
+ "man gasp surprised short": {
+  "id": 6181,
+  "nome": "Pole Position Production - The Grunts Library/Male 1 - Breathing - Gasping - Ehrlund M1.mp3",
+  "nota": 0.39
+ },
+ "chainsaw cutting through wood": {
+  "id": 1221,
+  "nome": "SoundHolder - Chainsaw/chainsaw gas small engine gas pressing and sawing high rpm mono.mp3",
+  "nota": 0.401
+ },
+ "chainsaw revving short": {
+  "id": 1220,
+  "nome": "SoundHolder - Chainsaw/chainsaw gas big engine turn on and off mono.mp3",
+  "nota": 0.77
+ },
+ "man groaning in pain short": {
+  "id": 5622,
+  "nome": "344 Audio - Screaming/VOXScrm_Female Scream in Pain, Agony, Wounded 2_344 Audio_Screaming.mp3",
+  "nota": 0.414
  }
 }

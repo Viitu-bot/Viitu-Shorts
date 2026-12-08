@@ -1,0 +1,16 @@
+# Decupagem vd039_motosserra — formato por_dentro — música jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3
+1. 0.0-2.8s [GANCHO] "Essa" — pixabay_118593.mp4 @0.5s — gancho real: a corrente rodando a centímetros da perna do lenhador (Pixabay, blackmarketmusic) — sons: ['chainsaw running engine @1.0s']
+2. 2.8-5.2s [INÍCIO] "A corrente rasga" — pixabay_150368.mp4 @3.0s — aposta: o tecido de fora rasga e a corrente segue (close nos dentes cortando) — sons: ['chainsaw cutting through wood @3.4s']
+3. 5.2-6.8s [INÍCIO] "nem assim" — pixabay_150367.mp4 @4.0s — aposta (2ª metade): o corte continua e a perna segue intacta (Pixabay, blackmarketmusic) — sons: ['chainsaw revving short @5.0s']
+4. 6.8-12.1s [MEIO] "O segredo" — 3D calca3d — 3D: personagem do canal de calça de proteção; corte por dentro, a corrente puxa as fibras do forro e enrola no pinhão (círculo no forro); câmera mergulha do geral ao detalhe — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'chainsaw running engine', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3', 'chainsaw engine stalling and dying']
+5. 12.1-16.2s [MEIO] "Mas se" — 3D calca3d — 3D: calça suja de óleo e serragem; as fibras grudadas no forro, a corrente passa direto (seta no óleo); câmera recua revelando a calça inteira — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'oil dripping liquid splash', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'man gasp surprised short']
+6. 16.2-17.6s [MEIO] "Aí" — pixabay_7375.mp4 @9.0s — payoff com humor (dono 08/12): «Aí é só um pano» = a cara de quem descobriu (Pixabay, KlausHausmann) — sons: ['man groaning in pain short @9.4s']
+7. 17.6-20.1s [FINAL] "Lenhador" — pixabay_118591.mp4 @1.5s — regra de quem sabe: o lenhador de verdade, equipado, cortando com segurança (Pixabay, blackmarketmusic) — sons: ['chainsaw revving short @2.2s']
+8. 20.1-20.6s [FINAL] "porque" — pixabay_118593.mp4 @0.26s — loop: «porque», terminando no quadro exato em que a cena 1 começa («…porque essa calça faz a motosserra parar na hora») — sons: []
+
+## OUVIDO (earshot)
+✅ cena 4: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 4: tick.mp3 — pedido "a scroll wheel tick" → strong (z 3.3)
+✅ cena 4: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a heavy metal clunk" → strong (z 3.4)
+✅ cena 5: whoosh_rapido.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+✅ cena 5: tick.mp3 — pedido "a scroll wheel tick" → strong (z 3.3)

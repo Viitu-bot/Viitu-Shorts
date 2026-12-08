@@ -77,8 +77,8 @@
    "_funcao": "aposta: o tecido de fora rasga e a corrente segue (close nos dentes cortando)",
    "foley": "vento_alto",
    "alvo": [
-    0.7,
-    0.5
+    0.72,
+    0.45
    ],
    "zoom": [
     1.0,
@@ -93,7 +93,43 @@
      "em": "rasga",
      "no_clipe": 3.4
     }
-   ]
+   ],
+   "seta_auto": {
+    "texto": "chainsaw"
+   },
+   "_marca_em": "a motosserra"
+  },
+  {
+   "em": "nem assim",
+   "clipe": "pixabay_150367.mp4",
+   "inicio": 4.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "INÍCIO",
+   "_sensacao": "suspense",
+   "_quem": "protagonista: a motosserra rodando sobre o galho, sem chegar na perna",
+   "_enquadramento": "ação: a motosserra e a mão do lenhador cortando (centro)",
+   "_funcao": "aposta (2ª metade): o corte continua e a perna segue intacta (Pixabay, blackmarketmusic)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "sfx_cena": [
+    {
+     "busca": "chainsaw revving short",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "a chainsaw revving",
+     "em": "perna",
+     "no_clipe": 5.0
+    }
+   ],
+   "_marca_em": "a corrente"
   },
   {
    "em": "O segredo",
@@ -127,10 +163,10 @@
       "desc": "a chainsaw engine running"
      },
      {
-      "arquivo": "biblioteca_sfx/03_foley_textura/clique.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
       "db": -9,
       "dur": 0.5,
-      "desc": "a soft click",
+      "desc": "a scroll wheel tick",
       "evento": "b0"
      },
      {
@@ -147,6 +183,24 @@
       "desc": "a chainsaw engine stalling",
       "evento": "b1",
       "desloc": 0.1
+     }
+    ],
+    "cortes": [
+     {
+      "em": "enrola",
+      "zoom": 1.2,
+      "foco": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "em": "igual",
+      "zoom": 1.25,
+      "foco": [
+       0.5,
+       0.6
+      ]
      }
     ]
    },
@@ -186,10 +240,10 @@
       "evento": "b0"
      },
      {
-      "arquivo": "biblioteca_sfx/03_foley_textura/clique.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
       "db": -9,
       "dur": 0.5,
-      "desc": "a soft click",
+      "desc": "a scroll wheel tick",
       "evento": "b1"
      },
      {
@@ -199,6 +253,16 @@
       "desc": "a man gasping in surprise",
       "evento": "b1",
       "desloc": 0.5
+     }
+    ],
+    "cortes": [
+     {
+      "em": "as",
+      "zoom": 1.2,
+      "foco": [
+       0.5,
+       0.4
+      ]
      }
     ]
    },
@@ -275,7 +339,7 @@
   {
    "em": "porque",
    "clipe": "pixabay_118593.mp4",
-   "inicio": 0.5,
+   "inicio": 0.26,
    "velocidade": 0.65,
    "som_original": false,
    "revisao": "manual",
