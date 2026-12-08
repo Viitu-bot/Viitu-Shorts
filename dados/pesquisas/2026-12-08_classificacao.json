@@ -1,101 +1,45 @@
 {
  "itens": [
   {
-   "i": 18,
-   "categoria": "perigo/erro/segurança",
-   "gatilho": "perigo/medo",
-   "tema_pt": "calça de motosserra que trava a corrente",
-   "buscas_pt": [
-    "calça de motosserra",
-    "por que a motosserra não corta a calça",
-    "como funciona a calça de motosserra"
-   ],
-   "porque": 2,
-   "cara_do_canal": 2,
-   "descartar": false
-  },
-  {
-   "i": 21,
+   "i": 24,
    "categoria": "motivo oculto de objeto/design",
    "gatilho": "motivo oculto (por que é assim)",
    "tema_pt": "por que a porta giratória tem porta ao lado",
    "buscas_pt": [
     "porta giratória",
-    "por que a porta giratória tem uma porta ao lado",
-    "para que serve a porta ao lado da giratória"
+    "por que porta giratória tem porta do lado",
+    "porta giratória de emergência"
    ],
    "porque": 2,
    "cara_do_canal": 1,
    "descartar": false
   },
   {
-   "i": 20,
+   "i": 23,
    "categoria": "perigo/erro/segurança",
    "gatilho": "perigo/medo",
    "tema_pt": "preso em carro sem freio: como parar",
    "buscas_pt": [
-    "carro sem freio",
-    "o que fazer se o freio do carro falhar",
-    "como parar um carro sem freio"
+    "carro sem freio o que fazer",
+    "como parar um carro sem freio",
+    "freio falhou"
    ],
    "porque": 2,
    "cara_do_canal": 2,
    "descartar": false
   },
   {
-   "i": 25,
-   "categoria": "invenção/tecnologia",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "carro blindado de executivo por dentro",
-   "buscas_pt": [
-    "carro blindado por dentro",
-    "como é feito um carro blindado",
-    "por que o vidro blindado é grosso"
-   ],
-   "porque": 1,
-   "cara_do_canal": 1,
-   "descartar": false
-  },
-  {
-   "i": 38,
-   "categoria": "natureza/fenômeno",
-   "gatilho": "motivo oculto (por que é assim)",
-   "tema_pt": "como uma vara mostra o formato da Terra",
-   "buscas_pt": [
-    "como Eratóstenes mediu a Terra",
-    "vara e sombra formato da Terra",
-    "por que a sombra prova que a Terra é redonda"
-   ],
-   "porque": 2,
-   "cara_do_canal": 0,
-   "descartar": false
-  },
-  {
-   "i": 40,
+   "i": 43,
    "categoria": "truque/hack do dia a dia",
    "gatilho": "utilidade (truque)",
    "tema_pt": "como tirar um trator atolado na lama",
    "buscas_pt": [
     "trator atolado",
     "como tirar trator do atoleiro",
-    "por que o trator atola"
+    "atolado na lama"
    ],
    "porque": 2,
    "cara_do_canal": 2,
-   "descartar": false
-  },
-  {
-   "i": 59,
-   "categoria": "natureza/fenômeno",
-   "gatilho": "motivo oculto (por que é assim)",
-   "tema_pt": "floresta plantada para fazer navios de guerra",
-   "buscas_pt": [
-    "floresta para navios de guerra",
-    "Dinamarca plantou floresta carvalho",
-    "por que plantaram carvalhos para navios"
-   ],
-   "porque": 2,
-   "cara_do_canal": 0,
    "descartar": false
   },
   {
@@ -104,22 +48,35 @@
    "gatilho": "processo revelado (como fazem)",
    "tema_pt": "como o gelo ajudou a mover pedras gigantes",
    "buscas_pt": [
-    "gelo mover pedras gigantes",
-    "como moviam pedras pesadas antigamente",
-    "como os antigos moviam pedras com gelo"
+    "como moveram pedras gigantes",
+    "gelo pedras pirâmides",
+    "como construíram sem máquinas"
    ],
    "porque": 2,
    "cara_do_canal": 1,
    "descartar": false
   },
   {
-   "i": 6,
+   "i": 42,
+   "categoria": "natureza/fenômeno",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "como uma vara mostra o formato da Terra",
+   "buscas_pt": [
+    "Eratóstenes",
+    "como medir a Terra com uma vara",
+    "sombra formato da Terra"
+   ],
+   "porque": 2,
+   "cara_do_canal": 0,
+   "descartar": false
+  },
+  {
+   "i": 5,
    "categoria": "animal com comportamento estranho",
    "gatilho": "motivo oculto (por que é assim)",
    "tema_pt": "como funciona a tromba do elefante",
    "buscas_pt": [
     "tromba do elefante",
-    "por que o elefante tem tromba",
     "como o elefante usa a tromba"
    ],
    "porque": 1,

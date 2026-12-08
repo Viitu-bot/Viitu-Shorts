@@ -1,42 +1,14 @@
 {
  "itens": [
   {
-   "i": 1,
-   "categoria": "truque/hack do dia a dia",
-   "gatilho": "mito desmentido",
-   "tema_pt": "blocos equilibrados além da borda da mesa (centro de massa)",
-   "buscas_pt": [
-    "blocos empilhados equilibrio",
-    "por que os blocos não caem da mesa",
-    "como equilibrar blocos na beira da mesa"
-   ],
-   "porque": 2,
-   "cara_do_canal": 1,
-   "descartar": false
-  },
-  {
-   "i": 10,
-   "categoria": "recorde/escala/mais caro do mundo",
-   "gatilho": "processo revelado (como fazem)",
-   "tema_pt": "como o gelo ajudou a mover pedras gigantes",
-   "buscas_pt": [
-    "pedras gigantes e gelo",
-    "como moveram pedras enormes",
-    "por que usavam gelo para mover pedras"
-   ],
-   "porque": 2,
-   "cara_do_canal": 1,
-   "descartar": false
-  },
-  {
-   "i": 17,
+   "i": 18,
    "categoria": "perigo/erro/segurança",
    "gatilho": "perigo/medo",
    "tema_pt": "calça de motosserra que trava a corrente",
    "buscas_pt": [
     "calça de motosserra",
     "por que a motosserra não corta a calça",
-    "como funciona a calça de proteção de motosserra"
+    "como funciona a calça de motosserra"
    ],
    "porque": 2,
    "cara_do_canal": 2,
@@ -49,8 +21,8 @@
    "tema_pt": "por que a porta giratória tem porta ao lado",
    "buscas_pt": [
     "porta giratória",
-    "por que a porta giratória tem uma porta do lado",
-    "como funciona a porta giratória"
+    "por que a porta giratória tem uma porta ao lado",
+    "para que serve a porta ao lado da giratória"
    ],
    "porque": 2,
    "cara_do_canal": 1,
@@ -78,10 +50,10 @@
    "buscas_pt": [
     "carro blindado por dentro",
     "como é feito um carro blindado",
-    "por que o vidro blindado aguenta tiro"
+    "por que o vidro blindado é grosso"
    ],
    "porque": 1,
-   "cara_do_canal": 2,
+   "cara_do_canal": 1,
    "descartar": false
   },
   {
@@ -95,7 +67,7 @@
     "por que a sombra prova que a Terra é redonda"
    ],
    "porque": 2,
-   "cara_do_canal": 1,
+   "cara_do_canal": 0,
    "descartar": false
   },
   {
@@ -119,8 +91,22 @@
    "tema_pt": "floresta plantada para fazer navios de guerra",
    "buscas_pt": [
     "floresta para navios de guerra",
-    "Dinamarca plantou floresta carvalhos",
-    "por que plantaram carvalhos para os navios"
+    "Dinamarca plantou floresta carvalho",
+    "por que plantaram carvalhos para navios"
+   ],
+   "porque": 2,
+   "cara_do_canal": 0,
+   "descartar": false
+  },
+  {
+   "i": 10,
+   "categoria": "recorde/escala/mais caro do mundo",
+   "gatilho": "processo revelado (como fazem)",
+   "tema_pt": "como o gelo ajudou a mover pedras gigantes",
+   "buscas_pt": [
+    "gelo mover pedras gigantes",
+    "como moviam pedras pesadas antigamente",
+    "como os antigos moviam pedras com gelo"
    ],
    "porque": 2,
    "cara_do_canal": 1,
@@ -137,7 +123,7 @@
     "como o elefante usa a tromba"
    ],
    "porque": 1,
-   "cara_do_canal": 1,
+   "cara_do_canal": 0,
    "descartar": false
   }
  ]
