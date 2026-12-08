@@ -65,7 +65,7 @@
    }
   },
   {
-   "em": "calça",
+   "em": "a",
    "clipe": "commons_Chainsaw_cutting_tree.jpg",
    "inicio": 0,
    "som_original": false,
@@ -90,7 +90,7 @@
      "db": -9,
      "dur": 0.6,
      "desc": "a camera shutter click",
-     "em": "calça",
+     "em": "a",
      "no_clipe": 0
     }
    ],
