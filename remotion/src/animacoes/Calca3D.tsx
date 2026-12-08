@@ -217,7 +217,7 @@ export const Calca3D: React.FC<{fase: string; dur: number; eventos: Record<strin
     baloes.push({txt: 'CALÇA DE PROTEÇÃO', f0: 2, f1: b0 + 6, s: [0.5, 0.15], cor: 'a', tam: 0.9});
     baloes.push({txt: 'FORRO DE FIBRAS', f0: b0 + 14, f1: b1 - 2, w: V(LX + 0.65, LY + 0.77, LZ + 0.3), cor: 'a', tam: 0.8});
     baloes.push({txt: 'TECIDO DE FORA', f0: b0 + 24, f1: b1 - 2, w: V(LX - 0.65, LY + 0.63, LZ + 0.3), cor: 'a', tam: 0.8});
-    baloes.push({txt: 'PERNA', f0: b0 + 32, f1: b1 - 2, w: V(LX + 0.6, LY + 1.0, LZ + 0.3), cor: 'v', tam: 0.8});
+    baloes.push({txt: 'PERNA', f0: b0 + 32, f1: b1 - 2, w: V(LX - 0.62, LY + 1.0, LZ + 0.3), cor: 'v', tam: 0.8});
     baloes.push({txt: 'ENROLA NO PINHÃO', f0: b1, w: V(LX, LY - 0.45, LZ), cor: 'v', tam: 0.8});
     pose = {'LeftArm': [-0.5, 0, 0.25], 'RightArm': [-0.5, 0, -0.25], 'LeftForeArm': [-0.3, 0, 0], 'RightForeArm': [-0.3, 0, 0]};
   }
