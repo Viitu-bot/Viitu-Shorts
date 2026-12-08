@@ -1,0 +1,20 @@
+# Decupagem vd038_eletricista — formato por_dentro — música jogo_antigo/tensao_perigo/grande_chefe_springspring.mp3
+1. 0.0-3.6s [GANCHO] "Esse" — pexels_31647956.mp4 @4.0s — gancho real: o eletricista lá em cima mexendo na rede (Pexels, Hi Nana Shop) — sons: ['electric power line buzzing hum @4.8s']
+2. 3.6-6.7s [INÍCIO] "Não é" — 3D linha3d — 3D: o cesto isolado no braço do caminhão e o personagem do canal (traje de metal) na altura dos fios; a câmera sobe do chão, pelo braço, até o cesto — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'hydraulic boom lift moving', 'biblioteca_sfx/01_gancho_impacto/tensao.mp3']
+3. 6.7-10.0s [MEIO] "Ele veste" — 3D linha3d — 3D: close no traje de malha de metal; a cinta amarela liga o traje ao fio com anel vermelho no grampo — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/01_gancho_impacto/hit_enfase.mp3', 'biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3']
+4. 10.0-14.1s [MEIO] "Aí" — 3D linha3d — 3D: o corpo e o fio na mesma voltagem; faíscas azuis correm pelo traje e voltam ao fio — ÁPICE VISÍVEL — sons: ['biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3', 'electric current zapping crackle', 'biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3']
+5. 14.1-17.1s [MEIO] "Mas se" — pexels_5288340.mp4 @1.0s — «Mas» colado: o poste ao lado do eletricista, a outra coisa que ele não pode encostar (Pexels, Peggy Anke) — sons: ['gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 @2.0s']
+6. 17.1-18.9s [MEIO] "Por isso" — pexels_34679311.mp4 @2.0s — payoff: o cesto isolado que mantém ele longe do poste (Pexels, Sururi Ballıdağ Director) — sons: ['swish_pano.mp3 @2.6s']
+7. 18.9-22.2s [CTA] "Você subia" — pexels_11584535.mp4 @0.0s — CTA-pergunta com a prova na tela: o eletricista no alto do poste e a turma no chão (Pexels, Suraphat Nuea-on) — sons: ['rope pulling tension @1.5s']
+8. 22.2-22.7s [FINAL] "porque" — pexels_31647956.mp4 @3.71s — loop: «porque», terminando no quadro exato em que a cena 1 começa («…porque esse eletricista…») — sons: []
+
+## OUVIDO (earshot)
+✅ cena 2: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 2: tensao.mp3 — pedido "a deep sub bass drop" → strong (z 3.6)
+✅ cena 3: whoosh_rapido.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+✅ cena 3: hit_enfase.mp3 — pedido "a punchy kick drum hit" → strong (z 4.7)
+✅ cena 3: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a heavy metal clunk" → strong (z 3.4)
+✅ cena 4: swish_pano.mp3 — pedido "cloth whipping through the air" → strong (z 3.0)
+✅ cena 4: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a heavy metal clunk" → strong (z 3.4)
+✅ cena 5: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a heavy metal clunk" → strong (z 3.4)
+✅ cena 6: swish_pano.mp3 — pedido "cloth whipping through the air" → strong (z 3.0)

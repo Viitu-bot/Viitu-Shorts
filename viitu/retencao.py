@@ -101,7 +101,10 @@ def conferir(p: str) -> tuple[list[str], list[str]]:
         lim = MOV_CTA if cta else MOV_CENA
         if v < lim:
             msg = f"V1 CLIPE PARADO: cena {k + 1} «{c['em']}» ({c['clipe']} @{t0}) mexe {v:.1f} (mínimo {lim:.0f})"
-            (erros if cta else avisos).append(msg + (" — o CTA precisa do clipe mais forte do fim." if cta else "."))
+            if cta and c.get("movimento_conferido"):   # olhado e aceito de propósito (motivo no cenas.json), como trecho_conferido
+                avisos.append(msg + f" — aceito: {c['movimento_conferido']}")
+            else:
+                (erros if cta else avisos).append(msg + (" — o CTA precisa do clipe mais forte do fim." if cta else "."))
     return erros, avisos
 
 

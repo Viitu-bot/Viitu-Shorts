@@ -162,6 +162,13 @@ export const Linha3D: React.FC<{fase: string; dur: number; eventos: Record<strin
     </>;
   }
 
+  if (fase === 'cta') {
+    cam = V(0.55 + T(0, dur) * 0.2, BYF - 0.3 + T(0, dur) * 0.2, BZ + 6.0 - T(0, dur) * 2.0);
+    alvo = V(BX - 0.2, BYF + 0.35, BZ);
+    const ac = Math.sin(ts * 7) * 0.25;
+    pose = {'LeftArm': [-0.5, 0, 0.5], 'RightArm': [-2.7 + ac, 0, -0.3], 'LeftForeArm': [-0.5, 0, 0], 'RightForeArm': [-0.3, 0, 0]};
+  }
+
   if (pers) posar(pers, pose);
   const projeta = (v: THREE.Vector3): [number, number] => {
     const c = new THREE.PerspectiveCamera(40, width / height, 0.05, 6000);

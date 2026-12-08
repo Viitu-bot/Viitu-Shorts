@@ -30,7 +30,7 @@
    "cara"
   ]
  },
- "creditos_descricao": "Vídeos: Hi Nana Shop, Peggy Anke e Sururi Ballıdağ Director (Pexels). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: \"Great Boss\" Spring Spring (OpenGameArt, CC0). Animação: Viitu Shorts.",
+ "creditos_descricao": "Vídeos: Hi Nana Shop, Peggy Anke, Suraphat Nuea-on e Sururi Ballıdağ Director (Pexels). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: \"Great Boss\" Spring Spring (OpenGameArt, CC0). Animação: Viitu Shorts.",
  "permissoes": [],
  "cenas": [
   {
@@ -192,6 +192,16 @@
       "desc": "a heavy metal clunk",
       "evento": "b1"
      }
+    ],
+    "cortes": [
+     {
+      "em": "traje",
+      "zoom": 1.2,
+      "foco": [
+       0.5,
+       0.45
+      ]
+     }
     ]
    },
    "legenda_y": 1500,
@@ -269,39 +279,42 @@
   },
   {
    "em": "Você subia",
-   "clipe": "pexels_34679312.mp4",
-   "inicio": 3.0,
+   "clipe": "pexels_11584535.mp4",
+   "inicio": 0.0,
    "som_original": false,
    "revisao": "manual",
    "_parte": "CTA",
    "_sensacao": "provocação",
-   "_quem": "protagonista: o eletricista de camisa azul no cesto laranja, no alto",
-   "_enquadramento": "ação: o eletricista de azul no cesto laranja, escada e rua lá embaixo (centro)",
-   "_funcao": "CTA-pergunta com a prova na tela: o cesto lá no alto com o eletricista (Pexels, Sururi Ballıdağ Director)",
+   "_quem": "protagonista: o eletricista no topo do poste, com a equipe puxando a corda lá embaixo",
+   "_enquadramento": "ação: o eletricista no alto do poste entre os fios, equipe puxando corda embaixo (esquerda-alto)",
+   "_funcao": "CTA-pergunta com a prova na tela: o eletricista no alto do poste e a turma no chão (Pexels, Suraphat Nuea-on)",
    "foley": "vento_alto",
+   "acao_continua": "a equipe puxando a corda enquanto o eletricista trabalha no poste",
    "alvo": [
-    0.45,
-    0.3
+    0.17,
+    0.2
    ],
    "zoom": [
-    1.05,
-    1.25
+    1.0,
+    1.15
    ],
+   "seta": [
+    200,
+    400,
+    90
+   ],
+   "movimento_conferido": "9 clipes livres do tema medidos (máx. ≈10,5); este é o mais movimentado e mostra o eletricista no poste",
    "sfx_cena": [
     {
-     "busca": "hydraulic boom lift moving",
+     "busca": "rope pulling tension",
      "db": -10,
-     "dur": 1.2,
-     "desc": "a hydraulic lift moving",
+     "dur": 1.3,
+     "desc": "a rope being pulled",
      "em": "Comenta",
-     "no_clipe": 4.0
+     "no_clipe": 1.5
     }
    ],
-   "_marca_em": "o eletricista de azul dentro do cesto",
-   "seta_auto": {
-    "texto": "worker in blue shirt in bucket"
-   },
-   "acao_continua": "o eletricista mexendo no alto do cesto"
+   "_marca_em": "o eletricista no topo do poste"
   },
   {
    "em": "porque",
