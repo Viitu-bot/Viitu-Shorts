@@ -1,0 +1,328 @@
+{
+ "_versao": "v1 08/12 MODO AUTOMÁTICO (o Claude decidiu tudo)",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "Mas se"
+ ],
+ "destaques": [
+  "eletricista",
+  "fio",
+  "choque",
+  "voltagem",
+  "traje",
+  "cinta",
+  "poste",
+  "cesto",
+  "isolado",
+  "comenta"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/grande_chefe_springspring.mp3",
+ "cta": {
+  "em": "Comenta",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "protagonista": {
+  "quem": "o eletricista de linha viva (macacão, no poste ou no cesto isolado)",
+  "chamado": [
+   "eletricista",
+   "ele",
+   "cara"
+  ]
+ },
+ "creditos_descricao": "Vídeos: Hi Nana Shop, Peggy Anke e Sururi Ballıdağ Director (Pexels). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: \"Great Boss\" Spring Spring (OpenGameArt, CC0). Animação: Viitu Shorts.",
+ "permissoes": [],
+ "cenas": [
+  {
+   "em": "Esse",
+   "clipe": "pexels_31647956.mp4",
+   "inicio": 4.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_quem": "protagonista: o eletricista de macacão laranja pendurado no poste, no meio dos fios",
+   "_enquadramento": "ação: o eletricista no poste com as mãos nos fios (centro)",
+   "_funcao": "gancho real: o eletricista lá em cima mexendo na rede (Pexels, Hi Nana Shop)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "sfx_cena": [
+    {
+     "busca": "electric power line buzzing hum",
+     "db": -10,
+     "dur": 1.6,
+     "desc": "an electric power line buzzing hum",
+     "em": "fio",
+     "no_clipe": 4.8
+    }
+   ],
+   "acao_continua": "o eletricista mexendo nos fios do poste"
+  },
+  {
+   "em": "Não é",
+   "clipe": "pexels_4334561.mp4",
+   "inicio": 2.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "INÍCIO",
+   "_sensacao": "suspense",
+   "_funcao": "3D: o cesto isolado no braço do caminhão e o personagem do canal (traje de metal) na altura dos fios; a câmera sobe do chão, pelo braço, até o cesto",
+   "animacao": {
+    "nome": "linha3d",
+    "fase": "chega",
+    "eventos": {
+     "b0": "sorte",
+     "b1": "física"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.8,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "busca": "hydraulic boom lift moving",
+      "db": -10,
+      "dur": 1.4,
+      "desc": "a hydraulic lift moving",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/01_gancho_impacto/tensao.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "a deep sub bass drop",
+      "evento": "b1"
+     }
+    ]
+   },
+   "legenda_y": 1500,
+   "acao_continua": "a câmera subindo do caminhão até o cesto"
+  },
+  {
+   "em": "Ele veste",
+   "clipe": "pexels_4334561.mp4",
+   "inicio": 2.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D: close no traje de malha de metal; a cinta amarela liga o traje ao fio com anel vermelho no grampo",
+   "animacao": {
+    "nome": "linha3d",
+    "fase": "traje",
+    "eventos": {
+     "b0": "traje",
+     "b1": "preso"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a fast whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/01_gancho_impacto/hit_enfase.mp3",
+      "db": -7,
+      "dur": 0.8,
+      "desc": "a punchy kick drum hit",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a heavy metal clunk",
+      "evento": "b1"
+     }
+    ]
+   },
+   "legenda_y": 1500,
+   "acao_continua": "a câmera dando a volta no personagem até o grampo no fio"
+  },
+  {
+   "em": "Aí",
+   "clipe": "pexels_4334561.mp4",
+   "inicio": 2.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "3D: o corpo e o fio na mesma voltagem; faíscas azuis correm pelo traje e voltam ao fio — ÁPICE VISÍVEL",
+   "animacao": {
+    "nome": "linha3d",
+    "fase": "corrente",
+    "eventos": {
+     "b0": "mesma",
+     "b1": "corrente"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "cloth whipping through the air"
+     },
+     {
+      "busca": "electric current zapping crackle",
+      "db": -9,
+      "dur": 1.3,
+      "desc": "an electric current zapping and crackling",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
+      "db": -9,
+      "dur": 0.9,
+      "desc": "a heavy metal clunk",
+      "evento": "b1"
+     }
+    ]
+   },
+   "legenda_y": 1500,
+   "acao_continua": "a corrente passando pelo traje enquanto a câmera se aproxima"
+  },
+  {
+   "em": "Mas se",
+   "clipe": "pexels_5288340.mp4",
+   "inicio": 1.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_quem": "protagonista: o eletricista no alto do poste, encostado na estrutura",
+   "_enquadramento": "ação: o eletricista no topo do poste, junto da estrutura e dos fios (centro)",
+   "_funcao": "«Mas» colado: o poste ao lado do eletricista, a outra coisa que ele não pode encostar (Pexels, Peggy Anke)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.4,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
+     "db": -9,
+     "dur": 0.8,
+     "desc": "a heavy metal clunk",
+     "em": "poste",
+     "no_clipe": 2.0
+    }
+   ],
+   "_marca_em": "o eletricista junto do poste",
+   "seta_auto": {
+    "texto": "lineman on utility pole"
+   }
+  },
+  {
+   "em": "Por isso",
+   "clipe": "pexels_34679311.mp4",
+   "inicio": 2.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "satisfação",
+   "_quem": "protagonista: o eletricista no cesto laranja isolado, preso ao braço do caminhão",
+   "_enquadramento": "ação: o eletricista debruçado no cesto laranja, braço isolante embaixo (centro)",
+   "_funcao": "payoff: o cesto isolado que mantém ele longe do poste (Pexels, Sururi Ballıdağ Director)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.45,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+     "db": -8,
+     "dur": 0.6,
+     "desc": "cloth whipping through the air",
+     "em": "cesto",
+     "no_clipe": 2.6
+    }
+   ],
+   "_marca_em": "o cesto laranja isolado",
+   "seta_auto": {
+    "texto": "orange bucket"
+   }
+  },
+  {
+   "em": "Você subia",
+   "clipe": "pexels_34679312.mp4",
+   "inicio": 3.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "CTA",
+   "_sensacao": "provocação",
+   "_quem": "protagonista: o eletricista de camisa azul no cesto laranja, no alto",
+   "_enquadramento": "ação: o eletricista de azul no cesto laranja, escada e rua lá embaixo (centro)",
+   "_funcao": "CTA-pergunta com a prova na tela: o cesto lá no alto com o eletricista (Pexels, Sururi Ballıdağ Director)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.45,
+    0.3
+   ],
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "sfx_cena": [
+    {
+     "busca": "hydraulic boom lift moving",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "a hydraulic lift moving",
+     "em": "Comenta",
+     "no_clipe": 4.0
+    }
+   ],
+   "_marca_em": "o eletricista de azul dentro do cesto",
+   "seta_auto": {
+    "texto": "worker in blue shirt in bucket"
+   },
+   "acao_continua": "o eletricista mexendo no alto do cesto"
+  },
+  {
+   "em": "porque",
+   "clipe": "pexels_31647956.mp4",
+   "inicio": 3.71,
+   "velocidade": 0.65,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "_sensacao": "volta ao gancho",
+   "_enquadramento": "ação: o eletricista no poste (mesmo quadro da cena 1)",
+   "_funcao": "loop: «porque», terminando no quadro exato em que a cena 1 começa («…porque esse eletricista…»)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

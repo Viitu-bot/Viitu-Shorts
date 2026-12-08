@@ -1,0 +1,352 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.184
+ },
+ {
+  "palavra": "eletricista",
+  "inicio": 0.221,
+  "fim": 0.883
+ },
+ {
+  "palavra": "mexe",
+  "inicio": 0.956,
+  "fim": 1.25
+ },
+ {
+  "palavra": "no",
+  "inicio": 1.324,
+  "fim": 1.398
+ },
+ {
+  "palavra": "fio",
+  "inicio": 1.434,
+  "fim": 1.545
+ },
+ {
+  "palavra": "ligado",
+  "inicio": 1.655,
+  "fim": 2.059
+ },
+ {
+  "palavra": "e",
+  "inicio": 2.207,
+  "fim": 2.28
+ },
+ {
+  "palavra": "não",
+  "inicio": 2.427,
+  "fim": 2.574
+ },
+ {
+  "palavra": "leva",
+  "inicio": 2.648,
+  "fim": 2.869
+ },
+ {
+  "palavra": "choque.",
+  "inicio": 2.942,
+  "fim": 3.42
+ },
+ {
+  "palavra": "Não",
+  "inicio": 3.581,
+  "fim": 3.654
+ },
+ {
+  "palavra": "é",
+  "inicio": 3.728,
+  "fim": 3.801
+ },
+ {
+  "palavra": "sorte",
+  "inicio": 3.875,
+  "fim": 4.243
+ },
+ {
+  "palavra": "nem",
+  "inicio": 4.279,
+  "fim": 4.39
+ },
+ {
+  "palavra": "coragem,",
+  "inicio": 4.5,
+  "fim": 5.052
+ },
+ {
+  "palavra": "é",
+  "inicio": 5.162,
+  "fim": 5.272
+ },
+ {
+  "palavra": "física",
+  "inicio": 5.346,
+  "fim": 5.714
+ },
+ {
+  "palavra": "de",
+  "inicio": 5.787,
+  "fim": 5.861
+ },
+ {
+  "palavra": "verdade.",
+  "inicio": 5.934,
+  "fim": 6.523
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 6.743,
+  "fim": 6.817
+ },
+ {
+  "palavra": "veste",
+  "inicio": 6.89,
+  "fim": 7.148
+ },
+ {
+  "palavra": "um",
+  "inicio": 7.185,
+  "fim": 7.258
+ },
+ {
+  "palavra": "traje",
+  "inicio": 7.295,
+  "fim": 7.552
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.589,
+  "fim": 7.626
+ },
+ {
+  "palavra": "metal,",
+  "inicio": 7.7,
+  "fim": 8.214
+ },
+ {
+  "palavra": "preso",
+  "inicio": 8.288,
+  "fim": 8.545
+ },
+ {
+  "palavra": "ao",
+  "inicio": 8.582,
+  "fim": 8.656
+ },
+ {
+  "palavra": "fio",
+  "inicio": 8.729,
+  "fim": 8.95
+ },
+ {
+  "palavra": "por",
+  "inicio": 9.023,
+  "fim": 9.097
+ },
+ {
+  "palavra": "uma",
+  "inicio": 9.171,
+  "fim": 9.244
+ },
+ {
+  "palavra": "cinta.",
+  "inicio": 9.318,
+  "fim": 9.833
+ },
+ {
+  "palavra": "Aí",
+  "inicio": 9.976,
+  "fim": 10.197
+ },
+ {
+  "palavra": "o",
+  "inicio": 10.344,
+  "fim": 10.417
+ },
+ {
+  "palavra": "corpo",
+  "inicio": 10.491,
+  "fim": 10.712
+ },
+ {
+  "palavra": "fica",
+  "inicio": 10.785,
+  "fim": 10.932
+ },
+ {
+  "palavra": "na",
+  "inicio": 11.006,
+  "fim": 11.153
+ },
+ {
+  "palavra": "mesma",
+  "inicio": 11.263,
+  "fim": 11.447
+ },
+ {
+  "palavra": "voltagem,",
+  "inicio": 11.521,
+  "fim": 12.109
+ },
+ {
+  "palavra": "e",
+  "inicio": 12.183,
+  "fim": 12.219
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.256,
+  "fim": 12.293
+ },
+ {
+  "palavra": "corrente",
+  "inicio": 12.33,
+  "fim": 12.771
+ },
+ {
+  "palavra": "passa",
+  "inicio": 12.918,
+  "fim": 13.139
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 13.212,
+  "fim": 13.36
+ },
+ {
+  "palavra": "traje.",
+  "inicio": 13.433,
+  "fim": 13.948
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 14.082,
+  "fim": 14.155
+ },
+ {
+  "palavra": "se",
+  "inicio": 14.229,
+  "fim": 14.302
+ },
+ {
+  "palavra": "ele",
+  "inicio": 14.376,
+  "fim": 14.449
+ },
+ {
+  "palavra": "encostar",
+  "inicio": 14.523,
+  "fim": 14.964
+ },
+ {
+  "palavra": "no",
+  "inicio": 15.038,
+  "fim": 15.185
+ },
+ {
+  "palavra": "poste,",
+  "inicio": 15.332,
+  "fim": 15.7
+ },
+ {
+  "palavra": "a",
+  "inicio": 15.756,
+  "fim": 15.793
+ },
+ {
+  "palavra": "diferença",
+  "inicio": 15.867,
+  "fim": 16.308
+ },
+ {
+  "palavra": "volta.",
+  "inicio": 16.382,
+  "fim": 16.897
+ },
+ {
+  "palavra": "Por",
+  "inicio": 17.05,
+  "fim": 17.124
+ },
+ {
+  "palavra": "isso",
+  "inicio": 17.197,
+  "fim": 17.344
+ },
+ {
+  "palavra": "o",
+  "inicio": 17.491,
+  "fim": 17.639
+ },
+ {
+  "palavra": "cesto",
+  "inicio": 17.786,
+  "fim": 17.97
+ },
+ {
+  "palavra": "é",
+  "inicio": 18.006,
+  "fim": 18.08
+ },
+ {
+  "palavra": "isolado.",
+  "inicio": 18.153,
+  "fim": 18.742
+ },
+ {
+  "palavra": "Você",
+  "inicio": 18.852,
+  "fim": 18.962
+ },
+ {
+  "palavra": "subia",
+  "inicio": 19.036,
+  "fim": 19.33
+ },
+ {
+  "palavra": "naquele",
+  "inicio": 19.404,
+  "fim": 19.624
+ },
+ {
+  "palavra": "cesto",
+  "inicio": 19.698,
+  "fim": 20.066
+ },
+ {
+  "palavra": "ou",
+  "inicio": 20.213,
+  "fim": 20.286
+ },
+ {
+  "palavra": "mandava",
+  "inicio": 20.36,
+  "fim": 20.654
+ },
+ {
+  "palavra": "o",
+  "inicio": 20.679,
+  "fim": 20.703
+ },
+ {
+  "palavra": "vizinho?",
+  "inicio": 20.728,
+  "fim": 21.316
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 21.46,
+  "fim": 21.754
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 21.791,
+  "fim": 22.048
+ },
+ {
+  "palavra": "porque",
+  "inicio": 22.202,
+  "fim": 22.652
+ }
+]
