@@ -44,18 +44,24 @@ fio de alta tensão = traje de metal…). ❌ = mesmo assunto → o tema SAI da 
 7. **CABE EM ~20 s, MÁX. 25 s** (~55–75 palavras a ≥ 3,0 pal/s) e passa na regra dos 75% (1ª cena + 1ª fala seguram
    sozinhas). Precisa de explicação longa → guardar.
 
-## De onde vêm os candidatos (nesta ordem; a busca SOMA, não substitui as travas)
-1. **Busca do YouTube BR:** `python3 -m viitu.buscas_yt` (o que o Brasil mais digita agora) e
-   `python3 -m viitu.buscas_yt <assunto> …` (nota de busca 0–100). Título e descrição usam a frase real buscada.
-2. **Radar:** `python3 -m viitu.radar --top 6` (Shorts do nicho 10 dias + 90 dias + vidIQ + Trends; nota 0–100).
-   Sem Gemini (padrão): o radar sai com código 2 → o Claude classifica `dados/pesquisas/<hoje>_candidatos.json` em
-   `dados/pesquisas/<hoje>_classificacao.json` (`{"itens": [...]}`) e roda de novo. Gasta ~5 mil da cota (10 mil/dia).
-3. **Quente agora:** `python3 -m viitu.quente` e `python3 -m viitu.tendencias` (Trends BR; desempate, não prova).
-4. **vidIQ** (150 créditos/mês, renova dia 17): `vidiq_outliers` (short, en, ≥ 1 mi, breakout ≥ 3x = prova forte) e
-   `vidiq_trending_videos`. Views do vidIQ são pista; o número mostrado sai do `viitu.provar`.
-5. **Prova gringa:** Short de 30–90 dias com views desproporcionais aos inscritos; `python3 -m viitu.tema candidatos <dia>`.
-6. **Lacuna/ângulo PT-BR:** `python3 -m viitu.tema lacuna "<frase>"` com 3 frases diferentes (ler os títulos: mesmo tema
-   E mesmo ângulo?). Já existe em PT → `python3 -m viitu.tema angulo "<tema>" "<busca PT>"` (lacuna não é obrigatória).
+## De onde vêm os candidatos (08/12: radar BARATO por padrão, ~100 unidades/dia em vez de ~5,5 mil; sem vidIQ, sem tema guardado)
+1. **Garimpo + radar (padrão):** `python3 -m viitu.radar --top 6`. Por dentro ele roda `viitu.garimpo`: lê a playlist SÓ DE SHORTS
+   (UUSH…, 1 unidade cada) de ~43 canais bons (`dados/canais_garimpo.json`, editável), guarda tudo na base local
+   `dados/base_shorts.json` e separa os que subiram sobre a mediana do próprio canal (fresco ≤ 14 dias / validado ≤ 120).
+   Sem Gemini: o radar sai com código 2 → o Claude classifica `dados/pesquisas/<hoje>_candidatos.json` em
+   `<hoje>_classificacao.json` (`{"itens": [...]}`; só entram os que servem ao canal, o resto fica fora) e roda de novo (0 cota extra).
+   A Trava 0 (JÁ FIZEMOS) barra os repetidos dentro do radar. Lacuna PT-BR sai da BASE LOCAL (canais BR da lista) + demanda do
+   autocompletar (0 cota); fica marcada "⚠ CONFIRMAR o finalista".
+2. **Demanda BR (0 cota):** `python3 -m viitu.buscas_yt` e `python3 -m viitu.garimpo --demanda` (o que o Brasil digita agora, sem o que
+   já fizemos); `python3 -m viitu.buscas_yt <assunto>` dá a nota de busca de um assunto.
+3. **Quente agora (0 cota):** `python3 -m viitu.quente` e `python3 -m viitu.tendencias` (Trends BR; desempate, não prova).
+4. **Só para o FINALISTA (gasta cota, 1 vez):** confirmar a lacuna em PT com `python3 -m viitu.tema lacuna "<frase>"` (~100 cada) e a prova
+   com `viitu.provar` (1 unidade). Nunca rodar lacuna paga nos 6 candidatos.
+5. **Reservas caras, só se o padrão falhar:** `python3 -m viitu.radar --busca-api` (coleta por search.list, ~2,4 mil) / `--lacuna-api`;
+   vidIQ (150 créditos/mês, renova dia 17: `vidiq_outliers`, `vidiq_trending_videos`) — opcional, nunca necessário.
+6. **Lista de canais:** `python3 -m viitu.garimpo --semear` remonta a lista; acrescentar canal bom = pôr o id (UC…) em
+   `dados/canais_garimpo.json` (BR com `"idioma": "pt"` alimenta a lacuna). Canal que só traz lixo → tirar da lista.
+7. **Lacuna/ângulo PT-BR já existente:** `python3 -m viitu.tema angulo "<tema>" "<busca PT>"` (só no finalista).
 
 Descartar: temas que a TRAVA 0 barrou (já feitos, qualquer ângulo), sem porquê, que dependem de idioma falado, datas de outros países.
 Preferir (625 vídeos BR, `hall_da_fama/logica_temas.md`): motivo oculto de objeto · recorde/escala · perigo/erro/segurança.

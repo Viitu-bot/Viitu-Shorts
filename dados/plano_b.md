@@ -21,7 +21,7 @@ Começo de sessão: `python3 -m viitu.saude` (testa tudo em ~1 min) + `vidiq_bal
 ## Cadeia de reservas por etapa
 | Etapa | 1ª | 2ª | 3ª | 4ª |
 |---|---|---|---|---|
-| Tema (radar) | `viitu.radar` (API YouTube; o Claude classifica, coleta em cache) | vidIQ trending/outliers + youtube_search | `viitu.quente` (Google Trends) | Hall da Fama / `dados/pesquisas` antigas |
+| Tema (radar) | `viitu.radar` = `viitu.garimpo` (playlist de Shorts dos canais, ~100 unidades; o Claude classifica) | vidIQ trending/outliers + youtube_search | `viitu.quente` (Google Trends) | Hall da Fama / `dados/pesquisas` antigas |
 | Lacuna PT-BR | `viitu.tema lacuna` (API) | `vidiq_youtube_search` regionCode BR | — | — |
 | Views (trava) | `viitu.provar` (videos.list, quase nunca acaba) | print do dono | — | — |
 | Clipes reais | busca web TikTok/X/IG + yt-dlp | Pixabay / Pexels | Internet Archive / NASA (480p: só prova) | vidIQ (se houver crédito) → dono manda link |
@@ -32,7 +32,7 @@ Começo de sessão: `python3 -m viitu.saude` (testa tudo em ~1 min) + `vidiq_bal
 | Análise de vídeo | medições próprias + o Claude olha a prancha | Gemini só com --gemini (2ª opinião) | — | — |
 
 ## Orçamento diário (para não acabar no meio)
-- **API do YouTube (busca, 10 mil):** radar ~5,5 mil (1x por dia, logo cedo) + lacunas extras ≤ 20 (2 mil). Resto: reserva.
+- **API do YouTube (10 mil):** radar BARATO (garimpo) ~100 por dia + lacuna paga só do finalista (~100–300). Antes era ~5,5 mil (busca). Resto: reserva.
 - **vidIQ (150 créditos POR MÊS, renova dia 17):** ~35 por semana. Tema ≤ 20/semana · títulos ≤ 10 · clipes: não depende mais dele.
 - **Gemini:** grátis com limite diário; análises em lote de canal só fora do dia de produção.
 - **ElevenLabs:** voz ~400 caracteres por vídeo; sons/trilhas novas só quando faltar na biblioteca.

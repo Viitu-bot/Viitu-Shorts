@@ -1,0 +1,267 @@
+{
+ "_leia": "Canais do garimpo. Tire canal fora do nicho; ponha o id (UC…) de um bom. idioma 'pt' = base da lacuna BR.",
+ "atualizado": "2026-12-08",
+ "canais": [
+  {
+   "id": "UC415bOPUcGSamy543abLmRA",
+   "nome": "Cleo Abram",
+   "n": 20,
+   "melhor": 31488033
+  },
+  {
+   "id": "UCvz84_Q0BbvZThy75mbd-Dg",
+   "nome": "Zack D. Films",
+   "n": 18,
+   "melhor": 77205774
+  },
+  {
+   "id": "UCK8AWKDJmzS9a6JrW3X8rDw",
+   "nome": "KNOW THIS",
+   "n": 16,
+   "melhor": 161242691
+  },
+  {
+   "id": "UCACU6FM4RgOgX0IHB7dudFA",
+   "nome": "Science and fun",
+   "n": 12,
+   "melhor": 167874703
+  },
+  {
+   "id": "UCGdPm5Aq081vVD7ih9jZf6Q",
+   "nome": "FactTechz",
+   "n": 9,
+   "melhor": 34987289
+  },
+  {
+   "id": "UCFNEeZxpyfLwvfXjKSh_glw",
+   "nome": "Motor Vibe Talks",
+   "n": 9,
+   "melhor": 6191436
+  },
+  {
+   "id": "UCUXBgOFkABelGTA5pQT-sJg",
+   "nome": "Just Works",
+   "n": 8,
+   "melhor": 13976872
+  },
+  {
+   "id": "UC4nkyAvVPvyTYGwWBVqxOWw",
+   "nome": "XYZ FACTS",
+   "n": 6,
+   "melhor": 50517328
+  },
+  {
+   "id": "UCGgiAKnweGNBdvuWiDMpo2Q",
+   "nome": "Facts Tv 91",
+   "n": 6,
+   "melhor": 7552923
+  },
+  {
+   "id": "UCSrwhbt5DQZgTRnlPZ7EwXw",
+   "nome": "Theory Of Physics - Anubhav Shrivastava",
+   "n": 6,
+   "melhor": 263800101
+  },
+  {
+   "id": "UC-Q03F1Od6286ly1Hamp36A",
+   "nome": "Mister Twist",
+   "n": 5,
+   "melhor": 63907599
+  },
+  {
+   "id": "UC87Re_9sXZzkbVJm41Hs_zQ",
+   "nome": "OddFrame",
+   "n": 5,
+   "melhor": 41238360
+  },
+  {
+   "id": "UCY1kMZp36IQSyNx_9h4mpCg",
+   "nome": "Mark Rober",
+   "n": 5,
+   "melhor": 333250477
+  },
+  {
+   "id": "UC9X4imsDrfYMz0zqWKOljcw",
+   "nome": "5A Level Scenery",
+   "n": 5,
+   "melhor": 10072297
+  },
+  {
+   "id": "UC837OkpwGI6BytyBPPdfQ1w",
+   "nome": "How Made",
+   "n": 5,
+   "melhor": 20827798
+  },
+  {
+   "id": "UCBsh4ylRrNgtwh2j1J3oy-A",
+   "nome": "share carpentry knowledge",
+   "n": 4,
+   "melhor": 18137624
+  },
+  {
+   "id": "UCq0FLPVOTpGT4fuaKawlU_A",
+   "nome": "Bright Works",
+   "n": 4,
+   "melhor": 3954337
+  },
+  {
+   "id": "UCaPu3LJBU5w_ghFUMeko-nA",
+   "nome": "Sean Andrew",
+   "n": 4,
+   "melhor": 54323302
+  },
+  {
+   "id": "UCow_p3dUJes_P8LnpfdD-Ow",
+   "nome": "JayCreateThings",
+   "n": 4,
+   "melhor": 40538930
+  },
+  {
+   "id": "UCMA9aImJX3cvCdI8BaJXfAg",
+   "nome": "Amin Shaykho",
+   "n": 4,
+   "melhor": 61021697
+  },
+  {
+   "id": "UC9SJuGQRVuA37T3ik6sqVPw",
+   "nome": "MZ FACTS 2.0",
+   "n": 4,
+   "melhor": 12632686
+  },
+  {
+   "id": "UCC0_4F0b398Sj19NvY1y-ZA",
+   "nome": "Jaydee Rao",
+   "n": 4,
+   "melhor": 3064022
+  },
+  {
+   "id": "UCHmwXXWV7lvt97K6ccmxpww",
+   "nome": "Crafter Duck GARAGE",
+   "n": 4,
+   "melhor": 58178106
+  },
+  {
+   "id": "UCKCXkVfDlchSk-VGBI5GZcA",
+   "nome": "Clementdav GD",
+   "n": 4,
+   "melhor": 7494133
+  },
+  {
+   "id": "UCubIeijJyZldoyOWtZqEscw",
+   "nome": "Adn",
+   "n": 3,
+   "melhor": 27247951
+  },
+  {
+   "id": "UC19x8yVdc96ogGHQyb4gfwg",
+   "nome": "wittySpace",
+   "n": 3,
+   "melhor": 88284794
+  },
+  {
+   "id": "UC7rsYYvQbqQrJDGhqWmtAgQ",
+   "nome": "Kyle Krueger",
+   "n": 3,
+   "melhor": 26660616
+  },
+  {
+   "id": "UCC6gbNO098rkQKCU0ZaLITQ",
+   "nome": "Facts' Mine",
+   "n": 3,
+   "melhor": 95099586
+  },
+  {
+   "id": "UCsqwX-eav80-wih2Frj514Q",
+   "nome": "Por Dentro De Todo",
+   "n": 3,
+   "melhor": 5319836
+  },
+  {
+   "id": "UCfOPENEYyDMNd1Aqswa6zwQ",
+   "nome": "Milton",
+   "n": 3,
+   "melhor": 4521144
+  },
+  {
+   "id": "UCNIFGLS63Q_gQr1ZhU9-Y5g",
+   "nome": "Gemini Fact",
+   "n": 3,
+   "melhor": 15112670
+  },
+  {
+   "id": "UCS4uc8cHDqcwwro8lGChaQQ",
+   "nome": "FactoHolic",
+   "n": 3,
+   "melhor": 207624079
+  },
+  {
+   "id": "UCDkcGRNyyXRhwvMf-np_6cA",
+   "nome": "World Inside Out ",
+   "n": 3,
+   "melhor": 16022260
+  },
+  {
+   "id": "UCwpHeDn_5M3gJY0PvacSadA",
+   "nome": "Xfacto",
+   "n": 3,
+   "melhor": 13858374
+  },
+  {
+   "id": "UC6ev2hbpJYWJcuSK8rgHH0g",
+   "nome": "Kam Ki Bat Studio",
+   "n": 3,
+   "melhor": 56152133
+  },
+  {
+   "id": "UCPKjgnh9CconGqHnrv_w_ug",
+   "nome": "01prosess ",
+   "n": 3,
+   "melhor": 1991351
+  },
+  {
+   "id": "UCJGRprnxWLW1viOhgP4wRPA",
+   "nome": "Visión Planeta",
+   "n": 3,
+   "melhor": 11382580
+  },
+  {
+   "id": "UC_gUPnHDwmbJwJuk4Z-nA3w",
+   "nome": "Curiosidades Incríveis",
+   "n": 3,
+   "melhor": 4484277
+  },
+  {
+   "id": "UCApX469CDa5LPxZuA6z2tRg",
+   "nome": "Mateo",
+   "n": 3,
+   "melhor": 26640439
+  },
+  {
+   "id": "UCDt1J6i4eVNLxZgvuhcQbjw",
+   "nome": "Terra Mystica",
+   "n": 3,
+   "melhor": 63610727
+  },
+  {
+   "id": "UCRZkFVV_U5ZclyClf9oux7Q",
+   "nome": "A vida é uma maravilha",
+   "n": 99,
+   "melhor": 0,
+   "idioma": "pt"
+  },
+  {
+   "id": "UC-UeiIgr6XtKyP6g4zAtb-g",
+   "nome": "GeneralTV",
+   "n": 99,
+   "melhor": 0,
+   "idioma": "pt"
+  },
+  {
+   "id": "UCKm9TdpLgQ0y9oQOW7GWoiQ",
+   "nome": "KSO Descobre",
+   "n": 99,
+   "melhor": 0,
+   "idioma": "pt"
+  }
+ ]
+}

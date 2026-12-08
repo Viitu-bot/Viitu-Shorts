@@ -1,844 +1,144 @@
 {
  "itens": [
   {
-   "i": 0,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
    "i": 1,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
+   "categoria": "truque/hack do dia a dia",
+   "gatilho": "mito desmentido",
+   "tema_pt": "blocos equilibrados além da borda da mesa (centro de massa)",
    "buscas_pt": [
-    "",
-    "",
-    ""
+    "blocos empilhados equilibrio",
+    "por que os blocos não caem da mesa",
+    "como equilibrar blocos na beira da mesa"
    ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 2,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 3,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 4,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 5,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 6,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 7,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 8,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 9,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
+   "porque": 2,
+   "cara_do_canal": 1,
+   "descartar": false
   },
   {
    "i": 10,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
+   "categoria": "recorde/escala/mais caro do mundo",
+   "gatilho": "processo revelado (como fazem)",
+   "tema_pt": "como o gelo ajudou a mover pedras gigantes",
    "buscas_pt": [
-    "",
-    "",
-    ""
+    "pedras gigantes e gelo",
+    "como moveram pedras enormes",
+    "por que usavam gelo para mover pedras"
    ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 11,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 12,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 13,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 14,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 15,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 16,
-   "categoria": "perigo/erro/segurança",
-   "gatilho": "motivo oculto (por que é assim)",
-   "tema_pt": "Por que deixam caminhão de combustível no sol",
-   "buscas_pt": [
-    "por que caminhão de combustível fica no sol",
-    "",
-    ""
-   ],
-   "porque": 1,
+   "porque": 2,
    "cara_do_canal": 1,
    "descartar": false
   },
   {
    "i": 17,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 18,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 19,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 20,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 21,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 22,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 23,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 24,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 25,
    "categoria": "perigo/erro/segurança",
-   "gatilho": "motivo oculto (por que é assim)",
-   "tema_pt": "Por que caças jogam combustível antes de pousar",
+   "gatilho": "perigo/medo",
+   "tema_pt": "calça de motosserra que trava a corrente",
    "buscas_pt": [
-    "por que caça joga combustível antes de pousar",
-    "jato despeja combustível no ar",
-    ""
+    "calça de motosserra",
+    "por que a motosserra não corta a calça",
+    "como funciona a calça de proteção de motosserra"
    ],
    "porque": 2,
    "cara_do_canal": 2,
    "descartar": false
   },
   {
-   "i": 26,
-   "categoria": "invenção/tecnologia",
-   "gatilho": "processo revelado (como fazem)",
-   "tema_pt": "O segredo da engenharia das hidrelétricas",
-   "buscas_pt": [
-    "como funciona hidrelétrica",
-    "",
-    ""
-   ],
-   "porque": 1,
-   "cara_do_canal": 0,
-   "descartar": false
-  },
-  {
-   "i": 27,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 28,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 29,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 30,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 31,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 32,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 33,
-   "categoria": "natureza/fenômeno",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "Por que o raio parece vivo",
-   "buscas_pt": [
-    "por que o raio parece vivo",
-    "",
-    ""
-   ],
-   "porque": 1,
-   "cara_do_canal": 0,
-   "descartar": false
-  },
-  {
-   "i": 34,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 35,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 36,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 37,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 38,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 39,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 40,
-   "categoria": "invenção/tecnologia",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "Por que enterram uma máquina de milhões debaixo d'água",
-   "buscas_pt": [
-    "tuneladora enterrada",
-    "",
-    ""
-   ],
-   "porque": 1,
-   "cara_do_canal": 1,
-   "descartar": false
-  },
-  {
-   "i": 41,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 42,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 43,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 44,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 45,
-   "categoria": "invenção/tecnologia",
+   "i": 21,
+   "categoria": "motivo oculto de objeto/design",
    "gatilho": "motivo oculto (por que é assim)",
-   "tema_pt": "Para onde vai a tuneladora gigante quando o túnel acaba",
+   "tema_pt": "por que a porta giratória tem porta ao lado",
    "buscas_pt": [
-    "para onde vai a tuneladora",
-    "",
-    ""
+    "porta giratória",
+    "por que a porta giratória tem uma porta do lado",
+    "como funciona a porta giratória"
    ],
    "porque": 2,
    "cara_do_canal": 1,
    "descartar": false
   },
   {
-   "i": 46,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
+   "i": 20,
+   "categoria": "perigo/erro/segurança",
+   "gatilho": "perigo/medo",
+   "tema_pt": "preso em carro sem freio: como parar",
    "buscas_pt": [
-    "",
-    "",
-    ""
+    "carro sem freio",
+    "o que fazer se o freio do carro falhar",
+    "como parar um carro sem freio"
    ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
   },
   {
-   "i": 47,
-   "categoria": "outro",
+   "i": 25,
+   "categoria": "invenção/tecnologia",
    "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
+   "tema_pt": "carro blindado de executivo por dentro",
    "buscas_pt": [
-    "",
-    "",
-    ""
+    "carro blindado por dentro",
+    "como é feito um carro blindado",
+    "por que o vidro blindado aguenta tiro"
    ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
+   "porque": 1,
+   "cara_do_canal": 2,
+   "descartar": false
   },
   {
-   "i": 48,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
+   "i": 38,
+   "categoria": "natureza/fenômeno",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "como uma vara mostra o formato da Terra",
    "buscas_pt": [
-    "",
-    "",
-    ""
+    "como Eratóstenes mediu a Terra",
+    "vara e sombra formato da Terra",
+    "por que a sombra prova que a Terra é redonda"
    ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
+   "porque": 2,
+   "cara_do_canal": 1,
+   "descartar": false
   },
   {
-   "i": 49,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
+   "i": 40,
+   "categoria": "truque/hack do dia a dia",
+   "gatilho": "utilidade (truque)",
+   "tema_pt": "como tirar um trator atolado na lama",
    "buscas_pt": [
-    "",
-    "",
-    ""
+    "trator atolado",
+    "como tirar trator do atoleiro",
+    "por que o trator atola"
    ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 50,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 51,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 52,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 53,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 54,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 55,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 56,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 57,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
-  },
-  {
-   "i": 58,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
-   "buscas_pt": [
-    "",
-    "",
-    ""
-   ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
   },
   {
    "i": 59,
-   "categoria": "outro",
-   "gatilho": "surpresa visual (olha isso)",
-   "tema_pt": "",
+   "categoria": "natureza/fenômeno",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "floresta plantada para fazer navios de guerra",
    "buscas_pt": [
-    "",
-    "",
-    ""
+    "floresta para navios de guerra",
+    "Dinamarca plantou floresta carvalhos",
+    "por que plantaram carvalhos para os navios"
    ],
-   "porque": 0,
-   "cara_do_canal": 0,
-   "descartar": true
+   "porque": 2,
+   "cara_do_canal": 1,
+   "descartar": false
+  },
+  {
+   "i": 6,
+   "categoria": "animal com comportamento estranho",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "como funciona a tromba do elefante",
+   "buscas_pt": [
+    "tromba do elefante",
+    "por que o elefante tem tromba",
+    "como o elefante usa a tromba"
+   ],
+   "porque": 1,
+   "cara_do_canal": 1,
+   "descartar": false
   }
  ]
 }

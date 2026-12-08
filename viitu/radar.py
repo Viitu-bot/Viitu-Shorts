@@ -11,6 +11,7 @@ Cada candidato é classificado (pelo Claude na sessão; Gemini só com --gemini)
   lacuna PT-BR (3 buscas em português) 20 · cara do canal Viitu (perigo/ação com clipe real, porquê forte) 10
 
 Uso:  python3 -m viitu.radar [--top 8] [--sem-lacuna]
+      (padrão BARATO ~100 unidades: `viitu.garimpo`; --busca-api = coleta antiga por search.list ~2,4 mil; --lacuna-api = lacuna por busca paga)
 Saída: dados/pesquisas/<hoje>_radar.json e .md
 """
 from __future__ import annotations
@@ -33,6 +34,9 @@ NICHO_PT = ["por que", "como funciona", "curiosidades", "trabalho perigoso"]
 
 
 def _coletar() -> dict[str, dict]:
+    if "--busca-api" not in sys.argv:           # PADRÃO BARATO (dono 08/12): playlist de Shorts dos canais, ~100 unidades
+        from viitu import garimpo
+        return _com_vidiq(garimpo.candidatos())
     vistos: dict[str, dict] = {}
     for termo in NICHO_EN + NICHO_PT:
         lang = "pt" if termo in NICHO_PT else "en"
@@ -111,6 +115,17 @@ def _trends() -> str:
         return ""
 
 
+_perfis_cache: dict = {}
+
+
+def _perfis() -> dict:
+    """Mediana de views por canal tirada da base local do garimpo (0 cota; perfil_canal custa 4 por canal)."""
+    if not _perfis_cache:
+        from viitu import garimpo
+        _perfis_cache.update(garimpo.perfis(garimpo._carregar(garimpo.BASE, {})))
+    return _perfis_cache
+
+
 def _feitos() -> str:
     return (RAIZ / "dados" / "temas_feitos.md").read_text(encoding="utf-8").lower()
 
@@ -145,7 +160,7 @@ def radar(top: int = 8, com_lacuna: bool = True) -> list[dict]:
             v["repete"] = rep[0]
             repetidos.append(v)
             continue
-        med = (yt.perfil_canal(v["canal_id"]).get("mediana_views") or 0)
+        med = (_perfis().get(v["canal_id"]) or yt.perfil_canal(v["canal_id"])).get("mediana_views") or 0
         v["x_canal"] = round(v["views"] / med, 1) if med else None
         frescor = 25 if v["dias"] <= 7 else 18 if v["dias"] <= 14 else 10 if v["dias"] <= 45 else 4
         forca = min(25, round(math.log10(v["views"]) * 2.2 * math.sqrt(min(v["x_canal"] or 1, 30)) / 3))
@@ -159,9 +174,22 @@ def radar(top: int = 8, com_lacuna: bool = True) -> list[dict]:
     finais = bons[: top + 2]
     for v in finais:
         if com_lacuna:
-            pt, titulos = _lacuna(v.get("buscas_pt") or [v["tema_pt"]])
+            buscas = v.get("buscas_pt") or [v["tema_pt"]]
+            if "--lacuna-api" in sys.argv:
+                pt, titulos = _lacuna(buscas)                 # paga: 3 buscas × 100 unidades por tema
+            else:
+                from viitu import buscas_yt, garimpo
+                pt, titulos = garimpo.lacuna_local(buscas)    # 0 cota: base local de Shorts BR
+                try:                                          # demanda BR (autocompletar, 0 cota)
+                    v["busca_br"], _ = buscas_yt.nota_assunto(buscas[0])
+                except Exception:
+                    v["busca_br"] = None
             v["pt_maior"], v["pt_titulos"] = pt, titulos
-            lac = 10 if pt < 0 else 20 if pt < 100_000 else 10 if pt < 500_000 else 0   # -1 = não medida
+            if "--lacuna-api" in sys.argv:
+                lac = 10 if pt < 0 else 20 if pt < 100_000 else 10 if pt < 500_000 else 0   # -1 = não medida
+            else:                                       # lacuna LOCAL: só vale para os canais BR da base → nota menor, confirmar o finalista
+                lac = 10 if pt < 0 else 14 if pt == 0 else 16 if pt < 100_000 else 8 if pt < 500_000 else 0
+                v["lacuna_confirmar"] = pt >= 0
         else:
             lac = 10
         v["criterios"]["lacuna"] = lac
@@ -178,7 +206,7 @@ def radar(top: int = 8, com_lacuna: bool = True) -> list[dict]:
                    f"- {v['views']:,} views em {v['dias']} dias ({v['vph']:,}/h) · {v['x_canal']}x o canal · {v['canal']} · {v['link']}",
                    f"- {v['categoria']} / {v['gatilho']} · fontes: {', '.join(v['fontes'])}" + (" · Google Trends" if v["hype"] else ""),
                    f"- frescor {c['frescor']}/25 · força {c['forca']}/25 · categoria {c['categoria']}/20 · lacuna {c['lacuna']}/20 · canal {c['canal']}/10",
-                   f"- PT-BR: maior {v.get('pt_maior', '?'):,} — " + " ; ".join(v.get("pt_titulos", [])) if com_lacuna else "", ""]
+                   f"- PT-BR: maior {v.get('pt_maior', '?'):,} — " + " ; ".join(v.get("pt_titulos", [])) + (f" · busca BR {v['busca_br']}/100" if v.get("busca_br") is not None else "") + (" · ⚠ lacuna só nos canais BR da base: CONFIRMAR o finalista (viitu.tema lacuna)" if v.get("lacuna_confirmar") else "") if com_lacuna else "", ""]
     if repetidos:
         linhas += ["## Barrados: o canal JÁ FEZ (trava JÁ FIZEMOS)"] + [f"- {v['tema_pt']} ({v['views']:,} views) — {v['repete']}" for v in repetidos] + [""]
     txt = "\n".join(linhas)
