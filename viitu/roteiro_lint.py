@@ -200,8 +200,9 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
             idx = lambda t: [k for k, x in enumerate(tipos) if t in x]
             if not tipos or "GANCHO" not in tipos[0]:
                 err.append("MAPA: a 1ª batida tem que ser do tipo GANCHO.")
-            if "CTA" not in tipos[-1]:
-                err.append("MAPA: a última batida tem que ser do tipo CTA.")
+            sem_cta = "SEM CTA" in md.upper()          # teste do dono 08/12 (vd039): o loop faz o fecho
+            if "CTA" not in tipos[-1] and not (sem_cta and "LOOP" in tipos[-1]):
+                err.append("MAPA: a última batida tem que ser do tipo CTA (ou LOOP, só com «SEM CTA» declarado no roteiro).")
             r, m_, p_ = idx("RESPOSTA"), idx("MAS"), idx("PAYOFF")
             if not r or not m_ or not p_:
                 err.append("MAPA: faltam tipos RESPOSTA, MAS e PAYOFF (a escada precisa de resposta → virada → payoff).")

@@ -189,8 +189,10 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
             # sendo falado/mostrado"): o CTA entra enquanto a prova ainda está na tela e EMENDA no loop; nunca é despedida.
             # Tipos alternam vídeo a vídeo: "pergunta" (provoca comentário) e "elogio" (modelo martim-pescador, inscrição).
             tipo = cfg.get("cta_tipo")
-            if tipo not in ("pergunta", "elogio"):
-                erros.append("R0 CTA: marcar \"cta_tipo\": \"pergunta\" ou \"elogio\" no cenas.json (alternando vídeo a vídeo).")
+            if tipo == "nenhum":
+                pass   # teste do dono 08/12 (vd039): sem CTA, o loop faz o fecho; não entra na alternância
+            elif tipo not in ("pergunta", "elogio"):
+                erros.append("R0 CTA: marcar \"cta_tipo\": \"pergunta\", \"elogio\" ou \"nenhum\" (teste sem CTA, só com ok do dono) no cenas.json.")
             else:
                 ant = sorted(x for x in (RAIZ_PROJ / "projetos").glob("vd*/cenas.json") if x.parent.name < pasta.name)
                 ant = [x for x in ant if json.loads(x.read_text(encoding="utf-8")).get("cta_tipo")]
