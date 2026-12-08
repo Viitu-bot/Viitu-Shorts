@@ -38,11 +38,11 @@
  "trem_roda_trilho": {
   "forte": true,
   "termos": [
-   "roda do trem",
-   "trem sai do trilho",
-   "trilho do trem",
    "roda conica",
-   "truque do trem"
+   "trem sai do trilho",
+   "truque do trem",
+   "trem faz a curva",
+   "roda do trem curva"
   ]
  },
  "trem": {
@@ -142,8 +142,7 @@
   "termos": [
    "bulbo",
    "proa do navio",
-   "bola na frente do navio",
-   "bola escondida"
+   "bola na frente do navio"
   ]
  },
  "barragem_vertedouro": {

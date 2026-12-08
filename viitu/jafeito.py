@@ -52,26 +52,31 @@ def _radical(w: str) -> str:
     return w
 
 
-def _equiv() -> list[tuple[str, bool, list[str]]]:
-    """[(rótulo, forte, [frases normalizadas])] — assunto que conta como o mesmo mesmo com outras palavras."""
+def _stem(w: str) -> str:
+    return _radical(w)[:7]
+
+
+def _equiv() -> list[tuple[str, bool, list[frozenset]]]:
+    """[(rótulo, forte, [conjuntos de raízes])] — o assunto vale quando TODAS as palavras da frase aparecem (qualquer ordem)."""
     f = RAIZ / "edicao" / "assuntos_equivalentes.json"
     out = []
     if f.exists():
         for rot, v in json.loads(f.read_text(encoding="utf-8")).items():
             if rot.startswith("_"):
                 continue
-            out.append((rot, bool(v.get("forte")), [" ".join(_radical(w) for w in norm(t).split()) for t in v["termos"]]))
+            frases = []
+            for t in v["termos"]:
+                ws = frozenset(_stem(w) for w in norm(t).split() if w not in STOP and len(w) >= 3)
+                if ws:
+                    frases.append(ws)
+            out.append((rot, bool(v.get("forte")), frases))
     return out
-
-
-def _rad_texto(txt: str) -> str:
-    return " " + " ".join(_radical(w) for w in norm(txt).split()) + " "
 
 
 def assuntos(txt: str) -> dict[str, bool]:
     """rótulos de assunto presentes no texto -> forte?"""
-    rt = _rad_texto(txt)
-    return {rot: forte for rot, forte, frases in _equiv() if any(f" {fr} " in rt for fr in frases)}
+    ws = {_stem(w) for w in norm(txt).split() if w not in STOP and len(w) >= 3}
+    return {rot: forte for rot, forte, frases in _equiv() if any(fr <= ws for fr in frases)}
 
 
 def tokens(txt: str) -> set[str]:
@@ -79,7 +84,7 @@ def tokens(txt: str) -> set[str]:
     for w in norm(txt).split():
         if w in STOP or w in GENERICAS or len(w) < 3 or w.isdigit():
             continue
-        out.add(_radical(w))
+        out.add(_stem(w))
     return out
 
 
