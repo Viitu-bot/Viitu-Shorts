@@ -22,3 +22,8 @@ Enquadramento: o lenhador e a calça no terço de baixo (a seta cai na calça); 
 ## Não sabemos (sem base)
 - Se o selo de IA muda views/retenção neste canal: NÃO SABEMOS — testar no vd039 e comparar.
 - Se a árvore gigante realista segura mais que o clipe real: hipótese do dono; medir no Studio.
+
+## Decisão do dono (08/12): opção A
+Esperar os créditos do vidIQ (17/12 21:23 UTC) e gerar a árvore gigante. A IA só dá o clipe; texto/voz continuam do Claude (Otto), no estilo "Especialista de Boteco" (recomendação do conselho). Lembrete agendado para 17/12 22:00 UTC.
+Junto: resolver a cena 8 (o `viitu.diretor` acusa que a calça de proteção não aparece) antes do re-render.
+Plano B se os créditos falharem: publicar a v2 atual (já entregue) e marcar o vd039 como "sem gancho de IA".
