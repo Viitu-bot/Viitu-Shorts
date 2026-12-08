@@ -1,0 +1,231 @@
+{
+ "_versao": "v1 08/12 MODO AUTOMÁTICO (o Claude decidiu tudo; teste SEM CTA — dono 08/12)",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "Mas se"
+ ],
+ "destaques": [
+  "calça",
+  "motosserra",
+  "forro",
+  "fibras",
+  "pinhão",
+  "óleo",
+  "suja",
+  "pano",
+  "lenhador"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3",
+ "cta": false,
+ "cta_tipo": "nenhum",
+ "protagonista": {
+  "quem": "o lenhador (motosserra, calça de proteção, no mato)",
+  "chamado": [
+   "lenhador",
+   "cara",
+   "ele"
+  ]
+ },
+ "creditos_descricao": "Vídeos: blackmarketmusic e KlausHausmann (Pixabay). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: NES Shooter Music – Boss, SketchyLogic (OpenGameArt, CC0). Animação: Viitu Shorts.",
+ "permissoes": [],
+ "cenas": [
+  {
+   "em": "Essa",
+   "clipe": "pixabay_118593.mp4",
+   "inicio": 0.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_quem": "protagonista: o lenhador com a motosserra rodando colada na perna",
+   "_enquadramento": "ação: a mão e a motosserra rodando junto da perna sobre o tronco (centro)",
+   "_funcao": "gancho real: a corrente rodando a centímetros da perna do lenhador (Pixabay, blackmarketmusic)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "sfx_cena": [
+    {
+     "busca": "chainsaw running engine",
+     "db": -9,
+     "dur": 1.6,
+     "desc": "a chainsaw engine running",
+     "em": "motosserra",
+     "no_clipe": 1.0
+    }
+   ],
+   "acao_continua": "a motosserra cortando o tronco ao lado da perna",
+   "seta_auto": {
+    "texto": "chainsaw"
+   }
+  },
+  {
+   "em": "A corrente rasga",
+   "clipe": "pixabay_150368.mp4",
+   "inicio": 3.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_quem": "protagonista: a corrente da motosserra mordendo a madeira, serragem voando",
+   "_enquadramento": "ação: a barra e a corrente cortando o galho, serragem (centro)",
+   "_funcao": "aposta: o tecido de fora rasga e a corrente segue (close nos dentes cortando)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.7,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "sfx_cena": [
+    {
+     "busca": "chainsaw cutting through wood",
+     "db": -9,
+     "dur": 1.6,
+     "desc": "a chainsaw cutting through wood",
+     "em": "rasga",
+     "no_clipe": 3.4
+    }
+   ]
+  },
+  {
+   "em": "O segredo",
+   "clipe": "pixabay_150346.mp4",
+   "inicio": 2.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D: personagem do canal de calça de proteção; corte por dentro, a corrente puxa as fibras do forro e enrola no pinhão (círculo no forro); câmera mergulha do geral ao detalhe",
+   "animacao": {
+    "nome": "calca3d",
+    "fase": "forro",
+    "eventos": {
+     "b0": "forro",
+     "b1": "pinhão"
+    }
+   },
+   "legenda_y": 1500,
+   "acao_continua": "a câmera mergulhando da perna até o pinhão com as fibras enroladas"
+  },
+  {
+   "em": "Mas se",
+   "clipe": "pixabay_150346.mp4",
+   "inicio": 2.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: calça suja de óleo e serragem; as fibras grudadas no forro, a corrente passa direto (seta no óleo); câmera recua revelando a calça inteira",
+   "animacao": {
+    "nome": "calca3d",
+    "fase": "suja",
+    "eventos": {
+     "b0": "óleo",
+     "b1": "grudam"
+    }
+   },
+   "legenda_y": 1500,
+   "acao_continua": "a câmera recuando da fibra grudada até a calça suja inteira"
+  },
+  {
+   "em": "Aí",
+   "clipe": "pixabay_7375.mp4",
+   "inicio": 9.0,
+   "velocidade": 1.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "MEIO",
+   "_sensacao": "humor",
+   "_quem": "reação: o homem de terno fazendo careta de dor/susto (humor, payoff)",
+   "_enquadramento": "rosto: careta de dor com a mão na bochecha (centro)",
+   "_funcao": "payoff com humor (dono 08/12): «Aí é só um pano» = a cara de quem descobriu (Pixabay, KlausHausmann)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "sfx_cena": [
+    {
+     "busca": "man groaning in pain short",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "a man groaning in pain",
+     "em": "só",
+     "no_clipe": 9.4
+    }
+   ],
+   "_marca_em": "o rosto"
+  },
+  {
+   "em": "Lenhador",
+   "clipe": "pixabay_118591.mp4",
+   "inicio": 1.5,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "_sensacao": "satisfação",
+   "_quem": "protagonista: o lenhador de barba cortando o tronco com a motosserra",
+   "_enquadramento": "ação: o lenhador de frente com a motosserra no tronco (esquerda-centro)",
+   "_funcao": "regra de quem sabe: o lenhador de verdade, equipado, cortando com segurança (Pixabay, blackmarketmusic)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.32,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "busca": "chainsaw revving short",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "a chainsaw revving",
+     "em": "troca",
+     "no_clipe": 2.2
+    }
+   ],
+   "seta_auto": {
+    "texto": "lumberjack protective pants"
+   }
+  },
+  {
+   "em": "porque",
+   "clipe": "pixabay_118593.mp4",
+   "inicio": 0.5,
+   "velocidade": 0.65,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "FINAL",
+   "_sensacao": "volta ao gancho",
+   "_enquadramento": "ação: o lenhador e a motosserra junto da perna (mesmo quadro da cena 1)",
+   "_funcao": "loop: «porque», terminando no quadro exato em que a cena 1 começa («…porque essa calça faz a motosserra parar na hora»)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}
