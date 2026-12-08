@@ -45,3 +45,13 @@ Fonte: `viitu.canal.coletar("@viitushorts")`, 06/12. Os números do vd024 (1 dia
 - tráfego: Feed dos Shorts 80,8% (21) · Pesquisa 15,4% (4; "caminhão bateu" 50%) · Externa 3,9%
 - tempo de exibição: 92,1% de inscritos · celular 89,2% / tablet 10,8% · retenção ainda processando
 - Leitura (hipótese, falta confirmar): o feed quase não testou o vídeo fora dos inscritos. Suspeita: limitação por "ato perigoso" (título e cena de pular de veículo a 80 km/h). O vd021 (serra no dedo) estava com 0 views 3 h depois de sair.
+
+## Fases do canal pela YouTube Data API (08/12) — o dono: "o da cadeira deu bom, os outros na base de mil views"
+| Fase | Vídeos | Mediana de views | Passaram de 10 mil |
+|---|---|---|---|
+| 12–31/out (flagrantes/reações) | 20 | 15.616 | 12 de 20 |
+| 1–10/nov (misto) | 6 | 6.970 | 2 de 6 |
+| 16/nov–8/dez (explicações com 3D) | 23 | 3.810 | 6 de 23 |
+- Acima de 10 mil na fase nova: Stuka 117 mil · cadeira 28,5 mil · paraquedas 15,9 mil · volts 12,7 mil · bombeiros 12 mil · bola de gude 10,1 mil.
+- Últimos postados (≤ 2,2 mil): tanque 2.211 · porca 1.841 · serra 1.214 · porco 1.132 · trânsito 828 · caminhão 42.
+- Hipótese (NÃO confirmada, falta retenção do Studio): os que passam de 10 mil têm pessoa ou objeto que todo mundo tem em casa e uma promessa clara no título; os de 1–2 mil são máquina/mecanismo abstrato. Confirmar com prints "continuaram assistindo" da cadeira × porco/serra/trânsito.
