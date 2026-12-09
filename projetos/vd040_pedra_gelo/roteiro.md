@@ -1,4 +1,4 @@
-# vd040 v2 (09/12) — Como moveram uma pedra de 100 toneladas sem guindaste? · quinta 17/12 06:00
+# vd040 v2 (09/12) — Como moveram uma pedra de 100 toneladas sem guindaste? · sexta 18/12 06:00
 **v2 = reescrito com a estrutura nova (dono 09/12, `edicao/estrutura_roteiro.md`): a v1 (`roteiro_v1_reprovado.md`) deixava "que pedra? que cidade? pra quê?" sem resposta.**
 Dono escolheu o TEMA (opção 3, nota 8/12) e o GANCHO 1 (08/12). Clima: Especialista de Boteco · Tipo 4 (motivo que ninguém conta; vd039 foi tipo 3) · Formato: por_dentro (3D mostra o truque) · CTA = ELOGIO curto, sem «inscrito do canal / se inscreve» (dono 08/12) (vd038 foi pergunta; vd039 foi sem CTA) · fio condutor: A ÁGUA NO GELO FAZ A PEDRA ESCORREGAR.
 Protagonista: **os homens que puxam o trenó** (no 3D, o personagem do canal puxando a corda; no quadro 0, homem puxando trenó na neve).
