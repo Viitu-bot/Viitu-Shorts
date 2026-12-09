@@ -1,0 +1,19 @@
+# Decupagem vd040_pedra_gelo — formato por_dentro — música jogo_antigo/aventura_descoberta/mapa_nes_sketchylogic.mp3
+1. 0.0-1.7s [GANCHO] "Arrastaram" — pexels_6613098.mp4 @0.5s — gancho real em movimento: quem arrasta (o homem) e o trenó (Arrastaram mais de cem toneladas…); a pedra vem na cena seguinte — sons: ['boots walking on crunchy snow @0.5s']
+2. 1.7-3.7s [GANCHO] "pedra" — pexels_35761669.mp4 @6.0s — MOSTRA A PEDRA: bloco gigante de pedra na pedreira com homens do lado — escala do «mais de cem toneladas» (Pexels, ELLUJE) — sons: ['heavy stone scraping dragging @6.6s']
+3. 3.7-6.3s [INÍCIO] "No chão" — 3D pedragelo3d — 3D (1º bloco, fase chão): a pedra enorme no chão seco e uma multidão de personagens do canal puxando (contador 1.500); câmera recua revelando a escala — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'crowd of men straining pulling heavy rope', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'heavy stone scraping dragging']
+4. 6.3-10.1s [MEIO] "O segredo" — 3D pedragelo3d — 3D (fase gelo): a estrada de gelo, o poço e um homem jogando água na frente do trenó (círculo na água); balões GELO, ÁGUA, POÇO; câmera mergulha do geral ao detalhe — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'ice cracking forming crystal', 'bucket of water splash pouring', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+5. 10.1-13.4s [MEIO] "Molhado" — 3D pedragelo3d — 3D (fase cinquenta): só 50 personagens do canal puxando e a pedra deslizando rápido no gelo molhado; o personagem sorri («moleza»); contador 50; câmera acompanha a pedra — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'sliding on ice smooth glide', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'short cheerful ding success']
+6. 13.4-15.6s [MEIO] "Mas tem" — pexels_7127382.mp4 @12.0s — o limite do truque: só no inverno — gelo grosso rachado sob os pés (Pexels, Nadezhda Moryak) — sons: ['ice cracking under footsteps @13.4s']
+7. 15.6-17.3s [MEIO] "Em vinte" — pexels_35761695.mp4 @0.5s — MOSTRA A PEDRA chegando: «a pedra chegou» = o bloco gigante em movimento (Pexels, ELLUJE; a máquina de hoje só carrega — a história é a pedra) — sons: ['heavy machinery engine rumble @1.9s']
+8. 17.3-18.7s [MEIO] "na Cidade" — commons_The_Forbidden_City_- @0s — a Cidade Proibida de verdade (Commons, Pixelflake, CC BY-SA 3.0): o destino da pedra — sons: ['camera shutter click @0s']
+9. 18.7-21.5s [CTA] "Engenharia" — pexels_40449037.mp4 @0.0s — CTA-elogio com a prova na tela: o trenó sendo puxado enquanto o elogio é dito (Pexels, Muhammad Junaid) — sons: ['sled runners gliding on snow @1.0s']
+10. 21.5-21.9s [CTA] "é que" — pexels_6613098.mp4 @0.25s — loop: «E o mais louco é que», terminando no quadro exato em que a cena 1 começa («…que arrastaram mais de cem toneladas») — sons: []
+
+## OUVIDO (earshot)
+✅ cena 3: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 3: tick.mp3 — pedido "a scroll wheel tick" → strong (z 3.3)
+✅ cena 4: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 4: tick.mp3 — pedido "a scroll wheel tick" → strong (z 3.3)
+✅ cena 5: whoosh_rapido.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+✅ cena 5: tick.mp3 — pedido "a scroll wheel tick" → strong (z 3.3)

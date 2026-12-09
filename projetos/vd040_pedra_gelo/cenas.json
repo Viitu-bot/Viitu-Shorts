@@ -68,10 +68,12 @@
           "no_clipe": 0.5
         }
       ],
-      "seta_auto": {
-        "texto": "wooden sled"
-      },
-      "acao_continua": "o homem puxando o trenó pela estrada de neve"
+      "acao_continua": "o homem puxando o trenó pela estrada de neve",
+      "seta": [
+        572,
+        940,
+        90
+      ]
     },
     {
       "em": "pedra",
@@ -102,13 +104,15 @@
           "dur": 1.6,
           "desc": "a heavy stone block scraping",
           "em": "setenta",
-          "no_clipe": 8.0
+          "no_clipe": 6.6
         }
       ],
-      "seta_auto": {
-        "texto": "large stone block"
-      },
-      "acao_continua": "a câmera subindo pelo bloco até os homens em cima"
+      "acao_continua": "a câmera subindo pelo bloco até os homens em cima",
+      "seta": [
+        420,
+        1230,
+        190
+      ]
     },
     {
       "em": "No chão",
@@ -133,7 +137,7 @@
             "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
             "db": -8,
             "dur": 0.9,
-            "desc": "a cinematic whoosh"
+            "desc": "a deep cinematic whoosh"
           },
           {
             "busca": "crowd of men straining pulling heavy rope",
@@ -161,7 +165,13 @@
       },
       "legenda_y": 1500,
       "acao_continua": "a câmera recuando dos homens até a pedra inteira",
-      "_mostra": "pedra gigante e a multidão puxando no chão"
+      "_mostra": "pedra gigante e a multidão puxando no chão",
+      "contador": {
+        "ate": 1500,
+        "sufixo": " HOMENS",
+        "em": "quinhentos",
+        "ate_palavra": "homens"
+      }
     },
     {
       "em": "O segredo",
@@ -183,10 +193,10 @@
         },
         "sfx": [
           {
-            "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_suave.mp3",
+            "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
             "db": -8,
             "dur": 0.9,
-            "desc": "a cinematic whoosh"
+            "desc": "a soft air whoosh"
           },
           {
             "busca": "ice cracking forming crystal",
@@ -257,7 +267,7 @@
             "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
             "db": -8,
             "dur": 0.9,
-            "desc": "a cinematic whoosh"
+            "desc": "a fast whoosh"
           },
           {
             "busca": "sliding on ice smooth glide",
@@ -285,7 +295,13 @@
       },
       "legenda_y": 1500,
       "acao_continua": "a câmera acompanhando a pedra deslizando",
-      "_mostra": "pedra deslizando no gelo molhado com 50 homens"
+      "_mostra": "pedra deslizando no gelo molhado com 50 homens",
+      "contador": {
+        "ate": 50,
+        "sufixo": " CARAS",
+        "em": "cinquenta",
+        "ate_palavra": "caras"
+      }
     },
     {
       "em": "Mas tem",
@@ -316,7 +332,7 @@
           "dur": 1.4,
           "desc": "ice cracking under boots",
           "em": "inverno",
-          "no_clipe": 14.0
+          "no_clipe": 13.4
         }
       ],
       "seta_auto": {
@@ -353,13 +369,15 @@
           "dur": 1.6,
           "desc": "a heavy machine engine rumbling",
           "em": "chegou",
-          "no_clipe": 1.2
+          "no_clipe": 1.9
         }
       ],
-      "seta_auto": {
-        "texto": "large stone block"
-      },
-      "acao_continua": "o bloco de pedra avançando devagar na máquina"
+      "acao_continua": "o bloco de pedra avançando devagar na máquina",
+      "seta": [
+        700,
+        1360,
+        190
+      ]
     },
     {
       "em": "na Cidade",
@@ -393,14 +411,16 @@
           "no_clipe": 0
         }
       ],
-      "seta_auto": {
-        "texto": "red gate tower"
-      },
       "foco": [
         0.5,
         0.5
       ],
-      "acao_continua": "a câmera entrando no portão e nos telhados"
+      "acao_continua": "a câmera entrando no portão e nos telhados",
+      "seta": [
+        540,
+        1360,
+        150
+      ]
     },
     {
       "em": "Engenharia",
@@ -434,10 +454,12 @@
           "no_clipe": 1.0
         }
       ],
-      "seta_auto": {
-        "texto": "sled rope"
-      },
-      "acao_continua": "o trenó deslizando e a corda puxando"
+      "acao_continua": "o trenó deslizando e a corda puxando",
+      "seta": [
+        560,
+        1200,
+        110
+      ]
     },
     {
       "em": "é que",

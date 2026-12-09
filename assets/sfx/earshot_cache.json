@@ -1414,5 +1414,29 @@
    "a scroll wheel tick",
    "a ratchet clicking"
   ]
+ },
+ "whoosh_grave.mp3|1796559618581062018|a cinematic whoosh": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a deep cinematic whoosh",
+   "a sub bass drop"
+  ]
+ },
+ "woosh2.mp3|1796559265909118441|a cinematic whoosh": {
+  "verdict": "no match",
+  "z": 0.3,
+  "parece": [
+   "crisp hi-hats",
+   "a snare roll"
+  ]
+ },
+ "whoosh_rapido.mp3|1796559618585062018|a cinematic whoosh": {
+  "verdict": "weak",
+  "z": 2.3,
+  "parece": [
+   "a fast whoosh",
+   "a stick swung fast through the air"
+  ]
  }
 }

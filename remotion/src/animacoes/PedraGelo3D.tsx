@@ -231,8 +231,8 @@ export const PedraGelo3D: React.FC<{fase: string; dur: number; eventos: Record<s
     }
     if (f > b1 + 6) aro = {pos: V(0.35, 0.2, 5.7), r: 0.6};
     baloes.push({txt: 'ESTRADA DE GELO', f0: b0, f1: b0 + 30, s: [0.5, 0.17], cor: 'a', tam: 0.85});
-    baloes.push({txt: 'POÇO', f0: 54, f1: 84, w: V(-4.8, 2.3, 4.5), cor: 'a', tam: 0.9});
-    baloes.push({txt: 'ÁGUA!', f0: b1, w: V(0.35, 0.9, 5.7), cor: 'v', tam: 1});
+    baloes.push({txt: 'POÇO', f0: 54, f1: 84, s: [0.3, 0.3], cor: 'a', tam: 0.9});
+    baloes.push({txt: 'ÁGUA!', f0: b1, s: [0.72, 0.3], cor: 'v', tam: 1});
   }
 
   if (fase === 'cinquenta') {
@@ -249,7 +249,7 @@ export const PedraGelo3D: React.FC<{fase: string; dur: number; eventos: Record<s
       'RightArm': [-0.5 - 1.5 * joinha, 0, -0.18 - 0.35 * joinha], 'RightForeArm': [-0.45 - 0.9 * joinha, 0, 0],
     }};
     baloes.push({txt: 'ESCORREGA!', f0: b0, f1: b1 - 2, s: [0.5, 0.17], cor: 'g', tam: 1});
-    baloes.push({txt: 'MOLEZA', f0: b1, w: V(0.1, 2.2, oz + Z0 + 3 * DZ), cor: 'a', tam: 1});
+    baloes.push({txt: 'MOLEZA', f0: b1, s: [0.5, 0.17], cor: 'a', tam: 1});
   }
 
   // poses de todos os caras desta cena
