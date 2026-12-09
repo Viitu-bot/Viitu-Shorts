@@ -10,7 +10,15 @@ O roteiro.md precisa de duas seções (vd026 em diante):
      | # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |
      Tipo = GANCHO · APOSTA (mito/risco que aumenta a aposta) · RESPOSTA · MAS · PAYOFF · TWIST · CTA (pode juntar: MAS/PAYOFF)
 
-Uso: python3 -m viitu.roteiro_lint <projeto|arquivo.md> [--sem-mapa]
+ESTRUTURA (dono 09/12, vd040: "que cidade proibida, que pedra, por que levaram uma pedra?" — /conselho 09/12, `edicao/estrutura_roteiro.md`):
+a partir do vd040 o roteiro.md ganha mais 3 partes e o verificador barra DÍVIDA DE CONTEXTO, falta de PROPÓSITO e LIVRO-CAIXA aberto:
+  ## Entidades               | Coisa | 1ª menção (batida) | Identidade (batida) | Na tela? |   (todo nome próprio do texto precisa estar aqui,
+                              com a identidade dada na mesma batida ou na seguinte, e a coisa na tela)
+  Propósito: <quem quer o quê, pra quê> · chave: palavra1, palavra2     (uma chave aparece no texto até 40%)
+  ## Livro-caixa de dúvidas  | # | Abre | Fecha | Abertas depois |   (ids D1, D2…; «L1 (loop)» = a dúvida do loop; ≤ 2 abertas juntas;
+                              a promessa D1 fecha no PAYOFF ou depois; no fim só o loop fica aberto)
+
+Uso: python3 -m viitu.roteiro_lint <projeto|arquivo.md> [--sem-mapa] [--sem-estrutura]
 """
 from __future__ import annotations
 
@@ -48,8 +56,8 @@ def _frases(linhas: list[str]) -> list[str]:
     return out
 
 
-def _mapa(md: str) -> list[list[str]] | None:
-    m = re.search(r"##\s*Mapa do espectador[^\n]*\n(.*?)(?=\n##|\Z)", md, re.S)
+def _mapa(md: str, titulo: str = "Mapa do espectador") -> list[list[str]] | None:
+    m = re.search(r"##\s*" + titulo + r"[^\n]*\n(.*?)(?=\n##|\Z)", md, re.S)
     if not m:
         return None
     rows = []
@@ -58,13 +66,129 @@ def _mapa(md: str) -> list[list[str]] | None:
         if not l.startswith("|") or set(l.replace("|", "").strip()) <= set("-: "):
             continue
         cel = [c.strip() for c in l.strip("|").split("|")]
-        if cel and cel[0].lower() in ("#", "n", "nº"):
+        if cel and cel[0].lower() in ("#", "n", "nº", "coisa"):
             continue
         rows.append(cel)
     return rows
 
 
-def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], dict]:
+def _num_projeto(arq: Path) -> int:
+    m = re.match(r"vd(\d+)", arq.parent.name)
+    return int(m.group(1)) if m else 0
+
+
+def _entidades_no_texto(frases: list[str]) -> list[str]:
+    """Nomes próprios (palavras com maiúscula no MEIO da frase; seguidas viram um nome só: «Cidade Proibida»)."""
+    out = []
+    for f in frases:
+        toks = re.findall(r"[\wÀ-ÿ]+|[^\w\s]", f)
+        atual = []
+        for i, t in enumerate(toks):
+            if i > 0 and t[:1].isupper() and len(t) > 2 and not t.isupper():
+                atual.append(t)
+            else:
+                if atual:
+                    out.append(" ".join(atual)); atual = []
+        if atual:
+            out.append(" ".join(atual))
+    return out
+
+
+def _ids(txt: str) -> list[str]:
+    return re.findall(r"[A-Z]\d+", txt.upper())
+
+
+def checar_estrutura(md: str, linhas: list[str], frases: list[str], por_linha: list[int], total: int,
+                     tipos: list[str]) -> tuple[list[str], list[str]]:
+    """Dívida de CONTEXTO, PROPÓSITO e LIVRO-CAIXA (edicao/estrutura_roteiro.md)."""
+    err: list[str] = []
+    av: list[str] = []
+    # A) ENTIDADES: todo nome próprio tem identidade em ≤ 1 batida e está na tela
+    ent = _mapa(md, "Entidades")
+    if ent is None:
+        err.append("ENTIDADES ausente: tabela '## Entidades' (| Coisa | 1ª menção | Identidade | Na tela? |). Toda coisa/nome que o espectador "
+                   "pode não conhecer precisa de identidade em até 1 batida (dívida de contexto, vd040).")
+        ent = []
+    nomes = [e[0].lower() for e in ent if e]
+    for n in _entidades_no_texto(frases):
+        if not any(n.lower() in x or x in n.lower() for x in nomes):
+            err.append(f"CONTEXTO: «{n}» é nome próprio no texto e não está em '## Entidades' — o espectador não sabe o que é. "
+                       "Dar identidade em ≤ 1 batida («o palácio do imperador, em Pequim») ou cortar o nome.")
+    for e in ent:
+        if len(e) < 4:
+            err.append(f"ENTIDADES: linha incompleta «{' | '.join(e)}» (precisa de 4 colunas).")
+            continue
+        coisa, men, ide, tela = e[0], re.findall(r"\d+", e[1]), re.findall(r"\d+", e[2]), e[3].strip().lower()
+        if not men or not ide:
+            err.append(f"CONTEXTO: «{coisa}» sem batida de menção/identidade (use números das batidas).")
+        elif int(ide[0]) - int(men[0]) > 1 or int(ide[0]) < int(men[0]) - 0:
+            err.append(f"CONTEXTO: «{coisa}» citada na batida {men[0]} e só explicada na {ide[0]} — identidade tem que vir na mesma batida ou na seguinte.")
+        if not tela.startswith("sim"):
+            err.append(f"CONTEXTO: «{coisa}» não aparece na tela (regra da imagem literal) — mostrar (clipe/foto/3D) ou cortar o nome.")
+    # B) PROPÓSITO
+    m = re.search(r"Prop[óo]sito:?\*{0,2}\s*([^\n]+)", md)
+    if not m:
+        err.append("PROPÓSITO ausente: linha «Propósito: <quem quer o quê, pra quê> · chave: palavra, palavra» no roteiro.md — sem o 'pra quê' "
+                   "confirmado com fonte, o espectador pergunta «por que fizeram isso?» e sai (vd040).")
+    else:
+        ch = re.search(r"chave:\s*([^\n]+)", m.group(1), re.I)
+        chaves = [c.strip().lower() for c in re.split(r"[,;]", ch.group(1)) if c.strip()] if ch else []
+        if not chaves:
+            err.append("PROPÓSITO sem «chave:» — liste 1–3 palavras do texto que carregam o propósito.")
+        else:
+            lim, acum, ate40 = 0.40, 0, []
+            for l in linhas:
+                for w in _palavras(l):
+                    if acum / total <= lim:
+                        ate40.append(w)
+                    acum += 1
+            if not any(any(w.startswith(c[:5]) for w in ate40) for c in chaves):
+                err.append(f"PROPÓSITO: nenhuma das chaves {chaves} aparece nos primeiros 40% do texto — o «pra quê» tem que ser dito até 40%.")
+    # C) LIVRO-CAIXA
+    lc = _mapa(md, "Livro-caixa de dúvidas")
+    if lc is None:
+        err.append("LIVRO-CAIXA ausente: tabela '## Livro-caixa de dúvidas' (| # | Abre | Fecha | Abertas depois |): cada batida abre/fecha dúvidas; "
+                   "≤ 2 abertas juntas; só a do loop (L1) fica aberta no fim.")
+        return err, av
+    if len(lc) != len(linhas):
+        err.append(f"LIVRO-CAIXA: {len(lc)} linhas ≠ {len(linhas)} batidas.")
+        return err, av
+    abertas: list[str] = []
+    loop_ids: set[str] = set()
+    promessa = None
+    fechada_em: dict[str, int] = {}
+    for k, c in enumerate(lc):
+        abre = c[1] if len(c) > 1 else ""
+        fecha = c[2] if len(c) > 2 else ""
+        for i in _ids(fecha):
+            if i not in abertas:
+                err.append(f"LIVRO-CAIXA batida {k + 1}: fecha {i}, que não estava aberta.")
+            else:
+                abertas.remove(i); fechada_em[i] = k
+        for i in _ids(abre):
+            if re.search(i + r"\s*\(loop\)", abre, re.I):
+                loop_ids.add(i)
+            if promessa is None:
+                promessa = i
+            abertas.append(i)
+        if len(abertas) > 2:
+            err.append(f"LIVRO-CAIXA batida {k + 1}: {len(abertas)} dúvidas abertas juntas {abertas} — máximo 2 (o espectador perde o fio; vd040 tinha 5).")
+    sobra = [i for i in abertas if i not in loop_ids]
+    if sobra:
+        err.append(f"LIVRO-CAIXA: dúvida(s) {sobra} abertas e nunca fechadas — só a do loop (marcada «(loop)») pode ficar aberta no fim.")
+    if not loop_ids:
+        av.append("LIVRO-CAIXA: nenhuma dúvida marcada «(loop)» — o fim deve deixar UMA aberta que o gancho completa.")
+    if promessa:
+        k = fechada_em.get(promessa)
+        pay = [j for j, t in enumerate(tipos) if "PAYOFF" in t or "TWIST" in t]
+        if k is None:
+            err.append(f"LIVRO-CAIXA: a PROMESSA do gancho ({promessa}) nunca é fechada — o gancho prometeu e o vídeo não pagou.")
+        elif pay and k < pay[0]:
+            err.append(f"LIVRO-CAIXA: a promessa ({promessa}) fecha na batida {k + 1}, antes do PAYOFF (batida {pay[0] + 1}) — a maior dúvida fecha por último.")
+    return err, av
+
+
+def checar(arq: Path, exigir_mapa: bool = True, estrutura: bool | None = None) -> tuple[list[str], list[str], dict]:
     md = arq.read_text(encoding="utf-8")
     linhas = _voz(md)
     err: list[str] = []
@@ -217,6 +341,16 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
                                f"{m_[0] - r[-1] - 1} batida(s) de enchimento — o «Mas» vem COLADO na resposta (§0d).")
                 if m_[0] < r[0]:
                     err.append("MAPA: o MAS vem antes de qualquer RESPOSTA.")
+    # 10) ESTRUTURA (dono 09/12): contexto, propósito, livro-caixa — obrigatório do vd040 em diante (ou quando a seção existir)
+    if estrutura is None:
+        estrutura = _num_projeto(arq) >= 40 or "## Livro-caixa" in md
+    if estrutura:
+        tp = []
+        if mapa and len(mapa) == len(linhas):
+            tp = [(r[4] if len(r) > 4 else "").upper() for r in mapa]
+        e_e, a_e = checar_estrutura(md, linhas, frases, por_linha, total, tp)
+        err += e_e
+        av += a_e
     # NORMAS DO YOUTUBE (dono 06/12): o gancho não pode ser ato perigoso imitável contado como façanha
     from viitu import normas
     e_n, a_n = normas.checar(linhas[0], "gancho (1ª fala)")
@@ -230,7 +364,7 @@ def calibrar() -> int:
     import json
     falhas = 0
     for fx in json.loads((RAIZ / "edicao" / "fixtures_roteiro" / "fixtures.json").read_text(encoding="utf-8")):
-        err, av, _ = checar(RAIZ / fx["arquivo"], exigir_mapa=fx.get("mapa", False))
+        err, av, _ = checar(RAIZ / fx["arquivo"], exigir_mapa=fx.get("mapa", False), estrutura=fx.get("estrutura", False))
         txt = " | ".join(err)
         ok = (not err) if fx["esperado"] == "ok" else all(k in txt for k in fx["esperado"])
         falhas += 0 if ok else 1
@@ -248,7 +382,8 @@ def main() -> None:
     arq = Path(a[0])
     if not arq.exists():
         arq = RAIZ / "projetos" / a[0] / "roteiro.md"
-    erros, avisos, info = checar(arq, exigir_mapa="--sem-mapa" not in sys.argv)
+    erros, avisos, info = checar(arq, exigir_mapa="--sem-mapa" not in sys.argv,
+                                 estrutura=False if "--sem-estrutura" in sys.argv else None)
     print(f"ROTEIRO {arq.parent.name}: {info.get('palavras', '?')} palavras ≈ {info.get('segundos', '?')} s · "
           f"{info.get('linhas', '?')} batidas · virada em {info.get('mas_em', '?')}")
     for e in erros:

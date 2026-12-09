@@ -39,6 +39,7 @@ fica guardado. Assinatura (voz, ritmo, abertura, trilha) igual em qualquer assun
 
 ## História e cenas (dono 05/12, vd031)
 Roteiro = história com início, meio e fim, escrita JÁ para ~20–25 s (nunca um roteiro longo espremido), dividida em cenas; **IMAGEM LITERAL (dono 08/12, conselho `dados/conselho/2026-12-08_1801_*`, vd039 disse "essa calça" e não mostrou a calça):** o objeto-chave que a voz diz aparece LITERALMENTE na tela naquele momento (clipe, foto, 3D ou IA); a EMOÇÃO escolhe o ângulo/momento dessa imagem, nunca troca o objeto. Sem imagem literal livre → 3D/foto/IA ou o tema é guardado. Trava no `viitu.diretor` (`objeto_chave` + `_mostra`). Sem projeto engessado: se a regra atrapalha a história, mostrar ao dono. Detalhe: skills `/escada`, `/clipes`.
+**Dívida de contexto (dono 09/12, vd040 — /conselho `dados/conselho/2026-12-09_1130_*`):** o roteiro é um LIVRO-CAIXA de dúvidas — toda coisa/nome citado ganha identidade em ≤ 1 batida e aparece na tela, o «pra quê» (propósito) é dito até 40%, a promessa do gancho é paga no payoff, ≤ 2 dúvidas abertas juntas e só a do loop fica aberta no fim. Teto segue 25 s e as 5 partes da BÍBLIA seguem. Regra completa e processo: `edicao/estrutura_roteiro.md`; trava no `viitu.roteiro_lint` (seções `## Entidades`, `Propósito:`, `## Livro-caixa de dúvidas`, do vd040 em diante).
 
 ## Sem pedir permissão (dono 05/12)
 Daqui pra frente o dono NÃO manda mensagem pedindo nada a ninguém. Só entram imagens que dispensam permissão: Pexels/Pixabay, Commons/domínio público (NASA, forças armadas oficiais), CC com crédito, 3D nosso. NADA de clipe de TikTok/X de terceiro sem licença (o vd031 foi o último). Tema sem imagem livre boa vira 3D ou é guardado; `/tema` já checa isso.
@@ -94,7 +95,7 @@ instalação do ambiente reinstala ffmpeg, torch, librosa, Remotion e o ouvido (
 
 ## Mapa
 **Análise (dono 08/12):** antes de opinar sobre canal/vídeo/retenção, ler `edicao/conhecimento_analise.md` (protocolo + grau OFICIAL/PESQUISA/CANAL/NÃO SABEMOS); sem base = dizer "hipótese".
-BÍBLIA `edicao/BIBLIA.md` · **molde do roteiro `edicao/molde_roteiro.md`** (skill `/escada`, trava R20) · manual do 3D `edicao/manual_3d.md` · identidade `edicao/identidade.md` · ganchos `edicao/ganchos_gatilhos.md` · nicho `edicao/biblioteca_nicho.md` · formatos
+BÍBLIA `edicao/BIBLIA.md` · **estrutura do roteiro (contexto/propósito/promessa) `edicao/estrutura_roteiro.md`** · **molde do roteiro `edicao/molde_roteiro.md`** (skill `/escada`, trava R20) · manual do 3D `edicao/manual_3d.md` · identidade `edicao/identidade.md` · ganchos `edicao/ganchos_gatilhos.md` · nicho `edicao/biblioteca_nicho.md` · formatos
 `edicao/formatos.json` · reclamações `edicao/reclamacoes.md` · base das regras `edicao/fontes_das_regras.md` · sons
 `biblioteca_sfx/` · projetos `projetos/<vdNNN>/` · código `viitu/` e `remotion/src/`.
 

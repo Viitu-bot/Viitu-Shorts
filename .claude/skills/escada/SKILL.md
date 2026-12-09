@@ -5,6 +5,13 @@ description: Escreve E REVISA o roteiro em escada do Viitu Shorts — cada batid
 
 # /escada — como escrever (e revisar) o roteiro do Viitu
 
+## REGRA DO DONO 09/12 (vd040, /conselho) — CONTEXTO, PROPÓSITO, PROMESSA: ler `edicao/estrutura_roteiro.md` ANTES de escrever
+- vd040 abriu 5 dúvidas ("que pedra? que cidade? por quê? pra quê?") e fechou 1. **A escada é um livro-caixa de dúvidas:** cada frase ABRE ou FECHA uma dúvida; ≤ 2 abertas juntas; só a do loop fica aberta no fim.
+- **Nenhuma coisa entra sem identidade** (irmã de "ninguém entra sem apresentação"): nome próprio/termo raro ganha identidade em ≤ 1 batida e aparece na tela, ou sai do texto («o palácio do imperador», não «Cidade Proibida» solto).
+- **Propósito:** o roteiro diz PRA QUÊ (quem quer o quê) até 40%. Fato "pra quê" sem fonte → pesquisar ou guardar o tema (nunca inventar).
+- **Promessa:** a pergunta do gancho é paga no PAYOFF, com número/consequência.
+- Processo novo: fatos (com quem/pra quê/onde/limite) → cartão do espectador (ele não sabe NADA) → livro-caixa → texto → teste do estranho → `roteiro_lint` (as seções `## Entidades`, `Propósito: … · chave: …` e `## Livro-caixa de dúvidas` são obrigatórias do vd040 em diante). Teto continua 25 s; as 5 partes da BÍBLIA continuam.
+
 ## REGRAS DO DONO 05/12 (vd031) — valem sobre tudo abaixo
 - **É UMA HISTÓRIA** com início, meio e fim, uma corrente de causa → efeito. Ninguém entra sem apresentação ("a mulher DELE", nunca "a mulher" solta); cada frase responde "e daí?" da anterior; toda ligação de fato tem que estar no texto (ex.: o avião foi pro Japão → o Japão DEIXOU os americanos desmontarem). Linguagem de bar, não de jornal ("entregou o caça", não "pediu asilo").
 - **Escrever PARA o tempo final** (~20–25 s, 56–75 palavras): o roteiro já nasce desse tamanho, coeso. NUNCA escrever um roteiro de 1 minuto e espremer/cortar até caber (foi o erro do vd031). Se a história não cabe com início, meio e fim, o tema é guardado ou o recorte muda ANTES de escrever.
@@ -74,6 +81,7 @@ responde TUDO, o vídeo acabou ali. Cada resposta tem que **abrir a próxima per
 3. **Escrever o texto** (1 batida = 1 linha; português falado; a pontuação guia a entonação; o loop termina suspenso).
 4. **Teste do corte:** apague cada frase; se o vídeo continua fazendo sentido, a frase é enchimento → cortar.
 5. **Teste do espectador:** leia como quem está passando o feed — em qual palavra eu sairia? Corrigir esse ponto.
+5b. **(09/12) Teste do estranho + livro-caixa:** ler como quem nunca ouviu falar do tema; toda palavra/coisa sem identidade ganha identidade ou sai; preencher `## Entidades` e `## Livro-caixa de dúvidas` (modelo: `edicao/fixtures_roteiro/bom_stuka_estrutura.md`).
 6. **Mapa do espectador** (tabela no roteiro.md, uma linha por linha do texto):
    `| # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |`
    Nenhuma linha (menos a última) pode ter "—" em "pergunta aberta", e TODA linha (menos a 1ª) precisa dizer por que liga com a anterior. Tipos: GANCHO, APOSTA, RESPOSTA, MAS, PAYOFF, TWIST, CTA

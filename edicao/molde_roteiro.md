@@ -1,5 +1,6 @@
 # MOLDE DO ROTEIRO DO VIITU (dono 01/12: "o roteiro é a coisa mais importante… vamos estruturar direito para não errar")
 Extraído dos roteiros do canal COM o tempo real da voz (`projetos/*/palavras.json`). **Todo roteiro novo parte deste molde.**
+**Contexto, propósito e promessa (dono 09/12, vd040): `edicao/estrutura_roteiro.md`** — este molde é dono do RITMO; aquele, do que cada batida PAGA.
 Método de escrita: `.claude/skills/escada/SKILL.md` · verificador: `python3 -m viitu.roteiro_lint` (trava R20) · teste fixo:
 `python3 -m viitu.roteiro_lint --calibrar`.
 
@@ -34,6 +35,7 @@ Método de escrita: `.claude/skills/escada/SKILL.md` · verificador: `python3 -m
 | 5 | TWIST / PAYOFF | 70–85% | 6–12 | revelação final que fecha o assunto (e liga ao espectador) | "Então o avião subia sozinho," |
 | 6 | CTA-PONTE + LOOP | 85–100% | 8–12 | pergunta (ou elogio) do MESMO fio, entra com a prova na tela; termina num CONECTIVO que o gancho completa | "…e o cara nem sabia que" |
 
+**O que cada batida paga (09/12):** 1 gancho abre a PROMESSA (coisa na tela) · 2 identidade (quem/o quê) + PROPÓSITO (pra quê, até 40%) · 3 problema do jeito óbvio · 4 truque · 5 limite · 6 resultado fecha a PROMESSA com número/consequência · 7 CTA+loop (única dúvida que sobra). **Livro-caixa:** cada frase abre/fecha dúvida, ≤ 2 abertas juntas.
 **Teste de substituição:** tire o tema, deixe o esqueleto, ponha o fato novo — se uma batida ficar sem fato novo, o tema não tem
 material para 3 viradas e deve ser guardado.
 
@@ -63,4 +65,5 @@ material para 3 viradas e deve ser guardado.
 - [ ] fio condutor único; Mapa do espectador com "liga porque" em toda batida
 - [ ] fim termina em CONECTIVO e lido + gancho = UMA frase nova, sem eco
 - [ ] fato [INCERTO] fora do texto; português falado correto (sujeito+verbo, concordância)
+- [ ] **(09/12)** toda coisa/nome tem identidade em ≤ 1 batida e aparece na tela · «pra quê» (propósito) dito até 40% · promessa do gancho paga no PAYOFF · só a dúvida do loop fica aberta (`## Entidades`, `Propósito:`, `## Livro-caixa de dúvidas`)
 - [ ] `roteiro_lint` 0 ❌ · `--calibrar` ✅ · revisor de português (ou "ok" do dono quando o Gemini estiver sem cota)

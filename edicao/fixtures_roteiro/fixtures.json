@@ -1,7 +1,71 @@
 [
- {"arquivo": "projetos/vd018_stuka/roteiro.md", "esperado": "ok", "mapa": false, "nota": "viral (90 mil views): TEM que passar"},
- {"arquivo": "projetos/vd026_porco_ceu/roteiro_v1_reprovado.md", "esperado": ["FRASE LONGA"], "mapa": false, "nota": "porco v1: respondia o gancho em 2,4 s"},
- {"arquivo": "edicao/fixtures_roteiro/ruim_porco_v2.md", "esperado": ["REPETIÇÃO", "ENCHIMENTO", "MULETA"], "mapa": false, "nota": "porco v2: 'ele até tenta: levanta, levanta'"},
- {"arquivo": "edicao/fixtures_roteiro/ruim_porco_v3.md", "esperado": ["LOOP", "PORTUGUÊS"], "mapa": false, "nota": "porco v3: eco no loop e 'todo músculo'"},
- {"arquivo": "projetos/vd026_porco_ceu/roteiro.md", "esperado": "ok", "mapa": true, "nota": "porco v5 (molde)"}
+ {
+  "arquivo": "projetos/vd018_stuka/roteiro.md",
+  "esperado": "ok",
+  "mapa": false,
+  "nota": "viral (90 mil views): TEM que passar"
+ },
+ {
+  "arquivo": "projetos/vd026_porco_ceu/roteiro_v1_reprovado.md",
+  "esperado": [
+   "FRASE LONGA"
+  ],
+  "mapa": false,
+  "nota": "porco v1: respondia o gancho em 2,4 s"
+ },
+ {
+  "arquivo": "edicao/fixtures_roteiro/ruim_porco_v2.md",
+  "esperado": [
+   "REPETIÇÃO",
+   "ENCHIMENTO",
+   "MULETA"
+  ],
+  "mapa": false,
+  "nota": "porco v2: 'ele até tenta: levanta, levanta'"
+ },
+ {
+  "arquivo": "edicao/fixtures_roteiro/ruim_porco_v3.md",
+  "esperado": [
+   "LOOP",
+   "PORTUGUÊS"
+  ],
+  "mapa": false,
+  "nota": "porco v3: eco no loop e 'todo músculo'"
+ },
+ {
+  "arquivo": "projetos/vd026_porco_ceu/roteiro.md",
+  "esperado": "ok",
+  "mapa": true,
+  "nota": "porco v5 (molde)"
+ },
+ {
+  "arquivo": "edicao/fixtures_roteiro/ruim_vd040_v1.md",
+  "esperado": [
+   "ENTIDADES",
+   "CONTEXTO",
+   "PROPÓSITO",
+   "LIVRO-CAIXA"
+  ],
+  "mapa": true,
+  "estrutura": true,
+  "nota": "vd040 v1 (pedra): cidade/pedra sem identidade, sem 'pra quê', 5 dúvidas abertas"
+ },
+ {
+  "arquivo": "edicao/fixtures_roteiro/ruim_estrutura.md",
+  "esperado": [
+   "CONTEXTO",
+   "PROPÓSITO",
+   "LIVRO-CAIXA"
+  ],
+  "mapa": true,
+  "estrutura": true,
+  "nota": "Stuka estragado: nome sem identidade, chave fora do texto, 3 dúvidas abertas"
+ },
+ {
+  "arquivo": "edicao/fixtures_roteiro/bom_stuka_estrutura.md",
+  "esperado": "ok",
+  "mapa": true,
+  "estrutura": true,
+  "nota": "Stuka (viral) com a estrutura nova: TEM que passar"
+ }
 ]
