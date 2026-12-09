@@ -1,0 +1,148 @@
+{
+ "meta": {
+  "id": "tCuSi8iJhVI",
+  "link": "https://youtube.com/shorts/tCuSi8iJhVI",
+  "titulo": "Por que construir uma ponte redonda? 🌉",
+  "canal": "A vida é uma maravilha",
+  "handle": "@avidamaravilha",
+  "inscritos_canal": 534000,
+  "publicado": "2026-12-09T15:00",
+  "duracao_s": 57,
+  "views": 113249,
+  "likes": 4138,
+  "comentarios": 111,
+  "origem": "enviado pelo dono"
+ },
+ "raiox": {
+  "duracao_s": 57,
+  "gancho": {
+   "frase_falada": "Por que alguém gastaria dez milhões de dólares para construir uma ponte em círculo?",
+   "o_que_aparece_no_frame_0": "Vista aérea da ponte circular com uma seta vermelha apontando para o centro.",
+   "texto_na_tela": "alguém",
+   "por_que_prende": "Cria uma lacuna de curiosidade ao apresentar um gasto enorme em algo que parece ineficiente (uma ponte circular em vez de reta)."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:08",
+    "funcao": "gancho",
+    "narracao": "Por que alguém gastaria dez milhões de dólares para construir uma ponte em círculo? Uma ponte reta teria sido muito mais curta e mais barata.",
+    "imagem": "Drone da ponte com elementos gráficos (seta e linha amarela)."
+   },
+   {
+    "inicio": "00:08",
+    "fim": "00:17",
+    "funcao": "explicacao",
+    "narracao": "Essa é a ponte da Laguna Garzón, no Uruguai. Antes dela, os carros atravessavam numa balsa minúscula...",
+    "imagem": "Localização geográfica e imagens de arquivo da balsa antiga."
+   },
+   {
+    "inicio": "00:17",
+    "fim": "00:27",
+    "funcao": "virada",
+    "narracao": "Mas moradores e ambientalistas barraram a obra por anos, porque essa lagoa é uma área protegida onde vivem cisnes de pescoço preto.",
+    "imagem": "Imagens de cisnes e natureza local."
+   },
+   {
+    "inicio": "00:27",
+    "fim": "00:38",
+    "funcao": "explicacao",
+    "narracao": "Então o arquiteto jogou a linha reta no lixo e um empresário pagou a maior parte dos 10 milhões só para tirar esse formato circular do papel.",
+    "imagem": "Ponte à noite e detalhes da estrutura."
+   },
+   {
+    "inicio": "00:38",
+    "fim": "00:52",
+    "funcao": "desmistificacao",
+    "narracao": "O motivo é simples: numa curva fechada em círculo, ninguém consegue correr. Carros devagar fazem menos barulho e vibração.",
+    "imagem": "Carros passando lentamente e pessoas caminhando na ponte."
+   },
+   {
+    "inicio": "00:52",
+    "fim": "00:57",
+    "funcao": "cta",
+    "narracao": "Genialidade ou um desperdício de dez milhões de dólares?",
+    "imagem": "Vista panorâmica final da ponte."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:02",
+    "tipo": "zoom"
+   },
+   {
+    "tempo": "00:05",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:11",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:21",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:29",
+    "tipo": "zoom"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:01",
+    "efeito": "seta",
+    "em_qual_palavra": "alguém",
+    "para_que": "Direcionar o olhar para o centro da ponte."
+   },
+   {
+    "tempo": "00:03",
+    "efeito": "linha amarela",
+    "em_qual_palavra": "reta",
+    "para_que": "Ilustrar como seria o trajeto mais curto e óbvio."
+   },
+   {
+    "tempo": "00:18",
+    "efeito": "texto animado",
+    "em_qual_palavra": "Laguna Garzón",
+    "para_que": "Identificar o local com estilo de mapa."
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:00",
+    "som": "woosh",
+    "momento": "Entrada da seta vermelha."
+   },
+   {
+    "tempo": "00:03",
+    "som": "pop",
+    "momento": "Aparecimento da linha amarela."
+   },
+   {
+    "tempo": "00:11",
+    "som": "woosh",
+    "momento": "Transição para a balsa antiga."
+   }
+  ],
+  "musica": "Trilha de suspense leve e curiosidade, volume baixo para priorizar a voz.",
+  "legenda": {
+   "estilo": "Fonte bold, amarela e branca com sombra preta",
+   "posicao": "Centro inferior",
+   "palavras_por_vez": 1,
+   "cores": "Amarelo para ênfase, branco para o resto"
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 2.5,
+   "observacao": "O ritmo é acelerado no início para prender e desacelera levemente durante a explicação ambiental."
+  },
+  "cta": "Pergunta final instigando o comentário do espectador.",
+  "loop": "O vídeo termina com a pergunta sobre o valor, que conecta perfeitamente com a pergunta inicial do gancho.",
+  "origem_das_imagens": "Imagens de drone de alta qualidade, possivelmente stock footage ou vídeos institucionais, com marca d'água do canal @avidamaravilha.",
+  "licoes_para_copiar": [
+   "Use elementos gráficos simples (setas, linhas) para explicar conceitos visuais rapidamente.",
+   "Comece com uma pergunta sobre um valor financeiro alto para gerar choque.",
+   "Legendas de uma palavra por vez mantêm o espectador hipnotizado no centro da tela.",
+   "Crie um loop infinito terminando com uma pergunta que a introdução responde."
+  ]
+ }
+}

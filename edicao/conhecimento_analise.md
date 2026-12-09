@@ -58,3 +58,7 @@ Fonte lida 08/12: alexanderjarvis.com (texto, parte resumida por IA) e tubefilte
 - Muitas trocas rápidas, "sem momentos mortos", re-engajar a cada ~6 min, finais abruptos, nunca anunciar o fim.
 - "Se a primeira metade é vista, há alta chance de ir até o fim."
 Uso no canal: só o PRINCÍPIO (mostrar em vez de contar; promessa do 1º quadro = entrega; olhar a curva por segundo; sem sinalizar o fim — já é o loop). Números e prazos (1º minuto, 6 min) NÃO se aplicam a Short de 20 s.
+
+## 9. Referência externa @avidamaravilha (09/12/2026) — CANAL-externo, API
+250 Shorts (mai–dez/2026), 534 mil inscritos, mediana 646 mil. Duração × mediana: 0–20 s 24 k (n=4) · 21–30 s 73 k · 31–45 s 744 k · 46–60 s 859 k · 61–90 s 827 k. Há ≤ 30 s com 4–10 M. Correlação de UM canal grande, sem controlar tema/idade; NÃO prova que 40 s funcione para nós (715 inscritos). Detalhe: `analises_concorrencia/2026-12-09_ponte_redonda/analise.md`. Teste sugerido (precisa /conselho): 1 vídeo ~35–40 s com a escada completa.
+A "IA do YouTube" (resposta colada pelo dono em 09/12) deu benchmarks (70–75%, 15–27 s) sem fonte e contra a página oficial (§1: sem benchmark) e contra estes dados → tratar como TERCEIROS/palpite.

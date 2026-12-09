@@ -17,18 +17,19 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 | 783,337 | 3.4% | 32s | 2.9 | Polaco sem Polônia | [A engenharia milenar para conservar carne sem geladeira! 🥩🇹🇷](https://youtube.com/shorts/-qFObICKecA) | enviado pelo dono |
 | 344,704 | 4.9% | 63s | 2.5 | Andre Shorts Br | [Esse peixe RESPIRA fora d'água!? 😮🐟](https://youtube.com/shorts/uKT5iq4_YMY) | enviado pelo dono |
 | 305,747 | 2.1% | 63s | 2.5 | De Bico Aberto | [Essa máquina some com o toco sem cavar 🪵](https://youtube.com/shorts/hXcI4ML_njY) | enviado pelo dono |
+| 113,249 | 3.7% | 57s | 2.5 | A vida é uma maravilha | [Por que construir uma ponte redonda? 🌉](https://youtube.com/shorts/tCuSi8iJhVI) | enviado pelo dono |
 | 68,168 | 3.8% | 44s | 2.3 | GeneralTV | [A massa que está VIVA há anos 😱](https://youtube.com/shorts/5R-S3kGLeJ8) | enviado pelo dono |
 | 5,185 | 11.2% | 72s | 3.2 | A vida é uma maravilha | [O trilho que se mexe sozinho na China 🚝](https://youtube.com/shorts/hZi0ni55XPg) | enviado pelo dono: vídeo inteiro recortado e reposicionado |
 
 ## 📊 Lições consolidadas (calculadas sobre todos os vídeos do Hall)
 
-- Vídeos analisados: **13**
-- **Seta vermelha no frame 0:** 10/13 (76%) · círculo em algum momento: 5/13
+- Vídeos analisados: **14**
+- **Seta vermelha no frame 0:** 11/14 (78%) · círculo em algum momento: 5/14
 - **Ritmo:** mediana de **2.5 s por cena**
-- **Legenda — posição:** centro-inferior (6), centro inferior (2), centro da tela (2), centro da tela / centro inferior (1)
-- **Legenda — palavras por vez:** 1 (12), 2 (1)
-- **Efeitos visuais mais usados:** texto animado (9), seta (9), zoom rápido (3), seta animada vermelha (3), círculo (3), seta animada (2), círculo vermelho animado (2), seta vermelha animada (2), zoom (1), câmera lenta/close-up macro (1)
-- **Sons mais usados:** woosh (6), pop (4), ding (3), whoosh (3), woosh suave (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
+- **Legenda — posição:** centro-inferior (6), centro inferior (3), centro da tela (2), centro da tela / centro inferior (1)
+- **Legenda — palavras por vez:** 1 (13), 2 (1)
+- **Efeitos visuais mais usados:** texto animado (10), seta (10), zoom rápido (3), seta animada vermelha (3), círculo (3), seta animada (2), círculo vermelho animado (2), seta vermelha animada (2), zoom (1), câmera lenta/close-up macro (1)
+- **Sons mais usados:** woosh (8), pop (5), ding (3), whoosh (3), woosh suave (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
 
 ## 🎵 Músicas observadas
 
@@ -43,6 +44,7 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - **De Bico Aberto** — Trilha sonora instrumental rítmica e moderna em segundo plano, volume moderado deixando a narração bem clara e destacada.
 - **A vida é uma maravilha** — Trilha sonora eletrônica/ambiente sutil com batida progressiva, mantida em volume baixo para dar total destaque à clareza da locução.
 - **A vida é uma maravilha** — Trilha de suspense/curiosidade tecnológica, volume baixo para priorizar a narração clara.
+- **A vida é uma maravilha** — Trilha de suspense leve e curiosidade, volume baixo para priorizar a voz.
 - **A vida é uma maravilha** — Trilha sonora ambiente misteriosa, tensa e científica em volume moderado, mantendo a voz em primeiro plano com clareza.
 - **Andre Shorts Br** — Trilha sonora calma, acústica e curiosa em segundo plano, mantida em volume suave sem competir com a locução.
 
@@ -107,6 +109,12 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - Usar setas e círculos vermelhos animados para guiar o olhar do espectador para o ponto exato da ação.
 - Explicar conceitos técnicos por analogia simples do cotidiano (ex: 'tipo um apontador de lápis').
 - Terminar com uma frase de efeito marcante que resuma a solução e estimule a reflexão / replay.
+
+**Por que construir uma ponte redonda? 🌉** (A vida é uma maravilha)
+- Use elementos gráficos simples (setas, linhas) para explicar conceitos visuais rapidamente.
+- Comece com uma pergunta sobre um valor financeiro alto para gerar choque.
+- Legendas de uma palavra por vez mantêm o espectador hipnotizado no centro da tela.
+- Crie um loop infinito terminando com uma pergunta que a introdução responde.
 
 **A massa que está VIVA há anos 😱** (GeneralTV)
 - Usar texturas altamente sensoriais ('satisfying videos') no início para reter o olhar antes mesmo do espectador processar o áudio.
