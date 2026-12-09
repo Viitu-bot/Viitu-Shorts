@@ -1,29 +1,29 @@
 {
- "voz_db": -15.4,
- "leito_db": -24.0,
- "efeitos_db": -27.4,
+ "voz_db": -15.5,
+ "leito_db": -23.9,
+ "efeitos_db": -26.7,
  "mp4": "remotion/out/vd040_pedra_gelo.mp4",
  "medidas": {
   "musica_sob_voz_db": {
-   "valor": -16.4,
+   "valor": -16.3,
    "ok": true
   },
   "musica_respira_db": {
-   "valor": 7.6,
+   "valor": 6.4,
    "ok": true
   },
   "efeitos_acao_audiveis": {
-   "valor": "22/22",
+   "valor": "22/23",
    "ok": true
   },
   "impacto_virada_db": {
    "valor": [
-    -1.8
+    -2.0
    ],
    "ok": true
   },
   "efeito_sobre_voz_db": {
-   "valor": -1.7,
+   "valor": -1.2,
    "ok": true
   },
   "ding_frame0_db": {
