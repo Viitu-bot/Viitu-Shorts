@@ -11,7 +11,7 @@ import {faixaCapacete, useAssinatura} from './Assinatura';
 // vd040 — a pedra de mais de 100 toneladas arrastada 70 km (Pequim, 1557). 3 fases SEGUIDAS no mesmo mundo, câmera independente:
 //  chao      (b0 «chão», b1 «quinhentos»): estrada de terra seca; a pedra enorme no trenó e a multidão do canal (28 caras) esticando
 //            as cordas; a câmera RECUA do rosto dos caras até mostrar a fila inteira e a pedra lá atrás (escala).
-//  gelo      (b0 «gelo», b1 «molhar»): a estrada vira GELO (cresce da pedra pra frente); câmera passa pelo poço e MERGULHA no detalhe:
+//  gelo      (b0 «gelo», b1 «água»): a estrada vira GELO (cresce da pedra pra frente); câmera passa pelo poço e MERGULHA no detalhe:
 //            o cara joga água no gelo, na frente do trenó (círculo vermelho na água).
 //  cinquenta (b0 «escorrega», b1 «cinquenta»): gelo molhado; só 12 caras puxando e a pedra DESLIZANDO; a câmera acompanha de frente
 //            e o cara do canal faz joinha («moleza»).

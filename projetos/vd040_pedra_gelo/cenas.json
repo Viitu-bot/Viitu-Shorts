@@ -1,490 +1,543 @@
 {
-  "_versao": "v1 09/12 (dono: gancho 1; final sem pedir inscrição)",
-  "formato": "por_dentro",
-  "impacto_em": [
-    "Mas tem"
-  ],
-  "destaques": [
-    "pedra",
-    "cem toneladas",
-    "setenta",
-    "gelo",
-    "água",
-    "poços",
-    "cinquenta",
-    "inverno",
-    "Cidade Proibida"
-  ],
-  "musica": "jogo_antigo/aventura_descoberta/mapa_nes_sketchylogic.mp3",
-  "cta": false,
-  "cta_tipo": "elogio",
-  "protagonista": {
-    "quem": "os homens que puxam o trenó (no 3D, o personagem do canal puxando a corda)",
-    "chamado": [
-      "caras",
-      "homens",
-      "eles"
-    ]
-  },
-  "objeto_chave": {
-    "chamado": [
-      "pedra",
-      "gelo",
-      "trenó"
-    ]
-  },
-  "creditos_descricao": "Vídeos: Pavel Danilyuk, Muhammad Junaid, Nadezhda Moryak e ELLUJE (Pexels); DistillVideos (Pixabay). Foto da Cidade Proibida: Pixelflake (Wikimedia Commons, CC BY-SA 3.0). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: NES Map, SketchyLogic (OpenGameArt, CC0). Animação: Viitu Shorts.",
-  "permissoes": [],
-  "cenas": [
-    {
-      "em": "Arrastaram",
-      "clipe": "pexels_6613098.mp4",
-      "inicio": 0.5,
-      "som_original": false,
-      "revisao": "manual",
-      "foley": "vento_gelado",
-      "_parte": "GANCHO",
-      "_sensacao": "espanto",
-      "_quem": "protagonista: o homem puxando o trenó pesado pela corda na neve",
-      "_enquadramento": "ação: o homem de casaco puxando a corda e o trenó de madeira logo atrás (centro)",
-      "_funcao": "gancho real em movimento: quem arrasta (o homem) e o trenó (Arrastaram mais de cem toneladas…); a pedra vem na cena seguinte",
-      "alvo": [
-        0.55,
-        0.5
-      ],
-      "zoom": [
-        1.0,
-        1.14
-      ],
-      "_mostra": "trenó puxado por um homem pela corda",
-      "_marca_em": "o trenó e a corda",
-      "sfx_cena": [
-        {
-          "busca": "boots walking on crunchy snow",
-          "db": -9,
-          "dur": 1.5,
-          "desc": "footsteps crunching in snow",
-          "em": "Arrastaram",
-          "no_clipe": 0.5
-        }
-      ],
-      "acao_continua": "o homem puxando o trenó pela estrada de neve",
-      "seta": [
-        572,
-        940,
-        90
-      ]
-    },
-    {
-      "em": "pedra",
-      "clipe": "pexels_35761669.mp4",
-      "inicio": 6.0,
-      "som_original": false,
-      "revisao": "manual",
-      "foley": "vento_gelado",
-      "_parte": "GANCHO",
-      "_sensacao": "assombro",
-      "_quem": "protagonista: o bloco gigante de pedra com homens minúsculos em cima e ao lado (escala)",
-      "_enquadramento": "ação: o bloco de pedra enorme com gente em cima, para dar escala (centro-baixo)",
-      "_funcao": "MOSTRA A PEDRA: bloco gigante de pedra na pedreira com homens do lado — escala do «mais de cem toneladas» (Pexels, ELLUJE)",
-      "alvo": [
-        0.38,
-        0.62
-      ],
-      "zoom": [
-        1.0,
-        1.2
-      ],
-      "_mostra": "pedra gigante (bloco de pedreira) com homens do lado",
-      "_marca_em": "o bloco de pedra",
-      "sfx_cena": [
-        {
-          "busca": "heavy stone scraping dragging",
-          "db": -9,
-          "dur": 1.6,
-          "desc": "a heavy stone block scraping",
-          "em": "setenta",
-          "no_clipe": 6.6
-        }
-      ],
-      "acao_continua": "a câmera subindo pelo bloco até os homens em cima",
-      "seta": [
-        420,
-        1230,
-        190
-      ]
-    },
-    {
-      "em": "No chão",
-      "clipe": "pixabay_21.mp4",
-      "inicio": 2.0,
-      "manter": true,
-      "som_original": false,
-      "revisao": "manual",
-      "foley": "vento_gelado",
-      "_parte": "INÍCIO",
-      "_sensacao": "peso",
-      "_funcao": "3D (1º bloco, fase chão): a pedra enorme no chão seco e uma multidão de personagens do canal puxando (contador 1.500); câmera recua revelando a escala",
-      "animacao": {
-        "nome": "pedragelo3d",
-        "fase": "chao",
-        "eventos": {
-          "b0": "chão",
-          "b1": "quinhentos"
-        },
-        "sfx": [
-          {
-            "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-            "db": -8,
-            "dur": 0.9,
-            "desc": "a deep cinematic whoosh"
-          },
-          {
-            "busca": "crowd of men straining pulling heavy rope",
-            "db": -10,
-            "dur": 2.4,
-            "desc": "men straining and pulling a heavy rope",
-            "evento": "b0"
-          },
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-            "db": -9,
-            "dur": 0.5,
-            "desc": "a scroll wheel tick",
-            "evento": "b1"
-          },
-          {
-            "busca": "heavy stone scraping dragging",
-            "db": -9,
-            "dur": 1.4,
-            "desc": "a heavy stone scraping the ground",
-            "evento": "b1",
-            "desloc": 0.1
-          }
-        ]
-      },
-      "legenda_y": 1500,
-      "acao_continua": "a câmera recuando dos homens até a pedra inteira",
-      "_mostra": "pedra gigante e a multidão puxando no chão",
-      "contador": {
-        "ate": 1500,
-        "sufixo": " HOMENS",
-        "em": "quinhentos",
-        "ate_palavra": "homens"
-      }
-    },
-    {
-      "em": "O segredo",
-      "clipe": "pixabay_21.mp4",
-      "inicio": 2.0,
-      "manter": true,
-      "som_original": false,
-      "revisao": "manual",
-      "foley": "vento_gelado",
-      "_parte": "MEIO",
-      "_sensacao": "curiosidade",
-      "_funcao": "3D (fase gelo): a estrada de gelo, o poço e um homem jogando água na frente do trenó (círculo na água); balões GELO, ÁGUA, POÇO; câmera mergulha do geral ao detalhe",
-      "animacao": {
-        "nome": "pedragelo3d",
-        "fase": "gelo",
-        "eventos": {
-          "b0": "gelo",
-          "b1": "molhar"
-        },
-        "sfx": [
-          {
-            "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
-            "db": -8,
-            "dur": 0.9,
-            "desc": "a soft air whoosh"
-          },
-          {
-            "busca": "ice cracking forming crystal",
-            "db": -9,
-            "dur": 1.4,
-            "desc": "ice forming and cracking",
-            "evento": "b0"
-          },
-          {
-            "busca": "bucket of water splash pouring",
-            "db": -9,
-            "dur": 1.4,
-            "desc": "water splashing from a bucket",
-            "evento": "b1",
-            "desloc": 0.0
-          },
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-            "db": -9,
-            "dur": 0.5,
-            "desc": "a scroll wheel tick",
-            "evento": "b1"
-          }
-        ],
-        "cortes": [
-          {
-            "em": "poços",
-            "zoom": 1.2,
-            "foco": [
-              0.5,
-              0.45
-            ]
-          },
-          {
-            "em": "frente",
-            "zoom": 1.25,
-            "foco": [
-              0.5,
-              0.6
-            ]
-          }
-        ]
-      },
-      "legenda_y": 1500,
-      "acao_continua": "a câmera mergulhando do trenó até a água jogada no gelo",
-      "_mostra": "estrada de gelo, poço, água e trenó"
-    },
-    {
-      "em": "Molhado",
-      "clipe": "pixabay_21.mp4",
-      "inicio": 2.0,
-      "manter": true,
-      "som_original": false,
-      "revisao": "manual",
-      "foley": "vento_gelado",
-      "_parte": "MEIO",
-      "_sensacao": "alívio",
-      "_funcao": "3D (fase cinquenta): só 50 personagens do canal puxando e a pedra deslizando rápido no gelo molhado; o personagem sorri («moleza»); contador 50; câmera acompanha a pedra",
-      "animacao": {
-        "nome": "pedragelo3d",
-        "fase": "cinquenta",
-        "eventos": {
-          "b0": "escorrega",
-          "b1": "cinquenta"
-        },
-        "sfx": [
-          {
-            "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-            "db": -8,
-            "dur": 0.9,
-            "desc": "a fast whoosh"
-          },
-          {
-            "busca": "sliding on ice smooth glide",
-            "db": -9,
-            "dur": 1.8,
-            "desc": "an object sliding smoothly on ice",
-            "evento": "b0"
-          },
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-            "db": -9,
-            "dur": 0.5,
-            "desc": "a scroll wheel tick",
-            "evento": "b1"
-          },
-          {
-            "busca": "short cheerful ding success",
-            "db": -12,
-            "dur": 0.8,
-            "desc": "a short happy ding",
-            "evento": "b1",
-            "desloc": 0.2
-          }
-        ]
-      },
-      "legenda_y": 1500,
-      "acao_continua": "a câmera acompanhando a pedra deslizando",
-      "_mostra": "pedra deslizando no gelo molhado com 50 homens",
-      "contador": {
-        "ate": 50,
-        "sufixo": " CARAS",
-        "em": "cinquenta",
-        "ate_palavra": "caras"
-      }
-    },
-    {
-      "em": "Mas tem",
-      "clipe": "pexels_7127382.mp4",
-      "inicio": 12.0,
-      "som_original": false,
-      "revisao": "manual",
-      "foley": "vento_gelado",
-      "_parte": "MEIO",
-      "_sensacao": "tensão",
-      "_quem": "protagonista: o gelo preto rachado sob os pés (o inverno que a estrada precisa)",
-      "_enquadramento": "ação: o gelo rachado e as botas andando sobre ele, POV (centro-baixo)",
-      "_funcao": "o limite do truque: só no inverno — gelo grosso rachado sob os pés (Pexels, Nadezhda Moryak)",
-      "alvo": [
-        0.5,
-        0.7
-      ],
-      "zoom": [
-        1.0,
-        1.15
-      ],
-      "_mostra": "gelo grosso rachado",
-      "_marca_em": "o gelo rachado",
-      "sfx_cena": [
-        {
-          "busca": "ice cracking under footsteps",
-          "db": -9,
-          "dur": 1.4,
-          "desc": "ice cracking under boots",
-          "em": "inverno",
-          "no_clipe": 13.4
-        }
-      ],
-      "seta_auto": {
-        "texto": "cracked ice"
-      },
-      "acao_continua": "as botas andando sobre o gelo rachado"
-    },
-    {
-      "em": "Em vinte",
-      "clipe": "pexels_35761695.mp4",
-      "inicio": 0.5,
-      "som_original": false,
-      "revisao": "manual",
-      "foley": "vento_gelado",
-      "_parte": "MEIO",
-      "_sensacao": "conquista",
-      "_quem": "protagonista: o bloco gigante de pedra sendo levado, chegando",
-      "_enquadramento": "ação: o bloco de pedra enorme avançando na máquina (esquerda)",
-      "_funcao": "MOSTRA A PEDRA chegando: «a pedra chegou» = o bloco gigante em movimento (Pexels, ELLUJE; a máquina de hoje só carrega — a história é a pedra)",
-      "alvo": [
-        0.35,
-        0.72
-      ],
-      "zoom": [
-        1.0,
-        1.18
-      ],
-      "_mostra": "pedra gigante (bloco) em movimento",
-      "_marca_em": "o bloco de pedra",
-      "sfx_cena": [
-        {
-          "busca": "heavy machinery engine rumble",
-          "db": -10,
-          "dur": 1.6,
-          "desc": "a heavy machine engine rumbling",
-          "em": "chegou",
-          "no_clipe": 1.9
-        }
-      ],
-      "acao_continua": "o bloco de pedra avançando devagar na máquina",
-      "seta": [
-        700,
-        1360,
-        190
-      ]
-    },
-    {
-      "em": "na Cidade",
-      "clipe": "commons_The_Forbidden_City_-_View_from_Coal_Hill.jpg",
-      "inicio": 0,
-      "som_original": false,
-      "revisao": "manual",
-      "foley": "vento_gelado",
-      "_parte": "MEIO",
-      "_sensacao": "maravilha",
-      "_quem": "protagonista: a Cidade Proibida inteira, com o portão e os telhados",
-      "_enquadramento": "ação: o portão da Cidade Proibida e os telhados abaixo do céu (centro-baixo)",
-      "_funcao": "a Cidade Proibida de verdade (Commons, Pixelflake, CC BY-SA 3.0): o destino da pedra",
-      "alvo": [
-        0.5,
-        0.8
-      ],
-      "zoom": [
-        1.0,
-        1.3
-      ],
-      "_mostra": "Cidade Proibida",
-      "_marca_em": "o portão vermelho e a torre",
-      "sfx_cena": [
-        {
-          "busca": "camera shutter click",
-          "db": -9,
-          "dur": 0.6,
-          "desc": "a camera shutter click",
-          "em": "na Cidade",
-          "no_clipe": 0
-        }
-      ],
-      "foco": [
-        0.5,
-        0.5
-      ],
-      "acao_continua": "a câmera entrando no portão e nos telhados",
-      "seta": [
-        540,
-        1360,
-        150
-      ]
-    },
-    {
-      "em": "Engenharia",
-      "clipe": "pexels_40449037.mp4",
-      "inicio": 0.0,
-      "som_original": false,
-      "revisao": "manual",
-      "foley": "vento_gelado",
-      "_parte": "CTA",
-      "_sensacao": "orgulho",
-      "_quem": "protagonista: o trenó puxado (a prova ainda na tela)",
-      "_enquadramento": "ação: a frente do trenó e a corda puxando, POV (centro)",
-      "_funcao": "CTA-elogio com a prova na tela: o trenó sendo puxado enquanto o elogio é dito (Pexels, Muhammad Junaid)",
-      "alvo": [
-        0.5,
-        0.75
-      ],
-      "zoom": [
-        1.0,
-        1.14
-      ],
-      "_mostra": "trenó puxado",
-      "_marca_em": "o trenó e a corda",
-      "sfx_cena": [
-        {
-          "busca": "sled runners gliding on snow",
-          "db": -10,
-          "dur": 1.6,
-          "desc": "sled runners gliding on snow",
-          "em": "gênio",
-          "no_clipe": 1.0
-        }
-      ],
-      "acao_continua": "o trenó deslizando e a corda puxando",
-      "seta": [
-        560,
-        1200,
-        110
-      ]
-    },
-    {
-      "em": "é que",
-      "clipe": "pexels_6613098.mp4",
-      "inicio": 0.25,
-      "som_original": false,
-      "revisao": "manual",
-      "foley": "vento_gelado",
-      "_parte": "CTA",
-      "_sensacao": "volta ao gancho",
-      "_quem": "protagonista: o homem puxando o trenó (mesmo quadro da cena 1)",
-      "_enquadramento": "ação: o homem puxando a corda e o trenó (mesmo quadro da cena 1)",
-      "_funcao": "loop: «E o mais louco é que», terminando no quadro exato em que a cena 1 começa («…que arrastaram mais de cem toneladas»)",
-      "alvo": [
-        0.55,
-        0.5
-      ],
-      "zoom": [
-        1.0,
-        1.0
-      ],
-      "_mostra": "trenó puxado por um homem",
-      "_marca_em": "o trenó e a corda",
-      "sfx_cena": [],
-      "velocidade": 0.65
-    }
+ "_versao": "v2 09/12 (roteiro novo: contexto+propósito+livro-caixa; «O problema é que»; fecho «E olha o que eles fizeram:»)",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "O problema"
+ ],
+ "destaques": [
+  "pedra",
+  "cem toneladas",
+  "setenta",
+  "palácio",
+  "roda",
+  "gelo",
+  "poço",
+  "cinquenta",
+  "inverno",
+  "chegou"
+ ],
+ "musica": "jogo_antigo/aventura_descoberta/mapa_nes_sketchylogic.mp3",
+ "cta": false,
+ "cta_tipo": "elogio",
+ "protagonista": {
+  "quem": "os homens que puxam o trenó (no 3D, o personagem do canal puxando a corda)",
+  "chamado": [
+   "caras",
+   "homens",
+   "eles"
   ]
+ },
+ "objeto_chave": {
+  "chamado": [
+   "pedra",
+   "gelo",
+   "trenó",
+   "roda",
+   "palácio"
+  ]
+ },
+ "creditos_descricao": "Vídeos: Abdul basit (Pexels, carroça); Pavel Danilyuk, Muhammad Junaid, Nadezhda Moryak e ELLUJE (Pexels); DistillVideos (Pixabay). Foto da Cidade Proibida: Pixelflake (Wikimedia Commons, CC BY-SA 3.0). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: NES Map, SketchyLogic (OpenGameArt, CC0). Animação: Viitu Shorts.",
+ "permissoes": [],
+ "cenas": [
+  {
+   "em": "Levaram",
+   "clipe": "pexels_35761669.mp4",
+   "inicio": 6.0,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_quem": "protagonista: o bloco gigante com homens minúsculos para dar escala",
+   "_enquadramento": "ação: o bloco de pedra enorme com gente em cima, para dar escala (centro-baixo)",
+   "_funcao": "GANCHO: a PEDRA gigante com homens minúsculos do lado (escala do «cem toneladas») já no 1º quadro, câmera subindo pelo bloco",
+   "alvo": [
+    0.38,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "_mostra": "pedra gigante (bloco de pedreira) com homens do lado",
+   "_marca_em": "o bloco de pedra",
+   "sfx_cena": [
+    {
+     "busca": "heavy stone scraping dragging",
+     "db": -9,
+     "dur": 1.6,
+     "desc": "a heavy stone block scraping",
+     "em": "pedra",
+     "no_clipe": 6.6
+    }
+   ],
+   "acao_continua": "a câmera subindo pelo bloco até os homens em cima",
+   "seta": [
+    420,
+    1230,
+    190
+   ]
+  },
+  {
+   "em": "por setenta",
+   "clipe": "pexels_6613098.mp4",
+   "inicio": 0.5,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "GANCHO",
+   "_sensacao": "esforço",
+   "_quem": "protagonista: o homem puxando o trenó pesado pela corda na neve",
+   "_enquadramento": "ação: o homem de casaco puxando a corda e o trenó de madeira logo atrás (centro)",
+   "_funcao": "distância/esforço: o homem arrastando o trenó pela estrada de neve («por setenta quilômetros»)",
+   "alvo": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_mostra": "trenó puxado por um homem pela corda",
+   "_marca_em": "o trenó e a corda",
+   "sfx_cena": [
+    {
+     "busca": "boots walking on crunchy snow",
+     "db": -9,
+     "dur": 1.5,
+     "desc": "footsteps crunching in snow",
+     "em": "por",
+     "no_clipe": 0.5
+    }
+   ],
+   "acao_continua": "o homem puxando o trenó pela estrada de neve",
+   "seta": [
+    572,
+    940,
+    90
+   ]
+  },
+  {
+   "em": "Era pro",
+   "clipe": "commons_The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+   "inicio": 0,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "INÍCIO",
+   "_sensacao": "\"ah, é pra isso\"",
+   "_quem": "protagonista: a Cidade Proibida inteira, com o portão e os telhados",
+   "_enquadramento": "ação: o portão da Cidade Proibida e os telhados abaixo do céu (centro-baixo)",
+   "_funcao": "PROPÓSITO+CONTEXTO: o palácio do imperador, em Pequim (Cidade Proibida), na tela quando a voz diz «palácio do imperador» — seta no palácio",
+   "alvo": [
+    0.5,
+    0.8
+   ],
+   "zoom": [
+    1.0,
+    1.3
+   ],
+   "_mostra": "palácio do imperador (Cidade Proibida, Pequim)",
+   "_marca_em": "o portão vermelho e a torre",
+   "sfx_cena": [
+    {
+     "busca": "camera shutter click",
+     "db": -9,
+     "dur": 0.6,
+     "desc": "a camera shutter click",
+     "em": "Era",
+     "no_clipe": 0
+    }
+   ],
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "acao_continua": "a câmera entrando no portão e nos telhados",
+   "seta": [
+    540,
+    1360,
+    150
+   ]
+  },
+  {
+   "em": "Roda",
+   "clipe": "pexels_38231952c.mp4",
+   "inicio": 0.0,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "alvo": [
+    0.58,
+    0.66
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_mostra": "carroça de madeira com roda",
+   "_marca_em": "a roda da carroça",
+   "sfx_cena": [
+    {
+     "busca": "wooden cart wheel creaking",
+     "db": -9,
+     "dur": 1.4,
+     "desc": "a wooden cart wheel creaking",
+     "em": "Roda",
+     "no_clipe": 0.2
+    }
+   ],
+   "acao_continua": "a carroça de madeira andando, a roda girando",
+   "seta": [
+    650,
+    1310,
+    150
+   ],
+   "_parte": "INÍCIO",
+   "_funcao": "PROBLEMA 1: a roda (de madeira) — o jeito óbvio de levar peso; imagem literal da «roda»",
+   "_sensacao": "dúvida",
+   "_enquadramento": "ação: a roda da carroça girando (centro-baixo)"
+  },
+  {
+   "em": "No chão",
+   "clipe": "pixabay_21.mp4",
+   "inicio": 2.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "INÍCIO",
+   "_sensacao": "peso",
+   "_funcao": "3D (1º bloco, fase chão): a pedra enorme no chão seco e uma multidão de personagens do canal puxando (contador 1.500); câmera recua revelando a escala",
+   "animacao": {
+    "nome": "pedragelo3d",
+    "fase": "chao",
+    "eventos": {
+     "b0": "chão",
+     "b1": "quinhentos"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "busca": "crowd of men straining pulling heavy rope",
+      "db": -10,
+      "dur": 2.4,
+      "desc": "men straining and pulling a heavy rope",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -9,
+      "dur": 0.5,
+      "desc": "a scroll wheel tick",
+      "evento": "b1"
+     },
+     {
+      "busca": "heavy stone scraping dragging",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "a heavy stone scraping the ground",
+      "evento": "b1",
+      "desloc": 0.1
+     }
+    ]
+   },
+   "legenda_y": 1500,
+   "acao_continua": "a câmera recuando dos homens até a pedra inteira",
+   "_mostra": "pedra gigante e a multidão puxando no chão",
+   "contador": {
+    "ate": 1500,
+    "sufixo": " HOMENS",
+    "em": "quinhentos",
+    "ate_palavra": "homens"
+   }
+  },
+  {
+   "em": "O segredo",
+   "clipe": "pixabay_21.mp4",
+   "inicio": 2.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D (fase gelo): a estrada de gelo, o poço e um homem jogando água na frente do trenó (círculo na água); balões GELO, ÁGUA, POÇO; câmera mergulha do geral ao detalhe",
+   "animacao": {
+    "nome": "pedragelo3d",
+    "fase": "gelo",
+    "eventos": {
+     "b0": "gelo",
+     "b1": "água"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "busca": "ice cracking forming crystal",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "ice forming and cracking",
+      "evento": "b0"
+     },
+     {
+      "busca": "bucket of water splash pouring",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "water splashing from a bucket",
+      "evento": "b1",
+      "desloc": 0.0
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -9,
+      "dur": 0.5,
+      "desc": "a scroll wheel tick",
+      "evento": "b1"
+     }
+    ],
+    "cortes": [
+     {
+      "em": "molhada",
+      "zoom": 1.2,
+      "foco": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "em": "poço",
+      "zoom": 1.25,
+      "foco": [
+       0.5,
+       0.6
+      ]
+     }
+    ]
+   },
+   "legenda_y": 1500,
+   "acao_continua": "a câmera mergulhando do trenó até a água jogada no gelo",
+   "_mostra": "estrada de gelo, poço, água e trenó"
+  },
+  {
+   "em": "Aí",
+   "clipe": "pixabay_21.mp4",
+   "inicio": 2.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "3D (fase cinquenta): só 50 personagens do canal puxando e a pedra deslizando rápido no gelo molhado; o personagem sorri («moleza»); contador 50; câmera acompanha a pedra",
+   "animacao": {
+    "nome": "pedragelo3d",
+    "fase": "cinquenta",
+    "eventos": {
+     "b0": "escorrega",
+     "b1": "cinquenta"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a fast whoosh"
+     },
+     {
+      "busca": "sliding on ice smooth glide",
+      "db": -9,
+      "dur": 1.8,
+      "desc": "an object sliding smoothly on ice",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -9,
+      "dur": 0.5,
+      "desc": "a scroll wheel tick",
+      "evento": "b1"
+     },
+     {
+      "busca": "short cheerful ding success",
+      "db": -12,
+      "dur": 0.8,
+      "desc": "a short happy ding",
+      "evento": "b1",
+      "desloc": 0.2
+     }
+    ]
+   },
+   "legenda_y": 1500,
+   "acao_continua": "a câmera acompanhando a pedra deslizando",
+   "_mostra": "pedra deslizando no gelo molhado com 50 homens",
+   "contador": {
+    "ate": 50,
+    "sufixo": " HOMENS",
+    "em": "cinquenta",
+    "ate_palavra": "homens"
+   }
+  },
+  {
+   "em": "O problema",
+   "clipe": "pexels_7127382.mp4",
+   "inicio": 12.0,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_quem": "protagonista: o gelo preto rachado sob os pés (o inverno que a estrada precisa)",
+   "_enquadramento": "ação: o gelo rachado e as botas andando sobre ele, POV (centro-baixo)",
+   "_funcao": "o limite do truque: só no inverno — gelo grosso rachado sob os pés (Pexels, Nadezhda Moryak)",
+   "alvo": [
+    0.5,
+    0.7
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_mostra": "gelo grosso rachado",
+   "_marca_em": "o gelo rachado",
+   "sfx_cena": [
+    {
+     "busca": "ice cracking under footsteps",
+     "db": -9,
+     "dur": 1.4,
+     "desc": "ice cracking under boots",
+     "em": "inverno",
+     "no_clipe": 13.3
+    }
+   ],
+   "seta_auto": {
+    "texto": "cracked ice"
+   },
+   "acao_continua": "as botas andando sobre o gelo rachado"
+  },
+  {
+   "em": "Em vinte",
+   "clipe": "pexels_35761695.mp4",
+   "inicio": 0.5,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "MEIO",
+   "_sensacao": "conquista",
+   "_quem": "protagonista: o bloco gigante de pedra sendo levado, chegando",
+   "_enquadramento": "ação: o bloco de pedra enorme avançando na máquina (esquerda)",
+   "_funcao": "MOSTRA A PEDRA chegando: «a pedra chegou» = o bloco gigante em movimento (Pexels, ELLUJE; a máquina de hoje só carrega — a história é a pedra)",
+   "alvo": [
+    0.35,
+    0.72
+   ],
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "_mostra": "pedra gigante (bloco) em movimento",
+   "_marca_em": "o bloco de pedra",
+   "sfx_cena": [
+    {
+     "busca": "heavy machinery engine rumble",
+     "db": -10,
+     "dur": 1.6,
+     "desc": "a heavy machine engine rumbling",
+     "em": "chegou",
+     "no_clipe": 2.1
+    }
+   ],
+   "acao_continua": "o bloco de pedra avançando devagar na máquina",
+   "contador": {
+    "ate": 28,
+    "sufixo": " DIAS",
+    "em": "vinte",
+    "ate_palavra": "dias"
+   },
+   "seta": [
+    700,
+    1360,
+    190
+   ]
+  },
+  {
+   "em": "Engenharia",
+   "clipe": "pexels_40449037.mp4",
+   "inicio": 0.0,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "CTA",
+   "_sensacao": "orgulho",
+   "_quem": "protagonista: o trenó puxado (a prova ainda na tela)",
+   "_enquadramento": "ação: a frente do trenó e a corda puxando, POV (centro)",
+   "_funcao": "CTA-elogio com a prova na tela: o trenó sendo puxado enquanto o elogio é dito (Pexels, Muhammad Junaid)",
+   "alvo": [
+    0.5,
+    0.75
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_mostra": "trenó puxado",
+   "_marca_em": "o trenó e a corda",
+   "sfx_cena": [
+    {
+     "busca": "sled runners gliding on snow",
+     "db": -10,
+     "dur": 1.6,
+     "desc": "sled runners gliding on snow",
+     "em": "gênio",
+     "no_clipe": 0.7
+    }
+   ],
+   "acao_continua": "o trenó deslizando e a corda puxando",
+   "seta": [
+    560,
+    1200,
+    110
+   ]
+  },
+  {
+   "em": "E olha",
+   "clipe": "pexels_35761669.mp4",
+   "inicio": 5.71,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_gelado",
+   "_parte": "LOOP",
+   "_sensacao": "espanto",
+   "_quem": "protagonista: o bloco gigante com homens minúsculos para dar escala",
+   "_enquadramento": "ação: o bloco de pedra enorme com gente em cima, para dar escala (centro-baixo)",
+   "_funcao": "LOOP: mesmo quadro do gancho (a pedra com os homens) — «E olha o que eles fizeram:» → «Levaram uma pedra…»",
+   "alvo": [
+    0.38,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "_mostra": "pedra gigante (bloco de pedreira) com homens do lado",
+   "_marca_em": "o bloco de pedra",
+   "sfx_cena": [],
+   "acao_continua": "a câmera subindo pelo bloco até os homens em cima",
+   "seta": [
+    420,
+    1230,
+    190
+   ],
+   "velocidade": 0.35
+  }
+ ]
 }

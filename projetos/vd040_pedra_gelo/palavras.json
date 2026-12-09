@@ -1,337 +1,362 @@
 [
  {
-  "palavra": "Arrastaram",
+  "palavra": "Levaram",
   "inicio": 0.0,
-  "fim": 0.471
+  "fim": 0.341
  },
  {
-  "palavra": "mais",
-  "inicio": 0.504,
-  "fim": 0.605
+  "palavra": "uma",
+  "inicio": 0.409,
+  "fim": 0.477
+ },
+ {
+  "palavra": "pedra",
+  "inicio": 0.614,
+  "fim": 0.886
  },
  {
   "palavra": "de",
-  "inicio": 0.672,
-  "fim": 0.874
+  "inicio": 0.989,
+  "fim": 1.091
  },
  {
   "palavra": "cem",
-  "inicio": 0.941,
-  "fim": 1.076
+  "inicio": 1.159,
+  "fim": 1.295
  },
  {
   "palavra": "toneladas",
-  "inicio": 1.143,
-  "fim": 1.547
- },
- {
-  "palavra": "de",
-  "inicio": 1.614,
-  "fim": 1.681
- },
- {
-  "palavra": "pedra",
-  "inicio": 1.748,
-  "fim": 2.017
+  "inicio": 1.364,
+  "fim": 1.909
  },
  {
   "palavra": "por",
-  "inicio": 2.085,
-  "fim": 2.219
+  "inicio": 1.977,
+  "fim": 2.113
  },
  {
   "palavra": "setenta",
-  "inicio": 2.354,
-  "fim": 2.69
+  "inicio": 2.182,
+  "fim": 2.659
  },
  {
   "palavra": "quilômetros.",
-  "inicio": 2.757,
-  "fim": 3.497
+  "inicio": 2.727,
+  "fim": 3.443
  },
  {
-  "palavra": "No",
-  "inicio": 3.674,
-  "fim": 3.741
+  "palavra": "Era",
+  "inicio": 3.625,
+  "fim": 3.762
  },
  {
-  "palavra": "chão,",
-  "inicio": 3.809,
-  "fim": 4.145
+  "palavra": "pro",
+  "inicio": 3.83,
+  "fim": 3.898
  },
  {
-  "palavra": "precisava",
-  "inicio": 4.212,
-  "fim": 4.548
- },
- {
-  "palavra": "de",
-  "inicio": 4.616,
-  "fim": 4.75
- },
- {
-  "palavra": "mil",
-  "inicio": 4.817,
-  "fim": 4.952
- },
- {
-  "palavra": "e",
-  "inicio": 5.019,
-  "fim": 5.086
- },
- {
-  "palavra": "quinhentos",
-  "inicio": 5.12,
-  "fim": 5.557
- },
- {
-  "palavra": "homens.",
-  "inicio": 5.658,
-  "fim": 6.23
- },
- {
-  "palavra": "O",
-  "inicio": 6.263,
-  "fim": 6.297
- },
- {
-  "palavra": "segredo:",
-  "inicio": 6.398,
-  "fim": 6.969
- },
- {
-  "palavra": "estrada",
-  "inicio": 7.104,
-  "fim": 7.373
- },
- {
-  "palavra": "de",
-  "inicio": 7.44,
-  "fim": 7.507
- },
- {
-  "palavra": "gelo",
-  "inicio": 7.575,
-  "fim": 7.844
- },
- {
-  "palavra": "e",
-  "inicio": 7.911,
-  "fim": 7.978
- },
- {
-  "palavra": "poços",
-  "inicio": 8.113,
-  "fim": 8.449
- },
- {
-  "palavra": "pra",
-  "inicio": 8.516,
-  "fim": 8.583
- },
- {
-  "palavra": "molhar",
-  "inicio": 8.651,
-  "fim": 8.852
- },
- {
-  "palavra": "na",
-  "inicio": 8.953,
-  "fim": 9.054
- },
- {
-  "palavra": "frente",
-  "inicio": 9.121,
-  "fim": 9.323
+  "palavra": "palácio",
+  "inicio": 3.966,
+  "fim": 4.239
  },
  {
   "palavra": "do",
-  "inicio": 9.39,
-  "fim": 9.424
+  "inicio": 4.273,
+  "fim": 4.307
  },
  {
-  "palavra": "trenó.",
-  "inicio": 9.458,
-  "fim": 9.928
+  "palavra": "imperador,",
+  "inicio": 4.375,
+  "fim": 4.989
  },
  {
-  "palavra": "Molhado,",
-  "inicio": 10.062,
-  "fim": 10.566
+  "palavra": "em",
+  "inicio": 5.023,
+  "fim": 5.057
  },
  {
-  "palavra": "o",
-  "inicio": 10.674,
-  "fim": 10.707
+  "palavra": "Pequim.",
+  "inicio": 5.125,
+  "fim": 5.534
  },
  {
-  "palavra": "gelo",
-  "inicio": 10.741,
-  "fim": 10.943
+  "palavra": "Roda",
+  "inicio": 5.739,
+  "fim": 6.011
  },
  {
-  "palavra": "escorrega:",
-  "inicio": 11.01,
-  "fim": 11.548
+  "palavra": "não",
+  "inicio": 6.173,
+  "fim": 6.31
  },
  {
-  "palavra": "bastaram",
-  "inicio": 11.649,
-  "fim": 11.951
+  "palavra": "aguentava.",
+  "inicio": 6.378,
+  "fim": 7.026
  },
  {
-  "palavra": "cinquenta",
-  "inicio": 12.052,
-  "fim": 12.422
+  "palavra": "No",
+  "inicio": 7.228,
+  "fim": 7.296
  },
  {
-  "palavra": "caras.",
-  "inicio": 12.489,
-  "fim": 13.094
+  "palavra": "chão,",
+  "inicio": 7.364,
+  "fim": 7.705
  },
  {
-  "palavra": "Mas",
-  "inicio": 13.363,
-  "fim": 13.531
- },
- {
-  "palavra": "tem",
-  "inicio": 13.598,
-  "fim": 13.732
- },
- {
-  "palavra": "um",
-  "inicio": 13.766,
-  "fim": 13.8
- },
- {
-  "palavra": "porém:",
-  "inicio": 13.867,
-  "fim": 14.405
- },
- {
-  "palavra": "só",
-  "inicio": 14.539,
-  "fim": 14.674
- },
- {
-  "palavra": "no",
-  "inicio": 14.708,
-  "fim": 14.741
- },
- {
-  "palavra": "inverno.",
-  "inicio": 14.808,
-  "fim": 15.414
- },
- {
-  "palavra": "Em",
-  "inicio": 15.555,
-  "fim": 15.655
- },
- {
-  "palavra": "vinte",
-  "inicio": 15.689,
-  "fim": 15.857
- },
- {
-  "palavra": "e",
-  "inicio": 15.891,
-  "fim": 15.924
- },
- {
-  "palavra": "oito",
-  "inicio": 15.958,
-  "fim": 16.059
- },
- {
-  "palavra": "dias,",
-  "inicio": 16.126,
-  "fim": 16.597
- },
- {
-  "palavra": "a",
-  "inicio": 16.66,
-  "fim": 16.694
- },
- {
-  "palavra": "pedra",
-  "inicio": 16.761,
-  "fim": 16.963
- },
- {
-  "palavra": "chegou",
-  "inicio": 17.03,
-  "fim": 17.299
- },
- {
-  "palavra": "na",
-  "inicio": 17.333,
-  "fim": 17.367
- },
- {
-  "palavra": "Cidade",
-  "inicio": 17.434,
-  "fim": 17.77
- },
- {
-  "palavra": "Proibida.",
-  "inicio": 17.837,
-  "fim": 18.443
- },
- {
-  "palavra": "Engenharia",
-  "inicio": 18.653,
-  "fim": 19.091
+  "palavra": "precisava",
+  "inicio": 7.837,
+  "fim": 8.212
  },
  {
   "palavra": "de",
-  "inicio": 19.158,
-  "fim": 19.225
+  "inicio": 8.28,
+  "fim": 8.417
  },
  {
-  "palavra": "gênio,",
-  "inicio": 19.36,
-  "fim": 19.83
+  "palavra": "mil",
+  "inicio": 8.485,
+  "fim": 8.621
  },
  {
-  "palavra": "igual",
-  "inicio": 19.931,
-  "fim": 20.099
+  "palavra": "e",
+  "inicio": 8.689,
+  "fim": 8.758
  },
  {
-  "palavra": "você.",
-  "inicio": 20.167,
-  "fim": 20.637
+  "palavra": "quinhentos",
+  "inicio": 8.792,
+  "fim": 9.235
  },
  {
-  "palavra": "E",
-  "inicio": 20.751,
-  "fim": 20.785
+  "palavra": "homens.",
+  "inicio": 9.337,
+  "fim": 9.746
+ },
+ {
+  "palavra": "O",
+  "inicio": 9.939,
+  "fim": 9.973
+ },
+ {
+  "palavra": "segredo:",
+  "inicio": 10.007,
+  "fim": 10.62
+ },
+ {
+  "palavra": "estrada",
+  "inicio": 10.757,
+  "fim": 11.029
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.098,
+  "fim": 11.166
+ },
+ {
+  "palavra": "gelo,",
+  "inicio": 11.234,
+  "fim": 11.643
+ },
+ {
+  "palavra": "molhada",
+  "inicio": 11.795,
+  "fim": 12.102
+ },
+ {
+  "palavra": "com",
+  "inicio": 12.17,
+  "fim": 12.307
+ },
+ {
+  "palavra": "água",
+  "inicio": 12.375,
+  "fim": 12.545
+ },
+ {
+  "palavra": "de",
+  "inicio": 12.579,
+  "fim": 12.716
+ },
+ {
+  "palavra": "poço.",
+  "inicio": 12.784,
+  "fim": 13.193
+ },
+ {
+  "palavra": "Aí",
+  "inicio": 13.381,
+  "fim": 13.586
  },
  {
   "palavra": "o",
-  "inicio": 20.829,
-  "fim": 20.874
+  "inicio": 13.62,
+  "fim": 13.654
  },
  {
-  "palavra": "mais",
-  "inicio": 20.919,
-  "fim": 21.121
+  "palavra": "gelo",
+  "inicio": 13.722,
+  "fim": 13.858
  },
  {
-  "palavra": "louco",
-  "inicio": 21.188,
-  "fim": 21.457
+  "palavra": "escorrega:",
+  "inicio": 13.926,
+  "fim": 14.54
+ },
+ {
+  "palavra": "bastaram",
+  "inicio": 14.672,
+  "fim": 14.979
+ },
+ {
+  "palavra": "uns",
+  "inicio": 15.047,
+  "fim": 15.115
+ },
+ {
+  "palavra": "cinquenta",
+  "inicio": 15.184,
+  "fim": 15.593
+ },
+ {
+  "palavra": "homens.",
+  "inicio": 15.661,
+  "fim": 16.206
+ },
+ {
+  "palavra": "O",
+  "inicio": 16.289,
+  "fim": 16.311
+ },
+ {
+  "palavra": "problema",
+  "inicio": 16.334,
+  "fim": 16.743
  },
  {
   "palavra": "é",
-  "inicio": 21.491,
-  "fim": 21.524
+  "inicio": 16.88,
+  "fim": 16.914
  },
  {
   "palavra": "que",
-  "inicio": 21.592,
-  "fim": 21.88
+  "inicio": 16.948,
+  "fim": 17.016
+ },
+ {
+  "palavra": "só",
+  "inicio": 17.084,
+  "fim": 17.221
+ },
+ {
+  "palavra": "dava",
+  "inicio": 17.289,
+  "fim": 17.493
+ },
+ {
+  "palavra": "no",
+  "inicio": 17.528,
+  "fim": 17.562
+ },
+ {
+  "palavra": "inverno.",
+  "inicio": 17.63,
+  "fim": 18.175
+ },
+ {
+  "palavra": "Em",
+  "inicio": 18.367,
+  "fim": 18.47
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 18.538,
+  "fim": 18.742
+ },
+ {
+  "palavra": "e",
+  "inicio": 18.765,
+  "fim": 18.788
+ },
+ {
+  "palavra": "oito",
+  "inicio": 18.811,
+  "fim": 18.947
+ },
+ {
+  "palavra": "dias,",
+  "inicio": 19.015,
+  "fim": 19.492
+ },
+ {
+  "palavra": "a",
+  "inicio": 19.556,
+  "fim": 19.591
+ },
+ {
+  "palavra": "pedra",
+  "inicio": 19.727,
+  "fim": 19.931
+ },
+ {
+  "palavra": "chegou.",
+  "inicio": 19.966,
+  "fim": 20.409
+ },
+ {
+  "palavra": "Engenharia",
+  "inicio": 20.631,
+  "fim": 21.074
+ },
+ {
+  "palavra": "de",
+  "inicio": 21.142,
+  "fim": 21.21
+ },
+ {
+  "palavra": "gênio,",
+  "inicio": 21.347,
+  "fim": 21.824
+ },
+ {
+  "palavra": "igual",
+  "inicio": 21.892,
+  "fim": 22.097
+ },
+ {
+  "palavra": "você.",
+  "inicio": 22.165,
+  "fim": 22.71
+ },
+ {
+  "palavra": "E",
+  "inicio": 22.814,
+  "fim": 22.849
+ },
+ {
+  "palavra": "olha",
+  "inicio": 22.917,
+  "fim": 23.053
+ },
+ {
+  "palavra": "o",
+  "inicio": 23.087,
+  "fim": 23.121
+ },
+ {
+  "palavra": "que",
+  "inicio": 23.144,
+  "fim": 23.166
+ },
+ {
+  "palavra": "eles",
+  "inicio": 23.189,
+  "fim": 23.326
+ },
+ {
+  "palavra": "fizeram:",
+  "inicio": 23.417,
+  "fim": 23.727
  }
 ]

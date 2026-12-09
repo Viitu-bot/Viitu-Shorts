@@ -1,8 +1,7 @@
-# Revisão de português — vd040_pedra_gelo — 09/12 11:36
+# Revisão de português — vd040_pedra_gelo — 09/12 11:51
 
-LEVE — «Roda não aguentava, e no chão eram mil e quinhentos homens.» — Falta artigo no início (soa estilo telegrama, não falado) e a concordância/construção "no chão eram" fica truncada. — Sugestão: «Nenhuma roda aguentava, então precisava de mil e quinhentos homens.»
-
-LEVE — «O segredo: estrada de gelo, com poço pra molhar na frente do trenó.» — O verbo "molhar" está sem objeto (molhar o quê?). — Sugestão: «O segredo: estrada de gelo, molhando a pista na frente do trenó.»
+- LEVE — «Roda não aguentava.» — FRASE QUEBRADA: falta artigo ("A roda") ou determinador, soando robotizado na narração falada — Sugestão: "Nenhuma roda aguentava." ou "A roda não aguentava."
+- LEVE — «Aí o gelo escorrega: bastaram uns cinquenta homens.» — NEXO/GRAMÁTICA: quem escorrega é a pedra no gelo (não o gelo), além do contraste verbal esquisito entre presente ("escorrega") e passado ("bastaram") — Sugestão: "Com a pedra escorregando no gelo, bastavam uns cinquenta homens."
 
 GRAVES: 0
 
