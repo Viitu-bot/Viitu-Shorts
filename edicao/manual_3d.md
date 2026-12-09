@@ -134,3 +134,8 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 - Objeto na mão = posição do osso da mão no mundo (`mundo()`: grupo do personagem × matriz relativa da cena); o gancho mistura âncora ↔ mão.
 - Capacete por cima do cabelo cacheado: cúpula .52/.40/.54 em y 1.0 (unidades do modelo).
 - `remotion/public` precisa de `tex/` e `modelos/` para o still (`viitu.editar` copia; no teste manual copiar antes, senão trava em delayRender "personagem").
+
+### Diário — vd040 pedra no gelo (09/12)
+- Multidão de personagens do canal: um `usePersonagem` + `cloneEsqueleto` (SkeletonUtils) depois de vestir/assinar; cada clone ganha pose própria com `posar`. 28 clones renderizam sem problema.
+- Câmera NUNCA atravessa a multidão: traçar o caminho por fora (x fora das colunas) e conferir em stills; em vídeo vertical, filmar a fila ao longo da profundidade (comboio andando para a câmera), não de lado.
+- Gelo precisa de cor própria (azul #93cdee) e neve sem textura de areia, senão neve e gelo se confundem. Gorro azul com a assinatura: dome ≤ 0,47×0,33×0,49.
