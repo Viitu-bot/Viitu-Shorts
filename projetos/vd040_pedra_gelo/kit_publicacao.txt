@@ -1,13 +1,13 @@
-KIT DE PUBLICAÇÃO — vd040 (sábado 19/12 às 06:00) · tipo 4 (motivo que ninguém conta) · formato por_dentro · CTA = ELOGIO curto (sem pedir inscrição; o final emenda no gancho: "…e o mais louco é que / arrastaram mais de cem toneladas…")
+KIT DE PUBLICAÇÃO — vd040 (sábado 19/12 às 06:00) · tipo 4 (motivo que ninguém conta) · formato por_dentro · CTA = ELOGIO curto (sem pedir inscrição; o final emenda no gancho: "…E olha o que eles fizeram: / levaram uma pedra de cem toneladas…") · roteiro v2 (09/12) com a estrutura nova de contexto + propósito + livro-caixa
 
 PROVA DE VIEWS: 5,69 mi Zack D. Films «How Ice Helped Place Heavy Stones» https://youtube.com/shorts/7WyuUxQSu6s · em PT-BR: lacuna aberta (nenhum Short grande sobre o tema).
 
 1. TÍTULO E DESCRIÇÃO CURTA
 Título: Como arrastaram uma pedra de 100 toneladas? 🧊
-Descrição: Em 1557, uma pedra de mais de 100 toneladas foi arrastada por 70 km até a Cidade Proibida, em Pequim. No chão seco, seriam mais de mil e quinhentos homens. O segredo: uma estrada de gelo e poços para molhar o gelo na frente do trenó. Molhado, o gelo escorrega tanto que bastaram uns cinquenta. O porém: só dava no inverno. Chegou em 28 dias.
-Vídeos: Pavel Danilyuk, ELLUJE, Nadezhda Moryak e Muhammad Junaid (Pexels); DistillVideos (Pixabay). Foto da Cidade Proibida: Pixelflake (Wikimedia Commons, CC BY-SA 3.0). Personagem 3D: "Mini Chibi Kid" por joaobaltieri (CC BY). Animação 3D: Viitu Shorts.
+Descrição: Em 1557, uma pedra de mais de 100 toneladas foi levada por 70 km até o palácio do imperador (a Cidade Proibida), em Pequim. Roda não aguentava esse peso e, no chão, seriam mais de mil e quinhentos homens. O segredo: uma estrada de gelo molhada com água de poço. O problema: só dava no inverno. Em 28 dias, a pedra chegou.
+Vídeos: Pavel Danilyuk, ELLUJE, Nadezhda Moryak, Muhammad Junaid e Abdul basit (Pexels); DistillVideos (Pixabay). Foto da Cidade Proibida: Pixelflake (Wikimedia Commons, CC BY-SA 3.0). Personagem 3D: "Mini Chibi Kid" por joaobaltieri (CC BY). Animação 3D: Viitu Shorts.
 Música: "NES Shooter Music – Map" SketchyLogic (OpenGameArt, CC0).
-Fontes dos fatos: estudo de Jiang Li, Haosheng Chen e Howard Stone (PNAS, 2013) · National Geographic "Ice road moved Forbidden City stones" · Live Science · The Conversation. Os números de homens (1.500 e 50) são cálculos dos pesquisadores.
+Fontes dos fatos: estudo de Jiang Li, Haosheng Chen e Howard Stone (PNAS, 2013) · National Geographic "Ice road moved Forbidden City stones" · Live Science · The Conversation. Os números de homens (1.500 e 50) são cálculos dos pesquisadores; o limite de peso das carroças da época (~86–96 t) é estimativa do estudo.
 
 2. COMENTÁRIO FIXADO
 Por que não era só puxar no gelo seco? 🧊
@@ -23,11 +23,11 @@ D) Flutuando num rio até a cidade
 Explicação: em 1557 usaram uma estrada de gelo e poços para jogar água na frente do trenó; molhado, o gelo escorrega e bastaram cerca de 50 homens em vez de mais de 1.500. Fonte: estudo PNAS 2013 (Li, Chen e Stone) e National Geographic.
 
 4. CAPA
-capa.jpg (o bloco de pedra enorme com os homens do lado, título "100 TONELADAS | NO GELO").
+capa.jpg (o bloco de pedra enorme com os homens do lado, título "100 TONELADAS | SEM GUINDASTE?").
 
 5. AVISOS PARA O DONO
-- Final novo (você pediu em 08/12): "Engenharia de gênio, igual você. E o mais louco é que…" — sem "inscrito do canal / se inscreve". Quem emenda no começo ouve "…o mais louco é que arrastaram mais de cem toneladas de pedra por setenta quilômetros".
-- Não existe clipe livre de homens arrastando pedra: essa parte é o 3D (28 caras do canal puxando no chão, a estrada de gelo e o cara jogando água, só 12 puxando no gelo molhado). Contadores 1.500 e 50 na tela.
-- Cena 7: o clipe é uma máquina de pedreira de hoje carregando o bloco (só ilustra "a pedra chegou"; a voz fala da pedra, não da máquina).
+- Roteiro refeito (09/12), com contexto: o texto agora diz que a pedra era pro palácio do imperador, em Pequim, e por que o jeito normal não servia (roda não aguentava; no chão, 1.500 homens). Troquei o "Mas tem um porém" por "O problema é que só dava no inverno" e o fim por "Engenharia de gênio, igual você. E olha o que eles fizeram:" — quem emenda ouve "…E olha o que eles fizeram: levaram uma pedra de cem toneladas por setenta quilômetros". Sem "inscrito do canal / se inscreve".
+- Não existe clipe livre de homens arrastando pedra: essa parte é o 3D (28 caras do canal puxando no chão, a estrada de gelo e o cara jogando água, só 12 puxando no gelo molhado). Contadores 1.500, 50 e 28 dias na tela.
+- Cena 9: o clipe é uma máquina de pedreira de hoje carregando o bloco (só ilustra "a pedra chegou"; a voz fala da pedra, não da máquina).
 - Direitos: Pexels e Commons com crédito, 3D CC BY (crédito na descrição), música CC0. Não precisa pedir permissão. Sem IA, não precisa marcar "Uso de IA".
-- Teste desta semana: título em forma de pergunta como o vd035/vd036, mas com a prova de escala (100 toneladas / 70 km) logo no gancho.
+- Teste desta semana: (1) título em forma de pergunta com a prova de escala; (2) a virada «O problema é que…» no lugar do «Mas tem um porém» — compare a retenção com os outros vídeos. A pedra de 1557 não tem fonte ligando-a a uma peça específica do palácio, então o vídeo não diz qual.
