@@ -48,6 +48,7 @@ Engenharia de gênio, igual você. E o mais louco é que
 [INÍCIO] No chão, precisava de mil e quinhentos homens.
 [MEIO] O segredo: estrada de gelo e poços pra molhar na frente do trenó. Molhado, o gelo escorrega: bastaram cinquenta caras. Mas tem um porém: só no inverno. Em vinte e oito dias, a pedra chegou na Cidade Proibida.
 [CTA] Engenharia de gênio, igual você. E o mais louco é que (loop → «…o mais louco é que arrastaram mais de cem toneladas de pedra por setenta quilômetros.»; `cta_tipo` = elogio, versão CURTA sem pedir inscrição — dono 08/12: o fim não deve parecer fim)
+[FINAL] (loop → «…E o mais louco é que arrastaram mais de cem toneladas de pedra por setenta quilômetros.»)
 
 ## Marcações
 - impacto_em: "Mas tem" · destaques: pedra, cem toneladas, setenta, gelo, água, poços, cinquenta, inverno, Cidade Proibida

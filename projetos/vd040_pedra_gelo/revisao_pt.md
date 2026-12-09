@@ -1,6 +1,5 @@
-# Revisão de português — vd040_pedra_gelo — 08/12 23:58
+# Revisão de português — vd040_pedra_gelo — 09/12 00:10
 
 OK
-
 GRAVES: 0
 
