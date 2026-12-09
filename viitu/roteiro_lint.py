@@ -35,7 +35,7 @@ MULETAS = ["olha só", "pois é", "ou seja", "basicamente", "na verdade", "é o 
            "meio que", "digamos", "até tenta", "ele até", "sabe?", "veja bem", "então tá"]
 ERROS_PT = {r"\btodo músculo\b": "«todo músculo» não existe: é «musculoso» / «cheio de músculo»",
             r"\bcurto e todo\b": "«curto e todo …» — concordância/estrutura errada"}   # cresce a cada erro de português achado pelo dono
-GATILHOS_MAS = ("mas ", "só que ", "porém", "acontece que", "e o pior", "e o mais")
+GATILHOS_MAS = ("mas ", "só que ", "porém", "acontece que", "e o pior", "e o mais", "o problema é", "o problema:")   # "o problema é que" (dono 09/12, vd040: variar o «Mas tem um porém»)
 
 
 def _voz(md: str) -> list[str]:

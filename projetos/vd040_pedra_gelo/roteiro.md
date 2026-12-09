@@ -14,9 +14,9 @@ Era pro palácio do imperador, em Pequim.
 Roda não aguentava. No chão, precisava de mil e quinhentos homens.
 O segredo: estrada de gelo, molhada com água de poço.
 Aí o gelo escorrega: bastaram uns cinquenta homens.
-Mas tem um porém: só no inverno.
-Vinte e oito dias depois, a pedra chegou.
-Engenharia de gênio, igual você. E o mais louco é que
+O problema é que só dava no inverno.
+Em vinte e oito dias, a pedra chegou.
+Engenharia de gênio, igual você. E olha o que eles fizeram:
 
 ## Entidades
 | Coisa | 1ª menção (batida) | Identidade (batida) | Na tela? |
@@ -34,9 +34,9 @@ Engenharia de gênio, igual você. E o mais louco é que
 | 3 | roda não aguentava; no chão, precisava de 1.500 homens | o jeito óbvio não serve | então como fizeram? | APOSTA | derruba a saída óbvia (roda/chão) |
 | 4 | o segredo: estrada de gelo, molhada com água de poço | o truque | e funciona mesmo? | RESPOSTA | responde "como" |
 | 5 | aí o gelo escorrega: uns cinquenta homens | de 1.500 pra 50 | e a pegadinha? | RESPOSTA/PAYOFF | mostra o tamanho do ganho |
-| 6 | mas tem um porém: só no inverno | o limite: precisa de frio | e a pedra chegou? | MAS | o "só que" do truque |
-| 7 | vinte e oito dias depois, a pedra chegou | o resultado: deu certo | (emenda no gancho) | TWIST | fecha a promessa do gancho |
-| 8 | engenharia de gênio, igual você. E o mais louco é que | elogio curto + frase que não parece fim | (emenda: «o mais louco é que levaram…») | CTA | o gênio é a estrada de gelo; «o mais louco» puxa o gancho |
+| 6 | o problema é que só dava no inverno | o limite: precisa de frio | e a pedra chegou? | MAS | o "só que" do truque |
+| 7 | em vinte e oito dias, a pedra chegou | o resultado: deu certo | (emenda no gancho) | TWIST | fecha a promessa do gancho |
+| 8 | engenharia de gênio, igual você. E olha o que eles fizeram: | elogio curto + frase-gancho que abre a curiosidade e o começo responde | (emenda: «E olha o que eles fizeram: levaram uma pedra de cem toneladas…») | CTA | o gênio é a estrada de gelo; «olha o que eles fizeram» abre a pergunta que o gancho responde |
 
 ## Livro-caixa de dúvidas
 | # | Abre | Fecha | Abertas depois |
@@ -53,9 +53,9 @@ Engenharia de gênio, igual você. E o mais louco é que
 ## Partes
 [GANCHO] Levaram uma pedra de cem toneladas por setenta quilômetros.
 [INÍCIO] Era pro palácio do imperador, em Pequim. Roda não aguentava. No chão, precisava de mil e quinhentos homens.
-[MEIO] O segredo: estrada de gelo, molhada com água de poço. Aí o gelo escorrega: bastaram uns cinquenta homens. Mas tem um porém: só no inverno.
-[FINAL] Vinte e oito dias depois, a pedra chegou.
-[CTA] Engenharia de gênio, igual você. E o mais louco é que (loop → «…o mais louco é que levaram uma pedra de cem toneladas por setenta quilômetros.»; `cta_tipo` = elogio curto, sem pedir inscrição — dono 08/12)
+[MEIO] O segredo: estrada de gelo, molhada com água de poço. Aí o gelo escorrega: bastaram uns cinquenta homens. O problema é que só dava no inverno.
+[FINAL] Em vinte e oito dias, a pedra chegou.
+[CTA] Engenharia de gênio, igual você. E olha o que eles fizeram: (loop → «…E olha o que eles fizeram: levaram uma pedra de cem toneladas por setenta quilômetros.»; `cta_tipo` = elogio curto, sem pedir inscrição — dono 08/12)
 
 ## Fatos (v2, fonte) — ver `fatos.md`
 - Pedra de 1557: ~112 t, 49 m³, 28 dias, ~70 km, da pedreira até Pequim/Cidade Proibida [CONFIRMADO: NatGeo; Scientific American/Nature; LiveScience].
@@ -72,11 +72,11 @@ Engenharia de gênio, igual você. E o mais louco é que
 | 3 | Roda não aguentava. No chão, precisava de mil e quinhentos homens. | peso / impossível | 3D: multidão (28 homens) puxando a pedra no chão seco; contador 1.500 | pedra + multidão |
 | 4 | O segredo: estrada de gelo, molhada com água de poço. | "ahá" | 3D fase gelo (balões ESTRADA DE GELO/POÇO/ÁGUA) | gelo + poço + trenó |
 | 5 | Aí o gelo escorrega: bastaram uns cinquenta homens. | alívio/graça | 3D fase cinquenta (balões ESCORREGA/MOLEZA); contador 50 | pedra deslizando |
-| 6 | Mas tem um porém: só no inverno. | tensão | REAL: gelo/lago congelado; seta no gelo | gelo |
-| 7 | Vinte e oito dias depois, a pedra chegou. | conquista | REAL: palácio em Pequim (outro ângulo) + contador 28 dias | palácio |
-| 8 | Engenharia de gênio, igual você. E o mais louco é que | orgulho / volta ao gancho | REAL do homem puxando trenó (mesmo quadro da cena 1) | trenó |
+| 6 | O problema é que só dava no inverno. | tensão | REAL: gelo/lago congelado; seta no gelo | gelo |
+| 7 | Em vinte e oito dias, a pedra chegou. | conquista | REAL: palácio em Pequim (outro ângulo) + contador 28 dias | palácio |
+| 8 | Engenharia de gênio, igual você. E olha o que eles fizeram: | orgulho / volta ao gancho | REAL do homem puxando trenó (mesmo quadro da cena 1) | trenó |
 
 ## Marcações
-- impacto_em: "Mas tem" · destaques: pedra, cem toneladas, palácio, roda, gelo, poço, cinquenta, inverno, chegou
+- impacto_em: "O problema" · destaques: pedra, cem toneladas, palácio, roda, gelo, poço, cinquenta, inverno, chegou
 - contador: 1.500 (cena 3), 50 (cena 5), 28 dias (cena 7).
 - animação 3D (blocos já prontos em `PedraGelo3D.tsx`): chão → gelo → cinquenta.
