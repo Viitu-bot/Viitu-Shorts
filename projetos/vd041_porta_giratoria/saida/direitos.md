@@ -11,4 +11,4 @@
 
 **RESULTADO:** ✅ liberado (⚠️ = crédito na descrição + pedir permissão)
 
-**Créditos para a descrição:** Modelo 3D da porta giratória: Devden (Sketchfab, CC BY). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: NES Map, SketchyLogic (OpenGameArt, CC0). Animação: Viitu Shorts.
+**Créditos para a descrição:** Modelo 3D da porta giratória: Devden (Sketchfab, CC BY). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: Chiptune Adventures, Juhani Junkala / SubspaceAudio (OpenGameArt, CC0). Animação: Viitu Shorts.
