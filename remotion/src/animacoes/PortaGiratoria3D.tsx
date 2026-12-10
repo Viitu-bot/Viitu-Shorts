@@ -406,6 +406,7 @@ export const PortaGiratoria3D: React.FC<{fase: string; dur: number; eventos: Rec
     if (eventos.interior) { interior = true; fogo = 1; saidaLuz = 1; }
     if (eventos.porta2) porta2 = eventos.porta2 / 100;
     heroi.vis = !!eventos.heroi;
+    if (eventos.frente) heroi = {x: (eventos.hx ?? -35) / 100, z: (eventos.hz ?? 420) / 100, ry: 0, pose: parado(f), vis: true};   // capa: o personagem de frente, entre as duas portas
     if (eventos.extra) extras.push({x: DX + 1.2, z: 3.4, ry: Math.PI, pose: parado(f, 1)});
     if (eventos.elenco) { heroi = {x: -3.3, z: 6, ry: 0, pose: parado(f), vis: true}; for (let i = 0; i < NCLONES; i++) extras.push({x: -2.4 + (i % 7) * 0.8, z: 6 - Math.floor(i / 7) * 1.2, ry: 0, pose: parado(f, i)}); }
   }
@@ -479,7 +480,7 @@ export const PortaGiratoria3D: React.FC<{fase: string; dur: number; eventos: Rec
               {/* marquise do térreo (viseira) */}
               {!topo && <mesh position={[0, baixo + 0.08, 0.55]}><boxGeometry args={[larguraTotal, 0.16, 1.2]} /><meshStandardMaterial color="#44505c" /></mesh>}
               {/* placa da porta comum */}
-              {(saidaLuz || fase === 'teste') && <mesh position={[PX, 2.62, 0.3]}><boxGeometry args={[1.0, 0.36, 0.06]} /><meshStandardMaterial map={saidaTex} emissive="#12b24a" emissiveIntensity={1.2} /></mesh>}
+              {(saidaLuz || (fase === 'teste' && !eventos.frente)) && <mesh position={[PX, 2.62, 0.3]}><boxGeometry args={[1.0, 0.36, 0.06]} /><meshStandardMaterial map={saidaTex} emissive="#12b24a" emissiveIntensity={1.2} /></mesh>}
             </group>
           );
         })()}

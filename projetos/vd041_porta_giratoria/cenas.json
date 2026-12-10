@@ -391,5 +391,11 @@
    },
    "velocidade": 0.04
   }
+ ],
+ "_capa_imagem": "saida/capa_base.png",
+ "_capa_anel": [
+  868,
+  1030,
+  150
  ]
 }

@@ -29,9 +29,9 @@ def _quadro(mp4: Path, t: float) -> Image.Image:
     return im
 
 
-def _seta(d: ImageDraw.ImageDraw, x: float, y: float, r: float) -> None:
+def _seta(d: ImageDraw.ImageDraw, x: float, y: float, r: float, lado_fixo: int | None = None) -> None:
     """Mesma seta do vídeo (Short.tsx SetaMarca): vem da diagonal e a PONTA encosta na borda do alvo."""
-    lado = 1 if x < 420 else -1
+    lado = lado_fixo if lado_fixo else (1 if x < 420 else -1)
     ang = math.radians(315 if lado == 1 else 225)
     dist = r + 12
     px, py = x - math.cos(ang) * dist, y + math.sin(ang) * dist          # ponta
@@ -71,7 +71,10 @@ def _quebrar(t: str) -> list[str]:
 def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float = 1.1) -> Path:
     pasta = RAIZ / "projetos" / projeto
     cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
-    im = _quadro(pasta / "saida" / "cenas" / f"{cena:03d}.mp4", t)
+    if cfg.get("_capa_imagem"):      # vídeo todo em 3D: o clipe de base fica escondido; a capa vem de um quadro do próprio 3D (Remotion still, 1080x1920)
+        im = Image.open(pasta / cfg["_capa_imagem"]).convert("RGB").resize((1080, 1920), Image.LANCZOS)
+    else:
+        im = _quadro(pasta / "saida" / "cenas" / f"{cena:03d}.mp4", t)
     # zoom leve: tira texto queimado e fio de borda do clipe de origem; a seta acompanha o mesmo zoom
     oy = 1920 * 0.55
     im = im.resize((round(1080 * zoom), round(1920 * zoom)), Image.LANCZOS)
@@ -85,8 +88,14 @@ def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float =
     camada = Image.new("RGBA", im.size, (0, 0, 0, 0))
     seta = cfg.get("_capa_seta") or cfg["cenas"][cena].get("seta")       # "_capa_seta": [x, y, r] (anotação: não muda o vídeo) no quadro da capa
     if seta:
-        x, y, r = seta
-        _seta(ImageDraw.Draw(camada), (x - 540) * zoom + 540, (y - oy) * zoom + oy, r * zoom)
+        x, y, r = seta[:3]
+        _seta(ImageDraw.Draw(camada), (x - 540) * zoom + 540, (y - oy) * zoom + oy, r * zoom, seta[3] if len(seta) > 3 else None)
+    anel = cfg.get("_capa_anel")          # [x, y, r] círculo vermelho com borda branca (mesmo do vídeo 3D) no quadro da capa
+    if anel:
+        dd = ImageDraw.Draw(camada)
+        ax, ay, ar = anel
+        dd.ellipse((ax - ar, ay - ar, ax + ar, ay + ar), outline=(255, 255, 255, 255), width=26)
+        dd.ellipse((ax - ar, ay - ar, ax + ar, ay + ar), outline=(255, 42, 42, 255), width=16)
     im = Image.alpha_composite(im.convert("RGBA"), camada).convert("RGB")
     _titulo(im, titulo)
     out = pasta / "capa.jpg"
