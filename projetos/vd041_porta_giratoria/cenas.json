@@ -1,0 +1,334 @@
+{
+ "_versao": "v1 10/12 — TESTE 100% 3D do dono (sem nenhum clipe real; o clipe de cada cena é só a base escondida)",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "giratória",
+  "comum",
+  "ar",
+  "chaminé",
+  "pá",
+  "lenta",
+  "incêndio",
+  "fuga"
+ ],
+ "musica": "jogo_antigo/aventura_descoberta/fase1_aventura_subspaceaudio.mp3",
+ "cta": false,
+ "cta_tipo": "pergunta",
+ "excecao_dono": {
+  "gancho_3d": "dono 10/12: teste de vídeo TODO em 3D (sem clipe real), para postar hoje às 18h e comparar com o vd028"
+ },
+ "protagonista": {
+  "quem": "o personagem do canal (cabeção, boné com a assinatura) tentando entrar no prédio",
+  "chamado": [
+   "você",
+   "ela"
+  ]
+ },
+ "objeto_chave": {
+  "chamado": [
+   "giratória",
+   "comum",
+   "pá",
+   "ar",
+   "prédio"
+  ]
+ },
+ "creditos_descricao": "Modelo 3D da porta giratória: Devden (Sketchfab, CC BY). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: NES Map, SketchyLogic (OpenGameArt, CC0). Animação: Viitu Shorts.",
+ "permissoes": [],
+ "cenas": [
+  {
+   "em": "Toda",
+   "clipe": "pexels_7127382.mp4",
+   "inicio": 1.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rua_cidade",
+   "_parte": "GANCHO",
+   "_sensacao": "estranheza",
+   "_funcao": "3D: fachada com a giratória e a porta comum lado a lado; o personagem do canal entra pela giratória; balão POR QUÊ? em cima da comum",
+   "_mostra": "porta giratória + porta comum",
+   "animacao": {
+    "nome": "portagiratoria3d",
+    "fase": "fachada",
+    "eventos": {
+     "b0": "acaso"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "busca": "revolving glass door turning mechanical",
+      "db": -10,
+      "dur": 2.2,
+      "desc": "a revolving glass door turning"
+     },
+     {
+      "arquivo": "assets/sfx/ding.mp3",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a short bright ding",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Prédio alto",
+   "clipe": "pexels_7127382.mp4",
+   "inicio": 1.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "INÍCIO",
+   "_sensacao": "entendimento",
+   "_funcao": "3D: a câmera sobe e recua mostrando o prédio inteiro; ar frio entra por baixo e sobe (setas azuis → laranja)",
+   "_mostra": "prédio alto + ar",
+   "animacao": {
+    "nome": "portagiratoria3d",
+    "fase": "torre",
+    "eventos": {
+     "b0": "puxa",
+     "b1": "chaminé"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+      "db": -8,
+      "dur": 0.8,
+      "desc": "a swish"
+     },
+     {
+      "busca": "strong wind gust rising upward",
+      "db": -11,
+      "dur": 2.4,
+      "desc": "strong wind rising"
+     },
+     {
+      "arquivo": "assets/sfx/clique.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a short click",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "assets/sfx/clique.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a short click",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "em": "A giratória segura",
+   "clipe": "pexels_7127382.mp4",
+   "inicio": 1.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "escritorio",
+   "_parte": "INÍCIO",
+   "_sensacao": "'ah, faz sentido'",
+   "_funcao": "3D: vista de cima da giratória girando; sempre uma pá fecha o vão; setas de ar batem na pá",
+   "_mostra": "pá da porta giratória",
+   "animacao": {
+    "nome": "portagiratoria3d",
+    "fase": "pas",
+    "eventos": {
+     "b0": "pá"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whip.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a whip swish"
+     },
+     {
+      "busca": "soft air thud blocked pressure",
+      "db": -10,
+      "dur": 1.2,
+      "desc": "a soft thud",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Mas tem",
+   "clipe": "pexels_7127382.mp4",
+   "inicio": 1.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rua_cidade",
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: fila de personagens esperando a giratória, que gira devagar; balão UMA POR VEZ",
+   "_mostra": "porta giratória + fila",
+   "animacao": {
+    "nome": "portagiratoria3d",
+    "fase": "fila",
+    "eventos": {
+     "b0": "lenta"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/clique.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a short click",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Num incêndio",
+   "clipe": "pexels_7127382.mp4",
+   "inicio": 1.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "escritorio",
+   "_parte": "MEIO",
+   "_sensacao": "aperto/humor",
+   "_funcao": "3D: câmera dentro do saguão; chamas ao fundo; a multidão de clones do personagem se amontoa na giratória; balão ENGARRAFOU!",
+   "_mostra": "multidão + porta giratória",
+   "animacao": {
+    "nome": "portagiratoria3d",
+    "fase": "multidao",
+    "eventos": {
+     "b0": "não passa"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+      "db": -8,
+      "dur": 0.8,
+      "desc": "a swish"
+     },
+     {
+      "busca": "crowd panic screaming murmur",
+      "db": -12,
+      "dur": 3.0,
+      "desc": "a panicked crowd"
+     },
+     {
+      "busca": "fire crackling flames",
+      "db": -14,
+      "dur": 3.0,
+      "desc": "fire crackling"
+     },
+     {
+      "arquivo": "assets/sfx/clique.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a short click",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Por isso",
+   "clipe": "pexels_7127382.mp4",
+   "inicio": 1.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "escritorio",
+   "_parte": "FINAL",
+   "_sensacao": "alívio",
+   "_funcao": "3D: câmera dentro olhando a porta comum que abre; a multidão sai correndo por ela; placa SAÍDA acesa; balão SAÍDA DE EMERGÊNCIA",
+   "_mostra": "porta comum + multidão",
+   "animacao": {
+    "nome": "portagiratoria3d",
+    "fase": "saida",
+    "eventos": {
+     "b0": "comum"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whip.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a whip swish"
+     },
+     {
+      "busca": "emergency exit door push bar clack",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "an exit door opening",
+      "evento": "b0"
+     },
+     {
+      "busca": "many footsteps running crowd",
+      "db": -12,
+      "dur": 2.5,
+      "desc": "crowd running footsteps"
+     }
+    ]
+   }
+  },
+  {
+   "em": "E você",
+   "clipe": "pexels_7127382.mp4",
+   "inicio": 1.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rua_cidade",
+   "_parte": "CTA",
+   "_sensacao": "identificação",
+   "_funcao": "3D: o personagem em frente às duas portas, balões GIRATÓRIA? e COMUM?; a câmera volta ao quadro do começo (loop)",
+   "_mostra": "porta giratória + porta comum",
+   "animacao": {
+    "nome": "portagiratoria3d",
+    "fase": "loop",
+    "eventos": {
+     "b0": "giratória",
+     "b1": "comum"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/clique.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a short click",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "assets/sfx/clique.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a short click",
+      "evento": "b1"
+     }
+    ]
+   }
+  }
+ ]
+}

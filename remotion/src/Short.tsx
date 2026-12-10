@@ -46,6 +46,7 @@ import {Trem3D} from './animacoes/Trem3D';
 import {Linha3D} from './animacoes/Linha3D';
 import {Calca3D} from './animacoes/Calca3D';
 import {PedraGelo3D} from './animacoes/PedraGelo3D';
+import {PortaGiratoria3D} from './animacoes/PortaGiratoria3D';
 
 // fonte local (o navegador do render não baixa do Google Fonts atrás do proxy)
 const fontFamily = 'Anton';
@@ -357,6 +358,7 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
           {a.nome === 'linha3d' && <Linha3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'calca3d' && <Calca3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'pedragelo3d' && <PedraGelo3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
+          {a.nome === 'portagiratoria3d' && <PortaGiratoria3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'abrams3d' && <Abrams3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'bola3d' && <Bola3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'prensa3d' && <Prensa3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
