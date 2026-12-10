@@ -29,6 +29,7 @@ const NCLONES = 14;
 const ESC_CLONE = 0.85;
 const ALTURA_TORRE = 90;
 
+type Marca = {w: THREE.Vector3; f0: number; r: number};
 type Pers = NonNullable<ReturnType<typeof usePersonagem>>;
 const prender = (osso: THREE.Bone, obj: THREE.Object3D) => {
   osso.updateWorldMatrix(true, false);
@@ -287,6 +288,7 @@ export const PortaGiratoria3D: React.FC<{fase: string; dur: number; eventos: Rec
   const T = (a: number, b: number, ease = true) => interpolate(u, [a, b], [0, 1], ease ? suave : cl);
   const e = (k: string, d: number) => (eventos[k] !== undefined ? eventos[k] : Math.round(dur * d));
   const baloes: Balao[] = [];
+  const marcas: Marca[] = [];
 
   // ---- estado de cada fase
   let cam: [number, number, number] = [-0.9, 1.7, 14], alvo: [number, number, number] = [-0.9, 1.6, 0];
@@ -324,6 +326,7 @@ export const PortaGiratoria3D: React.FC<{fase: string; dur: number; eventos: Rec
         heroi.ry = Math.PI;
       }
       baloes.push({txt: 'POR QUÊ?', f0: e('b0', 0.62), w: new THREE.Vector3(PX, 2.9, 0.4), cor: 'a', tam: 1.3});
+      if (fase === 'fachada') marcas.push({w: new THREE.Vector3(PX, 1.15, 0.1), f0: e('m0', 0.41), r: 0.7});
     } else {
       // loop: o personagem volta ao lugar do quadro 0 e olha para as duas portas; câmera termina IGUAL ao quadro 0
       omega = W0;
@@ -346,16 +349,17 @@ export const PortaGiratoria3D: React.FC<{fase: string; dur: number; eventos: Rec
     // vista de cima (teto recortado): as pás giram e SEMPRE uma fecha o vão; o ar tenta passar e bate
     topo = true;
     const k = T(0, 1);
-    cam = [DX + 0.001, interpolate(k, [0, 1], [10.5, 8.6]), interpolate(k, [0, 1], [1.0, 0.7])];
+    cam = [DX + 0.001, interpolate(k, [0, 1], [14.0, 11.8]), interpolate(k, [0, 1], [1.0, 0.7])];
     alvo = [DX, 0, 0];
     omega = W0 + k * 1.25 * Math.PI;
     baloes.push({txt: 'PÁ FECHA O VÃO', f0: e('b0', 0.5), w: new THREE.Vector3(DX, 0.3, 1.0), cor: 'a', tam: 1.1});
+    { const Ap = 60 * DEG - ROT - omega; const rr = 0.66; marcas.push({w: new THREE.Vector3(DX + rr * Math.cos(Ap), 2.7, rr * Math.sin(Ap)), f0: e('m0', 0.5), r: 0.8}); }   // a pá amarela (k=0)
     heroi.vis = false;
   } else if (fase === 'fila') {
     // «ela é lenta»: fila de personagens esperando; uma pessoa por vez
     const k = T(0, 1);
-    cam = [interpolate(k, [0, 1], [DX - 7.5, DX - 5.0]), interpolate(k, [0, 1], [2.6, 2.2]), interpolate(k, [0, 1], [9.5, 8.2])];
-    alvo = [DX + 0.3, 1.2, 2.6];
+    cam = [interpolate(k, [0, 1], [DX - 9.5, DX - 7.0]), interpolate(k, [0, 1], [3.6, 3.0]), interpolate(k, [0, 1], [13.0, 11.0])];
+    alvo = [DX + 0.2, 1.3, 3.4];
     omega = W0 + T(0, 1, false) * 0.55 * Math.PI;
     heroi = {x: DX, z: 1.7, ry: Math.PI, pose: caminhar(f, 0, 0.18, 0.2), vis: true};
     for (let i = 0; i < 5; i++) extras.push({x: DX + (i % 2 ? 0.3 : -0.25), z: 3.1 + i * 1.25, ry: Math.PI + (i % 2 ? 0.2 : -0.15), pose: parado(f, i)});
@@ -365,7 +369,7 @@ export const PortaGiratoria3D: React.FC<{fase: string; dur: number; eventos: Rec
     interior = true; fogo = 1;
     const k = T(0, 1);
     cam = [interpolate(k, [0, 1], [DX + 5.6, DX + 4.0]), interpolate(k, [0, 1], [3.6, 3.0]), interpolate(k, [0, 1], [-8.8, -7.2])];
-    alvo = [DX - 0.5, 1.0, -1.6];
+    alvo = [DX + 0.15, 1.0, -1.6];
     omega = W0 + 0.05 * Math.PI + T(0, 1, false) * 0.12 * Math.PI;
     heroi = {x: DX + 0.4, z: -3.2 - Math.sin(f * 0.5) * 0.03, ry: 0, pose: panico(f, 0), vis: true};
     for (let i = 0; i < NCLONES; i++) {
@@ -375,6 +379,7 @@ export const PortaGiratoria3D: React.FC<{fase: string; dur: number; eventos: Rec
       extras.push({x, z: aprox - (lin === 0 || lin === 3 ? 0.25 : 0), ry: Math.sin(i) * 0.25, pose: u < 0.55 ? caminhar(f, i, 0.9, 0.7, 1) : panico(f, i)});
     }
     baloes.push({txt: 'ENGARRAFOU!', f0: e('b0', 0.5), w: new THREE.Vector3(DX, 3.5, -0.5), cor: 'v', tam: 1.3});
+    marcas.push({w: new THREE.Vector3(DX, 1.3, -0.2), f0: e('m0', 0.59), r: 0.85});
   } else if (fase === 'saida') {
     // câmera dentro olhando a porta comum: abre, todo mundo sai por ela; placa de saída acende
     interior = true; fogo = 1; saidaLuz = 1;
@@ -391,6 +396,7 @@ export const PortaGiratoria3D: React.FC<{fase: string; dur: number; eventos: Rec
       extras.push({x, z: zz, ry: Math.atan2(PX - x, 4) * 0.6, pose: caminhar(f, i, 0.9, 0.7, 1)});
     }
     baloes.push({txt: 'SAÍDA DE EMERGÊNCIA', f0: e('b0', 0.35), w: new THREE.Vector3(PX, 3.2, 0.4), cor: 'g', tam: 1.0});
+    marcas.push({w: new THREE.Vector3(PX, 1.2, 0.1), f0: e('m0', 0.5), r: 0.85});
   } else if (fase === 'teste') {
     cam = [(eventos.cx ?? -90) / 100, (eventos.cy ?? 170) / 100, (eventos.cz ?? 1400) / 100];
     alvo = [(eventos.ax ?? -90) / 100, (eventos.ay ?? 160) / 100, (eventos.az ?? 0) / 100];
@@ -542,6 +548,25 @@ export const PortaGiratoria3D: React.FC<{fase: string; dur: number; eventos: Rec
         {topo && <mesh position={[DX, 1.3, 0.5]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[1.78, 1.9, 48]} /><meshBasicMaterial color="#ffd23f" /></mesh>}
       </ThreeCanvas>
       <Baloes lista={baloes} f={f} fps={fps} projeta={projeta} />
+      {/* círculo vermelho no detalhe que a voz cita: desenha-se em 10 quadros e segue o objeto (dono 06/12) */}
+      {marcas.map((m, i) => {
+        if (f < m.f0) return null;
+        const t = Math.min(1, (f - m.f0) / 10);
+        const dirC = new THREE.Vector3(alvo[0] - cam[0], alvo[1] - cam[1], alvo[2] - cam[2]).normalize();
+        const dir = new THREE.Vector3().crossVectors(dirC, new THREE.Vector3(0, 1, 0));
+        const dirD = dir.length() < 0.2 ? new THREE.Vector3(1, 0, 0) : dir.normalize();            // vista de cima: o «lado» é o eixo x
+        const [px, py] = projeta(m.w), [qx, qy] = projeta(m.w.clone().add(dirD.multiplyScalar(m.r)));
+        const R = Math.hypot((qx - px) * width, (qy - py) * height) * (1 + 0.035 * Math.sin(f * 0.5));
+        const C = 2 * Math.PI * R;
+        return (
+          <svg key={i} style={{position: 'absolute', inset: 0, pointerEvents: 'none'}} width={width} height={height} viewBox={`0 0 ${width} ${height}`}>
+            <g transform={`rotate(-90 ${px * width} ${py * height})`} fill="none" strokeLinecap="round">
+              <circle cx={px * width} cy={py * height} r={R} stroke="#ffffff" strokeWidth={19} strokeDasharray={C} strokeDashoffset={C * (1 - t)} />
+              <circle cx={px * width} cy={py * height} r={R} stroke="#ff2a2a" strokeWidth={12} strokeDasharray={C} strokeDashoffset={C * (1 - t)} />
+            </g>
+          </svg>
+        );
+      })}
       <Cinema />
     </div>
   );

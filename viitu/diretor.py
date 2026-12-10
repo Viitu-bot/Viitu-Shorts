@@ -176,7 +176,7 @@ def _cenas(cfg: dict, pal: list[dict], PASTAS_CLIPE: list[Path]) -> tuple[list[s
             if not quem.startswith("protagonista"):
                 err.append(f"{nome}: a voz fala do protagonista («{cita[0]}») e o clipe não diz que mostra ELE — "
                            f'"_quem": "protagonista: <como ele aparece>" ou trocar o clipe (#43: outra pessoa = incoerente).')
-        if c.get("seta") or c.get("marca") or c.get("seta_auto") or c.get("marca_auto"):
+        if c.get("seta") or c.get("marca") or c.get("seta_auto") or c.get("marca_auto") or (c.get("animacao") or {}).get("marca3d"):
             auto = (c.get("seta_auto") or c.get("marca_auto") or {}).get("texto", "") if isinstance(c.get("seta_auto") or c.get("marca_auto"), dict) else ""
             em = f"{c.get('_marca_em', '')} {auto}".lower()
             if not em.strip():
@@ -198,7 +198,8 @@ def _cenas(cfg: dict, pal: list[dict], PASTAS_CLIPE: list[Path]) -> tuple[list[s
                 err.append(f"CENA {n} «{c['em']}»: a voz diz «{cita[0]}» e a cena não declara mostrá-lo "
                            f'("_mostra": "<{cita[0]} visível, onde>") — trocar a imagem por uma que mostre o objeto (imagem literal, 08/12).')
     # círculo/seta vermelha no detalhe (CLAUDE.md "Visual"; dono 06/12: "falta círculos, setas… parece amador")
-    marcas = sum(1 for c in cenas if c.get("marca_auto") or c.get("seta_auto") or c.get("marca") or c.get("seta"))
+    marcas = sum(1 for c in cenas if c.get("marca_auto") or c.get("seta_auto") or c.get("marca") or c.get("seta")
+                 or (c.get("animacao") or {}).get("marca3d"))   # 3D: o anel vermelho é desenhado no próprio componente, seguindo o objeto (dono 10/12, vd041)
     minimo = max(2, round(t1s[-1] / 8))
     if marcas < minimo:
         err.append(f"MARCAS: {marcas} círculo/seta no vídeo (mín. {minimo}: 1 a cada ~8 s). Pôr \"marca_auto\" ou "
