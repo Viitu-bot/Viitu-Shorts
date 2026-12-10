@@ -303,8 +303,8 @@
     "nome": "portagiratoria3d",
     "fase": "loop",
     "eventos": {
-     "b0": "giratória",
-     "b1": "comum"
+     "b0": "barrado",
+     "b1": "sabia"
     },
     "sfx": [
      {

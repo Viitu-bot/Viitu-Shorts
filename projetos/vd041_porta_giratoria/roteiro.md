@@ -15,7 +15,7 @@ A giratória segura: sempre tem uma pá fechando o vão.
 Mas tem um porém: ela é lenta.
 Num incêndio, uma multidão não passa por ela correndo.
 Por isso as normas pedem uma porta comum, só pra fuga.
-E você, vai de giratória ou de comum? Comenta aí, mas lembra que
+E você, que já foi barrado numa dessas, sabia que
 
 ## Entidades
 | Coisa | 1ª menção (batida) | Identidade (batida) | Na tela? |
@@ -34,7 +34,7 @@ E você, vai de giratória ou de comum? Comenta aí, mas lembra que
 | 4 | mas tem um porém: ela é lenta | o limite da giratória | e daí? | MAS | contraria a "solução perfeita" |
 | 5 | num incêndio, uma multidão não passa por ela correndo | o risco real | então o que fazem? | PAYOFF | mostra o tamanho do problema da lentidão |
 | 6 | por isso as normas pedem uma porta comum, só pra fuga | o motivo da porta ao lado | (o espectador se imagina lá) | TWIST | fecha a promessa do gancho |
-| 7 | e você, vai de giratória ou de comum? Comenta aí, mas lembra que | a escolha vira conversa; emenda no gancho | (o espectador responde; emenda: «…lembra que toda porta giratória tem uma comum do lado») | CTA | devolve a escolha ao espectador |
+| 7 | E você, que já foi barrado numa dessas, sabia que | a escolha vira conversa; emenda no gancho | (o espectador responde; emenda: «…sabia que toda porta giratória tem uma comum do lado») | CTA | devolve a escolha ao espectador |
 
 ## Livro-caixa de dúvidas
 | # | Abre | Fecha | Abertas depois |
@@ -52,7 +52,7 @@ E você, vai de giratória ou de comum? Comenta aí, mas lembra que
 [INÍCIO] Prédio alto puxa o ar de fora feito chaminé. A giratória segura: sempre tem uma pá fechando o vão.
 [MEIO] Mas tem um porém: ela é lenta. Num incêndio, uma multidão não passa por ela correndo.
 [FINAL] Por isso as normas pedem uma porta comum, só pra fuga.
-[CTA] E você, vai de giratória ou de comum? Comenta aí, mas lembra que (loop → «…Comenta aí, mas lembra que toda porta giratória tem uma comum do lado.»; `cta_tipo` = pergunta)
+[CTA] E você, que já foi barrado numa dessas, sabia que (loop → «…sabia que toda porta giratória tem uma comum do lado.»; texto do dono 10/12; `cta_tipo` = pergunta)
 
 ## Fatos (fonte) — ver `fatos.md`
 - Efeito chaminé: em prédio alto o ar quente sobe e puxa o ar de fora por baixo; a giratória existe para segurar essa pressão [CONFIRMADO: Energy Vanguard; BuildingGreen; Boon Edam/Constr. Specifier].
@@ -69,7 +69,7 @@ E você, vai de giratória ou de comum? Comenta aí, mas lembra que
 | 4 | Mas tem um porém: ela é lenta. | tensão | 3D: giratória devagar com fila de personagens | porta giratória |
 | 5 | Num incêndio, uma multidão não passa por ela correndo. | aperto/humor | 3D: multidão de personagens apertada na giratória (chama de brinquedo ao fundo, sem fogo realista) | multidão |
 | 6 | Por isso as normas pedem uma porta comum, só pra fuga. | alívio | 3D: a multidão sai pela comum, placa de saída verde | porta comum |
-| 7 | E você, vai de giratória ou de comum? Comenta aí, mas lembra que | identificação | 3D: o personagem diante das duas portas (mesmo quadro da cena 1) | porta giratória + comum |
+| 7 | E você, que já foi barrado numa dessas, sabia que | identificação | 3D: o personagem diante das duas portas (mesmo quadro da cena 1) | porta giratória + comum |
 
 ## Marcações
 - impacto_em: "Mas tem um porém" · destaques: giratória, comum, ar, chaminé, pá, lenta, incêndio, fuga
