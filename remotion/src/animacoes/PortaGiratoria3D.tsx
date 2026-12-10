@@ -56,17 +56,111 @@ const vestirBone = (pers: Pers, ass: THREE.Texture) => {
   cup.add(fx); fx.scale.set(1.012, 1.012, 1.012);
 };
 
-// o personagem do canal + NCLONES clones (esqueleto próprio, mesma roupa e boné)
+// ---- multidão VARIADA (dono 10/12): o personagem do canal é o protagonista; o resto tem roupa, pele, cabelo, chapéu e porte diferentes
+type Var = {camisa: string; calca: string; pele: number; cabelo: string; tipo: 'bone' | 'gorro' | 'cabelo' | 'afro' | 'rabo' | 'careca'; cor: string; sx: number; sy: number};
+const VARIOS: Var[] = [
+  {camisa: '#d6392b', calca: '#2b3a52', pele: 1, cabelo: '#2a1b12', tipo: 'bone', cor: '#2f7fe0', sx: 0.92, sy: 0.9},
+  {camisa: '#2f7fe0', calca: '#1c1c20', pele: 3, cabelo: '#1a1a1a', tipo: 'afro', cor: '#1a1a1a', sx: 1.0, sy: 0.88},
+  {camisa: '#f2a516', calca: '#5b4130', pele: 0, cabelo: '#d9b25a', tipo: 'cabelo', cor: '#d9b25a', sx: 0.9, sy: 0.82},
+  {camisa: '#23a559', calca: '#6e7781', pele: 2, cabelo: '#6b4423', tipo: 'gorro', cor: '#d6392b', sx: 0.95, sy: 0.9},
+  {camisa: '#e9eef2', calca: '#3c4f6b', pele: 4, cabelo: '#9b3b1a', tipo: 'rabo', cor: '#9b3b1a', sx: 0.88, sy: 0.84},
+  {camisa: '#8a3fc4', calca: '#2b3a52', pele: 1, cabelo: '#8d8d8d', tipo: 'careca', cor: '#8d8d8d', sx: 1.08, sy: 0.9},
+  {camisa: '#ef7b1c', calca: '#1c1c20', pele: 3, cabelo: '#2a1b12', tipo: 'bone', cor: '#23a559', sx: 0.9, sy: 0.92},
+  {camisa: '#14a39a', calca: '#8a7a5c', pele: 0, cabelo: '#6b4423', tipo: 'cabelo', cor: '#6b4423', sx: 0.92, sy: 0.8},
+  {camisa: '#e8589b', calca: '#3c4f6b', pele: 2, cabelo: '#1a1a1a', tipo: 'afro', cor: '#2a1b12', sx: 0.95, sy: 0.86},
+  {camisa: '#6b7280', calca: '#2b3a52', pele: 4, cabelo: '#2a1b12', tipo: 'gorro', cor: '#f2a516', sx: 1.04, sy: 0.9},
+  {camisa: '#d6392b', calca: '#5b4130', pele: 1, cabelo: '#d9b25a', tipo: 'rabo', cor: '#d9b25a', sx: 0.86, sy: 0.84},
+  {camisa: '#2f7fe0', calca: '#6e7781', pele: 3, cabelo: '#1a1a1a', tipo: 'bone', cor: '#f2a516', sx: 0.94, sy: 0.9},
+  {camisa: '#23a559', calca: '#1c1c20', pele: 0, cabelo: '#9b3b1a', tipo: 'careca', cor: '#9b3b1a', sx: 1.1, sy: 0.88},
+  {camisa: '#f2a516', calca: '#3c4f6b', pele: 2, cabelo: '#8d8d8d', tipo: 'cabelo', cor: '#8d8d8d', sx: 0.9, sy: 0.82},
+];
+const PELES: [number, number, number][] = [[1, 1, 1], [1.08, 1.16, 1.24], [0.8, 0.74, 0.7], [0.56, 0.48, 0.44], [0.92, 0.86, 0.8]];
+
+// repinta as roupas/pele/cabelo do clone pelo tipo de cada vértice (a malha já tem cor por vértice: camisa e calça escuras, pele morena, tênis branco)
+const repintar = (cena: THREE.Group, hipsY: number, alt: number, v: Var) => {
+  const lin = (hex: string) => { const c = new THREE.Color(hex); return [c.r, c.g, c.b]; };   // linear
+  const camisa = lin(v.camisa), calca = lin(v.calca), cab = lin(v.cabelo), tenis = lin('#e8e8e8');
+  const pele = PELES[v.pele];
+  cena.updateMatrixWorld(true);
+  cena.traverse((o) => {
+    const sm = o as THREE.SkinnedMesh;
+    if (!sm.isSkinnedMesh || !sm.visible || ['Object_38', 'Object_39'].includes(sm.name)) return;
+    const g = sm.geometry.clone(); sm.geometry = g;
+    const col = g.getAttribute('color') as THREE.BufferAttribute | undefined;
+    if (!col) return;
+    const novo = new Float32Array((col.array as Float32Array).length);
+    sm.skeleton.update();
+    const p = new THREE.Vector3();
+    const cabeca = sm.name === 'Object_36';
+    for (let k = 0; k < col.count; k++) {
+      const lr = col.getX(k), lg = col.getY(k), lb = col.getZ(k);
+      const r = 255 * Math.pow(lr, 1 / 2.2), gg = 255 * Math.pow(lg, 1 / 2.2), b = 255 * Math.pow(lb, 1 / 2.2);
+      const lum = (r + gg + b) / 3;
+      sm.getVertexPosition(k, p); sm.localToWorld(p);
+      let out = [lr, lg, lb];
+      if (r > gg && gg > b && r - b > 25 && lum >= 80) out = [Math.min(1, lr * pele[0] ** 2.2), Math.min(1, lg * pele[1] ** 2.2), Math.min(1, lb * pele[2] ** 2.2)];
+      else if (lum < 70) out = cabeca ? cab : (p.y > hipsY + 0.01 * alt ? camisa : calca);
+      else if (lum > 200 && p.y < hipsY * 0.45) out = tenis;
+      novo[k * 3] = out[0]; novo[k * 3 + 1] = out[1]; novo[k * 3 + 2] = out[2];
+    }
+    g.setAttribute('color', new THREE.BufferAttribute(novo, 3));
+  });
+};
+
+// chapéu/cabelo do clone (a cabeça do protagonista continua com o cabelo cacheado, a barba e o boné branco com a assinatura)
+const vestirClone = (c: Pers, ass: THREE.Texture, v: Var) => {
+  const cena = c.cena;
+  cena.updateMatrixWorld(true);
+  const osso = (n: string) => c.ossos.find((o) => o.name.startsWith(n))!;
+  const f = c.alt / 1.126;
+  const oy = osso('Hips_00').getWorldPosition(new THREE.Vector3()).y - 0.236 * f;
+  const P = (x: number, y: number, z = 0.003) => new THREE.Vector3(x * f, y * f + oy, z * f);
+  const mat = (cor: string, rug = 0.7) => new THREE.MeshStandardMaterial({color: cor, roughness: rug});
+  const cabeca = osso('Head_05');
+  const meia = (cor: string, sx: number, sy: number, sz: number, pos: THREE.Vector3) => {
+    const m = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), mat(cor, 0.75));
+    m.scale.set(sx * f, sy * f, sz * f); m.position.copy(pos); prender(cabeca, m); return m;
+  };
+  if (v.tipo === 'bone') {
+    const cup = meia(v.cor, 0.47, 0.33, 0.49, P(0, 1.06, -0.03));
+    const aba = new THREE.Mesh(new THREE.CylinderGeometry(0.4 * f, 0.4 * f, 0.035 * f, 24, 1, false, -Math.PI / 2 - 1.0, 2.0), mat('#222a33', 0.6));
+    aba.position.copy(P(0, 1.07, 0.31)); prender(cabeca, aba);
+    const fx = faixaCapacete(ass, cup.scale.clone(), new THREE.Vector3());
+    cup.add(fx); fx.scale.set(1.012, 1.012, 1.012);
+  } else if (v.tipo === 'gorro') {
+    meia(v.cor, 0.5, 0.42, 0.52, P(0, 1.04, -0.03));
+    const pom = new THREE.Mesh(new THREE.SphereGeometry(0.07 * f, 12, 8), mat('#f4f4f0'));
+    pom.position.copy(P(0, 1.04 + 0.43, -0.03)); prender(cabeca, pom);
+  } else if (v.tipo === 'cabelo') {
+    meia(v.cabelo, 0.5, 0.36, 0.52, P(0, 1.04, -0.03));
+  } else if (v.tipo === 'afro') {
+    const m = new THREE.Mesh(new THREE.SphereGeometry(0.6 * f, 18, 14), mat(v.cabelo, 0.9));
+    m.position.copy(P(0, 1.08, -0.07)); prender(cabeca, m);
+  } else if (v.tipo === 'rabo') {
+    meia(v.cabelo, 0.5, 0.36, 0.52, P(0, 1.04, -0.03));
+    const rb = new THREE.Mesh(new THREE.CapsuleGeometry(0.1 * f, 0.34 * f, 6, 10), mat(v.cabelo, 0.8));
+    rb.position.copy(P(0, 0.84, -0.52)); rb.rotation.x = 0.35; prender(cabeca, rb);
+  }
+};
+
+// o personagem do canal + NCLONES variantes (esqueleto próprio, roupa, pele, cabelo, chapéu e porte diferentes)
 const useElenco = (pers: Pers | null, ass: THREE.Texture | null) => useMemo(() => {
   if (!pers || !ass) return null;
   vestirBone(pers, ass);
   pers.ossos.forEach((b) => b.quaternion.copy(pers.base.get(b)!));
   pers.cena.updateMatrixWorld(true);
-  return Array.from({length: NCLONES}, () => {
+  return Array.from({length: NCLONES}, (_, i) => {
+    const v = VARIOS[i % VARIOS.length];
     const cena = cloneEsqueleto(pers.cena) as THREE.Group;
     const ossos: THREE.Bone[] = [];
     cena.traverse((o) => { if ((o as THREE.Bone).isBone) ossos.push(o as THREE.Bone); (o as THREE.Mesh).frustumCulled = false; });
-    return {cena, ossos, base: new Map(ossos.map((b) => [b, b.quaternion.clone()])), alt: pers.alt} as Pers;
+    ossos.forEach((b) => { [...b.children].filter((ch) => !(ch as THREE.Bone).isBone).forEach((ch) => b.remove(ch)); });   // tira cachos, barba, corrente, lua e boné do protagonista
+    const c = {cena, ossos, base: new Map(ossos.map((b) => [b, b.quaternion.clone()])), alt: pers.alt, esc: [v.sx, v.sy]} as Pers & {esc: number[]};
+    cena.updateMatrixWorld(true);
+    const hipsY = ossos.find((o) => o.name.startsWith('Hips_00'))!.getWorldPosition(new THREE.Vector3()).y;
+    repintar(cena, hipsY, pers.alt, v);
+    vestirClone(c, ass, v);
+    return c;
   });
 }, [pers, ass]);
 
@@ -307,6 +401,7 @@ export const PortaGiratoria3D: React.FC<{fase: string; dur: number; eventos: Rec
     if (eventos.porta2) porta2 = eventos.porta2 / 100;
     heroi.vis = !!eventos.heroi;
     if (eventos.extra) extras.push({x: DX + 1.2, z: 3.4, ry: Math.PI, pose: parado(f, 1)});
+    if (eventos.elenco) { heroi = {x: -3.3, z: 6, ry: 0, pose: parado(f), vis: true}; for (let i = 0; i < NCLONES; i++) extras.push({x: -2.4 + (i % 7) * 0.8, z: 6 - Math.floor(i / 7) * 1.2, ry: 0, pose: parado(f, i)}); }
   }
 
   // câmera com respiração leve
@@ -413,7 +508,7 @@ export const PortaGiratoria3D: React.FC<{fase: string; dur: number; eventos: Rec
 
         {/* gente */}
         {pers && heroi.vis && <group position={[heroi.x, ALTH / 2, heroi.z]} rotation={[0, heroi.ry, 0]}><primitive object={pers.cena} /></group>}
-        {extras.map((x, i) => gente[i] ? <group key={i} position={[x.x, ALTH / 2 * ESC_CLONE, x.z]} rotation={[0, x.ry, 0]} scale={ESC_CLONE}><primitive object={gente[i].cena} /></group> : null)}
+        {extras.map((x, i) => { const g = gente[i] as (Pers & {esc: number[]}) | undefined; if (!g) return null; const [sx, sy] = g.esc; return <group key={i} position={[x.x, ALTH / 2 * ESC_CLONE * sy, x.z]} rotation={[0, x.ry, 0]} scale={[ESC_CLONE * sx, ESC_CLONE * sy, ESC_CLONE * sx]}><primitive object={g.cena} /></group>; })}
 
         {/* ar: frio entra por baixo e sobe (chaminé) */}
         {torre && (() => {

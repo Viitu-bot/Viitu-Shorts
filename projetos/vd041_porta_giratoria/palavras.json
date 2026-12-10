@@ -1,0 +1,342 @@
+[
+ {
+  "palavra": "Toda",
+  "inicio": 0.0,
+  "fim": 0.174
+ },
+ {
+  "palavra": "porta",
+  "inicio": 0.224,
+  "fim": 0.522
+ },
+ {
+  "palavra": "giratória",
+  "inicio": 0.559,
+  "fim": 1.144
+ },
+ {
+  "palavra": "tem",
+  "inicio": 1.193,
+  "fim": 1.367
+ },
+ {
+  "palavra": "uma",
+  "inicio": 1.417,
+  "fim": 1.541
+ },
+ {
+  "palavra": "comum",
+  "inicio": 1.566,
+  "fim": 2.013
+ },
+ {
+  "palavra": "do",
+  "inicio": 2.088,
+  "fim": 2.162
+ },
+ {
+  "palavra": "lado.",
+  "inicio": 2.262,
+  "fim": 2.61
+ },
+ {
+  "palavra": "Não",
+  "inicio": 2.759,
+  "fim": 2.908
+ },
+ {
+  "palavra": "é",
+  "inicio": 2.945,
+  "fim": 2.982
+ },
+ {
+  "palavra": "por",
+  "inicio": 3.057,
+  "fim": 3.132
+ },
+ {
+  "palavra": "acaso.",
+  "inicio": 3.206,
+  "fim": 3.653
+ },
+ {
+  "palavra": "Prédio",
+  "inicio": 3.853,
+  "fim": 4.225
+ },
+ {
+  "palavra": "alto",
+  "inicio": 4.375,
+  "fim": 4.524
+ },
+ {
+  "palavra": "puxa",
+  "inicio": 4.598,
+  "fim": 4.896
+ },
+ {
+  "palavra": "o",
+  "inicio": 4.934,
+  "fim": 4.971
+ },
+ {
+  "palavra": "ar",
+  "inicio": 5.046,
+  "fim": 5.12
+ },
+ {
+  "palavra": "de",
+  "inicio": 5.157,
+  "fim": 5.195
+ },
+ {
+  "palavra": "fora",
+  "inicio": 5.344,
+  "fim": 5.568
+ },
+ {
+  "palavra": "feito",
+  "inicio": 5.642,
+  "fim": 5.866
+ },
+ {
+  "palavra": "chaminé.",
+  "inicio": 5.94,
+  "fim": 6.388
+ },
+ {
+  "palavra": "A",
+  "inicio": 6.627,
+  "fim": 6.701
+ },
+ {
+  "palavra": "giratória",
+  "inicio": 6.776,
+  "fim": 7.298
+ },
+ {
+  "palavra": "segura:",
+  "inicio": 7.372,
+  "fim": 8.043
+ },
+ {
+  "palavra": "sempre",
+  "inicio": 8.118,
+  "fim": 8.491
+ },
+ {
+  "palavra": "tem",
+  "inicio": 8.565,
+  "fim": 8.64
+ },
+ {
+  "palavra": "uma",
+  "inicio": 8.715,
+  "fim": 8.789
+ },
+ {
+  "palavra": "pá",
+  "inicio": 8.864,
+  "fim": 9.013
+ },
+ {
+  "palavra": "fechando",
+  "inicio": 9.087,
+  "fim": 9.386
+ },
+ {
+  "palavra": "o",
+  "inicio": 9.423,
+  "fim": 9.46
+ },
+ {
+  "palavra": "vão.",
+  "inicio": 9.497,
+  "fim": 9.908
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 10.174,
+  "fim": 10.36
+ },
+ {
+  "palavra": "tem",
+  "inicio": 10.435,
+  "fim": 10.584
+ },
+ {
+  "palavra": "um",
+  "inicio": 10.621,
+  "fim": 10.659
+ },
+ {
+  "palavra": "porém:",
+  "inicio": 10.733,
+  "fim": 11.33
+ },
+ {
+  "palavra": "ela",
+  "inicio": 11.404,
+  "fim": 11.479
+ },
+ {
+  "palavra": "é",
+  "inicio": 11.553,
+  "fim": 11.628
+ },
+ {
+  "palavra": "lenta.",
+  "inicio": 11.702,
+  "fim": 12.262
+ },
+ {
+  "palavra": "Num",
+  "inicio": 12.423,
+  "fim": 12.573
+ },
+ {
+  "palavra": "incêndio,",
+  "inicio": 12.722,
+  "fim": 13.244
+ },
+ {
+  "palavra": "uma",
+  "inicio": 13.318,
+  "fim": 13.393
+ },
+ {
+  "palavra": "multidão",
+  "inicio": 13.467,
+  "fim": 13.915
+ },
+ {
+  "palavra": "não",
+  "inicio": 13.952,
+  "fim": 14.213
+ },
+ {
+  "palavra": "passa",
+  "inicio": 14.325,
+  "fim": 14.511
+ },
+ {
+  "palavra": "por",
+  "inicio": 14.586,
+  "fim": 14.66
+ },
+ {
+  "palavra": "ela",
+  "inicio": 14.735,
+  "fim": 14.809
+ },
+ {
+  "palavra": "correndo.",
+  "inicio": 14.884,
+  "fim": 15.48
+ },
+ {
+  "palavra": "Por",
+  "inicio": 15.588,
+  "fim": 15.625
+ },
+ {
+  "palavra": "isso",
+  "inicio": 15.7,
+  "fim": 15.886
+ },
+ {
+  "palavra": "as",
+  "inicio": 15.923,
+  "fim": 15.998
+ },
+ {
+  "palavra": "normas",
+  "inicio": 16.072,
+  "fim": 16.445
+ },
+ {
+  "palavra": "pedem",
+  "inicio": 16.52,
+  "fim": 16.669
+ },
+ {
+  "palavra": "uma",
+  "inicio": 16.743,
+  "fim": 16.893
+ },
+ {
+  "palavra": "porta",
+  "inicio": 17.004,
+  "fim": 17.191
+ },
+ {
+  "palavra": "comum,",
+  "inicio": 17.303,
+  "fim": 17.787
+ },
+ {
+  "palavra": "só",
+  "inicio": 17.862,
+  "fim": 17.936
+ },
+ {
+  "palavra": "pra",
+  "inicio": 18.011,
+  "fim": 18.086
+ },
+ {
+  "palavra": "fuga.",
+  "inicio": 18.235,
+  "fim": 18.757
+ },
+ {
+  "palavra": "E",
+  "inicio": 18.782,
+  "fim": 18.806
+ },
+ {
+  "palavra": "você,",
+  "inicio": 18.831,
+  "fim": 19.353
+ },
+ {
+  "palavra": "que",
+  "inicio": 19.39,
+  "fim": 19.428
+ },
+ {
+  "palavra": "já",
+  "inicio": 19.502,
+  "fim": 19.577
+ },
+ {
+  "palavra": "foi",
+  "inicio": 19.651,
+  "fim": 19.726
+ },
+ {
+  "palavra": "barrado",
+  "inicio": 19.8,
+  "fim": 20.173
+ },
+ {
+  "palavra": "numa",
+  "inicio": 20.248,
+  "fim": 20.397
+ },
+ {
+  "palavra": "dessas,",
+  "inicio": 20.546,
+  "fim": 20.993
+ },
+ {
+  "palavra": "sabia",
+  "inicio": 21.068,
+  "fim": 21.441
+ },
+ {
+  "palavra": "que",
+  "inicio": 21.515,
+  "fim": 21.927
+ }
+]
