@@ -1438,5 +1438,37 @@
    "a fast whoosh",
    "a stick swung fast through the air"
   ]
+ },
+ "ding.mp3|1796559265901118441|a short bright ding": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a triangle hit",
+   "a glass ting"
+  ]
+ },
+ "clique.mp3|1796559265901118441|a short click": {
+  "verdict": "no match",
+  "z": 1.5,
+  "parece": [
+   "a can opening",
+   "a kalimba note"
+  ]
+ },
+ "swish_pano.mp3|1796559618581062018|a swish": {
+  "verdict": "no match",
+  "z": 1.9,
+  "parece": [
+   "cloth whipping through the air",
+   "an apple falling on grass"
+  ]
+ },
+ "whip.mp3|1796559265909118441|a whip swish": {
+  "verdict": "no match",
+  "z": 1.4,
+  "parece": [
+   "a can opening",
+   "a wooden block hit"
+  ]
  }
 }

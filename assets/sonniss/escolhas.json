@@ -633,5 +633,40 @@
   "id": 6285,
   "nome": "Sound Design Tiedemann - Metal Gears Cast Iron/inner_cogwheel_turning_long_upwards_screeching_Rode_NTG2_17.mp3",
   "nota": 0.436
+ },
+ "revolving glass door turning mechanical": {
+  "id": 2376,
+  "nome": "Eiravaein Works - Outward Inversion/OutwardInversion,contactmic,BB,garagedoor,operate,mechanical,open,door,panel,boomy,full.mp3",
+  "nota": 0.673
+ },
+ "strong wind gust rising upward": {
+  "id": 3371,
+  "nome": "Borys Peter - Blowing winds/wind blowing mike v1.mp3",
+  "nota": 0.235
+ },
+ "soft air thud blocked pressure": {
+  "id": 3306,
+  "nome": "Baxter Audio - IMPACT/10 Hit Deep Thud.mp3",
+  "nota": 0.621
+ },
+ "crowd panic screaming murmur": {
+  "id": 5107,
+  "nome": "Sonic Bat - Soccer Stadium Ambience/SBssa_Crowd Chanting 019.mp3",
+  "nota": 0.755
+ },
+ "fire crackling flames": {
+  "id": 6310,
+  "nome": "Stefano Cremona - Pure Nature Ambiences/Campfire.mp3",
+  "nota": 0.222
+ },
+ "emergency exit door push bar clack": {
+  "id": 5908,
+  "nome": "Justsoundeffects - Doors/DOORKnck-INT_Glass Frontdoor Knock_JSE_DO_Distance Mono.mp3",
+  "nota": 0.426
+ },
+ "many footsteps running crowd": {
+  "id": 5480,
+  "nome": "Wav Junction Sound Effects - Footsteps/0002_Footsteps_Walking_Crusty_Snow_Male_Shoes_Normal_Pace.mp3",
+  "nota": 0.245
  }
 }

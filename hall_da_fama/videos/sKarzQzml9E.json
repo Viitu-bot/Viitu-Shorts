@@ -1,0 +1,148 @@
+{
+ "meta": {
+  "id": "sKarzQzml9E",
+  "link": "https://youtube.com/shorts/sKarzQzml9E",
+  "titulo": "Como uma ponte sustenta tanto peso sem cair?",
+  "canal": "Desmontando o Mundo",
+  "handle": "@desmontandoomundo",
+  "inscritos_canal": 600000,
+  "publicado": "2026-10-25T10:05",
+  "duracao_s": 105,
+  "views": 9513474,
+  "likes": 245441,
+  "comentarios": 4676,
+  "origem": "enviado pelo dono (10/12: jeito de animar 3D)"
+ },
+ "raiox": {
+  "duracao_s": 105,
+  "gancho": {
+   "frase_falada": "Se você quer chegar até alguém do outro lado de um rio...",
+   "o_que_aparece_no_frame_0": "Personagem 3D estilo low-poly segurando flores e acenando para uma personagem do outro lado do rio.",
+   "texto_na_tela": "Quer",
+   "por_que_prende": "Apresenta um objetivo claro e romântico em um ambiente de jogo 3D, despertando curiosidade sobre como ele vai atravessar."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:07",
+    "funcao": "gancho",
+    "narracao": "Se você quer chegar até alguém do outro lado de um rio, o jeito mais simples é derrubar uma árvore.",
+    "imagem": "Personagem derruba uma árvore para fazer uma viga simples."
+   },
+   {
+    "inicio": "00:08",
+    "fim": "00:16",
+    "funcao": "explicacao",
+    "narracao": "Mas quanto mais comprida a viga, mais ela enverga no meio... ela racha e quebra.",
+    "imagem": "Demonstração física de tensão e falha da viga com filtro preto e branco no erro."
+   },
+   {
+    "inicio": "00:17",
+    "fim": "00:38",
+    "funcao": "desmistificacao",
+    "narracao": "Então você finca colunas... mas a correnteza vai cavando a areia... você crava estacas de concreto.",
+    "imagem": "Evolução da engenharia: pilares e depois fundações profundas (estacas)."
+   },
+   {
+    "inicio": "00:39",
+    "fim": "00:59",
+    "funcao": "virada",
+    "narracao": "Mas os pilares fecham a passagem e um barco bate neles... você tira os pilares e faz uma ponte pênsil.",
+    "imagem": "Conflito com navegação e transição para o modelo de ponte suspensa."
+   },
+   {
+    "inicio": "01:00",
+    "fim": "01:32",
+    "funcao": "explicacao",
+    "narracao": "Aí você estica os cabos... coloca a treliça para o vento passar... e a junta de dilatação.",
+    "imagem": "Detalhes técnicos finais: ancoragem, treliças contra vento e dentes de aço para calor."
+   },
+   {
+    "inicio": "01:33",
+    "fim": "01:45",
+    "funcao": "cta",
+    "narracao": "Parabéns, você construiu uma ponte. Quer fazer um vídeo assim? Comente 'QUERO DESMONTAR'.",
+    "imagem": "Personagens se encontram, comemoração com corações e texto de CTA."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:05",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:15",
+    "tipo": "zoom"
+   },
+   {
+    "tempo": "00:16",
+    "tipo": "transicao (rewind)"
+   },
+   {
+    "tempo": "00:43",
+    "tipo": "transicao (rewind)"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:12",
+    "efeito": "seta e ponto vermelho",
+    "em_qual_palavra": "enverga",
+    "para_que": "Indicar o ponto de estresse físico na estrutura."
+   },
+   {
+    "tempo": "00:15",
+    "efeito": "filtro preto e branco",
+    "em_qual_palavra": "quebra",
+    "para_que": "Sinalizar falha ou 'game over' na tentativa."
+   },
+   {
+    "tempo": "01:25",
+    "efeito": "termômetro animado",
+    "em_qual_palavra": "calor",
+    "para_que": "Ilustrar a variação de temperatura afetando o metal."
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:05",
+    "som": "crash/madeira quebrando",
+    "momento": "Árvore caindo."
+   },
+   {
+    "tempo": "00:15",
+    "som": "fail sound (trompete)",
+    "momento": "Ponte quebrando e personagem caindo."
+   },
+   {
+    "tempo": "00:18",
+    "som": "pop/construção",
+    "momento": "Pilares aparecendo no rio."
+   },
+   {
+    "tempo": "01:35",
+    "som": "tuc-tuc",
+    "momento": "Carro passando pela junta de dilatação."
+   }
+  ],
+  "musica": "Trilha sonora estilo 'infantil/educativa' animada, com ritmo constante, volume baixo para não sobrepor a narração.",
+  "legenda": {
+   "estilo": "Texto em negrito, fonte sem serifa, branca com borda preta.",
+   "posicao": "Centralizada na parte inferior.",
+   "palavras_por_vez": 1,
+   "cores": "Branco com destaque amarelo em palavras-chave."
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 2.5,
+   "observacao": "O ritmo é acelerado para manter a retenção, alternando entre o problema (lento/falha) e a solução (rápido/sucesso)."
+  },
+  "cta": "Comente 'QUERO DESMONTAR' para receber informações sobre como criar vídeos similares.",
+  "loop": "O vídeo termina com o nome do canal 'Desmontando o Mundo', que se conecta visualmente com o estilo de introdução de novos vídeos do mesmo criador.",
+  "origem_das_imagens": "Animação 3D original proprietária, estilo 'Hypercasual Game' ou simulador de física.",
+  "licoes_para_copiar": [
+   "Estrutura de Storytelling: Problema -> Tentativa -> Falha -> Explicação Técnica -> Solução.",
+   "Uso de efeitos visuais (setas, cores, B&W) para explicar conceitos complexos de engenharia de forma visual.",
+   "Engajamento via comentário específico ('QUERO DESMONTAR') para filtrar leads interessados."
+  ]
+ }
+}

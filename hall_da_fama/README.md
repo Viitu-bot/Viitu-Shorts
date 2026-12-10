@@ -7,6 +7,7 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 | views | likes/view | dur | s/cena | canal | título | origem |
 |---|---|---|---|---|---|---|
 | 13,567,387 | 1.6% | 36s | 4.5 | A vida é uma maravilha | [Como limpam as bolas de handebol 🤾‍♂️🟢](https://youtube.com/shorts/-BdJOVqSQCQ) | top viral do canal |
+| 9,513,474 | 2.6% | 105s | 2.5 | Desmontando o Mundo | [Como uma ponte sustenta tanto peso sem cair?](https://youtube.com/shorts/sKarzQzml9E) | enviado pelo dono (10/12: jeito de animar 3D) |
 | 9,456,053 | 1.8% | 67s | 3.4 | A vida é uma maravilha | [O que se esconde na boca da tartaruga 🐢](https://youtube.com/shorts/u26wiEyCHDg) | top viral do canal |
 | 8,304,772 | 1.4% | 25s | 2.7 | KSO Descobre | [Essas portas não são pequenas à toa! 😳 #curiosidades #africa #lugares](https://youtube.com/shorts/JsKK1c--rcQ) | top do canal @ksodescobre |
 | 3,832,533 | 1.8% | 31s | 2.1 | KSO Descobre | [Ser militar na Índia só é possível se passar nesse teste 😳 #curiosidades #india #lugares](https://youtube.com/shorts/BtxtZUmFLMI) | top do canal @ksodescobre |
@@ -23,13 +24,13 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 
 ## 📊 Lições consolidadas (calculadas sobre todos os vídeos do Hall)
 
-- Vídeos analisados: **14**
-- **Seta vermelha no frame 0:** 11/14 (78%) · círculo em algum momento: 5/14
+- Vídeos analisados: **15**
+- **Seta vermelha no frame 0:** 11/15 (73%) · círculo em algum momento: 5/15
 - **Ritmo:** mediana de **2.5 s por cena**
 - **Legenda — posição:** centro-inferior (6), centro inferior (3), centro da tela (2), centro da tela / centro inferior (1)
-- **Legenda — palavras por vez:** 1 (13), 2 (1)
+- **Legenda — palavras por vez:** 1 (14), 2 (1)
 - **Efeitos visuais mais usados:** texto animado (10), seta (10), zoom rápido (3), seta animada vermelha (3), círculo (3), seta animada (2), círculo vermelho animado (2), seta vermelha animada (2), zoom (1), câmera lenta/close-up macro (1)
-- **Sons mais usados:** woosh (8), pop (5), ding (3), whoosh (3), woosh suave (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
+- **Sons mais usados:** woosh (8), pop (6), ding (3), whoosh (3), woosh suave (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
 
 ## 🎵 Músicas observadas
 
@@ -44,6 +45,7 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - **De Bico Aberto** — Trilha sonora instrumental rítmica e moderna em segundo plano, volume moderado deixando a narração bem clara e destacada.
 - **A vida é uma maravilha** — Trilha sonora eletrônica/ambiente sutil com batida progressiva, mantida em volume baixo para dar total destaque à clareza da locução.
 - **A vida é uma maravilha** — Trilha de suspense/curiosidade tecnológica, volume baixo para priorizar a narração clara.
+- **Desmontando o Mundo** — Trilha sonora estilo 'infantil/educativa' animada, com ritmo constante, volume baixo para não sobrepor a narração.
 - **A vida é uma maravilha** — Trilha de suspense leve e curiosidade, volume baixo para priorizar a voz.
 - **A vida é uma maravilha** — Trilha sonora ambiente misteriosa, tensa e científica em volume moderado, mantendo a voz em primeiro plano com clareza.
 - **Andre Shorts Br** — Trilha sonora calma, acústica e curiosa em segundo plano, mantida em volume suave sem competir com a locução.
@@ -54,6 +56,11 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - Explorar conteúdos satisfatórios (ASMR visual/limpeza) de nichos esportivos pouco conhecidos do grande público.
 - Usar o gancho que contrapõe uma cena curiosa (bola preta na trave) com a explicação do que é no primeiro segundo.
 - Manter os ruídos táteis reais do vídeo original bem audíveis sob a narração para aumentar a sensação de satisfação.
+
+**Como uma ponte sustenta tanto peso sem cair?** (Desmontando o Mundo)
+- Estrutura de Storytelling: Problema -> Tentativa -> Falha -> Explicação Técnica -> Solução.
+- Uso de efeitos visuais (setas, cores, B&W) para explicar conceitos complexos de engenharia de forma visual.
+- Engajamento via comentário específico ('QUERO DESMONTAR') para filtrar leads interessados.
 
 **O que se esconde na boca da tartaruga 🐢** (A vida é uma maravilha)
 - Iniciar o vídeo com um aviso imperativo de 'nunca faça isso' acompanhado de uma ação física imediata para retenção nos primeiros 2 segundos.
