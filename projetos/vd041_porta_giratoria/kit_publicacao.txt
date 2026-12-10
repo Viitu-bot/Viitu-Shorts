@@ -1,0 +1,33 @@
+KIT DE PUBLICAÇÃO — vd041 (quinta 10/12 às 18:00) · TESTE 100% 3D (dono 10/12, para comparar com o vd028) · tipo 4 (motivo que ninguém conta) · formato por_dentro · CTA = PERGUNTA («E você, que já foi barrado numa dessas, sabia que…» → emenda: «…toda porta giratória tem uma comum do lado»)
+
+PROVA DE VIEWS: 11,78 mi Zack D. Films «Why Revolving Doors Have Side Doors 🤔» https://youtube.com/shorts/8R9-se0PJmQ (conferido pela API) · busca BR «porta giratória» nota 84/100.
+
+1. TÍTULO E DESCRIÇÃO CURTA
+Título: Por que a porta giratória tem uma porta comum do lado? 🚪
+Descrição: Toda porta giratória tem uma comum do lado, e não é por acaso. Prédio alto puxa o ar de fora feito chaminé; a giratória segura isso, porque sempre tem uma pá fechando o vão. Só que ela é lenta: num incêndio, uma multidão não passa por ela correndo. Por isso as normas pedem uma porta comum só pra fuga (os códigos que conferi são dos EUA).
+Créditos: Modelo 3D da porta giratória: "Revolving Door" por Devden (Sketchfab, CC BY). Personagem 3D: "Mini Chibi Kid" por joaobaltieri (CC BY). Animação 3D: Viitu Shorts.
+Música: "Chiptune Adventures" Juhani Junkala / SubspaceAudio (OpenGameArt, CC0).
+Fontes dos fatos: Energy Vanguard (história da porta giratória e efeito chaminé) · BuildingGreen · Boon Edam / Construction Specifier («The Ins and Outs of Revolving Doors») · Hackaday · idighardware (exigência de saída ao lado nos códigos dos EUA, IBC/ANSI).
+
+2. COMENTÁRIO FIXADO
+Dá pra fugir pela giratória no sufoco? 🚪
+Algumas têm pás que dobram em emergência, mas a abertura continua pequena. Por isso os códigos de construção dos EUA exigem a porta comum do lado. A regra daqui do Brasil eu não conferi, então o vídeo fala só em «as normas».
+E você, já ficou preso numa dessas? 👇
+
+3. POST DE TRIVIA (aba Comunidade) — enquete
+Por que quase toda porta giratória tem uma porta comum do lado?
+A) Só pra deixar a fachada mais bonita
+B) Pra servir de saída de emergência rápida  ✅ (correta)
+C) Pra o ar quente do prédio sair mais rápido
+D) Porque a giratória quebra com muita frequência
+Explicação: a giratória é lenta e estreita para uma multidão fugir; os códigos de construção dos EUA (IBC/ANSI) exigem uma porta de abrir ao lado. Fontes: Construction Specifier, Boon Edam, idighardware.
+
+4. CAPA
+capa.jpg (a porta giratória com a porta comum do lado, título «PORTA AO LADO | POR QUÊ?»).
+
+5. AVISOS PARA O DONO
+- É um TESTE: 100% 3D, sem nenhum clipe real. Não muda nenhuma regra do canal; compare retenção e views em 48 h com o vd028 (buraco da Terra, com animação 2D).
+- O roteiro final é o que você pediu: o fim é «E você, que já foi barrado numa dessas, sabia que». Troquei «na porta giratória» por «numa dessas» porque a trava do loop barrou a repetição de «porta giratória» na emenda com o começo.
+- A regra da porta comum do lado está confirmada para os EUA (IBC/ANSI). No Brasil não conferi: por isso a voz diz «as normas» e o kit avisa. Não afirmei números de economia de energia.
+- A multidão agora tem pessoas diferentes (pele, roupa, cabelo, chapéu e tamanho); o personagem do canal (boné branco com a assinatura, cabelo cacheado, roupa preta) é o único igual em todas as cenas.
+- Direitos: modelo da porta CC BY (crédito na descrição), personagem CC BY, música CC0. Sem IA, não precisa marcar «Uso de IA».

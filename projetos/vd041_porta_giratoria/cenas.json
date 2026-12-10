@@ -42,7 +42,7 @@
   {
    "em": "Toda",
    "clipe": "pexels_7127382.mp4",
-   "inicio": 1.0,
+   "inicio": 12.0,
    "manter": true,
    "som_original": false,
    "revisao": "manual",
@@ -55,7 +55,8 @@
     "nome": "portagiratoria3d",
     "fase": "fachada",
     "eventos": {
-     "b0": "acaso"
+     "b0": "Não",
+     "m0": "comum"
     },
     "sfx": [
      {
@@ -76,14 +77,33 @@
       "dur": 0.6,
       "desc": "a short bright ding",
       "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a scroll wheel tick",
+      "evento": "m0"
      }
-    ]
-   }
+    ],
+    "cortes": [
+     {
+      "em": "Não é",
+      "zoom": 1.15,
+      "foco": [
+       0.5,
+       0.5
+      ]
+     }
+    ],
+    "marca3d": true
+   },
+   "_marca_em": "a porta comum do lado da giratória"
   },
   {
    "em": "Prédio alto",
    "clipe": "pexels_7127382.mp4",
-   "inicio": 1.0,
+   "inicio": 12.0,
    "manter": true,
    "som_original": false,
    "revisao": "manual",
@@ -97,14 +117,14 @@
     "fase": "torre",
     "eventos": {
      "b0": "puxa",
-     "b1": "chaminé"
+     "b1": "feito"
     },
     "sfx": [
      {
       "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
       "db": -8,
       "dur": 0.8,
-      "desc": "a swish"
+      "desc": "a soft cloth swish"
      },
      {
       "busca": "strong wind gust rising upward",
@@ -113,17 +133,17 @@
       "desc": "strong wind rising"
      },
      {
-      "arquivo": "assets/sfx/clique.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
       "db": -9,
       "dur": 0.4,
-      "desc": "a short click",
+      "desc": "a scroll wheel tick",
       "evento": "b0"
      },
      {
-      "arquivo": "assets/sfx/clique.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
       "db": -9,
       "dur": 0.4,
-      "desc": "a short click",
+      "desc": "a scroll wheel tick",
       "evento": "b1"
      }
     ]
@@ -132,7 +152,7 @@
   {
    "em": "A giratória segura",
    "clipe": "pexels_7127382.mp4",
-   "inicio": 1.0,
+   "inicio": 12.0,
    "manter": true,
    "som_original": false,
    "revisao": "manual",
@@ -145,14 +165,15 @@
     "nome": "portagiratoria3d",
     "fase": "pas",
     "eventos": {
-     "b0": "pá"
+     "b0": "pá",
+     "m0": "fechando"
     },
     "sfx": [
      {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whip.mp3",
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
       "db": -9,
       "dur": 0.7,
-      "desc": "a whip swish"
+      "desc": "a soft cloth swish"
      },
      {
       "busca": "soft air thud blocked pressure",
@@ -160,14 +181,33 @@
       "dur": 1.2,
       "desc": "a soft thud",
       "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a scroll wheel tick",
+      "evento": "m0"
      }
-    ]
-   }
+    ],
+    "cortes": [
+     {
+      "em": "sempre tem",
+      "zoom": 1.15,
+      "foco": [
+       0.5,
+       0.5
+      ]
+     }
+    ],
+    "marca3d": true
+   },
+   "_marca_em": "a pá da giratória que fecha o vão"
   },
   {
    "em": "Mas tem",
    "clipe": "pexels_7127382.mp4",
-   "inicio": 1.0,
+   "inicio": 12.0,
    "manter": true,
    "som_original": false,
    "revisao": "manual",
@@ -180,7 +220,7 @@
     "nome": "portagiratoria3d",
     "fase": "fila",
     "eventos": {
-     "b0": "lenta"
+     "b0": "ela"
     },
     "sfx": [
      {
@@ -190,10 +230,10 @@
       "desc": "a deep cinematic whoosh"
      },
      {
-      "arquivo": "assets/sfx/clique.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
       "db": -9,
       "dur": 0.4,
-      "desc": "a short click",
+      "desc": "a scroll wheel tick",
       "evento": "b0"
      }
     ]
@@ -202,7 +242,7 @@
   {
    "em": "Num incêndio",
    "clipe": "pexels_7127382.mp4",
-   "inicio": 1.0,
+   "inicio": 12.0,
    "manter": true,
    "som_original": false,
    "revisao": "manual",
@@ -215,14 +255,15 @@
     "nome": "portagiratoria3d",
     "fase": "multidao",
     "eventos": {
-     "b0": "não passa"
+     "b0": "não passa",
+     "m0": "passa"
     },
     "sfx": [
      {
       "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
       "db": -8,
       "dur": 0.8,
-      "desc": "a swish"
+      "desc": "a soft cloth swish"
      },
      {
       "busca": "crowd panic screaming murmur",
@@ -237,19 +278,28 @@
       "desc": "fire crackling"
      },
      {
-      "arquivo": "assets/sfx/clique.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
       "db": -9,
       "dur": 0.4,
-      "desc": "a short click",
+      "desc": "a scroll wheel tick",
       "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a scroll wheel tick",
+      "evento": "m0"
      }
-    ]
-   }
+    ],
+    "marca3d": true
+   },
+   "_marca_em": "a giratória entupida pela multidão"
   },
   {
    "em": "Por isso",
    "clipe": "pexels_7127382.mp4",
-   "inicio": 1.0,
+   "inicio": 12.0,
    "manter": true,
    "som_original": false,
    "revisao": "manual",
@@ -262,14 +312,15 @@
     "nome": "portagiratoria3d",
     "fase": "saida",
     "eventos": {
-     "b0": "comum"
+     "b0": "comum",
+     "m0": "porta"
     },
     "sfx": [
      {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whip.mp3",
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
       "db": -9,
       "dur": 0.7,
-      "desc": "a whip swish"
+      "desc": "a soft cloth swish"
      },
      {
       "busca": "emergency exit door push bar clack",
@@ -283,14 +334,23 @@
       "db": -12,
       "dur": 2.5,
       "desc": "crowd running footsteps"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a scroll wheel tick",
+      "evento": "m0"
      }
-    ]
-   }
+    ],
+    "marca3d": true
+   },
+   "_marca_em": "a porta comum de emergência"
   },
   {
    "em": "E você",
    "clipe": "pexels_7127382.mp4",
-   "inicio": 1.0,
+   "inicio": 12.0,
    "manter": true,
    "som_original": false,
    "revisao": "manual",
@@ -314,21 +374,22 @@
       "desc": "a deep cinematic whoosh"
      },
      {
-      "arquivo": "assets/sfx/clique.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
       "db": -9,
       "dur": 0.4,
-      "desc": "a short click",
+      "desc": "a scroll wheel tick",
       "evento": "b0"
      },
      {
-      "arquivo": "assets/sfx/clique.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
       "db": -9,
       "dur": 0.4,
-      "desc": "a short click",
+      "desc": "a scroll wheel tick",
       "evento": "b1"
      }
     ]
-   }
+   },
+   "velocidade": 0.04
   }
  ]
 }
