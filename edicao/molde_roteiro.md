@@ -33,9 +33,9 @@ Método de escrita: `.claude/skills/escada/SKILL.md` · verificador: `python3 -m
 | 3 | RESPOSTA | 25–45% | 7–14 (1–2 batidas) | o porquê / o mecanismo, com fato concreto | "Soltou ali, a bomba pegava na hélice. O segredo é esse garfo: ele arremessa a bomba pra longe." |
 | 4 | MAS / PORÉM | 48–68%, COLADO | 8–10 | problema novo que vira a mesa ("Mas tem um porém:") | "Mas no puxão pra subir, o piloto podia apagar." |
 | 5 | TWIST / PAYOFF | 70–85% | 6–12 | revelação final que fecha o assunto (e liga ao espectador) | "Então o avião subia sozinho," |
-| 6 | CTA-PONTE + LOOP | 85–100% | 8–12 | pergunta (ou elogio) do MESMO fio, entra com a prova na tela; termina num CONECTIVO que o gancho completa | "…e o cara nem sabia que" |
+| 6 | LOOP (fase 2, vd042+; antes: CTA-ponte) | 85–100% | 4–8 | **SEM pedido falado** (dono 11/12): a história continua com a consequência final e termina num CONECTIVO que o gancho completa; o payoff (5) já deve ter vindo até ~80% | "…e o cara nem sabia que" |
 
-**O que cada batida paga (09/12):** 1 gancho abre a PROMESSA (coisa na tela) · 2 identidade (quem/o quê) + PROPÓSITO (pra quê, até 40%) · 3 problema do jeito óbvio · 4 truque · 5 limite · 6 resultado fecha a PROMESSA com número/consequência · 7 CTA+loop (única dúvida que sobra). **Livro-caixa:** cada frase abre/fecha dúvida, ≤ 2 abertas juntas.
+**O que cada batida paga (09/12):** 1 gancho abre a PROMESSA (coisa na tela) · 2 identidade (quem/o quê) + PROPÓSITO (pra quê, até 40%) · 3 problema do jeito óbvio · 4 truque · 5 limite · 6 resultado fecha a PROMESSA com número/consequência · 7 loop (única dúvida que sobra; sem CTA falado a partir do vd042). **Livro-caixa:** cada frase abre/fecha dúvida, ≤ 2 abertas juntas.
 **Teste de substituição:** tire o tema, deixe o esqueleto, ponha o fato novo — se uma batida ficar sem fato novo, o tema não tem
 material para 3 viradas e deve ser guardado.
 
@@ -46,7 +46,7 @@ material para 3 viradas e deve ser guardado.
 - **Pares fim → gancho (UMA frase):** "…nem sabia que | esse avião quase se matava" · "…ninguém mais se assusta quando | esse
   canhão atirava e sumia" · "…se inscreve, porque | esse tanque foi feito pra explodir" · "…Comenta aí, porque | dizem que o porco
   nunca viu o céu".
-- **CTA-ponte:** PERGUNTA = "E você, [pergunta do mesmo fio, 1 palavra de resposta]? Comenta aí, porque…" · ELOGIO = "[qualidade
+- **CTA-ponte (SUPERADO em 11/12 — só vd024–vd041; fase 2 não usa, BÍBLIA §0g):** PERGUNTA = "E você, [pergunta do mesmo fio, 1 palavra de resposta]? Comenta aí, porque…" · ELOGIO = "[qualidade
   do que o vídeo mostrou], igual você, inscrito do canal. Se não é, se inscreve, porque…". Alternar (`cta_tipo`).
 
 ## 4. Erros reais que o molde e o verificador barram (vd026, 01/12)

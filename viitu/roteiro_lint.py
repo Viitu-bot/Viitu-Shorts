@@ -213,11 +213,13 @@ def checar(arq: Path, exigir_mapa: bool = True, estrutura: bool | None = None) -
         err.append(f"TAMANHO: {total} palavras ≈ {dur:.1f} s — passa do máximo (≤ 75 palavras / 25 s). Cortar informação, nunca acelerar.")
     elif total < 48:
         err.append(f"TAMANHO: {total} palavras ≈ {dur:.1f} s — curto demais para a escada (mín. 48).")
-    elif not 56 <= total <= 70:
-        av.append(f"TAMANHO: {total} palavras ≈ {dur:.1f} s (alvo 56–70).")
+    elif not 51 <= total <= 66:
+        av.append(f"TAMANHO: {total} palavras ≈ {dur:.1f} s (alvo 51–66 = 17–22 s, fase 2 de 11/12; teto 25 s).")
 
     # 2) gancho curto
     n_gancho = len(_palavras(frases[0]))
+    if 8 < n_gancho <= 10:
+        av.append(f"GANCHO: {n_gancho} palavras na 1ª frase — meta da fase 2 (11/12) é ≤ 8, com risco/absurdo/aposta e o objeto nomeado logo.")
     if n_gancho > 10:
         err.append(f"GANCHO: {n_gancho} palavras na 1ª frase (máx. 10 = até ~3 s).")
 
@@ -325,7 +327,10 @@ def checar(arq: Path, exigir_mapa: bool = True, estrutura: bool | None = None) -
             if not tipos or "GANCHO" not in tipos[0]:
                 err.append("MAPA: a 1ª batida tem que ser do tipo GANCHO.")
             sem_cta = "SEM CTA" in md.upper()          # teste do dono 08/12 (vd039): o loop faz o fecho
-            if "CTA" not in tipos[-1] and not (sem_cta and "LOOP" in tipos[-1]):
+            if _num_projeto(arq) >= 42:                # FASE 2 (dono 11/12): final sem pedido; a última batida é LOOP
+                if "LOOP" not in tipos[-1] or "CTA" in tipos[-1]:
+                    err.append("MAPA: fase 2 (11/12) — a última batida é do tipo LOOP (a história emendando no gancho), sem CTA falado.")
+            elif "CTA" not in tipos[-1] and not (sem_cta and "LOOP" in tipos[-1]):
                 err.append("MAPA: a última batida tem que ser do tipo CTA (ou LOOP, só com «SEM CTA» declarado no roteiro).")
             r, m_, p_ = idx("RESPOSTA"), idx("MAS"), idx("PAYOFF")
             if not r or not m_ or not p_:
@@ -341,6 +346,14 @@ def checar(arq: Path, exigir_mapa: bool = True, estrutura: bool | None = None) -
                                f"{m_[0] - r[-1] - 1} batida(s) de enchimento — o «Mas» vem COLADO na resposta (§0d).")
                 if m_[0] < r[0]:
                     err.append("MAPA: o MAS vem antes de qualquer RESPOSTA.")
+    # 9b) FASE 2 (dono 11/12): final sem pedido falado; payoff até ~80%; sem apelo ao espectador nos últimos 30%
+    if _num_projeto(arq) >= 42:
+        cauda = " ".join(linhas)[int(len(" ".join(linhas)) * 0.70):].lower()
+        ped = re.findall(r"\binscrev\w*|\bcomenta\w*|\bcomente\w*|\bcurt(?:a|e|am|ir)\b|\blike\b|\bsegue\b|\bsiga\b", cauda)
+        if ped:
+            err.append(f"FINAL COM PEDIDO: {sorted(set(ped))} nos últimos 30% — fase 2 (11/12): o final só continua a história e emenda no gancho.")
+        if re.search(r"\bvocê\b|\bvoce\b", cauda):
+            av.append("FINAL: «você» nos últimos 30% — a maior queda do canal (vd026, −41 pts) foi numa pergunta ao espectador; prefira continuar a história.")
     # 10) ESTRUTURA (dono 09/12): contexto, propósito, livro-caixa — obrigatório do vd040 em diante (ou quando a seção existir)
     if estrutura is None:
         estrutura = _num_projeto(arq) >= 40 or "## Livro-caixa" in md

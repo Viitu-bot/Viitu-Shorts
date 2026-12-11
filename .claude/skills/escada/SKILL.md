@@ -38,7 +38,7 @@ método. Ele só termina quando `python3 -m viitu.roteiro_lint <p>` der **0 ❌*
   no fato. Comparação solta entre a resposta e o "Mas" derruba retenção (vd018: "tipo estilingue", 108%→100%).
 
 ## 2. A escada (ordem das batidas)
-`GANCHO → APOSTA → RESPOSTA → MAS → PAYOFF → (TWIST) → CTA-ponte → loop`
+`GANCHO → APOSTA → RESPOSTA → MAS → PAYOFF → (TWIST) → loop` (fase 2, vd042+: SEM CTA-ponte falado; até o vd041: … → CTA-ponte → loop)
 | Batida | Função | Regra de tempo |
 |---|---|---|
 | GANCHO | pergunta/paradoxo na 1ª frase | ≤ 10 palavras (≤ 3 s) |
@@ -47,7 +47,7 @@ método. Ele só termina quando `python3 -m viitu.roteiro_lint <p>` der **0 ❌*
 | MAS | a virada, **COLADA** na resposta (batida seguinte, sem enchimento) | começa entre 40% e 85% do texto |
 | PAYOFF | o truque / a revelação que o espectador esperava | **só depois de 50%** |
 | TWIST | um 3º degrau curto que muda o olhar (opcional, ≤ 8 palavras) | logo antes do CTA |
-| CTA-ponte | nasce do que o vídeo mostrou; alterna pergunta × elogio (`cta_tipo`) | emenda no loop (suspenso) |
+| ~~CTA-ponte~~ (superado 11/12, BÍBLIA §0g) | fase 2: nenhum pedido falado; `cta_tipo` "nenhum" | o loop é o fecho (suspenso no conectivo) |
 
 **O erro do vd026 v1:** o GANCHO foi respondido em 2,4 s (a voz já dava o porquê) e o resto só confirmava. Se uma batida
 responde TUDO, o vídeo acabou ali. Cada resposta tem que **abrir a próxima pergunta** (Mapa do espectador, abaixo).

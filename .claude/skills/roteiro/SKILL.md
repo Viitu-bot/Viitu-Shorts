@@ -6,6 +6,11 @@ description: Escreve o roteiro do Viitu Shorts (protocolo HISA) a partir do tema
 ## ESTRUTURA 09/12 (dono, vd040; /conselho): antes de escrever, ler `edicao/estrutura_roteiro.md`
 Fato "PRA QUÊ" (quem quis o quê e por quê) precisa estar CONFIRMADO em `fatos.md` — sem ele, pesquisar ou guardar o tema. O roteiro.md ganha `## Entidades`, `Propósito: … · chave: …` e `## Livro-caixa de dúvidas` (o `roteiro_lint` barra sem elas do vd040 em diante). Toda coisa/nome tem identidade em ≤ 1 batida e está na tela; só a dúvida do loop fica aberta; teto 25 s.
 
+## FASE 2 (dono 11/12, BÍBLIA §0g — vale do vd042 em diante e SOBRE tudo abaixo que falar de CTA)
+- **Sem [CTA] e sem pedido falado** (comentar/inscrever/curtir/seguir): o roteiro termina na história emendando no gancho (LOOP). `cta_tipo` = "nenhum". Payoff até ~75–80%, a última frase JÁ é o loop; evitar "você" nos últimos 30%.
+- **Alvo 17–22 s (51–66 palavras), teto 25 s.** Gancho: 1ª frase com risco/absurdo/aposta (meta ≤ 8 palavras), objeto nomeado em ≤ 4 s, quadro 0 em AÇÃO e PERTO (declarar `_quadro0` no cenas.json).
+- **Antes de escrever:** formato (`edicao/formatos_25s.md`) e ÂNGULO (5–8 Shorts do assunto, só canais pequenos que estouraram); escrever `Ângulo: …` no topo do roteiro.md.
+
 ## MÉTODO OBRIGATÓRIO (dono 01/12, vd026 — "falta uma skill para construir isso direito")
 Ler `edicao/molde_roteiro.md` (o molde oficial) e `.claude/skills/escada/SKILL.md` ANTES de escrever. O roteiro.md ganha a tabela **"## Mapa do espectador"** e só vai ao dono
 depois de `python3 -m viitu.roteiro_lint <p>` dar **0 ❌** (é a trava R20 da montagem, vd026+). Sem enchimento, sem narrar o que

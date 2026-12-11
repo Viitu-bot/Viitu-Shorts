@@ -41,8 +41,10 @@ fio de alta tensão = traje de metal…). ❌ = mesmo assunto → o tema SAI da 
 6. **CLIMA DO CANAL** — "Especialista de Boteco": tem PULO DO GATO para contar (`edicao/clima_temas.md`, 4 "sim" em 5).
    Tipo 1 defeito de propósito · 2 como esse cara não se ferra · 3 truque dentro da máquina · 4 motivo que ninguém conta;
    não repete o tipo do vídeo anterior (`dados/temas_feitos.md`, últimos 5; matriz 70/20/10 em `edicao/matriz_702010.md`).
-7. **CABE EM ~20 s, MÁX. 25 s** (~55–75 palavras a ≥ 3,0 pal/s) e passa na regra dos 75% (1ª cena + 1ª fala seguram
+7. **CABE EM 17–22 s, MÁX. 25 s** (~51–66 palavras a ≥ 3,0 pal/s; fase 2 de 11/12 — sem CTA falado no final) e passa na regra dos 75% (1ª cena + 1ª fala seguram
    sozinhas). Precisa de explicação longa → guardar.
+
+8. **FORMATO + ÂNGULO ANTES DO ASSUNTO (dono 11/12, BÍBLIA §0g; cartões em `edicao/formatos_25s.md`)** — cada candidato diz o FORMATO (pessoa/máquina em risco · motivo oculto com aposta · defeito de propósito · o que acontece se · lista de 3, teste) e o ÂNGULO vencedor: listar 5–8 Shorts do assunto com views reais, marcar o ângulo de cada um (aposta/superlativo, perigo, pergunta ao espectador, lista, mecanismo, pessoa) e usar só os canais PEQUENOS (< ~50 mil inscritos) que estouraram. Mostrar «Ângulo: … (provas: …)» na resposta. Quadro 0 em ação e perto, sem plano aberto.
 
 ## De onde vêm os candidatos (08/12: radar BARATO por padrão, ~100 unidades/dia em vez de ~5,5 mil; sem vidIQ, sem tema guardado)
 1. **Garimpo + radar (padrão):** `python3 -m viitu.radar --top 6`. Por dentro ele roda `viitu.garimpo`: lê a playlist SÓ DE SHORTS

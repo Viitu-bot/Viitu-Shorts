@@ -58,7 +58,7 @@ sai (o espectador não precisa saber "Cidade Proibida"; precisa saber "o paláci
 
 ## 4. A ESPINHA FLEXÍVEL — 7 módulos, na ordem natural; nem todo vídeo usa todos
 Mesmo esqueleto de ritmo do `molde_roteiro.md` (resposta ≥ 25%, "Mas" colado, loop num conectivo), agora com a CARGA de cada batida.
-**Encaixe nas 5 partes da BÍBLIA §1:** módulo 1 = [GANCHO] · módulos 2+3 = [INÍCIO] · módulos 4+5+6 = [MEIO]/[FINAL] · módulo 7 = [CTA] + LOOP.
+**Encaixe nas 5 partes da BÍBLIA §1:** módulo 1 = [GANCHO] · módulos 2+3 = [INÍCIO] · módulos 4+5+6 = [MEIO]/[FINAL] · módulo 7 = LOOP (até o vd041 junto com o [CTA]-ponte; fase 2, vd042+, sem [CTA] falado — BÍBLIA §0g).
 | # | Módulo | O que paga | Tamanho | Obrigatório? |
 |---|---|---|---|---|
 | 1 | **ABSURDO** (gancho) | abre a PROMESSA; a coisa-protagonista está na tela e é compreensível sozinha | ≤ 10 palavras | sempre |
@@ -67,7 +67,7 @@ Mesmo esqueleto de ritmo do `molde_roteiro.md` (resposta ≥ 25%, "Mas" colado, 
 | 4 | **TRUQUE** (a resposta) | o pulo do gato, concreto, com 3D/prova | 10–16 palavras | sempre |
 | 5 | **LIMITE** (o "Mas") | o preço/exceção do truque; colado no 4 | 8–10 palavras | quase sempre (se não tem limite, o tema é fraco) |
 | 6 | **RESULTADO** (payoff) | fecha a PROMESSA e responde "e deu certo?/e daí?" com número ou consequência | 6–12 palavras | sempre |
-| 7 | **CTA-PONTE + LOOP** | do mesmo fio; termina suspenso no conectivo | 8–12 palavras | sempre |
+| 7 | **LOOP** (fase 2: sem CTA-ponte) | do mesmo fio; a consequência final já emendando no gancho; termina suspenso no conectivo | 4–8 palavras | sempre |
 Em 1 frase: *"Isso aqui é [coisa]. [Alguém] precisava [objetivo]. O jeito normal [falha por quê]. O truque: [X]. Só que [limite]. Resultado: [Y]."*
 **Flexibilidade:** (a) módulos 1+2 podem fundir ("Os chineses arrastaram uma pedra de cem toneladas… pro palácio do imperador."); (b) o 2 pode vir
 DEPOIS de uma cena-aposta, mas nunca depois de 40%; (c) o 5 vira twist curto se o limite for pequeno; (d) o 3 pode ser o próprio mito
@@ -145,4 +145,4 @@ Perguntas que o roteiro precisa responder com fonte: **que pedra é essa** (uma 
 4. TRUQUE: "O segredo: uma estrada de gelo, com poço de água a cada [tantos metros]."
 5. LIMITE: "Mas tem um porém: só dava no inverno."
 6. RESULTADO: "Vinte e oito dias depois, a pedra estava lá [e está até hoje, se confirmado]."
-7. CTA-ponte + loop.
+7. Loop (fase 2: sem CTA falado).

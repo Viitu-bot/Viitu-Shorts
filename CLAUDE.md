@@ -25,11 +25,11 @@ em `edicao/identidade.md`.
 
 ## Padrão-ouro: vd004 bombeiros (90,8% de retenção média, linha reta até 40 s — print do dono)
 45,7 s · 130 palavras (2,85/s, medida histórica do vd004 — a regra vigente é ≥ 3,0 palavras/s) · 26 cenas (1,76 s cada) · gancho "de propósito" → "a maioria acha" → mecanismo →
-"mas tem um porém" → risco. **Duração (dono 28/11): alvo ~20 s, MÁXIMO 25 s** (antes: 12–18 s; o CTA-ponte somou ~8–12 palavras; os 4 vídeos > 20 mil tinham < 16 s, então cortar informação, nunca encher). Público adulto 25+.
+"mas tem um porém" → risco. **Duração (dono 28/11; FASE 2 de 11/12: alvo 17–22 s, teto 25 s — BÍBLIA §0g): alvo ~20 s, MÁXIMO 25 s** (antes: 12–18 s; o CTA-ponte somou ~8–12 palavras; os 4 vídeos > 20 mil tinham < 16 s, então cortar informação, nunca encher). Público adulto 25+.
 - **Gancho (meta 78%+ continuaram assistindo):** sem introdução nem contexto; a 1ª frase abre o loop de curiosidade em
   1,5–2 s, em cima do quadro mais estranho/forte do vídeo. Modelos: "Piscou o olho, perdeu…", "Como sumir do mapa…",
-  "Por que esses…".
-- **Final:** loop NARRATIVO (dono 26/11): a última frase faz sentido ao emendar no gancho. **CTA-PONTE (dono 28/11, BÍBLIA §0e, do vd024 em diante):** o CTA nasce do que o vídeo mostrou, entra com a prova ainda na tela (75–90%) e EMENDA no loop; alterna **pergunta** (comentário) × **elogio** (inscrição, modelo martim-pescador) — `"cta_tipo"`, trava R0. PROIBIDO despedida, resumo, moral, "da próxima vez…". O vídeo corta
+  "Por que esses…". **ABERTURA — FASE 2 (dono 11/12, BÍBLIA §0g, do vd042 em diante):** quadro 0 = pessoa/bicho/máquina FAZENDO a coisa, PERTO, no meio da ação (nunca plano aberto nem objeto parado) + seta no frame 0; 1ª frase com risco/absurdo/aposta (meta ≤ 8 palavras, objeto nomeado em ≤ 4 s); **ÂNGULO escolhido antes do roteiro** olhando 5–8 Shorts do assunto, só canais pequenos que estouraram (`edicao/formatos_25s.md`). Trava: `viitu.diretor` (`_quadro0`, avisos) e `roteiro_lint`.
+- **Final — FASE 2 (dono 11/12, foco em VIEWS, BÍBLIA §0g, do vd042 em diante):** loop NARRATIVO puro (dono 26/11): payoff até ~75–80% e a última frase JÁ é o loop ("…porque/que"), que faz sentido ao emendar no gancho. **PROIBIDO pedido falado** (comentar, inscrever, curtir, seguir), despedida, resumo, moral, "da próxima vez…"; `"cta_tipo": "nenhum"` (trava R0; exceção só com `"excecao_dono"`); evitar "você" nos últimos 30% (aviso). Base: final sem pedido mediana 14 mil × com CTA-ponte 1,5 mil (confundido com duração), queda de 41 pts na frase do CTA do porco. O CTA-PONTE do vd024–vd041 (BÍBLIA §0e) foi SUPERADO; os vídeos prontos (vd034–vd041) saem como estão. Revisão 25/12 com a curva do Studio. O vídeo corta
   no último som da voz, 0,3 s antes da margem antiga (`viitu/editar.py`).
 
 ## Nicho de ESTILO (dono 26/11)
@@ -96,7 +96,7 @@ instalação do ambiente reinstala ffmpeg, torch, librosa, Remotion e o ouvido (
 ## Mapa
 **Análise (dono 08/12):** antes de opinar sobre canal/vídeo/retenção, ler `edicao/conhecimento_analise.md` (protocolo + grau OFICIAL/PESQUISA/CANAL/NÃO SABEMOS); sem base = dizer "hipótese".
 BÍBLIA `edicao/BIBLIA.md` · **estrutura do roteiro (contexto/propósito/promessa) `edicao/estrutura_roteiro.md`** · **molde do roteiro `edicao/molde_roteiro.md`** (skill `/escada`, trava R20) · manual do 3D `edicao/manual_3d.md` · identidade `edicao/identidade.md` · ganchos `edicao/ganchos_gatilhos.md` · nicho `edicao/biblioteca_nicho.md` · formatos
-`edicao/formatos.json` · reclamações `edicao/reclamacoes.md` · base das regras `edicao/fontes_das_regras.md` · sons
+`edicao/formatos.json` · **formatos de até 25 s (cartões da fase 2, ângulo) `edicao/formatos_25s.md`** · reclamações `edicao/reclamacoes.md` · base das regras `edicao/fontes_das_regras.md` · sons
 `biblioteca_sfx/` · projetos `projetos/<vdNNN>/` · código `viitu/` e `remotion/src/`.
 
 ## Ambiente

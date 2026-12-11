@@ -15,7 +15,7 @@ o 3D consegue mostrar por dentro. Usado pelo `/tema` ANTES da nota de views.
 1. Tem um **pulo do gato** que cabe numa frase de bar? ("o segredo é que a de baixo é torta")
 2. Dá para **mostrar o truque por dentro em 3D** em 4–6 s?
 3. É **coisa, máquina ou gente** que o brasileiro reconhece (não precisa ser daqui, precisa ser entendível)?
-4. Cabe em **~20 s (máx. 25 s)** com o CTA-ponte?
+4. Cabe em **17–22 s (máx. 25 s)**, sem CTA falado (fase 2, 11/12)?
 5. Rende um **CTA de pergunta** natural ("você teria coragem / confiaria / sabia")?
 
 ## NÃO serve (fica guardado ou vai para outro formato)

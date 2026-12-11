@@ -65,10 +65,10 @@ torcedor entregou o invasor (24.870). O que eles têm em comum é a DINÂMICA do
 | **2. INÍCIO DO DESENVOLVIMENTO** | desmistificação: "a maioria acha X, mas o motivo real é Y" | fato com fonte; nada [INCERTO] |
 | **3. MEIO DO DESENVOLVIMENTO** | OURO PARCELADO: a explicação aos poucos enquanto a ação acontece; aqui entra "mas tem um porém…" (2º problema/virada) | 1 ideia por frase; é o trecho do 3D |
 | **4. FINAL DO DESENVOLVIMENTO** | eureka / clímax: a recompensa cognitiva | o som original do clipe SOBE aqui |
-| **5. CTA INTERATIVO** | ligado a um ACONTECIMENTO do vídeo: o elogio/comparação nasce do que acabou de acontecer (martim-pescador: "uma maravilha da natureza, igual você, inscrito do canal; se não é, já se inscreve") ou pergunta provocativa para comentar | **CTA-PONTE** (§0e, do vd024 em diante): entra a 75–90% com a prova na tela e emenda no loop; alterna pergunta × elogio; nunca a mesma frase de outro vídeo; curto |
+| **5. CTA INTERATIVO** — **SUPERADO a partir do vd042 (§0g, dono 11/12)** | (vd024–vd041: CTA-PONTE, §0e) | **Fase 2: NÃO há parte 5 falada.** O vídeo termina no LOOP; pedido de comentário/inscrição/like em frase falada é PROIBIDO (trava R0/lint). Vídeos anteriores ao vd042 mantêm o que já foi gravado. |
 | **LOOP** | termina em conjunção suspensa ("…porque quando", "…vendo que") que emenda na 1ª palavra. **Entonação de COMEÇO de frase (dono 07/12, teste C3 aprovado):** a voz gera o fim JUNTO com o gancho ("…se inscreve, porque… esse caça…") e corta no último som do "porque" (`viitu/voz.py`, automático) — sem tom de pergunta, sem pedaço do gancho, sem buraco | nunca ponto final |
 Formatos: todos dentro de alvo ~20 s, máx. 25 s (§0e, dono 28/11), ~55–75 palavras a ≥ 3,0 pal/s (re-hook perto dos 6 s).
-O roteiro.md marca cada parte com o rótulo `[GANCHO]`, `[INÍCIO]`, `[MEIO]`, `[FINAL]`, `[CTA]` (a trava confere).
+O roteiro.md marca cada parte com o rótulo `[GANCHO]`, `[INÍCIO]`, `[MEIO]`, `[FINAL]` (e `[CTA]` só até o vd041; fase 2 = sem `[CTA]`) (a trava confere).
 **Dívidas do roteiro (dono 09/12, vd040, depois do /conselho; detalhe em `edicao/estrutura_roteiro.md`):** as 5 partes continuam e passam a PAGAR 3 dívidas — **CONTEXTO** (toda coisa/nome citado ganha identidade em ≤ 1 batida e aparece na tela; no [GANCHO]/[INÍCIO]), **PROPÓSITO** («pra quê», quem quer o quê, dito até 40%; no [INÍCIO]/[MEIO]) e **PROMESSA** (a pergunta do gancho paga no [FINAL] com número/consequência). Livro-caixa de dúvidas: cada frase abre/fecha uma dúvida, ≤ 2 abertas juntas, só a do loop fica aberta no fim. Teto de duração inalterado: 25 s.
 
 ## 2. Identidade (o que faz reconhecer o canal) — sempre, em todo vídeo
@@ -113,6 +113,7 @@ Nada vai para o dono sem `viitu.entrega` LIBERADA + o Claude olhar a prancha. O 
 que o som não encaixa, o som não encaixa.
 
 ## §0e. CLIMA DO CANAL + CTA-PONTE (dono 28/11, decidido no chat depois do /conselho)
+> **ATENÇÃO (11/12): a parte CTA-PONTE e a DURAÇÃO deste §0e foram SUBSTITUÍDAS pelo §0g (fase 2, do vd042 em diante). O CLIMA "Especialista de Boteco" continua valendo.**
 **Clima = "ESPECIALISTA DE BOTECO".** Promessa: *"te explico como o mundo funciona, do meu jeito malandro"* — o pulo do gato
 das coisas do dia a dia, de máquinas e de gente fora da curva, explicado como o amigo que manja conta no bar: gíria leve,
 comparação pop exagerada, humor adulto, e o 3D mostrando o truque por dentro. Vale para QUALQUER tema (é o filtro do /tema:
@@ -160,3 +161,25 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
 - **Trava R19** (`viitu.montagem`, vd025+): barra 3D sem modelo real, sem céu HDRI ou com gente de cápsula.
   Sem modelo bom disponível → o Claude PERGUNTA no chat; com o "ok" do dono: `"3d_primitivo_autorizado": "<motivo>"`.
 
+## §0g. FASE 2 — ABERTURA, FINAL E FORMATOS (dono 11/12, autorizado no chat depois do /conselho `dados/conselho/2026-12-11_0319_*`; foco em VIEWS)
+**Decisão do dono:** manter vídeos CURTOS (teto 25 s; os longos já foram testados no canal e não deram certo) e reescrever abertura, final e
+formatos com as estatísticas reais do canal e dos canais de comparação. **Foco: VIEWS** (loop seco, sem gesto de curtir/inscrever no final).
+**Base (graus):** CANAL — fases curtas com ação e final em loop (A e C) mediana ~14 mil × fases de explicação (B e D) 1,3–5,7 mil; final sem pedido
+mediana 14 mil (4 de 6 acima de 10 mil) × com CTA-ponte 1,5 mil (0 de 7) — **mas os com CTA também eram mais longos (20–23 × 16,5–18,4 s)**; início da curva
+(gente que assiste de novo) × views Spearman 0,81 (n=8); maior queda isolada = frase do CTA do porco (−41 pts em 1,3 s); sem degrau em 45–70%; 0–2 s
+perde 22–39 pts em 6 de 8 (também nos bons). OUTROS (Hall, n=17, raio-X do Gemini pode errar) — 12 de 17 sem CTA explícito (9 de 12 acima de 1 mi);
+seta no frame 0 em 12/16; DragonShortsBR 25 s 1,9 mi (aposta "fim do mundo", 1,7 s/cena, CTA = gag visual de 2 s). Tudo em `dados/desempenho.md`.
+**Vale do vd042 em diante** (ou antes com `"regras_11_12": true` no cenas.json); vd034–vd041 já estão prontos/postados e não mudam.
+- **ABERTURA (0–2 s):** (1) quadro 0 = pessoa/bicho/máquina FAZENDO a coisa, PERTO e já no meio da ação (nunca plano aberto, nunca objeto parado) com
+  seta/círculo no frame 0; (2) 1ª frase com risco/absurdo/aposta, meta ≤ 8 palavras e o objeto nomeado em ≤ 4 s; (3) **ÂNGULO escolhido antes do
+  roteiro** (`/tema`): 5–8 Shorts do assunto, ângulo de cada um, só canais pequenos que estouraram. Travas: `viitu.diretor` (`_quadro0`, 1ª frase,
+  objeto cedo) e `roteiro_lint` — por ora AVISOS (metas novas sem medida própria); viram ❌ depois de 3 vídeos medidos.
+- **FINAL:** payoff até ~75–80% e a última frase já É o loop (conectivo "que/porque…"); o vídeo corta no último som. **PROIBIDO pedido falado**
+  (comentar, inscrever, curtir, seguir) e despedida; `cta_tipo` = "nenhum" (trava R0 ❌ com pergunta/elogio, exceção só com "excecao_dono"); evitar
+  "você" nos últimos 30% (aviso). Gesto visual de like ≤ 2 s: NÃO agora (nunca testado; só como teste depois).
+- **DURAÇÃO:** alvo 17–22 s (~51–66 palavras a 3,0 pal/s), teto 25 s.
+- **FORMATOS** (cartões em `edicao/formatos_25s.md`): pessoa/máquina em risco com truque · motivo oculto com aposta alta · defeito de propósito ·
+  "o que acontece se" · lista curta de 3 itens (10%, teste). Complementam o nicho de estilo do §0c.
+- **TESTE E VOLTA ATRÁS:** a fase 2 roda nos próximos 8–10 vídeos; revisão em 25/12 com a curva do Studio (início da curva, queda nos últimos 30%) e views
+  de 48 h. Se a mediana de views dos primeiros 8 vídeos da fase 2 não passar a da fase D (1,3 mil) E o início da curva não subir, o conselho decide se volta
+  o CTA-ponte. Registrar cada vídeo da fase 2 em `dados/desempenho.md`.

@@ -157,7 +157,9 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
         _num = _re.match(r"vd(\d+)", projeto)
         regras_24_11 = bool(_num) and int(_num.group(1)) >= 16          # regras do dono de 24/11 valem do vd016 em diante
         regras_28_11 = bool(_num) and int(_num.group(1)) >= 24          # CTA-PONTE do dono (28/11) do vd024 em diante
-        partes = ("[GANCHO]", "[INÍCIO]", "[MEIO]", "[FINAL]") + (() if regras_24_11 and not regras_28_11 else ("[CTA]",))
+        # FASE 2 (dono 11/12, /conselho dados/conselho/2026-12-11_0319_*; foco em VIEWS): sem pedido falado no final, loop faz o fecho
+        regras_11_12 = (bool(_num) and int(_num.group(1)) >= 42) or bool(cfg.get("regras_11_12"))
+        partes = ("[GANCHO]", "[INÍCIO]", "[MEIO]", "[FINAL]") + (() if (regras_24_11 and not regras_28_11) or regras_11_12 else ("[CTA]",))
         faltam = [p for p in partes if p not in txt]
         if faltam:
             erros.append(f"R0 ROTEIRO SEM AS PARTES DO DONO: faltam {faltam} (edicao/BIBLIA.md §1).")
@@ -184,7 +186,27 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
             fim_voz = txt.split("TEXTO FINAL PARA A VOZ")[1].split("##")[0].strip().splitlines()[-1].lower()
         except IndexError:
             fim_voz = ""
-        if regras_28_11:
+        if regras_11_12:
+            # FASE 2 (dono 11/12): o final é só a história emendando no gancho. PROIBIDO frase falada pedindo comentário/inscrição/like
+            # (dados do canal: final sem pedido mediana 14 mil × com pedido 1,5 mil; porco −41 pts na frase do CTA; edicao/desempenho).
+            tipo = cfg.get("cta_tipo", "nenhum")
+            if tipo != "nenhum" and not (cfg.get("excecao_dono") or {}).get("cta"):
+                erros.append(f"R0 CTA FASE 2: \"cta_tipo\" = {tipo!r} — a partir do vd042 o final não pede nada (cta_tipo \"nenhum\"; "
+                             "exceção só com \"excecao_dono\": {\"cta\": \"<motivo>\"} autorizada pelo dono).")
+            try:
+                _voz_f = txt.split("TEXTO FINAL PARA A VOZ")[1].split("##")[0].strip().lower()
+            except IndexError:
+                _voz_f = ""
+            _cauda = _voz_f[int(len(_voz_f) * 0.70):]
+            _pedido = _re.findall(r"\binscrev\w*|\bcomenta\w*|\bcomente\w*|\bcurt(?:a|e|am|ir)\b|\blike\b|\bsegue\b|\bsiga\b|"
+                                  r"\bda próxima vez\b|\btchau\b|\bvaleu\b|\bresumindo\b|\bmoral da\b|\bat[ée] a próxima\b", _cauda)
+            if _pedido:
+                erros.append(f"R0 FINAL COM PEDIDO: {sorted(set(_pedido))} nos últimos 30% da fala — fase 2 (11/12): o final continua a história "
+                             "e emenda no gancho; pedido falado derrubou a retenção no canal.")
+            if _re.search(r"\bvocê\b|\bvoce\b|\bsua\b|\bseu\b", _cauda):
+                avisos.append("R0 FINAL: pergunta/apelo ao espectador («você») nos últimos 30% — no vd026 a queda de 41 pts veio nessa frase; "
+                              "prefira continuar a história (aviso, vira trava depois de medir 3 vídeos).")
+        elif regras_28_11:
             # CTA-PONTE (dono 28/11 via /conselho: "parece que o vídeo foi interrompido… CTA inteligente que liga algo que está
             # sendo falado/mostrado"): o CTA entra enquanto a prova ainda está na tela e EMENDA no loop; nunca é despedida.
             # Tipos alternam vídeo a vídeo: "pergunta" (provoca comentário) e "elogio" (modelo martim-pescador, inscrição).

@@ -19,6 +19,7 @@ Uso: python3 -m viitu.diretor <projeto>   (entra no `viitu.pipeline previa`, dep
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -207,6 +208,49 @@ def _cenas(cfg: dict, pal: list[dict], PASTAS_CLIPE: list[Path]) -> tuple[list[s
     return err, av
 
 
+def _abertura(cfg: dict, pal: list[dict], p: str) -> tuple[list[str], list[str]]:
+    """FASE 2 (dono 11/12, /conselho 2026-12-11_0319): abertura em AÇÃO e PERTO. Por ora só AVISOS (meta nova, sem medida
+    própria): vira trava depois de 3 vídeos medidos (curva do Studio). Base: Hall n=17 (frame 0 = pessoa fazendo algo
+    absurdo ou close da coisa em ação; seta no frame 0 em 12/16) e vd041 (plano aberto no quadro 0)."""
+    err, av = [], []
+    m = re.match(r"vd(\d+)", p)
+    if not ((m and int(m.group(1)) >= 42) or cfg.get("regras_11_12")):
+        return err, av
+    c0 = cfg["cenas"][0]
+    q = c0.get("_quadro0") or {}
+    if not q:
+        av.append('ABERTURA: cena 1 sem "_quadro0": {"plano": "perto|medio|aberto", "acao": "<o que se mexe no quadro 0>"} '
+                  "— o quadro 0 tem de ser pessoa/bicho/máquina FAZENDO a coisa, perto (nunca plano aberto nem objeto parado).")
+    else:
+        if str(q.get("plano", "")).lower() == "aberto":
+            av.append("ABERTURA: quadro 0 em plano ABERTO — o vd041 abriu assim e o canal medido perde mais gente nos 2 primeiros segundos; "
+                      "começar perto, no meio da ação.")
+        if not q.get("acao"):
+            av.append('ABERTURA: "_quadro0" sem "acao" — o que acontece (se mexe) no quadro 0?')
+    if not (c0.get("seta") or c0.get("seta_auto") or c0.get("marca") or c0.get("marca_auto") or (c0.get("animacao") or {}).get("marca3d")):
+        av.append("ABERTURA: sem seta/círculo no quadro 0 (12 de 16 virais do Hall têm seta no frame 0).")
+    # 1ª frase curta e objeto nomeado cedo
+    n, fim_frase = 0, None
+    for w in pal:
+        n += 1
+        if re.search(r"[.!?…]$", w["palavra"].strip()):
+            fim_frase = w["fim"]
+            break
+    if n > 8:
+        av.append(f"ABERTURA: 1ª frase com {n} palavras (meta ≤ 8 = ~2,5 s; risco/absurdo/aposta logo).")
+    chamado = [x.lower() for x in (cfg.get("objeto_chave") or {}).get("chamado", [])]
+    for w in pal:
+        pw = w["palavra"].lower().strip(".,!?…:;\"'")
+        if any(pw == x.split()[0] for x in chamado if x):
+            if w["inicio"] > 4.0:
+                av.append(f"ABERTURA: o objeto-chave «{pw}» só é dito aos {w['inicio']:.1f} s (meta ≤ 4 s: o espectador precisa saber do que se trata).")
+            break
+    dur = pal[-1]["fim"] if pal else 0
+    if dur > 22.5:
+        av.append(f"DURAÇÃO: {dur:.1f} s — fase 2 mira 17–22 s (teto 25 s); os curtos (~18 s) foram os melhores do canal.")
+    return err, av
+
+
 def _musica(cfg: dict, p: str) -> tuple[list[str], list[str]]:
     """Trilha: existe, não repete a do vídeo anterior, crédito CC BY lembrado (o pacote barra sem crédito)."""
     err, av = [], []
@@ -258,7 +302,8 @@ def dirigir(p: str) -> int:
     e1, a1 = _voz(pasta, pal)
     e2, a2 = _cenas(cfg, pal, [pasta / "clipes", pasta, RAIZ / "clipes"])
     e3, a3 = _musica(cfg, p)
-    err, av = e1 + e2 + e3, a1 + a2 + a3
+    e4, a4 = _abertura(cfg, pal, p)
+    err, av = e1 + e2 + e3 + e4, a1 + a2 + a3 + a4
     print(f"  📋 plano do vídeo: {plano(p).relative_to(RAIZ)}")
     print(f"🎬 DIRETOR DE EDIÇÃO — {p}: {len(cfg['cenas'])} cenas, {len(pal)} palavras, {pal[-1]['fim']:.1f} s")
     for a in av:
