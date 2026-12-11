@@ -354,8 +354,8 @@ export const PombosBomba3D: React.FC<{fase: string; dur: number; eventos: Record
         {splash > 0 && <mesh position={[-4, 0.4 + splash * 3, 12]}><sphereGeometry args={[1 + splash * 4, 14, 10]} /><meshBasicMaterial color="#ffffff" transparent opacity={0.8 - splash * 0.6} /></mesh>}
         {boom > 0 && (
           <group position={[-6, 4, 1]}>
-            <mesh><sphereGeometry args={[1 + boom * 8, 16, 12]} /><meshBasicMaterial color={boom < 0.3 ? '#fff2b0' : '#ff7a1a'} transparent opacity={1 - boom * 0.85} /></mesh>
-            <mesh position={[0, boom * 4, 0]}><sphereGeometry args={[1 + boom * 6, 14, 10]} /><meshBasicMaterial color="#2a2a2a" transparent opacity={0.65 * (1 - boom * 0.6)} /></mesh>
+            <mesh><sphereGeometry args={[0.6 + boom * 3.2, 16, 12]} /><meshBasicMaterial color={boom < 0.3 ? '#fff2b0' : '#ff7a1a'} transparent opacity={Math.max(0, 1 - boom * 1.05)} /></mesh>
+            <mesh position={[0, boom * 4, 0]}><sphereGeometry args={[0.5 + boom * 2.6, 14, 10]} /><meshBasicMaterial color="#2a2a2a" transparent opacity={0.6 * Math.max(0, 1 - boom * 0.9)} /></mesh>
           </group>
         )}
 

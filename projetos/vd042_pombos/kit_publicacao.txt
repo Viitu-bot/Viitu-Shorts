@@ -6,7 +6,10 @@ PROVA DE VIEWS: 10,7 mi FactoHolic «Pigeons in Missiles» https://youtube.com/s
 Título: Eles colocaram 3 pombos dentro de uma bomba 💣
 (Passou no filtro de normas do YouTube.)
 Descrição: Na Segunda Guerra, para acertar um navio o piloto chegava tão perto que muitas vezes era abatido. Um psicólogo americano, B.F. Skinner, propôs guiar a bomba com pombos: treinados a bicar a imagem do alvo numa tela, cada bicada corrigia o rumo. Nos testes funcionou, mas o projeto foi cancelado em 1944. A Marinha dos EUA tentou de novo em 1948, com o nome de Projeto Orcon.
-Créditos de imagem e música: a preencher no fim da produção (serão só fontes livres).
+Créditos:
+Vídeo do pombo: x3 (Pixabay).
+Modelos 3D (CC BY 4.0, Sketchfab): pombo — kenchoo · bomba — gadsby · navio — WTigerTw · avião Ju 87 — helijah · personagem — "Mini Chibi Kid" de joaobaltieri.
+Música: "polka_pixel_kevin_macleod" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
 Fontes dos fatos: B.F. Skinner Foundation (Project Pigeon) · Smithsonian NMAH (nose cone do míssil guiado por pombos) · Wikipedia «Project Pigeon» · MentalFloss «World War II's Doomed Project Pigeon».
 
 2. COMENTÁRIO FIXADO
@@ -23,9 +26,9 @@ D) Sendo solto em cima do alvo
 Explicação: o pombo era treinado a bicar a imagem do alvo; bico no centro mantinha o rumo e fora do centro corrigia. Fonte: B.F. Skinner Foundation e Smithsonian NMAH.
 
 4. CAPA
-capa.jpg (a ser gerada: pombo bicando a tela do alvo, perto; título «3 POMBOS | DENTRO DA BOMBA»).
+capa.jpg — pombo de perto, título «3 POMBOS | DENTRO DA BOMBA» (vai junto com o vídeo).
 
 5. AVISOS PARA O DONO
 - 1º vídeo escrito do zero pelas regras da FASE 2 (quadro 0 em ação e perto, seta no frame 0, gancho de 7 palavras, 20 s, sem CTA falado, loop em «quando»). Revisão geral em 25/12.
 - Fato com cuidado: o ano do cancelamento (1944) está em fontes populares e na Wikipedia; o texto não cita valor, nem taxa de acerto.
-- Nenhum clipe de terceiro: Pexels/Pixabay e 3D nosso.
+- Nenhum clipe de terceiro: 1 clipe Pixabay + 3D (modelos CC BY com crédito na descrição).
