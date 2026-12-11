@@ -1,0 +1,20 @@
+# Decupagem vd042_pombos — formato motivo_oculto — música jogo_antigo/animado_humor/polka_pixel_kevin_macleod.mp3
+1. 0.0-1.3s [GANCHO] "Colocaram" — pixabay_120095.mp4 @19.0s — gancho real em movimento: pombo de perto bicando («Colocaram três pombos…»); a bomba aparece na cena seguinte, na palavra «bomba» — sons: ['pigeon cooing wings flap @19.0s']
+2. 1.3-2.4s [GANCHO] "dentro" — 3D pombosbomba3d — 3D: nariz de vidro da bomba com 3 pombos bicando telas; câmera contorna e mergulha; seta no pombo — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'small tap peck on glass']
+3. 2.4-5.6s [INÍCIO] "Na guerra" — 3D pombosbomba3d — 3D: o avião chega perto do navio, leva tiro antiaéreo e cai no mar — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'anti aircraft flak burst explosion distant', 'airplane crash splash into water']
+4. 5.6-9.4s [INÍCIO] "Um psicólogo" — 3D pombosbomba3d — 3D: psicólogo (personagem do canal) com a ideia; o pombo bica a tela do alvo; círculo na bicada — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'assets/sfx/ding.mp3', 'small tap peck on glass', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+5. 9.4-10.8s [MEIO] "A bomba" — 3D pombosbomba3d — 3D: bomba planadora voa em direção ao navio seguindo o ponto bicado (inset da tela do pombo) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'falling bomb whistle']
+6. 10.8-13.9s [MEIO] "Mas tem" — 3D pombosbomba3d — 3D: militares (soldados do canal) com as mãos na cabeça; o pombo na mesa — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'crowd groan disappointed murmur', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+7. 13.9-17.5s [FINAL] "Nos testes" — 3D pombosbomba3d — 3D: a bomba acerta o navio; carimbo CANCELADO 1944 — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'distant explosion boom', 'rubber stamp thud on paper']
+8. 17.5-20.4s [LOOP] "Eles" — pixabay_120095.mp4 @18.75s — loop: «…quando», terminando no quadro exato em que a cena 1 começa («…quando colocaram três pombos dentro de uma bomba») — sons: []
+
+## OUVIDO (earshot)
+✅ cena 2: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 3: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 4: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+⚠️ cena 4: ding.mp3 — pedido "a short bright ding" → plausible (z 2.9); soa como: a triangle hit, a glass ting
+✅ cena 4: tick.mp3 — pedido "a scroll wheel tick" → strong (z 3.3)
+✅ cena 5: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 6: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
+✅ cena 6: tick.mp3 — pedido "a scroll wheel tick" → strong (z 3.3)
+✅ cena 7: whoosh_grave.mp3 — pedido "a deep cinematic whoosh" → strong (z 3.5)
