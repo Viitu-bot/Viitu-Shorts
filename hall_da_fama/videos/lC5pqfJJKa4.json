@@ -1,0 +1,193 @@
+{
+ "meta": {
+  "id": "lC5pqfJJKa4",
+  "link": "https://youtube.com/shorts/lC5pqfJJKa4",
+  "titulo": "O AVIÃO Do Juízo Final?",
+  "canal": "DragonShortsBR",
+  "handle": "@dragoonshortsbr",
+  "inscritos_canal": 816000,
+  "publicado": "2026-11-19T00:31",
+  "duracao_s": 25,
+  "views": 1909869,
+  "likes": 76900,
+  "comentarios": 171,
+  "origem": "dono 11/12: avião do juízo final (tema que o canal fez como reabastecimento; concorrente pequeno estourou)"
+ },
+ "raiox": {
+  "duracao_s": 24.8,
+  "gancho": {
+   "frase_falada": "Se algum dia esse avião decolar, pode ser que o fim do mundo esteja próximo.",
+   "o_que_aparece_no_frame_0": "Avião militar gigante em voo rasante entre arranha-céus em simulador 3D com uma seta amarela apontando para ele.",
+   "texto_na_tela": "ALGUM",
+   "por_que_prende": "Usa um gatilho de curiosidade catastrófica ('fim do mundo') aliado a uma imagem impactante em computação gráfica com seta chamativa no primeiro milissegundo."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:04",
+    "funcao": "gancho",
+    "narracao": "Se algum dia esse avião decolar, pode ser que o fim do mundo esteja próximo.",
+    "imagem": "Simulação 3D de avião cargueiro militar voando rente a prédios espelhados."
+   },
+   {
+    "inicio": "00:04",
+    "fim": "00:09",
+    "funcao": "desmistificacao",
+    "narracao": "Esse é o E-4B Nightwatch, conhecido como avião do fim do mundo. Ele não lança bombas...",
+    "imagem": "Apresentação em simulador e depois cenas reais do Boeing E-4B decolando e voando sobre a cidade."
+   },
+   {
+    "inicio": "00:09",
+    "fim": "00:16",
+    "funcao": "explicacao",
+    "narracao": "...foi projetado para proteger autoridades dos Estados Unidos e permitir que continuem comandando operações durante uma guerra nuclear.",
+    "imagem": "Cena externa no solo, reunião interna com Donald Trump, visão noturna da cabine de comando e CGI de cogumelo nuclear visto da janela."
+   },
+   {
+    "inicio": "00:16",
+    "fim": "00:22",
+    "funcao": "virada",
+    "narracao": "Ele possui sistemas para resistir a explosões nucleares, podendo ficar no ar por três dias sem descer.",
+    "imagem": "CGI do cockpit diante de explosão atômica, aeronave atravessando onda de choque e manobra de reabastecimento aéreo."
+   },
+   {
+    "inicio": "00:22",
+    "fim": "00:24",
+    "funcao": "cta",
+    "narracao": "Tome cuidado ao fazer ele voar no like.",
+    "imagem": "Vídeo cômico/inusitado de escorregador inflável de emergência e animação de aviãozinho saindo do botão de curtir."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:00",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:02",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:04",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:06",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:07",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:09",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:10",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:12",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:14",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:16",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:18",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:20",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:21",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:22",
+    "tipo": "seco"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:00",
+    "efeito": "seta animada",
+    "em_qual_palavra": "Se algum dia",
+    "para_que": "Direcionar a atenção imediatamente para a fuselagem da aeronave."
+   },
+   {
+    "tempo": "00:04",
+    "efeito": "texto animado",
+    "em_qual_palavra": "E-4B Nightwatch",
+    "para_que": "Identificar graficamente o modelo com estética de videogame."
+   },
+   {
+    "tempo": "00:14",
+    "efeito": "efeito visual CGI / composição",
+    "em_qual_palavra": "guerra nuclear",
+    "para_que": "Simular a detonação atômica visível da janela do passageiro."
+   },
+   {
+    "tempo": "00:18",
+    "efeito": "efeito visual CGI",
+    "em_qual_palavra": "explosões nucleares",
+    "para_que": "Mostrar a onda de choque esférica ilustrando a blindagem do avião."
+   },
+   {
+    "tempo": "00:22",
+    "efeito": "seta animada com ícone de avião",
+    "em_qual_palavra": "voar no like",
+    "para_que": "Gamificar e induzir o clique no botão de like da interface do Shorts."
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:00",
+    "som": "woosh / som de turbina",
+    "momento": "Passagem rasante do avião na abertura"
+   },
+   {
+    "tempo": "00:04",
+    "som": "woosh",
+    "momento": "Transição para o avião na pista"
+   },
+   {
+    "tempo": "00:14",
+    "som": "boom abafado",
+    "momento": "Explosão atômica vista da janela"
+   },
+   {
+    "tempo": "00:23",
+    "som": "pop / woosh agudo",
+    "momento": "Aviãozinho saindo do botão de like"
+   }
+  ],
+  "musica": "Trilha sonora cinematográfica de suspense/ação com batidas graves e sintetizadores tensos, mixada abaixo da voz para manter clareza da narração.",
+  "legenda": {
+   "estilo": "Estilo viral para Shorts, fonte bold sem serifa em caixa alta com borda/sombra escura",
+   "posicao": "Centro inferior da tela",
+   "palavras_por_vez": 1,
+   "cores": "Texto em amarelo vibrante com contorno preto"
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 1.7,
+   "observacao": "Ritmo muito acelerado com alternância dinâmica entre CGI (jogos de aviação) e filmagens documentais reais, impedindo a perda de retenção."
+  },
+  "cta": "Gamificado no final: 'Tome cuidado ao fazer ele voar no like', apontando com seta amarela e animação para o botão de curtir do aplicativo.",
+  "loop": "Não possui loop contínuo perfeito na narração, mas o conceito de 'voo/decolagem' se interliga semanticamente com a cena inicial.",
+  "origem_das_imagens": "Montagem mista de simuladores de voo (MSFS/DCS), filmagens militares reais do governo americano, registros jornalísticos de reuniões presidenciais e computação gráfica de desastre nuclear. Possui marca d'água do canal '@DragoonShortsBR'.",
+  "licoes_para_copiar": [
+   "Criar CTA gamificado com elementos da interface da plataforma (fazer o like 'voar').",
+   "Mesclar simuladores 3D com cenas reais para baratear a produção sem perder o apelo visual espetacular.",
+   "Usar o gancho de curiosidade mórbida / apocalíptica nos primeiros 2 segundos para prender a atenção imediata."
+  ]
+ }
+}

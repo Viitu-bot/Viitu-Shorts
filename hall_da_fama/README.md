@@ -15,6 +15,7 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 | 3,104,145 | 3.8% | 122s | 3.0 | A vida é uma maravilha | [Você subiria essas montanhas chinesas? 🧗](https://youtube.com/shorts/XddSL6YvHTo) | enviado pelo dono 11/12 (tema que o canal já fez antes e o concorrente estourou) |
 | 2,608,589 | 2.5% | 63s | 1.8 | A vida é uma maravilha | [Por que não colocam tela no motor do avião? ✈️](https://youtube.com/shorts/jwyd6jNraZM) | enviado pelo dono |
 | 2,417,749 | 1.8% | 32s | 1.7 | A vida é uma maravilha | [O pirulito mais saudável do mundo 🍭](https://youtube.com/shorts/A9qo_k3wFoQ) | enviado pelo dono |
+| 1,909,869 | 4.0% | 25s | 1.7 | DragonShortsBR | [O AVIÃO Do Juízo Final?](https://youtube.com/shorts/lC5pqfJJKa4) | dono 11/12: avião do juízo final (tema que o canal fez como reabastecimento; concorrente pequeno estourou) |
 | 1,436,776 | 2.3% | 67s | 1.8 | A vida é uma maravilha | [Como fazem o buraco da agulha? 💉](https://youtube.com/shorts/73OqaZt1lKU) | enviado pelo dono: processo de um bruto só |
 | 783,337 | 3.4% | 32s | 2.9 | Polaco sem Polônia | [A engenharia milenar para conservar carne sem geladeira! 🥩🇹🇷](https://youtube.com/shorts/-qFObICKecA) | enviado pelo dono |
 | 344,704 | 4.9% | 63s | 2.5 | Andre Shorts Br | [Esse peixe RESPIRA fora d'água!? 😮🐟](https://youtube.com/shorts/uKT5iq4_YMY) | enviado pelo dono |
@@ -25,13 +26,13 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 
 ## 📊 Lições consolidadas (calculadas sobre todos os vídeos do Hall)
 
-- Vídeos analisados: **16**
-- **Seta vermelha no frame 0:** 12/16 (75%) · círculo em algum momento: 5/16
+- Vídeos analisados: **17**
+- **Seta vermelha no frame 0:** 13/17 (76%) · círculo em algum momento: 5/17
 - **Ritmo:** mediana de **2.5 s por cena**
 - **Legenda — posição:** centro-inferior (6), centro inferior (3), centro da tela (2), centro da tela / centro inferior (1)
-- **Legenda — palavras por vez:** 1 (15), 2 (1)
-- **Efeitos visuais mais usados:** texto animado (14), seta (11), zoom rápido (3), seta animada vermelha (3), círculo (3), seta animada (2), círculo vermelho animado (2), seta vermelha animada (2), zoom (1), câmera lenta/close-up macro (1)
-- **Sons mais usados:** woosh (8), pop (6), whoosh (6), ding (3), woosh suave (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
+- **Legenda — palavras por vez:** 1 (16), 2 (1)
+- **Efeitos visuais mais usados:** texto animado (15), seta (11), seta animada (3), zoom rápido (3), seta animada vermelha (3), círculo (3), círculo vermelho animado (2), seta vermelha animada (2), zoom (1), câmera lenta/close-up macro (1)
+- **Sons mais usados:** woosh (10), pop (7), whoosh (6), ding (3), woosh suave (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
 
 ## 🎵 Músicas observadas
 
@@ -47,6 +48,7 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - **De Bico Aberto** — Trilha sonora instrumental rítmica e moderna em segundo plano, volume moderado deixando a narração bem clara e destacada.
 - **A vida é uma maravilha** — Trilha sonora eletrônica/ambiente sutil com batida progressiva, mantida em volume baixo para dar total destaque à clareza da locução.
 - **A vida é uma maravilha** — Trilha de suspense/curiosidade tecnológica, volume baixo para priorizar a narração clara.
+- **DragonShortsBR** — Trilha sonora cinematográfica de suspense/ação com batidas graves e sintetizadores tensos, mixada abaixo da voz para manter clareza da narração.
 - **Desmontando o Mundo** — Trilha sonora estilo 'infantil/educativa' animada, com ritmo constante, volume baixo para não sobrepor a narração.
 - **A vida é uma maravilha** — Trilha de suspense leve e curiosidade, volume baixo para priorizar a voz.
 - **A vida é uma maravilha** — Trilha sonora ambiente misteriosa, tensa e científica em volume moderado, mantendo a voz em primeiro plano com clareza.
@@ -101,6 +103,11 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - Comece com um clipe visualmente satisfatório ('oddly satisfying') no primeiro segundo acompanhado de seta para fixar o olhar.
 - Adicione um elemento curioso contra-intuitivo cedo (ex: 'doce sem açúcar que não afeta a glicose').
 - Mostre a cadeia completa de produção em cortes curtos de menos de 2 segundos para dar dinamismo a um processo industrial.
+
+**O AVIÃO Do Juízo Final?** (DragonShortsBR)
+- Criar CTA gamificado com elementos da interface da plataforma (fazer o like 'voar').
+- Mesclar simuladores 3D com cenas reais para baratear a produção sem perder o apelo visual espetacular.
+- Usar o gancho de curiosidade mórbida / apocalíptica nos primeiros 2 segundos para prender a atenção imediata.
 
 **Como fazem o buraco da agulha? 💉** (A vida é uma maravilha)
 - Uso de legendas de uma única palavra no centro para forçar o foco.
