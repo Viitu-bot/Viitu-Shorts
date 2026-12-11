@@ -1,0 +1,8 @@
+# vd042 — fatos e fontes (pesquisa 11/12, WebSearch)
+- Antes do radar, para acertar um navio o piloto voava tão perto que muitas vezes era abatido; Skinner viu que dava para ensinar pombos a guiar mísseis. [CONFIRMADO: B.F. Skinner Foundation, bfskinner.org/project-pigeon]
+- Mecanismo: o pombo é treinado a bicar a imagem do alvo (navio) numa tela; as bicadas guiam o míssil até o alvo. Bico fora do centro = correção de rumo. Três pombos em compartimentos no nariz (bomba planadora "Pelican"). [CONFIRMADO: bfskinner.org; Smithsonian NMAH (nose cone com 3 compartimentos, protótipo nunca desenvolvido); Action Stations; WarHistoryOnline — fontes populares na parte "rumo"]
+- Financiamento: junho de 1943, OSRD/NDRC deu US$ 25.000; o comitê achou a ideia excêntrica/impraticável. [CONFIRMADO fraco: Wikipedia "Project Pigeon", Space Group — conferir antes de falar valor; o texto NÃO diz o valor]
+- Encerrado em 8/10/1944; o motivo oficial não foi falha nos testes; fontes divergem sobre quem decidiu. [CONFIRMADO: Wikipedia, MentalFloss] → o texto diz «cancelaram em 1944», sem dizer quem.
+- Marinha reviveu como Projeto Orcon em 1948; encerrado em 1953 (eletrônica mais confiável). [CONFIRMADO: cyberneticzoo, Wikipedia]
+- NÃO afirmar: taxa de acerto (80% a ¼ de polegada é de agregador), nome do psicólogo no texto (só "um psicólogo"), «nunca voou em combate» como fato (fontes populares; usar «nunca virou arma» = protótipo nunca desenvolvido, Smithsonian).
+- Prova de demanda: FactoHolic «Pigeons in Missiles» 10,7 mi https://youtube.com/shorts/ynqdkvDpm0U (viitu.provar 11/12) · PT: EraRara 1,6 mil, O Estocástico 1 mil (fracos) · busca BR: lacuna aberta (nenhum Short PT ≥ 100 mil).

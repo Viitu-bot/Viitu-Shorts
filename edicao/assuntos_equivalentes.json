@@ -354,5 +354,17 @@
       "stonehenge",
       "cidade proibida pedra"
     ]
+  },
+  "pombos_bomba_pigeon": {
+    "forte": true,
+    "termos": [
+      "calça de motosserra",
+      "calça anticorte",
+      "calça de proteção motosserra",
+      "motosserra trava",
+      "motosserra encosta na perna",
+      "proteção de motosserra",
+      "lenhador"
+    ]
   }
 }
