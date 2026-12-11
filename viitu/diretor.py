@@ -227,6 +227,13 @@ def _abertura(cfg: dict, pal: list[dict], p: str) -> tuple[list[str], list[str]]
                       "começar perto, no meio da ação.")
         if not q.get("acao"):
             av.append('ABERTURA: "_quadro0" sem "acao" — o que acontece (se mexe) no quadro 0?')
+        # dono 11/12 (vd042, reclamação #46, /conselho 2026-12-11_1418): "só mostra o pombo… um pombo parado, a gente precisa de
+        # um pombo fazendo alguma coisa, algo engraçado/fora do comum, alguém fazendo algo com o pombo" -> TRAVA
+        if not str(q.get("anomalia", "")).strip():
+            err.append('ABERTURA SEM ANOMALIA: "_quadro0" precisa de "anomalia": o que há de ENGRAÇADO/ABSURDO/FORA DO COMUM no quadro 0 '
+                       '(ex.: "homem coberto de pombos"). Bicho/objeto comum só existindo ou parado não segura os 2 primeiros segundos.')
+        elif re.search(r"\b(parad[oa]s?|olhando|posando|descansando)\b", str(q.get("acao", "")).lower()):
+            err.append('ABERTURA PARADA: "acao" do quadro 0 descreve bicho/pessoa parado — trocar por clipe em que alguém FAZ algo.')
     if not (c0.get("seta") or c0.get("seta_auto") or c0.get("marca") or c0.get("marca_auto") or (c0.get("animacao") or {}).get("marca3d")):
         av.append("ABERTURA: sem seta/círculo no quadro 0 (12 de 16 virais do Hall têm seta no frame 0).")
     # 1ª frase curta e objeto nomeado cedo

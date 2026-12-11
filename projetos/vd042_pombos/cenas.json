@@ -37,34 +37,35 @@
  },
  "_quadro0": {
   "plano": "perto",
-  "acao": "pombo bicando de perto"
+  "acao": "vários pombos andando e batendo asa na cabeça e nos ombros de um homem",
+  "anomalia": "homem coberto de pombos na cabeça e nos ombros, de costas"
  },
- "creditos_descricao": "Vídeo do pombo: x3 (Pixabay). Modelo 3D do pombo: kenchoo (CC BY). Modelo 3D da bomba: gadsby (CC BY). Modelo 3D do navio: WTigerTw (CC BY). Modelo 3D do avião: helijah (CC BY). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: Pixel Peeker Polka – faster, Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/. Animação: Viitu Shorts.",
+ "creditos_descricao": "Vídeo dos pombos: Oleh_1977 (Pixabay). Modelo 3D do pombo: kenchoo (CC BY). Modelo 3D da bomba: gadsby (CC BY). Modelo 3D do navio: WTigerTw (CC BY). Modelo 3D do avião: helijah (CC BY). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: Pixel Peeker Polka – faster, Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/. Animação: Viitu Shorts.",
  "permissoes": [],
  "cenas": [
   {
    "em": "Colocaram",
-   "clipe": "pixabay_120095.mp4",
-   "inicio": 19.0,
+   "clipe": "pixabay_372896.mp4",
+   "inicio": 2.0,
    "som_original": false,
    "revisao": "manual",
    "_parte": "GANCHO",
    "_sensacao": "curiosidade",
-   "_quem": "protagonista: o pombo bicando de perto",
-   "_enquadramento": "ação: pombo bicando/andando, close (centro)",
-   "_funcao": "gancho real em movimento: pombo de perto bicando («Colocaram três pombos…»); a bomba aparece na cena seguinte, na palavra «bomba»",
-   "_mostra": "pombo",
-   "foley": "floresta_dia",
+   "_quem": "protagonista: os pombos (vários, em cima de um homem)",
+   "_enquadramento": "ação: pombos andando na cabeça e nos ombros de um homem, close (centro)",
+   "_funcao": "gancho real absurdo em movimento: homem coberto de pombos («Colocaram três pombos…»); a bomba aparece na cena seguinte, na palavra «bomba»",
+   "_mostra": "pombos",
+   "foley": "rua_cidade",
    "alvo": [
-    0.5,
-    0.55
+    0.48,
+    0.4
    ],
    "zoom": [
     1.0,
-    1.18
+    1.15
    ],
    "seta_auto": {
-    "texto": "pigeon"
+    "texto": "pigeon on the man's head"
    },
    "sfx_cena": [
     {
@@ -73,12 +74,13 @@
      "dur": 1.2,
      "desc": "a pigeon cooing and flapping",
      "em": "Colocaram",
-     "no_clipe": 19.0
+     "no_clipe": 2.0
     }
    ],
    "_quadro0": {
     "plano": "perto",
-    "acao": "pombo bicando de perto, no meio da ação"
+    "acao": "vários pombos andando e batendo asa na cabeça e nos ombros de um homem",
+    "anomalia": "homem coberto de pombos na cabeça e nos ombros, de costas"
    }
   },
   {
@@ -145,7 +147,8 @@
     "fase": "aviao",
     "eventos": {
      "b0": "guerra",
-     "b1": "navio"
+     "g0": "perto",
+     "b1": "que"
     },
     "sfx": [
      {
@@ -159,14 +162,22 @@
       "db": -9,
       "dur": 1.4,
       "desc": "distant flak burst",
-      "evento": "b0"
+      "evento": "g0"
      },
      {
       "busca": "airplane crash splash into water",
       "db": -8,
       "dur": 1.6,
       "desc": "a plane splashing into water",
-      "evento": "b1"
+      "evento": "b1",
+      "desloc": 0.75
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a scroll wheel tick",
+      "evento": "b0"
      }
     ],
     "cortes": [
@@ -375,21 +386,21 @@
   },
   {
    "em": "Eles",
-   "clipe": "pixabay_120095.mp4",
-   "inicio": 18.75,
+   "clipe": "pixabay_372896.mp4",
+   "inicio": 1.75,
    "velocidade": 0.1,
    "som_original": false,
    "revisao": "manual",
    "_parte": "LOOP",
    "_sensacao": "volta ao gancho",
-   "_quem": "protagonista: o pombo (mesmo quadro da cena 1)",
-   "_enquadramento": "ação: pombo de perto (mesmo quadro da cena 1)",
+   "_quem": "protagonista: os pombos (mesmo quadro da cena 1)",
+   "_enquadramento": "ação: pombos no homem, close (mesmo quadro da cena 1)",
    "_funcao": "loop: «…quando», terminando no quadro exato em que a cena 1 começa («…quando colocaram três pombos dentro de uma bomba»)",
-   "_mostra": "pombo",
-   "foley": "floresta_dia",
+   "_mostra": "pombos",
+   "foley": "rua_cidade",
    "alvo": [
-    0.5,
-    0.55
+    0.48,
+    0.4
    ],
    "zoom": [
     1.0,
