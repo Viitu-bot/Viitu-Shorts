@@ -64,3 +64,15 @@ risco + verbo de ação = barra.
 
 ## 7. Análise de canal/vídeo e retenção
 Ver `edicao/conhecimento_analise.md` (definições oficiais, protocolo de diagnóstico, lacunas). Correção 08/12: título não é alavanca comprovada do "ficaram para assistir" em Short.
+
+## 8. Tags, hashtags, categoria e playlists (11/12)
+OFICIAL (YouTube Help, lido 11/12: support.google.com/youtube/answer/146402 · /6390658 · /16559650):
+- Tags: «tags play a minimal role in your video's discovery»; título, miniatura e descrição pesam mais. Única utilidade
+  citada: palavra que as pessoas escrevem errado. Não há menção a Shorts nem a recomendação nas páginas de tags.
+- Hashtags (título e/ou descrição): até 3 aparecem acima do título (as mais engajadoras, escolhidas entre as da
+  descrição); com mais de 60 hashtags o YouTube ignora TODAS; excesso pode tirar o vídeo da busca/uploads.
+- Categoria do vídeo e playlists: as 3 páginas NÃO falam disso (sem base oficial de que ajudem a recomendar).
+TERCEIROS (hipótese, não testado): playlist de 3–10 vídeos do mesmo tema segura espectador que busca; "15 hashtags" é
+número de blog, NÃO confirmado.
+CANAL (API 11/12): 1 de 54 títulos tem «#»; 0 de 54 vídeos têm tags cadastradas.
+→ Decisão do dono 11/12: manter categoria como está. Tags/hashtags/playlists = baixo impacto esperado; teste barato, não regra.
