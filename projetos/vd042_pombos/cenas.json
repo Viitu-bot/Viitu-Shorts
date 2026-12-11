@@ -64,9 +64,6 @@
     1.0,
     1.15
    ],
-   "seta_auto": {
-    "texto": "pigeon on the man's head"
-   },
    "sfx_cena": [
     {
      "busca": "pigeon cooing wings flap",
@@ -81,7 +78,12 @@
     "plano": "perto",
     "acao": "vários pombos andando e batendo asa na cabeça e nos ombros de um homem",
     "anomalia": "homem coberto de pombos na cabeça e nos ombros, de costas"
-   }
+   },
+   "seta": [
+    760,
+    470,
+    130
+   ]
   },
   {
    "em": "dentro",
