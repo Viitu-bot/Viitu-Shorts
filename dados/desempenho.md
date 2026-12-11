@@ -80,3 +80,14 @@ Método: curva rosa do print convertida em % por pixel (eixo 0/33/66/100%). Conf
 - **Início da curva (reassistência) × views: Spearman 0,81 (n=8); média % × views: 0,71.** Exploratório, n pequeno.
 - **Padrão por tipo de final (API 11/12, vd018→vd041):** sem pedido no final (loop puro): Stuka 120,9 mil · volts 12,7 mil · pulou 15,9 mil · cadeira 28,6 mil · serra 1,3 mil · porca 1,8 mil (mediana 14 mil, 4 de 6 acima de 10 mil). Com CTA-ponte (vd024 em diante): caminhão-pulo 51 · tanque 2,3 mil · porco 1,2 mil · trânsito 1,5 mil · buraco da Terra 8,6 mil · Sibéria 2,0 mil · porta giratória 1,1 mil (mediana 1,5 mil, 0 de 7 acima de 10 mil).
 - CONFUSÃO (não separada): os vídeos sem CTA têm 16,5–18,4 s e os com CTA 20–23 s; temas, 3D e outras regras mudaram juntas. Por isso é hipótese a testar, não regra.
+
+## Canal por FASE de produção (API 11/12, 53 vídeos) — base do mapa de formatos
+| Fase | n | Mediana de views | ≥ 10 mil | Duração mediana |
+|---|---|---|---|---|
+| A — flagrante/habilidade com clipe real, o dono editava (12/10–04/11) | 24 | 13.535 | 14 de 24 | 18 s |
+| A2 — misto (09–11/11) | 3 | 5.050 | 0 de 3 | 23 s |
+| B — explicação longa com real + 3D (16–28/11) | 13 | 5.702 | 2 de 13 | 28 s |
+| C — curto, pessoa/máquina em ação, final em loop (29/11–04/12) | 6 | 14.308 | 4 de 6 | 18 s |
+| D — explicação 17–23 s com CTA-ponte (05–10/12) | 7 | 1.282 | 0 de 7 | 22 s |
+- Fases A e C (curtas, ação/consequência na tela, final sem pedido) ≈ 14 mil; fases B e D (explicação) 1,3–5,7 mil. Hipótese do dono 11/12: "o vídeo está mais explicativo do que com ação/impacto visual, isso pesa nos 2 primeiros segundos". Compatível, mas fase = várias coisas mudando juntas (tema, duração, final, 3D, voz).
+- Dentro da fase A, duração ≤ 14 s: mediana 18,8 mil (n=8); 15–18 s: 6,6 mil (n=5); 19–22 s: 9,0 mil (n=10) — amostra pequena, sem tendência clara.
