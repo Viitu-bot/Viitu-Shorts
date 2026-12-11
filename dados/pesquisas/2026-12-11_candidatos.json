@@ -1,0 +1,245 @@
+{
+ "instrucao": "Você escolhe temas para um canal BR de Shorts de curiosidade técnica (público adulto, faceless, explica o PORQUÊ de objetos, máquinas, engenharia, perigo). Para cada título: categoria (['como é feito (processo/fábrica)', 'motivo oculto de objeto/design', 'animal com comportamento estranho', 'lugar/cultura de outro país', 'truque/hack do dia a dia', 'perigo/erro/segurança', 'recorde/escala/mais caro do mundo', 'invenção/tecnologia', 'corpo humano/saúde', 'comida/culinária curiosa', 'pessoa/feito extraordinário', 'natureza/fenômeno', 'outro']), gatilho (['motivo oculto (por que é assim)', 'processo revelado (como fazem)', 'surpresa visual (olha isso)', 'perigo/medo', 'dinheiro/escala', 'nojo/estranheza', 'fofura/emoção', 'utilidade (truque)', 'mito desmentido']), tema_pt (o assunto em até 8 palavras), buscas_pt (3 jeitos DIFERENTES que um brasileiro buscaria esse mesmo assunto no YouTube: 1ª = o OBJETO GENÉRICO sem esporte/marca/país (ex.: 'bola sem ar', não 'bola de futebol americano Wilson'), 2ª = o objeto + 'por que', 3ª = a pergunta), porque (0-2: tem um porquê surpreendente para explicar?), cara_do_canal (0-2: perigo/ação/máquina com clipe real fácil de achar = 2; meme, pessoa famosa, comida, dança, desenho, jogo, produto à venda = 0), descartar (true se não é curiosidade explicável). Devolva só JSON {\"itens\": [{\"i\": n, \"categoria\": .., \"gatilho\": .., \"tema_pt\": .., \"buscas_pt\": [..], \"porque\": n, \"cara_do_canal\": n, \"descartar\": bool}]}.",
+ "titulos": [
+  {
+   "i": 0,
+   "titulo": "How This Machine Made Tiny Portraits 🤔"
+  },
+  {
+   "i": 1,
+   "titulo": "Fish Gets A Fake Eye After Being Bullied 😥"
+  },
+  {
+   "i": 2,
+   "titulo": "Why Teenagers Will Need Booster Seats Again 😭"
+  },
+  {
+   "i": 3,
+   "titulo": "Who Would Be Liable For The Orangutan’s Throw? 🤔"
+  },
+  {
+   "i": 4,
+   "titulo": "How A Man In The Middle Attack Works 😨"
+  },
+  {
+   "i": 5,
+   "titulo": "The Plate With No Fish 😮 (parable)"
+  },
+  {
+   "i": 6,
+   "titulo": "Neem Leaf to Herbal Soap — Complete Factory Process A to Z #howitsmade"
+  },
+  {
+   "i": 7,
+   "titulo": "How To Make Chalk From Eggshells 😮"
+  },
+  {
+   "i": 8,
+   "titulo": "Hornbill Gets A Custom 3D-Printed Casque 😮"
+  },
+  {
+   "i": 9,
+   "titulo": "He Fell With A Collapsing Skyscraper 😱"
+  },
+  {
+   "i": 10,
+   "titulo": "What Makes Tornadoes So Dangerous 😱"
+  },
+  {
+   "i": 11,
+   "titulo": "How This Tomb Can Stop Grave Robbers 😵"
+  },
+  {
+   "i": 12,
+   "titulo": "How I Make a Mechanical Prosthetic Finger Out of Coins!"
+  },
+  {
+   "i": 13,
+   "titulo": "How Handshakes Transfer Bacteria 😨"
+  },
+  {
+   "i": 14,
+   "titulo": "She Catches Flags With Her Prosthetic Leg 😮"
+  },
+  {
+   "i": 15,
+   "titulo": "Turning Banana Leaves into Carry Bags!#factory#ytshorts#viral"
+  },
+  {
+   "i": 16,
+   "titulo": "How Squirrels Were Trained For A Movie 😮"
+  },
+  {
+   "i": 17,
+   "titulo": "Why This Hiccup Trick Might Work 🤔"
+  },
+  {
+   "i": 18,
+   "titulo": "How Blocks Balance Past A Table’s Edge 🤔"
+  },
+  {
+   "i": 19,
+   "titulo": "Cómo saber si tu michi confía en ti"
+  },
+  {
+   "i": 20,
+   "titulo": "Why Do Volcanoes Erupt 😱"
+  },
+  {
+   "i": 21,
+   "titulo": "I Bought the $400 GTA 6 Box"
+  },
+  {
+   "i": 22,
+   "titulo": "How An Elephant Trunk Works 🤔"
+  },
+  {
+   "i": 23,
+   "titulo": "¿Qué pasa si se queda un trozo de vidrio dentro de tu piel? 😳 #cuerpohumano #curiosidades  #3d"
+  },
+  {
+   "i": 24,
+   "titulo": "How Ice Helped Place Heavy Stones 🤔"
+  },
+  {
+   "i": 25,
+   "titulo": "How To Make A Cardboard Jerboa 🤔"
+  },
+  {
+   "i": 26,
+   "titulo": "A invenção INTELIGENTE para limpar o Ouvido 👂"
+  },
+  {
+   "i": 27,
+   "titulo": "World's 1st 'FIRE Train' - Ghost Rider Train Shocked Everyone! #shorts"
+  },
+  {
+   "i": 28,
+   "titulo": "How Green Chilli Sauce Is Made — From Fresh Chillies to Bottles | Full Factory Process #howmade"
+  },
+  {
+   "i": 29,
+   "titulo": "How Chainsaw Protective Pants Work 🤔"
+  },
+  {
+   "i": 30,
+   "titulo": "Scientists Made Food With Plastic Waste 😬"
+  },
+  {
+   "i": 31,
+   "titulo": "Why Revolving Doors Have Side Doors 🤔"
+  },
+  {
+   "i": 32,
+   "titulo": "Why Your Stomach Growls 🤔"
+  },
+  {
+   "i": 33,
+   "titulo": "How A Vibrating Machine Helps You Talk 😮"
+  },
+  {
+   "i": 34,
+   "titulo": "Trapped In A Car With No Brakes 😱"
+  },
+  {
+   "i": 35,
+   "titulo": "CRICKET BALL kaise banti hai | How LEATHER CRICKET BALL is MADE | 🔥#shorts"
+  },
+  {
+   "i": 36,
+   "titulo": "🥶How Do People Survive at -67°C? |Coldest City #shorts #shortsfeed #news #facts #science #nature"
+  },
+  {
+   "i": 37,
+   "titulo": "GTA 6 Hidden Facts"
+  },
+  {
+   "i": 38,
+   "titulo": "Why Pizza Hut Removed Salad Bars In China 🤨"
+  },
+  {
+   "i": 39,
+   "titulo": "Entertainers Took Charge As The Ship Sank 😮"
+  },
+  {
+   "i": 40,
+   "titulo": "A BIG PROBLEM in Indian Bullet Train! Why Its So SLOW Compare To Other Countries #shorts"
+  },
+  {
+   "i": 41,
+   "titulo": "Inside An Armored Executive Car 😮"
+  },
+  {
+   "i": 42,
+   "titulo": "Why This Morgue Left The Light On 😢"
+  },
+  {
+   "i": 43,
+   "titulo": "How Deflation Traps The Economy 😟"
+  },
+  {
+   "i": 44,
+   "titulo": "Você subiria essas montanhas chinesas? 🧗"
+  },
+  {
+   "i": 45,
+   "titulo": "Extreme Gift Delivery"
+  },
+  {
+   "i": 46,
+   "titulo": "How Pure Toothpaste Is Made From Eggshells | Full Factory Process 🥚🏭 #howitsmade #factoryproducts"
+  },
+  {
+   "i": 47,
+   "titulo": "Fortuner Cars are LAUGHING After Delimitation Bill in India #shorts"
+  },
+  {
+   "i": 48,
+   "titulo": "How Far Could Your DNA Stretch? 🤯"
+  },
+  {
+   "i": 49,
+   "titulo": "Protein Shaker"
+  },
+  {
+   "i": 50,
+   "titulo": "Why People Wait Until Problems Get Worse 🤔"
+  },
+  {
+   "i": 51,
+   "titulo": "How The CIA Used Dead Rats 🤨"
+  },
+  {
+   "i": 52,
+   "titulo": "I Caught Lightning in a Bottle"
+  },
+  {
+   "i": 53,
+   "titulo": "Reality Of The Viral Wolf Story"
+  },
+  {
+   "i": 54,
+   "titulo": "Discarded Papaya Peels Become Premium Lipsticks | Factory Process #Makeup"
+  },
+  {
+   "i": 55,
+   "titulo": "This Flying Car Mocks Elon Musk's New Tesla Roadster"
+  },
+  {
+   "i": 56,
+   "titulo": "Real Life Shape Shifter"
+  },
+  {
+   "i": 57,
+   "titulo": "URUMI Talwar kaise banti hai | How URUMI Flexible Sword is MADE | Kerala Metal Science ⚔️🩸#shorts"
+  },
+  {
+   "i": 58,
+   "titulo": "I Tested the Famous Pirate Eye Patch Myth! 👁️"
+  },
+  {
+   "i": 59,
+   "titulo": "SBI Bank Be Like: 'KILL Mobile Text SMS' - Bank Stop SMS Under 500 #shorts"
+  }
+ ]
+}
