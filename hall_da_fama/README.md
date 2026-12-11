@@ -12,6 +12,7 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 | 8,304,772 | 1.4% | 25s | 2.7 | KSO Descobre | [Essas portas não são pequenas à toa! 😳 #curiosidades #africa #lugares](https://youtube.com/shorts/JsKK1c--rcQ) | top do canal @ksodescobre |
 | 3,832,533 | 1.8% | 31s | 2.1 | KSO Descobre | [Ser militar na Índia só é possível se passar nesse teste 😳 #curiosidades #india #lugares](https://youtube.com/shorts/BtxtZUmFLMI) | top do canal @ksodescobre |
 | 3,665,288 | 3.0% | 42s | 2.5 | KSO Descobre | [Espiar essa van pode dar muito errado! 😳 #curiosidades #japão #lugares](https://youtube.com/shorts/ATmqYITooB8) | top do canal @ksodescobre |
+| 3,104,145 | 3.8% | 122s | 3.0 | A vida é uma maravilha | [Você subiria essas montanhas chinesas? 🧗](https://youtube.com/shorts/XddSL6YvHTo) | enviado pelo dono 11/12 (tema que o canal já fez antes e o concorrente estourou) |
 | 2,608,589 | 2.5% | 63s | 1.8 | A vida é uma maravilha | [Por que não colocam tela no motor do avião? ✈️](https://youtube.com/shorts/jwyd6jNraZM) | enviado pelo dono |
 | 2,417,749 | 1.8% | 32s | 1.7 | A vida é uma maravilha | [O pirulito mais saudável do mundo 🍭](https://youtube.com/shorts/A9qo_k3wFoQ) | enviado pelo dono |
 | 1,436,776 | 2.3% | 67s | 1.8 | A vida é uma maravilha | [Como fazem o buraco da agulha? 💉](https://youtube.com/shorts/73OqaZt1lKU) | enviado pelo dono: processo de um bruto só |
@@ -24,13 +25,13 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 
 ## 📊 Lições consolidadas (calculadas sobre todos os vídeos do Hall)
 
-- Vídeos analisados: **15**
-- **Seta vermelha no frame 0:** 11/15 (73%) · círculo em algum momento: 5/15
+- Vídeos analisados: **16**
+- **Seta vermelha no frame 0:** 12/16 (75%) · círculo em algum momento: 5/16
 - **Ritmo:** mediana de **2.5 s por cena**
 - **Legenda — posição:** centro-inferior (6), centro inferior (3), centro da tela (2), centro da tela / centro inferior (1)
-- **Legenda — palavras por vez:** 1 (14), 2 (1)
-- **Efeitos visuais mais usados:** texto animado (10), seta (10), zoom rápido (3), seta animada vermelha (3), círculo (3), seta animada (2), círculo vermelho animado (2), seta vermelha animada (2), zoom (1), câmera lenta/close-up macro (1)
-- **Sons mais usados:** woosh (8), pop (6), ding (3), whoosh (3), woosh suave (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
+- **Legenda — palavras por vez:** 1 (15), 2 (1)
+- **Efeitos visuais mais usados:** texto animado (14), seta (11), zoom rápido (3), seta animada vermelha (3), círculo (3), seta animada (2), círculo vermelho animado (2), seta vermelha animada (2), zoom (1), câmera lenta/close-up macro (1)
+- **Sons mais usados:** woosh (8), pop (6), whoosh (6), ding (3), woosh suave (2), boom (2), som diegético (1), transição sutil (1), chiado de maçarico (1), estalo (1)
 
 ## 🎵 Músicas observadas
 
@@ -42,6 +43,7 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - **KSO Descobre** — Trilha sonora eletrônica de suspense/curiosidade em ritmo constante, em volume moderado logo abaixo da narração, mantendo a tensão da revelação.
 - **KSO Descobre** — Trilha instrumental de suspense e curiosidade em andamento médio, mixada em volume secundário abaixo da narração clara de locução.
 - **KSO Descobre** — Trilha rítmica com percussão tribal/étnica moderna e batida envolvente em volume médio-baixo, servindo de cama para a locução gerada por IA.
+- **A vida é uma maravilha** — Trilha sonora orquestral/cinematográfica e misteriosa, com percussão contínua em volume equilibrado sob a narração.
 - **De Bico Aberto** — Trilha sonora instrumental rítmica e moderna em segundo plano, volume moderado deixando a narração bem clara e destacada.
 - **A vida é uma maravilha** — Trilha sonora eletrônica/ambiente sutil com batida progressiva, mantida em volume baixo para dar total destaque à clareza da locução.
 - **A vida é uma maravilha** — Trilha de suspense/curiosidade tecnológica, volume baixo para priorizar a narração clara.
@@ -83,6 +85,11 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - Contrapor uma hipótese lógica comum (ex: achar que é terremoto no Japão) antes de entregar a resposta real.
 - Uso de marcações pontuais como seta e círculo vermelho para direcionar o olhar em momentos-chave sem poluir o vídeo inteiro.
 - Revelação visual surpreendente mostrando o contraste de dentro vs. fora (o espelho falso visto pelos dois lados).
+
+**Você subiria essas montanhas chinesas? 🧗** (A vida é uma maravilha)
+- Usar o contraste 'expectativa épica vs. sofrimento humano real' para gerar identificação cômica e retenção prolongada.
+- Inserir um elemento de direcionamento visual (como seta chamativa) já no primeiro segundo para segurar o scroll.
+- Formato de lista numerada com progressão de perigo ('se você achava esse ruim, espere até ver o próximo') para maximizar a retenção média.
 
 **Por que não colocam tela no motor do avião? ✈️** (A vida é uma maravilha)
 - Use uma pergunta contra-intuitiva no início ('Por que não colocam uma tela?').

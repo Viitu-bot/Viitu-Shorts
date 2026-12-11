@@ -1,0 +1,266 @@
+{
+ "meta": {
+  "id": "XddSL6YvHTo",
+  "link": "https://youtube.com/shorts/XddSL6YvHTo",
+  "titulo": "Você subiria essas montanhas chinesas? 🧗",
+  "canal": "A vida é uma maravilha",
+  "handle": "@avidamaravilha",
+  "inscritos_canal": 538000,
+  "publicado": "2026-12-06T15:00",
+  "duracao_s": 122,
+  "views": 3104145,
+  "likes": 119086,
+  "comentarios": 2049,
+  "origem": "enviado pelo dono 11/12 (tema que o canal já fez antes e o concorrente estourou)"
+ },
+ "raiox": {
+  "duracao_s": 121,
+  "gancho": {
+   "frase_falada": "Conheça as cinco montanhas da China que tiram a marra de qualquer um",
+   "o_que_aparece_no_frame_0": "Homem com as pernas trêmulas cambaleando na descida de uma escada íngreme na pedra com uma seta vermelha apontando para ele",
+   "texto_na_tela": "conheça",
+   "por_que_prende": "Usa humor e choque visual imediato mostrando pessoas completamente exaustas e em situações absurdas nas escadarias, combinado a uma promessa irresistível de lista ('5 montanhas')."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:09",
+    "funcao": "gancho",
+    "narracao": "Conheça as cinco montanhas da China que tiram a marra de qualquer um. Lugares que a maioria das pessoas nunca nem ouviu falar, e nenhum deles pega leve com você.",
+    "imagem": "Montagem rápida de turistas caindo, descendo de quatro e sendo carregados em macas por bombeiros."
+   },
+   {
+    "inicio": "00:10",
+    "fim": "00:37",
+    "funcao": "explicacao",
+    "narracao": "Primeiro, o Monte Tai. Escadas infinitas onde os turistas sobem por mais de duas horas e meia achando que chegaram ao topo, só para descobrir que era a bilheteria. Na descida, as pernas simplesmente travam de tanto tremer.",
+    "imagem": "Tomada aérea dramática da escadaria vertical infinita cortando a montanha, seguida por pessoas rastejando no chão de cansaço."
+   },
+   {
+    "inicio": "00:38",
+    "fim": "00:53",
+    "funcao": "explicacao",
+    "narracao": "Segundo, o Monte Fanjing. Inclinação de quase 89 graus escalada puxando correntes, sem chance de voltar atrás por causa da fila atrás de você.",
+    "imagem": "Pilar colossal de pedra com templos no cume e pessoas escalando frestas verticais presas em correntes."
+   },
+   {
+    "inicio": "00:54",
+    "fim": "01:10",
+    "funcao": "explicacao",
+    "narracao": "Terceiro, o Monte Emei. Fica a poucos centímetros do céu, cercado por um mar de nuvens, com a estátua dourada gigante de Samantabhadra.",
+    "imagem": "Nascer do sol cinematográfico acima do mar de nuvens e close na gigantesca estátua dourada multi-facetada."
+   },
+   {
+    "inicio": "01:11",
+    "fim": "01:29",
+    "funcao": "explicacao",
+    "narracao": "Quarto, o Monte Hua. A trilha das tábuas de Changkong com apenas 30 centímetros de largura suspensa a mais de 2.100 metros de altura sobre o abismo.",
+    "imagem": "Turistas presos a mosquetões caminhando colados na rocha sobre tábuas finas e estreitas no precipício."
+   },
+   {
+    "inicio": "01:30",
+    "fim": "02:01",
+    "funcao": "virada",
+    "narracao": "Quinto, o Pico da Capital Celestial em Huangshan. 1.564 degraus rumo ao céu. A parte mais assustadora é a Costas da Carpa com abismo dos dois lados. E sem teleférico para descer: é encarar o mesmo caminho brutal tudo de novo.",
+    "imagem": "Pessoas engatinhando de quatro na crista estreita de pedra no meio do abismo encoberto por nuvens."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:00",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:01",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:02",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:04",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:06",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:08",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:10",
+    "tipo": "transicao"
+   },
+   {
+    "tempo": "00:16",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:18",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:22",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:26",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:30",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:35",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:38",
+    "tipo": "transicao"
+   },
+   {
+    "tempo": "00:41",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:45",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:51",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:54",
+    "tipo": "transicao"
+   },
+   {
+    "tempo": "01:00",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:06",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:11",
+    "tipo": "transicao"
+   },
+   {
+    "tempo": "01:17",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:21",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:29",
+    "tipo": "transicao"
+   },
+   {
+    "tempo": "01:36",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:43",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:46",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:52",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:58",
+    "tipo": "seco"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:00",
+    "efeito": "seta",
+    "em_qual_palavra": "conheça",
+    "para_que": "Apontar imediatamente o turista trêmulo na escada, direcionando o foco visual do espectador."
+   },
+   {
+    "tempo": "00:10",
+    "efeito": "texto animado",
+    "em_qual_palavra": "Tai",
+    "para_que": "Destacar visualmente o nome da primeira montanha."
+   },
+   {
+    "tempo": "00:39",
+    "efeito": "texto animado",
+    "em_qual_palavra": "Fanjing",
+    "para_que": "Identificar o segundo item da lista."
+   },
+   {
+    "tempo": "01:09",
+    "efeito": "adesivo/emoji",
+    "em_qual_palavra": "flores",
+    "para_que": "Inserir emojis de rosas sobre a imagem da estátua ilustrando o ritual."
+   },
+   {
+    "tempo": "01:12",
+    "efeito": "texto animado",
+    "em_qual_palavra": "Hua",
+    "para_que": "Identificar a quarta montanha."
+   },
+   {
+    "tempo": "01:32",
+    "efeito": "texto animado",
+    "em_qual_palavra": "Huangshan",
+    "para_que": "Identificar a quinta montanha."
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:01",
+    "som": "whoosh",
+    "momento": "Transição rápida entre os clipes de perrengue no gancho."
+   },
+   {
+    "tempo": "00:10",
+    "som": "swoosh / bass drop",
+    "momento": "Introdução do Monte Tai e revelação da escadaria gigante."
+   },
+   {
+    "tempo": "00:38",
+    "som": "whoosh",
+    "momento": "Troca de cena para o Monte Fanjing."
+   },
+   {
+    "tempo": "01:11",
+    "som": "whoosh",
+    "momento": "Transição para o Monte Hua na passarela de madeira."
+   }
+  ],
+  "musica": "Trilha sonora orquestral/cinematográfica e misteriosa, com percussão contínua em volume equilibrado sob a narração.",
+  "legenda": {
+   "estilo": "Legenda dinâmica palavra por palavra, fonte sem serifa em caixa alta/baixa com contorno escuro e sombra suave",
+   "posicao": "Terço inferior central",
+   "palavras_por_vez": 1,
+   "cores": "Texto em branco com a palavra falada destacada em verde/amarelo limão"
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 3.0,
+   "observacao": "Alterna intencionalmente planos gerais grandiosos (paisagem e altura) com planos fechados/POV cômicos e tensos de sofrimento dos turistas."
+  },
+  "cta": "Não há CTA verbal ou gráfico explícito; o vídeo encerra com impacto narrativo direto.",
+  "loop": "Não possui loop contínuo perfeito, mas o fechamento sobre o terror da descida remete tematicamente ao início onde turistas aparecem caindo pelas escadas.",
+  "origem_das_imagens": "Compilado de vídeos virais de redes sociais chinesas (Douyin/TikTok/Kuaishou), com marca d'água de canal repostador (@avidamaravilha).",
+  "licoes_para_copiar": [
+   "Usar o contraste 'expectativa épica vs. sofrimento humano real' para gerar identificação cômica e retenção prolongada.",
+   "Inserir um elemento de direcionamento visual (como seta chamativa) já no primeiro segundo para segurar o scroll.",
+   "Formato de lista numerada com progressão de perigo ('se você achava esse ruim, espere até ver o próximo') para maximizar a retenção média."
+  ]
+ }
+}
