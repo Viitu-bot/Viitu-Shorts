@@ -668,5 +668,45 @@
   "id": 5480,
   "nome": "Wav Junction Sound Effects - Footsteps/0002_Footsteps_Walking_Crusty_Snow_Male_Shoes_Normal_Pace.mp3",
   "nota": 0.245
+ },
+ "small tap peck on glass": {
+  "id": 507,
+  "nome": "Soundopolis - Glass Smash Full/Glass_Break_Vase_D50_Fienup_003.mp3",
+  "nota": 0.376
+ },
+ "anti aircraft flak burst explosion distant": {
+  "id": 5357,
+  "nome": "Stefano Cremona - Explosions/FarExplosion03.mp3",
+  "nota": 0.261
+ },
+ "airplane crash splash into water": {
+  "id": 549,
+  "nome": "Soundopolis - Water 01/Splash_Dive_Fienup_002.mp3",
+  "nota": 0.295
+ },
+ "falling bomb whistle": {
+  "id": 4540,
+  "nome": "InspectorJ - Party Pack/Party-Pack_Train-Whistle_Double_01-02.mp3",
+  "nota": 0.199
+ },
+ "crowd groan disappointed murmur": {
+  "id": 34,
+  "nome": "Coll Anderson - Battle Crowd/EFX EXT GROUP Unrest Murmur 01 A .mp3",
+  "nota": 0.214
+ },
+ "distant explosion boom": {
+  "id": 3571,
+  "nome": "MatiasMacSD - Eradication - Small Pack/Planet_Explosion_High-12.mp3",
+  "nota": 0.207
+ },
+ "rubber stamp thud on paper": {
+  "id": 5352,
+  "nome": "SpillAudio - Paper/magazine_tearing_006.mp3",
+  "nota": 0.292
+ },
+ "pigeon cooing wings flap": {
+  "id": 4007,
+  "nome": "Soundholder - Swipes And Whooshes/swipes and whooshes tshirt fast and short swings stereo ORTF 8040.mp3",
+  "nota": 0.353
  }
 }

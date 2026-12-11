@@ -1,0 +1,400 @@
+{
+ "_versao": "v1 11/12 — MODO AUTOMÁTICO (dono 11/12: 'produza automático'); FASE 2 (regras_11_12)",
+ "formato": "motivo_oculto",
+ "regras_11_12": true,
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "pombos",
+  "bomba",
+  "abatido",
+  "bicar",
+  "tela",
+  "maluquice",
+  "cancelaram",
+  "1944"
+ ],
+ "musica": "jogo_antigo/animado_humor/polka_pixel_kevin_macleod.mp3",
+ "cta": false,
+ "cta_tipo": "nenhum",
+ "protagonista": {
+  "quem": "o pombo (real no gancho, 3D depois)",
+  "chamado": [
+   "pombo",
+   "pombos",
+   "ele"
+  ]
+ },
+ "objeto_chave": {
+  "chamado": [
+   "pombos",
+   "pombo",
+   "bomba",
+   "navio",
+   "tela"
+  ]
+ },
+ "_quadro0": {
+  "plano": "perto",
+  "acao": "pombo bicando de perto"
+ },
+ "creditos_descricao": "Vídeo do pombo: x3 (Pixabay). Modelo 3D do pombo: kenchoo (CC BY). Modelo 3D da bomba: gadsby (CC BY). Modelo 3D do navio: WTigerTw (CC BY). Modelo 3D do avião: helijah (CC BY). Personagem 3D: Mini Chibi Kid by joaobaltieri (CC BY). Música: Pixel Peeker Polka – faster, Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/. Animação: Viitu Shorts.",
+ "permissoes": [],
+ "cenas": [
+  {
+   "em": "Colocaram",
+   "clipe": "pixabay_120095.mp4",
+   "inicio": 19.0,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "GANCHO",
+   "_sensacao": "curiosidade",
+   "_quem": "protagonista: o pombo bicando de perto",
+   "_enquadramento": "ação: pombo bicando/andando, close (centro)",
+   "_funcao": "gancho real em movimento: pombo de perto bicando («Colocaram três pombos…»); a bomba aparece na cena seguinte, na palavra «bomba»",
+   "_mostra": "pombo",
+   "foley": "floresta_dia",
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "seta_auto": {
+    "texto": "pigeon"
+   },
+   "sfx_cena": [
+    {
+     "busca": "pigeon cooing wings flap",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "a pigeon cooing and flapping",
+     "em": "Colocaram",
+     "no_clipe": 19.0
+    }
+   ],
+   "_quadro0": {
+    "plano": "perto",
+    "acao": "pombo bicando de perto, no meio da ação"
+   }
+  },
+  {
+   "em": "dentro",
+   "clipe": "pixabay_120095.mp4",
+   "inicio": 12.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "GANCHO",
+   "_sensacao": "estranheza",
+   "_funcao": "3D: nariz de vidro da bomba com 3 pombos bicando telas; câmera contorna e mergulha; seta no pombo",
+   "_mostra": "pombo + bomba",
+   "animacao": {
+    "nome": "pombosbomba3d",
+    "fase": "nariz",
+    "eventos": {
+     "b0": "dentro"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "busca": "small tap peck on glass",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a small tap on glass",
+      "evento": "b0"
+     }
+    ],
+    "cortes": [
+     {
+      "em": "bomba",
+      "zoom": 1.12,
+      "foco": [
+       0.5,
+       0.5
+      ]
+     }
+    ],
+    "marca3d": true
+   },
+   "_marca_em": "o pombo dentro do nariz da bomba"
+  },
+  {
+   "em": "Na guerra",
+   "clipe": "pixabay_120095.mp4",
+   "inicio": 12.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rua_cidade",
+   "_parte": "INÍCIO",
+   "_sensacao": "perigo",
+   "_funcao": "3D: o avião chega perto do navio, leva tiro antiaéreo e cai no mar",
+   "_mostra": "piloto + navio",
+   "animacao": {
+    "nome": "pombosbomba3d",
+    "fase": "aviao",
+    "eventos": {
+     "b0": "guerra",
+     "b1": "navio"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "busca": "anti aircraft flak burst explosion distant",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "distant flak burst",
+      "evento": "b0"
+     },
+     {
+      "busca": "airplane crash splash into water",
+      "db": -8,
+      "dur": 1.6,
+      "desc": "a plane splashing into water",
+      "evento": "b1"
+     }
+    ],
+    "cortes": [
+     {
+      "em": "navio",
+      "zoom": 1.12,
+      "foco": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "em": "Um psicólogo",
+   "clipe": "pixabay_120095.mp4",
+   "inicio": 12.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "escritorio",
+   "_parte": "INÍCIO",
+   "_sensacao": "ideia / 'ahá'",
+   "_funcao": "3D: psicólogo (personagem do canal) com a ideia; o pombo bica a tela do alvo; círculo na bicada",
+   "_mostra": "pombo + tela",
+   "animacao": {
+    "nome": "pombosbomba3d",
+    "fase": "tela",
+    "eventos": {
+     "b0": "achou",
+     "m0": "bicar",
+     "b1": "alvo"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/ding.mp3",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a short bright ding",
+      "evento": "b0"
+     },
+     {
+      "busca": "small tap peck on glass",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a small tap on glass",
+      "evento": "m0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a scroll wheel tick",
+      "evento": "b1"
+     }
+    ],
+    "cortes": [
+     {
+      "em": "bicar",
+      "zoom": 1.15,
+      "foco": [
+       0.5,
+       0.5
+      ]
+     }
+    ],
+    "marca3d": true
+   },
+   "_marca_em": "a bicada do pombo na tela"
+  },
+  {
+   "em": "A bomba",
+   "clipe": "pixabay_120095.mp4",
+   "inicio": 12.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "vento_alto",
+   "_parte": "MEIO",
+   "_sensacao": "'ah, faz sentido'",
+   "_funcao": "3D: bomba planadora voa em direção ao navio seguindo o ponto bicado (inset da tela do pombo)",
+   "_mostra": "bomba",
+   "animacao": {
+    "nome": "pombosbomba3d",
+    "fase": "bomba",
+    "eventos": {
+     "b0": "bomba"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "busca": "falling bomb whistle",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "a falling bomb whistle",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Mas tem",
+   "clipe": "pixabay_120095.mp4",
+   "inicio": 12.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "escritorio",
+   "_parte": "MEIO",
+   "_sensacao": "humor / tensão",
+   "_funcao": "3D: militares (soldados do canal) com as mãos na cabeça; o pombo na mesa",
+   "_mostra": "militares",
+   "animacao": {
+    "nome": "pombosbomba3d",
+    "fase": "militares",
+    "eventos": {
+     "b0": "militares",
+     "b1": "maluquice"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "busca": "crowd groan disappointed murmur",
+      "db": -10,
+      "dur": 1.6,
+      "desc": "a crowd groan",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -9,
+      "dur": 0.4,
+      "desc": "a scroll wheel tick",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "em": "Nos testes",
+   "clipe": "pixabay_120095.mp4",
+   "inicio": 12.0,
+   "manter": true,
+   "som_original": false,
+   "revisao": "manual",
+   "foley": "rua_cidade",
+   "_parte": "FINAL",
+   "_sensacao": "ironia / alívio",
+   "_funcao": "3D: a bomba acerta o navio; carimbo CANCELADO 1944",
+   "_mostra": "bomba + alvo",
+   "animacao": {
+    "nome": "pombosbomba3d",
+    "fase": "acerto",
+    "eventos": {
+     "b0": "funcionou"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "a deep cinematic whoosh"
+     },
+     {
+      "busca": "distant explosion boom",
+      "db": -8,
+      "dur": 1.8,
+      "desc": "a distant explosion",
+      "evento": "b0"
+     },
+     {
+      "busca": "rubber stamp thud on paper",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a rubber stamp thud"
+     }
+    ],
+    "cortes": [
+     {
+      "em": "cancelaram",
+      "zoom": 1.15,
+      "foco": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "em": "Eles",
+   "clipe": "pixabay_120095.mp4",
+   "inicio": 18.75,
+   "velocidade": 0.1,
+   "som_original": false,
+   "revisao": "manual",
+   "_parte": "LOOP",
+   "_sensacao": "volta ao gancho",
+   "_quem": "protagonista: o pombo (mesmo quadro da cena 1)",
+   "_enquadramento": "ação: pombo de perto (mesmo quadro da cena 1)",
+   "_funcao": "loop: «…quando», terminando no quadro exato em que a cena 1 começa («…quando colocaram três pombos dentro de uma bomba»)",
+   "_mostra": "pombo",
+   "foley": "floresta_dia",
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

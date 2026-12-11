@@ -20,3 +20,6 @@ bote_rib.glb — "Zodiac boat" por RedC130 (Sketchfab a10b7997f1514bd7829ece74f6
 truque_vintage.glb — "Vintage Train Bogie" por Sassiska (Sketchfab 9d446fa31b4b4b7886b9f7383c928c7f), CC BY 4.0 — vd037. Crédito: "Modelo 3D do truque: Sassiska (CC BY)".
 serra.glb — "Chainsaw scan Medpoly", evan4129 (Sketchfab 750d9599050c47b2a8ec094af66210b4), licença Sketchfab Standard (uso permitido, com crédito) — vd039. Crédito: "Modelo 3D da motosserra: evan4129 (Sketchfab)".
 - porta_giratoria.glb — "Revolving Door", Devden (Sketchfab f577648f4b5349df8759a10019a80408), CC BY 4.0 — vd041. Crédito: "Modelo 3D da porta giratória: Devden (CC BY)".
+- pombo.glb — "Pigeon", kenchoo (Sketchfab ddd5ef4a94eb4159937a9de25c45697c), CC BY 4.0 — vd042. Crédito: "Modelo 3D do pombo: kenchoo (CC BY)".
+- bomba_planadora.glb — "Glide Bomb", gadsby (Sketchfab 2aca89373cd945769d24c2634d50126d), CC BY 4.0 — vd042. Crédito: "Modelo 3D da bomba: gadsby (CC BY)".
+- navio.glb — "1:1 Low poly US NAVY DDG-51 USS Arleigh Burke", WTigerTw (Sketchfab 17be09c31c6047e4a5969b68c29eba03), CC BY 4.0 — vd042. Crédito: "Modelo 3D do navio: WTigerTw (CC BY)".
