@@ -61,3 +61,22 @@ Fonte: `viitu.canal.coletar("@viitushorts")`, 06/12. Os números do vd024 (1 dia
 - Leitura que SE SUSTENTA nos nossos dados: a faixa de 1–2 mil trava no deslize do começo (~40% desliza); a de 100 mil+ passa de 70%.
 - Leitura da IA que NÃO se sustenta: (a) "objeto pequeno do cotidiano vai pior" — a cadeira (objeto de casa) fez 28,5 mil; (b) "17–20 s é o que funciona" — porca e serra também têm 17 s e ficaram em 1–2 mil, a duração sozinha não separa; (c) "aviação/engenharia extrema" — Starship 1,5 mil, tanque 2,2 mil, bird strike 7 mil. O que sobra com base: **o gancho precisa ganhar o deslize nos 2 primeiros segundos (meta ≥ 70%)**.
 - Falta (pedir ao Studio): continuaram assistindo + % visualizada + origem do tráfego de cada um dos últimos 25 vídeos, incluindo a cadeira.
+
+## Prints de retenção do Studio (dono, 11/12 23:30) — 8 curvas lidas por pixel + views da API (11/12)
+Método: curva rosa do print convertida em % por pixel (eixo 0/33/66/100%). Conferência: média medida × "duração média" impressa no Studio = 1 a 5 pts a mais (viés constante; ler como ±5 pts).
+| Vídeo | Views (API) | Duração | Início da curva | Média % (Studio) | Perda 45→70% | Perda 70→100% | Maior queda após os 2 s | Final do roteiro |
+|---|---|---|---|---|---|---|---|---|
+| vd022 cadeira | 28.640 | 18 s | ~186% | 108,7 | 12 | 28 | −20 em 93–99% | loop puro («mas, na falta dela…») |
+| vd020 pulou 7.600 m | 15.928 | 17 s | ~187% | 114,9 | 9 | 33 | −22 em 93–99% | loop puro («não acredita até hoje que») |
+| vd004 bombeiros | 12.039 | 46 s | ~158% | 90,2 | 5 | 23 | −12 em 89–95% | loop («lembra: talvez esses bombeiros…») |
+| vd012 bola de gude | 10.119 | 28 s | ~150% | 85,8 | 13 | 33 | −24 em 93–98% | CTA elogio («se inscreve, porque») |
+| vd002 olho da cabra | 7.485 | 28 s | ~138% | 84,1 | 15 | 21 | −12 em 92–98% | CTA pergunta («Comenta aí. Mas antes de responder…») |
+| vd008 caminhão-tanque | 6.399 | 23 s | ~139% | 90,7 | 11 | 36 | −16 em 86–92% | CTA elogio («se inscreve pra entender por que») |
+| vd023 porca | 1.841 | 17 s | ~153% | 88,0 | 20 | 14 | nenhuma (queda lenta) | loop puro («por isso…») |
+| vd026 porco | 1.229 | 22 s | ~117% | 80,9 | 7 | 57 | **−41 em 84–90%** (18,5–19,8 s: «E você, quando olhou pro céu») | CTA pergunta («Comenta aí, porque…») |
+- **Não existe degrau em 45–70% em nenhuma das 8 curvas** (perda 5–20 pts; é o trecho mais plano). Mais da metade de toda a perda acontece até 45% (23–49 pts) e as duas quedas fortes são: (a) 0–2 s (−22 a −39 em 6 dos 8) e (b) as últimas frases.
+- A maior queda isolada de todas é no CTA do porco (−41 em ~1,3 s, logo depois do payoff).
+- **"Continuaram assistindo" (Studio, 28 d):** bola de gude 76,5 · bombeiros 72,3 · cabra 71,3 · Impossível atravessar a Terra 71,0 · volts 71,0 · barragem 70,5 · Stuka 70,4 · caminhão 64,2 · pulou 63,6 · cadeira 63,0 (porca 57,1 e porco 59,1 em 08/12). Sozinho NÃO prediz views (cadeira, 63,0, é a 2ª maior do canal; bola de gude, 76,5, ficou em 10 mil).
+- **Início da curva (reassistência) × views: Spearman 0,81 (n=8); média % × views: 0,71.** Exploratório, n pequeno.
+- **Padrão por tipo de final (API 11/12, vd018→vd041):** sem pedido no final (loop puro): Stuka 120,9 mil · volts 12,7 mil · pulou 15,9 mil · cadeira 28,6 mil · serra 1,3 mil · porca 1,8 mil (mediana 14 mil, 4 de 6 acima de 10 mil). Com CTA-ponte (vd024 em diante): caminhão-pulo 51 · tanque 2,3 mil · porco 1,2 mil · trânsito 1,5 mil · buraco da Terra 8,6 mil · Sibéria 2,0 mil · porta giratória 1,1 mil (mediana 1,5 mil, 0 de 7 acima de 10 mil).
+- CONFUSÃO (não separada): os vídeos sem CTA têm 16,5–18,4 s e os com CTA 20–23 s; temas, 3D e outras regras mudaram juntas. Por isso é hipótese a testar, não regra.
