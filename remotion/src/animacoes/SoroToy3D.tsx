@@ -345,7 +345,7 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
     cobraVis = true;
     abre = interpolate(f, [0, tb - 6, tb, tb + 4], [0.2, 0.75, 0.75, 0.5], cl);
     const k = interpolate(f, [0, dur], [0, 1], suave);
-    cam = V(-1.05 + k * 0.45, 1.0 - k * 0.22, 0.85 - k * 0.6); alvo = V(-0.1, 0.72 - k * 0.1, -0.75); fov = 46 - k * 6;
+    cam = V(-1.4 + k * 0.8, 1.2 - k * 0.42, 1.4 - k * 1.15); alvo = V(-0.1, 0.8 - k * 0.18, -0.75); fov = 46 - k * 6;
     if (fase === 'pose') { cam = V(1.7, 0.95, -0.6); alvo = V(0, 0.65, -0.95); fov = 46; }
   } else if (fase === 'injeta') {
     // baia: cavalo de lado (cabeça pra esquerda da tela), ele no pescoço com a seringa grande
@@ -361,7 +361,7 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
     serMao = {P, entra, cheio: emp};
     cabCav = sh(0.12, 0) * 0.04;
     const k = interpolate(f, [0, dur], [0, 1], suave);
-    cam = V(BX + 1.5 - k * 0.2, 1.45, 2.5 - k * 0.4); alvo = V(BX + 0.45, 1.15, -0.1); fov = 46 - k * 5;
+    cam = V(BX + 1.3 - k * 0.2, 1.45, 3.3 - k * 0.5); alvo = V(BX + 0.4, 1.1, -0.1); fov = 48 - k * 5;
     circulo = {w: P, f0: ti + 2};
   } else if (fase === 'dose') {
     const tm = e('b0', 12), tsu = e('b1', Math.round(dur * 0.75));
@@ -414,7 +414,7 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
       hosp = true;
       pPos = V(-0.3, ALT / 2, 0.35); pRotY = 0.3;
       pose = {'RightArm': [-0.9, 0.1, -0.5], 'RightForeArm': [0, 0, -0.9], 'LeftArm': [-0.6, -0.5, 0.6], 'LeftForeArm': [0, 0, 0.9], 'Head': [0.05, 0.15, 0]};
-      if (f >= tmd) baloes.push({txt: 'JARARACA OU CASCAVEL?', f0: tmd, w: V(-0.3, ALT + 0.35, 0.35), cor: 'r', tam: 0.95});
+      if (f >= tmd) baloes.push({txt: 'JARARACA OU CASCAVEL?', f0: tmd, w: V(-0.3, ALT + 0.35, 0.35), cor: 'v', tam: 0.95});
       const k = interpolate(f, [c2, dur], [0, 1], suave);
       cam = V(0.4 - k * 0.1, 1.5, 4.6 - k * 0.4); alvo = V(0.35, 0.95, -0.2); fov = 44;
       mostraPlaca = true;
@@ -440,7 +440,7 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
   }
   if (cobraJC) {
     const ondJ = (i: number) => Math.sin(f * 0.14 + i) * 0.02;
-    const enrola = (cx: number, o: number) => [V(cx - 0.02, MESA + 0.15, -0.44), V(cx - 0.03, MESA + 0.09, -0.48), V(cx + 0.03, MESA + 0.045, -0.53 + ondJ(o)), V(cx + 0.1, MESA + 0.04, -0.6), V(cx + 0.02, MESA + 0.04, -0.66 + ondJ(o + 1)), V(cx - 0.09, MESA + 0.04, -0.6), V(cx - 0.1, MESA + 0.04, -0.5), V(cx - 0.02, MESA + 0.04, -0.45)];
+    const enrola = (cx: number, o: number) => [V(cx - 0.02, MESA + 0.1, -0.42), V(cx - 0.03, MESA + 0.06, -0.47), V(cx + 0.03, MESA + 0.045, -0.53 + ondJ(o)), V(cx + 0.1, MESA + 0.04, -0.6), V(cx + 0.02, MESA + 0.04, -0.66 + ondJ(o + 1)), V(cx - 0.09, MESA + 0.04, -0.6), V(cx - 0.1, MESA + 0.04, -0.5), V(cx - 0.02, MESA + 0.04, -0.45)];
     moldaCobra(cobraJ, enrola(0.03, 1), 0.15 + Math.max(0, sh(0.2, 1)) * 0.3);
     moldaCobra(cobraC, enrola(0.39, 3), 0.15 + Math.max(0, sh(0.2, 2)) * 0.3);
     if (cobraC.guizo) cobraC.guizo.rotation.z += Math.sin(f * 1.7) * 0.25;

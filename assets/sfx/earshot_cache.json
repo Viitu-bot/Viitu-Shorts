@@ -1230,5 +1230,173 @@
    "a glass ting",
    "a triangle hit"
   ]
+ },
+ "snake_hiss.mp3|1797180110179388572|a snake hissing": {
+  "verdict": "strong",
+  "z": 3.0,
+  "parece": [
+   "a ukulele",
+   "a spray can hissing"
+  ]
+ },
+ "horse_snort.mp3|1797180110271388578|a horse snorting": {
+  "verdict": "strong",
+  "z": 4.6,
+  "parece": [
+   "a horse neighing",
+   "a cow mooing"
+  ]
+ },
+ "horse_snort_curto.mp3|1797180110285472196|a horse snorting": {
+  "verdict": "strong",
+  "z": 4.6,
+  "parece": [
+   "a cat meowing",
+   "a zipper"
+  ]
+ },
+ "water_drip.mp3|1797180110375388584|water dripping": {
+  "verdict": "weak",
+  "z": 2.0,
+  "parece": [
+   "pouring water",
+   "bubbles underwater"
+  ]
+ },
+ "water_drop.mp3|1797180216149196749|a water drop": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a crisp interface click",
+   "a quick swipe"
+  ]
+ },
+ "water_drop.mp3|1797180216149196749|water dripping": {
+  "verdict": "no match",
+  "z": 1.2,
+  "parece": [
+   "a crisp interface click",
+   "a quick swipe"
+  ]
+ },
+ "water_drip.mp3|1797180110375388584|a liquid dripping": {
+  "verdict": "no match",
+  "z": 1.8,
+  "parece": [
+   "pouring water",
+   "bubbles underwater"
+  ]
+ },
+ "water_drip.mp3|1797180110375388584|drops of water": {
+  "verdict": "weak",
+  "z": 2.4,
+  "parece": [
+   "pouring water",
+   "bubbles underwater"
+  ]
+ },
+ "water_drip.mp3|1797180110375388584|pouring water": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "pouring water",
+   "bubbles underwater"
+  ]
+ },
+ "toilet_flush.mp3|1797181657763480565|a toilet flushing": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a toilet flushing",
+   "pouring water"
+  ]
+ },
+ "alarme_sirene.mp3|1797181657843480570|an alarm siren": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a success chime",
+   "a snare roll"
+  ]
+ },
+ "aviao_passa.mp3|1797181661563480791|an airplane flying by": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a big braam",
+   "a deep cinematic whoosh"
+  ]
+ },
+ "alarme_sirene.mp3|1797181657843480570|a siren": {
+  "verdict": "no match",
+  "z": 1.6,
+  "parece": [
+   "a success chime",
+   "a snare roll"
+  ]
+ },
+ "alarme_sirene.mp3|1797181657843480570|a warning alarm beeping": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "a success chime",
+   "a snare roll"
+  ]
+ },
+ "aviao_passa.mp3|1797181661563480791|a propeller plane passing overhead": {
+  "verdict": "strong",
+  "z": 3.0,
+  "parece": [
+   "a big braam",
+   "a deep cinematic whoosh"
+  ]
+ },
+ "aviao_passa.mp3|1797181661563480791|an airplane engine": {
+  "verdict": "plausible",
+  "z": 2.5,
+  "parece": [
+   "a big braam",
+   "a deep cinematic whoosh"
+  ]
+ },
+ "stuka_sirene_mergulho.mp3|1797046659482237554|an airplane flying by": {
+  "verdict": "no match",
+  "z": 0.3,
+  "parece": [
+   "a police siren",
+   "a car horn honking"
+  ]
+ },
+ "gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3|1797046659474237554|a water jet gushing": {
+  "verdict": "plausible",
+  "z": 2.5,
+  "parece": [
+   "an object plunging into water",
+   "pouring water"
+  ]
+ },
+ "gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3|1797046659474237554|gas hissing": {
+  "verdict": "strong",
+  "z": 3.8,
+  "parece": [
+   "a spray can hissing",
+   "crisp hi-hats"
+  ]
+ },
+ "arco_eletrico_estalo.mp3|1797046659458237553|electric sparks": {
+  "verdict": "strong",
+  "z": 3.9,
+  "parece": [
+   "an error buzz",
+   "a phone vibration buzz"
+  ]
+ },
+ "gen_wave_crest_breaking_with_a_water_splash.mp3|1797046659478237554|a big water splash": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "water splashing",
+   "an object plunging into water"
+  ]
  }
 }

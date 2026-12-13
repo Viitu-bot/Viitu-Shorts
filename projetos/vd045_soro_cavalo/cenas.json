@@ -1,0 +1,378 @@
+{
+ "_versao": "v1 automático 13/12: gancho real Pexels (naja) + olho do cavalo; 3D sorotoy3d em bloco (extrai, injeta, dose, sangue, frascos); CTA crina real; loop cobra verde",
+ "formato": "motivo_oculto",
+ "impacto_em": [
+  "Mas cada"
+ ],
+ "destaques": [
+  "cobra",
+  "cavalo",
+  "veneno",
+  "injetam",
+  "dose",
+  "sangue",
+  "defesa",
+  "soro",
+  "médico",
+  "crina"
+ ],
+ "musica": "jogo_antigo/misterio/castelo_assombrado_wolfgang.mp3",
+ "cta": {
+  "em": "Comenta",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
+ "creditos_descricao": "Vídeos (Pexels): Thanzeena Husain, Barbara Olsen, Feyza Yıldırım, Peggy Anke. Cavalo 3D: \"Horse Rigged(Game Ready)\" by abhayexe (CC BY 4.0). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Laboratório 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"Castelo Assombrado\" Wolfgang_ (CC0).",
+ "excecao_dono": {
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (extrai, injeta, dose, sangue, frascos); não existe vídeo livre da extração nem da sangria"
+ },
+ "cenas": [
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Picada",
+   "clipe": "pexels_35786469.mp4",
+   "inicio": 2.0,
+   "_parte": "GANCHO",
+   "_sensacao": "medo",
+   "_enquadramento": "AÇÃO: naja erguida de capuz aberto (centro = a cabeça)",
+   "_funcao": "gancho real: a cobra pronta pro bote (Pexels)",
+   "foley": "floresta_dia",
+   "alvo": [
+    0.42,
+    0.4
+   ],
+   "zoom": [
+    1.12,
+    1.32
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/snake_hiss.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "a snake hissing",
+     "em": "cobra",
+     "no_clipe": 2.5
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Quem",
+   "clipe": "pexels_7881206.mp4",
+   "inicio": 2.0,
+   "_parte": "GANCHO",
+   "_sensacao": "surpresa",
+   "_enquadramento": "CLOSE do OLHO do cavalo (centro = o olho)",
+   "_funcao": "virada absurda: o salvador é um cavalo (Pexels)",
+   "foley": "fazenda",
+   "alvo": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/horse_snort_curto.mp3",
+     "db": -13,
+     "dur": 0.8,
+     "desc": "a horse snorting",
+     "em": "cavalo",
+     "no_clipe": 3.6
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "No",
+   "clipe": "pexels_35786469.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "nojo",
+   "_funcao": "3D: no laboratório ele segura a cobra; as presas furam a película do béquer e o veneno pinga",
+   "foley": "escritorio",
+   "animacao": {
+    "nome": "sorotoy3d",
+    "fase": "extrai",
+    "eventos": {
+     "b0": "tiram",
+     "b1": "mão"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/snake_hiss.mp3",
+      "db": -12,
+      "dur": 1.2,
+      "desc": "a snake hissing",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
+      "db": -13,
+      "dur": 0.6,
+      "desc": "a glass ting",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "e injetam",
+   "clipe": "pexels_35786469.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "choque",
+   "_funcao": "3D: na baia, em cima do fardo, ele injeta o veneno no pescoço do cavalo",
+   "foley": "fazenda",
+   "animacao": {
+    "nome": "sorotoy3d",
+    "fase": "injeta",
+    "eventos": {
+     "b0": "injetam"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/horse_snort.mp3",
+      "db": -10,
+      "dur": 1.5,
+      "desc": "a horse snorting",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "E ele",
+   "clipe": "pexels_35786469.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "3D: o cavalo de boa comendo; depois a escada de doses subindo",
+   "foley": "fazenda",
+   "animacao": {
+    "nome": "sorotoy3d",
+    "fase": "dose",
+    "eventos": {
+     "b0": "morre",
+     "c2": "dose",
+     "b1": "subindo"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/horse_snort_curto.mp3",
+      "db": -14,
+      "dur": 0.8,
+      "desc": "a horse snorting",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a tick",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a soft air whoosh",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "O sangue",
+   "clipe": "pexels_35786469.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "fascínio",
+   "_funcao": "3D: dentro da veia os anticorpos agarram o veneno; na bancada a parte amarela enche o frasco SORO",
+   "foley": "submerso",
+   "animacao": {
+    "nome": "sorotoy3d",
+    "fase": "sangue",
+    "eventos": {
+     "b0": "defesa",
+     "c2": "tiram",
+     "b1": "soro"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3",
+      "db": -13,
+      "dur": 1.2,
+      "desc": "bubbles underwater"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a soft air whoosh",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/water_drip.mp3",
+      "db": -11,
+      "dur": 1.1,
+      "desc": "pouring water",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Mas cada",
+   "clipe": "pexels_35786469.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: frasco JARARACA × CASCAVEL com a cobra de cada; o médico pergunta qual foi",
+   "foley": "escritorio",
+   "animacao": {
+    "nome": "sorotoy3d",
+    "fase": "frascos",
+    "eventos": {
+     "b0": "seu",
+     "c2": "por",
+     "b1": "médico"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
+      "db": -13,
+      "dur": 0.6,
+      "desc": "a glass ting",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a soft air whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a tick",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Sabia",
+   "clipe": "pexels_27060002.mp4",
+   "inicio": 1.0,
+   "_parte": "CTA",
+   "_sensacao": "carinho",
+   "_enquadramento": "CLOSE do OLHO e da CRINA do cavalo (centro = o olho)",
+   "_funcao": "CTA-pergunta com a prova na tela: o salvador tem crina (Pexels)",
+   "foley": "fazenda",
+   "alvo": [
+    0.55,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/horse_snort_curto.mp3",
+     "db": -13,
+     "dur": 0.8,
+     "desc": "a horse snorting",
+     "em": "crina",
+     "no_clipe": 2.2
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Comenta",
+   "clipe": "pexels_10231672.mp4",
+   "inicio": 0.3,
+   "_parte": "FINAL",
+   "_sensacao": "alerta",
+   "_enquadramento": "AÇÃO: cobra verde deslizando na madeira (centro = a cabeça)",
+   "_funcao": "loop: outra cobra puxa o gancho 'Picada de cobra?' (Pexels)",
+   "foley": "floresta_dia",
+   "alvo": [
+    0.6,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/snake_hiss.mp3",
+     "db": -13,
+     "dur": 1.0,
+     "desc": "a snake hissing",
+     "em": "porque",
+     "no_clipe": 1.2
+    }
+   ]
+  }
+ ]
+}

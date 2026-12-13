@@ -532,8 +532,8 @@ export const SealToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
         {mostraPlaca && fase !== 'sobe' && <primitive object={placa} position={[0, 2.6, -PZ - 4.48]} />}
         {mostraPlaca && fase === 'sobe' && (
           <group position={[PX + 3.2, 0, PZ - 4.4 + 2.3]} rotation={[0, -Math.PI / 2, 0]} scale={0.75}>
-            {[-1.9, 1.9].map((x, i) => <mesh key={i} position={[x, 2.0, 0]} material={mats.cromo}><cylinderGeometry args={[0.05, 0.05, 4.0, 8]} /></mesh>)}
-            <primitive object={placa} position={[0, 3.2, 0.03]} />
+            {[-1.9, 1.9].map((x, i) => <mesh key={i} position={[x, 2.75, 0]} material={mats.cromo}><cylinderGeometry args={[0.05, 0.05, 5.5, 8]} /></mesh>)}
+            <primitive object={placa} position={[0, 4.75, 0.03]} />
           </group>
         )}
         {/* personagem amarrado e instrutor */}
