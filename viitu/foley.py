@@ -151,6 +151,9 @@ CAMADAS = {
     "artilharia_longe": ("distant artillery battle rumble with cannon booms", "distant cannon boom echo"),
     "tropa_forte": ("soldiers outdoors crowd murmur with wind", "people talking nearby"),
     "casamata": ("concrete bunker interior room tone with echo", "metal cart wheels rolling on concrete"),
+    # vd044 (13/12): piscina por cima e por baixo d'água (05_ambiencia/piscina e submerso entram primeiro)
+    "piscina": ("swimming pool water lapping ambience", "water splashing close"),
+    "submerso": ("underwater ambience", "bubbles underwater close"),
 }
 FOGO = r"fire|flame|burn|campfire|ember|blaze|bonfire|fireplace|wood ?stove"
 EXIGIR = {"fogo_rugido": FOGO, "fogo_crepitando": FOGO, "fumaca_brasa": r"ember|smolder|campfire|fireplace|stove|small fire|fire gentle|fire calm", "vento": r"wind|gust",
@@ -164,7 +167,8 @@ EXIGIR = {"fogo_rugido": FOGO, "fogo_crepitando": FOGO, "fumaca_brasa": r"ember|
           "lama": r"mud|squelch|splash|wheel|tire|tyre",
           "passaros": r"flock|seagull|gull|starling|flap|flutter|wings",
           "mar_costa": r"ocean|sea|wave|surf|shore|coast", "artilharia_longe": r"artiller|cannon|battle|war|explosion|boom|howitzer",
-          "tropa_forte": r"crowd|people|walla|soldier|murmur", "casamata": r"bunker|concrete|tunnel|room tone|cellar|interior|cart|wheel"}
+          "tropa_forte": r"crowd|people|walla|soldier|murmur", "casamata": r"bunker|concrete|tunnel|room tone|cellar|interior|cart|wheel",
+          "piscina": r"pool|water|splash|lap", "submerso": r"underwater|bubbl"}
 ESCOLHAS = RAIZ / "assets" / "sonniss" / "escolhas.json"     # mesma descrição → mesmo som (rápido e consistente)
 
 

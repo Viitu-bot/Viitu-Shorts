@@ -14,7 +14,7 @@ export type Pose = Record<string, [number, number, number]>;
 
 // ROUPA por contexto (dono 01/12: "no vídeo são soldados então quero ele como soldado"): o personagem é SEMPRE o mesmo
 // (rosto, olhos grandes, barba, pele, cachos aparecendo) e só troca a roupa: 'padrao' (logo) · 'soldado' (tanquista).
-export type Roupa = 'padrao' | 'soldado' | 'fazendeiro' | 'operario';
+export type Roupa = 'padrao' | 'soldado' | 'fazendeiro' | 'operario' | 'instrutor';
 export const usePersonagem = (arquivo = 'pers_chibi.glb', altura = 1.6, cores = true, roupa: Roupa = 'padrao') => {
   const m = useModelo(arquivo);
   const [h] = useState(() => (arquivo ? delayRender('personagem', {timeoutInMilliseconds: 120000}) : 0));
@@ -38,7 +38,7 @@ export const usePersonagem = (arquivo = 'pers_chibi.glb', altura = 1.6, cores = 
 // CORES DO LOGO: cada vértice lê a cor da textura-paleta original (pelo UV) e ganha a cor do logo por categoria
 // (pele → morena · roupa clara → moletom preto · azul → calça preta · escuro → tênis branco). Boné sai (vira cabelo).
 const pintarLogo = (c: THREE.Group, roupa: Roupa = 'padrao') => {
-  const sold = roupa === 'soldado', faz = roupa === 'fazendeiro';
+  const sold = roupa === 'soldado', faz = roupa === 'fazendeiro', inst = roupa === 'instrutor';
   const somas = [new THREE.Vector3(), new THREE.Vector3()], ns = [0, 0];
   c.traverse((o) => {                                               // centro de cada olho (esquerdo/direito) nas 2 malhas dos olhos
     const mm = o as THREE.Mesh;
@@ -83,13 +83,14 @@ const pintarLogo = (c: THREE.Group, roupa: Roupa = 'padrao') => {
       if (!olhos) {
         if (r > g && g > b && r > 170 && r - b > 25 && lum > 150) { const f = lum / 215; r = 226 * f; g = 156 * f; b = 110 * f; }   // pele morena clara (dono 01/12: um pouco mais clara)
         else if (cabeca) { r = 20; g = 18; b = 18; }                                                                                 // resto da cabeça (sob o boné) → cabelo preto
-        else if (b > r + 25) { if (sold) { r = 74; g = 78; b = 50; } else if (faz) { r = 52; g = 82; b = 128; } else { r = 22; g = 23; b = 30; } }   // calça: preta | oliva | JEANS                            // azul → calça (preta | verde-oliva)
+        else if (b > r + 25) { if (sold) { r = 74; g = 78; b = 50; } else if (faz) { r = 52; g = 82; b = 128; } else if (inst) { r = 181; g = 156; b = 108; } else { r = 22; g = 23; b = 30; } }   // inst: bermuda cáqui   // calça: preta | oliva | JEANS                            // azul → calça (preta | verde-oliva)
         else if (lum > 190) {                                                                                                         // roupa clara → moletom preto | farda camuflada
           if (sold) { const m = (i * 2654435761 >>> 0) % 3; [r, g, b] = m === 0 ? [96, 102, 62] : m === 1 ? [70, 76, 46] : [118, 110, 78]; }
           else if (faz) { const P = geo.getAttribute('position'); if (!geo.boundingBox) geo.computeBoundingBox(); const bx = geo.boundingBox!; const q = (Math.floor((P.getX(i) - bx.min.x) / (bx.max.x - bx.min.x + 1e-6) * 10) + Math.floor((P.getY(i) - bx.min.y) / (bx.max.y - bx.min.y + 1e-6) * 14)) & 1; [r, g, b] = q ? [178, 38, 34] : [92, 22, 20]; }   // camisa XADREZ
+          else if (inst) { r = 30; g = 44; b = 92; }   // instrutor da piscina (vd044): camiseta azul-marinho
           else { r = 26; g = 27; b = 34; }
         }
-        else if (lum < 90) { if (sold || faz) { r = 52; g = 40; b = 28; } else { r = 236; g = 236; b = 236; } }   // tênis branco | bota/coturno                          // escuro → tênis branco | coturno
+        else if (lum < 90) { if (sold || faz || inst) { r = 52; g = 40; b = 28; } else { r = 236; g = 236; b = 236; } }   // tênis branco | bota/coturno                          // escuro → tênis branco | coturno
       }
       cor[i * 3] = Math.pow(r / 255, 2.2); cor[i * 3 + 1] = Math.pow(g / 255, 2.2); cor[i * 3 + 2] = Math.pow(b / 255, 2.2);
     }
@@ -110,7 +111,7 @@ const prender = (osso: THREE.Bone, obj: THREE.Object3D) => {
   osso.add(obj);
 };
 const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao') => {
-  const sold = roupa === 'soldado', faz = roupa === 'fazendeiro', oper = roupa === 'operario';
+  const sold = roupa === 'soldado', faz = roupa === 'fazendeiro', oper = roupa === 'operario', inst = roupa === 'instrutor';
   c.updateMatrixWorld(true);
   const ach = (n: string, sem = '#') => ossos.find((o) => o.name.includes(n) && !o.name.includes(sem));
   const cab = ach('Head', 'Nub') ?? ach('Head_'), topo = ach('HeadNub') ?? ach('HeadTop'), pesc = ach('Neck'), peito = ach('Spine2', 'Dummy') ?? ach('Spine1');
@@ -147,7 +148,7 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     const th = u * Math.PI * 2, ph = Math.acos(1 - v * 1.12);                       // calota de cima + nuca
     const dir = new THREE.Vector3(Math.sin(ph) * Math.cos(th), Math.cos(ph), Math.sin(ph) * Math.sin(th));
     if (dir.z > 0.3 && dir.y < 0.75) continue;                       // testa e rosto livres
-    if ((sold || faz || oper) && dir.y > 0.25) continue;                               // soldado: o capacete cobre o alto, os cachos escapam nos lados e na nuca
+    if ((sold || faz || oper || inst) && dir.y > 0.25) continue;                               // soldado: o capacete cobre o alto, os cachos escapam nos lados e na nuca
     const m = new THREE.Mesh(cacho, preto);
     m.position.set(dir.x * tam.x * 0.47, dir.y * tam.y * 0.5, dir.z * tam.z * 0.55);
     m.scale.setScalar(0.8 + 0.4 * ((i * 7) % 5) / 4);
@@ -194,6 +195,17 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     borda.scale.set(1, 1, 1.03); cap.add(borda);
     cap.position.set(cc.x, cc.y + tam.y * 0.1, cc.z - tam.z * 0.02);
     prender(cab, cap);
+  }
+  if (inst) {
+    // boné azul-marinho de instrutor (vd044): copa arredondada + aba pra frente + apito prateado no peito (abaixo)
+    const bone = new THREE.Group();
+    const azm = new THREE.MeshStandardMaterial({color: '#1e2c58', roughness: 0.7});
+    const copa = new THREE.Mesh(new THREE.SphereGeometry(0.5, 22, 12, 0, Math.PI * 2, 0, Math.PI * 0.5), azm);
+    copa.scale.set(tam.x * 1.1, tam.y * 0.7, tam.z * 1.12); bone.add(copa);
+    const aba = new THREE.Mesh(new THREE.CylinderGeometry(tam.x * 0.36, tam.x * 0.36, tam.y * 0.03, 20, 1, false, -Math.PI * 0.5, Math.PI), azm);
+    aba.position.set(0, tam.y * 0.0, tam.z * 0.5); aba.scale.set(1.2, 1, 1.1); bone.add(aba);
+    bone.position.set(cc.x, cc.y + tam.y * 0.14, cc.z - tam.z * 0.02);
+    prender(cab, bone);
   }
   // barba e bigode pretos (iguais ao logo): cachinhos na parte de baixo e nos lados do rosto
   const barba = new THREE.Group();
@@ -242,7 +254,16 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     corrente.add(m);
   }
   corrente.position.set(bc.x, bb.max.y - bt.y * 0.04, bc.z);
-  if (!sold && !faz) prender(peito, corrente);
+  if (!sold && !faz && !inst) prender(peito, corrente);
+  if (inst) {   // apito prateado pendurado num cordão
+    const ap = new THREE.Group();
+    const cord = new THREE.Mesh(new THREE.TorusGeometry(bt.x * 0.36, bt.x * 0.008, 6, 28), new THREE.MeshStandardMaterial({color: '#d8d8d8'}));
+    cord.rotation.x = Math.PI / 2 - 0.5; ap.add(cord);
+    const api = new THREE.Mesh(new THREE.CylinderGeometry(bt.x * 0.035, bt.x * 0.035, bt.x * 0.12, 12), new THREE.MeshStandardMaterial({color: '#eef2f6', metalness: 0.9, roughness: 0.2}));
+    api.rotation.z = Math.PI / 2; api.position.set(0, -bt.y * 0.25, bt.x * 0.34); ap.add(api);
+    ap.position.set(bc.x, bb.max.y - bt.y * 0.05, bc.z);
+    prender(peito, ap);
+  }
   // estampa do peito: lua crescente + nuvens brancas
   const est = new THREE.Group();
   const branco = new THREE.MeshBasicMaterial({color: '#f4f6ff'});
@@ -252,7 +273,7 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     const n = new THREE.Mesh(new THREE.CircleGeometry(bt.x * r * 0.75, 16), branco); n.position.set(bt.x * x * 0.75, bt.x * y * 0.75, 0.002); est.add(n);
   });
   est.position.set(bc.x - bt.x * 0.05, bc.y + bt.y * 0.05, bb.max.z + 0.004);
-  if (sold || faz) { est.scale.setScalar(0.5); est.position.set(bc.x + bt.x * 0.22, bc.y + bt.y * 0.2, bb.max.z + 0.004); }   // patch da lua no peito da farda
+  if (sold || faz || inst) { est.scale.setScalar(0.5); est.position.set(bc.x + bt.x * 0.22, bc.y + bt.y * 0.2, bb.max.z + 0.004); }   // patch da lua no peito da farda
   prender(peito, est);
 };
 

@@ -1,0 +1,341 @@
+{
+ "_versao": "v1 automático 13/12: gancho real Pexels (rosto submerso) + 3D sealtoy3d em bloco (cai, debate, boia, respira, mascara, sobe) + CTA real (mergulhador)",
+ "formato": "erro_perigo",
+ "impacto_em": [
+  "Mas no fim"
+ ],
+ "destaques": [
+  "amarram",
+  "piscina",
+  "elite",
+  "afunda",
+  "relaxar",
+  "boia",
+  "fundo",
+  "máscara",
+  "dentes"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/grande_chefe_springspring.mp3",
+ "cta": {
+  "em": "inscreve",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
+ "creditos_descricao": "Vídeos (Pexels): Pavel Danilyuk, Tam Freemanfreemind. Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Piscina 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"Grande Chefe\" SpringSpring (CC0).",
+ "excecao_dono": {
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (cai, debate, boia, respira, mascara, sobe)"
+ },
+ "cenas": [
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Amarram",
+   "clipe": "pexels_6617221.mp4",
+   "inicio": 2.4,
+   "_parte": "GANCHO",
+   "_sensacao": "perigo",
+   "_enquadramento": "CLOSE do ROSTO submerso soltando bolhas (centro = o rosto)",
+   "_funcao": "gancho real: homem debaixo d'água (Pexels)",
+   "foley": "submerso",
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "sfx_cena": [
+    {
+     "em": "mão",
+     "arquivo": "assets/sfx/underwater_bubbles_deep.mp3",
+     "db": -9,
+     "dur": 1.4,
+     "desc": "bubbles underwater",
+     "no_clipe": 3.0
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "e jogam",
+   "clipe": "pexels_6617221.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "GANCHO",
+   "_sensacao": "choque",
+   "_funcao": "3D: na borda, amarrado; o instrutor empurra; entra de cabeça na água",
+   "foley": "piscina",
+   "animacao": {
+    "nome": "sealtoy3d",
+    "fase": "cai",
+    "eventos": {
+     "b0": "jogam",
+     "c2": "piscina"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a cloth swish",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/water_splash_body.mp3",
+      "db": -7,
+      "dur": 1.6,
+      "desc": "water splash",
+      "evento": "c2"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "É a",
+   "clipe": "pexels_6617221.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: de cima a piscina (2,7 m) e o instrutor; embaixo ele se debate e afunda (PÂNICO)",
+   "foley": "submerso",
+   "animacao": {
+    "nome": "sealtoy3d",
+    "fase": "debate",
+    "eventos": {
+     "c2": "quem",
+     "b1": "afunda"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "bubbles underwater",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/underwater_bubbles_deep.mp3",
+      "db": -11,
+      "dur": 1.2,
+      "desc": "bubbles underwater",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "O segredo",
+   "clipe": "pexels_6617221.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "ahá",
+   "_funcao": "3D: para de lutar e sobe sozinho; seta do empuxo",
+   "foley": "submerso",
+   "animacao": {
+    "nome": "sealtoy3d",
+    "fase": "boia",
+    "eventos": {
+     "b0": "relaxar",
+     "b1": "boia"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a tick",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_calm_sea_water_settling_gentle_quiet_ripple.mp3",
+      "db": -11,
+      "dur": 1.2,
+      "desc": "calm water ripple",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Pra respirar",
+   "clipe": "pexels_6617221.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "ritmo",
+   "_funcao": "3D: solta o ar e afunda; chuta o fundo e sobe",
+   "foley": "submerso",
+   "animacao": {
+    "nome": "sealtoy3d",
+    "fase": "respira",
+    "eventos": {
+     "b0": "solta",
+     "c2": "afunda",
+     "b1": "chuta"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3",
+      "db": -8,
+      "dur": 1.3,
+      "desc": "bubbles underwater",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a deep whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/underwater_bubbles_deep.mp3",
+      "db": -8,
+      "dur": 1.3,
+      "desc": "bubbles underwater",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Mas no fim",
+   "clipe": "pexels_6617221.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "mentira!",
+   "_funcao": "3D: a máscara no fundo (círculo); morde e sobe com ela nos dentes",
+   "foley": "submerso",
+   "animacao": {
+    "nome": "sealtoy3d",
+    "fase": "mascara",
+    "eventos": {
+     "b0": "máscara",
+     "c2": "lá",
+     "b1": "dentes"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a tick",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/01_gancho_impacto/hit_enfase.mp3",
+      "db": -11,
+      "dur": 0.8,
+      "desc": "a cinematic impact hit",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Sangue frio",
+   "clipe": "pexels_6617221.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "CTA",
+   "_sensacao": "orgulho",
+   "_funcao": "3D: sai da água com a máscara nos dentes; instrutor de joinha; APROVADO",
+   "foley": "piscina",
+   "animacao": {
+    "nome": "sealtoy3d",
+    "fase": "sobe",
+    "eventos": {
+     "b0": "raro"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/water_splash_body.mp3",
+      "db": -11,
+      "dur": 1.2,
+      "desc": "water splash"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
+      "db": -13,
+      "dur": 0.6,
+      "desc": "a crisp ding",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Se não",
+   "clipe": "pexels_37236357.mp4",
+   "inicio": 7.5,
+   "_parte": "FINAL",
+   "_sensacao": "desafio",
+   "_enquadramento": "AÇÃO: mergulhador descendo de cabeça pro fundo (centro = o mergulhador)",
+   "_funcao": "CTA real: mergulho que puxa o gancho (Pexels)",
+   "foley": "submerso",
+   "alvo": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ]
+  }
+ ]
+}
