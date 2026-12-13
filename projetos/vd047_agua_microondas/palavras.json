@@ -2,341 +2,336 @@
  {
   "palavra": "Essa",
   "inicio": 0.0,
-  "fim": 0.308
+  "fim": 0.312
  },
  {
   "palavra": "água",
-  "inicio": 0.385,
-  "fim": 0.694
+  "inicio": 0.39,
+  "fim": 0.623
  },
  {
   "palavra": "vai",
-  "inicio": 0.745,
-  "fim": 0.848
+  "inicio": 0.701,
+  "fim": 0.779
  },
  {
   "palavra": "explodir",
-  "inicio": 0.934,
-  "fim": 1.474
+  "inicio": 0.867,
+  "fim": 1.334
  },
  {
   "palavra": "na",
-  "inicio": 1.512,
-  "fim": 1.551
+  "inicio": 1.412,
+  "fim": 1.49
  },
  {
   "palavra": "mão",
-  "inicio": 1.628,
-  "fim": 1.705
+  "inicio": 1.529,
+  "fim": 1.646
  },
  {
   "palavra": "dela.",
-  "inicio": 1.782,
-  "fim": 2.206
+  "inicio": 1.685,
+  "fim": 2.074
  },
  {
   "palavra": "E",
-  "inicio": 2.293,
-  "fim": 2.37
+  "inicio": 2.191,
+  "fim": 2.269
  },
  {
   "palavra": "nem",
-  "inicio": 2.447,
-  "fim": 2.601
+  "inicio": 2.357,
+  "fim": 2.513
  },
  {
   "palavra": "tá",
-  "inicio": 2.678,
-  "fim": 2.755
+  "inicio": 2.591,
+  "fim": 2.668
  },
  {
   "palavra": "fervendo.",
-  "inicio": 2.794,
-  "fim": 3.449
+  "inicio": 2.707,
+  "fim": 3.331
  },
  {
   "palavra": "No",
-  "inicio": 3.535,
-  "fim": 3.612
+  "inicio": 3.418,
+  "fim": 3.496
  },
  {
   "palavra": "micro-ondas,",
-  "inicio": 3.699,
-  "fim": 4.316
+  "inicio": 3.584,
+  "fim": 4.207
  },
  {
   "palavra": "a",
-  "inicio": 4.354,
-  "fim": 4.393
+  "inicio": 4.246,
+  "fim": 4.285
  },
  {
   "palavra": "água",
-  "inicio": 4.47,
-  "fim": 4.624
+  "inicio": 4.363,
+  "fim": 4.519
  },
  {
   "palavra": "esquenta",
-  "inicio": 4.701,
-  "fim": 5.009
+  "inicio": 4.597,
+  "fim": 4.908
  },
  {
   "palavra": "parada",
-  "inicio": 5.086,
-  "fim": 5.626
+  "inicio": 4.986,
+  "fim": 5.454
  },
  {
   "palavra": "e",
-  "inicio": 5.703,
-  "fim": 5.857
+  "inicio": 5.541,
+  "fim": 5.697
  },
  {
   "palavra": "passa",
-  "inicio": 5.934,
-  "fim": 6.204
+  "inicio": 5.775,
+  "fim": 6.009
  },
  {
   "palavra": "dos",
-  "inicio": 6.242,
-  "fim": 6.319
+  "inicio": 6.087,
+  "fim": 6.165
  },
  {
   "palavra": "cem",
-  "inicio": 6.396,
-  "fim": 6.473
+  "inicio": 6.243,
+  "fim": 6.321
  },
  {
   "palavra": "graus",
-  "inicio": 6.55,
-  "fim": 6.859
+  "inicio": 6.408,
+  "fim": 6.72
  },
  {
   "palavra": "sem",
-  "inicio": 6.936,
-  "fim": 7.09
+  "inicio": 6.798,
+  "fim": 6.954
  },
  {
   "palavra": "fazer",
-  "inicio": 7.167,
-  "fim": 7.398
+  "inicio": 7.032,
+  "fim": 7.265
  },
  {
   "palavra": "bolha.",
-  "inicio": 7.475,
-  "fim": 7.899
+  "inicio": 7.343,
+  "fim": 7.811
  },
  {
   "palavra": "Bolha",
-  "inicio": 7.986,
-  "fim": 8.294
+  "inicio": 7.85,
+  "fim": 8.122
  },
  {
   "palavra": "precisa",
-  "inicio": 8.371,
-  "fim": 8.679
+  "inicio": 8.2,
+  "fim": 8.512
  },
  {
   "palavra": "de",
-  "inicio": 8.718,
-  "fim": 8.756
+  "inicio": 8.551,
+  "fim": 8.59
  },
  {
   "palavra": "um",
-  "inicio": 8.795,
-  "fim": 8.833
+  "inicio": 8.629,
+  "fim": 8.668
  },
  {
   "palavra": "arranhão",
-  "inicio": 8.91,
-  "fim": 9.373
+  "inicio": 8.746,
+  "fim": 9.135
  },
  {
   "palavra": "pra",
-  "inicio": 9.45,
-  "fim": 9.527
+  "inicio": 9.213,
+  "fim": 9.291
  },
  {
   "palavra": "nascer,",
-  "inicio": 9.604,
-  "fim": 10.066
+  "inicio": 9.369,
+  "fim": 9.836
  },
  {
   "palavra": "e",
-  "inicio": 10.105,
-  "fim": 10.143
+  "inicio": 9.875,
+  "fim": 9.914
  },
  {
   "palavra": "caneca",
-  "inicio": 10.22,
-  "fim": 10.529
+  "inicio": 9.992,
+  "fim": 10.382
  },
  {
   "palavra": "lisa",
-  "inicio": 10.567,
-  "fim": 10.837
+  "inicio": 10.421,
+  "fim": 10.693
  },
  {
   "palavra": "não",
-  "inicio": 10.888,
-  "fim": 10.991
+  "inicio": 10.732,
+  "fim": 10.849
  },
  {
   "palavra": "tem.",
-  "inicio": 11.078,
-  "fim": 11.425
+  "inicio": 10.927,
+  "fim": 11.317
  },
  {
   "palavra": "Mas",
-  "inicio": 11.502,
-  "fim": 11.579
+  "inicio": 11.395,
+  "fim": 11.472
  },
  {
   "palavra": "é",
-  "inicio": 11.656,
-  "fim": 11.733
+  "inicio": 11.55,
+  "fim": 11.628
  },
  {
   "palavra": "só",
-  "inicio": 11.771,
-  "fim": 11.887
+  "inicio": 11.667,
+  "fim": 11.784
  },
  {
   "palavra": "mexer:",
-  "inicio": 11.926,
-  "fim": 12.581
+  "inicio": 11.823,
+  "fim": 12.407
  },
  {
   "palavra": "nasce",
-  "inicio": 12.667,
-  "fim": 12.86
+  "inicio": 12.495,
+  "fim": 12.69
  },
  {
   "palavra": "tudo",
-  "inicio": 12.947,
-  "fim": 13.178
+  "inicio": 12.777,
+  "fim": 13.011
  },
  {
   "palavra": "de",
-  "inicio": 13.216,
-  "fim": 13.255
+  "inicio": 13.05,
+  "fim": 13.089
  },
  {
   "palavra": "uma",
-  "inicio": 13.332,
-  "fim": 13.409
+  "inicio": 13.167,
+  "fim": 13.245
  },
  {
   "palavra": "vez,",
-  "inicio": 13.486,
-  "fim": 13.948
+  "inicio": 13.323,
+  "fim": 13.79
  },
  {
   "palavra": "vulcão",
-  "inicio": 14.025,
-  "fim": 14.565
+  "inicio": 13.868,
+  "fim": 14.336
  },
  {
   "palavra": "na",
-  "inicio": 14.603,
-  "fim": 14.642
+  "inicio": 14.414,
+  "fim": 14.492
  },
  {
   "palavra": "caneca.",
-  "inicio": 14.719,
-  "fim": 15.297
+  "inicio": 14.569,
+  "fim": 15.037
  },
  {
   "palavra": "O",
-  "inicio": 15.384,
-  "fim": 15.461
+  "inicio": 15.125,
+  "fim": 15.202
  },
  {
   "palavra": "truque:",
-  "inicio": 15.538,
-  "fim": 16.154
+  "inicio": 15.28,
+  "fim": 15.826
  },
  {
   "palavra": "deixa",
-  "inicio": 16.193,
-  "fim": 16.386
+  "inicio": 15.865,
+  "fim": 16.06
  },
  {
   "palavra": "um",
-  "inicio": 16.463,
-  "fim": 16.54
+  "inicio": 16.098,
+  "fim": 16.137
  },
  {
   "palavra": "palito",
-  "inicio": 16.626,
-  "fim": 16.896
+  "inicio": 16.215,
+  "fim": 16.605
  },
  {
   "palavra": "de",
-  "inicio": 16.973,
-  "fim": 17.012
+  "inicio": 16.644,
+  "fim": 16.683
  },
  {
   "palavra": "madeira",
-  "inicio": 17.05,
-  "fim": 17.358
+  "inicio": 16.77,
+  "fim": 17.082
  },
  {
   "palavra": "dentro.",
-  "inicio": 17.436,
-  "fim": 17.936
+  "inicio": 17.16,
+  "fim": 17.705
  },
  {
-  "palavra": "Você",
-  "inicio": 18.023,
-  "fim": 18.177
+  "palavra": "Conhece",
+  "inicio": 17.783,
+  "fim": 18.017
  },
  {
-  "palavra": "já",
-  "inicio": 18.254,
-  "fim": 18.331
+  "palavra": "alguém",
+  "inicio": 18.095,
+  "fim": 18.329
  },
  {
-  "palavra": "viu",
-  "inicio": 18.408,
-  "fim": 18.486
+  "palavra": "que",
+  "inicio": 18.368,
+  "fim": 18.407
  },
  {
-  "palavra": "teu",
-  "inicio": 18.524,
-  "fim": 18.64
+  "palavra": "esquenta",
+  "inicio": 18.485,
+  "fim": 18.796
  },
  {
-  "palavra": "café",
-  "inicio": 18.717,
-  "fim": 18.948
+  "palavra": "água",
+  "inicio": 18.874,
+  "fim": 19.108
  },
  {
-  "palavra": "borbulhar",
-  "inicio": 19.025,
-  "fim": 19.487
+  "palavra": "assim?",
+  "inicio": 19.186,
+  "fim": 19.575
  },
  {
-  "palavra": "do",
-  "inicio": 19.564,
-  "fim": 19.641
+  "palavra": "Marca",
+  "inicio": 19.663,
+  "fim": 19.819
  },
  {
-  "palavra": "nada?",
-  "inicio": 19.719,
-  "fim": 20.142
+  "palavra": "ele",
+  "inicio": 19.897,
+  "fim": 19.975
  },
  {
-  "palavra": "Comenta",
-  "inicio": 20.229,
-  "fim": 20.537
- },
- {
-  "palavra": "aí,",
-  "inicio": 20.614,
-  "fim": 20.923
+  "palavra": "aqui…",
+  "inicio": 20.052,
+  "fim": 20.598
  },
  {
   "palavra": "porque",
-  "inicio": 21.009,
-  "fim": 21.587
+  "inicio": 20.686,
+  "fim": 21.27
  }
 ]

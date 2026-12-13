@@ -12,7 +12,7 @@ Os alemães acenderam velas e cantaram Noite Feliz.
 Os ingleses cantaram de volta… e um maluco saiu sem arma.
 Ninguém atirou… e rolou bola na terra de ninguém.
 Mas os generais odiaram: no Natal seguinte, mandaram atirar o dia todo.
-Coragem rara… igual você, inscrito. Se não é, se inscreve, porque
+Eles responderam com música… você responde com um inscrever, porque
 
 ## Ganchos considerados (o 1 foi escolhido)
 1. «No meio da guerra, inimigos jogaram bola.» — quadro 0: explosão real num campo (perigo em 2 s) e, no corte, a foto colorizada dos soldados inimigos juntos. ✅
@@ -35,8 +35,8 @@ Coragem rara… igual você, inscrito. Se não é, se inscreve, porque
 [INÍCIO] Natal de 1914: a trincheira inimiga ficava a menos de trinta metros. Os alemães acenderam velas e cantaram Noite Feliz.
 [MEIO] Os ingleses cantaram de volta… e um maluco saiu sem arma. Ninguém atirou… e rolou bola na terra de ninguém.
        Mas os generais odiaram: no Natal seguinte, mandaram atirar o dia todo.
-[CTA] Coragem rara… igual você, inscrito. Se não é, se inscreve, porque  (cta_tipo "elogio")
-[FINAL] (loop → «…se inscreve, porque no meio da guerra, inimigos jogaram bola.»)
+[CTA] Eles responderam com música… você responde com um inscrever, porque  (cta_tipo "elogio" — dono 13/12: CTA inteligente, responder como os ingleses responderam)
+[FINAL] (loop → «…você responde com um inscrever, porque no meio da guerra, inimigos jogaram bola.»)
 
 ## Marcações
 - impacto_em: "Mas os" · destaques: guerra, inimigos, bola, 1914, trinta, velas, Noite Feliz, arma, ninguém, generais

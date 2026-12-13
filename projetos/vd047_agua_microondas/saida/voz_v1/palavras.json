@@ -1,0 +1,342 @@
+[
+ {
+  "palavra": "Essa",
+  "inicio": 0.0,
+  "fim": 0.308
+ },
+ {
+  "palavra": "água",
+  "inicio": 0.385,
+  "fim": 0.694
+ },
+ {
+  "palavra": "vai",
+  "inicio": 0.745,
+  "fim": 0.848
+ },
+ {
+  "palavra": "explodir",
+  "inicio": 0.934,
+  "fim": 1.474
+ },
+ {
+  "palavra": "na",
+  "inicio": 1.512,
+  "fim": 1.551
+ },
+ {
+  "palavra": "mão",
+  "inicio": 1.628,
+  "fim": 1.705
+ },
+ {
+  "palavra": "dela.",
+  "inicio": 1.782,
+  "fim": 2.206
+ },
+ {
+  "palavra": "E",
+  "inicio": 2.293,
+  "fim": 2.37
+ },
+ {
+  "palavra": "nem",
+  "inicio": 2.447,
+  "fim": 2.601
+ },
+ {
+  "palavra": "tá",
+  "inicio": 2.678,
+  "fim": 2.755
+ },
+ {
+  "palavra": "fervendo.",
+  "inicio": 2.794,
+  "fim": 3.449
+ },
+ {
+  "palavra": "No",
+  "inicio": 3.535,
+  "fim": 3.612
+ },
+ {
+  "palavra": "micro-ondas,",
+  "inicio": 3.699,
+  "fim": 4.316
+ },
+ {
+  "palavra": "a",
+  "inicio": 4.354,
+  "fim": 4.393
+ },
+ {
+  "palavra": "água",
+  "inicio": 4.47,
+  "fim": 4.624
+ },
+ {
+  "palavra": "esquenta",
+  "inicio": 4.701,
+  "fim": 5.009
+ },
+ {
+  "palavra": "parada",
+  "inicio": 5.086,
+  "fim": 5.626
+ },
+ {
+  "palavra": "e",
+  "inicio": 5.703,
+  "fim": 5.857
+ },
+ {
+  "palavra": "passa",
+  "inicio": 5.934,
+  "fim": 6.204
+ },
+ {
+  "palavra": "dos",
+  "inicio": 6.242,
+  "fim": 6.319
+ },
+ {
+  "palavra": "cem",
+  "inicio": 6.396,
+  "fim": 6.473
+ },
+ {
+  "palavra": "graus",
+  "inicio": 6.55,
+  "fim": 6.859
+ },
+ {
+  "palavra": "sem",
+  "inicio": 6.936,
+  "fim": 7.09
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 7.167,
+  "fim": 7.398
+ },
+ {
+  "palavra": "bolha.",
+  "inicio": 7.475,
+  "fim": 7.899
+ },
+ {
+  "palavra": "Bolha",
+  "inicio": 7.986,
+  "fim": 8.294
+ },
+ {
+  "palavra": "precisa",
+  "inicio": 8.371,
+  "fim": 8.679
+ },
+ {
+  "palavra": "de",
+  "inicio": 8.718,
+  "fim": 8.756
+ },
+ {
+  "palavra": "um",
+  "inicio": 8.795,
+  "fim": 8.833
+ },
+ {
+  "palavra": "arranhão",
+  "inicio": 8.91,
+  "fim": 9.373
+ },
+ {
+  "palavra": "pra",
+  "inicio": 9.45,
+  "fim": 9.527
+ },
+ {
+  "palavra": "nascer,",
+  "inicio": 9.604,
+  "fim": 10.066
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.105,
+  "fim": 10.143
+ },
+ {
+  "palavra": "caneca",
+  "inicio": 10.22,
+  "fim": 10.529
+ },
+ {
+  "palavra": "lisa",
+  "inicio": 10.567,
+  "fim": 10.837
+ },
+ {
+  "palavra": "não",
+  "inicio": 10.888,
+  "fim": 10.991
+ },
+ {
+  "palavra": "tem.",
+  "inicio": 11.078,
+  "fim": 11.425
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 11.502,
+  "fim": 11.579
+ },
+ {
+  "palavra": "é",
+  "inicio": 11.656,
+  "fim": 11.733
+ },
+ {
+  "palavra": "só",
+  "inicio": 11.771,
+  "fim": 11.887
+ },
+ {
+  "palavra": "mexer:",
+  "inicio": 11.926,
+  "fim": 12.581
+ },
+ {
+  "palavra": "nasce",
+  "inicio": 12.667,
+  "fim": 12.86
+ },
+ {
+  "palavra": "tudo",
+  "inicio": 12.947,
+  "fim": 13.178
+ },
+ {
+  "palavra": "de",
+  "inicio": 13.216,
+  "fim": 13.255
+ },
+ {
+  "palavra": "uma",
+  "inicio": 13.332,
+  "fim": 13.409
+ },
+ {
+  "palavra": "vez,",
+  "inicio": 13.486,
+  "fim": 13.948
+ },
+ {
+  "palavra": "vulcão",
+  "inicio": 14.025,
+  "fim": 14.565
+ },
+ {
+  "palavra": "na",
+  "inicio": 14.603,
+  "fim": 14.642
+ },
+ {
+  "palavra": "caneca.",
+  "inicio": 14.719,
+  "fim": 15.297
+ },
+ {
+  "palavra": "O",
+  "inicio": 15.384,
+  "fim": 15.461
+ },
+ {
+  "palavra": "truque:",
+  "inicio": 15.538,
+  "fim": 16.154
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 16.193,
+  "fim": 16.386
+ },
+ {
+  "palavra": "um",
+  "inicio": 16.463,
+  "fim": 16.54
+ },
+ {
+  "palavra": "palito",
+  "inicio": 16.626,
+  "fim": 16.896
+ },
+ {
+  "palavra": "de",
+  "inicio": 16.973,
+  "fim": 17.012
+ },
+ {
+  "palavra": "madeira",
+  "inicio": 17.05,
+  "fim": 17.358
+ },
+ {
+  "palavra": "dentro.",
+  "inicio": 17.436,
+  "fim": 17.936
+ },
+ {
+  "palavra": "Você",
+  "inicio": 18.023,
+  "fim": 18.177
+ },
+ {
+  "palavra": "já",
+  "inicio": 18.254,
+  "fim": 18.331
+ },
+ {
+  "palavra": "viu",
+  "inicio": 18.408,
+  "fim": 18.486
+ },
+ {
+  "palavra": "teu",
+  "inicio": 18.524,
+  "fim": 18.64
+ },
+ {
+  "palavra": "café",
+  "inicio": 18.717,
+  "fim": 18.948
+ },
+ {
+  "palavra": "borbulhar",
+  "inicio": 19.025,
+  "fim": 19.487
+ },
+ {
+  "palavra": "do",
+  "inicio": 19.564,
+  "fim": 19.641
+ },
+ {
+  "palavra": "nada?",
+  "inicio": 19.719,
+  "fim": 20.142
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 20.229,
+  "fim": 20.537
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 20.614,
+  "fim": 20.923
+ },
+ {
+  "palavra": "porque",
+  "inicio": 21.009,
+  "fim": 21.587
+ }
+]

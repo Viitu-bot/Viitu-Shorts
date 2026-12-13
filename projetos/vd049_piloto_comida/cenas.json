@@ -1,5 +1,5 @@
 {
- "_versao": "v1 automático 13/12: gancho real (cabine com 2 pilotos, Pexels) + omelete real; 3D aviaotoy3d em bloco (cabine, comando, pouso); bife, cozinheiro e avião reais no fim",
+ "_versao": "v1 automático 13/12: gancho real (cabine com 2 pilotos, Pexels) + omelete real; 3D aviaotoy3d em bloco (cabine, comando, pouso); bife, cozinheiro e avião reais no fim · v2 13/12: CTA novo «E você, ia de omelete ou de bife? Comenta, porque»",
  "formato": "motivo_oculto",
  "impacto_em": [
   "Mas sorte"
@@ -359,7 +359,7 @@
   {
    "som_original": false,
    "revisao": "manual",
-   "em": "Você",
+   "em": "E você",
    "clipe": "pexels_6289318.mp4",
    "inicio": 1.5,
    "_parte": "CTA",
@@ -381,7 +381,7 @@
      "db": -14,
      "dur": 1.2,
      "desc": "a knife cutting",
-     "em": "Você",
+     "em": "E você",
      "no_clipe": 1.6
     }
    ]
@@ -391,10 +391,10 @@
    "revisao": "manual",
    "em": "Comenta",
    "clipe": "pexels_36675372.mp4",
-   "inicio": 38.6,
+   "inicio": 39.0,
    "_parte": "FINAL",
    "_sensacao": "gancho de volta",
-   "_enquadramento": "AÇÃO: os mesmos dois pilotos na cabine do gancho, 1,4 s antes do primeiro quadro (centro = as mãos nos comandos)",
+   "_enquadramento": "AÇÃO: os mesmos dois pilotos na cabine do gancho, 1 s antes do primeiro quadro (centro = as mãos nos comandos)",
    "_funcao": "loop visual: o último clipe termina no quadro em que o primeiro começa",
    "foley": "cabine_aviao",
    "alvo": [

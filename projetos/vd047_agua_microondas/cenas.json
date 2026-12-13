@@ -1,5 +1,5 @@
 {
- "_versao": "v1 automático 13/12: gancho real Pixabay (ela pondo a caneca no micro-ondas) + caneca quente; 3D microondastoy3d em bloco (gira, arranhao, vulcao, palito); CTA panela borbulhando (Pexels); loop micro-ondas",
+ "_versao": "v1 automático 13/12: gancho real Pixabay (ela pondo a caneca no micro-ondas) + caneca quente; 3D microondastoy3d em bloco (gira, arranhao, vulcao, palito); CTA panela borbulhando (Pexels); loop micro-ondas · v2 13/12: CTA novo «Conhece alguém que esquenta água assim? Marca ele aqui… porque»",
  "formato": "por_dentro",
  "impacto_em": [
   "Mas é"
@@ -18,8 +18,8 @@
  ],
  "musica": "jogo_antigo/misterio/pesadelo_spiderdave.mp3",
  "cta": {
-  "em": "Comenta",
-  "texto": "💬 COMENTA"
+  "em": "Marca",
+  "texto": "💬 MARCA ALGUÉM"
  },
  "cta_tipo": "pergunta",
  "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
@@ -268,7 +268,7 @@
   {
    "som_original": false,
    "revisao": "manual",
-   "em": "Você",
+   "em": "Conhece",
    "clipe": "pexels_34355146.mp4",
    "inicio": 1.0,
    "_parte": "CTA",
@@ -290,7 +290,7 @@
      "db": -12,
      "dur": 1.6,
      "desc": "water boiling",
-     "em": "borbulhar",
+     "em": "Conhece",
      "no_clipe": 1.6
     }
    ]
@@ -298,12 +298,12 @@
   {
    "som_original": false,
    "revisao": "manual",
-   "em": "Comenta",
+   "em": "Marca",
    "clipe": "pixabay_22514.mp4",
-   "inicio": 0.6,
+   "inicio": 0.1,
    "_parte": "FINAL",
    "_sensacao": "alerta",
-   "_enquadramento": "AÇÃO: a MESMA moça do gancho, 1,1 s antes do quadro inicial (termina exatamente onde o vídeo começa)",
+   "_enquadramento": "AÇÃO: a MESMA moça do gancho, 1,6 s antes do quadro inicial (termina exatamente onde o vídeo começa)",
    "_funcao": "loop perfeito (dono 13/12): o último clipe termina no quadro em que o primeiro começa (pixabay_22514 @1.7)",
    "foley": "cozinha",
    "alvo": [
@@ -320,7 +320,7 @@
      "db": -14,
      "dur": 1.2,
      "desc": "a microwave oven humming",
-     "em": "porque",
+     "em": "Marca",
      "no_clipe": 1.2
     }
    ]

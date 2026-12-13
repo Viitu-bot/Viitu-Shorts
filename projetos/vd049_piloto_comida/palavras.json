@@ -2,351 +2,356 @@
  {
   "palavra": "Piloto",
   "inicio": 0.0,
-  "fim": 0.339
+  "fim": 0.349
  },
  {
   "palavra": "e",
-  "inicio": 0.373,
-  "fim": 0.407
+  "inicio": 0.384,
+  "fim": 0.418
  },
  {
   "palavra": "copiloto",
-  "inicio": 0.509,
-  "fim": 0.95
+  "inicio": 0.523,
+  "fim": 0.976
  },
  {
   "palavra": "nunca",
-  "inicio": 1.026,
-  "fim": 1.297
+  "inicio": 1.055,
+  "fim": 1.334
  },
  {
   "palavra": "comem",
-  "inicio": 1.374,
-  "fim": 1.645
+  "inicio": 1.403,
+  "fim": 1.682
  },
  {
   "palavra": "a",
-  "inicio": 1.679,
-  "fim": 1.713
+  "inicio": 1.752,
+  "fim": 1.787
  },
  {
   "palavra": "mesma",
-  "inicio": 1.78,
-  "fim": 2.052
+  "inicio": 1.822,
+  "fim": 2.031
  },
  {
   "palavra": "comida.",
-  "inicio": 2.12,
-  "fim": 2.594
+  "inicio": 2.101,
+  "fim": 2.589
  },
  {
   "palavra": "Em",
-  "inicio": 2.671,
-  "fim": 2.806
+  "inicio": 2.667,
+  "fim": 2.807
  },
  {
   "palavra": "1975,",
-  "inicio": 2.874,
-  "fim": 4.434
+  "inicio": 2.876,
+  "fim": 4.48
  },
  {
   "palavra": "um",
-  "inicio": 4.468,
-  "fim": 4.502
+  "inicio": 4.515,
+  "fim": 4.55
  },
  {
   "palavra": "cozinheiro",
-  "inicio": 4.57,
-  "fim": 4.909
+  "inicio": 4.62,
+  "fim": 5.038
  },
  {
   "palavra": "de",
-  "inicio": 4.977,
-  "fim": 5.045
+  "inicio": 5.073,
+  "fim": 5.108
  },
  {
   "palavra": "dedo",
-  "inicio": 5.113,
-  "fim": 5.282
+  "inicio": 5.177,
+  "fim": 5.352
  },
  {
   "palavra": "infeccionado",
-  "inicio": 5.316,
-  "fim": 5.994
+  "inicio": 5.387,
+  "fim": 6.084
  },
  {
   "palavra": "fez",
-  "inicio": 6.062,
-  "fim": 6.266
+  "inicio": 6.154,
+  "fim": 6.293
  },
  {
   "palavra": "o",
-  "inicio": 6.3,
-  "fim": 6.333
+  "inicio": 6.328,
+  "fim": 6.363
  },
  {
   "palavra": "omelete",
-  "inicio": 6.41,
-  "fim": 6.783
+  "inicio": 6.441,
+  "fim": 6.825
  },
  {
   "palavra": "de",
-  "inicio": 6.851,
-  "fim": 6.885
+  "inicio": 6.86,
+  "fim": 6.894
  },
  {
   "palavra": "um",
-  "inicio": 6.918,
-  "fim": 6.986
+  "inicio": 6.929,
+  "fim": 6.964
  },
  {
   "palavra": "voo.",
-  "inicio": 7.054,
-  "fim": 7.529
+  "inicio": 7.034,
+  "fim": 7.592
  },
  {
   "palavra": "Cento",
-  "inicio": 7.597,
-  "fim": 7.868
+  "inicio": 7.627,
+  "fim": 7.871
  },
  {
   "palavra": "e",
-  "inicio": 7.902,
-  "fim": 7.936
+  "inicio": 7.905,
+  "fim": 7.94
  },
  {
   "palavra": "quarenta",
-  "inicio": 8.004,
-  "fim": 8.309
+  "inicio": 7.975,
+  "fim": 8.265
  },
  {
   "palavra": "e",
-  "inicio": 8.343,
-  "fim": 8.479
+  "inicio": 8.312,
+  "fim": 8.359
  },
  {
   "palavra": "quatro",
-  "inicio": 8.512,
-  "fim": 8.75
+  "inicio": 8.394,
+  "fim": 8.568
  },
  {
   "palavra": "vomitando",
-  "inicio": 8.818,
-  "fim": 9.292
+  "inicio": 8.638,
+  "fim": 9.195
  },
  {
   "palavra": "lá",
-  "inicio": 9.36,
-  "fim": 9.496
+  "inicio": 9.265,
+  "fim": 9.335
  },
  {
   "palavra": "em",
-  "inicio": 9.564,
-  "fim": 9.632
+  "inicio": 9.405,
+  "fim": 9.474
  },
  {
   "palavra": "cima.",
-  "inicio": 9.699,
-  "fim": 10.072
+  "inicio": 9.509,
+  "fim": 9.858
  },
  {
   "palavra": "E",
-  "inicio": 10.149,
-  "fim": 10.183
+  "inicio": 9.962,
+  "fim": 10.032
  },
  {
   "palavra": "os",
-  "inicio": 10.217,
-  "fim": 10.284
+  "inicio": 10.067,
+  "fim": 10.102
  },
  {
   "palavra": "pilotos?",
-  "inicio": 10.352,
-  "fim": 10.895
+  "inicio": 10.172,
+  "fim": 10.729
  },
  {
   "palavra": "Por",
-  "inicio": 10.963,
-  "fim": 11.098
+  "inicio": 10.799,
+  "fim": 10.939
  },
  {
   "palavra": "sorte,",
-  "inicio": 11.166,
-  "fim": 11.641
+  "inicio": 11.008,
+  "fim": 11.496
  },
  {
   "palavra": "o",
-  "inicio": 11.675,
-  "fim": 11.709
+  "inicio": 11.531,
+  "fim": 11.566
  },
  {
   "palavra": "corpo",
-  "inicio": 11.785,
-  "fim": 12.056
+  "inicio": 11.636,
+  "fim": 11.915
  },
  {
   "palavra": "pedia",
-  "inicio": 12.133,
-  "fim": 12.268
+  "inicio": 11.993,
+  "fim": 12.133
  },
  {
   "palavra": "janta:",
-  "inicio": 12.336,
-  "fim": 12.811
+  "inicio": 12.202,
+  "fim": 12.691
  },
  {
   "palavra": "foram",
-  "inicio": 12.879,
-  "fim": 13.015
+  "inicio": 12.76,
+  "fim": 12.969
  },
  {
   "palavra": "de",
-  "inicio": 13.082,
-  "fim": 13.15
+  "inicio": 13.004,
+  "fim": 13.039
  },
  {
   "palavra": "bife.",
-  "inicio": 13.218,
-  "fim": 13.693
+  "inicio": 13.109,
+  "fim": 13.597
  },
  {
   "palavra": "Mas",
-  "inicio": 13.769,
-  "fim": 13.905
+  "inicio": 13.702,
+  "fim": 13.806
  },
  {
   "palavra": "sorte",
-  "inicio": 13.981,
-  "fim": 14.252
+  "inicio": 13.885,
+  "fim": 14.094
  },
  {
   "palavra": "não",
-  "inicio": 14.297,
-  "fim": 14.388
+  "inicio": 14.164,
+  "fim": 14.233
  },
  {
   "palavra": "é",
-  "inicio": 14.456,
-  "fim": 14.524
+  "inicio": 14.303,
+  "fim": 14.373
  },
  {
   "palavra": "plano:",
-  "inicio": 14.558,
-  "fim": 14.999
+  "inicio": 14.408,
+  "fim": 14.861
  },
  {
   "palavra": "se",
-  "inicio": 15.032,
-  "fim": 15.066
+  "inicio": 14.896,
+  "fim": 14.931
  },
  {
   "palavra": "os",
-  "inicio": 15.134,
-  "fim": 15.202
+  "inicio": 15.0,
+  "fim": 15.07
  },
  {
   "palavra": "dois",
-  "inicio": 15.27,
-  "fim": 15.405
+  "inicio": 15.14,
+  "fim": 15.279
  },
  {
   "palavra": "passam",
-  "inicio": 15.473,
-  "fim": 15.745
+  "inicio": 15.349,
+  "fim": 15.628
  },
  {
   "palavra": "mal,",
-  "inicio": 15.821,
-  "fim": 16.126
+  "inicio": 15.706,
+  "fim": 16.02
  },
  {
   "palavra": "quem",
-  "inicio": 16.16,
-  "fim": 16.33
+  "inicio": 16.055,
+  "fim": 16.16
  },
  {
   "palavra": "pousa?",
-  "inicio": 16.397,
-  "fim": 16.804
+  "inicio": 16.229,
+  "fim": 16.717
  },
  {
   "palavra": "Por",
-  "inicio": 16.872,
-  "fim": 16.94
+  "inicio": 16.787,
+  "fim": 16.857
  },
  {
   "palavra": "isso:",
-  "inicio": 17.016,
-  "fim": 17.389
+  "inicio": 16.927,
+  "fim": 17.345
  },
  {
   "palavra": "prato",
-  "inicio": 17.423,
-  "fim": 17.661
+  "inicio": 17.38,
+  "fim": 17.624
  },
  {
   "palavra": "diferente",
-  "inicio": 17.729,
-  "fim": 18.271
+  "inicio": 17.694,
+  "fim": 18.182
  },
  {
   "palavra": "e",
-  "inicio": 18.339,
-  "fim": 18.407
+  "inicio": 18.26,
+  "fim": 18.33
  },
  {
   "palavra": "outro",
-  "inicio": 18.475,
-  "fim": 18.712
+  "inicio": 18.4,
+  "fim": 18.678
  },
  {
   "palavra": "cozinheiro.",
-  "inicio": 18.746,
-  "fim": 19.424
+  "inicio": 18.748,
+  "fim": 19.306
  },
  {
-  "palavra": "Você",
-  "inicio": 19.526,
-  "fim": 19.628
+  "palavra": "E",
+  "inicio": 19.341,
+  "fim": 19.376
  },
  {
-  "palavra": "ainda",
-  "inicio": 19.696,
-  "fim": 19.831
+  "palavra": "você,",
+  "inicio": 19.445,
+  "fim": 19.829
  },
  {
-  "palavra": "comia",
-  "inicio": 19.908,
-  "fim": 20.077
+  "palavra": "ia",
+  "inicio": 19.907,
+  "fim": 20.047
+ },
+ {
+  "palavra": "de",
+  "inicio": 20.082,
+  "fim": 20.117
  },
  {
   "palavra": "omelete",
-  "inicio": 20.153,
-  "fim": 20.459
+  "inicio": 20.221,
+  "fim": 20.674
  },
  {
-  "palavra": "no",
-  "inicio": 20.493,
-  "fim": 20.527
+  "palavra": "ou",
+  "inicio": 20.753,
+  "fim": 20.823
  },
  {
-  "palavra": "avião?",
-  "inicio": 20.594,
-  "fim": 21.001
+  "palavra": "de",
+  "inicio": 20.857,
+  "fim": 20.892
  },
  {
-  "palavra": "Comenta",
-  "inicio": 21.069,
-  "fim": 21.34
+  "palavra": "bife?",
+  "inicio": 20.962,
+  "fim": 21.45
  },
  {
-  "palavra": "aí,",
-  "inicio": 21.374,
-  "fim": 21.68
+  "palavra": "Comenta,",
+  "inicio": 21.52,
+  "fim": 22.008
  },
  {
   "palavra": "porque",
-  "inicio": 21.747,
-  "fim": 22.222
+  "inicio": 22.086,
+  "fim": 22.54
  }
 ]

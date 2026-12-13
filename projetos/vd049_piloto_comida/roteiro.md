@@ -12,7 +12,7 @@ Cento e quarenta e quatro vomitando lá em cima.
 E os pilotos? Por sorte, o corpo pedia janta: foram de bife.
 Mas sorte não é plano: se os dois passam mal, quem pousa?
 Por isso: prato diferente e outro cozinheiro.
-Você ainda comia omelete no avião? Comenta aí, porque
+E você, ia de omelete ou de bife? Comenta, porque
 
 ## Ganchos considerados (o 1 foi escolhido)
 1. «Piloto e copiloto nunca comem a mesma comida.» — quadro 0: cabine real com os dois pilotos lado a lado. ✅
@@ -35,8 +35,8 @@ Você ainda comia omelete no avião? Comenta aí, porque
 [INÍCIO] Em 1975, um cozinheiro de dedo infeccionado fez o omelete de um voo. Cento e quarenta e quatro vomitando lá em cima.
 [MEIO] E os pilotos? Por sorte, o corpo pedia janta: foram de bife.
        Mas sorte não é plano: se os dois passam mal, quem pousa? Por isso: prato diferente e outro cozinheiro.
-[CTA] Você ainda comia omelete no avião? Comenta aí, porque  (cta_tipo "pergunta")
-[FINAL] (loop → «…comenta aí, porque piloto e copiloto nunca comem a mesma comida.»)
+[CTA] E você, ia de omelete ou de bife? Comenta, porque  (cta_tipo "pergunta" — dono 13/12: CTA inteligente, escolha de 1 palavra)
+[FINAL] (loop → «…comenta, porque piloto e copiloto nunca comem a mesma comida.»)
 
 ## Marcações
 - impacto_em: "Mas sorte" · destaques: piloto, copiloto, 1975, dedo, omelete, cento e quarenta e quatro, pilotos, bife, pousa, diferente

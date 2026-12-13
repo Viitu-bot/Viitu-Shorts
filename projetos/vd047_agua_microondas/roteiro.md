@@ -12,7 +12,7 @@ No micro-ondas, a água esquenta parada e passa dos cem graus sem fazer bolha.
 Bolha precisa de um arranhão pra nascer, e caneca lisa não tem.
 Mas é só mexer: nasce tudo de uma vez, vulcão na caneca.
 O truque: deixa um palito de madeira dentro.
-Você já viu teu café borbulhar do nada? Comenta aí, porque
+Conhece alguém que esquenta água assim? Marca ele aqui… porque
 
 ## Ganchos considerados (o 1 foi escolhido)
 1. «Essa água vai explodir na mão dela.» — quadro 0: ela pondo a caneca no micro-ondas (perigo pra alguém em 2 s; o único clipe livre com gente no micro-ondas é de uma mulher, Pixabay 22514). ✅
@@ -34,8 +34,8 @@ Você já viu teu café borbulhar do nada? Comenta aí, porque
 [GANCHO] Essa água vai explodir na mão dela.
 [INÍCIO] E nem tá fervendo. No micro-ondas, a água esquenta parada e passa dos cem graus sem fazer bolha.
 [MEIO] Bolha precisa de um arranhão pra nascer, e caneca lisa não tem. Mas é só mexer: nasce tudo de uma vez, vulcão na caneca. O truque: deixa um palito de madeira dentro.
-[CTA] Você já viu teu café borbulhar do nada? Comenta aí, porque  (cta_tipo "pergunta")
-[FINAL] (loop → «…comenta aí, porque essa água vai explodir na mão dela.»)
+[CTA] Conhece alguém que esquenta água assim? Marca ele aqui… porque  (cta_tipo "pergunta" — dono 13/12: CTA inteligente, sem o molde "Comenta aí")
+[FINAL] (loop → «…marca ele aqui… porque essa água vai explodir na mão dela.»)
 
 ## Marcações
 - impacto_em: "Mas é" · destaques: água, explodir, fervendo, cem graus, bolha, arranhão, lisa, mexer, vulcão, palito

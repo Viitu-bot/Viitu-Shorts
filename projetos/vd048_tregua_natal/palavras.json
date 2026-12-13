@@ -2,351 +2,346 @@
  {
   "palavra": "No",
   "inicio": 0.0,
-  "fim": 0.129
+  "fim": 0.13
  },
  {
   "palavra": "meio",
-  "inicio": 0.194,
-  "fim": 0.387
+  "inicio": 0.195,
+  "fim": 0.325
  },
  {
   "palavra": "da",
-  "inicio": 0.42,
-  "fim": 0.452
+  "inicio": 0.358,
+  "fim": 0.39
  },
  {
   "palavra": "guerra,",
-  "inicio": 0.516,
-  "fim": 0.968
+  "inicio": 0.464,
+  "fim": 0.854
  },
  {
   "palavra": "inimigos",
-  "inicio": 1.033,
-  "fim": 1.485
+  "inicio": 0.919,
+  "fim": 1.375
  },
  {
   "palavra": "jogaram",
-  "inicio": 1.527,
-  "fim": 1.807
+  "inicio": 1.407,
+  "fim": 1.765
  },
  {
   "palavra": "bola.",
-  "inicio": 1.872,
-  "fim": 2.195
+  "inicio": 1.83,
+  "fim": 2.156
  },
  {
   "palavra": "Natal",
-  "inicio": 2.267,
-  "fim": 2.59
+  "inicio": 2.229,
+  "fim": 2.554
  },
  {
   "palavra": "de",
-  "inicio": 2.655,
-  "fim": 2.719
+  "inicio": 2.619,
+  "fim": 2.684
  },
  {
   "palavra": "1914:",
-  "inicio": 2.784,
-  "fim": 4.075
+  "inicio": 2.749,
+  "fim": 4.116
  },
  {
   "palavra": "a",
-  "inicio": 4.107,
-  "fim": 4.139
+  "inicio": 4.148,
+  "fim": 4.181
  },
  {
   "palavra": "trincheira",
-  "inicio": 4.204,
-  "fim": 4.527
+  "inicio": 4.213,
+  "fim": 4.506
  },
  {
   "palavra": "inimiga",
-  "inicio": 4.559,
-  "fim": 4.914
+  "inicio": 4.571,
+  "fim": 4.962
  },
  {
   "palavra": "ficava",
-  "inicio": 4.979,
-  "fim": 5.172
+  "inicio": 5.027,
+  "fim": 5.222
  },
  {
   "palavra": "a",
-  "inicio": 5.205,
-  "fim": 5.237
+  "inicio": 5.255,
+  "fim": 5.287
  },
  {
   "palavra": "menos",
-  "inicio": 5.301,
-  "fim": 5.495
+  "inicio": 5.352,
+  "fim": 5.547
  },
  {
   "palavra": "de",
-  "inicio": 5.56,
-  "fim": 5.689
+  "inicio": 5.612,
+  "fim": 5.743
  },
  {
   "palavra": "trinta",
-  "inicio": 5.753,
-  "fim": 6.011
+  "inicio": 5.808,
+  "fim": 6.003
  },
  {
   "palavra": "metros.",
   "inicio": 6.076,
-  "fim": 6.56
+  "fim": 6.532
  },
  {
   "palavra": "Os",
-  "inicio": 6.633,
-  "fim": 6.697
+  "inicio": 6.597,
+  "fim": 6.662
  },
  {
   "palavra": "alemães",
-  "inicio": 6.762,
-  "fim": 7.085
+  "inicio": 6.727,
+  "fim": 7.052
  },
  {
   "palavra": "acenderam",
   "inicio": 7.117,
-  "fim": 7.472
+  "fim": 7.443
  },
  {
   "palavra": "velas",
-  "inicio": 7.537,
-  "fim": 7.859
+  "inicio": 7.508,
+  "fim": 7.833
  },
  {
   "palavra": "e",
-  "inicio": 7.924,
-  "fim": 7.988
+  "inicio": 7.898,
+  "fim": 7.963
  },
  {
   "palavra": "cantaram",
-  "inicio": 8.085,
-  "fim": 8.376
+  "inicio": 8.061,
+  "fim": 8.354
  },
  {
   "palavra": "Noite",
-  "inicio": 8.44,
-  "fim": 8.634
+  "inicio": 8.419,
+  "fim": 8.679
  },
  {
   "palavra": "Feliz.",
-  "inicio": 8.698,
-  "fim": 9.279
+  "inicio": 8.744,
+  "fim": 9.232
  },
  {
   "palavra": "Os",
-  "inicio": 9.312,
-  "fim": 9.344
+  "inicio": 9.33,
+  "fim": 9.395
  },
  {
   "palavra": "ingleses",
-  "inicio": 9.409,
-  "fim": 9.86
+  "inicio": 9.46,
+  "fim": 9.85
  },
  {
   "palavra": "cantaram",
-  "inicio": 9.957,
-  "fim": 10.183
+  "inicio": 9.948,
+  "fim": 10.176
  },
  {
   "palavra": "de",
-  "inicio": 10.215,
-  "fim": 10.248
+  "inicio": 10.208,
+  "fim": 10.241
  },
  {
   "palavra": "volta…",
-  "inicio": 10.312,
-  "fim": 10.829
+  "inicio": 10.306,
+  "fim": 10.761
  },
  {
   "palavra": "e",
-  "inicio": 10.861,
-  "fim": 10.893
+  "inicio": 10.794,
+  "fim": 10.826
  },
  {
   "palavra": "um",
-  "inicio": 10.926,
-  "fim": 10.958
+  "inicio": 10.891,
+  "fim": 10.956
  },
  {
   "palavra": "maluco",
   "inicio": 11.022,
-  "fim": 11.41
+  "fim": 11.412
  },
  {
   "palavra": "saiu",
-  "inicio": 11.442,
-  "fim": 11.668
+  "inicio": 11.444,
+  "fim": 11.672
  },
  {
   "palavra": "sem",
-  "inicio": 11.765,
-  "fim": 11.862
+  "inicio": 11.77,
+  "fim": 11.867
  },
  {
   "palavra": "arma.",
-  "inicio": 11.934,
-  "fim": 12.257
+  "inicio": 11.941,
+  "fim": 12.201
  },
  {
   "palavra": "Ninguém",
-  "inicio": 12.343,
-  "fim": 12.58
+  "inicio": 12.274,
+  "fim": 12.665
  },
  {
   "palavra": "atirou…",
-  "inicio": 12.644,
-  "fim": 13.161
+  "inicio": 12.73,
+  "fim": 13.185
  },
  {
   "palavra": "e",
-  "inicio": 13.193,
-  "fim": 13.225
+  "inicio": 13.218,
+  "fim": 13.25
  },
  {
   "palavra": "rolou",
-  "inicio": 13.29,
-  "fim": 13.483
+  "inicio": 13.323,
+  "fim": 13.486
  },
  {
   "palavra": "bola",
-  "inicio": 13.516,
-  "fim": 13.742
+  "inicio": 13.551,
+  "fim": 13.811
  },
  {
   "palavra": "na",
-  "inicio": 13.806,
-  "fim": 13.871
+  "inicio": 13.877,
+  "fim": 13.942
  },
  {
   "palavra": "terra",
-  "inicio": 13.935,
-  "fim": 14.129
+  "inicio": 14.015,
+  "fim": 14.21
  },
  {
   "palavra": "de",
-  "inicio": 14.161,
-  "fim": 14.193
+  "inicio": 14.275,
+  "fim": 14.308
  },
  {
   "palavra": "ninguém.",
-  "inicio": 14.258,
-  "fim": 14.71
+  "inicio": 14.34,
+  "fim": 14.763
  },
  {
   "palavra": "Mas",
-  "inicio": 14.774,
-  "fim": 14.839
+  "inicio": 14.836,
+  "fim": 14.966
  },
  {
   "palavra": "os",
-  "inicio": 14.904,
-  "fim": 14.968
+  "inicio": 14.999,
+  "fim": 15.032
  },
  {
   "palavra": "generais",
-  "inicio": 15.041,
-  "fim": 15.364
+  "inicio": 15.097,
+  "fim": 15.487
  },
  {
   "palavra": "odiaram:",
-  "inicio": 15.436,
-  "fim": 15.953
+  "inicio": 15.56,
+  "fim": 16.081
  },
  {
   "palavra": "no",
-  "inicio": 15.985,
-  "fim": 16.017
+  "inicio": 16.113,
+  "fim": 16.146
  },
  {
   "palavra": "Natal",
-  "inicio": 16.049,
-  "fim": 16.275
+  "inicio": 16.178,
+  "fim": 16.406
  },
  {
   "palavra": "seguinte,",
-  "inicio": 16.34,
-  "fim": 16.792
+  "inicio": 16.471,
+  "fim": 16.927
  },
  {
   "palavra": "mandaram",
-  "inicio": 16.856,
-  "fim": 17.05
+  "inicio": 17.024,
+  "fim": 17.252
  },
  {
   "palavra": "atirar",
-  "inicio": 17.115,
-  "fim": 17.373
+  "inicio": 17.317,
+  "fim": 17.577
  },
  {
   "palavra": "o",
-  "inicio": 17.437,
-  "fim": 17.566
+  "inicio": 17.643,
+  "fim": 17.708
  },
  {
   "palavra": "dia",
-  "inicio": 17.639,
-  "fim": 17.768
+  "inicio": 17.773,
+  "fim": 17.968
  },
  {
   "palavra": "todo.",
-  "inicio": 17.833,
-  "fim": 18.285
+  "inicio": 18.041,
+  "fim": 18.399
  },
  {
-  "palavra": "Coragem",
-  "inicio": 18.349,
-  "fim": 18.672
+  "palavra": "Eles",
+  "inicio": 18.472,
+  "fim": 18.667
  },
  {
-  "palavra": "rara…",
-  "inicio": 18.736,
-  "fim": 19.188
+  "palavra": "responderam",
+  "inicio": 18.733,
+  "fim": 19.123
  },
  {
-  "palavra": "igual",
-  "inicio": 19.253,
-  "fim": 19.382
+  "palavra": "com",
+  "inicio": 19.188,
+  "fim": 19.318
  },
  {
-  "palavra": "você,",
-  "inicio": 19.446,
-  "fim": 19.747
+  "palavra": "música…",
+  "inicio": 19.351,
+  "fim": 19.839
  },
  {
-  "palavra": "inscrito.",
-  "inicio": 19.791,
-  "fim": 20.35
+  "palavra": "você",
+  "inicio": 19.904,
+  "fim": 20.164
  },
  {
-  "palavra": "Se",
-  "inicio": 20.382,
-  "fim": 20.415
+  "palavra": "responde",
+  "inicio": 20.237,
+  "fim": 20.628
  },
  {
-  "palavra": "não",
-  "inicio": 20.447,
-  "fim": 20.544
+  "palavra": "com",
+  "inicio": 20.693,
+  "fim": 20.758
  },
  {
-  "palavra": "é,",
-  "inicio": 20.608,
-  "fim": 20.867
+  "palavra": "um",
+  "inicio": 20.78,
+  "fim": 20.801
  },
  {
-  "palavra": "se",
-  "inicio": 20.899,
-  "fim": 20.931
- },
- {
-  "palavra": "inscreve,",
-  "inicio": 20.996,
-  "fim": 21.577
+  "palavra": "inscrever,",
+  "inicio": 20.823,
+  "fim": 21.409
  },
  {
   "palavra": "porque",
-  "inicio": 21.674,
-  "fim": 22.222
+  "inicio": 21.482,
+  "fim": 21.905
  }
 ]
