@@ -1,0 +1,844 @@
+{
+ "itens": [
+  {
+   "i": 0,
+   "categoria": "motivo oculto de objeto/design",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "curvas em U no meio do oleoduto",
+   "buscas_pt": [
+    "cano com curva",
+    "por que o cano tem curva",
+    "por que oleoduto faz curva em U"
+   ],
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 1,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 2,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 3,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 4,
+   "categoria": "motivo oculto de objeto/design",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "avião despeja combustível antes de pousar",
+   "buscas_pt": [
+    "avião jogando combustível",
+    "por que avião joga combustível",
+    "por que o avião despeja combustível antes de pousar"
+   ],
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 5,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 6,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 7,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 8,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 9,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 10,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 11,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 12,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 13,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 14,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 15,
+   "categoria": "motivo oculto de objeto/design",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "Air Force One não precisa pousar",
+   "buscas_pt": [
+    "avião presidencial",
+    "por que o avião do presidente",
+    "como o avião abastece no ar"
+   ],
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 16,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 17,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 18,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 19,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 20,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 21,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 22,
+   "categoria": "natureza/fenômeno",
+   "gatilho": "mito desmentido",
+   "tema_pt": "seus dedos nunca se tocam de verdade",
+   "buscas_pt": [
+    "átomos se tocam",
+    "por que nada se toca",
+    "é verdade que nada se toca"
+   ],
+   "porque": 2,
+   "cara_do_canal": 1,
+   "descartar": false
+  },
+  {
+   "i": 23,
+   "categoria": "perigo/erro/segurança",
+   "gatilho": "perigo/medo",
+   "tema_pt": "o que fazer se o acelerador travar",
+   "buscas_pt": [
+    "acelerador travado",
+    "por que o acelerador trava",
+    "o que fazer se o acelerador do carro travar"
+   ],
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 24,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 25,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 26,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 27,
+   "categoria": "invenção/tecnologia",
+   "gatilho": "processo revelado (como fazem)",
+   "tema_pt": "guindaste de torre que cresce sozinho",
+   "buscas_pt": [
+    "guindaste de torre",
+    "como o guindaste sobe",
+    "como o guindaste cresce sozinho"
+   ],
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 28,
+   "categoria": "como é feito (processo/fábrica)",
+   "gatilho": "processo revelado (como fazem)",
+   "tema_pt": "como uma vala vira trincheira",
+   "buscas_pt": [
+    "trincheira",
+    "como fazem trincheira",
+    "como era feita a trincheira"
+   ],
+   "porque": 1,
+   "cara_do_canal": 1,
+   "descartar": false
+  },
+  {
+   "i": 29,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 30,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 31,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 32,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 33,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 34,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 35,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 36,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 37,
+   "categoria": "natureza/fenômeno",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "raio que parece vivo",
+   "buscas_pt": [
+    "raio",
+    "por que o raio",
+    "por que o raio faz zigue-zague"
+   ],
+   "porque": 1,
+   "cara_do_canal": 1,
+   "descartar": false
+  },
+  {
+   "i": 38,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 39,
+   "categoria": "natureza/fenômeno",
+   "gatilho": "mito desmentido",
+   "tema_pt": "cavar até o outro lado da Terra",
+   "buscas_pt": [
+    "buraco na terra",
+    "por que não dá pra cavar",
+    "o que acontece se cavar até o outro lado"
+   ],
+   "porque": 2,
+   "cara_do_canal": 1,
+   "descartar": false
+  },
+  {
+   "i": 40,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 41,
+   "categoria": "invenção/tecnologia",
+   "gatilho": "processo revelado (como fazem)",
+   "tema_pt": "como o submarino afunda e sobe",
+   "buscas_pt": [
+    "submarino",
+    "como o submarino afunda",
+    "como o submarino sobe e desce"
+   ],
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 42,
+   "categoria": "invenção/tecnologia",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "engenharia escondida da hidrelétrica",
+   "buscas_pt": [
+    "hidrelétrica",
+    "como funciona a hidrelétrica",
+    "como a barragem gera energia"
+   ],
+   "porque": 1,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 43,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 44,
+   "categoria": "motivo oculto de objeto/design",
+   "gatilho": "motivo oculto (por que é assim)",
+   "tema_pt": "a escavadeira gigante que nunca desliga",
+   "buscas_pt": [
+    "escavadeira gigante",
+    "por que a escavadeira gigante não desliga",
+    "maior escavadeira do mundo"
+   ],
+   "porque": 2,
+   "cara_do_canal": 2,
+   "descartar": false
+  },
+  {
+   "i": 45,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 46,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 47,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 48,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 49,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 50,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 51,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 52,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 53,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 54,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 55,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 56,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 57,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 58,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  },
+  {
+   "i": 59,
+   "categoria": "outro",
+   "gatilho": "surpresa visual (olha isso)",
+   "tema_pt": "descartado",
+   "buscas_pt": [
+    "",
+    "",
+    ""
+   ],
+   "porque": 0,
+   "cara_do_canal": 0,
+   "descartar": true
+  }
+ ]
+}

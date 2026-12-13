@@ -1,0 +1,245 @@
+{
+ "instrucao": "Você escolhe temas para um canal BR de Shorts de curiosidade técnica (público adulto, faceless, explica o PORQUÊ de objetos, máquinas, engenharia, perigo). Para cada título: categoria (['como é feito (processo/fábrica)', 'motivo oculto de objeto/design', 'animal com comportamento estranho', 'lugar/cultura de outro país', 'truque/hack do dia a dia', 'perigo/erro/segurança', 'recorde/escala/mais caro do mundo', 'invenção/tecnologia', 'corpo humano/saúde', 'comida/culinária curiosa', 'pessoa/feito extraordinário', 'natureza/fenômeno', 'outro']), gatilho (['motivo oculto (por que é assim)', 'processo revelado (como fazem)', 'surpresa visual (olha isso)', 'perigo/medo', 'dinheiro/escala', 'nojo/estranheza', 'fofura/emoção', 'utilidade (truque)', 'mito desmentido']), tema_pt (o assunto em até 8 palavras), buscas_pt (3 jeitos DIFERENTES que um brasileiro buscaria esse mesmo assunto no YouTube: 1ª = o OBJETO GENÉRICO sem esporte/marca/país (ex.: 'bola sem ar', não 'bola de futebol americano Wilson'), 2ª = o objeto + 'por que', 3ª = a pergunta), porque (0-2: tem um porquê surpreendente para explicar?), cara_do_canal (0-2: perigo/ação/máquina com clipe real fácil de achar = 2; meme, pessoa famosa, comida, dança, desenho, jogo, produto à venda = 0), descartar (true se não é curiosidade explicável). Devolva só JSON {\"itens\": [{\"i\": n, \"categoria\": .., \"gatilho\": .., \"tema_pt\": .., \"buscas_pt\": [..], \"porque\": n, \"cara_do_canal\": n, \"descartar\": bool}]}.",
+ "titulos": [
+  {
+   "i": 0,
+   "titulo": "Why He Bent A Pipeline Into 1,000 Loops"
+  },
+  {
+   "i": 1,
+   "titulo": "Celebrities You Didn't Know Were In These Movies"
+  },
+  {
+   "i": 2,
+   "titulo": "I Made a MINI PARACHUTE… AND IT ACTUALLY WORKS! 🪂😱 #shorts"
+  },
+  {
+   "i": 3,
+   "titulo": "Unboxing 120 New Acrylic Colors 🎨 😱 #shorts"
+  },
+  {
+   "i": 4,
+   "titulo": "Why Fighter Pilots Dump Fuel Before Landing... #shorts"
+  },
+  {
+   "i": 5,
+   "titulo": "This Sofa Changes Shape in Seconds! 🤯🛋️ #shorts"
+  },
+  {
+   "i": 6,
+   "titulo": "Sky Design Painting Bedroom Design 🏡 art #viralvideo #trendingvideo #shortsfeed #shorts #viral"
+  },
+  {
+   "i": 7,
+   "titulo": "New Magical Color for Painting 😱 🎨 #shorts"
+  },
+  {
+   "i": 8,
+   "titulo": "The Most Insane Off-Road Military Truck Concept Ever! 🤯"
+  },
+  {
+   "i": 9,
+   "titulo": "He Built a GIANT Pink Drink Machine With CRAZY Tubes! 😂🥤"
+  },
+  {
+   "i": 10,
+   "titulo": "Actors You Didn't Know Had Disabilities"
+  },
+  {
+   "i": 11,
+   "titulo": "Top genius design ideas #design  #deco #interior #furniture #shorts"
+  },
+  {
+   "i": 12,
+   "titulo": "Why Walter White Had A Small Mustache 🧐 #breakingbad #walterwhite #shorts"
+  },
+  {
+   "i": 13,
+   "titulo": "She Didn't Let Anything Stop Her And This Will Touch Your Soul 🥹✨ 12 Year-Old Armless Gymnastic girl"
+  },
+  {
+   "i": 14,
+   "titulo": "Não Esperávamos Esse Final #shorts"
+  },
+  {
+   "i": 15,
+   "titulo": "Why Air Force One Never Has to Land #shorts"
+  },
+  {
+   "i": 16,
+   "titulo": "Amazing DIY Bamboo & Balloon Air Blower Craft | Creative Handmade Design #shorts #toys"
+  },
+  {
+   "i": 17,
+   "titulo": "PAPEL VIRA SQUISHY DE NATAL #shorts #curiosidades"
+  },
+  {
+   "i": 18,
+   "titulo": "10 weird things you didn't know about Alexandra Trusova #shorts"
+  },
+  {
+   "i": 19,
+   "titulo": "#cartoon #drawing #shorts #paperart #satisfying #viral"
+  },
+  {
+   "i": 20,
+   "titulo": "Love design hidden inside the wall❤️😱 #shorts #trending"
+  },
+  {
+   "i": 21,
+   "titulo": "Homer didn’t know that it was fake Marge…😂 #humor #pranks #cosplay #shorts #comedy #funny"
+  },
+  {
+   "i": 22,
+   "titulo": "Your Fingers Never Actually Touch (3D Zoom to Atoms)"
+  },
+  {
+   "i": 23,
+   "titulo": "O QUE ACONTECE SE O ACELERADOR DO CARRO TRAVAR? 😱🚗 #curiosidades #shorts #viral"
+  },
+  {
+   "i": 24,
+   "titulo": "Ela ficou com o dedo PRESO?! 😱"
+  },
+  {
+   "i": 25,
+   "titulo": "This Bedroom Renovation Gives A Teenager His Own Private World #shorts"
+  },
+  {
+   "i": 26,
+   "titulo": "Top genius design ideas #design #decor #interior #furniture #shorts"
+  },
+  {
+   "i": 27,
+   "titulo": "How a Giant Tower Crane Builds Itself Taller #Shorts"
+  },
+  {
+   "i": 28,
+   "titulo": "How a Ditch in a Field Becomes a Trench"
+  },
+  {
+   "i": 29,
+   "titulo": "Model blouse design #shorts #shortsvideo"
+  },
+  {
+   "i": 30,
+   "titulo": "DIY Unique Red Heart Birthday Card With Calendar #shorts #viral #trending #craft #diy #artandcraft"
+  },
+  {
+   "i": 31,
+   "titulo": "He Didn't Know He Was Talking to Lucia From GTA 6 😳"
+  },
+  {
+   "i": 32,
+   "titulo": "కుర్చీకి ఫ్యాన్ పెడితే Helicopter అవుతుందా? 🚁 #shorts"
+  },
+  {
+   "i": 33,
+   "titulo": "Por que o NEYMAR se MACHUCA TANTO? A VERDADE 😱⚽ #shorts #neymar #futebol"
+  },
+  {
+   "i": 34,
+   "titulo": "Can You Picture the 10th Dimension? AI Explains Higher Dimensions 🌌 #shorts"
+  },
+  {
+   "i": 35,
+   "titulo": "He Said No. Charlie Didn‘t Listen.   #shorts"
+  },
+  {
+   "i": 36,
+   "titulo": "Visual Credit: Dreamina AI. Physics Explanation & Editing: D Physics"
+  },
+  {
+   "i": 37,
+   "titulo": "WHY Does This Lightning Look ALIVE ?⚡          #Shorts #Physics #Science #Electricity #Plasma #viral"
+  },
+  {
+   "i": 38,
+   "titulo": "The Best Water Physics Moments 😂🗿 #usa"
+  },
+  {
+   "i": 39,
+   "titulo": "O QUE ACONTECE SE VOCÊ CAVAR ATÉ O OUTRO LADO DA TERRA? 😨🌎 #curiosidades #shorts #viral"
+  },
+  {
+   "i": 40,
+   "titulo": "A bíblia salvou a vida desse homem!😱 #viral #shorts #curiosidades"
+  },
+  {
+   "i": 41,
+   "titulo": "How submarine works #science #fun #shorts #entertainment"
+  },
+  {
+   "i": 42,
+   "titulo": "The Secret Engineering Behind Hydroelectric Dams 😳⚡ #shorts"
+  },
+  {
+   "i": 43,
+   "titulo": "¿Es seguro nadar aquí? #swimming #popular #science #curiosidades #shorts"
+  },
+  {
+   "i": 44,
+   "titulo": "Why Do Engineers Never Turn Off This Bagger 293 Giant Machine🚜"
+  },
+  {
+   "i": 45,
+   "titulo": "10 weird things you didn't know about Ariana Grande #shorts"
+  },
+  {
+   "i": 46,
+   "titulo": "Corrida do Cavalo Matheus #curiosidades #historia #shorts"
+  },
+  {
+   "i": 47,
+   "titulo": "HISTÓRIA REAL: CARA A CARA COM UMA ONÇA! 🐆🚨 #shorts"
+  },
+  {
+   "i": 48,
+   "titulo": "o oceano é muito mais fundo que você imagina 😱 #curiosidades #oceano #shorts #exploração"
+  },
+  {
+   "i": 49,
+   "titulo": "Top genius design ideas #design  #deco #interior #furniture #shorts"
+  },
+  {
+   "i": 50,
+   "titulo": "If you don't think demons are real, watch this 😳🙏 #shorts"
+  },
+  {
+   "i": 51,
+   "titulo": "Why did it have 3 handles?! #nintendo #retrogaming #satire #shorts"
+  },
+  {
+   "i": 52,
+   "titulo": "Como esse pássaro conseguiu engolir isso? 😳 #shorts #memes #animais #aves #curiosidades #urubu"
+  },
+  {
+   "i": 53,
+   "titulo": "Others Bicycle design vs Last one 😍 || #shorts"
+  },
+  {
+   "i": 54,
+   "titulo": "Quem produz a melhor fruta do mundo? 🌎🍇 #curiosidades #shorts"
+  },
+  {
+   "i": 55,
+   "titulo": "Magic trick with matchstick #shorts #hacks #science #experiment #physics"
+  },
+  {
+   "i": 56,
+   "titulo": "Gold hand design mangalsutra #viral #gold #shorts"
+  },
+  {
+   "i": 57,
+   "titulo": "Por que ela ficou triste? 🥹 #toia #fyp #trending #shorts"
+  },
+  {
+   "i": 58,
+   "titulo": "Ranking Every King Kong Design #kingkong #godzilla #supernova #fyp #shorts"
+  },
+  {
+   "i": 59,
+   "titulo": "Indian Army missile launch system explained #shorts"
+  }
+ ]
+}
