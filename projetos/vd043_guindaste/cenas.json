@@ -1,0 +1,325 @@
+{
+ "_versao": "v1 automático 13/12: gancho real Pexels (homem no topo) + cabine real; aposta skyline; 3D guindastetoy3d (macaco, encaixa, tomba, balanca); CTA drone por cima da cabine",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "Mas nessa"
+ ],
+ "destaques": [
+  "guindaste",
+  "sozinho",
+  "gaiola",
+  "macaco",
+  "torre",
+  "encaixa",
+  "tomba",
+  "peso",
+  "balança"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/complexo_mecanico_hydrogene.mp3",
+ "cta": {
+  "em": "Comenta",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "revisao_pt_ok": "revisor Gemini sem resposta 2x (13/12); revisão manual do Claude: texto sem erro de português, concordância e pontuação ok; dono pediu o vídeo automático",
+ "creditos_descricao": "Vídeos (Pexels): ERASMO FEIJOLI, SHOX ART, Laura Tancredi. Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Prédio 3D: \"Low Poly Building\" by roh3d (CC BY 4.0). Casa 3D: \"Casa cartoon - lowpoly cartoon house\" by Harold.Llanos (CC BY 4.0). Guindaste 3D: animação Viitu Shorts. Música: \"Complexo Mecânico\" HydroGene (CC0).",
+ "excecao_dono": {
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (macaco, encaixa, tomba, balanca), cada bloco com 2 planos"
+ },
+ "cenas": [
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Esse",
+   "clipe": "pexels_33089559.mp4",
+   "inicio": 9.5,
+   "_parte": "GANCHO",
+   "_sensacao": "frio na barriga",
+   "_enquadramento": "AÇÃO: o homem sentado no topo do mastro, cidade lá embaixo (centro = o homem)",
+   "_funcao": "gancho real: gente no topo do guindaste (Pexels)",
+   "foley": "vento",
+   "alvo": [
+    0.58,
+    0.33
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sfx_cena": [
+    {
+     "em": "levanta",
+     "arquivo": "assets/sfx/queda_vento.mp3",
+     "db": -12,
+     "dur": 1.2,
+     "desc": "strong wind rushing",
+     "no_clipe": 10.45
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "com",
+   "clipe": "pexels_34298563.mp4",
+   "inicio": 4.0,
+   "_parte": "GANCHO",
+   "_sensacao": "curiosidade",
+   "_enquadramento": "CLOSE da cabine do guindaste, onde fica o cara (centro = a cabine)",
+   "_funcao": "gancho: a cabine onde o cara fica (Pexels)",
+   "foley": "vento",
+   "alvo": [
+    0.4,
+    0.55
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "E nenhum",
+   "clipe": "pexels_7066701.mp4",
+   "inicio": 0.5,
+   "_parte": "INÍCIO",
+   "_sensacao": "beco sem saída",
+   "_enquadramento": "POV do alto: o guindaste em cima do prédio sobre a cidade (centro = a lança)",
+   "_funcao": "aposta: lá em cima ninguém alcança (Pexels)",
+   "foley": "vento",
+   "alvo": [
+    0.35,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "sfx_cena": [
+    {
+     "em": "alcança",
+     "arquivo": "assets/sfx/braco_metal.mp3",
+     "db": -12,
+     "dur": 1.0,
+     "desc": "a heavy metal clank",
+     "no_clipe": 1.87
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "O segredo",
+   "clipe": "pexels_7066701.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "ahá",
+   "_funcao": "3D: sobe até a gaiola (acende em gaiola); o macaco estica e a cabeça sobe com o operador no café",
+   "foley": "vento",
+   "animacao": {
+    "nome": "guindastetoy3d",
+    "fase": "macaco",
+    "eventos": {
+     "b0": "gaiola",
+     "c2": "macaco",
+     "b1": "empurra"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a tick",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/hidraulico_grande.mp3",
+      "db": -9,
+      "dur": 1.6,
+      "desc": "a big hydraulic piston pushing",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Aí",
+   "clipe": "pexels_7066701.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "satisfação",
+   "_funcao": "3D: a seção verde sobe pendurada da rua; desliza no trilho e encaixa no vão",
+   "foley": "vento",
+   "animacao": {
+    "nome": "guindastetoy3d",
+    "fase": "encaixa",
+    "eventos": {
+     "b0": "ele",
+     "c2": "pedaço",
+     "b1": "encaixa"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "assets/sfx/gen_rope_pulley_creak_and_wood_strain_slow_heavy_lift.mp3",
+      "db": -14,
+      "dur": 1.2,
+      "desc": "rope pulley creak under a heavy lift",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a soft air whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "assets/sfx/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
+      "db": -8,
+      "dur": 1.0,
+      "desc": "heavy hydraulic press closing deep metal clunk",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Mas nessa",
+   "clipe": "pexels_7066701.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: close no macaco com círculo em solto; o carrinho corre e a cabeça pende (EITA…)",
+   "foley": "vento",
+   "animacao": {
+    "nome": "guindastetoy3d",
+    "fase": "tomba",
+    "eventos": {
+     "b0": "solto",
+     "c2": "pesou",
+     "b2": "tomba"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/trava_metal_solta.mp3",
+      "db": -10,
+      "dur": 0.8,
+      "desc": "a heavy metal clunk",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a low whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "assets/sfx/braco_metal.mp3",
+      "db": -10,
+      "dur": 1.0,
+      "desc": "a heavy metal clank",
+      "evento": "b2"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Por isso",
+   "clipe": "pexels_7066701.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "alívio + riso",
+   "_funcao": "3D: o peso desce e a cabeça volta ao prumo; balança de feira nivela, EQUILIBRADO, placa VIITU SHORTS",
+   "foley": "vento",
+   "animacao": {
+    "nome": "guindastetoy3d",
+    "fase": "balanca",
+    "eventos": {
+     "b0": "pendura",
+     "c2": "igual",
+     "b1": "balança"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a low whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
+      "db": -11,
+      "dur": 1.0,
+      "desc": "a metal clank",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "assets/sfx/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
+      "db": -13,
+      "dur": 0.6,
+      "desc": "a short crisp metallic ding",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Você",
+   "clipe": "pexels_33089560.mp4",
+   "inicio": 1.0,
+   "_parte": "CTA",
+   "_sensacao": "desafio (se imaginar lá)",
+   "_enquadramento": "POV do drone por cima da cabine olhando a rua lá embaixo (centro = a cabine)",
+   "_funcao": "CTA-ponte pergunta: você subiria? (Pexels)",
+   "foley": "vento",
+   "alvo": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  }
+ ]
+}

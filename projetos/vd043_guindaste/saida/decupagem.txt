@@ -1,0 +1,28 @@
+# Decupagem vd043_guindaste — formato por_dentro — música jogo_antigo/tensao_perigo/complexo_mecanico_hydrogene.mp3
+1. 0.0-2.2s [GANCHO] "Esse" — pexels_33089559.mp4 @9.5s — gancho real: gente no topo do guindaste (Pexels) — sons: ['queda_vento.mp3 @10.45s']
+2. 2.2-3.4s [GANCHO] "com" — pexels_34298563.mp4 @4.0s — gancho: a cabine onde o cara fica (Pexels) — sons: []
+3. 3.4-6.1s [INÍCIO] "E nenhum" — pexels_7066701.mp4 @0.5s — aposta: lá em cima ninguém alcança (Pexels) — sons: ['braco_metal.mp3 @1.87s']
+4. 6.1-10.3s [MEIO] "O segredo" — 3D guindastetoy3d — 3D: sobe até a gaiola (acende em gaiola); o macaco estica e a cabeça sobe com o operador no café — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/03_foley_textura/hidraulico_grande.mp3']
+5. 10.3-13.9s [MEIO] "Aí" — 3D guindastetoy3d — 3D: a seção verde sobe pendurada da rua; desliza no trilho e encaixa no vão — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'assets/sfx/gen_rope_pulley_creak_and_wood_strain_slow_heavy_lift.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'assets/sfx/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3']
+6. 13.9-17.5s [MEIO] "Mas nessa" — 3D guindastetoy3d — 3D: close no macaco com círculo em solto; o carrinho corre e a cabeça pende (EITA…) — sons: ['biblioteca_sfx/03_foley_textura/trava_metal_solta.mp3', 'biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'assets/sfx/braco_metal.mp3']
+7. 17.5-20.5s [MEIO] "Por isso" — 3D guindastetoy3d — 3D: o peso desce e a cabeça volta ao prumo; balança de feira nivela, EQUILIBRADO, placa VIITU SHORTS — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3', 'biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'assets/sfx/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3']
+8. 20.5-22.5s [CTA] "Você" — pexels_33089560.mp4 @1.0s — CTA-ponte pergunta: você subiria? (Pexels) — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: queda_vento.mp3 — pedido "strong wind rushing" → strong (z 3.2)
+✅ cena 3: braco_metal.mp3 — pedido "a heavy metal clank" → strong (z 4.0)
+✅ cena 4: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 4: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 4: whoosh_rapido.mp3 — pedido "a quick whoosh" → strong (z 4.0)
+✅ cena 4: hidraulico_grande.mp3 — pedido "a big hydraulic piston pushing" → strong (z 3.7)
+✅ cena 5: whoosh_rapido.mp3 — pedido "a quick whoosh" → strong (z 4.0)
+✅ cena 5: gen_rope_pulley_creak_and_wood_strain_slow_heavy_lift.mp3 — pedido "rope pulley creak under a heavy lift" → strong (z 3.1)
+✅ cena 5: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 5: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "heavy hydraulic press closing deep metal clunk" → strong (z 3.9)
+✅ cena 6: trava_metal_solta.mp3 — pedido "a heavy metal clunk" → strong (z 3.2)
+✅ cena 6: whoosh_grave.mp3 — pedido "a low whoosh" → strong (z 3.1)
+✅ cena 6: braco_metal.mp3 — pedido "a heavy metal clank" → strong (z 4.0)
+✅ cena 7: whoosh_grave.mp3 — pedido "a low whoosh" → strong (z 3.1)
+✅ cena 7: cadeira_metal_porta.mp3 — pedido "a metal clank" → strong (z 3.0)
+✅ cena 7: whoosh_rapido.mp3 — pedido "a quick whoosh" → strong (z 4.0)
+⚠️ cena 7: gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 — pedido "a short crisp metallic ding" → plausible (z 2.6); soa como: a glass ting, a triangle hit

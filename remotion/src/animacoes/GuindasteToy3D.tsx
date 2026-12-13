@@ -312,7 +312,7 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     lift = SH + 0.06;                                    // a cabeça está SOLTA, apoiada só no macaco
     secPos = V(0, 0, 0); secCor = 0.3;
     macacoBrilho = 0.25 + 0.35 * (0.5 + 0.5 * Math.sin(f * 0.6));
-    const tb = e('b1', Math.round(dur * 0.55)), tt = e('b2', Math.round(dur * 0.85));
+    const tb = e('b1', c2), tt = e('b2', Math.round(dur * 0.85));   // o carrinho sai no corte
     tx = interpolate(f, [tb, tt], [-2.2, -6.4], {...cl, easing: Easing.inOut(Easing.quad)});
     carga = 'balde'; ganchoY = -1.2;
     tilt = interpolate(f, [tb + 4, tt], [0, 0.13], {...cl, easing: Easing.in(Easing.quad)}) + (f > tt ? Math.sin((f - tt) * 0.5) * 0.006 * Math.exp(-(f - tt) / 12) : 0);
@@ -327,7 +327,7 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
       const k = interpolate(f, [c2, c2 + 14], [0, 1], {...cl, easing: Easing.out(Easing.cubic)});
       cam = V(2.2 + k * 5.0, -0.2 + k * 3.0, 2.8 + k * 1.2); alvo = V(-2.2 * k, 1.3 - k * 0.2, 1.4 * k); fov = 40 + k * 6;
       roll = interpolate(f, [tb, tt], [0, 0.085], cl);
-      if (f >= tt - 4) baloes.push({txt: 'EITA…', f0: tt - 4, w: V(0.05, lift + 1.9, 0.9), cor: 'a', tam: 1.05});
+      if (f >= Math.min(tt - 4, tb + 4)) baloes.push({txt: 'EITA…', f0: Math.min(tt - 4, tb + 4), w: V(0.05, lift + 1.9, 0.9), cor: 'a', tam: 1.05});
     }
   } else if (fase === 'balanca') {
     lift = SH; secPos = V(0, 0, 0); secCor = 0.15;
@@ -348,7 +348,7 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
       const k = interpolate(f, [c2, dur], [0, 1], suave);
       const ang = 0.35 + k * 0.26, r = 9.5 + k * 2.4;
       cam = V(Math.sin(ang) * r + 0.4, 1.6 + k * 0.4, Math.cos(ang) * r); alvo = V(0.5, 0.5, 0); fov = 44;
-      baloes.push({txt: 'EQUILIBRADO', f0: tbal + 8, w: V(-0.6, 3.6, 0), cor: 'g', tam: 1.0});
+      baloes.push({txt: 'EQUILIBRADO', f0: Math.min(tbal + 8, c2 + 2), w: V(-0.6, 3.6, 0), cor: 'g', tam: 1.0});
     }
   }
   if (pers) posar(pers, pose);

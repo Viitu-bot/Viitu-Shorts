@@ -1,0 +1,35 @@
+KIT DE PUBLICAÇÃO — vd043 (sábado 19/12 às 06:00) · tipo 3 (truque dentro da máquina) · formato por dentro · CTA = PERGUNTA (comentário)
+
+PROVA DE VIEWS: o mesmo tema lá fora tem 2,20 mi de views em 5 dias (MechWorks 3D, conferido na API do YouTube em 13/12) — https://youtube.com/shorts/G2HrkaVWPII · busca no Brasil: "guindaste de torre" 88/100 e "como funciona guindaste de torre" aparece no autocompletar do YouTube.
+
+1. TÍTULO E DESCRIÇÃO CURTA
+Título: Como funciona o guindaste de torre que sobe sozinho? 🏗️
+Descrição: Esse guindaste se levanta sozinho, com o operador lá dentro, porque nenhum guindaste maior alcança lá em cima. O segredo é a gaiola de escalada: um macaco hidráulico empurra a parte de cima, o próprio guindaste pesca um pedaço novo de torre e encaixa no vão. Nessa hora ele fica solto no macaco, por isso a equipe equilibra a lança com um peso pendurado, igual balança de feira.
+Vídeos de apoio: Pexels (ERASMO FEIJOLI, SHOX ART, Laura Tancredi). Personagem 3D: "Mini Chibi Kid" by joaobaltieri (CC BY). Prédio 3D: "Low Poly Building" by roh3d (CC BY 4.0). Casa 3D: "Casa cartoon - lowpoly cartoon house" by Harold.Llanos (CC BY 4.0). Guindaste 3D: animação Viitu Shorts.
+Música: "Complexo Mecânico" (HydroGene, CC0).
+Fontes dos fatos: HowStuffWorks (How Tower Cranes Work), Wolff (documento do fabricante ecics_1317), Cranes Today Magazine.
+#guindaste #guindastedetorre #construção #engenharia #curiosidades
+
+2. COMENTÁRIO FIXADO
+Você subiria nessa cabine bem na hora em que ela fica solta no macaco? 😬
+O pulo do gato: o guindaste não "estica". Ele empurra a cabeça pra cima com um macaco, enfia um pedaço novo de torre embaixo e repete, andar por andar.
+Responde aí: subiria ou mandava o estagiário? 👇
+
+3. POST DE TRIVIA (aba Comunidade) — enquete
+Como o guindaste de torre fica mais alto junto com o prédio?
+A) Um guindaste maior levanta ele lá de baixo
+B) Um macaco hidráulico empurra a parte de cima e ele mesmo encaixa um pedaço novo de torre  ✅ (correta)
+C) A torre estica igual antena de carro
+D) Desmontam tudo e montam de novo mais alto
+Explicação: a gaiola de escalada tem um macaco hidráulico que levanta a parte de cima; o próprio guindaste iça a seção nova, que entra no vão e é aparafusada. Fontes: HowStuffWorks, Wolff.
+
+4. CAPA
+capa.jpg (gerada pelo viitu.capa a partir do vídeo).
+
+5. AVISOS PARA O DONO
+- Direitos: só Pexels, 3D nosso/CC BY e música CC0. Não precisa pedir permissão a ninguém.
+- Não existe vídeo livre de um guindaste subindo de verdade: o gancho é o homem real sentado no topo da torre e a subida aparece no 3D.
+- Só 4 fontes reais de vídeo (a meta é 7); o meio do vídeo é 3D contínuo (4 cenas, cada uma com 2 planos).
+- "Pesou de um lado, tomba" é a linguagem de bar para o risco de desequilíbrio na subida; na vida real é uma operação controlada, com treinamento.
+- O revisor de português (Gemini) não respondeu 2 vezes; eu revisei o texto à mão.
+- A mesma música foi usada no vd030 (não é o vídeo anterior, então não repete em sequência).

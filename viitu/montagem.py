@@ -400,6 +400,13 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
             for i in range(len(_pal) - len(alvo) + 1):
                 if a0 <= _pal[i]["inicio"] < a1 and [p["palavra"].lower().strip('.,:;!?') for p in _pal[i:i + len(alvo)]] == alvo:
                     marcas.append(_pal[i]["inicio"]); break
+        # corte de câmera DENTRO do componente 3D (evento "c2", "c3"… = troca de plano, ex.: GuindasteToy3D vd043)
+        for kk, w in cenas[k]["animacao"].get("eventos", {}).items():
+            if re.fullmatch(r"c\d+", kk) and isinstance(w, str):
+                alvo = w.lower().split()
+                for i in range(len(_pal) - len(alvo) + 1):
+                    if a0 <= _pal[i]["inicio"] < a1 and [p["palavra"].lower().strip('.,:;!?…') for p in _pal[i:i + len(alvo)]] == alvo:
+                        marcas.append(_pal[i]["inicio"]); break
         marcas = sorted(marcas) + [a1]
         d = max(b - a for a, b in zip(marcas, marcas[1:]))
         if d > CORTE_MAX_3D and not cfg.get("bloco_3d_longo"):
