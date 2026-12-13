@@ -12,7 +12,7 @@ Pelo vão, o preso só vê céu e telhado.
 Sem ver o prédio, ele não sabe onde está…
 e fugir vira palpite.
 Mas tem mais: cama, mesa e banco de concreto.
-Quem pensa dez passos à frente… igual você, inscrito. Se não é, se inscreve, porque
+Aqui você sabe onde está: no canal certo. Se ainda não é inscrito, se inscreve, porque
 
 ## Ganchos considerados (o 1 foi escolhido)
 1. «A janela dessa cela tem dez centímetros de largura… de propósito.» — quadro 0: a fresta da janela com luz (barras). ✅
@@ -28,14 +28,14 @@ Quem pensa dez passos à frente… igual você, inscrito. Se não é, se inscrev
 | 4 | sem ver o prédio, ele não sabe onde está | o porquê da janela: perder a localização | e daí? | RESPOSTA | responde o "por quê" do gancho |
 | 5 | e fugir vira palpite | consequência: sem mapa não há plano de fuga | tem mais? | MAS/PAYOFF | completa o motivo |
 | 6 | mas tem mais: cama, mesa e banco de concreto | até os móveis são parte da prisão | (fecha) | MAIS | fato novo sobre a cela |
-| 7 | quem pensa dez passos à frente… igual você, inscrito; se inscreve | elogio + convite | (emenda no gancho) | CTA | o elogio liga ao "planejar a fuga" |
+| 7 | aqui você sabe onde está: no canal certo; se inscreve | elogio + convite (o contrário do preso) | (emenda no gancho) | CTA | o elogio liga ao "planejar a fuga" |
 
 ## Partes
 [GANCHO] A janela dessa cela tem dez centímetros de largura… de propósito.
 [INÍCIO] É a Supermax do Colorado, nos Estados Unidos. Pelo vão, o preso só vê céu e telhado.
 [MEIO] Sem ver o prédio, ele não sabe onde está… e fugir vira palpite.
        Mas tem mais: cama, mesa e banco de concreto.
-[CTA] Quem pensa dez passos à frente… igual você, inscrito. Se não é, se inscreve, porque  (cta_tipo "elogio")
+[CTA] Aqui você sabe onde está: no canal certo. Se ainda não é inscrito, se inscreve, porque  (cta_tipo "elogio" — dono 13/12: CTA inteligente, o contrário do preso que não sabe onde está)
 [FINAL] (loop → «…se inscreve, porque a janela dessa cela tem dez centímetros de largura… de propósito.»)
 
 ## Marcações

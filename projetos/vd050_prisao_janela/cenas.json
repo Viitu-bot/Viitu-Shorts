@@ -32,7 +32,7 @@
   {
    "em": "A",
    "clipe": "pexels_6125105.mp4",
-   "inicio": 2.0,
+   "inicio": 3.0,
    "alvo": [
     0.45,
     0.3
@@ -53,7 +53,7 @@
      "dur": 1.2,
      "desc": "a heavy metal door slamming",
      "em": "A",
-     "no_clipe": 2.05
+     "no_clipe": 3.05
     }
    ],
    "som_original": false,
@@ -173,6 +173,13 @@
       "dur": 0.6,
       "desc": "a metallic ding",
       "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a tick",
+      "evento": "b0"
      }
     ]
    },
@@ -247,6 +254,20 @@
       "dur": 0.8,
       "desc": "a heavy thud",
       "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3",
+      "db": -15,
+      "dur": 0.6,
+      "desc": "a heavy thud",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3",
+      "db": -15,
+      "dur": 0.6,
+      "desc": "a heavy thud",
+      "evento": "c2"
      }
     ]
    },
@@ -262,7 +283,7 @@
    "revisao": "manual"
   },
   {
-   "em": "Quem",
+   "em": "Aqui",
    "clipe": "pexels_10475369.mp4",
    "inicio": 9.5,
    "alvo": [
@@ -275,7 +296,7 @@
    ],
    "_parte": "CTA",
    "_sensacao": "orgulho",
-   "_funcao": "CTA-elogio com a prova na tela: o preso na grade olhando de lado, pensando (Pexels)",
+   "_funcao": "CTA-elogio: o preso na grade sem saber onde está × você que sabe onde está (Pexels)",
    "_enquadramento": "AÇÃO: o preso segurando a grade e olhando de lado, calculando (centro = o rosto)",
    "foley": "caverna",
    "sfx_cena": [
@@ -284,7 +305,7 @@
      "db": -15,
      "dur": 0.8,
      "desc": "a metal latch",
-     "em": "Quem",
+     "em": "Aqui",
      "no_clipe": 9.7
     }
    ],
@@ -294,7 +315,7 @@
   {
    "em": "Se",
    "clipe": "pexels_6125105.mp4",
-   "inicio": 0.3,
+   "inicio": 0.4,
    "alvo": [
     0.45,
     0.3
@@ -306,7 +327,7 @@
    "_parte": "FINAL",
    "_sensacao": "gancho de volta",
    "_funcao": "loop visual: o último clipe termina no quadro em que o primeiro começa",
-   "_enquadramento": "AÇÃO: a mesma cela do gancho com o preso de laranja, 1,7 s antes do primeiro quadro (centro = a janela e o preso)",
+   "_enquadramento": "AÇÃO: a mesma cela do gancho com o preso de laranja, 2,6 s antes do primeiro quadro (centro = a janela e o preso)",
    "foley": "caverna",
    "sfx_cena": [],
    "som_original": false,
