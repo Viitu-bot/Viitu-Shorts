@@ -317,6 +317,7 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
 
   // ---- estado do quadro --------------------------------------------------------------------------------------------
   let cam = V(1.2, 1.4, 1.6), alvo = V(0.2, 1.0, -0.8), fov = 42;
+  let semCabeca = false;
   let pPos: THREE.Vector3 | null = V(0, ALT / 2, -0.2), pRotY = 0;
   let pose: Pose = {'LeftArm': [-0.1, 0, 0.12], 'RightArm': [-0.1, 0, -0.12]};
   let cobraVis = false, cobraJC = false, cavPos: THREE.Vector3 | null = null, cavRotY = 0, cabCav = 0, pescCav = 0;
@@ -344,8 +345,17 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
     }
     cobraVis = true;
     abre = interpolate(f, [0, tb - 6, tb, tb + 4], [0.2, 0.75, 0.75, 0.5], cl);
-    const k = interpolate(f, [0, dur], [0, 1], suave);
-    cam = V(-1.35 + k * 0.6, 0.8 - k * 0.18, 0.25 - k * 0.7); alvo = V(-0.15, 0.6 - k * 0.06, -0.85); fov = 44 - k * 2;   // de lado e baixo: cobra e béquer no meio; o cabeção sai pelo alto
+    // 2 planos: ABERTO (ele inteiro atrás da bancada, a cobra na mão) → em tb-8 CLOSE na cobra mordendo o béquer.
+    // O cabeção chibi fica EM CIMA do béquer (raio ~0,5 m): no close a cabeça some (escala ~0) e o quadro não chega no pescoço.
+    const tz = Math.max(8, tb - 8);
+    if (f < tz || fase === 'pose') {
+      const k = interpolate(f, [0, tz], [0, 1], suave);
+      cam = V(0.05 - k * 0.1, 1.0, 2.5 - k * 0.3); alvo = V(-0.05, 0.75, -0.9); fov = 44;
+    } else {
+      semCabeca = true;
+      const k = interpolate(f, [tz, dur], [0, 1], suave);
+      cam = V(-0.85 + k * 0.08, 0.62 - k * 0.03, -0.2 - k * 0.08); alvo = V(-0.14, 0.5, -0.72); fov = 36;   // de lado e de cima: presas na película e o veneno no fundo
+    }
     if (fase === 'pose') { cam = V(1.7, 0.95, -0.6); alvo = V(0, 0.65, -0.95); fov = 46; }
   } else if (fase === 'injeta') {
     // baia: cavalo de lado (cabeça pra esquerda da tela), ele no pescoço com a seringa grande
@@ -368,12 +378,13 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
     cavPos = V(BX, 0, -0.4); cavRotY = 0;
     if (f < c2) {
       // A: o cavalo de boa, comendo feno no cocho; ele dá tapinha no pescoço
-      pPos = V(BX + 0.3, ALT / 2, 0.4); pRotY = 0.3;
-      pose = {'LeftArm': [-1.0, -0.2, 0.2], 'LeftForeArm': [0, 0, 0.3 + sh(0.5, 0) * 0.15], 'RightArm': [-0.1, 0, -0.12], 'Head': [0.1, -0.3, 0]};
+      // ele na traseira do cavalo, de joinha, fora da frente do cavalo (o cabeção tapava o cavalo na prévia de 13/12)
+      pPos = V(BX - 1.0, ALT / 2, 0.5); pRotY = 0.5;
+      pose = {'RightArm': [-1.0, 0.6, -1.2], 'LeftArm': [-0.1, 0, 0.12], 'Head': [0.05 + sh(0.3, 1) * 0.05, -0.35 + sh(0.2, 0) * 0.12, 0]};
       cabCav = 0.35 + sh(0.35, 0) * 0.08; pescCav = 0.15;
-      if (f >= tm) baloes.push({txt: 'TÁ DE BOA', f0: tm, w: V(BX + 1.2, 2.15, -0.5), cor: 'g', tam: 1.0});
+      if (f >= tm) baloes.push({txt: 'TÁ DE BOA', f0: tm, w: V(BX + 0.85, 2.1, -0.4), cor: 'g', tam: 1.2});
       const k = interpolate(f, [0, c2], [0, 1], suave);
-      cam = V(BX + 0.8 + k * 0.2, 1.45, 3.4 - k * 0.3); alvo = V(BX + 0.75, 1.15, -0.4); fov = 46;
+      cam = V(BX - 0.15 + k * 0.15, 1.4, 4.8 - k * 0.35); alvo = V(BX - 0.15, 1.0, -0.4); fov = 50;
     } else {
       // B: três seringas crescendo em escada (dose 1, 2, 3) na frente da parede de tábua; seta verde sobe
       pPos = null; cavPos = null;
@@ -415,15 +426,20 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
       pPos = V(-0.3, ALT / 2, 0.35); pRotY = 0.3;
       const fala = Math.sin(f * 0.45), olha = Math.sin(f * 0.16);   // o médico gesticula e mexe a cabeça enquanto pergunta (cena viva)
       pose = {'RightArm': [-0.9 + fala * 0.18, 0.1, -0.5], 'RightForeArm': [0, 0, -0.9 - fala * 0.3], 'LeftArm': [-0.6, -0.5, 0.6], 'LeftForeArm': [0, 0, 0.9], 'Head': [0.05 + fala * 0.06, 0.15 + olha * 0.22, 0]};
-      if (f >= tmd) baloes.push({txt: 'JARARACA OU CASCAVEL?', f0: tmd, w: V(-0.3, ALT + 0.35, 0.35), cor: 'v', tam: 0.95});
+      if (f >= tmd) baloes.push({txt: 'JARARACA OU CASCAVEL?', f0: tmd, w: V(0.25, ALT - 0.05, 0.35), cor: 'v', tam: 1.25});
       const k = interpolate(f, [c2, dur], [0, 1], suave);
-      cam = V(0.4 - k * 0.1, 1.5, 4.6 - k * 0.4); alvo = V(0.35, 0.95, -0.2); fov = 44;
+      cam = V(0.15 - k * 0.1, 1.35, 4.3 - k * 0.35); alvo = V(0.05, 0.95, -0.1); fov = 46;   // ele inteiro do lado da cama, o balão no meio (antes batia na tarja do canal)
       mostraPlaca = true;
     }
   }
 
   // ---- aplica ------------------------------------------------------------------------------------------------------
-  if (pers) posar(pers, pose);
+  if (pers) {
+    posar(pers, pose);
+    const cab = pers.ossos.find((o) => /Head$/.test(o.name));
+    if (cab) cab.scale.setScalar(semCabeca ? 0.001 : 1);
+  }
+  if (corpo) corpo.visible = !semCabeca;   // no close da extração some o corpo inteiro (só a cobra e o béquer)
   if (corpo && pPos) { corpo.position.copy(pPos); corpo.rotation.set(0, pRotY, 0); corpo.updateMatrixWorld(true); }
   if (cobraVis && mao) {
     const m = mao.getWorldPosition(new THREE.Vector3());

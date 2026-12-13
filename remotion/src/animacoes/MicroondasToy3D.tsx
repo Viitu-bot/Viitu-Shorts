@@ -222,7 +222,7 @@ export const MicroondasToy3D: React.FC<{fase: string; dur: number; eventos: Reco
       pPos = null;   // close só na caneca: o cabeção chibi tapava tudo (testes 13/12)
       colherY = interpolate(f, [0, tm], [0.22, 0.04], {...cl, easing: Easing.out(Easing.quad)});
       const k = interpolate(f, [0, c2], [0, 1], suave);
-      cam = V(can.x - 0.12 + k * 0.03, can.y + 0.2 - k * 0.03, can.z + 0.46 - k * 0.1); alvo = V(can.x, can.y + 0.08, can.z); fov = 48;
+      cam = V(can.x - 0.1 + k * 0.03, can.y + 0.33 - k * 0.03, can.z + 0.42 - k * 0.08); alvo = V(can.x, can.y + 0.07, can.z); fov = 48;   // de cima: a água parada aparece dentro
     } else {
       // B: nasce tudo de uma vez: jorro, ele pula pra trás com os braços pra cima
       jorro = interpolate(f, [c2, c2 + 6, tv + 10, dur], [0, 1, 0.85, 0.5], cl);
@@ -230,11 +230,11 @@ export const MicroondasToy3D: React.FC<{fase: string; dur: number; eventos: Reco
       colherY = 0.04 + jorro * 0.12;
       tremor = jorro * 0.012;
       const recua = interpolate(f, [c2, c2 + 8], [0, 1], {...cl, easing: Easing.out(Easing.back(1.5))});
-      pPos = V(BANCO.x + 0.85 + recua * 0.3, ALT / 2 + recua * 0.06 * Math.max(0, Math.sin((f - c2) * 0.35)), BANCO.z - 0.25 - recua * 0.1); pRotY = -0.5 + recua * 0.3;
+      pPos = V(BANCO.x + 0.7 + recua * 0.25, ALT / 2 + recua * 0.06 * Math.max(0, Math.sin((f - c2) * 0.35)), BANCO.z - 0.25 - recua * 0.1); pRotY = -0.5 + recua * 0.3;
       pose = {'RightArm': [-1.6, 0.2, -0.4], 'LeftArm': [-1.6, -0.2, 0.4], 'Head': [-0.25, 0, 0], 'Spine': [-0.15, 0, 0]};
-      if (f >= tv) baloes.push({txt: 'VULCÃO!', f0: tv, w: V(can.x - 0.15, can.y + 0.95, can.z), cor: 'v', tam: 1.15});
+      if (f >= tv) baloes.push({txt: 'VULCÃO!', f0: tv, w: V(can.x + 0.05, can.y + 1.05, can.z), cor: 'v', tam: 1.2});
       const k = interpolate(f, [c2, dur], [0, 1], suave);
-      cam = V(can.x - 0.15 + k * 0.05, 1.0, can.z + 3.1 - k * 0.25); alvo = V(can.x + 0.42, 0.72, can.z - 0.15); fov = 46;   // aberto: o jorro e ele pulando, o cabeção na beira
+      cam = V(can.x + 0.25 + k * 0.05, 1.0, can.z + 3.2 - k * 0.25); alvo = V(can.x + 0.55, 0.78, can.z - 0.15); fov = 52;   // aberto: o jorro e ele pulando, o cabeção na beira
     }
   } else if (fase === 'palito') {
     // o truque: o palito de madeira cai na caneca (b0); bolhinhas calmas sobem pelo palito; ele de joinha, balão DE BOA
@@ -302,11 +302,11 @@ export const MicroondasToy3D: React.FC<{fase: string; dur: number; eventos: Reco
         {/* o jorro: coluna de água + gotas em arco + bolhas estourando na boca */}
         {modo === 'cozinha' && jorro > 0 && (
           <group position={[cp.x, cp.y + 0.1, cp.z]}>
-            <mesh position={[0, 0.25 * jorro, 0]} material={mats.agua}><cylinderGeometry args={[0.02, 0.045, 0.5 * jorro, 14, 1, true]} /></mesh>
-            {Array.from({length: 40}, (_, i) => {
+            <mesh position={[0, 0.4 * jorro, 0]} material={mats.agua}><cylinderGeometry args={[0.025, 0.05, 0.8 * jorro, 14, 1, true]} /></mesh>
+            {Array.from({length: 60}, (_, i) => {
               const t = ((f * 0.045 + random(`jg${i}`)) % 1);
-              const a = random(`ja${i}`) * Math.PI * 2, v = 0.15 + random(`jv${i}`) * 0.25;
-              return <mesh key={i} position={[Math.cos(a) * v * t, (1.6 * t - 1.5 * t * t) * 0.65 * jorro, Math.sin(a) * v * t]} material={i % 3 ? mats.agua : mats.espuma}><sphereGeometry args={[0.008 + random(`js${i}`) * 0.01, 8, 6]} /></mesh>;
+              const a = random(`ja${i}`) * Math.PI * 2, v = 0.2 + random(`jv${i}`) * 0.35;
+              return <mesh key={i} position={[Math.cos(a) * v * t, (1.6 * t - 1.5 * t * t) * 1.0 * jorro, Math.sin(a) * v * t]} material={i % 3 ? mats.agua : mats.espuma}><sphereGeometry args={[0.012 + random(`js${i}`) * 0.014, 8, 6]} /></mesh>;
             })}
             {Array.from({length: 14}, (_, i) => <mesh key={`b${i}`} position={[(random(`jb${i}`) - 0.5) * 0.07, 0.005 + random(`jy${i}`) * 0.02 * nascem, (random(`jz${i}`) - 0.5) * 0.07]} material={mats.espuma}><sphereGeometry args={[0.012 * nascem + 0.001, 8, 6]} /></mesh>)}
             <mesh position={[0, -0.1 - 0.4, 0.04]} rotation={[-Math.PI / 2, 0, 0]} material={mats.agua}><circleGeometry args={[0.22 * jorro, 24]} /></mesh>
