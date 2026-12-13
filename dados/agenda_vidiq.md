@@ -1,0 +1,5 @@
+# Agenda no vidIQ (vídeos já programados no YouTube, privados até a hora)
+- vd043 guindaste — 19/12 06:00 — programado (antes de 13/12)
+- vd044 SEAL na piscina — 20/12 06:00 — programado 13/12 (https://www.youtube.com/watch?v=OHJKNEc0xZM)
+- vd045 soro do cavalo — 21/12 06:00 — programado 13/12 (https://www.youtube.com/watch?v=0g6irZN-xnk)
+Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" → programa no vidIQ → só então começa o próximo. Plano grátis: 3 uploads por dia (zera à meia-noite do Pacífico).
