@@ -14,7 +14,7 @@ export type Pose = Record<string, [number, number, number]>;
 
 // ROUPA por contexto (dono 01/12: "no vídeo são soldados então quero ele como soldado"): o personagem é SEMPRE o mesmo
 // (rosto, olhos grandes, barba, pele, cachos aparecendo) e só troca a roupa: 'padrao' (logo) · 'soldado' (tanquista).
-export type Roupa = 'padrao' | 'soldado' | 'fazendeiro';
+export type Roupa = 'padrao' | 'soldado' | 'fazendeiro' | 'operario';
 export const usePersonagem = (arquivo = 'pers_chibi.glb', altura = 1.6, cores = true, roupa: Roupa = 'padrao') => {
   const m = useModelo(arquivo);
   const [h] = useState(() => (arquivo ? delayRender('personagem', {timeoutInMilliseconds: 120000}) : 0));
@@ -110,7 +110,7 @@ const prender = (osso: THREE.Bone, obj: THREE.Object3D) => {
   osso.add(obj);
 };
 const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao') => {
-  const sold = roupa === 'soldado', faz = roupa === 'fazendeiro';
+  const sold = roupa === 'soldado', faz = roupa === 'fazendeiro', oper = roupa === 'operario';
   c.updateMatrixWorld(true);
   const ach = (n: string, sem = '#') => ossos.find((o) => o.name.includes(n) && !o.name.includes(sem));
   const cab = ach('Head', 'Nub') ?? ach('Head_'), topo = ach('HeadNub') ?? ach('HeadTop'), pesc = ach('Neck'), peito = ach('Spine2', 'Dummy') ?? ach('Spine1');
@@ -147,7 +147,7 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     const th = u * Math.PI * 2, ph = Math.acos(1 - v * 1.12);                       // calota de cima + nuca
     const dir = new THREE.Vector3(Math.sin(ph) * Math.cos(th), Math.cos(ph), Math.sin(ph) * Math.sin(th));
     if (dir.z > 0.3 && dir.y < 0.75) continue;                       // testa e rosto livres
-    if ((sold || faz) && dir.y > 0.25) continue;                               // soldado: o capacete cobre o alto, os cachos escapam nos lados e na nuca
+    if ((sold || faz || oper) && dir.y > 0.25) continue;                               // soldado: o capacete cobre o alto, os cachos escapam nos lados e na nuca
     const m = new THREE.Mesh(cacho, preto);
     m.position.set(dir.x * tam.x * 0.47, dir.y * tam.y * 0.5, dir.z * tam.z * 0.55);
     m.scale.setScalar(0.8 + 0.4 * ((i * 7) % 5) / 4);
@@ -179,6 +179,21 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     fita.position.y = tam.y * 0.04; chap.add(fita);
     chap.position.set(cc.x, cc.y + tam.y * 0.36, cc.z - tam.z * 0.02); chap.rotation.x = -0.12;
     prender(cab, chap);
+  }
+  if (oper) {
+    // capacete de obra (vd043, guindaste): casco amarelo MAIOR que os cachos (lição vd030), crista no meio e aba na frente
+    const cap = new THREE.Group();
+    const amar = new THREE.MeshStandardMaterial({color: '#ffcf1a', roughness: 0.45, metalness: 0.05});
+    const casco = new THREE.Mesh(new THREE.SphereGeometry(0.5, 24, 14, 0, Math.PI * 2, 0, Math.PI * 0.5), amar);
+    casco.scale.set(tam.x * 1.16, tam.y * 0.92, tam.z * 1.2); cap.add(casco);
+    const crista = new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.06, 8, 24, Math.PI), amar);
+    crista.rotation.y = Math.PI / 2; crista.scale.set(tam.z * 1.2, tam.y * 0.92, tam.x * 0.4); cap.add(crista);
+    const aba = new THREE.Mesh(new THREE.CylinderGeometry(tam.x * 0.62, tam.x * 0.64, tam.y * 0.035, 28, 1, false, -Math.PI * 0.42, Math.PI * 0.84), amar);
+    aba.position.set(0, tam.y * 0.01, tam.z * 0.06); aba.scale.set(1, 1, 1.25); cap.add(aba);
+    const borda = new THREE.Mesh(new THREE.CylinderGeometry(tam.x * 0.585, tam.x * 0.585, tam.y * 0.05, 28, 1, true), amar);
+    borda.scale.set(1, 1, 1.03); cap.add(borda);
+    cap.position.set(cc.x, cc.y + tam.y * 0.1, cc.z - tam.z * 0.02);
+    prender(cab, cap);
   }
   // barba e bigode pretos (iguais ao logo): cachinhos na parte de baixo e nos lados do rosto
   const barba = new THREE.Group();
