@@ -18,7 +18,7 @@
  ],
  "musica": "jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3",
  "cta": {
-  "em": "inscreve",
+  "em": "primeiro",
   "texto": "🔔 SE INSCREVE"
  },
  "cta_tipo": "elogio",
@@ -352,7 +352,8 @@
      "em": "Aqui",
      "no_clipe": 1.3
     }
-   ]
+   ],
+   "legenda_y": 1250
   },
   {
    "som_original": false,
