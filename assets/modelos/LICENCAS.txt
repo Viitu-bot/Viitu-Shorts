@@ -11,3 +11,4 @@ Modelos 3D usados nas animações (crédito na descrição do vídeo que usar):
 - mig25.glb — "Mig25", manilov.ap (Sketchfab, CC BY 4.0). Crédito: "Modelo 3D MiG-25: manilov.ap (CC BY)".
 trena.glb — "Tape Measure", Exact (Sketchfab, CC BY 4.0)
 - MarchaToy3D (engrenagens em código) + toy_car.glb já listado acima (antonmoek, CC BY)
+- cavalo.glb — "Horse Rigged(Game Ready)" by abhayexe — Sketchfab bc64f4ff7966474ca9bacd42fa73a754 — CC BY 4.0 (crédito na descrição). Usado no vd045 (soro do cavalo).

@@ -1150,5 +1150,85 @@
    "a scroll wheel tick",
    "a ratchet clicking"
   ]
+ },
+ "underwater_bubbles_deep.mp3|1797154890137182543|bubbles underwater": {
+  "verdict": "strong",
+  "z": 4.9,
+  "parece": [
+   "bubbles underwater",
+   "being underwater"
+  ]
+ },
+ "swish_pano.mp3|1797046659486237554|a cloth swish": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "cloth whipping through the air",
+   "an apple falling on grass"
+  ]
+ },
+ "water_splash_body.mp3|1797154890138781228|water splash": {
+  "verdict": "strong",
+  "z": 4.0,
+  "parece": [
+   "an object plunging into water",
+   "bubbles underwater"
+  ]
+ },
+ "underwater_bubbles.mp3|1797154890134998095|bubbles underwater": {
+  "verdict": "strong",
+  "z": 4.9,
+  "parece": [
+   "bubbles underwater",
+   "being underwater"
+  ]
+ },
+ "whoosh_grave.mp3|1797046659486237554|a deep whoosh": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "a deep cinematic whoosh",
+   "a sub bass drop"
+  ]
+ },
+ "gen_calm_sea_water_settling_gentle_quiet_ripple.mp3|1797046659470237553|calm water ripple": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "water splashing",
+   "an object plunging into water"
+  ]
+ },
+ "hit_enfase.mp3|1797046659478237554|a cinematic impact hit": {
+  "verdict": "no match",
+  "z": 0.5,
+  "parece": [
+   "a punchy kick drum pattern",
+   "a kick drum"
+  ]
+ },
+ "gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3|1797046659470237553|a crisp ding": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "a glass ting",
+   "a triangle hit"
+  ]
+ },
+ "cc0_impact_fs-222517-dramatic-hit.ogg|1797046659462237553|a dramatic impact hit": {
+  "verdict": "strong",
+  "z": 3.7,
+  "parece": [
+   "a cinematic hit with a long tail",
+   "a deep cinematic boom"
+  ]
+ },
+ "gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3|1797046659470237553|a glass ting": {
+  "verdict": "strong",
+  "z": 4.2,
+  "parece": [
+   "a glass ting",
+   "a triangle hit"
+  ]
  }
 }

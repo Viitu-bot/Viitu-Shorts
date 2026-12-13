@@ -32,11 +32,11 @@
    "revisao": "manual",
    "em": "Amarram",
    "clipe": "pexels_6617221.mp4",
-   "inicio": 2.4,
+   "inicio": 9.82,
    "_parte": "GANCHO",
    "_sensacao": "perigo",
    "_enquadramento": "CLOSE do ROSTO submerso soltando bolhas (centro = o rosto)",
-   "_funcao": "gancho real: homem debaixo d'água (Pexels)",
+   "_funcao": "gancho real: homem debaixo d'água, bolhas subindo (Pexels, trecho nítido 10 s)",
    "foley": "submerso",
    "alvo": [
     0.5,
@@ -53,7 +53,7 @@
      "db": -9,
      "dur": 1.4,
      "desc": "bubbles underwater",
-     "no_clipe": 3.0
+     "no_clipe": 10.1
     }
    ]
   },
@@ -133,13 +133,15 @@
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/underwater_bubbles_deep.mp3",
-      "db": -11,
+      "db": -14,
       "dur": 1.2,
       "desc": "bubbles underwater",
       "evento": "b1"
      }
     ]
-   }
+   },
+   "marca_erro": "x",
+   "marca_em": "debate"
   },
   {
    "som_original": false,
@@ -274,10 +276,10 @@
       "evento": "c2"
      },
      {
-      "arquivo": "biblioteca_sfx/01_gancho_impacto/hit_enfase.mp3",
-      "db": -11,
+      "arquivo": "biblioteca_sfx/01_gancho_impacto/cc0_impact_fs-222517-dramatic-hit.ogg",
+      "db": -12,
       "dur": 0.8,
-      "desc": "a cinematic impact hit",
+      "desc": "a dramatic impact hit",
       "evento": "b1"
      }
     ]
@@ -311,7 +313,7 @@
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
       "db": -13,
       "dur": 0.6,
-      "desc": "a crisp ding",
+      "desc": "a glass ting",
       "evento": "b0"
      }
     ]
@@ -335,6 +337,16 @@
    "zoom": [
     1.0,
     1.14
+   ],
+   "sfx_cena": [
+    {
+     "em": "inscreve",
+     "arquivo": "assets/sfx/underwater_bubbles.mp3",
+     "db": -12,
+     "dur": 1.2,
+     "desc": "bubbles underwater",
+     "no_clipe": 8.4
+    }
    ]
   }
  ]
