@@ -201,7 +201,8 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     } else {
       // B: por dentro, a privada nova de inox; ele aponta orgulhoso; o ponteiro desce pro fundo em "fundo"
       pPos = V(-0.75, ALT / 2, -0.45); pRotY = 1.2;
-      pose = {'RightArm': [-1.0, 0.6, -1.2], 'LeftArm': [-0.1, 0, 0.12], 'Head': [0.05, -0.35, 0]};
+      // vivo (nota 5b): o braço que aponta balança e a cabeça vai da privada pra câmera
+      pose = {'RightArm': [-1.0 + sh(0.35, 0) * 0.18, 0.6, -1.2 + sh(0.35, 1) * 0.12], 'LeftArm': [-0.1, 0, 0.12 + sh(0.25, 2) * 0.1], 'Head': [0.05 + sh(0.3, 1) * 0.06, -0.35 + sh(0.2, 0) * 0.25, sh(0.22, 3) * 0.06]};
       ponteiro = interpolate(f, [tb - 6, tb + 10], [0, 1], {...cl, easing: Easing.out(Easing.back(1.4))});
       const k = interpolate(f, [c2, dur], [0, 1], suave);
       cam = V(0.3 - k * 0.1, 1.4, 3.6 - k * 0.35); alvo = V(-0.08, 0.85, -0.8); fov = 52 - k * 3;
