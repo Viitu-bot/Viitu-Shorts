@@ -1,0 +1,316 @@
+{
+ "_versao": "v1 automático 13/12: gancho real (cela com preso de laranja, Pexels) + 3D celatoy3d (fresta, janela, perdido, palpite, moveis) + foto real da Supermax (Commons); CTA elogio no preso da grade; loop na cela do gancho",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "janela",
+  "dez",
+  "centímetros",
+  "propósito",
+  "Supermax",
+  "céu",
+  "telhado",
+  "prédio",
+  "fugir",
+  "concreto"
+ ],
+ "musica": "jogo_antigo/misterio/masmorra_kevin_macleod.mp3",
+ "cta": {
+  "em": "inscreve",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português; dono pediu o lote no automático",
+ "creditos_descricao": "Vídeos (Pexels): RDNE Stock project, Ron Lach. Foto: Federal Bureau of Prisons (domínio público, Wikimedia Commons). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Cela 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"8bit Dungeon Level\" Kevin MacLeod (incompetech.com), CC BY 4.0.",
+ "excecao_dono": {
+  "3d_intercalado": "3D no meio em bloco (janela, perdido, palpite, moveis): não existe imagem livre de dentro da cela do ADX",
+  "loop_visual": "dono 13/12: último clipe = mesmo clipe do gancho, termina onde o vídeo começa"
+ },
+ "cenas": [
+  {
+   "em": "A",
+   "clipe": "pexels_6125105.mp4",
+   "inicio": 2.0,
+   "alvo": [
+    0.45,
+    0.3
+   ],
+   "zoom": [
+    1.12,
+    1.3
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "estranheza",
+   "_funcao": "gancho real: a cela com o preso de laranja e a janela no alto (Pexels)",
+   "_enquadramento": "AÇÃO: o preso de macacão laranja lendo na cela, a janela gradeada no alto (centro = a janela e o preso)",
+   "foley": "caverna",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_steel_prison_door_slamming_shut_with_an_ec.mp3",
+     "db": -12,
+     "dur": 1.2,
+     "desc": "a heavy metal door slamming",
+     "em": "A",
+     "no_clipe": 2.05
+    }
+   ],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "dez",
+   "animacao": {
+    "nome": "celatoy3d",
+    "fase": "fresta",
+    "eventos": {
+     "b0": "dez"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a tick",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "pexels_10472898.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "3D: a fresta da janela de perto, a régua amarela mede 10 CM; o preso (personagem do canal, de laranja) olha pra cima",
+   "_enquadramento": "AÇÃO: o preso olhando a fresta estreita no alto da parede (centro = a fresta com a régua)",
+   "foley": "caverna",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "É",
+   "clipe": "commons_adx_florence.jpg",
+   "inicio": 0,
+   "layout": "inteiro",
+   "alvo": [
+    0.4,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "realidade",
+   "_funcao": "prova real: a Supermax de Florence, Colorado (foto oficial, domínio público)",
+   "_enquadramento": "AÇÃO: a fachada de tijolo da Supermax com a torre de vigia (centro = a torre e a entrada)",
+   "foley": "vento_alto",
+   "sfx_cena": [],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Pelo",
+   "animacao": {
+    "nome": "celatoy3d",
+    "fase": "janela",
+    "eventos": {
+     "b1": "céu"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/05_ambiencia/vento_alto.mp3",
+      "db": -12,
+      "dur": 1.2,
+      "desc": "a gust of wind rushing past",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_10472898.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D: a câmera atravessa a fresta e só aparece céu e a quina de um telhado (balão CÉU E TELHADO)",
+   "_enquadramento": "AÇÃO: a câmera passa pela fresta e mostra o céu e o telhado (centro = a fresta)",
+   "foley": "caverna",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Sem",
+   "animacao": {
+    "nome": "celatoy3d",
+    "fase": "perdido",
+    "eventos": {
+     "b0": "prédio",
+     "b1": "onde"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
+      "db": -14,
+      "dur": 0.6,
+      "desc": "a metallic ding",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_10472898.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "confusão",
+   "_funcao": "3D: o preso de frente; o prédio de brinquedo aparece riscado com X e somem as pistas; brotam ? e o balão ONDE ESTOU?",
+   "_enquadramento": "AÇÃO: o preso perdido de frente com o prédio riscado acima da cabeça (centro = o rosto)",
+   "foley": "caverna",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "e",
+   "animacao": {
+    "nome": "celatoy3d",
+    "fase": "palpite",
+    "eventos": {
+     "b0": "fugir",
+     "b1": "palpite"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
+      "db": -12,
+      "dur": 1.0,
+      "desc": "footsteps on a hard floor",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3",
+      "db": -11,
+      "dur": 0.8,
+      "desc": "a heavy thud",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_10472898.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "humor",
+   "_funcao": "3D: o complexo de celas iguais visto do alto; o preso pula de cela em cela no chute e bate no muro (NO CHUTE?)",
+   "_enquadramento": "AÇÃO: o preso pulando entre as celas iguais até o muro (centro = o preso)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Mas",
+   "animacao": {
+    "nome": "celatoy3d",
+    "fase": "moveis",
+    "eventos": {
+     "b0": "cama",
+     "b1": "mesa",
+     "c2": "banco"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3",
+      "db": -10,
+      "dur": 0.8,
+      "desc": "a heavy thud",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "pexels_10472898.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "revelação",
+   "_funcao": "3D: a cela vista de cima sem teto; cama, mesa e banco brotam do chão, tudo de concreto (balão TUDO DE CONCRETO)",
+   "_enquadramento": "AÇÃO: a cama, a mesa e o banco subindo do chão da cela (centro = os móveis)",
+   "foley": "caverna",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Quem",
+   "clipe": "pexels_10475369.mp4",
+   "inicio": 9.5,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "CTA",
+   "_sensacao": "orgulho",
+   "_funcao": "CTA-elogio com a prova na tela: o preso na grade olhando de lado, pensando (Pexels)",
+   "_enquadramento": "AÇÃO: o preso segurando a grade e olhando de lado, calculando (centro = o rosto)",
+   "foley": "caverna",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/trava_metal_solta.mp3",
+     "db": -15,
+     "dur": 0.8,
+     "desc": "a metal latch",
+     "em": "Quem",
+     "no_clipe": 9.7
+    }
+   ],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Se",
+   "clipe": "pexels_6125105.mp4",
+   "inicio": 0.3,
+   "alvo": [
+    0.45,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "gancho de volta",
+   "_funcao": "loop visual: o último clipe termina no quadro em que o primeiro começa",
+   "_enquadramento": "AÇÃO: a mesma cela do gancho com o preso de laranja, 1,7 s antes do primeiro quadro (centro = a janela e o preso)",
+   "foley": "caverna",
+   "sfx_cena": [],
+   "som_original": false,
+   "revisao": "manual"
+  }
+ ]
+}

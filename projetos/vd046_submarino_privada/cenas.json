@@ -173,7 +173,12 @@
     ]
    },
    "marca_erro": "x",
-   "marca_em": "errou"
+   "marca_em": "alguém",
+   "marca_pos": [
+    850,
+    1000
+   ],
+   "legenda_y": 1250
   },
   {
    "som_original": false,

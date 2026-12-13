@@ -857,6 +857,8 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
     def y_legenda(f: int) -> int:
         """Legenda longe do ponto de atenção: sujeito na metade de cima → legenda embaixo."""
         seg = next((g for g in segs if g["f0"] <= f < g["f1"]), segs[-1])
+        if seg.get("legenda_y"):                 # override da cena (vd046: a legenda cobria a placa do painel)
+            return int(seg["legenda_y"])
         if seg.get("layout") == "inteiro":
             alvo = H / 2
         elif "_alvo_y_out" in seg:
@@ -917,7 +919,9 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
         if s.get("marca_erro") and ("me", s["em"]) not in vistos_g:
             vistos_g.add(("me", s["em"]))
             f = round(palavras[achar_palavra(palavras, s.get("marca_em", s["em"]), i0)]["inicio"] * FPS) + 3
-            plano["marcas_erro"].append({"f": f, "tipo": s["marca_erro"]})
+            # some no corte da cena (vd046: o X ficava por cima do rosto na cena seguinte) e pode ir no objeto ("marca_pos": [x, y])
+            plano["marcas_erro"].append({"f": f, "tipo": s["marca_erro"], "dur": max(12, min(45, s["f1"] - f)),
+                                         **({"pos": s["marca_pos"]} if s.get("marca_pos") else {})})
             som = "kit_errado_mito_0.mp3" if s["marca_erro"] == "x" else "kit_certo_resposta_0.mp3"
             if (pub / som).exists():
                 plano["sfx"].append({"f": f, "som": som, "vol": 0.5, "dur": 30})

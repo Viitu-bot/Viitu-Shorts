@@ -68,7 +68,7 @@ export type Plano = {
   cortes: number[]; impactos: number[]; tremidas?: number[]; duck?: number[]; duck_fx?: number[]; duck_assado?: boolean; foley?: {f0: number; f1: number; som: string; vol: number}[]; foley_mix?: boolean;
   kit?: Record<string, string[]>; mix?: Record<string, number>; visual?: Record<string, number | boolean>; sfx?: {f: number; som: string; vol?: number; dur?: number}[];
   animacoes?: {nome: string; fase: string; f0: number; f1: number; eventos: Record<string, number>; cortes?: {f: number; zoom: number; foco: number[]}[]}[]; cta: {f0: number; f1?: number | null; texto: string} | null;
-  marcas_erro?: {f: number; tipo: string}[]; contadores?: {f0: number; f1: number; de: number; ate: number; prefixo: string; sufixo: string}[];
+  marcas_erro?: {f: number; tipo: string; dur?: number; pos?: number[]}[]; contadores?: {f0: number; f1: number; de: number; ate: number; prefixo: string; sufixo: string}[];
 };
 
 const AMARELO = '#FFD400';
@@ -186,7 +186,7 @@ const PalavraNaTela: React.FC<{p: Palavra}> = ({p}) => {
 // ---------- chamada para se inscrever (final) ----------
 
 // X VERMELHO / ✔ VERDE (formatos.md §2): desenha em 6 quadros, dá um "pulo" e some em 1,5 s
-const MarcaErro: React.FC<{tipo: string}> = ({tipo}) => {
+const MarcaErro: React.FC<{tipo: string; pos?: number[]}> = ({tipo, pos}) => {
   const f = useCurrentFrame();
   const t = interpolate(f, [0, 6], [0, 1], {extrapolateRight: 'clamp'});
   const pulo = interpolate(f, [6, 10, 14], [1, 1.12, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
@@ -194,8 +194,8 @@ const MarcaErro: React.FC<{tipo: string}> = ({tipo}) => {
   const x = tipo === 'x';
   const cor = x ? '#ff2a2a' : '#2bd94f';
   return (
-    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: some}}>
-      <svg width={520} height={520} viewBox="0 0 100 100" style={{transform: `scale(${pulo})`, filter: 'drop-shadow(0 0 10px rgba(0,0,0,0.8))'}}>
+    <AbsoluteFill style={pos ? {opacity: some} : {alignItems: 'center', justifyContent: 'center', opacity: some}}>
+      <svg width={pos ? 300 : 520} height={pos ? 300 : 520} viewBox="0 0 100 100" style={{...(pos ? {position: 'absolute', left: pos[0] - 150, top: pos[1] - 150} : {}), transform: `scale(${pulo})`, filter: 'drop-shadow(0 0 10px rgba(0,0,0,0.8))'}}>
         {x ? (<>
           <line x1="18" y1="18" x2={18 + 64 * t} y2={18 + 64 * t} stroke={cor} strokeWidth="13" strokeLinecap="round" />
           <line x1="82" y1="18" x2={82 - 64 * Math.max(0, t * 1.6 - 0.6)} y2={18 + 64 * Math.max(0, t * 1.6 - 0.6)} stroke={cor} strokeWidth="13" strokeLinecap="round" />
@@ -414,7 +414,7 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
       ))}
 
       {(plano.marcas_erro ?? []).map((m, k) => (
-        <Sequence key={`me${k}`} from={m.f} durationInFrames={45}><MarcaErro tipo={m.tipo} /></Sequence>
+        <Sequence key={`me${k}`} from={m.f} durationInFrames={m.dur ?? 45}><MarcaErro tipo={m.tipo} pos={m.pos} /></Sequence>
       ))}
       {(plano.contadores ?? []).map((c, k) => (
         <Sequence key={`ct${k}`} from={c.f0} durationInFrames={Math.max(c.f1 - c.f0, 30)}><Contador de={c.de} ate={c.ate} prefixo={c.prefixo} sufixo={c.sufixo} /></Sequence>
