@@ -1,0 +1,32 @@
+# Decupagem vd046_submarino_privada — formato erro_perigo — música jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3
+1. 0.0-1.2s [GANCHO] "Uma" — pixabay_6772.mp4 @13.5s — gancho real: a descarga de todo dia girando (Pixabay) — sons: ['toilet_flush.mp3 @13.7s']
+2. 1.2-2.0s [GANCHO] "esse" — pixabay_200994.mp4 @1.0s — quebra de escala: da privada pro submarino (Pixabay) — sons: ['gen_ship_bow_pushing_through_sea_water_rushing_water.mp3 @1.2s']
+3. 2.0-5.8s [INÍCIO] "Em" — 3D submarinotoy3d — 3D: o submarino de brinquedo desliza no fundo do mar; por dentro, a privada nova e o ponteiro de profundidade descendo — sons: ['biblioteca_sfx/03_foley_textura/gen_underwater_muffled_rush_of_a_ship_moving_through_w.mp3', 'biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+4. 5.8-9.1s [INÍCIO] "pra" — 3D submarinotoy3d — 3D: o painel ORDEM 1→2→3 acende certo em verde; em 'errou' a válvula 3 gira primeiro e fica vermelha — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/03_foley_textura/braco_metal.mp3']
+5. 9.1-10.4s [MEIO] "Entrou" — 3D submarinotoy3d — 3D: o mar entra pela privada num jato, alarme vermelho, a câmera treme, ele leva as mãos à cabeça — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3']
+6. 10.4-14.7s [MEIO] "Mas embaixo" — 3D submarinotoy3d — 3D: corte do piso, a água cai nas baterias (faísca, círculo); depois sobe gás verde e ele tosse (GÁS!) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/arco_eletrico_estalo.mp3', 'biblioteca_sfx/03_foley_textura/water_drip.mp3', 'biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3']
+7. 14.7-18.0s [MEIO] "Tiveram" — 3D submarinotoy3d — 3D: o submarino emerge, o avião passa e a bomba levanta água; ele no bote vendo o submarino afundar de proa pra cima — sons: ['biblioteca_sfx/03_foley_textura/gen_sea_wave_swell_deep_water_surge.mp3', 'biblioteca_sfx/03_foley_textura/aviao_passa.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3']
+8. 18.0-20.9s [CTA] "Descarga" — pixabay_200993.mp4 @1.0s — CTA-elogio com a prova na tela: o submarino inteiro, antes da descarga (Pixabay) — sons: ['gen_ship_bow_pushing_through_sea_water_rushing_water.mp3 @1.3s']
+9. 20.9-22.6s [FINAL] "Se" — pixabay_205009.mp4 @5.0s — loop: o mar que engoliu o submarino puxa 'uma descarga afundou esse submarino' (Pixabay) — sons: ['gen_wave_crest_breaking_with_a_water_splash.mp3 @1.2s']
+
+## OUVIDO (earshot)
+✅ cena 1: toilet_flush.mp3 — pedido "a toilet flushing" → strong (z 4.5)
+✅ cena 2: gen_ship_bow_pushing_through_sea_water_rushing_water.mp3 — pedido "rushing water" → strong (z 4.4)
+✅ cena 3: gen_underwater_muffled_rush_of_a_ship_moving_through_w.mp3 — pedido "bubbles underwater" → strong (z 5.4)
+✅ cena 3: whoosh_rapido.mp3 — pedido "a quick whoosh" → strong (z 4.0)
+✅ cena 3: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 4: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 4: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 4: braco_metal.mp3 — pedido "a metal clank" → strong (z 3.1)
+✅ cena 5: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 5: gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3 — pedido "an object plunging into water" → strong (z 4.1)
+✅ cena 6: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 6: arco_eletrico_estalo.mp3 — pedido "electric sparks" → strong (z 3.9)
+✅ cena 6: water_drip.mp3 — pedido "pouring water" → strong (z 3.6)
+✅ cena 6: gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 — pedido "gas hissing" → strong (z 3.8)
+✅ cena 7: gen_sea_wave_swell_deep_water_surge.mp3 — pedido "ocean waves" → strong (z 3.2)
+✅ cena 7: aviao_passa.mp3 — pedido "a propeller plane passing overhead" → strong (z 3.0)
+✅ cena 7: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 7: underwater_bubbles.mp3 — pedido "bubbles underwater" → strong (z 4.9)
+✅ cena 8: gen_ship_bow_pushing_through_sea_water_rushing_water.mp3 — pedido "rushing water" → strong (z 4.4)
+✅ cena 9: gen_wave_crest_breaking_with_a_water_splash.mp3 — pedido "a big water splash" → strong (z 3.2)

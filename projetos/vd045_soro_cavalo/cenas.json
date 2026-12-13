@@ -1,5 +1,5 @@
 {
- "_versao": "v1 automático 13/12: gancho real Pexels (naja) + olho do cavalo; 3D sorotoy3d em bloco (extrai, injeta, dose, sangue, frascos); CTA crina real; loop cobra verde",
+ "_versao": "v1 automático 13/12: gancho real Pexels (naja) + olho do cavalo; 3D sorotoy3d em bloco (extrai, injeta, dose, sangue, frascos); CTA crina real; loop cobra verde | 13/12 revisão do dono: loop visual perfeito (último clipe = mesma naja 0,8→2,0 s, emenda no 1º quadro) e injeção com a agulha entrando no pescoço",
  "formato": "motivo_oculto",
  "impacto_em": [
   "Mas cada"
@@ -25,7 +25,8 @@
  "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
  "creditos_descricao": "Vídeos (Pexels): Thanzeena Husain, Barbara Olsen, Feyza Yıldırım, Peggy Anke. Cavalo 3D: \"Horse Rigged(Game Ready)\" by abhayexe (CC BY 4.0). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Laboratório 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"Castelo Assombrado\" Wolfgang_ (CC0).",
  "excecao_dono": {
-  "3d_intercalado": "não se aplica: 3D em bloco contínuo (extrai, injeta, dose, sangue, frascos); não existe vídeo livre da extração nem da sangria"
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (extrai, injeta, dose, sangue, frascos); não existe vídeo livre da extração nem da sangria",
+  "loop_visual": "dono 13/12: o último clipe tem que conectar com o primeiro (mesmo clipe, termina onde o vídeo começa); R6 compara segundos diferentes"
  },
  "cenas": [
   {
@@ -348,20 +349,20 @@
    "som_original": false,
    "revisao": "manual",
    "em": "Comenta",
-   "clipe": "pexels_10231672.mp4",
-   "inicio": 0.3,
+   "clipe": "pexels_35786469.mp4",
+   "inicio": 0.8,
    "_parte": "FINAL",
    "_sensacao": "alerta",
-   "_enquadramento": "AÇÃO: cobra verde deslizando na madeira (centro = a cabeça)",
-   "_funcao": "loop: outra cobra puxa o gancho 'Picada de cobra?' (Pexels)",
+   "_enquadramento": "AÇÃO: a MESMA naja do gancho, 1,2 s antes do quadro inicial (termina exatamente onde o vídeo começa: capuz aberto)",
+   "_funcao": "loop perfeito (dono 13/12): o último clipe termina no quadro em que o primeiro começa (naja de capuz aberto, pexels_35786469 @2.0)",
    "foley": "floresta_dia",
    "alvo": [
-    0.6,
-    0.55
+    0.42,
+    0.4
    ],
    "zoom": [
-    1.1,
-    1.25
+    1.12,
+    1.32
    ],
    "sfx_cena": [
     {
@@ -370,7 +371,7 @@
      "dur": 1.0,
      "desc": "a snake hissing",
      "em": "porque",
-     "no_clipe": 1.2
+     "no_clipe": 1.8
     }
    ]
   }

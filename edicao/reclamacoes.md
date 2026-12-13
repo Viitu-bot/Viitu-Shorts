@@ -107,3 +107,8 @@ O que aconteceu (palavras do dono, resumidas) → causa. A SOLUÇÃO não está 
 7. **Texto repetido**: o selo já mostrava o ano e a legenda repetiu. "Acontece com frequência." (Repete #24 número duplicado.)
 8. **Final e loop**: último clipe longo + começo com a MESMA cena = tempo demais na mesma imagem; e a cena era fraca para gancho. (Contradiz a "Estrutura de montagem padrão" deste arquivo: "LOOP = mesmo quadro do gancho".)
 Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os erros se REPETIRAM. Falta uma etapa de DIREÇÃO (cena, personagem, cenário) antes de construir, não mais regras soltas.
+
+## 13/12 (vd045 — dono: "diversos erros", revisar ANTES de mandar)
+- **Loop visual:** o último clipe não emendava no primeiro. Regra de conferência: o último quadro do vídeo tem que levar ao primeiro (mesmo clipe terminando onde o vídeo começa, ou ângulo equivalente do mesmo sujeito). R6 só barra o MESMO segundo, não o clipe igual.
+- **Ação não mostrada:** a seringa do vd045 acabava no ar, longe do pescoço do cavalo. Conferir na prancha que a ação da frase (injetar, furar, segurar) TOCA o objeto: agulha dentro da pele, mão no objeto.
+- **Conferência antes de entregar:** ver o vídeo inteiro (1 quadro a cada ~0,8 s) e perguntar, quadro a quadro: a imagem mostra o que a fala diz? O fim emenda no começo?

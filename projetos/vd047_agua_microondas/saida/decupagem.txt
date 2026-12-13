@@ -1,0 +1,28 @@
+# Decupagem vd047_agua_microondas — formato por_dentro — música jogo_antigo/misterio/pesadelo_spiderdave.mp3
+1. 0.0-2.3s [GANCHO] "Essa" — pixabay_22514.mp4 @0.3s — gancho real: o micro-ondas de todo dia, alguém em risco (Pixabay) — sons: ['microondas_zumbido.mp3 @0.8s']
+2. 2.3-3.5s [INÍCIO] "E" — pixabay_3595.mp4 @2.0s — a água parece inofensiva: nem tá fervendo (Pixabay) — sons: ['gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 @2.6s']
+3. 3.5-7.5s [INÍCIO] "No" — 3D microondastoy3d — 3D: a caneca gira no micro-ondas aceso, o termômetro passa de 100 em 'cem'; close na água parada sem bolha (SEM BOLHA) — sons: ['biblioteca_sfx/03_foley_textura/microondas_zumbido.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+4. 7.5-11.5s [MEIO] "Bolha" — 3D microondastoy3d — 3D: caneca cortada ao meio: no arranhão nascem bolhinhas (círculo); a caneca lisa fica sem nenhuma (LISA) — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3', 'biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+5. 11.5-15.4s [MEIO] "Mas é" — 3D microondastoy3d — 3D: a colher entra na caneca em 'mexer'; nasce tudo de uma vez e a água sobe num jorro, ele pula pra trás (VULCÃO!) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gota_agua.mp3', 'biblioteca_sfx/03_foley_textura/gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3', 'biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3']
+6. 15.4-18.0s [MEIO] "O truque" — 3D microondastoy3d — 3D: o palito de madeira cai na caneca; bolhinhas calmas sobem por ele; ele de joinha (DE BOA) — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/underwater_bubbles_deep.mp3']
+7. 18.0-20.2s [CTA] "Você" — pexels_34355146.mp4 @1.0s — CTA-pergunta com a prova na tela: bolha nascendo no fundo (Pexels) — sons: ['agua_fervendo.mp3 @1.6s']
+8. 20.2-21.6s [FINAL] "Comenta" — pixabay_42861.mp4 @2.0s — loop: o micro-ondas puxa 'essa água vai explodir na mão dela' (Pixabay) — sons: ['microondas_zumbido.mp3 @2.4s']
+
+## OUVIDO (earshot)
+✅ cena 1: microondas_zumbido.mp3 — pedido "a microwave oven humming" → strong (z 4.5)
+✅ cena 2: gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 — pedido "gas hissing" → strong (z 3.8)
+✅ cena 3: microondas_zumbido.mp3 — pedido "a microwave oven humming" → strong (z 4.5)
+✅ cena 3: gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 — pedido "a glass ting" → strong (z 4.2)
+✅ cena 3: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 4: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 4: underwater_bubbles.mp3 — pedido "bubbles underwater" → strong (z 4.9)
+✅ cena 4: whoosh_rapido.mp3 — pedido "a quick whoosh" → strong (z 4.0)
+✅ cena 4: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 5: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 5: gota_agua.mp3 — pedido "a water drop" → strong (z 3.9)
+✅ cena 5: gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3 — pedido "an object plunging into water" → strong (z 4.1)
+✅ cena 5: gen_wave_crest_breaking_with_a_water_splash.mp3 — pedido "a big water splash" → strong (z 3.2)
+✅ cena 6: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 6: underwater_bubbles_deep.mp3 — pedido "bubbles underwater" → strong (z 4.9)
+✅ cena 7: agua_fervendo.mp3 — pedido "water boiling" → strong (z 4.1)
+✅ cena 8: microondas_zumbido.mp3 — pedido "a microwave oven humming" → strong (z 4.5)

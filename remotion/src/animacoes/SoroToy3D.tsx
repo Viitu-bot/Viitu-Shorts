@@ -367,11 +367,11 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
     pose = {'RightArm': [-1.0, 0.6, -1.2], 'LeftArm': [-0.1, 0, 0.12], 'Head': [0.15, 0.3, 0]};
     const emp = interpolate(f, [ti, ti + 18], [1, 0.15], {...cl, easing: Easing.inOut(Easing.quad)});
     const entra = interpolate(f, [0, ti], [0.07, 0], {...cl, easing: Easing.out(Easing.quad)});
-    const P = V(BX + 0.78, 1.2, -0.2);
+    const P = V(BX + 0.5, 1.12, -0.3);
     serMao = {P, entra, cheio: emp};
     cabCav = sh(0.12, 0) * 0.04;
     const k = interpolate(f, [0, dur], [0, 1], suave);
-    cam = V(BX + 1.3 - k * 0.2, 1.45, 3.3 - k * 0.5); alvo = V(BX + 0.4, 1.1, -0.1); fov = 48 - k * 5;
+    cam = V(BX + 1.0 - k * 0.1, 1.4, 2.7 - k * 0.4); alvo = V(BX + 0.5, 1.12, -0.2); fov = 44 - k * 4;
     circulo = {w: P, f0: ti + 2};
   } else if (fase === 'dose') {
     const tm = e('b0', 12), tsu = e('b1', Math.round(dur * 0.75));
