@@ -260,7 +260,8 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
   let carga: 'nada' | 'balde' | 'peso' = 'nada';
   let cam = V(4, 0.5, 6), alvo = V(0, 0.4, 0), fov = 40, roll = 0;
   let luz = 1; let fria = 0;
-  let pose: Pose = {'RightArm': [-1.45 + sh * 0.04, 0.3, -0.35], 'RightForeArm': [-1.1, 0, 0], 'LeftArm': [-0.15, 0, 0.12], 'Head': [0.05, 0, 0]};
+  const gole = Math.max(0, Math.sin(f * 0.13));        // o operador dá goles no cafezinho (vivo mesmo com a câmera parada)
+  let pose: Pose = {'RightArm': [-1.3 - gole * 0.45, 0.3, -0.35], 'RightForeArm': [-0.9 - gole * 0.6, 0, 0], 'LeftArm': [-0.15, 0, 0.12], 'Head': [0.05 - gole * 0.18, 0, 0]};
   let persRot = 0.25;
   let mostraXic = true;
   const baloes: Balao[] = [];
@@ -273,7 +274,7 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
   if (fase === 'macaco') {
     const tb = e('b1', Math.round(dur * 0.6));
     lift = interpolate(f, [tb, tb + 36], [0, SH], suave);
-    gaiolaBrilho = interpolate(f, [e('b0', 10), e('b0', 10) + 6, e('b0', 10) + 30], [0, 0.55, 0.25], cl);
+    gaiolaBrilho = interpolate(f, [e('b0', 10), e('b0', 10) + 6, e('b0', 10) + 30], [0, 0.55, 0.25], cl) * (f > e('b0', 10) + 30 ? 1 + 0.4 * Math.sin(f * 0.35) : 1);
     macacoBrilho = interpolate(f, [tb - 4, tb + 6, tb + 36, tb + 50], [0, 0.6, 0.6, 0.15], cl);
     if (f < c2) {
       const k = interpolate(f, [0, c2], [0, 1], suave);

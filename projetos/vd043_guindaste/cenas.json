@@ -155,7 +155,12 @@
       "evento": "b1"
      }
     ]
-   }
+   },
+   "alvo": [
+    0.5,
+    0.3
+   ],
+   "_legenda": "embaixo: o rosto do operador e a placa ficam no alto do quadro"
   },
   {
    "som_original": false,
@@ -299,7 +304,12 @@
       "evento": "b1"
      }
     ]
-   }
+   },
+   "alvo": [
+    0.5,
+    0.3
+   ],
+   "_legenda": "embaixo: o rosto do operador e a placa ficam no alto do quadro"
   },
   {
    "som_original": false,
