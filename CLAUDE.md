@@ -46,6 +46,9 @@ Roteiro = história com início, meio e fim, escrita JÁ para ~20–25 s (nunca 
 ## Sem pedir permissão (dono 05/12)
 Daqui pra frente o dono NÃO manda mensagem pedindo nada a ninguém. Só entram imagens que dispensam permissão: Pexels/Pixabay, Commons/domínio público (NASA, forças armadas oficiais), CC com crédito, 3D nosso. NADA de clipe de TikTok/X de terceiro sem licença (o vd031 foi o último). Tema sem imagem livre boa vira 3D ou é guardado; `/tema` já checa isso.
 
+## Analista de tema + calendário (dono 13/12, BÍBLIA §0h)
+Tema validado não basta: tem que ser UAU. O `/tema` passa cada candidato primeiro pela nota UAU (5 perguntas: "mentira!", gente em jogo, perto da vida/absurdo, vontade de mandar, assunto forte no canal) e só depois olha prova gringa e busca. 1 vídeo/dia até 31/12, 2/dia a partir de 01/01/2027. Agendamento pelo vidIQ conectado aqui, sempre com o "pode" do dono.
+
 ## Retenção (dono 26/11 — caiu de 76–80% para 58%)
 Gancho nos primeiros 2 s + psicologia da retenção em todo o vídeo. **B-roll nunca sem o storyboard** de
 `edicao/retencao_storyboard.md` (§0 Diretor de Retenção Visual: 1º quadro = anomalia/perigo/ação no meio; quebra de

@@ -162,3 +162,23 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
   quadro do frame 0"; trava R6 invertida). Motivo: #41.8 ("demora demais na mesma imagem").
 - **Marca do canal:** "Viitu Shorts" aparece uma vez por vídeo, onde faz sentido na cena (placa, quadro, boné de
   atendente, porta do caminhão).
+
+## §0h. ANALISTA DE TEMA (NOTA UAU) + CALENDÁRIO 1→2 POR DIA (dono 13/12, "sim" no chat depois do /conselho `dados/conselho/2026-12-13_0833_*`)
+- **Por quê (dono):** "o vídeo do guindaste ficou bom… o tema pode estar validado, mas não é um tema uau. É um guindaste.
+  A gente precisa de um viés para escolher o tema como um analista."
+- **Nota UAU vem PRIMEIRO no `/tema`**, antes da prova gringa e da busca BR. 5 perguntas: (1) alguém diz "mentira!" ou
+  "sério?" na 1ª frase? (2) tem gente em jogo nos 2 primeiros segundos (vida, corpo, dinheiro, vergonha)? (3) é perto da
+  vida de quem assiste, ou absurdo de ver? (4) dá vontade de mandar pra alguém ("olha isso")? (5) o assunto vai bem no
+  NOSSO canal (Studio 03/12, mediana 11 h, IA do Studio sem print: pessoa no limite 6.646 · natureza/sobrevivência 3.620
+  · objeto de casa 3.243 · guerra/avião 2.838 · obra/engenharia 1.665 · carro 1.304)?
+- **Assunto fraco no canal** (obra/engenharia, carro) só entra com PESSOA em risco ou flagrante; máquina/estrutura
+  sozinha vai pro fim da fila, mesmo validada.
+- **Prova lá de fora vinda de canal de animação 3D** (ex.: MechWorks 3D) prova o FORMATO, não que o ASSUNTO pega no
+  público BR: vale como desempate, não como motivo.
+- **Princípio, não nota de corte** (o conselho propôs "≥ 8/10" e bloqueio por mediana < 2 mil: rejeitado, número
+  inventado e regra engessada). O `/tema` mostra as 5 respostas de cada tema; tema sem "uau" não é recomendado.
+- Substitui a "PRIORIDADE de processo" do §5 quando conflitar: processo só entra se tiver momento uau.
+- **Calendário (dono 13/12):** 1 vídeo por dia até 31/12 (o vd043 guindaste é o de 19/12); **2 por dia a partir de
+  01/01/2027**. O 2º horário ainda vai ser decidido (pico do público no Studio: 12–13 h e 18–21 h).
+- **Agendamento (dono 13/12):** pelo vidIQ conectado aqui (canal @viitushorts): o Claude monta o post (vídeo, título,
+  descrição, capa, horário), o dono aprova no chat e o Claude agenda. Nada vai pro canal sem o "pode" do dono.

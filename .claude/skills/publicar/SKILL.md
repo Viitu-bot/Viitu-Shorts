@@ -8,7 +8,11 @@ description: Prepara a publicação do Short pronto — título, descrição com
 ## REGRA DO DONO 05/12 — o /publicar NÃO entrega de novo
 O pacote (vídeo + capa + kit) sai junto no fim do `/editar` (quando a entrega fica LIBERADA). O `/publicar` NÃO reenvia nada: ele só REGISTRA que o vídeo foi feito/publicado (memória do canal): adiciona em `dados/temas_feitos.md` (tema, projeto, data/horário), confere `viitu.direitos`, apaga `projetos/<p>/clipes` depois de publicado, commit + push e diz o próximo comando (`/tema`). Só mostra de novo título/descrição/horário se o dono pedir.
 
-O dono agenda no app do YouTube Studio (upload pela API trava em privado sem auditoria).
+**AGENDAR PELO vidIQ (dono 13/12, BÍBLIA §0h):** o canal @viitushorts está conectado ao vidIQ aqui. Fluxo: `vidiq_video_upload`
+(localFile do mp4) → `vidiq_upload_image` (capa) → `vidiq_social_post_draft_create` (YouTube: título, descrição do kit,
+tags, `publishAt` com fuso -03:00, `privacyStatus` "public", capa) → mostrar o rascunho ao dono → só com o "pode" dele
+`vidiq_social_post_publish`. O comentário fixado e a trivia da Comunidade continuam manuais no app. Se o vidIQ falhar ou o
+vídeo travar em privado, o dono agenda no app do YouTube Studio como antes.
 
 ## 1. Título
 - **Busca do YouTube (dono 01/12):** se o tema veio de uma busca real (`viitu.buscas_yt`), o título e a 1ª linha da descrição usam a FRASE BUSCADA (ex.: "Por que o navio não afunda?").
