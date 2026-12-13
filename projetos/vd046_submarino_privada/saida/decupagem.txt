@@ -7,7 +7,7 @@
 6. 10.4-14.7s [MEIO] "Mas embaixo" — 3D submarinotoy3d — 3D: corte do piso, a água cai nas baterias (faísca, círculo); depois sobe gás verde e ele tosse (GÁS!) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/arco_eletrico_estalo.mp3', 'biblioteca_sfx/03_foley_textura/water_drip.mp3', 'biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3']
 7. 14.7-18.0s [MEIO] "Tiveram" — 3D submarinotoy3d — 3D: o submarino emerge, o avião passa e a bomba levanta água; ele no bote vendo o submarino afundar de proa pra cima — sons: ['biblioteca_sfx/03_foley_textura/gen_sea_wave_swell_deep_water_surge.mp3', 'biblioteca_sfx/03_foley_textura/aviao_passa.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3']
 8. 18.0-20.9s [CTA] "Descarga" — pixabay_200993.mp4 @1.0s — CTA-elogio com a prova na tela: o submarino inteiro, antes da descarga (Pixabay) — sons: ['gen_ship_bow_pushing_through_sea_water_rushing_water.mp3 @1.3s']
-9. 20.9-22.6s [FINAL] "Se" — pixabay_205009.mp4 @5.0s — loop: o mar que engoliu o submarino puxa 'uma descarga afundou esse submarino' (Pixabay) — sons: ['gen_wave_crest_breaking_with_a_water_splash.mp3 @1.2s']
+9. 20.9-22.6s [FINAL] "Se" — pixabay_6772.mp4 @12.2s — loop visual: o último clipe termina no quadro em que o primeiro começa — sons: ['gen_wave_crest_breaking_with_a_water_splash.mp3 @12.8s']
 
 ## OUVIDO (earshot)
 ✅ cena 1: toilet_flush.mp3 — pedido "a toilet flushing" → strong (z 4.5)
