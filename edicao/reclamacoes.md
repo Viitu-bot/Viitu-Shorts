@@ -96,13 +96,14 @@ Camadas eram cascas translúcidas, personagem flutuando, balões sumiam rápido 
 ## #40 — vd029 v2: personagem estático, roupa mal-feita, gota colada (dono 02/12)
 Personagem parado, roupa de bolas gigantes, gota por cima do rosto, texto "não esquenta, e segura" (certo: "mas segura"). Regras: (1) personagem SEMPRE com vida (respira, treme, bate os pés, esfrega as mãos, pula quando algo entra) — `vida()` em FrioToy3D; (2) roupa/objeto com medidas do modelo (ossos), acolchoado, acessórios (RoupaFrio.tsx); (3) suor/gota presa no osso da cabeça e escorrendo pela superfície do rosto (`criarGota`); (4) FILTRO DA ANIMAÇÃO `python3 -m viitu.animacao_nota <p>` (vazia · câmera viva · personagem vivo · balões+som, ≥ 75 e nenhum viés zerado) roda dentro do `pipeline previa`; (5) roteiro: conectivo certo entre ideias opostas ("não X, MAS Y").
 
-## #41 — 13/12: direção de cena e de arte (dono, reclamações do último vídeo, viram regra para TODOS)
-Regras firmes, não engessadas (se a história pedir outra coisa, mostrar ao dono antes):
-1. **Círculo/seta vermelha só para guiar o olho** num detalhe pequeno. Se a ação já ocupa a tela, não entra.
-2. **Nada flutuando:** personagem, bicho e objeto com apoio visível (chão, poleiro, mesa). O cenário conta a história do lugar e tem um personagem que reage (humor de sátira/meme, "cara de" quem ele é).
-3. **Identidade do canal:** o nome "Viitu Shorts" aparece em algum momento de cada vídeo, num lugar natural do cenário (placa, quadro, papel), nunca em acessório que deforma (boné).
-4. **Troca de tela/estado:** sincronizada com a palavra e com transição limpa; sem marcação repetida.
-5. **Progressão de câmera numa sequência:** de dentro (o detalhe/mecanismo) → afasta (o objeto inteiro) → ponto de vista do objeto (a chegada). Uma ideia, três planos, sem repetir enquadramento.
-6. **Personagem sem bug:** cabeça, capacete, chapéu e acessórios conferidos em sequência (4 quadros), não só no still. Cenário interno = sala com fundo que conta algo (quadro de referências, mapa, fotos), nunca parede vazia.
-7. **Texto não se repete:** se o selo/placa já mostra o ano/número, a legenda não repete. Vale para toda informação escrita.
-8. **Loop:** último clipe ≤ 1,5 s e o 1º quadro do vídeo NÃO é a mesma imagem do fim; o gancho usa o quadro mais forte do vídeo, nunca uma cena morna de cenário.
+## #41 — 13/12, último vídeo 100% 3D (dono): "falta muito do diretor"
+O que aconteceu (palavras do dono, resumidas) → causa. A SOLUÇÃO não está aqui: vai para o /conselho e vira PRINCÍPIO com porquê e exceção, nunca regra fixa (dono 13/12: "você está ditando regras fixas").
+1. **Círculo vermelho sem função**: a ação já tomava a cena toda. Ele serve para guiar o olho, não para enfeitar. (Repete #22: marcação mal pensada.)
+2. **Bicho flutuando + cenário ruim**: faltou o lugar da história (ex. pedido: gaiola com tablet dentro e o cientista sentado do lado de fora, com "cara de" cientista, tom de sátira/meme). (Repete #39 "flutuando" e #36 "sem ambiente".)
+3. **Boné bugado com o nome do canal**: o nome entrou forçado e o acessório deformou. O boné em si pode (atendente, caminhoneiro); o que o dono quer é o canal aparecer em algum momento de cada vídeo, num lugar que faça sentido, para criar identidade.
+4. **Troca de tela feia e fora do tempo**, e o círculo voltou sem necessidade.
+5. **Sequência sem progressão de câmera**: o dono descreveu como queria (dentro → afasta → ponto de vista). Lição geral: uma ideia contada em planos que avançam, não um plano só.
+6. **Cabeça/capacete dos soldados bugados + cenário feio**: pedido: sala com um quadro de referências atrás. (Repete #40 "roupa mal-feita" e o diário vd030 "capacete menor que o cabelo".)
+7. **Texto repetido**: o selo já mostrava o ano e a legenda repetiu. "Acontece com frequência." (Repete #24 número duplicado.)
+8. **Final e loop**: último clipe longo + começo com a MESMA cena = tempo demais na mesma imagem; e a cena era fraca para gancho. (Contradiz a "Estrutura de montagem padrão" deste arquivo: "LOOP = mesmo quadro do gancho".)
+Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os erros se REPETIRAM. Falta uma etapa de DIREÇÃO (cena, personagem, cenário) antes de construir, não mais regras soltas.
