@@ -75,8 +75,7 @@ aval do dono). Não renderizar planta reprovada.
 - Sem CTA explícito por padrão (os canais usam o loop); sem sons de meme.
 
 ## 2b. Regras de montagem (cobradas pelo dono)
-- **Loop perfeito:** a última cena é o MESMO quadro do frame 0 (copie a cena 1 com `"em": "<última palavra>"`,
-  `"zoom": [1.0, 1.0]`). O flash do frame 0 esconde a emenda.
+- **Loop (dono 13/12, #41):** o loop é da FALA (a última frase emenda no gancho); a imagem do fim NÃO repete o quadro do começo (dono 13/12, #41: "demora demais na mesma imagem") — mostra outro momento/ângulo que puxa o gancho. Trava R6 barra o quadro idêntico.
 - **No máximo 2 cenas por arquivo de clipe, curto ou longo** (trava R1). Faltou imagem? Buscar outra fonte (/clipes 0b).
 - **Clipe reaproveitado** (mesmo clipe em 2 cenas): na 2ª vez `"reverso": true` (toca ao contrário = continuação).
 - **Cena longa que o editor divide** (> 2 s) com movimento cíclico (hélice, roda, água): `"bumerangue": true` — a 2ª

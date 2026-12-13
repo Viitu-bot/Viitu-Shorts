@@ -13,6 +13,8 @@ Base: 40–53% dos vídeos dos canais do nicho têm animação; inserções de 1
 
 **Sempre 3D, nunca 2D** (dono: a animação 2D do mapa ficou simples; o 3D é o padrão do canal).
 
+**DONO 13/12 — o 3D segue o MAPA DE DIREÇÃO (`projetos/<p>/direcao.md`, `/direcao`):** personagem (cara de quem é, apoio, acessório conferido em movimento), lugar e fundo, câmera e onde aparece "Viitu Shorts". Princípios em `edicao/direcao_criativa.md`. Depois da prévia: `/direcao --prancha`.
+
 ## Padrão de uso
 - Narrativa: clipe real (gancho/contexto) → **3D explica em UM bloco contínuo** → clipe real como prova/virada.
   NUNCA intercalar clipe real dentro da explicação (dono, vd009 18/11: "o 3D foi cortado pelas imagens reais no meio

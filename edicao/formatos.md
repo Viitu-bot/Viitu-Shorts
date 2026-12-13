@@ -31,7 +31,7 @@ sáb motivo oculto · dom recorde/história · o tiro curto entra em qualquer di
 | Ação na tela (cai, bate, encaixa, liga) | corte NA ação, câmera lenta se satisfatório | som da AÇÃO (o que aparece, não genérico) | se não existe som real convincente, deixa só a trilha |
 | Pessoa citada | a pessoa real | — | nunca 3D para pessoa |
 | CTA interativo | **botão SE INSCREVE** (`"cta"`) | pop + clique | obrigatório, frase nascida do acontecimento |
-| Loop | mesmo quadro do frame 0 | trilha sobe, sem silêncio | sempre |
+| Loop | outro momento que puxa o gancho (nunca o mesmo quadro — dono 13/12) | trilha sobe, sem silêncio | sempre |
 Densidade: 1 estímulo visual a cada 2–3 s; nunca 2 efeitos grandes a menos de 1 s; o meio respira para a virada bater.
 
 ## 3. Trilha por formato (pesquisa de 43 Shorts — biblioteca_sons.md)

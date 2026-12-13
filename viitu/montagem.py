@@ -4,7 +4,7 @@ Cada regra aqui nasceu de uma reclamação real (catálogo completo: edicao/recl
 palavras.json (tempos reais da voz) e os arquivos dos clipes. Com qualquer ❌ o editor NÃO monta o vídeo.
 
   R1 REPETIÇÃO   cada arquivo de clipe entra em no máximo 2 cenas (curto ou longo, tanto faz: o dono vê o mesmo
-                 avião/cenário e sente repetição). Exceção: a última cena (loop) copia a primeira. Variedade mínima:
+                 avião/cenário e sente repetição). Exceção: a última cena pode voltar ao clipe do gancho em OUTRO momento (loop). Variedade mínima:
                  fontes diferentes ≥ 60% das cenas reais.
   R2 3D EM BLOCO o 3D é a EXPLICAÇÃO: um bloco contínuo só (nenhum clipe real no meio), de 4 s a 45% do vídeo.
                  Clipe real vem ANTES (gancho/contexto) e DEPOIS (prova/virada), nunca cortando o 3D.
@@ -12,7 +12,7 @@ palavras.json (tempos reais da voz) e os arquivos dos clipes. Com qualquer ❌ o
   R4 QUALIDADE   todo clipe real ≥ 720 px no lado menor, nítido (cena lisa de verdade, ≥ 12: "suave_ok") e com movimento; < 720p só com
                  "baixa_res_ok": "<motivo>" e nunca no gancho.
   R5 FOTO        no máximo 2 fotos, nunca no gancho, nunca seguidas.
-  R6 LOOP        a última cena é o mesmo clipe e o mesmo segundo da primeira.
+  R6 LOOP        a última cena NÃO repete o quadro da primeira (mesmo clipe e mesmo segundo) — dono 13/12, #41.
   R8 SOM         sound design é parte da planta, não enfeite: todo bloco 3D tem sfx amarrado a CADA evento + entrada;
                  o gancho tem som de AÇÃO; nas outras cenas, só quando o som certo EXISTE (BÍBLIA §4); há virada
                  (impacto_em → riser/vácuo/boom) e música definida. Dono (18/11): "parece que só pôs um em cima do outro".
@@ -285,8 +285,9 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
         erros.append("R5 FOTOS SEGUIDAS: duas fotos em sequência parecem slide.")
 
     # R6 loop
-    if not loop_ok or abs(cenas[ultima].get("inicio", 0) - cenas[0].get("inicio", 0)) > 0.3:
-        erros.append("R6 LOOP: a última cena precisa ser o mesmo clipe e o mesmo segundo da primeira.")
+    # (antes de 13/12 esta trava OBRIGAVA o fim a repetir o quadro do gancho; o dono reclamou: "demora demais na mesma imagem")
+    if ultima > 0 and loop_ok and abs(cenas[ultima].get("inicio", 0) - cenas[0].get("inicio", 0)) <= 0.3:
+        erros.append("R6 LOOP: a última cena repete o MESMO quadro do gancho; o loop é da fala — mostre outro momento/ângulo que puxe o começo.")
 
     # R8 som
     for k in idx3d:

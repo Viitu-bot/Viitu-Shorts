@@ -151,3 +151,14 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
 - **Trava R19** (`viitu.montagem`, vd025+): barra 3D sem modelo real, sem céu HDRI ou com gente de cápsula.
   Sem modelo bom disponível → o Claude PERGUNTA no chat; com o "ok" do dono: `"3d_primitivo_autorizado": "<motivo>"`.
 
+## §0g. DIREÇÃO CRIATIVA + LOOP SEM IMAGEM REPETIDA (dono 13/12, decidido no chat depois do /conselho `dados/conselho/2026-12-13_0625_*`)
+- **3 diretores, 1 mapa:** depois do roteiro aprovado, os diretores de Cena, Arte de personagens e Arte de cenário e
+  cena pensam cada cena (2–3 ideias, escolhem a mais forte) e entregam UM mapa para o dono aprovar (`/direcao`). Depois
+  da prévia, os 3 conferem a prancha antes do dono. Princípios em `edicao/direcao_criativa.md`: cada um com porquê,
+  pergunta e quando quebrar. NÃO são regras fixas (dono: "você está ditando regras fixas").
+- **Estilo misto, o tema decide:** vídeo real livre no gancho/prova quando existe imagem boa; 3D na explicação;
+  100% 3D só quando não há imagem livre.
+- **Loop:** a última FALA emenda no gancho; a última IMAGEM não repete o quadro do começo (substitui "loop = mesmo
+  quadro do frame 0"; trava R6 invertida). Motivo: #41.8 ("demora demais na mesma imagem").
+- **Marca do canal:** "Viitu Shorts" aparece uma vez por vídeo, onde faz sentido na cena (placa, quadro, boné de
+  atendente, porta do caminhão).

@@ -75,7 +75,7 @@ def revisar(projeto: str) -> bool:
         inicios.append(0 if not inicios else round(palavras[i]["inicio"] * FPS))
 
     # repetição = o MESMO trecho do mesmo clipe (inícios a menos de 3 s); trechos diferentes de um
-    # clipe rico não são repetição. Exceção: a última cena pode repetir a primeira (loop).
+    # clipe rico não são repetição. A última cena pode voltar ao clipe do gancho em outro momento (o quadro idêntico é barrado pela R6).
     vistos = []
     for j, c in enumerate(cenas):
         t = c.get("inicio", 0)
@@ -85,7 +85,7 @@ def revisar(projeto: str) -> bool:
             # foto: o "trecho" é o enquadramento; outro foco/zoom = outra imagem (máx. 2 usos por foto)
             t = (tuple(c.get("foco", [])), tuple(c.get("zoom", [])))
             usos = sum(1 for o in cenas[:j] if o["clipe"] == c["clipe"])
-            if usos >= 2 and j != len(cenas) - 1:     # a última cena (loop) copia a primeira de propósito
+            if usos >= 2 and j != len(cenas) - 1:     # a última cena (loop) pode voltar à foto do gancho (quadro idêntico: R6)
                 problemas.append(f"REPETIÇÃO: foto {c['clipe']} usada mais de 2 vezes")
             if any(cl == c["clipe"] and tt == t for cl, tt in vistos):
                 problemas.append(f"REPETIÇÃO: cena '{c['em']}' repete o mesmo enquadramento de {c['clipe']}")

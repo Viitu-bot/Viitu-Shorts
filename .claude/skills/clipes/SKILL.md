@@ -12,6 +12,8 @@ description: Escolhe e baixa os VÍDEOS que representam cada frase do roteiro do
 > **Regras do dono:** `edicao/BIBLIA.md` (manda em tudo; não alterar sem autorização) · planta técnica: `edicao/formato.md`.
 > **Formato:** `processo` = 1 bruto cronológico (`"bruto_cronologico"`); demais = mínimo de fontes do formato (`formatos.json`).
 
+**DONO 13/12 — começar pelo MAPA DE DIREÇÃO aprovado (`projetos/<p>/direcao.md`, skill `/direcao`):** cada clipe busca o que o mapa diz para a cena (emoção, o que se vê, plano). Sem mapa aprovado → rodar `/direcao` antes. O storyboard abaixo detalha o mapa, não o substitui.
+
 **REGRA DO DONO 26/11 — B-roll NUNCA sem o método de retenção** (começar pelo §0 "Diretor de Retenção Visual"): primeiro o storyboard de
 `edicao/retencao_storyboard.md` (função psicológica por frase, ação no ápice, corte na ação, ligação Kuleshov, 1,5–3 s,
 termos de busca `[sujeito]+[verbo]+[ângulo]`) em `projetos/<p>/storyboard.md`, MOSTRADO AO DONO; só com o ok dele
@@ -93,7 +95,7 @@ Para cada frase do roteiro, defina a função da cena antes do objeto citado:
 | **Prova** | "não é redondo", "olha isso" | close/macro do detalhe + círculo vermelho |
 | **Quebra de padrão** | "Mas tem um porém" | punch-in brusco + som de impacto |
 | **Espelho** | "e você?", "a nossa..." | olho/rosto humano: o espectador se vê |
-| **Loop** | última frase | o mesmo quadro do frame 0 |
+| **Loop** | última frase | outro momento/ângulo que puxa o gancho, NUNCA o mesmo quadro do frame 0 (dono 13/12, #41) |
 
 Anote a função no `cenas.json` (campo `_funcao`).
 

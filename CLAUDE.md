@@ -40,6 +40,9 @@ fica guardado. Assinatura (voz, ritmo, abertura, trilha) igual em qualquer assun
 ## História e cenas (dono 05/12, vd031)
 Roteiro = história com início, meio e fim, escrita JÁ para ~20–25 s (nunca um roteiro longo espremido), dividida em cenas; cada cena é escolhida pela EMOÇÃO que causa em quem assiste, não pela palavra. Sem projeto engessado: se a regra atrapalha a história, mostrar ao dono. Detalhe: skills `/escada`, `/clipes`.
 
+## Direção criativa (dono 13/12, BÍBLIA §0g)
+"Falta muito do diretor": depois do roteiro, 3 diretores (Cena · Arte de personagens · Arte de cenário e cena) pensam cada cena e entregam UM mapa (`/direcao`); depois da prévia, conferem a prancha antes do dono. São PRINCÍPIOS com porquê e exceção, não regras fixas. Estilo misto: o tema decide (real livre quando existe imagem boa, 3D na explicação, 100% 3D só sem imagem livre). O fim puxa o gancho pela fala e não repete a imagem do começo (R6).
+
 ## Sem pedir permissão (dono 05/12)
 Daqui pra frente o dono NÃO manda mensagem pedindo nada a ninguém. Só entram imagens que dispensam permissão: Pexels/Pixabay, Commons/domínio público (NASA, forças armadas oficiais), CC com crédito, 3D nosso. NADA de clipe de TikTok/X de terceiro sem licença (o vd031 foi o último). Tema sem imagem livre boa vira 3D ou é guardado; `/tema` já checa isso.
 
@@ -74,7 +77,7 @@ Voz só depois do roteiro FINAL aprovado · render completo é o ÚLTIMO passo: 
 inteiro (voz, efeitos, transições, música) conferidos ANTES, na prévia `viitu.som_final --previa`. Defeito achado depois do render = erro de processo.
 
 ## Fluxo (cada etapa é uma skill — dono 27/11: os vídeos andam POR COMANDO; toda resposta termina dizendo o próximo comando, ex.: `/roteiro`, `/clipes`, `/editar`)
-`/tema` → `/roteiro` → `/clipes` → `/animacao` → `/editar` (decupagem + ouvido → partes conferidas → render →
+`/tema` → `/roteiro` → **`/direcao`** (3 diretores, 1 mapa — dono 13/12) → `/clipes` → `/animacao` → `/editar` (decupagem + ouvido → partes conferidas → render →
 `viitu.entrega` LIBERADA → **pacote vídeo+capa+kit entregue aqui**) → `/publicar` (só REGISTRA no histórico, não reenvia; dono 05/12) · **kit obrigatório** `projetos/<p>/kit_publicacao.txt` mostrado no chat + **capa** `projetos/<p>/capa.jpg` (`viitu.capa`)
 (título/descrição do gancho · comentário fixado provocativo · trivia da Comunidade com 4 opções e a correta).
 `/analisar <link>` e `/espiar` (concorrência → `analises_concorrencia/`) viram conhecimento.
@@ -86,7 +89,7 @@ Travas: R0–R19 em `viitu/montagem.py` (cada reclamação de `edicao/reclamacoe
 instalação do ambiente reinstala ffmpeg, torch, librosa, Remotion e o ouvido (earshot) a cada sessão nova.
 
 ## Mapa
-BÍBLIA `edicao/BIBLIA.md` · **molde do roteiro `edicao/molde_roteiro.md`** (skill `/escada`, trava R20) · manual do 3D `edicao/manual_3d.md` · identidade `edicao/identidade.md` · ganchos `edicao/ganchos_gatilhos.md` · nicho `edicao/biblioteca_nicho.md` · formatos
+BÍBLIA `edicao/BIBLIA.md` · **direção criativa `edicao/direcao_criativa.md`** (skill `/direcao`) · **molde do roteiro `edicao/molde_roteiro.md`** (skill `/escada`, trava R20) · manual do 3D `edicao/manual_3d.md` · identidade `edicao/identidade.md` · ganchos `edicao/ganchos_gatilhos.md` · nicho `edicao/biblioteca_nicho.md` · formatos
 `edicao/formatos.json` · reclamações `edicao/reclamacoes.md` · base das regras `edicao/fontes_das_regras.md` · sons
 `biblioteca_sfx/` · projetos `projetos/<vdNNN>/` · código `viitu/` e `remotion/src/`.
 

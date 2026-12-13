@@ -53,7 +53,7 @@ GANCHO real (1 sujeito, 2–3 cenas de fontes diferentes, ação na palavra)
 → CONTEXTO real (1–2 cenas, fonte nova)
 → EXPLICAÇÃO em 3D: UM bloco contínuo (6–10 s), câmera que acompanha o mecanismo, eventos nas palavras
 → PROVA/VIRADA real (1–2 cenas, fonte nova: a coisa real acontecendo)
-→ LOOP = mesmo quadro do gancho
+→ LOOP = a fala emenda no gancho; a imagem NÃO repete o quadro do começo (dono 13/12, #41)
 ```
 Tiro Curto 12–15 s: igual, com o bloco 3D de 3–5 s (ou sem 3D se o clipe real explicar sozinho).
 

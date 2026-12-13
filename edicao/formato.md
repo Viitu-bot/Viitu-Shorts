@@ -12,7 +12,7 @@ Base: HISA 2.0 do dono + engenharia reversa de A vida é uma maravilha, Zack D. 
 | **3. EXPLICAÇÃO (ouro parcelado)** | 9–17 s (25–60% do vídeo) | ~20 | o mecanismo em passos curtos e visuais: 1 frase = 1 passo que dá para desenhar | **3D em UM bloco contínuo de 6–10 s** se for invisível/por dentro/impossível de filmar (ver §3); senão, clipe real do processo | whoosh na entrada do 3D + 1 som por EVENTO do 3D (encaixe, motor, líquido); música estável |
 | **4. PROVA** | logo após o 3D, 1–3 s | ~6 | "e é assim de verdade": a mesma coisa do 3D acontecendo | **clipe real** do mecanismo explicado (fonte nova) | som de ação forte e sincronizado (clique, clunk, jato) |
 | **5. VIRADA / EUREKA** | ~75% do vídeo | ~12 | "Só que…" / "Mas…": o detalhe que ninguém sabe, a consequência, o novo fato | **clipe real impactante**; zoom blur + flash | riser → vácuo 0,3 s → boom; a MÚSICA CRESCE 2,5 s depois |
-| **6. LOOP** | últimos 1–2 s | ~5 | frase suspensa que emenda na 1ª palavra ("…e ninguém percebeu que" → "o antigo avião…") | **o mesmo quadro do frame 0** | música sobe para o loop; sem silêncio no fim |
+| **6. LOOP** | últimos 1–2 s | ~5 | frase suspensa que emenda na 1ª palavra ("…e ninguém percebeu que" → "o antigo avião…") | **outro momento/ângulo que puxa o gancho, nunca o mesmo quadro do frame 0 (dono 13/12, #41)** | música sobe para o loop; sem silêncio no fim |
 **CTA INTERATIVO é OBRIGATÓRIO** (BÍBLIA §1): antes do loop, ligado a um acontecimento do vídeo, frase nunca repetida; botão SE INSCREVE na tela (`"cta": {"em": "se inscreve"}`).
 
 ## 2. Tiro Curto (12–15 s, 30–38 palavras) — curiosidade rápida, física bizarra, susto, gambiarra
