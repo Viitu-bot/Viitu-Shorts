@@ -158,13 +158,13 @@ export const CelaToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
     mostraCela = true; mostraCorpo = true;
     const temRegua = fase === 'fresta' || 'b0' in eventos;
     const b0 = e('b0', Math.round(dur * 0.12)), b1 = fase === 'fresta' ? dur + 100 : e('b1', Math.round(dur * 0.55)), c2 = b1 + Math.round((dur - b1) * 0.45);
-    const k1 = interpolate(f, [0, b1 - 4], [0, 1], suave), k2 = interpolate(f, [b1 - 4, b1 + 10], [0, 1], suave);
-    const k3 = interpolate(f, [c2, dur], [0, 1], suave);
-    pers_pos = V(-0.4, 0, 1.05); pers_rot = -0.45; pers_s = 1.0;
+    const k1 = interpolate(f, [0, Math.min(b1 - 4, dur)], [0, 1], suave), k2 = interpolate(f, [b1 - 4, b1 + 10], [0, 1], suave);
+    const k3 = c2 < dur - 1 ? interpolate(f, [c2, dur], [0, 1], suave) : 0;
+    pers_pos = V(0.1, 0, 1.25); pers_rot = 0.35; pers_s = 1.0;
     pose = {'Head': [-0.25 + Math.sin(f * 0.12) * 0.04, 0.1, 0], 'LeftArm': [-0.1, 0, 0.12 + Math.sin(f * 0.15) * 0.05], 'RightArm': [-0.1, 0, 0.12]};
-    if (f < b1 - 4) { cam = V(1.15 - k1 * 0.25, 1.15, -1.3 + k1 * 0.5); alvo = V(-0.15, 1.25, ZP); fov = 56; }
+    if (f < b1 - 4) { cam = V(1.4 - k1 * 0.2, 1.2, -1.8 + k1 * 0.3); alvo = V(-0.2, 1.3, 1.9); fov = 58; }
     else {
-      cam = V(1.15 - 1.15 * k2, 1.55, -0.2 + 1.6 * k2); alvo = V(-0.2 + 0.2 * k2, 1.5 + k3 * -0.35, 1.9 + 1.4 * k2); fov = 48 - k2 * 6;
+      cam = V(1.2 - 1.2 * k2, 1.2 + 0.35 * k2, -1.0 + 2.7 * k2); alvo = V(-0.2 + 0.2 * k2, 1.5 + k3 * -0.35, 1.9 + 1.4 * k2); fov = 48 - k2 * 6;
       pers_s = 1.0 * (1 - k2);
     }
     const rg = interpolate(f, [b0, b0 + 8], [0, 1], pop);
@@ -176,21 +176,21 @@ export const CelaToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
     const b0 = e('b0', Math.round(dur * 0.3)), b1 = e('b1', Math.round(dur * 0.62));
     const k = interpolate(f, [0, dur], [0, 1], suave);
     pers_pos = V(-0.2, 0, 0.9); pers_rot = Math.PI; pers_s = 1.0;
-    cam = V(0.25 - k * 0.1, 0.95, -1.9 + k * 0.25); alvo = V(-0.2, 1.0, 1.2); fov = 58;
+    cam = V(0.25 - k * 0.1, 0.9, -2.8 + k * 0.3); alvo = V(-0.2, 0.8, 1.0); fov = 58;
     pose = {'Head': [0.04, 0, Math.sin(f * 0.2) * 0.18], 'LeftArm': [-0.1, 0, 0.12], 'RightArm': [-0.1, 0, 0.12]};
     const pp = interpolate(f, [b0, b0 + 8], [0, 1], pop), sai = interpolate(f, [b1 - 2, b1 + 6], [1, 0], cl);
-    predio.visible = f >= b0 && f < b1 + 6; predio.scale.setScalar(Math.max(0.01, pp * sai * 0.75)); predio.position.set(-0.2, 1.25 + Math.sin(f * 0.15) * 0.04, 0.9);
-    xis.visible = predio.visible; xis.position.set(-0.2, 1.75, 0.55); xis.scale.setScalar(Math.max(0.01, interpolate(f, [b0 + 6, b0 + 14], [0, 1], pop) * sai * 0.5));
+    predio.visible = f >= b0 && f < b1 + 6; predio.scale.setScalar(Math.max(0.01, pp * sai * 0.5)); predio.position.set(-0.2, 1.7 + Math.sin(f * 0.15) * 0.03, 0.9);
+    xis.visible = predio.visible; xis.position.set(-0.2, 2.0, 0.55); xis.scale.setScalar(Math.max(0.01, interpolate(f, [b0 + 6, b0 + 14], [0, 1], pop) * sai * 0.4));
     if (f >= b1) {
       interrog = interpolate(f, [b1, b1 + 8], [0, 1], pop);
-      [[-0.95, 1.15], [-0.2, 1.55], [0.55, 1.1]].forEach(([x, y], i) => marcas.push({w: V(x, y + Math.sin(f * 0.2 + i) * 0.06, 0.9), t: '?', k: interrog}));
-      baloes.push({txt: 'ONDE ESTOU?', f0: b1, s: [0.5, 0.44], cor: 'v', tam: 1.1});
+      [[-0.95, 1.2], [-0.2, 1.95], [0.55, 1.15]].forEach(([x, y], i) => marcas.push({w: V(x, y + Math.sin(f * 0.2 + i) * 0.06, 0.9), t: '?', k: interrog}));
+      baloes.push({txt: 'ONDE ESTOU?', f0: b1, s: [0.5, 0.15], cor: 'v', tam: 1.1});
     }
   } else if (fase === 'palpite') {
     mostraComp = true; mostraCorpo = true;
     const b0 = e('b0', Math.round(dur * 0.1)), b1 = e('b1', Math.round(dur * 0.7));
     const k = interpolate(f, [0, dur], [0, 1], suave);
-    cam = V(0.4 - k * 0.6, 5.0 - k * 0.3, -9.6 + k * 0.6); alvo = V(0, 0, 0.6); fov = 46;
+    cam = V(0.4 + k * 0.9, 5.0 - k * 0.3, -9.6 + k * 0.6); alvo = V(1.3 * k, 0, 0.6); fov = 46;
     // trajeto de pulos (celas) até o muro
     const rota: [number, number][] = [[-1.5, -3.0], [0.0, -1.5], [-1.5, 0.0], [0.0, 1.5], [1.5, 0.0], [2.5, 0.0]];
     const passo = Math.max(4, Math.floor((b1 - b0) / (rota.length - 1)));
@@ -199,7 +199,7 @@ export const CelaToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
     const batido = f >= b1;
     xis.visible = false;
     const x = a[0] + (b[0] - a[0]) * fr, z = a[1] + (b[1] - a[1]) * fr;
-    pers_pos = V(x, 0.5 + Math.abs(Math.sin(fr * Math.PI)) * 0.7 * (f >= b0 && !batido ? 1 : 0), z); pers_rot = Math.PI + (b[0] - a[0]) * 0.3; pers_s = 1.0;
+    pers_pos = V(x, 0.5 + Math.abs(Math.sin(fr * Math.PI)) * 0.7 * (f >= b0 && !batido ? 1 : 0), z); pers_rot = Math.PI + (b[0] - a[0]) * 0.3; pers_s = 1.3;
     trilha.forEach((m, n) => { const q = n / trilha.length * (rota.length - 1); const vis = f >= b0 && q < t; m.visible = vis; if (vis) { const j = Math.floor(q), ff = q - j; m.position.set(rota[j][0] + (rota[Math.min(rota.length - 1, j + 1)][0] - rota[j][0]) * ff, 0.62, rota[j][1] + (rota[Math.min(rota.length - 1, j + 1)][1] - rota[j][1]) * ff); } });
     if (f >= b0) marcas.push({w: V(x, 1.75, z), t: '?', k: 1});
     if (batido) {
@@ -233,7 +233,7 @@ export const CelaToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
   }
 
   if (pers) posar(pers, pose);
-  if (corpo && mostraCorpo) { corpo.position.copy(pers_pos); corpo.rotation.set(0, pers_rot, 0); corpo.scale.setScalar(pers_s); corpo.visible = pers_s > 0.02; corpo.updateMatrixWorld(true); }
+  if (corpo && mostraCorpo) { corpo.position.copy(pers_pos).add(V(0, ALT / 2 * pers_s, 0)); /* a origem do modelo é o meio do corpo */ corpo.rotation.set(0, pers_rot, 0); corpo.scale.setScalar(pers_s); corpo.visible = pers_s > 0.02; corpo.updateMatrixWorld(true); }
   if (mostraCela) {
     cela.userData.teto.visible = fase !== 'moveis';
     cela.userData.fora.visible = true;
