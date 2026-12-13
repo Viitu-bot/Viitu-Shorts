@@ -9,7 +9,7 @@ import {Cinema} from './Porco3D';
 import {Baloes, Balao} from './Baloes';
 
 // vd046 — O submarino que afundou por causa da privada (U-1206, 1945). Mapa: projetos/vd046_submarino_privada/direcao.md
-// Submarino real (Sketchfab CC BY, "Submarine_U-Boat_ Type_VII_ Model" by CraZyHoorK) + interior de brinquedo feito em código:
+// Submarino real (Sketchfab CC BY 4.0, "Type VII D U-boat" by martyn169 → assets/modelos/submarino.glb) + interior de brinquedo em código:
 // casco verde-acinzentado, privada de inox com painel de 3 válvulas numeradas, baterias embaixo do piso.
 // Fases (uma por cena 3D; o corte interno é o evento c2):
 //   privada  · A o submarino deslizando no fundo do mar · B (c2) por dentro: a privada nova, ele lendo a placa (b0: ponteiro de profundidade)
@@ -105,7 +105,7 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
   const e = (k: string, d: number) => eventos[k] ?? d;
   const c2 = e('c2', Math.round(dur * 0.45));
   const precisaSub = fase === 'privada' || fase === 'afunda';
-  const mSub = useModelo(precisaSub ? 'submarino_b.glb' : '');
+  const mSub = useModelo(precisaSub ? 'submarino.glb' : '');
   const pers = usePersonagem('pers_chibi.glb', ALT, true, 'padrao');
   const sh = (fr: number, s: number) => Math.sin(f * fr + s * 1.7);
 
@@ -153,21 +153,21 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     const g = new THREE.Group();
     const casco = new THREE.Mesh(new THREE.CylinderGeometry(HR, HR, 7, 32, 1, true), mats.casco); casco.rotation.z = Math.PI / 2; casco.position.y = HY; g.add(casco);
     const fundoA = new THREE.Mesh(new THREE.CircleGeometry(HR, 32), new THREE.MeshStandardMaterial({map: cascoTex(), roughness: 0.7})); fundoA.position.set(-3.4, HY, 0); fundoA.rotation.y = Math.PI / 2; g.add(fundoA);
-    const piso = new THREE.Mesh(new THREE.BoxGeometry(7, 0.08, 2.6), mats.piso); piso.position.set(0, -0.04, 0); g.add(piso);
+    const piso = new THREE.Mesh(new THREE.BoxGeometry(7, 0.08, 2.6), mats.piso); piso.position.set(0, -0.04, 0); g.add(piso); g.userData.piso = piso;
     for (let i = 0; i < 14; i++) { const r = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.01, 2.6), mats.preto); r.position.set(-3.3 + i * 0.5, 0.005, 0); g.add(r); }
     // canos no teto e na parede
-    [[1.25, -0.9], [1.4, -0.6]].forEach(([y, z], i) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 7, 10), mats.cano); c.rotation.z = Math.PI / 2; c.position.set(0, y, z); g.add(c); void i; });
+    [[1.6, -0.9], [1.85, -0.55]].forEach(([y, z], i) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 7, 10), mats.cano); c.rotation.z = Math.PI / 2; c.position.set(0, y, z); g.add(c); void i; });
     // privada de inox (bacia branca + caixa de inox atrás) em x = 0.75, encostada na parede do fundo
     const bacia = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.13, 0.38, 20), mats.branco); bacia.position.set(0.75, 0.19, -0.85); g.add(bacia);
     const borda = new THREE.Mesh(new THREE.TorusGeometry(0.19, 0.035, 8, 24), mats.branco); borda.rotation.x = Math.PI / 2; borda.position.set(0.75, 0.39, -0.85); g.add(borda);
     const dentro = new THREE.Mesh(new THREE.CircleGeometry(0.16, 20), new THREE.MeshStandardMaterial({color: '#6aa8c8', roughness: 0.1})); dentro.rotation.x = -Math.PI / 2; dentro.position.set(0.75, 0.33, -0.85); g.add(dentro);
     const caixa = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.55, 0.22), mats.inox); caixa.position.set(0.75, 0.5, -1.12); g.add(caixa);
-    const cano = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 1.2, 10), mats.cano); cano.position.set(1.12, 0.75, -1.15); g.add(cano);
+    const cano = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 1.2, 10), mats.cano); cano.position.set(1.5, 0.75, -1.15); g.add(cano);
     // painel das válvulas na parede (acima da privada)
     const painel = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.55, 0.05), new THREE.MeshStandardMaterial({color: '#5e6b61', roughness: 0.6, metalness: 0.4})); painel.position.set(0.75, 1.08, -1.22); g.add(painel);
     // manômetro
-    const man = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.04, 24), mats.inox); man.rotation.x = Math.PI / 2; man.position.set(-0.35, 1.15, -1.2); g.add(man);
-    const mostrador = new THREE.Mesh(new THREE.CircleGeometry(0.095, 24), mats.branco); mostrador.position.set(-0.35, 1.15, -1.175); g.add(mostrador);
+    const man = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.04, 24), mats.inox); man.rotation.x = Math.PI / 2; man.position.set(-0.1, 1.35, -1.2); g.add(man);
+    const mostrador = new THREE.Mesh(new THREE.CircleGeometry(0.095, 24), mats.branco); mostrador.position.set(-0.1, 1.35, -1.175); g.add(mostrador);
     // lâmpada de alarme no teto
     const lamp = new THREE.Mesh(new THREE.SphereGeometry(0.09, 16, 10), mats.lampada); lamp.position.set(0.0, 1.85, -0.4); g.add(lamp);
     // compartimento das baterias embaixo do piso (y < 0)
@@ -186,7 +186,7 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
   let modo: 'fundo' | 'dentro' | 'mar' = 'dentro';
   let subPos = V(UX, 0, 0), subRot = new THREE.Euler(0, 0, 0);
   let ponteiro = 0, giro = [0, 0, 0], acende = [0, 0, 0], errada = -1, jato = 0, alarme = 0, aguaDesce = 0, gas = 0, tosse = 0, tremor = 0;
-  let aviaoX = 999, splash = -1, bote: THREE.Vector3 | null = null, cortePiso = false, mostraViitu = false;
+  let aviaoZ = 999, semPiso = false, splash = -1, bote: THREE.Vector3 | null = null, cortePiso = false, mostraViitu = false;
   const baloes: Balao[] = [];
   let circulo: {w: THREE.Vector3; f0: number} | null = null;
 
@@ -196,15 +196,15 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
       // A: fundo do mar, o submarino passa da direita pra esquerda, a câmera acompanha de lado
       modo = 'fundo'; pPos = null;
       const k = interpolate(f, [0, c2], [0, 1], suave);
-      subPos = V(UX + 3 - k * 4, -1.0, 0); subRot = new THREE.Euler(0, 0, 0.02 * sh(0.05, 0));
-      cam = V(UX + 2 - k * 3.4, 0.2, 13 - k * 2); alvo = V(UX + 0.5 - k * 3.6, -1.0, 0); fov = 44;
+      subPos = V(UX - 2 + k * 3, -1.0, 0); subRot = new THREE.Euler(0, 0, 0.02 * sh(0.05, 0));
+      cam = V(subPos.x + 9.5 - k * 1.5, 0.2, 7.5 - k * 1.2); alvo = V(subPos.x + 1.5, -1.1, 0); fov = 44;
     } else {
       // B: por dentro, a privada nova de inox; ele aponta orgulhoso; o ponteiro desce pro fundo em "fundo"
-      pPos = V(-0.5, ALT / 2, -0.35); pRotY = 1.15;
+      pPos = V(-0.75, ALT / 2, -0.45); pRotY = 1.2;
       pose = {'RightArm': [-1.0, 0.6, -1.2], 'LeftArm': [-0.1, 0, 0.12], 'Head': [0.05, -0.35, 0]};
       ponteiro = interpolate(f, [tb - 6, tb + 10], [0, 1], {...cl, easing: Easing.out(Easing.back(1.4))});
       const k = interpolate(f, [c2, dur], [0, 1], suave);
-      cam = V(1.45 - k * 0.15, 1.2, 1.9 - k * 0.3); alvo = V(0.3, 0.8, -0.8); fov = 50 - k * 4;
+      cam = V(0.3 - k * 0.1, 1.4, 3.6 - k * 0.35); alvo = V(-0.08, 0.85, -0.8); fov = 52 - k * 3;
     }
   } else if (fase === 'valvulas') {
     // o painel: a ordem certa acende 1-2-3 (b0); em "errou" ele gira a 3 primeiro e ela fica vermelha piscando (b1)
@@ -215,7 +215,7 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     errada = f >= te - 8 ? 2 : -1;
     giro = [0, 0, interpolate(f, [te - 8, te + 6], [0, Math.PI * 1.5], {...cl, easing: Easing.out(Easing.cubic)})];
     const k = interpolate(f, [0, dur], [0, 1], suave);
-    cam = V(1.3 - k * 0.1, 1.25, 1.0 - k * 0.25); alvo = V(0.65, 1.05, -1.2); fov = 48 - k * 5;
+    cam = V(0.9 - k * 0.1, 1.3, 1.25 - k * 0.25); alvo = V(0.75, 1.05, -1.2); fov = 50 - k * 4;
   } else if (fase === 'jato') {
     // o mar entra pela privada com tudo: jato branco-azul pra cima, alarme vermelho, a câmera treme
     const tb = e('b0', 6);
@@ -230,11 +230,10 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     aguaDesce = interpolate(f, [0, c2], [0.15, 1], cl);
     if (f < c2) {
       // A: corte de lado: a água atravessa o piso e cai nas baterias; círculo nas baterias em "baterias"
-      pPos = V(-0.6, ALT / 2, -0.2); pRotY = 0.4;
-      pose = {'RightArm': [-1.3, 0.2, -0.6], 'LeftArm': [-1.3, -0.2, 0.6], 'Head': [0.3, 0.3, 0]};
-      if (f >= tb) circulo = {w: V(0.3, -0.36, -0.25), f0: tb};
+      pPos = null; semPiso = true;
+      if (f >= tb) circulo = {w: V(0.3, -0.2, -0.25), f0: tb};
       const k = interpolate(f, [0, c2], [0, 1], suave);
-      cam = V(0.75 - k * 0.1, -0.06, 0.95 - k * 0.2); alvo = V(0.15, -0.34, -0.45); fov = 58;
+      cam = V(1.0 - k * 0.15, 1.35 - k * 0.2, 1.5 - k * 0.3); alvo = V(0.2, -0.3, -0.35); fov = 52;
     } else {
       // B: sobe gás verde das baterias; ele tosse com a mão na boca; balão GÁS! em "venenoso"
       gas = interpolate(f, [c2, dur], [0.2, 1], cl);
@@ -243,7 +242,7 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
       pose = {'RightArm': [-1.0, 0.6, -1.2], 'RightForeArm': [0, 0, -0.9], 'LeftArm': [-0.1, 0, 0.12], 'Head': [0.25 + tosse * 0.12, 0, 0], 'Spine': [0.15 + tosse * 0.08, 0, 0]};
       if (f >= tv) baloes.push({txt: 'GÁS!', f0: tv, w: V(-0.2, ALT + 0.25, -0.25), cor: 'v', tam: 1.1});
       const k = interpolate(f, [c2, dur], [0, 1], suave);
-      cam = V(0.75 - k * 0.15, 1.25, 2.4 - k * 0.4); alvo = V(-0.1, 0.9, -0.4); fov = 48;
+      cam = V(1.3 - k * 0.15, 1.6, 4.9 - k * 0.4); alvo = V(-0.15, 0.75, -0.5); fov = 48;
     }
   } else if (fase === 'afunda') {
     const tb = e('b0', Math.round(dur * 0.3)), tf = e('b1', Math.round(dur * 0.7));
@@ -252,16 +251,16 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
       // A: o submarino emerge (sobe da água), o avião passa por cima e a bomba explode do lado (b0)
       const sobe = interpolate(f, [0, 16], [-2.2, 0.08], {...cl, easing: Easing.out(Easing.cubic)});
       subPos = V(MX, sobe, 0); subRot = new THREE.Euler(0, 0, interpolate(f, [0, 16], [0.12, 0], cl));
-      aviaoX = interpolate(f, [tb - 14, tb + 16], [MX + 40, MX - 45], cl);
+      aviaoZ = interpolate(f, [tb - 16, tb + 14], [38, -38], cl);
       splash = tb + 4;
-      cam = V(MX + 7, 1.4, 14); alvo = V(MX - 0.5, 0.6, 0); fov = 46;
+      cam = V(MX + 10.5, 2.0, 5.5); alvo = V(MX + 1.5, 0.6, 0); fov = 46;
     } else {
       // B: ele no bote amarelo, o submarino de proa pra cima afundando atrás (b1); placa VIITU boiando na caixa
-      const af = interpolate(f, [tf - 4, dur + 10], [0, 1], {...cl, easing: Easing.in(Easing.quad)});
-      subPos = V(MX, 0.08 - af * 4.5, -6); subRot = new THREE.Euler(0, 0, 0.5 * Math.min(1, af * 3));
-      bote = V(MX + 1.2, 0, 2.5);
+      const tl = interpolate(f, [tf - 4, dur + 10], [0, 1], cl), af = tl * tl;     // primeiro a proa empina, depois afunda
+      subPos = V(MX - 2.4, 0.08 - af * 4.0, -8.5); subRot = new THREE.Euler(0, -0.9, 0.65 * Math.min(1, tl * 2.5), 'YXZ');
+      bote = V(MX + 1.7, 0, 3.3);
       const k = interpolate(f, [c2, dur], [0, 1], suave);
-      cam = V(MX + 3.2 - k * 0.4, 1.3, 7.2 - k * 0.6); alvo = V(MX + 0.4, 0.4, -1); fov = 46;
+      cam = V(MX + 3.6 - k * 0.3, 3.0, 8.6 - k * 0.6); alvo = V(MX - 0.4, 0.0, -2.4); fov = 48;
     }
   }
 
@@ -269,6 +268,7 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
   if (pers) posar(pers, pose);
   if (corpo && pPos) { corpo.position.copy(pPos); corpo.rotation.set(0, pRotY, 0); corpo.updateMatrixWorld(true); }
   if (sub) { sub.position.copy(subPos); sub.rotation.copy(subRot); }
+  (interior.userData.piso as THREE.Mesh).visible = !semPiso;
   valvulas.forEach((v, i) => { v.roda.rotation.z = giro[i]; });
   aviao.helice.rotation.x = f * 1.3;
   if (tremor) { cam = cam.clone().add(V(Math.sin(f * 2.1) * tremor, Math.cos(f * 1.7) * tremor, 0)); }
@@ -295,7 +295,7 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
         {modo === 'dentro' && <pointLight position={[0.2, 1.7, 0.3]} intensity={2.2} distance={6} color="#fff1d6" />}
         {modo === 'dentro' && alarme > 0 && <pointLight position={[0, 1.75, -0.4]} intensity={4 * pisca} distance={5} color="#ff2010" />}
         {modo === 'dentro' && gas > 0 && <pointLight position={[0, -0.2, 0]} intensity={2 * gas} distance={4} color="#7dff3a" />}
-        {modo === 'dentro' && cortePiso && <pointLight position={[0.5, -0.15, 0.5]} intensity={3} distance={3.5} color="#d8ecff" />}
+        {modo === 'dentro' && semPiso && <pointLight position={[0.3, 0.9, 0.3]} intensity={1.6} distance={4} color="#d8ecff" />}
 
         {/* ---- INTERIOR ---- */}
         {modo === 'dentro' && <primitive object={interior} />}
@@ -307,7 +307,7 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
         ))}
         {modo === 'dentro' && <primitive object={placaOrdem} position={[0.75, 1.47, -1.17]} />}
         {modo === 'dentro' && (
-          <mesh position={[-0.35, 1.15, -1.16]} rotation={[0, 0, 1.2 - ponteiro * 2.6]}>
+          <mesh position={[-0.1, 1.35, -1.16]} rotation={[0, 0, 1.2 - ponteiro * 2.6]}>
             <boxGeometry args={[0.012, 0.08, 0.005]} /><meshBasicMaterial color="#d4221c" />
           </mesh>
         )}
@@ -364,11 +364,11 @@ export const SubmarinoToy3D: React.FC<{fase: string; dur: number; eventos: Recor
           <group>
             <mesh position={[MX, 0, 0]} rotation={[-Math.PI / 2, 0, 0]} material={mats.mar}><planeGeometry args={[600, 600]} /></mesh>
             {/* espuma em volta do casco */}
-            {Array.from({length: 24}, (_, i) => {
-              const a = (i / 24) * Math.PI * 2;
-              return <mesh key={i} position={[subPos.x + Math.cos(a) * 6.3, 0.03, subPos.z + Math.sin(a) * 1.2]} material={mats.espuma}><sphereGeometry args={[0.25 + random(`ef${i}`) * 0.2, 8, 6]} /></mesh>;
+            {!bote && f < 40 && Array.from({length: 60}, (_, i) => {
+              const a = random(`ea${i}`) * Math.PI * 2, rr = 0.85 + random(`er${i}`) * 0.3, s = interpolate(f, [4, 14, 40], [0, 1, 0], cl);
+              return <mesh key={i} position={[subPos.x + Math.cos(a) * 6.1 * rr, 0.02, subPos.z + Math.sin(a) * 1.0 * rr]} scale={[s, s * 0.12, s]} material={mats.espuma}><sphereGeometry args={[0.12 + random(`ef${i}`) * 0.18, 10, 6]} /></mesh>;
             })}
-            <group position={[aviaoX, 9, -4]} rotation={[0.1, 0, -0.08]}><primitive object={aviao.g} /></group>
+            <group position={[MX - 7, 5.5, aviaoZ]} rotation={[0, Math.PI / 2, 0.1]}><primitive object={aviao.g} /></group>
             {splash >= 0 && f >= splash && (() => {
               const t = f - splash;
               const k = interpolate(t, [0, 8, 30], [0, 1, 0.7], cl);

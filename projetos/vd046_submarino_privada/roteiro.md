@@ -1,6 +1,6 @@
 # vd046 — O submarino que afundou por causa da privada (U-1206, 1945) · terça 22/12 06:00
-Clima: Especialista de Boteco · Tipo 1 (defeito de propósito → aqui, o defeito que ninguém imagina) · Formato: motivo_oculto · CTA-ponte = **ELOGIO** (vd045 foi pergunta) · fio condutor: a descarga que vira desastre.
-Estilo (BÍBLIA §0g, misto): descarga REAL (Pexels) no gancho e mar real no fim · 3D brinquedo do submarino por dentro no meio (não há vídeo livre do U-1206).
+Clima: Especialista de Boteco · Tipo 1 (defeito de propósito → aqui, o defeito que ninguém imagina) · Formato: erro_perigo (vd045 foi motivo_oculto) · CTA-ponte = **ELOGIO** (vd045 foi pergunta) · fio condutor: a descarga que vira desastre.
+Estilo (BÍBLIA §0g, misto): descarga REAL (Pixabay) no gancho e mar real no fim · 3D brinquedo do submarino por dentro no meio (não há vídeo livre do U-1206).
 Prova: 16,86 mi Zack D. Films https://youtube.com/shorts/GsPPbx6xWEc (conferido 13/12) · PT: não existe (79 mil) · nota UAU 5/5 (lote 20–31/12).
 Gatilho do gancho: #3 afirmação impossível + #6 consequência (um submarino inteiro perdido). Música: `jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3` (CC0).
 Dono 13/12: "pode fazer o lote todo no automático" — gancho, roteiro e mapa decididos pelo Claude, sem parada para aprovação.

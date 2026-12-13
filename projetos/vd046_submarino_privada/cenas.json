@@ -1,0 +1,372 @@
+{
+ "_versao": "v1 automático 13/12: gancho descarga girando (Pixabay) + submarino real; 3D submarinotoy3d em bloco (privada, valvulas, jato, bateria, afunda); CTA elogio no submarino na superfície; loop no mar",
+ "formato": "erro_perigo",
+ "impacto_em": [
+  "Mas embaixo"
+ ],
+ "destaques": [
+  "descarga",
+  "submarino",
+  "1945",
+  "privada",
+  "válvulas",
+  "errou",
+  "mar",
+  "baterias",
+  "gás",
+  "afundar"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3",
+ "cta": {
+  "em": "inscreve",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
+ "creditos_descricao": "Vídeos (Pixabay): KlausHausmann, u_tj0337umwo, Stek59. Submarino 3D: \"Type VII D U-boat\" by martyn169 (CC BY 4.0). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Interior 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"Chefe NES\" SketchyLogic (CC0).",
+ "excecao_dono": {
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (privada, valvulas, jato, bateria, afunda); não existe vídeo livre do U-1206 nem de dentro de um U-boat"
+ },
+ "cenas": [
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Uma",
+   "clipe": "pixabay_6772.mp4",
+   "inicio": 13.5,
+   "_parte": "GANCHO",
+   "_sensacao": "absurdo",
+   "_enquadramento": "AÇÃO: a água da descarga girando no vaso (centro = o redemoinho)",
+   "_funcao": "gancho real: a descarga de todo dia girando (Pixabay)",
+   "foley": "escritorio",
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.32
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/toilet_flush.mp3",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "a toilet flushing",
+     "em": "descarga",
+     "no_clipe": 13.7
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "esse",
+   "clipe": "pixabay_200994.mp4",
+   "inicio": 1.0,
+   "_parte": "GANCHO",
+   "_sensacao": "escala",
+   "_enquadramento": "AÇÃO: submarino real navegando visto de cima (centro = o casco)",
+   "_funcao": "quebra de escala: da privada pro submarino (Pixabay)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.52,
+    0.58
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_ship_bow_pushing_through_sea_water_rushing_water.mp3",
+     "db": -14,
+     "dur": 0.8,
+     "desc": "rushing water",
+     "em": "submarino",
+     "no_clipe": 1.2
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Em",
+   "clipe": "pixabay_6772.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D: o submarino de brinquedo desliza no fundo do mar; por dentro, a privada nova e o ponteiro de profundidade descendo",
+   "foley": "submerso",
+   "animacao": {
+    "nome": "submarinotoy3d",
+    "fase": "privada",
+    "eventos": {
+     "c2": "privada",
+     "b0": "fundo"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_underwater_muffled_rush_of_a_ship_moving_through_w.mp3",
+      "db": -10,
+      "dur": 1.2,
+      "desc": "bubbles underwater"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a tick",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "pra",
+   "clipe": "pixabay_6772.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: o painel ORDEM 1→2→3 acende certo em verde; em 'errou' a válvula 3 gira primeiro e fica vermelha",
+   "foley": "escritorio",
+   "animacao": {
+    "nome": "submarinotoy3d",
+    "fase": "valvulas",
+    "eventos": {
+     "b0": "válvulas",
+     "b1": "errou"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a tick",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/braco_metal.mp3",
+      "db": -10,
+      "dur": 0.8,
+      "desc": "a metal clank",
+      "evento": "b1"
+     }
+    ]
+   },
+   "marca_erro": "x",
+   "marca_em": "errou"
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Entrou",
+   "clipe": "pixabay_6772.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "choque",
+   "_funcao": "3D: o mar entra pela privada num jato, alarme vermelho, a câmera treme, ele leva as mãos à cabeça",
+   "foley": "submerso",
+   "animacao": {
+    "nome": "submarinotoy3d",
+    "fase": "jato",
+    "eventos": {
+     "b0": "mar"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3",
+      "db": -8,
+      "dur": 1.2,
+      "desc": "an object plunging into water",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Mas embaixo",
+   "clipe": "pixabay_6772.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "pavor",
+   "_funcao": "3D: corte do piso, a água cai nas baterias (faísca, círculo); depois sobe gás verde e ele tosse (GÁS!)",
+   "foley": "fabrica",
+   "animacao": {
+    "nome": "submarinotoy3d",
+    "fase": "bateria",
+    "eventos": {
+     "b0": "baterias",
+     "c2": "água",
+     "b1": "venenoso"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/arco_eletrico_estalo.mp3",
+      "db": -11,
+      "dur": 0.8,
+      "desc": "electric sparks",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/water_drip.mp3",
+      "db": -11,
+      "dur": 1.1,
+      "desc": "pouring water",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "gas hissing",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Tiveram",
+   "clipe": "pixabay_6772.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "alívio amargo",
+   "_funcao": "3D: o submarino emerge, o avião passa e a bomba levanta água; ele no bote vendo o submarino afundar de proa pra cima",
+   "foley": "vento_alto",
+   "animacao": {
+    "nome": "submarinotoy3d",
+    "fase": "afunda",
+    "eventos": {
+     "b0": "plena",
+     "c2": "e",
+     "b1": "próprio"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_sea_wave_swell_deep_water_surge.mp3",
+      "db": -11,
+      "dur": 1.2,
+      "desc": "ocean waves"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/aviao_passa.mp3",
+      "db": -8,
+      "dur": 1.6,
+      "desc": "a propeller plane passing overhead",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a soft air whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3",
+      "db": -10,
+      "dur": 1.2,
+      "desc": "bubbles underwater",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Descarga",
+   "clipe": "pixabay_200993.mp4",
+   "inicio": 1.0,
+   "_parte": "CTA",
+   "_sensacao": "orgulho",
+   "_enquadramento": "AÇÃO: submarino navegando na superfície com esteira de espuma (centro = a torre)",
+   "_funcao": "CTA-elogio com a prova na tela: o submarino inteiro, antes da descarga (Pixabay)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.42,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_ship_bow_pushing_through_sea_water_rushing_water.mp3",
+     "db": -14,
+     "dur": 1.0,
+     "desc": "rushing water",
+     "em": "Descarga",
+     "no_clipe": 1.3
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Se",
+   "clipe": "pixabay_205009.mp4",
+   "inicio": 5.0,
+   "_parte": "FINAL",
+   "_sensacao": "alerta",
+   "_enquadramento": "AÇÃO: ondas grandes do mar aberto (centro = a crista)",
+   "_funcao": "loop: o mar que engoliu o submarino puxa 'uma descarga afundou esse submarino' (Pixabay)",
+   "foley": "vento_alto",
+   "alvo": [
+    0.55,
+    0.7
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
+     "db": -13,
+     "dur": 1.0,
+     "desc": "a big water splash",
+     "em": "porque",
+     "no_clipe": 1.2
+    }
+   ]
+  }
+ ]
+}

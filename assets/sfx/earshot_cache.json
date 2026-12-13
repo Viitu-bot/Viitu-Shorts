@@ -1398,5 +1398,173 @@
    "water splashing",
    "an object plunging into water"
   ]
+ },
+ "clique.mp3|1797046659470237553|a click": {
+  "verdict": "no match",
+  "z": 1.4,
+  "parece": [
+   "a can opening",
+   "a kalimba note"
+  ]
+ },
+ "braco_metal.mp3|1797046659458237553|a metal clank": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "a metal scrape",
+   "a triangle hit"
+  ]
+ },
+ "martelada_metal.mp3|1797046659478237554|a metal clank": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a triangle hit",
+   "a glass ting"
+  ]
+ },
+ "porca_caindo.mp3|1797046659482237554|a metal clank": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "ice cubes in a glass",
+   "glass clinking"
+  ]
+ },
+ "gen_ship_bow_pushing_through_sea_water_rushing_water.mp3|1797046659474237554|rushing water": {
+  "verdict": "strong",
+  "z": 4.4,
+  "parece": [
+   "water splashing",
+   "an object plunging into water"
+  ]
+ },
+ "gen_massive_roaring_dam_spillway_water_rushing.mp3|1797046659474237554|rushing water": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "a waterfall",
+   "a digital glitch"
+  ]
+ },
+ "gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3|1797046659474237554|an object plunging into water": {
+  "verdict": "strong",
+  "z": 4.1,
+  "parece": [
+   "an object plunging into water",
+   "pouring water"
+  ]
+ },
+ "gen_underwater_muffled_rush_of_a_ship_moving_through_w.mp3|1797046659478237554|bubbles underwater": {
+  "verdict": "strong",
+  "z": 5.4,
+  "parece": [
+   "bubbles underwater",
+   "being underwater"
+  ]
+ },
+ "gen_sea_wave_swell_deep_water_surge.mp3|1797046659474237554|ocean waves": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "bubbles underwater",
+   "ocean waves"
+  ]
+ },
+ "microondas_zumbido.mp3|1797183037675562591|a microwave oven humming": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a computer fan hum",
+   "a phone vibration buzz"
+  ]
+ },
+ "microondas_zumbido.mp3|1797183037675562591|an electric hum": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "a computer fan hum",
+   "a phone vibration buzz"
+  ]
+ },
+ "microondas_bip.mp3|1797183037759562596|a microwave beep": {
+  "verdict": "no match",
+  "z": -0.4,
+  "parece": [
+   "a sub bass drop",
+   "a deep cinematic boom"
+  ]
+ },
+ "microondas_bip.mp3|1797183037759562596|an electronic beep": {
+  "verdict": "no match",
+  "z": 0.2,
+  "parece": [
+   "a sub bass drop",
+   "a deep cinematic boom"
+  ]
+ },
+ "agua_fervendo.mp3|1797183038007562611|water boiling": {
+  "verdict": "strong",
+  "z": 4.1,
+  "parece": [
+   "a crackling fire",
+   "a spray can hissing"
+  ]
+ },
+ "agua_fervendo.mp3|1797183038007562611|bubbling water": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a crackling fire",
+   "a spray can hissing"
+  ]
+ },
+ "jorro_agua_quente.mp3|1797183038151562620|water splashing": {
+  "verdict": "no match",
+  "z": 1.1,
+  "parece": [
+   "bubbles underwater",
+   "a record scratch"
+  ]
+ },
+ "jorro_agua_quente.mp3|1797183038151562620|a geyser erupting": {
+  "verdict": "no match",
+  "z": 1.8,
+  "parece": [
+   "bubbles underwater",
+   "a record scratch"
+  ]
+ },
+ "gen_a_single_short_bright_notification_ding_quick_deca.mp3|1797046659470237553|a notification ding": {
+  "verdict": "no match",
+  "z": 1.9,
+  "parece": [
+   "a kalimba note",
+   "a glass ting"
+  ]
+ },
+ "gen_two_tone_bright_chime_ding_dong_clean_and_crisp.mp3|1797046659478237554|a doorbell chime": {
+  "verdict": "plausible",
+  "z": 3.0,
+  "parece": [
+   "a kalimba note",
+   "a success chime"
+  ]
+ },
+ "gen_water_jet_splashing_down_into_a_pool.mp3|1797046659478237554|water splashing": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "an object plunging into water",
+   "a squishy wet squelch"
+  ]
+ },
+ "gota_agua.mp3|1797046659478237554|a water drop": {
+  "verdict": "strong",
+  "z": 3.9,
+  "parece": [
+   "a dripping tap",
+   "a liquid bloop"
+  ]
  }
 }

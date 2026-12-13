@@ -12,3 +12,4 @@ Modelos 3D usados nas animações (crédito na descrição do vídeo que usar):
 trena.glb — "Tape Measure", Exact (Sketchfab, CC BY 4.0)
 - MarchaToy3D (engrenagens em código) + toy_car.glb já listado acima (antonmoek, CC BY)
 - cavalo.glb — "Horse Rigged(Game Ready)" by abhayexe — Sketchfab bc64f4ff7966474ca9bacd42fa73a754 — CC BY 4.0 (crédito na descrição). Usado no vd045 (soro do cavalo).
+- submarino.glb — "Type VII D U-boat" by martyn169 — Sketchfab da8cc9fafbb7440d9b9203349302eb35 — CC BY 4.0 (https://sketchfab.com/3d-models/da8cc9fafbb7440d9b9203349302eb35) — vd046

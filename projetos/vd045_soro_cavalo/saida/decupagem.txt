@@ -1,0 +1,33 @@
+# Decupagem vd045_soro_cavalo — formato motivo_oculto — música jogo_antigo/misterio/castelo_assombrado_wolfgang.mp3
+1. 0.0-1.2s [GANCHO] "Picada" — pexels_35786469.mp4 @2.0s — gancho real: a cobra pronta pro bote (Pexels) — sons: ['snake_hiss.mp3 @2.5s']
+2. 1.2-3.1s [GANCHO] "Quem" — pexels_7881206.mp4 @2.0s — virada absurda: o salvador é um cavalo (Pexels) — sons: ['horse_snort_curto.mp3 @3.6s']
+3. 3.1-5.8s [INÍCIO] "No" — 3D sorotoy3d — 3D: no laboratório ele segura a cobra; as presas furam a película do béquer e o veneno pinga — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/snake_hiss.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3']
+4. 5.8-7.3s [INÍCIO] "e injetam" — 3D sorotoy3d — 3D: na baia, em cima do fardo, ele injeta o veneno no pescoço do cavalo — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/03_foley_textura/horse_snort.mp3']
+5. 7.3-11.3s [MEIO] "E ele" — 3D sorotoy3d — 3D: o cavalo de boa comendo; depois a escada de doses subindo — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/horse_snort_curto.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg']
+6. 11.3-15.2s [MEIO] "O sangue" — 3D sorotoy3d — 3D: dentro da veia os anticorpos agarram o veneno; na bancada a parte amarela enche o frasco SORO — sons: ['biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/03_foley_textura/water_drip.mp3']
+7. 15.2-19.2s [MEIO] "Mas cada" — 3D sorotoy3d — 3D: frasco JARARACA × CASCAVEL com a cobra de cada; o médico pergunta qual foi — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+8. 19.2-21.2s [CTA] "Sabia" — pexels_27060002.mp4 @1.0s — CTA-pergunta com a prova na tela: o salvador tem crina (Pexels) — sons: ['horse_snort_curto.mp3 @2.2s']
+9. 21.2-22.5s [FINAL] "Comenta" — pexels_10231672.mp4 @0.3s — loop: outra cobra puxa o gancho 'Picada de cobra?' (Pexels) — sons: ['snake_hiss.mp3 @1.2s']
+
+## OUVIDO (earshot)
+✅ cena 1: snake_hiss.mp3 — pedido "a snake hissing" → strong (z 3.0)
+✅ cena 2: horse_snort_curto.mp3 — pedido "a horse snorting" → strong (z 4.6)
+✅ cena 3: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 3: snake_hiss.mp3 — pedido "a snake hissing" → strong (z 3.0)
+✅ cena 3: gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 — pedido "a glass ting" → strong (z 4.2)
+✅ cena 4: whoosh_rapido.mp3 — pedido "a quick whoosh" → strong (z 4.0)
+✅ cena 4: horse_snort.mp3 — pedido "a horse snorting" → strong (z 4.6)
+✅ cena 5: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 5: horse_snort_curto.mp3 — pedido "a horse snorting" → strong (z 4.6)
+✅ cena 5: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 5: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 6: underwater_bubbles.mp3 — pedido "bubbles underwater" → strong (z 4.9)
+✅ cena 6: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 6: whoosh_rapido.mp3 — pedido "a quick whoosh" → strong (z 4.0)
+✅ cena 6: water_drip.mp3 — pedido "pouring water" → strong (z 3.6)
+✅ cena 7: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 7: gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 — pedido "a glass ting" → strong (z 4.2)
+✅ cena 7: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 7: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 8: horse_snort_curto.mp3 — pedido "a horse snorting" → strong (z 4.6)
+✅ cena 9: snake_hiss.mp3 — pedido "a snake hissing" → strong (z 3.0)

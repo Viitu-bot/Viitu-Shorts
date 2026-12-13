@@ -345,7 +345,7 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
     cobraVis = true;
     abre = interpolate(f, [0, tb - 6, tb, tb + 4], [0.2, 0.75, 0.75, 0.5], cl);
     const k = interpolate(f, [0, dur], [0, 1], suave);
-    cam = V(-1.4 + k * 0.8, 1.2 - k * 0.42, 1.4 - k * 1.15); alvo = V(-0.1, 0.8 - k * 0.18, -0.75); fov = 46 - k * 6;
+    cam = V(-1.35 + k * 0.6, 0.8 - k * 0.18, 0.25 - k * 0.7); alvo = V(-0.15, 0.6 - k * 0.06, -0.85); fov = 44 - k * 2;   // de lado e baixo: cobra e béquer no meio; o cabeção sai pelo alto
     if (fase === 'pose') { cam = V(1.7, 0.95, -0.6); alvo = V(0, 0.65, -0.95); fov = 46; }
   } else if (fase === 'injeta') {
     // baia: cavalo de lado (cabeça pra esquerda da tela), ele no pescoço com a seringa grande
@@ -413,7 +413,8 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
       // B: o médico (o personagem de jaleco) do lado da cama, pergunta; balão em "médico"
       hosp = true;
       pPos = V(-0.3, ALT / 2, 0.35); pRotY = 0.3;
-      pose = {'RightArm': [-0.9, 0.1, -0.5], 'RightForeArm': [0, 0, -0.9], 'LeftArm': [-0.6, -0.5, 0.6], 'LeftForeArm': [0, 0, 0.9], 'Head': [0.05, 0.15, 0]};
+      const fala = Math.sin(f * 0.45), olha = Math.sin(f * 0.16);   // o médico gesticula e mexe a cabeça enquanto pergunta (cena viva)
+      pose = {'RightArm': [-0.9 + fala * 0.18, 0.1, -0.5], 'RightForeArm': [0, 0, -0.9 - fala * 0.3], 'LeftArm': [-0.6, -0.5, 0.6], 'LeftForeArm': [0, 0, 0.9], 'Head': [0.05 + fala * 0.06, 0.15 + olha * 0.22, 0]};
       if (f >= tmd) baloes.push({txt: 'JARARACA OU CASCAVEL?', f0: tmd, w: V(-0.3, ALT + 0.35, 0.35), cor: 'v', tam: 0.95});
       const k = interpolate(f, [c2, dur], [0, 1], suave);
       cam = V(0.4 - k * 0.1, 1.5, 4.6 - k * 0.4); alvo = V(0.35, 0.95, -0.2); fov = 44;
