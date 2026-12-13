@@ -7,7 +7,7 @@
 6. 11.3-15.2s [MEIO] "O sangue" — 3D sorotoy3d — 3D: dentro da veia os anticorpos agarram o veneno; na bancada a parte amarela enche o frasco SORO — sons: ['biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/03_foley_textura/water_drip.mp3']
 7. 15.2-19.2s [MEIO] "Mas cada" — 3D sorotoy3d — 3D: frasco JARARACA × CASCAVEL com a cobra de cada; o médico pergunta qual foi — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
 8. 19.2-21.2s [CTA] "Sabia" — pexels_27060002.mp4 @1.0s — CTA-pergunta com a prova na tela: o salvador tem crina (Pexels) — sons: ['horse_snort_curto.mp3 @2.2s']
-9. 21.2-22.5s [FINAL] "Comenta" — pexels_35786469.mp4 @0.8s — loop perfeito (dono 13/12): o último clipe termina no quadro em que o primeiro começa (naja de capuz aberto, pexels_35786469 @2.0) — sons: ['snake_hiss.mp3 @1.8s']
+9. 21.2-22.5s [FINAL] "Comenta" — pexels_35786469.mp4 @0.8s — loop perfeito (dono 13/12): o último clipe termina no quadro em que o primeiro começa (naja de capuz aberto, pexels_35786469 @2.0) — sons: ['snake_hiss.mp3 @1.4s']
 
 ## OUVIDO (earshot)
 ✅ cena 1: snake_hiss.mp3 — pedido "a snake hissing" → strong (z 3.0)
