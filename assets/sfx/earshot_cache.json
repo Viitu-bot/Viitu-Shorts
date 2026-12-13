@@ -1046,5 +1046,109 @@
    "a ratchet clicking",
    "coins dropping"
   ]
+ },
+ "queda_vento.mp3|1797046659482237554|strong wind rushing": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a fast whoosh",
+   "cloth whipping through the air"
+  ]
+ },
+ "braco_metal.mp3|1797046659458237553|a heavy metal clank": {
+  "verdict": "strong",
+  "z": 4.0,
+  "parece": [
+   "a metal scrape",
+   "a triangle hit"
+  ]
+ },
+ "cc0_whoosh_fs830856.ogg|1797046659470237553|a soft air whoosh": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "a soft air whoosh",
+   "a fast whoosh"
+  ]
+ },
+ "gen_a_single_tiny_metallic_tick_of_a_steel_hook_tappin.mp3|1797046659470237553|a single tiny metallic tick": {
+  "verdict": "weak",
+  "z": 2.3,
+  "parece": [
+   "a bicycle bell",
+   "a triangle hit"
+  ]
+ },
+ "whoosh_rapido.mp3|1797046659486237554|a quick whoosh": {
+  "verdict": "strong",
+  "z": 4.0,
+  "parece": [
+   "a fast whoosh",
+   "a stick swung fast through the air"
+  ]
+ },
+ "hidraulico_grande.mp3|1797046659478237554|a big hydraulic piston pushing": {
+  "verdict": "strong",
+  "z": 3.7,
+  "parece": [
+   "a power drill",
+   "a kettle whistling"
+  ]
+ },
+ "gen_rope_pulley_creak_and_wood_strain_slow_heavy_lift.mp3|1797046659474237554|rope pulley creak under a heavy lift": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "an old typewriter",
+   "a printer printing"
+  ]
+ },
+ "gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3|1797046659474237554|heavy hydraulic press closing deep metal clunk": {
+  "verdict": "strong",
+  "z": 3.9,
+  "parece": [
+   "a door slam",
+   "a latch clicking shut"
+  ]
+ },
+ "trava_metal_solta.mp3|1797046659486237554|a heavy metal clunk": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a plastic object falling on a table",
+   "an old typewriter"
+  ]
+ },
+ "whoosh_grave.mp3|1797046659486237554|a low whoosh": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "a deep cinematic whoosh",
+   "a sub bass drop"
+  ]
+ },
+ "cadeira_metal_porta.mp3|1797046659458237553|a metal clank": {
+  "verdict": "strong",
+  "z": 3.0,
+  "parece": [
+   "a metallic clang",
+   "a metal scrape"
+  ]
+ },
+ "gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3|1797046659470237553|a short crisp metallic ding": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a glass ting",
+   "a triangle hit"
+  ]
+ },
+ "tick.mp3|1797046659486237554|a tick": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "a scroll wheel tick",
+   "a ratchet clicking"
+  ]
  }
 }
