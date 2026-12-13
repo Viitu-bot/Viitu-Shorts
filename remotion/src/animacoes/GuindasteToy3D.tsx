@@ -25,7 +25,7 @@ const SH = 1.0;                // altura de uma seção da torre
 const W = 0.7;                 // largura do mastro
 const ROT = 0.6;               // giro da parte de cima: a lança vem em diagonal para a câmera, apontando pra ESQUERDA da tela
 const CHAO = -40;
-const AMARELO = '#ffc61a', AZUL = '#2f6bff', VERMELHO = '#e8402f', LIMAO = '#b6ff3b';
+const AMARELO = '#ffc61a', AZUL = '#2f6bff', VERMELHO = '#e8402f', LIMAO = '#4fe01f';
 
 // ---- construção imperativa (uma vez) -------------------------------------------------------------------------------
 const UNIT = new THREE.CylinderGeometry(1, 1, 1, 6);
@@ -130,7 +130,7 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     conc: new THREE.MeshStandardMaterial({color: '#bdb7ad', roughness: 0.95}),
     laje: new THREE.MeshStandardMaterial({color: '#d9d4cc', roughness: 0.9}),
     branco: new THREE.MeshStandardMaterial({color: '#f4f4f0', roughness: 0.6}),
-    vidro: new THREE.MeshStandardMaterial({color: '#7fc4ff', roughness: 0.05, metalness: 0.2, transparent: true, opacity: 0.28}),
+    vidro: new THREE.MeshStandardMaterial({color: '#7fc4ff', roughness: 0.05, metalness: 0.2, transparent: true, opacity: 0.16}),
     preto: new THREE.MeshStandardMaterial({color: '#1d1d1f', roughness: 0.6}),
     laranja: new THREE.MeshStandardMaterial({color: '#ff8a3d', roughness: 0.8, transparent: true, opacity: 0.85, side: THREE.DoubleSide}),
     ferro: new THREE.MeshStandardMaterial({color: '#c0392b', roughness: 0.6}),
@@ -168,10 +168,10 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     const cab = new THREE.Group();
     caixa(cab, [0, 0.0, 0], [0.82, 0.06, 0.78], mats.branco);                 // piso
     caixa(cab, [0, 0.98, 0], [0.86, 0.08, 0.82], mats.branco);                // teto
-    caixa(cab, [0, 0.27, 0.39], [0.82, 0.5, 0.03], mats.branco);              // painel de baixo da frente
+    caixa(cab, [0, 0.14, 0.39], [0.82, 0.24, 0.03], mats.branco);             // painel de baixo da frente (baixo: o rosto aparece)
     caixa(cab, [0, 0.27, -0.39], [0.82, 0.96, 0.03], mats.branco).position.y = 0.49;
-    caixa(cab, [0, 0.74, 0.4], [0.8, 0.44, 0.02], mats.vidro);
-    [-0.41, 0.41].forEach((x) => { caixa(cab, [x, 0.27, 0], [0.03, 0.5, 0.78], mats.branco); caixa(cab, [x, 0.74, 0], [0.02, 0.44, 0.76], mats.vidro); });
+    caixa(cab, [0, 0.6, 0.4], [0.8, 0.72, 0.02], mats.vidro);
+    [-0.41, 0.41].forEach((x) => { caixa(cab, [x, 0.14, 0], [0.03, 0.24, 0.78], mats.branco); caixa(cab, [x, 0.6, 0], [0.02, 0.72, 0.76], mats.vidro); });
     [[-0.4, 0.4], [0.4, 0.4], [-0.4, -0.38], [0.4, -0.38]].forEach(([x, z]) => caixa(cab, [x, 0.5, z], [0.05, 1.0, 0.05], mats.branco));
     cab.position.set(0.05, 0.5, 0.78);
     cab.name = 'cabine';
@@ -216,6 +216,9 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
       const a = i * 2.39996, r = 14 + ((i * 37) % 60);
       lista.push([Math.cos(a) * r, Math.sin(a) * r - 10, 0.25 + ((i * 13) % 7) * 0.08, i % 3, a]);
     }
+    // quarteirões perto do pé do guindaste (vistos de cima no 4a); a rua passa embaixo do gancho
+    [[-7, -3], [-7.5, 5.5], [2.5, 7], [-1.5, -7.5], [7.5, 4], [-11, 1], [6, -9], [-4, 10]].forEach(([x, z], i) =>
+      lista.push([x, z, 0.3 + (i % 3) * 0.08, i % 2 ? 1 : 2, i * 1.3]));
     if (mPredio && mCasa) lista.forEach(([x, z, s, k, a]) => {
       const m = (k === 0 ? mCasa : mPredio).clone(true);
       const t = (m.userData.tamanho as THREE.Vector3) ?? V(1, 1, 1);
@@ -232,12 +235,12 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     if (!mao) return null;
     pers.cena.updateMatrixWorld(true);
     const x = new THREE.Group();
-    const corpo = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.04, 0.1, 16), new THREE.MeshStandardMaterial({color: '#ffffff', roughness: 0.4}));
+    const corpo = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.06, 0.14, 16), new THREE.MeshStandardMaterial({color: '#ffffff', roughness: 0.4}));
     x.add(corpo);
-    const cafe = new THREE.Mesh(new THREE.CircleGeometry(0.045, 16), new THREE.MeshStandardMaterial({color: '#4a2a12'}));
-    cafe.rotation.x = -Math.PI / 2; cafe.position.y = 0.045; x.add(cafe);
-    const asa = new THREE.Mesh(new THREE.TorusGeometry(0.03, 0.009, 6, 12), corpo.material);
-    asa.position.x = 0.055; x.add(asa);
+    const cafe = new THREE.Mesh(new THREE.CircleGeometry(0.068, 16), new THREE.MeshStandardMaterial({color: '#4a2a12'}));
+    cafe.rotation.x = -Math.PI / 2; cafe.position.y = 0.066; x.add(cafe);
+    const asa = new THREE.Mesh(new THREE.TorusGeometry(0.04, 0.012, 6, 12), corpo.material);
+    asa.position.x = 0.08; x.add(asa);
     const p = mao.getWorldPosition(new THREE.Vector3());
     x.position.copy(p).add(V(0.0, 0.05, 0.05));
     x.updateMatrix();
@@ -257,7 +260,7 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
   let carga: 'nada' | 'balde' | 'peso' = 'nada';
   let cam = V(4, 0.5, 6), alvo = V(0, 0.4, 0), fov = 40, roll = 0;
   let luz = 1; let fria = 0;
-  let pose: Pose = {'RightArm': [-1.25 + sh * 0.03, 0.2, -0.55], 'RightForeArm': [-1.9, 0, 0], 'LeftArm': [-0.15, 0, 0.12], 'Head': [0.05, 0, 0]};
+  let pose: Pose = {'RightArm': [-1.45 + sh * 0.04, 0.3, -0.35], 'RightForeArm': [-1.1, 0, 0], 'LeftArm': [-0.15, 0, 0.12], 'Head': [0.05, 0, 0]};
   let persRot = 0.25;
   let mostraXic = true;
   const baloes: Balao[] = [];
@@ -277,7 +280,7 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
       cam = V(3.6 - k * 0.6, -6.5 + k * 5.6, 5.2 - k * 0.6); alvo = V(0, -2.6 + k * 2.4, 0.2); fov = 42;
     } else {
       const k = interpolate(f, [c2, dur], [0, 1], suave);
-      cam = V(3.3 - k * 0.5, 2.3 + lift * 0.5, 4.6 - k * 0.7); alvo = V(0.1, 0.55 + lift * 0.45, 0.3); fov = 40 - k * 6;
+      cam = V(2.9 - k * 0.3, 1.3 + lift * 0.75, 4.3 - k * 0.5); alvo = V(0.35, 0.1 + lift * 0.65, 0.35); fov = 46 - k * 5;
     }
   } else if (fase === 'encaixa') {
     lift = SH;
@@ -288,11 +291,10 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
       ganchoY = interpolate(f, [tp - 6, c2], [-9.5, -2.6], {...cl, easing: Easing.out(Easing.quad)});
       secRot = Math.sin(f * 0.18) * 0.12 * (1 - k * 0.6);
       secPos = null;                                     // a seção vai presa no gancho (desenhada no grupo da cabeça)
-      const base = V(0, lift, 0);
-      const dTras = V(Math.cos(ROT), 0, -Math.sin(ROT));  // oposto da lança (−x girado)
-      cam = base.clone().add(dTras.clone().multiplyScalar(1.6 - k * 0.3)).add(V(0, 2.6 - k * 0.4, 0.15));
-      const dl = V(-Math.cos(ROT), 0, Math.sin(ROT));
-      alvo = base.clone().add(dl.clone().multiplyScalar(3.0)).add(V(0, -3.6 + k * 1.2, 0)); fov = 46;
+      const dl = V(-Math.cos(ROT), 0, Math.sin(ROT)), perp = V(Math.sin(ROT), 0, Math.cos(ROT));
+      const gancho = dl.clone().multiplyScalar(-tx).add(V(0, lift + 0.55, 0));
+      cam = gancho.clone().add(perp.clone().multiplyScalar(1.3)).add(dl.clone().multiplyScalar(-0.9)).add(V(0, 1.5 - k * 0.3, 0));
+      alvo = gancho.clone().add(V(0, -4.2 + k * 1.6, 0)); fov = 52;
     } else {
       // 4b: a seção já está no trilho e desliza para dentro do vão; encaixa em b1
       const z = interpolate(f, [c2, te], [1.75, 0], {...cl, easing: Easing.in(Easing.quad)});
@@ -301,7 +303,7 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
       tremor = f >= te && f < te + 8 ? Math.sin(f * 3.1) * 0.03 * (1 - (f - te) / 8) : 0;
       poeira = te;
       const k = interpolate(f, [c2, dur], [0, 1], suave);
-      cam = V(3.0 - k * 0.3, 0.75, 2.5 - k * 0.2); alvo = V(0, 0.55, 0.45); fov = 36;
+      cam = V(3.3 - k * 0.3, 1.1, 3.6 - k * 0.3); alvo = V(0.05, 0.75, 0.55); fov = 44;
       ganchoY = -1.0; tx = -2.0;
       if (f >= te) pose = {'RightArm': [-2.9, 0, -0.35], 'RightForeArm': [-0.35, 0, 0], 'LeftArm': [-0.2, 0, 0.15], 'Head': [-0.15, 0, 0]};
       if (f >= te) mostraXic = false;
@@ -323,7 +325,7 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
       cam = V(1.9 + Math.sin(f * 0.37) * 0.03, -1.6 + Math.sin(f * 0.29) * 0.03, 2.3 - k * 0.2); alvo = V(0.3, 1.0, 0); fov = 34;
     } else {
       const k = interpolate(f, [c2, c2 + 14], [0, 1], {...cl, easing: Easing.out(Easing.cubic)});
-      cam = V(2.2 + k * 2.6, -0.2 + k * 0.5, 2.8 + k * 5.2); alvo = V(-1.4 * k, 1.3, 0.4 * k); fov = 40;
+      cam = V(2.2 + k * 5.0, -0.2 + k * 3.0, 2.8 + k * 1.2); alvo = V(-2.2 * k, 1.3 - k * 0.2, 1.4 * k); fov = 40 + k * 6;
       roll = interpolate(f, [tb, tt], [0, 0.085], cl);
       if (f >= tt - 4) baloes.push({txt: 'EITA…', f0: tt - 4, w: V(0.05, lift + 1.9, 0.9), cor: 'a', tam: 1.05});
     }
@@ -341,11 +343,11 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     mostraXic = f < tbal;
     if (f < c2) {
       const k = interpolate(f, [0, c2], [0, 1], suave);
-      cam = V(2.6 + k * 0.6, 2.6, 7.2 + k * 0.8); alvo = V(-0.9, 1.6, 0); fov = 42;
+      cam = V(3.8 + k * 0.4, 2.2, 8.6 + k * 0.6); alvo = V(-1.3, 1.0, 1.2); fov = 46;
     } else {
       const k = interpolate(f, [c2, dur], [0, 1], suave);
       const ang = 0.35 + k * 0.26, r = 9.5 + k * 2.4;
-      cam = V(Math.sin(ang) * r - 0.6, 2.0 + k * 0.4, Math.cos(ang) * r); alvo = V(-0.8, 1.1, 0); fov = 44;
+      cam = V(Math.sin(ang) * r + 0.4, 1.6 + k * 0.4, Math.cos(ang) * r); alvo = V(0.5, 0.5, 0); fov = 44;
       baloes.push({txt: 'EQUILIBRADO', f0: tbal + 8, w: V(-0.6, 3.6, 0), cor: 'g', tam: 1.0});
     }
   }
@@ -353,7 +355,7 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
   if (xicara) xicara.visible = mostraXic;
   mats.az.emissiveIntensity = gaiolaBrilho;
   mats.vm.emissiveIntensity = macacoBrilho;
-  mats.li.emissiveIntensity = 0.12 + 0.5 * secCor;
+  mats.li.emissiveIntensity = 0.05 + 0.22 * secCor;
   mats.li.color.set(secCor > 0.4 ? LIMAO : AMARELO);
   cam = cam.clone().add(V(tremor, tremor * 0.6, 0));
 
@@ -386,6 +388,12 @@ export const GuindasteToy3D: React.FC<{fase: string; dur: number; eventos: Recor
           <meshStandardMaterial map={rep(tex.dirt_floor_diff, 60, 60)} roughness={1} />
         </mesh>
         <primitive object={cidade} />
+        {[[0, 0], [Math.PI / 2, 0]].map(([r], i) => (
+          <mesh key={i} position={[-2.5, CHAO + 0.03, 1.7]} rotation={[-Math.PI / 2, 0, r + 0.6]}>
+            <planeGeometry args={[60, 2.4]} />
+            <meshStandardMaterial color="#4a4a50" roughness={0.95} />
+          </mesh>
+        ))}
         <primitive object={predio} />
         <Nuvem p={[-9, -8, -12]} s={0.32} />
         <Nuvem p={[8, -12, -6]} s={0.26} />
