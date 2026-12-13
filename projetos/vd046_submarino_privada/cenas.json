@@ -1,5 +1,5 @@
 {
- "_versao": "v1 automático 13/12: gancho descarga girando (Pixabay) + submarino real; 3D submarinotoy3d em bloco (privada, valvulas, jato, bateria, afunda); CTA elogio no submarino na superfície; loop no mar",
+ "_versao": "v1 automático 13/12: gancho descarga girando (Pixabay) + submarino real; 3D submarinotoy3d em bloco (privada, valvulas, jato, bateria, afunda); CTA elogio no submarino na superfície; loop no mar · v2 13/12: CTA novo (dono: o antigo era piada sem graça) — \"Aqui a ordem certa é: primeiro se inscreve, depois comenta… porque\"",
  "formato": "erro_perigo",
  "impacto_em": [
   "Mas embaixo"
@@ -170,6 +170,16 @@
       "desc": "a metal clank",
       "evento": "b1"
      }
+    ],
+    "cortes": [
+     {
+      "em": "na ordem",
+      "zoom": 1.2,
+      "foco": [
+       0.55,
+       0.52
+      ]
+     }
     ]
    },
    "marca_erro": "x",
@@ -317,13 +327,13 @@
   {
    "som_original": false,
    "revisao": "manual",
-   "em": "Descarga",
+   "em": "Aqui",
    "clipe": "pixabay_200993.mp4",
    "inicio": 1.0,
    "_parte": "CTA",
    "_sensacao": "orgulho",
    "_enquadramento": "AÇÃO: submarino navegando na superfície com esteira de espuma (centro = a torre)",
-   "_funcao": "CTA-elogio com a prova na tela: o submarino inteiro, antes da descarga (Pixabay)",
+   "_funcao": "CTA na ordem certa (como as válvulas): primeiro se inscreve, depois comenta — com o submarino inteiro na tela (Pixabay)",
    "foley": "vento_alto",
    "alvo": [
     0.42,
@@ -339,7 +349,7 @@
      "db": -14,
      "dur": 1.0,
      "desc": "rushing water",
-     "em": "Descarga",
+     "em": "Aqui",
      "no_clipe": 1.3
     }
    ]
@@ -347,12 +357,12 @@
   {
    "som_original": false,
    "revisao": "manual",
-   "em": "Se",
+   "em": "depois",
    "clipe": "pixabay_6772.mp4",
-   "inicio": 12.2,
+   "inicio": 12.0,
    "_parte": "FINAL",
    "_sensacao": "alerta",
-   "_enquadramento": "AÇÃO: a mesma descarga girando no vaso do gancho, 1,3 s antes do primeiro quadro (centro = o redemoinho)",
+   "_enquadramento": "AÇÃO: a mesma descarga girando no vaso do gancho, 1,5 s antes do primeiro quadro (centro = o redemoinho)",
    "_funcao": "loop visual: o último clipe termina no quadro em que o primeiro começa",
    "foley": "vento_alto",
    "alvo": [
@@ -369,7 +379,7 @@
      "db": -13,
      "dur": 1.0,
      "desc": "a big water splash",
-     "em": "porque",
+     "em": "depois",
      "no_clipe": 12.8
     }
    ]

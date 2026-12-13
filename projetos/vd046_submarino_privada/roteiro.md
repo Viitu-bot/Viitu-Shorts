@@ -12,7 +12,7 @@ pra dar descarga, abria válvulas na ordem certa… e alguém errou.
 Entrou o mar com tudo.
 Mas embaixo do banheiro ficavam as baterias: água salgada nelas vira gás venenoso.
 Tiveram que subir em plena guerra… e afundar o próprio submarino.
-Descarga bem dada é talento raro, igual você, inscrito. Se não é, se inscreve, porque
+Aqui a ordem certa é: primeiro se inscreve, depois comenta… porque
 
 ## Ganchos considerados (o 1 foi escolhido)
 1. «Uma descarga afundou esse submarino.» — quadro 0: a descarga real girando a água (o objeto que todo mundo usa + absurdo em 2 s). ✅
@@ -35,8 +35,8 @@ Descarga bem dada é talento raro, igual você, inscrito. Se não é, se inscrev
 [INÍCIO] Em 1945, a privada nova dele funcionava no fundo do mar… pra dar descarga, abria válvulas na ordem certa… e alguém errou.
 [MEIO] Entrou o mar com tudo. Mas embaixo do banheiro ficavam as baterias: água salgada nelas vira gás venenoso.
        Tiveram que subir em plena guerra… e afundar o próprio submarino.
-[CTA] Descarga bem dada é talento raro, igual você, inscrito. Se não é, se inscreve, porque  (cta_tipo "elogio")
-[FINAL] (loop → «…se inscreve, porque uma descarga afundou esse submarino.»)
+[CTA] Aqui a ordem certa é: primeiro se inscreve, depois comenta… porque  (cta_tipo "elogio" — dono 13/12: o CTA usa o segredo do vídeo, a ORDEM certa das válvulas)
+[FINAL] (loop → «…depois comenta… porque uma descarga afundou esse submarino.»)
 
 ## Marcações
 - impacto_em: "Mas embaixo" · destaques: descarga, submarino, privada, 1945, válvulas, errou, água, baterias, gás, afundar

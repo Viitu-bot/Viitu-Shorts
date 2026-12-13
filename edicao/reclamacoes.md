@@ -112,3 +112,8 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Loop visual:** o último clipe não emendava no primeiro. Regra de conferência: o último quadro do vídeo tem que levar ao primeiro (mesmo clipe terminando onde o vídeo começa, ou ângulo equivalente do mesmo sujeito). R6 só barra o MESMO segundo, não o clipe igual.
 - **Ação não mostrada:** a seringa do vd045 acabava no ar, longe do pescoço do cavalo. Conferir na prancha que a ação da frase (injetar, furar, segurar) TOCA o objeto: agulha dentro da pele, mão no objeto.
 - **Conferência antes de entregar:** ver o vídeo inteiro (1 quadro a cada ~0,8 s) e perguntar, quadro a quadro: a imagem mostra o que a fala diz? O fim emenda no começo?
+
+## 13/12 (vd046 — dono: "CTA piada sem graça, falta de criatividade… o CTA deve ser inteligente, lembra?")
+- **Erro:** «Descarga bem dada é talento raro, igual você, inscrito» = piada de banheiro + o mesmo molde "igual você, inscrito / Comenta aí, porque" em quase todo o lote (vd044, vd046, vd048, vd050 · vd043, vd045, vd047, vd049): virou fórmula de novo (reclamação 7, "CTA engessado").
+- **Regra (escada §2b, já escrita e não cumprida):** CTA inteligente = usa o MECANISMO/fio do vídeo (no vd046: a ORDEM certa das válvulas), a pessoa interage sem perceber que o vídeo acabou, resposta fácil, e a frase suspensa vira UMA frase com o gancho. Piada só se for do fio e adulta, nunca trocadilho de carimbo. Nunca repetir o molde de frase do vídeo anterior.
+- **Conferência antes de mandar:** ler o CTA do lote inteiro lado a lado; se dois CTAs têm o mesmo esqueleto, reescrever.
