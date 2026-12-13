@@ -25,7 +25,8 @@
  "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
  "creditos_descricao": "Foto colorizada: \"German and British troops during the Christmas Truce of 1914\" Cassowary Colorizations (CC BY 2.0, via Wikimedia Commons; original IWM Q 50721, domínio público). Vídeos: AlexKopeykin, adonyig (Pixabay); Maksim Goncharenok, Emmanuel Pius, RAHULKUMAR R, Mizuno K (Pexels). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Trincheiras 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"Moon Chime\" obscure music (CC0).",
  "excecao_dono": {
-  "3d_intercalado": "não se aplica: 3D em bloco contínuo (trincheiras, velas, sai); não existe vídeo colorido livre da trégua (a R12 barra preto e branco)"
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (trincheiras, velas, sai); não existe vídeo colorido livre da trégua (a R12 barra preto e branco)",
+  "loop_visual": "dono 13/12: último clipe = mesmo clipe do gancho, termina onde o vídeo começa"
  },
  "cenas": [
   {
@@ -33,7 +34,7 @@
    "revisao": "manual",
    "em": "No",
    "clipe": "pixabay_62530.mp4",
-   "inicio": 0.6,
+   "inicio": 1.0,
    "_parte": "GANCHO",
    "_sensacao": "perigo",
    "_enquadramento": "AÇÃO: a explosão levantando terra no campo (centro = a coluna de fumaça)",
@@ -54,7 +55,7 @@
      "dur": 1.2,
      "desc": "an explosion",
      "em": "No",
-     "no_clipe": 0.6
+     "no_clipe": 1.05
     }
    ]
   },
@@ -330,31 +331,24 @@
    "som_original": false,
    "revisao": "manual",
    "em": "Se",
-   "clipe": "pexels_12788730.mp4",
-   "inicio": 1.0,
+   "clipe": "pixabay_62530.mp4",
+   "inicio": 0.0,
    "_parte": "FINAL",
    "_sensacao": "gancho de volta",
-   "_enquadramento": "AÇÃO: o pé chutando a bola (centro = a bola)",
-   "_funcao": "loop: a bola rolando puxa «no meio da guerra, inimigos jogaram bola» (Pexels)",
+   "_enquadramento": "AÇÃO: o campo calmo do gancho, logo antes de a explosão do primeiro quadro estourar (centro = o ponto onde a terra vai subir)",
+   "_funcao": "loop visual: o último clipe termina no quadro em que o primeiro começa",
    "foley": "vento_gelado",
    "alvo": [
     0.5,
-    0.7
+    0.55
    ],
    "zoom": [
-    1.04,
-    1.2
+    1.0,
+    1.15
    ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_tennis_ball_bouncing_twice_on_a_hard_floor_close.mp3",
-     "db": -13,
-     "dur": 0.8,
-     "desc": "a ball bouncing",
-     "em": "porque",
-     "no_clipe": 2.0
-    }
-   ]
+   "sfx_cena": [],
+   "velocidade": 0.85,
+   "trecho_conferido": true
   }
  ]
 }

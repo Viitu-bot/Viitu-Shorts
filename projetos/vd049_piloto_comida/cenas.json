@@ -25,7 +25,8 @@
  "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
  "creditos_descricao": "Vídeos: Osman/Christiana Dj, RonaK PitambeR ChoudharY, Klaus Nielsen, Nadin Sh, Nano Erdozain, Dimitri Baret (Pexels). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Avião 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"C64 uptempo\" skrjablin (CC0).",
  "excecao_dono": {
-  "3d_intercalado": "não se aplica: 3D em bloco contínuo (cabine, comando, pouso); ninguém filmou o voo de 1975"
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (cabine, comando, pouso); ninguém filmou o voo de 1975",
+  "loop_visual": "dono 13/12: último clipe = mesmo clipe do gancho, termina onde o vídeo começa"
  },
  "cenas": [
   {
@@ -389,29 +390,29 @@
    "som_original": false,
    "revisao": "manual",
    "em": "Comenta",
-   "clipe": "pexels_15828510.mp4",
-   "inicio": 3.0,
+   "clipe": "pexels_36675372.mp4",
+   "inicio": 38.6,
    "_parte": "FINAL",
    "_sensacao": "gancho de volta",
-   "_enquadramento": "AÇÃO: o avião taxiando na pista (centro = o avião)",
-   "_funcao": "loop: o avião puxa 'piloto e copiloto nunca comem a mesma comida' (Pexels)",
+   "_enquadramento": "AÇÃO: os mesmos dois pilotos na cabine do gancho, 1,4 s antes do primeiro quadro (centro = as mãos nos comandos)",
+   "_funcao": "loop visual: o último clipe termina no quadro em que o primeiro começa",
    "foley": "cabine_aviao",
    "alvo": [
     0.5,
-    0.55
+    0.62
    ],
    "zoom": [
-    1.04,
-    1.2
+    1.0,
+    1.04
    ],
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/aviao_passa.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
      "db": -15,
      "dur": 1.2,
-     "desc": "an airplane passing",
+     "desc": "a mechanical switch click",
      "em": "Comenta",
-     "no_clipe": 3.1
+     "no_clipe": 39.4
     }
    ]
   }

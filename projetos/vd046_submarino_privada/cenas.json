@@ -25,7 +25,8 @@
  "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
  "creditos_descricao": "Vídeos (Pixabay): KlausHausmann, u_tj0337umwo, Stek59. Submarino 3D: \"Type VII D U-boat\" by martyn169 (CC BY 4.0). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Interior 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"Chefe NES\" SketchyLogic (CC0).",
  "excecao_dono": {
-  "3d_intercalado": "não se aplica: 3D em bloco contínuo (privada, valvulas, jato, bateria, afunda); não existe vídeo livre do U-1206 nem de dentro de um U-boat"
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (privada, valvulas, jato, bateria, afunda); não existe vídeo livre do U-1206 nem de dentro de um U-boat",
+  "loop_visual": "dono 13/12: último clipe = mesmo clipe do gancho, termina onde o vídeo começa"
  },
  "cenas": [
   {
@@ -342,20 +343,20 @@
    "som_original": false,
    "revisao": "manual",
    "em": "Se",
-   "clipe": "pixabay_205009.mp4",
-   "inicio": 5.0,
+   "clipe": "pixabay_6772.mp4",
+   "inicio": 12.2,
    "_parte": "FINAL",
    "_sensacao": "alerta",
-   "_enquadramento": "AÇÃO: ondas grandes do mar aberto (centro = a crista)",
-   "_funcao": "loop: o mar que engoliu o submarino puxa 'uma descarga afundou esse submarino' (Pixabay)",
+   "_enquadramento": "AÇÃO: a mesma descarga girando no vaso do gancho, 1,3 s antes do primeiro quadro (centro = o redemoinho)",
+   "_funcao": "loop visual: o último clipe termina no quadro em que o primeiro começa",
    "foley": "vento_alto",
    "alvo": [
-    0.55,
-    0.7
+    0.5,
+    0.5
    ],
    "zoom": [
-    1.05,
-    1.2
+    1.0,
+    1.12
    ],
    "sfx_cena": [
     {
@@ -364,7 +365,7 @@
      "dur": 1.0,
      "desc": "a big water splash",
      "em": "porque",
-     "no_clipe": 6.2
+     "no_clipe": 12.8
     }
    ]
   }

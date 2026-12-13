@@ -25,7 +25,8 @@
  "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
  "creditos_descricao": "Vídeos: cirmula, Life-Of-Vids, aghyadnajjar (Pixabay); Evgenij Mikhailov (Pexels). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Cozinha e caneca 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"A Wonderful Nightmare\" SpiderDave (CC0).",
  "excecao_dono": {
-  "3d_intercalado": "não se aplica: 3D em bloco contínuo (gira, arranhao, vulcao, palito); ninguém filma a bolha que não nasce"
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (gira, arranhao, vulcao, palito); ninguém filma a bolha que não nasce",
+  "loop_visual": "dono 13/12: último clipe = mesmo clipe do gancho, termina onde o vídeo começa"
  },
  "cenas": [
   {
@@ -33,7 +34,7 @@
    "revisao": "manual",
    "em": "Essa",
    "clipe": "pixabay_22514.mp4",
-   "inicio": 0.3,
+   "inicio": 1.7,
    "_parte": "GANCHO",
    "_sensacao": "perigo",
    "_enquadramento": "AÇÃO: ela põe a caneca no micro-ondas (centro = a mão na porta)",
@@ -54,7 +55,7 @@
      "dur": 1.6,
      "desc": "a microwave oven humming",
      "em": "água",
-     "no_clipe": 0.8
+     "no_clipe": 2.2
     }
    ]
   },
@@ -298,20 +299,20 @@
    "som_original": false,
    "revisao": "manual",
    "em": "Comenta",
-   "clipe": "pixabay_42861.mp4",
-   "inicio": 2.0,
+   "clipe": "pixabay_22514.mp4",
+   "inicio": 0.6,
    "_parte": "FINAL",
    "_sensacao": "alerta",
-   "_enquadramento": "CLOSE da porta do micro-ondas (centro = o vidro da porta)",
-   "_funcao": "loop: o micro-ondas puxa 'essa água vai explodir na mão dela' (Pixabay)",
+   "_enquadramento": "AÇÃO: a MESMA moça do gancho, 1,1 s antes do quadro inicial (termina exatamente onde o vídeo começa)",
+   "_funcao": "loop perfeito (dono 13/12): o último clipe termina no quadro em que o primeiro começa (pixabay_22514 @1.7)",
    "foley": "cozinha",
    "alvo": [
-    0.42,
+    0.4,
     0.5
    ],
    "zoom": [
-    1.05,
-    1.2
+    1.0,
+    1.1
    ],
    "sfx_cena": [
     {
@@ -320,7 +321,7 @@
      "dur": 1.2,
      "desc": "a microwave oven humming",
      "em": "porque",
-     "no_clipe": 2.4
+     "no_clipe": 1.2
     }
    ]
   }
