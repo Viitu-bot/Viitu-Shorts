@@ -11,7 +11,6 @@
 | ⚠️ | pexels_35786469.mp4 | terceiro SEM permissão registrada: crédito obrigatório na descrição; pedir permissão |
 | ⚠️ | pexels_7881206.mp4 | terceiro SEM permissão registrada: crédito obrigatório na descrição; pedir permissão |
 | ⚠️ | pexels_27060002.mp4 | terceiro SEM permissão registrada: crédito obrigatório na descrição; pedir permissão |
-| ⚠️ | pexels_10231672.mp4 | terceiro SEM permissão registrada: crédito obrigatório na descrição; pedir permissão |
 
 **RESULTADO:** ✅ liberado (⚠️ = crédito na descrição + pedir permissão)
 
