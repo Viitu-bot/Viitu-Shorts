@@ -44,12 +44,11 @@ def _seta(d: ImageDraw.ImageDraw, x: float, y: float, r: float) -> None:
     d.polygon(poli, fill=(255, 30, 30, 255), outline=(255, 255, 255, 255), width=10)
 
 
-def _titulo(im: Image.Image, texto: str) -> None:
+def _titulo(im: Image.Image, texto: str, y: int = 230) -> None:
     linhas = texto.upper().split("|") if "|" in texto else _quebrar(texto.upper())
     tam = 150 if max(len(l) for l in linhas) <= 12 else 120
     f = ImageFont.truetype(str(FONTE), tam)
     d = ImageDraw.Draw(im)
-    y = 230
     for k, l in enumerate(linhas):
         w = d.textlength(l, font=f)
         cor = (255, 215, 0) if k == len(linhas) - 1 else (255, 255, 255)      # última linha amarela (identidade)
@@ -68,7 +67,7 @@ def _quebrar(t: str) -> list[str]:
     return linhas + [atual]
 
 
-def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float = 1.1) -> Path:
+def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float = 1.1, y: int = 230) -> Path:
     pasta = RAIZ / "projetos" / projeto
     cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
     im = _quadro(pasta / "saida" / "cenas" / f"{cena:03d}.mp4", t)
@@ -79,8 +78,8 @@ def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float =
     im = im.crop((x0, y0, x0 + 1080, y0 + 1920))
     im = Image.blend(im, im.filter(ImageFilter.UnsharpMask(3, 120)), 0.6)          # mais nítida na miniatura
     topo = Image.new("L", (1, 1920))                                                # escurece o topo (título legível)
-    for y in range(1920):
-        topo.putpixel((0, y), int(150 * max(0, 1 - y / 900)))
+    for yy in range(1920):
+        topo.putpixel((0, yy), int(150 * max(0, 1 - yy / 900)))
     im = Image.composite(Image.new("RGB", im.size, (0, 0, 0)), im, topo.resize(im.size))
     camada = Image.new("RGBA", im.size, (0, 0, 0, 0))
     seta = cfg["cenas"][cena].get("seta")
@@ -88,7 +87,7 @@ def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float =
         x, y, r = seta
         _seta(ImageDraw.Draw(camada), (x - 540) * zoom + 540, (y - oy) * zoom + oy, r * zoom)
     im = Image.alpha_composite(im.convert("RGBA"), camada).convert("RGB")
-    _titulo(im, titulo)
+    _titulo(im, titulo, y)      # y: topo do título (padrão 230; mais baixo quando o rosto/sujeito está no alto do quadro)
     out = pasta / "capa.jpg"
     im.save(out, quality=92)
     print(f"Capa: {out.relative_to(RAIZ)}")
@@ -102,8 +101,9 @@ def main() -> None:
     p.add_argument("--t", type=float, default=0.6)
     p.add_argument("--cena", type=int, default=0)
     p.add_argument("--zoom", type=float, default=1.1)
+    p.add_argument("--y", type=int, default=230, help="topo do título em px (sujeito no alto → título mais baixo)")
     a = p.parse_args()
-    capa(a.projeto, a.titulo, a.t, a.cena, a.zoom)
+    capa(a.projeto, a.titulo, a.t, a.cena, a.zoom, a.y)
 
 
 if __name__ == "__main__":
