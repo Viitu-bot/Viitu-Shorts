@@ -426,9 +426,9 @@ export const SoroToy3D: React.FC<{fase: string; dur: number; eventos: Record<str
       pPos = V(-0.3, ALT / 2, 0.35); pRotY = 0.3;
       const fala = Math.sin(f * 0.45), olha = Math.sin(f * 0.16);   // o médico gesticula e mexe a cabeça enquanto pergunta (cena viva)
       pose = {'RightArm': [-0.9 + fala * 0.18, 0.1, -0.5], 'RightForeArm': [0, 0, -0.9 - fala * 0.3], 'LeftArm': [-0.6, -0.5, 0.6], 'LeftForeArm': [0, 0, 0.9], 'Head': [0.05 + fala * 0.06, 0.15 + olha * 0.22, 0]};
-      if (f >= tmd) baloes.push({txt: 'JARARACA OU CASCAVEL?', f0: tmd, w: V(0.25, ALT - 0.05, 0.35), cor: 'v', tam: 1.25});
+      if (f >= tmd) baloes.push({txt: 'JARARACA OU CASCAVEL?', f0: tmd, s: [0.5, 0.5], cor: 'v', tam: 1.1});   // fixo na tela: abaixo da legenda (y≈29%) e acima da cabeça
       const k = interpolate(f, [c2, dur], [0, 1], suave);
-      cam = V(0.15 - k * 0.1, 1.35, 4.3 - k * 0.35); alvo = V(0.05, 0.95, -0.1); fov = 46;   // ele inteiro do lado da cama, o balão no meio (antes batia na tarja do canal)
+      cam = V(0.15 - k * 0.1, 1.55, 6.4 - k * 0.4); alvo = V(0.05, 1.45, -0.1); fov = 46;   // mais longe e mirando acima: ele inteiro na metade de baixo, o balão no meio, a legenda em cima   // ele inteiro do lado da cama, o balão no meio (antes batia na tarja do canal)
       mostraPlaca = true;
     }
   }
