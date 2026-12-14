@@ -1646,5 +1646,77 @@
    "a deep cinematic boom",
    "a deep cinematic whoosh"
   ]
+ },
+ "gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3|1797186643983268382|a mechanical switch click": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a single mechanical keyboard key press",
+   "a spacebar press"
+  ]
+ },
+ "aviao_passa.mp3|1797181661563480791|an airplane passing": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "a big braam",
+   "a deep cinematic whoosh"
+  ]
+ },
+ "gen_whisking_eggs_in_a_glass_bowl_with_a_fork.mp3|1797186645542650903|a fork clinking in a glass bowl": {
+  "verdict": "no match",
+  "z": 1.7,
+  "parece": [
+   "ice cubes in a glass",
+   "lego bricks clicking"
+  ]
+ },
+ "gen_meat_sizzling_in_a_frying_pan.mp3|1797185928454310871|food frying in a pan": {
+  "verdict": "strong",
+  "z": 3.8,
+  "parece": [
+   "a spray can hissing",
+   "coins dropping"
+  ]
+ },
+ "gen_a_person_retching_and_gagging_with_nausea_then_a_w.mp3|1797185833452812121|a person gagging": {
+  "verdict": "strong",
+  "z": 4.2,
+  "parece": [
+   "a cow mooing",
+   "a person coughing"
+  ]
+ },
+ "gen_meat_sizzling_in_a_frying_pan.mp3|1797185928454310871|meat sizzling": {
+  "verdict": "strong",
+  "z": 3.8,
+  "parece": [
+   "a spray can hissing",
+   "coins dropping"
+  ]
+ },
+ "gen_a_short_cockpit_warning_alarm_three_sharp_electron.mp3|1797185834504436842|an electronic alarm beeping": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "a doorbell",
+   "an alarm clock beeping"
+  ]
+ },
+ "gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3|1797186648364318815|metal clanking": {
+  "verdict": "strong",
+  "z": 3.3,
+  "parece": [
+   "a metal scrape",
+   "ice cubes in a glass"
+  ]
+ },
+ "gen_a_knife_slicing_through_a_soft_omelette_on_a_woode.mp3|1797186647204815175|a knife cutting": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a sword being drawn",
+   "a metal scrape"
+  ]
  }
 }

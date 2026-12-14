@@ -83,7 +83,7 @@
           "arquivo": "biblioteca_sfx/03_foley_textura/aviao_passa.mp3",
           "db": -14,
           "dur": 1.6,
-          "desc": "an airplane passing",
+          "desc": "an aircraft flying overhead",
           "em": "Em",
           "no_clipe": 1.0
         }
@@ -110,10 +110,10 @@
       ],
       "sfx_cena": [
         {
-          "arquivo": "biblioteca_sfx/03_foley_textura/gen_whisking_eggs_in_a_glass_bowl_with_a_fork.mp3",
+          "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_fork_whisking_eggs_in_a_bowl_fast_metal_clinking.mp3",
           "db": -14,
           "dur": 1.4,
-          "desc": "a fork clinking in a glass bowl",
+          "desc": "whisking eggs in a bowl",
           "em": "cozinheiro",
           "no_clipe": 3.1
         }
