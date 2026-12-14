@@ -1,354 +1,354 @@
 {
- "_versao": "v1 automático 13/12: gancho explosão real (Pixabay) + foto colorizada da trégua (Commons CC BY); velas reais; 3D trincheiratoy3d em bloco (trincheiras, velas, sai); bola real; fumaça; papoulas no CTA; chute no loop · v2 13/12: CTA novo «Eles responderam com música… você responde com um inscrever, porque»",
- "formato": "recorde_historia",
- "impacto_em": [
-  "Mas os"
- ],
- "destaques": [
-  "guerra",
-  "inimigos",
-  "bola",
-  "1914",
-  "trinta",
-  "velas",
-  "Noite",
-  "arma",
-  "ninguém",
-  "generais"
- ],
- "musica": "jogo_antigo/emocional/sino_da_lua_obscuremusic.mp3",
- "cta": {
-  "em": "inscrever",
-  "texto": "🔔 SE INSCREVE"
- },
- "cta_tipo": "elogio",
- "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
- "creditos_descricao": "Foto colorizada: \"German and British troops during the Christmas Truce of 1914\" Cassowary Colorizations (CC BY 2.0, via Wikimedia Commons; original IWM Q 50721, domínio público). Vídeos: AlexKopeykin, adonyig (Pixabay); Maksim Goncharenok, Emmanuel Pius, RAHULKUMAR R, Mizuno K (Pexels). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Trincheiras 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"Moon Chime\" obscure music (CC0).",
- "excecao_dono": {
-  "3d_intercalado": "não se aplica: 3D em bloco contínuo (trincheiras, velas, sai); não existe vídeo colorido livre da trégua (a R12 barra preto e branco)",
-  "loop_visual": "dono 13/12: último clipe = mesmo clipe do gancho, termina onde o vídeo começa"
- },
- "cenas": [
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "No",
-   "clipe": "pixabay_62530.mp4",
-   "inicio": 1.0,
-   "_parte": "GANCHO",
-   "_sensacao": "perigo",
-   "_enquadramento": "AÇÃO: a explosão levantando terra no campo (centro = a coluna de fumaça)",
-   "_funcao": "gancho real: a guerra explodindo no quadro 0 (Pixabay)",
-   "foley": "vento_gelado",
-   "alvo": [
-    0.5,
-    0.55
-   ],
-   "zoom": [
-    1.15,
-    1.3
-   ],
-   "sfx_cena": [
+  "_versao": "v1 automático 13/12: gancho explosão real (Pixabay) + foto colorizada da trégua (Commons CC BY); velas reais; 3D trincheiratoy3d em bloco (trincheiras, velas, sai); bola real; fumaça; papoulas no CTA; chute no loop · v2 13/12: CTA novo «Eles responderam com música… você responde com um inscrever, porque»",
+  "formato": "recorde_historia",
+  "impacto_em": [
+    "Mas os"
+  ],
+  "destaques": [
+    "guerra",
+    "inimigos",
+    "bola",
+    "1914",
+    "trinta",
+    "velas",
+    "Noite",
+    "arma",
+    "ninguém",
+    "generais"
+  ],
+  "musica": "jogo_antigo/emocional/sino_da_lua_obscuremusic.mp3",
+  "cta": {
+    "em": "inscrever",
+    "texto": "🔔 SE INSCREVE"
+  },
+  "cta_tipo": "elogio",
+  "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
+  "creditos_descricao": "Foto colorizada: \"German and British troops during the Christmas Truce of 1914\" Cassowary Colorizations (CC BY 2.0, via Wikimedia Commons; original IWM Q 50721, domínio público). Vídeos: AlexKopeykin, adonyig (Pixabay); Maksim Goncharenok, Emmanuel Pius, RAHULKUMAR R, Mizuno K (Pexels). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Trincheiras 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"Moon Chime\" obscure music (CC0).",
+  "excecao_dono": {
+    "3d_intercalado": "não se aplica: 3D em bloco contínuo (trincheiras, velas, sai); não existe vídeo colorido livre da trégua (a R12 barra preto e branco)",
+    "loop_visual": "dono 13/12: último clipe = mesmo clipe do gancho, termina onde o vídeo começa"
+  },
+  "cenas": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
-     "db": -9,
-     "dur": 1.2,
-     "desc": "an explosion",
-     "em": "No",
-     "no_clipe": 1.05
-    }
-   ]
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "inimigos",
-   "clipe": "tregua_colorizada.jpg",
-   "_parte": "GANCHO",
-   "_sensacao": "absurdo",
-   "_enquadramento": "CLOSE dos soldados inimigos juntos na terra de ninguém (centro = o grupo de casacos cinza e cáqui)",
-   "_funcao": "a prova real: alemães e ingleses juntos no Natal de 1914 (foto colorizada, Commons CC BY)",
-   "foley": "vento_gelado",
-   "alvo": [
-    0.6,
-    0.6
-   ],
-   "foco": [
-    0.6,
-    0.6
-   ],
-   "zoom": [
-    1.05,
-    1.2
-   ]
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Natal",
-   "clipe": "pexels_6283478.mp4",
-   "inicio": 5.0,
-   "_parte": "INÍCIO",
-   "_sensacao": "aconchego",
-   "_enquadramento": "CLOSE da mão acendendo a vela, árvore de Natal ao fundo (centro = a chama)",
-   "_funcao": "Natal: a vela acendendo (Pexels)",
-   "foley": "vento_gelado",
-   "alvo": [
-    0.62,
-    0.5
-   ],
-   "zoom": [
-    1.05,
-    1.18
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_tiny_golden_bells_ringing_magical_shimmer.mp3",
-     "db": -16,
-     "dur": 1.2,
-     "desc": "small bells ringing",
-     "em": "Natal",
-     "no_clipe": 5.1
-    }
-   ],
-   "suave_ok": "vela acesa à luz baixa com a árvore de Natal desfocada (bokeh) ao fundo: a cena é lisa de verdade; nitidez máx. do clipe 37"
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "a trincheira",
-   "clipe": "pixabay_62530.mp4",
-   "inicio": 0,
-   "manter": true,
-   "_parte": "INÍCIO",
-   "_sensacao": "tensão",
-   "_funcao": "3D: as duas trincheiras de brinquedo frente a frente à noite; a câmera sobe e a régua vermelha liga um muro no outro (30 m)",
-   "foley": "vento_gelado",
-   "contador": {
-    "ate": 30,
-    "sufixo": " m",
-    "em": "trinta"
-   },
-   "animacao": {
-    "nome": "trincheiratoy3d",
-    "fase": "trincheiras",
-    "eventos": {
-     "b0": "trinta"
+      "som_original": false,
+      "revisao": "manual",
+      "em": "No",
+      "clipe": "pixabay_62530.mp4",
+      "inicio": 1.0,
+      "_parte": "GANCHO",
+      "_sensacao": "perigo",
+      "_enquadramento": "AÇÃO: a explosão levantando terra no campo (centro = a coluna de fumaça)",
+      "_funcao": "gancho real: a guerra explodindo no quadro 0 (Pixabay)",
+      "foley": "vento_gelado",
+      "alvo": [
+        0.5,
+        0.55
+      ],
+      "zoom": [
+        1.15,
+        1.3
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
+          "db": -9,
+          "dur": 1.2,
+          "desc": "an explosion",
+          "em": "No",
+          "no_clipe": 1.05
+        }
+      ]
     },
-    "sfx": [
-     {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
-      "db": -8,
-      "dur": 0.6,
-      "desc": "a soft air whoosh"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -12,
-      "dur": 0.5,
-      "desc": "a tick",
-      "evento": "b0"
-     }
-    ]
-   }
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Os alemães",
-   "clipe": "pixabay_62530.mp4",
-   "inicio": 0,
-   "manter": true,
-   "_parte": "INÍCIO",
-   "_sensacao": "encanto",
-   "_funcao": "3D: em cima da trincheira alemã as velas das árvores de Natal acendem e os soldados de capacete de ponta cantam (♪ NOITE FELIZ ♪)",
-   "foley": "vento_gelado",
-   "animacao": {
-    "nome": "trincheiratoy3d",
-    "fase": "velas",
-    "eventos": {
-     "b0": "velas",
-     "b1": "Noite"
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "inimigos",
+      "clipe": "tregua_colorizada.jpg",
+      "_parte": "GANCHO",
+      "_sensacao": "absurdo",
+      "_enquadramento": "CLOSE dos soldados inimigos juntos na terra de ninguém (centro = o grupo de casacos cinza e cáqui)",
+      "_funcao": "a prova real: alemães e ingleses juntos no Natal de 1914 (foto colorizada, Commons CC BY)",
+      "foley": "vento_gelado",
+      "alvo": [
+        0.6,
+        0.6
+      ],
+      "foco": [
+        0.6,
+        0.6
+      ],
+      "zoom": [
+        1.05,
+        1.2
+      ]
     },
-    "sfx": [
-     {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-      "db": -9,
-      "dur": 0.5,
-      "desc": "a quick whoosh"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/gen_jingle_bells_shaken_once_with_a_sparkling_ring_out.mp3",
-      "db": -14,
-      "dur": 0.9,
-      "desc": "jingle bells",
-      "evento": "b0"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/gen_tiny_golden_bells_ringing_magical_shimmer.mp3",
-      "db": -14,
-      "dur": 1.0,
-      "desc": "small bells ringing",
-      "evento": "b1"
-     }
-    ]
-   }
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Os ingleses",
-   "clipe": "pixabay_62530.mp4",
-   "inicio": 0,
-   "manter": true,
-   "_parte": "MEIO",
-   "_sensacao": "coragem",
-   "_funcao": "3D: notas voltam do lado inglês; o personagem sobe o saco de areia de mãos vazias e entra na terra de ninguém (SEM ARMA!)",
-   "foley": "vento_gelado",
-   "animacao": {
-    "nome": "trincheiratoy3d",
-    "fase": "sai",
-    "eventos": {
-     "c2": "maluco",
-     "b1": "arma"
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Natal",
+      "clipe": "pexels_6283478.mp4",
+      "inicio": 5.0,
+      "_parte": "INÍCIO",
+      "_sensacao": "aconchego",
+      "_enquadramento": "CLOSE da mão acendendo a vela, árvore de Natal ao fundo (centro = a chama)",
+      "_funcao": "Natal: a vela acendendo (Pexels)",
+      "foley": "vento_gelado",
+      "alvo": [
+        0.62,
+        0.5
+      ],
+      "zoom": [
+        1.05,
+        1.18
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/03_foley_textura/gen_one_strong_shake_of_big_sleigh_bells_rich_and_fest.mp3",
+          "db": -16,
+          "dur": 1.2,
+          "desc": "small bells ringing",
+          "em": "Natal",
+          "no_clipe": 5.1
+        }
+      ],
+      "suave_ok": "vela acesa à luz baixa com a árvore de Natal desfocada (bokeh) ao fundo: a cena é lisa de verdade; nitidez máx. do clipe 37"
     },
-    "sfx": [
-     {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
-      "db": -8,
-      "dur": 0.6,
-      "desc": "a soft air whoosh"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/passos_neve.mp3",
-      "db": -10,
-      "dur": 1.2,
-      "desc": "footsteps on snow",
-      "evento": "c2"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -12,
-      "dur": 0.5,
-      "desc": "a tick",
-      "evento": "b1"
-     }
-    ]
-   }
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Ninguém",
-   "clipe": "pexels_37568235.mp4",
-   "inicio": 1.0,
-   "_parte": "MEIO",
-   "_sensacao": "alívio",
-   "_enquadramento": "CLOSE da bola velha de couro na mão, grama embaixo (centro = a bola)",
-   "_funcao": "a resposta do gancho: a bola gasta na terra de ninguém (Pexels)",
-   "foley": "vento_gelado",
-   "alvo": [
-    0.55,
-    0.45
-   ],
-   "zoom": [
-    1.0,
-    1.12
-   ],
-   "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_tennis_ball_bouncing_twice_on_a_hard_floor_close.mp3",
-     "db": -13,
-     "dur": 0.8,
-     "desc": "a ball bouncing",
-     "em": "bola",
-     "no_clipe": 2.2
-    }
-   ]
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Mas os",
-   "clipe": "pexels_36917523.mp4",
-   "inicio": 2.0,
-   "_parte": "MEIO",
-   "_sensacao": "amargura",
-   "acao_continua": "a coluna de fumaça subindo do campo (o bombardeio do Natal seguinte)",
-   "_enquadramento": "AÇÃO: a coluna de fumaça branca subindo do campo (centro = a fumaça)",
-   "_funcao": "os generais mandaram atirar: fumaça de tiro sobre o campo (Pexels)",
-   "foley": "vento_gelado",
-   "alvo": [
-    0.4,
-    0.3
-   ],
-   "zoom": [
-    1.25,
-    1.4
-   ],
-   "sfx_cena": [
+      "som_original": false,
+      "revisao": "manual",
+      "em": "a trincheira",
+      "clipe": "pixabay_62530.mp4",
+      "inicio": 0,
+      "manter": true,
+      "_parte": "INÍCIO",
+      "_sensacao": "tensão",
+      "_funcao": "3D: as duas trincheiras de brinquedo frente a frente à noite; a câmera sobe e a régua vermelha liga um muro no outro (30 m)",
+      "foley": "vento_gelado",
+      "contador": {
+        "ate": 30,
+        "sufixo": " m",
+        "em": "trinta"
+      },
+      "animacao": {
+        "nome": "trincheiratoy3d",
+        "fase": "trincheiras",
+        "eventos": {
+          "b0": "trinta"
+        },
+        "sfx": [
+          {
+            "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+            "db": -8,
+            "dur": 0.6,
+            "desc": "a soft air whoosh"
+          },
+          {
+            "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+            "db": -12,
+            "dur": 0.5,
+            "desc": "a tick",
+            "evento": "b0"
+          }
+        ]
+      }
+    },
     {
-     "arquivo": "biblioteca_sfx/01_gancho_impacto/boom.mp3",
-     "db": -9,
-     "dur": 1.2,
-     "desc": "a deep boom",
-     "em": "atirar",
-     "no_clipe": 4.4
-    }
-   ]
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Eles",
-   "clipe": "pixabay_16453.mp4",
-   "inicio": 3.0,
-   "_parte": "CTA",
-   "_sensacao": "orgulho",
-   "_enquadramento": "CLOSE das papoulas vermelhas balançando no campo (centro = as flores)",
-   "_funcao": "CTA elogio: papoulas, a flor que lembra os soldados da 1ª Guerra (Pixabay)",
-   "foley": "vento_gelado",
-   "alvo": [
-    0.45,
-    0.6
-   ],
-   "zoom": [
-    1.08,
-    1.24
-   ],
-   "sfx_cena": [
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Os alemães",
+      "clipe": "pixabay_62530.mp4",
+      "inicio": 0,
+      "manter": true,
+      "_parte": "INÍCIO",
+      "_sensacao": "encanto",
+      "_funcao": "3D: em cima da trincheira alemã as velas das árvores de Natal acendem e os soldados de capacete de ponta cantam (♪ NOITE FELIZ ♪)",
+      "foley": "vento_gelado",
+      "animacao": {
+        "nome": "trincheiratoy3d",
+        "fase": "velas",
+        "eventos": {
+          "b0": "velas",
+          "b1": "Noite"
+        },
+        "sfx": [
+          {
+            "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+            "db": -9,
+            "dur": 0.5,
+            "desc": "a quick whoosh"
+          },
+          {
+            "arquivo": "biblioteca_sfx/03_foley_textura/gen_jingle_bells_shaken_once_with_a_sparkling_ring_out.mp3",
+            "db": -14,
+            "dur": 0.9,
+            "desc": "jingle bells",
+            "evento": "b0"
+          },
+          {
+            "arquivo": "biblioteca_sfx/03_foley_textura/gen_one_strong_shake_of_big_sleigh_bells_rich_and_fest.mp3",
+            "db": -14,
+            "dur": 1.0,
+            "desc": "small bells ringing",
+            "evento": "b1"
+          }
+        ]
+      }
+    },
     {
-     "arquivo": "biblioteca_sfx/05_ambiencia/vento_gelado.mp3",
-     "db": -14,
-     "dur": 1.6,
-     "desc": "wind blowing",
-     "em": "Eles",
-     "no_clipe": 3.2
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Os ingleses",
+      "clipe": "pixabay_62530.mp4",
+      "inicio": 0,
+      "manter": true,
+      "_parte": "MEIO",
+      "_sensacao": "coragem",
+      "_funcao": "3D: notas voltam do lado inglês; o personagem sobe o saco de areia de mãos vazias e entra na terra de ninguém (SEM ARMA!)",
+      "foley": "vento_gelado",
+      "animacao": {
+        "nome": "trincheiratoy3d",
+        "fase": "sai",
+        "eventos": {
+          "c2": "maluco",
+          "b1": "arma"
+        },
+        "sfx": [
+          {
+            "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+            "db": -8,
+            "dur": 0.6,
+            "desc": "a soft air whoosh"
+          },
+          {
+            "arquivo": "biblioteca_sfx/03_foley_textura/passos_neve.mp3",
+            "db": -10,
+            "dur": 1.2,
+            "desc": "footsteps on snow",
+            "evento": "c2"
+          },
+          {
+            "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+            "db": -12,
+            "dur": 0.5,
+            "desc": "a tick",
+            "evento": "b1"
+          }
+        ]
+      }
+    },
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Ninguém",
+      "clipe": "pexels_37568235.mp4",
+      "inicio": 1.0,
+      "_parte": "MEIO",
+      "_sensacao": "alívio",
+      "_enquadramento": "CLOSE da bola velha de couro na mão, grama embaixo (centro = a bola)",
+      "_funcao": "a resposta do gancho: a bola gasta na terra de ninguém (Pexels)",
+      "foley": "vento_gelado",
+      "alvo": [
+        0.55,
+        0.45
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
+          "db": -13,
+          "dur": 0.8,
+          "desc": "a dull thud",
+          "em": "bola",
+          "no_clipe": 2.2
+        }
+      ]
+    },
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Mas os",
+      "clipe": "pexels_36917523.mp4",
+      "inicio": 2.0,
+      "_parte": "MEIO",
+      "_sensacao": "amargura",
+      "acao_continua": "a coluna de fumaça subindo do campo (o bombardeio do Natal seguinte)",
+      "_enquadramento": "AÇÃO: a coluna de fumaça branca subindo do campo (centro = a fumaça)",
+      "_funcao": "os generais mandaram atirar: fumaça de tiro sobre o campo (Pexels)",
+      "foley": "vento_gelado",
+      "alvo": [
+        0.4,
+        0.3
+      ],
+      "zoom": [
+        1.25,
+        1.4
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/01_gancho_impacto/cc0_impact_kenney-sci-lowfrequency-explosion-000.ogg",
+          "db": -9,
+          "dur": 1.2,
+          "desc": "a deep boom",
+          "em": "atirar",
+          "no_clipe": 4.4
+        }
+      ]
+    },
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Eles",
+      "clipe": "pixabay_16453.mp4",
+      "inicio": 3.0,
+      "_parte": "CTA",
+      "_sensacao": "orgulho",
+      "_enquadramento": "CLOSE das papoulas vermelhas balançando no campo (centro = as flores)",
+      "_funcao": "CTA elogio: papoulas, a flor que lembra os soldados da 1ª Guerra (Pixabay)",
+      "foley": "vento_gelado",
+      "alvo": [
+        0.45,
+        0.6
+      ],
+      "zoom": [
+        1.08,
+        1.24
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/05_ambiencia/vento_gelado.mp3",
+          "db": -14,
+          "dur": 1.6,
+          "desc": "wind blowing",
+          "em": "Eles",
+          "no_clipe": 3.2
+        }
+      ]
+    },
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "você",
+      "clipe": "pixabay_62530.mp4",
+      "inicio": 0.0,
+      "_parte": "FINAL",
+      "_sensacao": "gancho de volta",
+      "_enquadramento": "AÇÃO: o campo calmo do gancho, logo antes de a explosão do primeiro quadro estourar (centro = o ponto onde a terra vai subir)",
+      "_funcao": "loop visual: o último clipe termina no quadro em que o primeiro começa",
+      "foley": "vento_gelado",
+      "alvo": [
+        0.5,
+        0.55
+      ],
+      "zoom": [
+        1.0,
+        1.15
+      ],
+      "sfx_cena": [],
+      "velocidade": 0.5,
+      "trecho_conferido": true
     }
-   ]
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "você",
-   "clipe": "pixabay_62530.mp4",
-   "inicio": 0.0,
-   "_parte": "FINAL",
-   "_sensacao": "gancho de volta",
-   "_enquadramento": "AÇÃO: o campo calmo do gancho, logo antes de a explosão do primeiro quadro estourar (centro = o ponto onde a terra vai subir)",
-   "_funcao": "loop visual: o último clipe termina no quadro em que o primeiro começa",
-   "foley": "vento_gelado",
-   "alvo": [
-    0.5,
-    0.55
-   ],
-   "zoom": [
-    1.0,
-    1.15
-   ],
-   "sfx_cena": [],
-   "velocidade": 0.5,
-   "trecho_conferido": true
-  }
- ]
+  ]
 }

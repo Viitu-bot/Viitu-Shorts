@@ -1566,5 +1566,61 @@
    "a dripping tap",
    "a liquid bloop"
   ]
+ },
+ "explosao_abafada.mp3|1797046659470237553|an explosion": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "an explosion",
+   "a deep cinematic boom"
+  ]
+ },
+ "gen_tiny_golden_bells_ringing_magical_shimmer.mp3|1797046659478237554|small bells ringing": {
+  "verdict": "no match",
+  "z": 1.9,
+  "parece": [
+   "coins dropping",
+   "a triangle hit"
+  ]
+ },
+ "gen_jingle_bells_shaken_once_with_a_sparkling_ring_out.mp3|1797046659474237554|jingle bells": {
+  "verdict": "plausible",
+  "z": 3.0,
+  "parece": [
+   "a triangle hit",
+   "coins dropping"
+  ]
+ },
+ "passos_neve.mp3|1797046659482237554|footsteps on snow": {
+  "verdict": "strong",
+  "z": 5.3,
+  "parece": [
+   "digging in soil",
+   "footsteps on gravel"
+  ]
+ },
+ "gen_tennis_ball_bouncing_twice_on_a_hard_floor_close.mp3|1797046659478237554|a ball bouncing": {
+  "verdict": "no match",
+  "z": 0.6,
+  "parece": [
+   "a single mechanical keyboard key press",
+   "a deep thocky mechanical keyboard"
+  ]
+ },
+ "boom.mp3|1797046659458237553|a deep boom": {
+  "verdict": "weak",
+  "z": 2.4,
+  "parece": [
+   "a kick drum",
+   "a sub bass drop"
+  ]
+ },
+ "vento_gelado.mp3|1797046659458237553|wind blowing": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "a gust of wind rushing past",
+   "a downlifter falling sweep"
+  ]
  }
 }
