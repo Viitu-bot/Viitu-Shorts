@@ -5,7 +5,7 @@
 4. 7.3-11.4s [MEIO] "Bolha" — 3D microondastoy3d — 3D: caneca cortada ao meio: no arranhão nascem bolhinhas (círculo); a caneca lisa fica sem nenhuma (LISA) — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3', 'biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
 5. 11.4-15.1s [MEIO] "Mas é" — 3D microondastoy3d — 3D: a colher entra na caneca em 'mexer'; nasce tudo de uma vez e a água sobe num jorro, ele pula pra trás (VULCÃO!) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gota_agua.mp3', 'biblioteca_sfx/03_foley_textura/gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3', 'biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3']
 6. 15.1-17.8s [MEIO] "O truque" — 3D microondastoy3d — 3D: o palito de madeira cai na caneca; bolhinhas calmas sobem por ele; ele de joinha (DE BOA) — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/underwater_bubbles_deep.mp3']
-7. 17.8-19.7s [CTA] "Conhece" — pixabay_42861.mp4 @6.3s — CTA-pergunta com a prova na tela: alguém ligando o micro-ondas (Pixabay) — sons: ['microondas_zumbido.mp3 @7.0s']
+7. 17.8-19.7s [CTA] "Conhece" — pixabay_42861.mp4 @7.0s — CTA-pergunta com a prova na tela: alguém ligando o micro-ondas (Pixabay) — sons: ['microondas_zumbido.mp3 @7.6s']
 8. 19.7-21.3s [FINAL] "Marca" — pixabay_22514.mp4 @0.0s — loop perfeito (dono 13/12): o último clipe termina no quadro em que o primeiro começa (pixabay_22514 @0.6) — sons: ['microondas_zumbido.mp3 @0.05s']
 
 ## OUVIDO (earshot)
