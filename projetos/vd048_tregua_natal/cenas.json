@@ -270,21 +270,21 @@
       "som_original": false,
       "revisao": "manual",
       "em": "Mas os",
-      "clipe": "pexels_36917523.mp4",
-      "inicio": 2.0,
+      "clipe": "pixabay_61415.mp4",
+      "inicio": 10.0,
       "_parte": "MEIO",
       "_sensacao": "amargura",
-      "acao_continua": "a coluna de fumaça subindo do campo (o bombardeio do Natal seguinte)",
-      "_enquadramento": "AÇÃO: a coluna de fumaça branca subindo do campo (centro = a fumaça)",
-      "_funcao": "os generais mandaram atirar: fumaça de tiro sobre o campo (Pexels)",
+      "acao_continua": "a explosão de fumaça preta engolindo a mata (o bombardeio do Natal seguinte)",
+      "_enquadramento": "AÇÃO: a explosão de fumaça preta estourando na mata de outono (centro = a fumaça)",
+      "_funcao": "os generais mandaram atirar: explosão de guerra na mata (Pixabay)",
       "foley": "vento_gelado",
       "alvo": [
-        0.4,
-        0.3
+        0.5,
+        0.4
       ],
       "zoom": [
-        1.25,
-        1.4
+        1.0,
+        1.15
       ],
       "sfx_cena": [
         {
@@ -292,9 +292,13 @@
           "db": -9,
           "dur": 1.2,
           "desc": "a deep boom",
-          "em": "atirar",
-          "no_clipe": 4.4
+          "em": "Mas",
+          "no_clipe": 10.05
         }
+      ],
+      "foco": [
+        0.5,
+        0.5
       ]
     },
     {
