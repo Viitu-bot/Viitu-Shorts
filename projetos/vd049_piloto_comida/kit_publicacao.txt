@@ -1,35 +1,33 @@
-KIT DE PUBLICAÇÃO — vd049 (sexta 25/12 às 06:00, Natal) · tipo 4 (motivo que ninguém conta) · formato motivo oculto · CTA = PERGUNTA (comentário)
+KIT DE PUBLICAÇÃO — vd049 (sexta 25/12 às 06:00) · tipo 4 (o motivo que ninguém conta) · formato motivo oculto · CTA = PERGUNTA (omelete ou bife)
 
-PROVA DE VIEWS: o mesmo tema lá fora tem 11,25 mi de views (FURVAX, lote 20–31/12) — https://youtube.com/shorts/wS26MH2WsiQ · em português o maior tem 140 mil.
+PROVA DE VIEWS: o mesmo tema lá fora tem 11,25 mi de views (FURVAX, conferido na API do YouTube em 14/12) — https://youtube.com/shorts/wS26MH2WsiQ · em português o maior tem 140 mil.
 
 1. TÍTULO E DESCRIÇÃO CURTA
-Título: Pilotos comem pratos diferentes ✈️  (novo 14/12 — dono: premissa nas primeiras palavras; troca no YouTube em 17/12)
-Descrição: Em 3 de fevereiro de 1975, um voo da Japan Air Lines (Boeing 747) saiu de Anchorage com um café da manhã de omelete feito por um cozinheiro com os dedos infeccionados por estafilococo. Perto de 144 pessoas passaram mal no ar. Os pilotos escaparam porque o relógio do corpo deles ainda estava no horário do Alasca e eles tinham pedido bife de jantar: se tivessem comido o omelete, talvez não conseguissem pousar. Depois do caso, o médico que investigou sugeriu que a tripulação da cabine coma pratos diferentes, feitos por cozinheiros diferentes, e muitas companhias aéreas adotaram a prática (não é lei: cada companhia decide).
-Vídeos de apoio: Pexels (Osman Başkurt, Christiana Dj, RonaK PitambeR ChoudharY, Klaus Nielsen, Clever Diet, cottonbro studio, Dimitri Baret). Personagem 3D: "Mini Chibi Kid" by joaobaltieri (CC BY). Avião 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre).
+Título: Pilotos comem pratos diferentes ✈️  (novo 14/12 — dono: premissa nas primeiras palavras)
+Descrição: Em fevereiro de 1975, num voo da Japan Air Lines de Anchorage para Copenhague, um cozinheiro com os dedos infeccionados preparou o omelete do café da manhã. Uma hora depois, 144 pessoas a bordo estavam passando mal. O comandante e o copiloto escaparam por sorte: o relógio do corpo pedia janta e eles comeram bife. Desde então, muitas companhias servem pratos diferentes, feitos por cozinheiros diferentes, para quem pilota.
+Vídeos de apoio: Pexels (Christiana Dj, RonaK PitambeR ChoudharY, Klaus Nielsen, Clever Diet, cottonbro studio). Personagem 3D: "Mini Chibi Kid" by joaobaltieri (CC BY). Avião e cabine 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre) e efeitos gerados na ElevenLabs.
 Música: "C64 uptempo" (skrjablin, CC0).
-Fontes dos fatos: Wikipedia "Japan Air Lines food poisoning incident" (cita The Lancet 1975 e The New York Times 1975), Anchorage Daily News (17/12/2023), SKYbrary "Food Poisoning", USA Today "Ask the Captain" (16/09/2018).
-#aviacao #piloto #curiosidades #comida #historia
+Fontes dos fatos: Wikipedia (Japan Air Lines food poisoning incident, cita The Lancet 1975), Anchorage Daily News, USA Today (Ask the Captain), SKYbrary.
+#aviacao #piloto #curiosidades #aviao #historia
 
 2. COMENTÁRIO FIXADO
-Um omelete de avião quase deixou um 747 sem piloto. 😳
-O pulo do gato: os dois pilotos escaparam por sorte (o corpo pedia janta), mas sorte não é plano. Por isso muitas companhias pedem pratos diferentes, de cozinheiros diferentes.
-Agora fala: você ainda comeria omelete no avião? 👇
+144 pessoas passando mal no ar… e os dois pilotos salvos por um bife 🍳✈️
+O pulo do gato: se o mesmo prato derruba os dois, não sobra ninguém pra pousar. Por isso prato diferente e cozinheiro diferente.
+Agora fala: no lugar deles, você ia de omelete ou de bife? 👇
 
 3. POST DE TRIVIA (aba Comunidade) — enquete
-Por que muitas companhias aéreas servem pratos diferentes para o comandante e o copiloto?
-A) Porque o comandante merece um prato melhor
-B) Porque, se a comida estiver estragada, os dois não passam mal juntos  ✅ (correta)
-C) Porque a lei obriga a comer cardápios diferentes
-D) Porque o copiloto é vegetariano
-Explicação: não é lei mundial, é cuidado de cada companhia. Em 1975 um café da manhã contaminado deixou cerca de 144 pessoas doentes num voo da JAL; os pilotos escaparam porque jantaram bife. Fontes: Wikipedia (JAL food poisoning incident), SKYbrary, USA Today.
+Por que o comandante e o copiloto do voo de 1975 não passaram mal?
+A) Estavam de dieta
+B) Comeram bife no lugar do omelete  ✅ (correta)
+C) Tomaram remédio antes do voo
+D) A comida deles veio de outro país
+Explicação: o relógio do corpo deles estava no horário do Alasca e eles pediram jantar de bife; só o omelete estava contaminado. Fonte: Wikipedia (Japan Air Lines food poisoning incident).
 
 4. CAPA
-capa.jpg (a cabine com os dois pilotos, do gancho; título da capa no topo, sem emoji).
+capa.jpg (ver no fim do envio; título: PILOTOS NUNCA | COMEM IGUAL; sem emoji, a fonte da capa não tem).
 
 5. AVISOS PARA O DONO
-- Direitos: só Pexels, 3D nosso/CC BY, sons Sonniss/gerados e música CC0. Não precisa pedir permissão a ninguém.
-- Não existe vídeo livre do voo de 1975: a cabine passando mal e a cabine de comando são 3D de brinquedo.
-- O vídeo diz "cento e quarenta e quatro vomitando" (143 passageiros + 1 comissária, segundo a Wikipedia/The Lancet). Algumas fontes dão 144 ou 197: usamos 144 por vir da Wikipedia.
-- O texto não diz que "todas" as companhias seguem a regra: não existe lei da FAA, é decisão de cada companhia.
-- O comissário-chefe de catering que se matou depois do caso NÃO é citado no vídeo (assunto delicado, não cabe em Short).
-- O revisor de português ficou na mão: eu revisei o texto à mão.
+- Direitos: só Pexels, 3D nosso/CC BY, sons Sonniss/ElevenLabs e música CC0. Não precisa pedir permissão a ninguém.
+- Não existe imagem livre do voo de 1975: o meio é 3D (avião e cabine de brinquedo). A cabine, o avião e a comida reais são ilustração.
+- A regra do prato diferente não é lei: cada companhia decide (muitas seguem). O texto não diz "todas".
+- Revisão de português feita à mão por mim.
