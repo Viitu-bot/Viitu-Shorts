@@ -18,7 +18,7 @@
   ],
   "musica": "jogo_antigo/emocional/sino_da_lua_obscuremusic.mp3",
   "cta": {
-    "em": "inscrever",
+    "em": "música",
     "texto": "🔔 SE INSCREVE"
   },
   "cta_tipo": "elogio",
@@ -334,9 +334,9 @@
     {
       "som_original": false,
       "revisao": "manual",
-      "em": "você",
+      "em": "um",
       "clipe": "pixabay_62530.mp4",
-      "inicio": 0.0,
+      "inicio": 0.56,
       "_parte": "FINAL",
       "_sensacao": "gancho de volta",
       "_enquadramento": "AÇÃO: o campo calmo do gancho, logo antes de a explosão do primeiro quadro estourar (centro = o ponto onde a terra vai subir)",

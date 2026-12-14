@@ -6,7 +6,7 @@
 5. 6.6-9.3s [INÍCIO] "Os alemães" — 3D trincheiratoy3d — 3D: em cima da trincheira alemã as velas das árvores de Natal acendem e os soldados de capacete de ponta cantam (♪ NOITE FELIZ ♪) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/03_foley_textura/gen_jingle_bells_shaken_once_with_a_sparkling_ring_out.mp3', 'biblioteca_sfx/03_foley_textura/gen_one_strong_shake_of_big_sleigh_bells_rich_and_fest.mp3']
 6. 9.3-12.3s [MEIO] "Os ingleses" — 3D trincheiratoy3d — 3D: notas voltam do lado inglês; o personagem sobe o saco de areia de mãos vazias e entra na terra de ninguém (SEM ARMA!) — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/passos_neve.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
 7. 12.3-14.8s [MEIO] "Ninguém" — pexels_37568235.mp4 @1.0s — a resposta do gancho: a bola gasta na terra de ninguém (Pexels) — sons: ['baque_capim.mp3 @2.2s']
-8. 14.8-18.5s [MEIO] "Mas os" — pexels_36917523.mp4 @2.0s — os generais mandaram atirar: fumaça de tiro sobre o campo (Pexels) — sons: ['cc0_impact_kenney-sci-lowfrequency-explosion-000.ogg @4.4s']
+8. 14.8-18.5s [MEIO] "Mas os" — pixabay_61415.mp4 @10.0s — os generais mandaram atirar: explosão de guerra na mata (Pixabay) — sons: ['cc0_impact_kenney-sci-lowfrequency-explosion-000.ogg @10.05s']
 9. 18.5-19.9s [CTA] "Eles" — pixabay_16453.mp4 @3.0s — CTA elogio: papoulas, a flor que lembra os soldados da 1ª Guerra (Pixabay) — sons: ['vento_gelado.mp3 @3.2s']
 10. 19.9-21.9s [FINAL] "você" — pixabay_62530.mp4 @0.0s — loop visual: o último clipe termina no quadro em que o primeiro começa — sons: []
 

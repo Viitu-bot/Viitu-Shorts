@@ -910,6 +910,11 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
                            "texto": c.get("texto", "💬 COMENTA")} if isinstance(c, dict)
                 else ({"f0": segs[-1]["f0"] + 6, "texto": "INSCREVA-SE"} if c else None))(cfg.get("cta", False)),   # canais: sem CTA explícito na maioria
     }
+    cta_p = plano["cta"]
+    if cta_p and cta_p.get("f1") is not None and cta_p["f1"] - cta_p["f0"] < 24:
+        # vd048 (14/12): a palavra do botão caía DENTRO da cena do loop → o botão durava 1 quadro e sumia
+        raise SystemExit(f"CTA: o botão '{cta_p['texto']}' ficaria só {max(0, cta_p['f1'] - cta_p['f0'])} quadros na tela "
+                         f"(a palavra cta.em cai na cena do loop). Escolher uma palavra da cena do CTA ou começar o loop depois.")
     # X VERMELHO / ✔ VERDE ("marca_erro": "x"|"certo", opcional "marca_em": palavra) e CONTADOR ("contador": {"ate": N,
     # "de": 0, "prefixo": "", "sufixo": "", "em": palavra}) — formatos.md §2; o som do kit entra como sfx
     vistos_g = set()
