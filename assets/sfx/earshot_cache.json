@@ -1622,5 +1622,29 @@
    "a gust of wind rushing past",
    "a downlifter falling sweep"
   ]
+ },
+ "gen_one_strong_shake_of_big_sleigh_bells_rich_and_fest.mp3|1797046659474237554|small bells ringing": {
+  "verdict": "strong",
+  "z": 3.0,
+  "parece": [
+   "coins dropping",
+   "a triangle hit"
+  ]
+ },
+ "baque_capim.mp3|1797046659458237553|a dull thud": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a punchy impact hit",
+   "a heavy thud"
+  ]
+ },
+ "cc0_impact_kenney-sci-lowfrequency-explosion-000.ogg|1797046659462237553|a deep boom": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "a deep cinematic boom",
+   "a deep cinematic whoosh"
+  ]
  }
 }

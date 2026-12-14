@@ -1,0 +1,26 @@
+# Decupagem vd048_tregua_natal — formato recorde_historia — música jogo_antigo/emocional/sino_da_lua_obscuremusic.mp3
+1. 0.0-0.9s [GANCHO] "No" — pixabay_62530.mp4 @1.0s — gancho real: a guerra explodindo no quadro 0 (Pixabay) — sons: ['explosao_abafada.mp3 @1.05s']
+2. 0.9-2.2s [GANCHO] "inimigos" — tregua_colorizada.jpg @0s — a prova real: alemães e ingleses juntos no Natal de 1914 (foto colorizada, Commons CC BY) — sons: []
+3. 2.2-4.1s [INÍCIO] "Natal" — pexels_6283478.mp4 @5.0s — Natal: a vela acendendo (Pexels) — sons: ['gen_one_strong_shake_of_big_sleigh_bells_rich_and_fest.mp3 @5.1s']
+4. 4.1-6.6s [INÍCIO] "a trincheira" — 3D trincheiratoy3d — 3D: as duas trincheiras de brinquedo frente a frente à noite; a câmera sobe e a régua vermelha liga um muro no outro (30 m) — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+5. 6.6-9.3s [INÍCIO] "Os alemães" — 3D trincheiratoy3d — 3D: em cima da trincheira alemã as velas das árvores de Natal acendem e os soldados de capacete de ponta cantam (♪ NOITE FELIZ ♪) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3', 'biblioteca_sfx/03_foley_textura/gen_jingle_bells_shaken_once_with_a_sparkling_ring_out.mp3', 'biblioteca_sfx/03_foley_textura/gen_one_strong_shake_of_big_sleigh_bells_rich_and_fest.mp3']
+6. 9.3-12.3s [MEIO] "Os ingleses" — 3D trincheiratoy3d — 3D: notas voltam do lado inglês; o personagem sobe o saco de areia de mãos vazias e entra na terra de ninguém (SEM ARMA!) — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/passos_neve.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+7. 12.3-14.8s [MEIO] "Ninguém" — pexels_37568235.mp4 @1.0s — a resposta do gancho: a bola gasta na terra de ninguém (Pexels) — sons: ['baque_capim.mp3 @2.2s']
+8. 14.8-18.5s [MEIO] "Mas os" — pexels_36917523.mp4 @2.0s — os generais mandaram atirar: fumaça de tiro sobre o campo (Pexels) — sons: ['cc0_impact_kenney-sci-lowfrequency-explosion-000.ogg @4.4s']
+9. 18.5-19.9s [CTA] "Eles" — pixabay_16453.mp4 @3.0s — CTA elogio: papoulas, a flor que lembra os soldados da 1ª Guerra (Pixabay) — sons: ['vento_gelado.mp3 @3.2s']
+10. 19.9-21.9s [FINAL] "você" — pixabay_62530.mp4 @0.0s — loop visual: o último clipe termina no quadro em que o primeiro começa — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: explosao_abafada.mp3 — pedido "an explosion" → strong (z 4.5)
+✅ cena 3: gen_one_strong_shake_of_big_sleigh_bells_rich_and_fest.mp3 — pedido "small bells ringing" → strong (z 3.0)
+✅ cena 4: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 4: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 5: whoosh_rapido.mp3 — pedido "a quick whoosh" → strong (z 4.0)
+⚠️ cena 5: gen_jingle_bells_shaken_once_with_a_sparkling_ring_out.mp3 — pedido "jingle bells" → plausible (z 3.0); soa como: a triangle hit, coins dropping
+✅ cena 5: gen_one_strong_shake_of_big_sleigh_bells_rich_and_fest.mp3 — pedido "small bells ringing" → strong (z 3.0)
+✅ cena 6: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 6: passos_neve.mp3 — pedido "footsteps on snow" → strong (z 5.3)
+✅ cena 6: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 7: baque_capim.mp3 — pedido "a dull thud" → strong (z 3.2)
+✅ cena 8: cc0_impact_kenney-sci-lowfrequency-explosion-000.ogg — pedido "a deep boom" → strong (z 3.4)
+⚠️ cena 9: vento_gelado.mp3 — pedido "wind blowing" → plausible (z 2.7); soa como: a gust of wind rushing past, a downlifter falling sweep
