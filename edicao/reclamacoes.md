@@ -117,3 +117,8 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Erro:** «Descarga bem dada é talento raro, igual você, inscrito» = piada de banheiro + o mesmo molde "igual você, inscrito / Comenta aí, porque" em quase todo o lote (vd044, vd046, vd048, vd050 · vd043, vd045, vd047, vd049): virou fórmula de novo (reclamação 7, "CTA engessado").
 - **Regra (escada §2b, já escrita e não cumprida):** CTA inteligente = usa o MECANISMO/fio do vídeo (no vd046: a ORDEM certa das válvulas), a pessoa interage sem perceber que o vídeo acabou, resposta fácil, e a frase suspensa vira UMA frase com o gancho. Piada só se for do fio e adulta, nunca trocadilho de carimbo. Nunca repetir o molde de frase do vídeo anterior.
 - **Conferência antes de mandar:** ler o CTA do lote inteiro lado a lado; se dois CTAs têm o mesmo esqueleto, reescrever.
+
+## 14/12 (vd043–vd049 — dono: "tenho que ler o título inteiro para entender a premissa… os títulos não são nada bons")
+- **Erro:** títulos longos com a premissa no fim ("Como funciona o guindaste de torre que sobe sozinho?", "Treinamento Navy SEAL: amarrado e jogado na piscina", "Por que piloto e copiloto nunca comem a mesma comida"): no Feed só as primeiras palavras contam.
+- **Proposta (esperando o "pode" do dono; regra nova passa pelo /conselho antes de entrar na skill /publicar):** a premissa absurda nas 3–4 primeiras palavras, 4–6 palavras no total, afirmação (não pergunta que só faz sentido no fim), 1 emoji.
+- vidIQ (gerar/pontuar/trocar título) custa 5 créditos por chamada; saldo 0 até 17/12.
