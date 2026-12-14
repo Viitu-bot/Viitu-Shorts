@@ -1,420 +1,420 @@
 {
- "_versao": "v1 automático 13/12: gancho real (cabine com 2 pilotos, Pexels) + omelete real; 3D aviaotoy3d em bloco (cabine, comando, pouso); bife, cozinheiro e avião reais no fim · v2 13/12: CTA novo «E você, ia de omelete ou de bife? Comenta, porque»",
- "formato": "motivo_oculto",
- "impacto_em": [
-  "Mas sorte"
- ],
- "destaques": [
-  "piloto",
-  "copiloto",
-  "1975",
-  "dedo",
-  "omelete",
-  "cento",
-  "pilotos",
-  "bife",
-  "pousa",
-  "diferente"
- ],
- "musica": "jogo_antigo/animado_humor/c64_animado_skrjablin.mp3",
- "cta": {
-  "em": "Comenta",
-  "texto": "💬 COMENTA"
- },
- "cta_tipo": "pergunta",
- "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
- "creditos_descricao": "Vídeos: Osman/Christiana Dj, RonaK PitambeR ChoudharY, Klaus Nielsen, Nadin Sh, Nano Erdozain, Dimitri Baret (Pexels). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Avião 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"C64 uptempo\" skrjablin (CC0).",
- "excecao_dono": {
-  "3d_intercalado": "não se aplica: 3D em bloco contínuo (cabine, comando, pouso); ninguém filmou o voo de 1975",
-  "loop_visual": "dono 13/12: último clipe = mesmo clipe do gancho, termina onde o vídeo começa"
- },
- "cenas": [
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Piloto",
-   "clipe": "pexels_36675372.mp4",
-   "inicio": 40,
-   "_parte": "GANCHO",
-   "_sensacao": "estranheza",
-   "_enquadramento": "AÇÃO: os dois pilotos lado a lado na cabine à noite (centro = as mãos nos comandos)",
-   "_funcao": "gancho real: a cabine com piloto e copiloto (Pexels)",
-   "foley": "cabine_aviao",
-   "alvo": [
-    0.5,
-    0.62
-   ],
-   "zoom": [
-    1.04,
-    1.2
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
-     "db": -13,
-     "dur": 1.4,
-     "desc": "a mechanical switch click",
-     "em": "Piloto",
-     "no_clipe": 40.2
-    }
-   ]
+  "_versao": "v1 automático 13/12: gancho real (cabine com 2 pilotos, Pexels) + omelete real; 3D aviaotoy3d em bloco (cabine, comando, pouso); bife, cozinheiro e avião reais no fim · v2 13/12: CTA novo «E você, ia de omelete ou de bife? Comenta, porque»",
+  "formato": "motivo_oculto",
+  "impacto_em": [
+    "Mas sorte"
+  ],
+  "destaques": [
+    "piloto",
+    "copiloto",
+    "1975",
+    "dedo",
+    "omelete",
+    "cento",
+    "pilotos",
+    "bife",
+    "pousa",
+    "diferente"
+  ],
+  "musica": "jogo_antigo/animado_humor/c64_animado_skrjablin.mp3",
+  "cta": {
+    "em": "omelete",
+    "texto": "💬 COMENTA"
   },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Em",
-   "clipe": "pexels_27467575.mp4",
-   "inicio": 1.0,
-   "_parte": "INÍCIO",
-   "_sensacao": "viagem",
-   "_enquadramento": "AÇÃO: o avião de passageiros descendo (centro = o avião)",
-   "_funcao": "Em 1975, um voo: o avião (Pexels)",
-   "foley": "cabine_aviao",
-   "alvo": [
-    0.5,
-    0.45
-   ],
-   "zoom": [
-    1.05,
-    1.22
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/aviao_passa.mp3",
-     "db": -14,
-     "dur": 1.6,
-     "desc": "an airplane passing",
-     "em": "Em",
-     "no_clipe": 1.0
-    }
-   ]
+  "cta_tipo": "pergunta",
+  "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
+  "creditos_descricao": "Vídeos: Osman/Christiana Dj, RonaK PitambeR ChoudharY, Klaus Nielsen, Nadin Sh, Nano Erdozain, Dimitri Baret (Pexels). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Avião 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"C64 uptempo\" skrjablin (CC0).",
+  "excecao_dono": {
+    "3d_intercalado": "não se aplica: 3D em bloco contínuo (cabine, comando, pouso); ninguém filmou o voo de 1975",
+    "loop_visual": "dono 13/12: último clipe = mesmo clipe do gancho, termina onde o vídeo começa"
   },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "um cozinheiro",
-   "clipe": "pexels_6289330.mp4",
-   "inicio": 3.0,
-   "_parte": "INÍCIO",
-   "_sensacao": "nojo",
-   "_enquadramento": "CLOSE das mãos batendo a mistura com o garfo (centro = o garfo e os dedos)",
-   "_funcao": "cozinheiro de dedo infeccionado: as mãos na massa do omelete (Pexels)",
-   "foley": "cabine_aviao",
-   "alvo": [
-    0.5,
-    0.55
-   ],
-   "zoom": [
-    1.05,
-    1.2
-   ],
-   "sfx_cena": [
+  "cenas": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_whisking_eggs_in_a_glass_bowl_with_a_fork.mp3",
-     "db": -14,
-     "dur": 1.4,
-     "desc": "a fork clinking in a glass bowl",
-     "em": "cozinheiro",
-     "no_clipe": 3.1
-    }
-   ]
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "fez o",
-   "clipe": "pexels_6289316.mp4",
-   "inicio": 2.0,
-   "_parte": "INÍCIO",
-   "_sensacao": "apetite",
-   "_enquadramento": "AÇÃO: o omelete dobrando na frigideira (centro = o omelete)",
-   "_funcao": "fez o omelete de um voo (Pexels)",
-   "foley": "cabine_aviao",
-   "alvo": [
-    0.5,
-    0.55
-   ],
-   "zoom": [
-    1.04,
-    1.18
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
-     "db": -15,
-     "dur": 1.4,
-     "desc": "food frying in a pan",
-     "em": "fez",
-     "no_clipe": 2.0
-    }
-   ]
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Cento",
-   "clipe": "pexels_36675372.mp4",
-   "inicio": 0,
-   "manter": true,
-   "_parte": "INÍCIO",
-   "_sensacao": "nojo",
-   "_funcao": "3D: a cabine de passageiros vista da frente; todo mundo sorrindo, aí fica verde e a sacolinha sobe",
-   "foley": "cabine_aviao",
-   "animacao": {
-    "nome": "aviaotoy3d",
-    "fase": "cabine",
-    "eventos": {
-     "b0": "vomitando",
-     "b1": "lá"
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Piloto",
+      "clipe": "pexels_36675372.mp4",
+      "inicio": 40,
+      "_parte": "GANCHO",
+      "_sensacao": "estranheza",
+      "_enquadramento": "AÇÃO: os dois pilotos lado a lado na cabine à noite (centro = as mãos nos comandos)",
+      "_funcao": "gancho real: a cabine com piloto e copiloto (Pexels)",
+      "foley": "cabine_aviao",
+      "alvo": [
+        0.5,
+        0.62
+      ],
+      "zoom": [
+        1.04,
+        1.2
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
+          "db": -13,
+          "dur": 1.4,
+          "desc": "a mechanical switch click",
+          "em": "Piloto",
+          "no_clipe": 40.2
+        }
+      ]
     },
-    "sfx": [
-     {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
-      "db": -8,
-      "dur": 0.6,
-      "desc": "a soft air whoosh"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_person_retching_and_gagging_with_nausea_then_a_w.mp3",
-      "db": -11,
-      "dur": 1.6,
-      "desc": "a person gagging",
-      "evento": "b0"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_person_retching_and_gagging_with_nausea_then_a_w.mp3",
-      "db": -14,
-      "dur": 1.2,
-      "desc": "a person gagging",
-      "evento": "b1"
-     }
-    ]
-   },
-   "contador": {
-    "ate": 144,
-    "sufixo": "",
-    "em": "Cento"
-   }
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "E os",
-   "clipe": "pexels_36675372.mp4",
-   "inicio": 0,
-   "manter": true,
-   "_parte": "MEIO",
-   "_sensacao": "alívio",
-   "_funcao": "3D: os dois pilotos de frente, o omelete com X vermelho; close no comandante e o bife entra na bandeja",
-   "foley": "cabine_aviao",
-   "animacao": {
-    "nome": "aviaotoy3d",
-    "fase": "comando",
-    "eventos": {
-     "c2": "corpo",
-     "b0": "janta",
-     "b1": "bife"
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Em",
+      "clipe": "pexels_27467575.mp4",
+      "inicio": 1.0,
+      "_parte": "INÍCIO",
+      "_sensacao": "viagem",
+      "_enquadramento": "AÇÃO: o avião de passageiros descendo (centro = o avião)",
+      "_funcao": "Em 1975, um voo: o avião (Pexels)",
+      "foley": "cabine_aviao",
+      "alvo": [
+        0.5,
+        0.45
+      ],
+      "zoom": [
+        1.05,
+        1.22
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/03_foley_textura/aviao_passa.mp3",
+          "db": -14,
+          "dur": 1.6,
+          "desc": "an airplane passing",
+          "em": "Em",
+          "no_clipe": 1.0
+        }
+      ]
     },
-    "sfx": [
-     {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-      "db": -9,
-      "dur": 0.5,
-      "desc": "a quick whoosh"
-     },
-     {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-      "db": -11,
-      "dur": 0.5,
-      "desc": "a quick whoosh",
-      "evento": "c2"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
-      "db": -12,
-      "dur": 0.5,
-      "desc": "a tick",
-      "evento": "b0"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
-      "db": -11,
-      "dur": 1.4,
-      "desc": "meat sizzling",
-      "evento": "b1"
-     }
-    ]
-   }
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Mas sorte",
-   "clipe": "pexels_36675372.mp4",
-   "inicio": 0,
-   "manter": true,
-   "_parte": "MEIO",
-   "_sensacao": "tensão",
-   "_funcao": "3D: os dois comem o MESMO omelete e ficam verdes; visto de trás, desabados, horizonte girando e alarme: QUEM POUSA?",
-   "foley": "cabine_aviao",
-   "animacao": {
-    "nome": "aviaotoy3d",
-    "fase": "pouso",
-    "eventos": {
-     "b0": "passam",
-     "c2": "mal",
-     "b1": "quem"
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "um cozinheiro",
+      "clipe": "pexels_6289330.mp4",
+      "inicio": 3.0,
+      "_parte": "INÍCIO",
+      "_sensacao": "nojo",
+      "_enquadramento": "CLOSE das mãos batendo a mistura com o garfo (centro = o garfo e os dedos)",
+      "_funcao": "cozinheiro de dedo infeccionado: as mãos na massa do omelete (Pexels)",
+      "foley": "cabine_aviao",
+      "alvo": [
+        0.5,
+        0.55
+      ],
+      "zoom": [
+        1.05,
+        1.2
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/03_foley_textura/gen_whisking_eggs_in_a_glass_bowl_with_a_fork.mp3",
+          "db": -14,
+          "dur": 1.4,
+          "desc": "a fork clinking in a glass bowl",
+          "em": "cozinheiro",
+          "no_clipe": 3.1
+        }
+      ]
     },
-    "sfx": [
-     {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
-      "db": -8,
-      "dur": 0.6,
-      "desc": "a soft air whoosh"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_person_retching_and_gagging_with_nausea_then_a_w.mp3",
-      "db": -12,
-      "dur": 1.4,
-      "desc": "a person gagging",
-      "evento": "b0"
-     },
-     {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-      "db": -11,
-      "dur": 0.5,
-      "desc": "a quick whoosh",
-      "evento": "c2"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_cockpit_warning_alarm_three_sharp_electron.mp3",
-      "db": -9,
-      "dur": 1.6,
-      "desc": "an electronic alarm beeping",
-      "evento": "b1"
-     }
-    ]
-   }
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Por isso",
-   "clipe": "pexels_4230556.mp4",
-   "inicio": 0.5,
-   "_parte": "MEIO",
-   "_sensacao": "apetite",
-   "_enquadramento": "CLOSE do bife na chapa (centro = a carne)",
-   "_funcao": "prato diferente: o bife (Pexels)",
-   "foley": "cabine_aviao",
-   "alvo": [
-    0.5,
-    0.55
-   ],
-   "zoom": [
-    1.05,
-    1.2
-   ],
-   "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
-     "db": -14,
-     "dur": 1.4,
-     "desc": "meat sizzling",
-     "em": "prato",
-     "no_clipe": 0.8
-    }
-   ]
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "e outro",
-   "clipe": "pexels_4253335.mp4",
-   "inicio": 6.0,
-   "_parte": "MEIO",
-   "_sensacao": "alívio",
-   "_enquadramento": "AÇÃO: o cozinheiro servindo o prato (centro = as mãos e a panela)",
-   "_funcao": "outro cozinheiro (Pexels)",
-   "foley": "cabine_aviao",
-   "alvo": [
-    0.5,
-    0.55
-   ],
-   "zoom": [
-    1.04,
-    1.18
-   ],
-   "sfx_cena": [
+      "som_original": false,
+      "revisao": "manual",
+      "em": "fez o",
+      "clipe": "pexels_6289316.mp4",
+      "inicio": 2.0,
+      "_parte": "INÍCIO",
+      "_sensacao": "apetite",
+      "_enquadramento": "AÇÃO: o omelete dobrando na frigideira (centro = o omelete)",
+      "_funcao": "fez o omelete de um voo (Pexels)",
+      "foley": "cabine_aviao",
+      "alvo": [
+        0.5,
+        0.55
+      ],
+      "zoom": [
+        1.04,
+        1.18
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
+          "db": -15,
+          "dur": 1.4,
+          "desc": "food frying in a pan",
+          "em": "fez",
+          "no_clipe": 2.0
+        }
+      ]
+    },
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3",
-     "db": -14,
-     "dur": 1.2,
-     "desc": "metal clanking",
-     "em": "outro",
-     "no_clipe": 6.1
-    }
-   ]
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "E você",
-   "clipe": "pexels_6289318.mp4",
-   "inicio": 1.5,
-   "_parte": "CTA",
-   "_sensacao": "provocação",
-   "_enquadramento": "CLOSE da faca cortando o omelete (centro = a faca)",
-   "_funcao": "CTA-pergunta com a prova na tela: o omelete (Pexels)",
-   "foley": "cabine_aviao",
-   "alvo": [
-    0.5,
-    0.55
-   ],
-   "zoom": [
-    1.06,
-    1.22
-   ],
-   "sfx_cena": [
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Cento",
+      "clipe": "pexels_36675372.mp4",
+      "inicio": 0,
+      "manter": true,
+      "_parte": "INÍCIO",
+      "_sensacao": "nojo",
+      "_funcao": "3D: a cabine de passageiros vista da frente; todo mundo sorrindo, aí fica verde e a sacolinha sobe",
+      "foley": "cabine_aviao",
+      "animacao": {
+        "nome": "aviaotoy3d",
+        "fase": "cabine",
+        "eventos": {
+          "b0": "vomitando",
+          "b1": "lá"
+        },
+        "sfx": [
+          {
+            "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+            "db": -8,
+            "dur": 0.6,
+            "desc": "a soft air whoosh"
+          },
+          {
+            "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_person_retching_and_gagging_with_nausea_then_a_w.mp3",
+            "db": -11,
+            "dur": 1.6,
+            "desc": "a person gagging",
+            "evento": "b0"
+          },
+          {
+            "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_person_retching_and_gagging_with_nausea_then_a_w.mp3",
+            "db": -14,
+            "dur": 1.2,
+            "desc": "a person gagging",
+            "evento": "b1"
+          }
+        ]
+      },
+      "contador": {
+        "ate": 144,
+        "sufixo": "",
+        "em": "Cento"
+      }
+    },
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_knife_slicing_through_a_soft_omelette_on_a_woode.mp3",
-     "db": -14,
-     "dur": 1.2,
-     "desc": "a knife cutting",
-     "em": "E você",
-     "no_clipe": 1.6
-    }
-   ]
-  },
-  {
-   "som_original": false,
-   "revisao": "manual",
-   "em": "Comenta",
-   "clipe": "pexels_36675372.mp4",
-   "inicio": 39.0,
-   "_parte": "FINAL",
-   "_sensacao": "gancho de volta",
-   "_enquadramento": "AÇÃO: os mesmos dois pilotos na cabine do gancho, 1 s antes do primeiro quadro (centro = as mãos nos comandos)",
-   "_funcao": "loop visual: o último clipe termina no quadro em que o primeiro começa",
-   "foley": "cabine_aviao",
-   "alvo": [
-    0.5,
-    0.62
-   ],
-   "zoom": [
-    1.0,
-    1.04
-   ],
-   "sfx_cena": [
+      "som_original": false,
+      "revisao": "manual",
+      "em": "E os",
+      "clipe": "pexels_36675372.mp4",
+      "inicio": 0,
+      "manter": true,
+      "_parte": "MEIO",
+      "_sensacao": "alívio",
+      "_funcao": "3D: os dois pilotos de frente, o omelete com X vermelho; close no comandante e o bife entra na bandeja",
+      "foley": "cabine_aviao",
+      "animacao": {
+        "nome": "aviaotoy3d",
+        "fase": "comando",
+        "eventos": {
+          "c2": "corpo",
+          "b0": "janta",
+          "b1": "bife"
+        },
+        "sfx": [
+          {
+            "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+            "db": -9,
+            "dur": 0.5,
+            "desc": "a quick whoosh"
+          },
+          {
+            "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+            "db": -11,
+            "dur": 0.5,
+            "desc": "a quick whoosh",
+            "evento": "c2"
+          },
+          {
+            "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+            "db": -12,
+            "dur": 0.5,
+            "desc": "a tick",
+            "evento": "b0"
+          },
+          {
+            "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
+            "db": -11,
+            "dur": 1.4,
+            "desc": "meat sizzling",
+            "evento": "b1"
+          }
+        ]
+      }
+    },
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
-     "db": -15,
-     "dur": 1.2,
-     "desc": "a mechanical switch click",
-     "em": "Comenta",
-     "no_clipe": 39.4
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Mas sorte",
+      "clipe": "pexels_36675372.mp4",
+      "inicio": 0,
+      "manter": true,
+      "_parte": "MEIO",
+      "_sensacao": "tensão",
+      "_funcao": "3D: os dois comem o MESMO omelete e ficam verdes; visto de trás, desabados, horizonte girando e alarme: QUEM POUSA?",
+      "foley": "cabine_aviao",
+      "animacao": {
+        "nome": "aviaotoy3d",
+        "fase": "pouso",
+        "eventos": {
+          "b0": "passam",
+          "c2": "mal",
+          "b1": "quem"
+        },
+        "sfx": [
+          {
+            "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+            "db": -8,
+            "dur": 0.6,
+            "desc": "a soft air whoosh"
+          },
+          {
+            "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_person_retching_and_gagging_with_nausea_then_a_w.mp3",
+            "db": -12,
+            "dur": 1.4,
+            "desc": "a person gagging",
+            "evento": "b0"
+          },
+          {
+            "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+            "db": -11,
+            "dur": 0.5,
+            "desc": "a quick whoosh",
+            "evento": "c2"
+          },
+          {
+            "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_cockpit_warning_alarm_three_sharp_electron.mp3",
+            "db": -9,
+            "dur": 1.6,
+            "desc": "an electronic alarm beeping",
+            "evento": "b1"
+          }
+        ]
+      }
+    },
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Por isso",
+      "clipe": "pexels_4230556.mp4",
+      "inicio": 0.5,
+      "_parte": "MEIO",
+      "_sensacao": "apetite",
+      "_enquadramento": "CLOSE do bife na chapa (centro = a carne)",
+      "_funcao": "prato diferente: o bife (Pexels)",
+      "foley": "cabine_aviao",
+      "alvo": [
+        0.5,
+        0.55
+      ],
+      "zoom": [
+        1.05,
+        1.2
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
+          "db": -14,
+          "dur": 1.4,
+          "desc": "meat sizzling",
+          "em": "prato",
+          "no_clipe": 0.8
+        }
+      ]
+    },
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "e outro",
+      "clipe": "pexels_4253335.mp4",
+      "inicio": 6.0,
+      "_parte": "MEIO",
+      "_sensacao": "alívio",
+      "_enquadramento": "AÇÃO: o cozinheiro servindo o prato (centro = as mãos e a panela)",
+      "_funcao": "outro cozinheiro (Pexels)",
+      "foley": "cabine_aviao",
+      "alvo": [
+        0.5,
+        0.55
+      ],
+      "zoom": [
+        1.04,
+        1.18
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/03_foley_textura/gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3",
+          "db": -14,
+          "dur": 1.2,
+          "desc": "metal clanking",
+          "em": "outro",
+          "no_clipe": 6.1
+        }
+      ]
+    },
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "E você",
+      "clipe": "pexels_6289318.mp4",
+      "inicio": 1.5,
+      "_parte": "CTA",
+      "_sensacao": "provocação",
+      "_enquadramento": "CLOSE da faca cortando o omelete (centro = a faca)",
+      "_funcao": "CTA-pergunta com a prova na tela: o omelete (Pexels)",
+      "foley": "cabine_aviao",
+      "alvo": [
+        0.5,
+        0.55
+      ],
+      "zoom": [
+        1.06,
+        1.22
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_knife_slicing_through_a_soft_omelette_on_a_woode.mp3",
+          "db": -14,
+          "dur": 1.2,
+          "desc": "a knife cutting",
+          "em": "E você",
+          "no_clipe": 1.6
+        }
+      ]
+    },
+    {
+      "som_original": false,
+      "revisao": "manual",
+      "em": "Comenta",
+      "clipe": "pexels_36675372.mp4",
+      "inicio": 39.0,
+      "_parte": "FINAL",
+      "_sensacao": "gancho de volta",
+      "_enquadramento": "AÇÃO: os mesmos dois pilotos na cabine do gancho, 1 s antes do primeiro quadro (centro = as mãos nos comandos)",
+      "_funcao": "loop visual: o último clipe termina no quadro em que o primeiro começa",
+      "foley": "cabine_aviao",
+      "alvo": [
+        0.5,
+        0.62
+      ],
+      "zoom": [
+        1.0,
+        1.04
+      ],
+      "sfx_cena": [
+        {
+          "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
+          "db": -15,
+          "dur": 1.2,
+          "desc": "a mechanical switch click",
+          "em": "Comenta",
+          "no_clipe": 39.4
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
