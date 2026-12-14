@@ -1,0 +1,329 @@
+{
+ "_versao": "v1 automático 13/12: gancho real Pixabay (ela pondo a caneca no micro-ondas) + caneca quente; 3D microondastoy3d em bloco (gira, arranhao, vulcao, palito); CTA panela borbulhando (Pexels); loop micro-ondas · v2 13/12: CTA novo «Conhece alguém que esquenta água assim? Marca ele aqui… porque»",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "Mas é"
+ ],
+ "destaques": [
+  "água",
+  "explodir",
+  "fervendo",
+  "graus",
+  "bolha",
+  "arranhão",
+  "lisa",
+  "mexer",
+  "vulcão",
+  "palito"
+ ],
+ "musica": "jogo_antigo/misterio/pesadelo_spiderdave.mp3",
+ "cta": {
+  "em": "Marca",
+  "texto": "💬 MARCA ALGUÉM"
+ },
+ "cta_tipo": "pergunta",
+ "revisao_pt_ok": "revisão manual do Claude (13/12): texto sem erro de português, concordância e pontuação ok; dono pediu o lote no automático",
+ "creditos_descricao": "Vídeos: cirmula, Life-Of-Vids, aghyadnajjar (Pixabay); Evgenij Mikhailov (Pexels). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Cozinha e caneca 3D: animação Viitu Shorts. Sons: Sonniss GDC (livre). Música: \"A Wonderful Nightmare\" SpiderDave (CC0).",
+ "excecao_dono": {
+  "3d_intercalado": "não se aplica: 3D em bloco contínuo (gira, arranhao, vulcao, palito); ninguém filma a bolha que não nasce",
+  "loop_visual": "dono 13/12: último clipe = mesmo clipe do gancho, termina onde o vídeo começa"
+ },
+ "cenas": [
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Essa",
+   "clipe": "pixabay_22514.mp4",
+   "inicio": 1.7,
+   "_parte": "GANCHO",
+   "_sensacao": "perigo",
+   "_enquadramento": "AÇÃO: ela põe a caneca no micro-ondas (centro = a mão na porta)",
+   "_funcao": "gancho real: o micro-ondas de todo dia, alguém em risco (Pixabay)",
+   "foley": "cozinha",
+   "alvo": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/microondas_zumbido.mp3",
+     "db": -13,
+     "dur": 1.6,
+     "desc": "a microwave oven humming",
+     "em": "água",
+     "no_clipe": 2.2
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "E",
+   "clipe": "pixabay_3595.mp4",
+   "inicio": 2.0,
+   "_parte": "INÍCIO",
+   "_sensacao": "calma suspeita",
+   "_enquadramento": "CLOSE da caneca quente parada, vapor subindo (centro = a caneca)",
+   "_funcao": "a água parece inofensiva: nem tá fervendo (Pixabay)",
+   "foley": "cozinha",
+   "alvo": [
+    0.6,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3",
+     "db": -17,
+     "dur": 1.0,
+     "desc": "gas hissing",
+     "em": "fervendo",
+     "no_clipe": 2.6
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "No",
+   "clipe": "pixabay_22514.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D: a caneca gira no micro-ondas aceso, o termômetro passa de 100 em 'cem'; close na água parada sem bolha (SEM BOLHA)",
+   "foley": "cozinha",
+   "animacao": {
+    "nome": "microondastoy3d",
+    "fase": "gira",
+    "eventos": {
+     "c2": "cem",
+     "b0": "bolha"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/microondas_zumbido.mp3",
+      "db": -11,
+      "dur": 1.6,
+      "desc": "a microwave oven humming"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
+      "db": -12,
+      "dur": 0.6,
+      "desc": "a glass ting",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a tick",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Bolha",
+   "clipe": "pixabay_22514.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "fascínio",
+   "_funcao": "3D: caneca cortada ao meio: no arranhão nascem bolhinhas (círculo); a caneca lisa fica sem nenhuma (LISA)",
+   "foley": "cozinha",
+   "animacao": {
+    "nome": "microondastoy3d",
+    "fase": "arranhao",
+    "eventos": {
+     "b0": "arranhão",
+     "c2": "caneca",
+     "b1": "lisa"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -8,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3",
+      "db": -11,
+      "dur": 1.2,
+      "desc": "bubbles underwater",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -12,
+      "dur": 0.5,
+      "desc": "a tick",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Mas é",
+   "clipe": "pixabay_22514.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "choque",
+   "_funcao": "3D: a colher entra na caneca em 'mexer'; nasce tudo de uma vez e a água sobe num jorro, ele pula pra trás (VULCÃO!)",
+   "foley": "cozinha",
+   "animacao": {
+    "nome": "microondastoy3d",
+    "fase": "vulcao",
+    "eventos": {
+     "b0": "mexer",
+     "c2": "nasce",
+     "b1": "vulcão"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gota_agua.mp3",
+      "db": -11,
+      "dur": 0.6,
+      "desc": "a water drop",
+      "evento": "b0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_powerful_water_jet_launching_into_the_air_with_a_w.mp3",
+      "db": -8,
+      "dur": 1.2,
+      "desc": "an object plunging into water",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
+      "db": -10,
+      "dur": 1.0,
+      "desc": "a big water splash",
+      "evento": "b1"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "O truque",
+   "clipe": "pixabay_22514.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "3D: o palito de madeira cai na caneca; bolhinhas calmas sobem por ele; ele de joinha (DE BOA)",
+   "foley": "cozinha",
+   "animacao": {
+    "nome": "microondastoy3d",
+    "fase": "palito",
+    "eventos": {
+     "b0": "palito"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a soft air whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/underwater_bubbles_deep.mp3",
+      "db": -12,
+      "dur": 1.2,
+      "desc": "bubbles underwater",
+      "evento": "b0"
+     }
+    ]
+   }
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Conhece",
+   "clipe": "pexels_34355146.mp4",
+   "inicio": 1.0,
+   "_parte": "CTA",
+   "_sensacao": "identificação",
+   "_enquadramento": "CLOSE do fundo da panela com bolhinhas nascendo (centro = as bolhas)",
+   "_funcao": "CTA-pergunta com a prova na tela: bolha nascendo no fundo (Pexels)",
+   "foley": "cozinha",
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/agua_fervendo.mp3",
+     "db": -12,
+     "dur": 1.6,
+     "desc": "water boiling",
+     "em": "Conhece",
+     "no_clipe": 1.6
+    }
+   ]
+  },
+  {
+   "som_original": false,
+   "revisao": "manual",
+   "em": "Marca",
+   "clipe": "pixabay_22514.mp4",
+   "inicio": 0.1,
+   "_parte": "FINAL",
+   "_sensacao": "alerta",
+   "_enquadramento": "AÇÃO: a MESMA moça do gancho, 1,6 s antes do quadro inicial (termina exatamente onde o vídeo começa)",
+   "_funcao": "loop perfeito (dono 13/12): o último clipe termina no quadro em que o primeiro começa (pixabay_22514 @1.7)",
+   "foley": "cozinha",
+   "alvo": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/microondas_zumbido.mp3",
+     "db": -14,
+     "dur": 1.2,
+     "desc": "a microwave oven humming",
+     "em": "Marca",
+     "no_clipe": 1.2
+    }
+   ]
+  }
+ ]
+}
