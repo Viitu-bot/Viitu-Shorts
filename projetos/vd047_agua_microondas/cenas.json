@@ -41,12 +41,12 @@
       "_funcao": "gancho real: o micro-ondas de todo dia, alguém em risco (Pixabay)",
       "foley": "cozinha",
       "alvo": [
-        0.4,
-        0.5
+        0.45,
+        0.3
       ],
       "zoom": [
-        1.1,
-        1.25
+        1.0,
+        1.13
       ],
       "sfx_cena": [
         {
@@ -58,7 +58,11 @@
           "no_clipe": 0.85
         }
       ],
-      "velocidade": 0.6
+      "velocidade": 0.6,
+      "foco": [
+        0.42,
+        0.5
+      ]
     },
     {
       "som_original": false,
@@ -271,19 +275,19 @@
       "revisao": "manual",
       "em": "Conhece",
       "clipe": "pixabay_42861.mp4",
-      "inicio": 6.3,
+      "inicio": 7.0,
       "_parte": "CTA",
       "_sensacao": "identificação",
       "_enquadramento": "AÇÃO: a mão fecha a porta e aperta os botões do micro-ondas (centro = o painel)",
       "_funcao": "CTA-pergunta com a prova na tela: alguém ligando o micro-ondas (Pixabay)",
       "foley": "cozinha",
       "alvo": [
-        0.6,
+        0.5,
         0.5
       ],
       "zoom": [
         1.0,
-        1.12
+        1.14
       ],
       "sfx_cena": [
         {
@@ -292,8 +296,12 @@
           "desc": "a microwave oven humming",
           "dur": 1.6,
           "em": "esquenta",
-          "no_clipe": 7.0
+          "no_clipe": 7.6
         }
+      ],
+      "foco": [
+        0.77,
+        0.5
       ]
     },
     {
@@ -308,12 +316,12 @@
       "_funcao": "loop perfeito (dono 13/12): o último clipe termina no quadro em que o primeiro começa (pixabay_22514 @0.6)",
       "foley": "cozinha",
       "alvo": [
-        0.4,
-        0.5
+        0.45,
+        0.3
       ],
       "zoom": [
         1.0,
-        1.1
+        1.08
       ],
       "sfx_cena": [
         {
@@ -325,7 +333,11 @@
           "no_clipe": 0.05
         }
       ],
-      "velocidade": 0.37
+      "velocidade": 0.37,
+      "foco": [
+        0.42,
+        0.5
+      ]
     }
   ]
 }
