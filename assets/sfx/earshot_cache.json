@@ -1718,5 +1718,21 @@
    "a sword being drawn",
    "a metal scrape"
   ]
+ },
+ "aviao_passa.mp3|1797181661563480791|an aircraft flying overhead": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "a big braam",
+   "a deep cinematic whoosh"
+  ]
+ },
+ "gen_a_fork_whisking_eggs_in_a_bowl_fast_metal_clinking.mp3|1797258849859760193|whisking eggs in a bowl": {
+  "verdict": "strong",
+  "z": 4.4,
+  "parece": [
+   "ice cubes in a glass",
+   "lego bricks clicking"
+  ]
  }
 }
