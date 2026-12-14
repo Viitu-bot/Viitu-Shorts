@@ -41,7 +41,7 @@
       "_funcao": "gancho real: o micro-ondas de todo dia, alguém em risco (Pixabay)",
       "foley": "cozinha",
       "alvo": [
-        0.45,
+        0.55,
         0.3
       ],
       "zoom": [
@@ -60,7 +60,7 @@
       ],
       "velocidade": 0.6,
       "foco": [
-        0.42,
+        0.5,
         0.5
       ]
     },
@@ -316,7 +316,7 @@
       "_funcao": "loop perfeito (dono 13/12): o último clipe termina no quadro em que o primeiro começa (pixabay_22514 @0.6)",
       "foley": "cozinha",
       "alvo": [
-        0.45,
+        0.55,
         0.3
       ],
       "zoom": [
@@ -335,7 +335,7 @@
       ],
       "velocidade": 0.37,
       "foco": [
-        0.42,
+        0.5,
         0.5
       ]
     }
