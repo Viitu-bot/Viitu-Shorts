@@ -33,7 +33,7 @@ Começo de sessão: `python3 -m viitu.saude` (testa tudo em ~1 min) + `vidiq_bal
 
 ## Orçamento diário (para não acabar no meio)
 - **API do YouTube (busca, 10 mil):** radar ~5,5 mil (1x por dia, logo cedo) + lacunas extras ≤ 20 (2 mil). Resto: reserva.
-- **vidIQ (150 créditos POR MÊS, renova dia 17):** ~35 por semana. Tema ≤ 20/semana · títulos ≤ 10 · clipes: não depende mais dele.
+- **vidIQ (2.000 créditos POR MÊS desde a assinatura de 15/12, renova dia 15; antes 150):** ~66/dia · análise do canal e tema ~40/semana · por vídeo ~20 · ver `dados/vidiq_diagnostico_2026-12-15.md`.
 - **Gemini:** grátis com limite diário; análises em lote de canal só fora do dia de produção.
 - **ElevenLabs:** voz ~400 caracteres por vídeo; sons/trilhas novas só quando faltar na biblioteca.
 
