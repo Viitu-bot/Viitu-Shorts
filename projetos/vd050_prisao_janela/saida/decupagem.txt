@@ -1,0 +1,27 @@
+# Decupagem vd050_prisao_janela — formato por_dentro — música jogo_antigo/misterio/masmorra_kevin_macleod.mp3
+1. 0.0-1.4s [GANCHO] "A" — pexels_6125105.mp4 @3.0s — gancho real: a cela com o preso de laranja e a janela no alto (Pexels) — sons: ['gen_a_heavy_steel_prison_door_slamming_shut_with_an_ec.mp3 @3.05s']
+2. 1.4-3.9s [GANCHO] "dez" — 3D celatoy3d — 3D: a fresta da janela de perto, a régua amarela mede 10 CM; o preso (personagem do canal, de laranja) olha pra cima — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs830856.ogg', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+3. 3.9-6.4s [INÍCIO] "É" — commons_adx_florence.jpg @0s — prova real: a Supermax de Florence, Colorado (foto oficial, domínio público) — sons: []
+4. 6.4-8.9s [INÍCIO] "Pelo" — 3D celatoy3d — 3D: a câmera atravessa a fresta e só aparece céu e a quina de um telhado (balão CÉU E TELHADO) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/05_ambiencia/vento_alto.mp3']
+5. 8.9-11.1s [MEIO] "Sem" — 3D celatoy3d — 3D: o preso de frente; o prédio de brinquedo aparece riscado com X e somem as pistas; brotam ? e o balão ONDE ESTOU? — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3', 'biblioteca_sfx/03_foley_textura/tick.mp3']
+6. 11.1-12.7s [MEIO] "e" — 3D celatoy3d — 3D: o complexo de celas iguais visto do alto; o preso pula de cela em cela no chute e bate no muro (NO CHUTE?) — sons: ['biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3']
+7. 12.7-15.8s [MEIO] "Mas" — 3D celatoy3d — 3D: a cela vista de cima sem teto; cama, mesa e banco brotam do chão, tudo de concreto (balão TUDO DE CONCRETO) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3']
+8. 15.8-18.3s [CTA] "Aqui" — pexels_10475369.mp4 @9.5s — CTA-elogio: o preso na grade sem saber onde está × você que sabe onde está (Pexels) — sons: ['gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 @9.7s']
+9. 18.3-21.0s [FINAL] "Se" — pexels_6125105.mp4 @0.4s — loop visual: o último clipe termina no quadro em que o primeiro começa — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: gen_a_heavy_steel_prison_door_slamming_shut_with_an_ec.mp3 — pedido "a heavy metal door slamming" → strong (z 3.2)
+✅ cena 2: cc0_whoosh_fs830856.ogg — pedido "a soft air whoosh" → strong (z 3.6)
+✅ cena 2: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 4: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 4: vento_alto.mp3 — pedido "a gust of wind rushing past" → strong (z 3.9)
+✅ cena 5: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 5: gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 — pedido "a metallic ding" → plausible (z 2.9); soa como: a glass ting, a triangle hit
+✅ cena 5: tick.mp3 — pedido "a tick" → strong (z 3.4)
+✅ cena 6: gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 — pedido "footsteps on a hard floor" → strong (z 3.6)
+✅ cena 6: gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3 — pedido "a heavy thud" → strong (z 3.0)
+✅ cena 7: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 7: gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3 — pedido "a heavy thud" → strong (z 3.0)
+✅ cena 7: gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3 — pedido "a heavy thud" → strong (z 3.0)
+✅ cena 7: gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3 — pedido "a heavy thud" → strong (z 3.0)
+✅ cena 8: gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3 — pedido "a metal latch" → strong (z 3.2)
