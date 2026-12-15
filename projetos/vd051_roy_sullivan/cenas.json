@@ -22,7 +22,7 @@
  },
  "cta_tipo": "pergunta",
  "revisao_pt_ok": "revisão manual do Claude (15/12): texto sem erro de português; dono pediu o lote no automático",
- "creditos_descricao": "Vídeos (Pexels): Martin Alargent, Rufina Rusakova, Ron Lach, Anil Sharma, azra melek, F 植生记, cottonbro studio, Katya Wolf, UrantiaBG. Vídeos (Pixabay): Relaxing_Guru, avva4yashua. Música: \"8bit Dungeon Boss\" Kevin MacLeod (incompetech.com), CC BY 4.0. Sons: Sonniss GDC (livre) e ElevenLabs.",
+ "creditos_descricao": "Vídeos (Pexels): Martin Alargent, Rufina Rusakova, Ron Lach, Anil Sharma, azra melek, F 植生记, cottonbro studio, Katya Wolf (2 vídeos), UrantiaBG. Vídeos (Pixabay): Relaxing_Guru, avva4yashua. Música: \"8bit Dungeon Boss\" Kevin MacLeod (incompetech.com), CC BY 4.0. Sons: Sonniss GDC (livre) e ElevenLabs.",
  "excecao_dono": {
   "teste_formatos": "F3 — dono 15/12",
   "3d_intercalado": "não se aplica: F3 história de pessoa com imagem real; sem foto livre de Roy Sullivan",
@@ -238,20 +238,20 @@
   },
   {
    "em": "Mas",
-   "clipe": "pexels_10367203.mp4",
+   "clipe": "pexels_8727837.mp4",
    "inicio": 3.0,
    "alvo": [
     0.5,
-    0.65
+    0.45
    ],
    "zoom": [
     1.0,
-    1.14
+    1.12
    ],
    "_parte": "MEIO",
    "_sensacao": "apreensão",
-   "_funcao": "o homem olhando pra cima, apreensivo (Pexels)",
-   "_enquadramento": "AÇÃO: o homem de costas olhando pro topo das árvores (centro = o homem)",
+   "_funcao": "o homem olhando pro céu de mãos erguidas, apreensivo (Pexels)",
+   "_enquadramento": "AÇÃO: o homem de camisa verde olhando pro alto, mãos erguidas (centro = o rosto)",
    "foley": "floresta_dia",
    "sfx_cena": [],
    "som_original": false,
