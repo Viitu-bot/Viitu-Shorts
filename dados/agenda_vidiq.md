@@ -22,3 +22,5 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
 - 15/12: TÍTULOS TROCADOS no YouTube via vidIQ (dono: "pode trocar agora"; 5 créditos cada; só o título mudou, continuam privados com publishAt 06:00 Brasília):
   vd043 lBlAjbIdHyQ «Guindaste que constrói a si mesmo 🏗️» · vd044 OHJKNEc0xZM «SEAL treina amarrado na piscina 😨» · vd045 0g6irZN-xnk «Antiveneno de cobra vem do cavalo 🐴» · vd046 uoCyVfoyIlg «Uma descarga afundou um submarino 🚽» · vd047 c21Cg19wHLE «Água que explode no micro-ondas 💥» · vd048 NvGcLICNUJA «A guerra parou pra jogar bola ⚽».
   Lembrete de 17/12 (trig_01V8f…) cancelado. Ainda no estilo antigo, agendados antes: US87jzBTufE (trem, 16/12), r2O4siTZ8Ng (calça motosserra, 17/12), zHHCqwHHrrw (pedra 100 t, 18/12).
+
+- vd051 (27/12 06:00, F3 Roy Sullivan): RASCUNHO criado na vidIQ 15/12 — postId 234d3a7b-2d64-4cee-99a5-31ca10ac44ab, revision 09d0e457; capa imageId f8cd6448-9d37-4c76-b239-842d0557b35f. AGUARDA o "pode" do dono para publicar (usa o último upload grátis de 15/12).
