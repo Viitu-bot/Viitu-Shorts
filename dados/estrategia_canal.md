@@ -33,3 +33,8 @@ Cada rotina termina avisando o dono em linguagem simples, com decisão pedida e 
 
 ## 5. Dúvida do dono sobre os temas (1–2 mil de média)
 Diagnóstico: o problema não parece ser a qualidade do tema (temas validados lá fora com milhões de views), e sim (i) formato, (ii) apelo amplo do tema/abordagem (flagrante > engenharia de nicho para o feed), (iii) conversão em inscrito. O experimento da seção 3 separa isso. Até lá, escolher temas com nota UAU alta E gente em risco/reação nos 2 primeiros segundos (como bombeiro, cadeira, Stuka).
+
+## 6. Rotinas criadas em 15/12 (ids)
+- Pulso semanal (segundas 08:43 Brasília): trig_01XigxtQLzu27S3YwMR1RPFY — 1ª vez 21/12.
+- Revisão mensal no reset dos créditos (dia 15, 13:17 Brasília, jan–nov; a de dez/2027 recriar): trig_01AjReKeBADyPatTMVrkqhzT — 1ª vez 15/01/2027. A de hoje foi esta auditoria.
+- Alerta parceria 25/01/2027: trig_01SmmtRt9H8tFY6KvcAYw2bV · Virada para 2 vídeos/dia 31/12: trig_01XYu8fzuN3Ju8aJaTB7tGKr.
