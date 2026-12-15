@@ -14,7 +14,7 @@
 | ⚠️ | pexels_34964339.mp4 | terceiro SEM permissão registrada: crédito obrigatório na descrição; pedir permissão |
 | ⚠️ | pexels_34661167.mp4 | terceiro SEM permissão registrada: crédito obrigatório na descrição; pedir permissão |
 | ✅ | pixabay_31342.mp4 | Pixabay (licença livre) |
-| ⚠️ | pexels_10367203.mp4 | terceiro SEM permissão registrada: crédito obrigatório na descrição; pedir permissão |
+| ⚠️ | pexels_8727837.mp4 | terceiro SEM permissão registrada: crédito obrigatório na descrição; pedir permissão |
 | ⚠️ | pexels_35621390.mp4 | terceiro SEM permissão registrada: crédito obrigatório na descrição; pedir permissão |
 | ✅ | pixabay_281342.mp4 | Pixabay (licença livre) |
 | ✅ | pixabay_341898.mp4 | Pixabay (licença livre) |
@@ -22,4 +22,4 @@
 
 **RESULTADO:** ✅ liberado (⚠️ = crédito na descrição + pedir permissão)
 
-**Créditos para a descrição:** Vídeos (Pexels): Martin Alargent, Rufina Rusakova, Ron Lach, Anil Sharma, azra melek, F 植生记, cottonbro studio, Katya Wolf, UrantiaBG. Vídeos (Pixabay): Relaxing_Guru, avva4yashua. Música: "8bit Dungeon Boss" Kevin MacLeod (incompetech.com), CC BY 4.0. Sons: Sonniss GDC (livre) e ElevenLabs.
+**Créditos para a descrição:** Vídeos (Pexels): Martin Alargent, Rufina Rusakova, Ron Lach, Anil Sharma, azra melek, F 植生记, cottonbro studio, Katya Wolf (2 vídeos), UrantiaBG. Vídeos (Pixabay): Relaxing_Guru, avva4yashua. Música: "8bit Dungeon Boss" Kevin MacLeod (incompetech.com), CC BY 4.0. Sons: Sonniss GDC (livre) e ElevenLabs.
