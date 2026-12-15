@@ -191,3 +191,6 @@ Montagem, verificações e prancha: `/editar`.
 
 ## Trava de números
 Antes de mostrar qualquer vídeo ao dono: `python3 -m viitu.provar <link> --papel validacao|bruto` e copiar a linha (rótulo + views conferidas + link).
+
+## REGRA DO DONO 15/12 (vd051, BÍBLIA §0i) — O SUJEITO DO TEMA APARECE PRIMEIRO
+Antes de buscar qualquer clipe de apoio: (1) escrever o SUJEITO do tema (pessoa/coisa/lugar/evento específico) e buscar imagem REAL LIVRE DELE (Commons, órgão oficial, CC, licenciada); (2) sem imagem real: pedir ao `/animacao` o personagem do canal em 3D fazendo o papel dele; (3) PROIBIDO figurante de banco (Pexels/Pixabay) fingindo ser a pessoa/coisa; (4) marcar `"_sujeito": true` nas cenas do sujeito e declarar `"sujeito"` no cenas.json (trava R23). Gancho e ≥ 40% das cenas = sujeito. Apoio entra pela EMOÇÃO (humor, surpresa, escala, perigo, reação), não pela palavra.

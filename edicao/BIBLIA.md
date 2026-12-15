@@ -182,3 +182,9 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
   01/01/2027**. O 2º horário ainda vai ser decidido (pico do público no Studio: 12–13 h e 18–21 h).
 - **Agendamento (dono 13/12):** pelo vidIQ conectado aqui (canal @viitushorts): o Claude monta o post (vídeo, título,
   descrição, capa, horário), o dono aprova no chat e o Claude agenda. Nada vai pro canal sem o "pode" do dono.
+
+## §0i. O SUJEITO DO TEMA TEM QUE APARECER (dono 15/12, vd051 Roy Sullivan; autorizado no chat; conselho parcial `dados/conselho/2026-12-15_1716_*`)
+- **Por quê (dono):** "se o tema é sobre um cara que tomou 7 raios, no mínimo ele tem que aparecer no vídeo… todas as imagens eram fracas e genéricas." Escada → mostrar a escada; painéis solares nas montanhas da China → mostrar esses painéis.
+- **Hierarquia do sujeito:** (1) imagem REAL livre do próprio sujeito (Commons/domínio público/órgão oficial/CC com crédito, ou licenciada) · (2) se não existe: o PERSONAGEM DO CANAL em 3D fazendo o papel dele (§0f), o gancho já com ele · (3) NUNCA figurante de banco de imagem fingindo ser a pessoa/coisa. Gancho e ≥ 40% das cenas mostram o sujeito.
+- **Apoio (o que não é o sujeito):** escolhido pela EMOÇÃO que segura quem assiste (humor, surpresa, escala, perigo, reação) — coluna "sensação" do storyboard —, não pela palavra da fala.
+- **Aplicação:** trava declarativa R23 em `viitu.montagem` (vd051+: `"sujeito"` no cenas.json, `_sujeito` por cena) + conferência visual na prancha e no `/direcao`. Tema de mecanismo sem sujeito específico declara `"tipo": "generico"`. Antes de aprovar o tema, o `/tema` faz o TESTE DO SUJEITO (existe imagem real livre dele? senão, dá para contar com o personagem 3D?).

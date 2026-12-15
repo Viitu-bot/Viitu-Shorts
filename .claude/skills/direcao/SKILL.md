@@ -45,3 +45,6 @@ Os 3 diretores (Agent, em paralelo) olham a prancha da prévia (`viitu.pipeline 
 cada um responde por cena "✅" ou "❌ + o que corrigir" nos SEUS itens (cena: emoção/olhar/tempo/marcação/texto;
 personagens: apoio/cara/acessório em movimento/reação; cenário: lugar/fundo/escala/marca/área segura). Corrigir os ❌,
 gerar a prévia de novo e só então mostrar ao dono. Lição nova → Diário do `manual_3d.md` ou princípio novo via /conselho.
+
+## REGRA DO DONO 15/12 (vd051, BÍBLIA §0i) — SUJEITO NA TELA
+O mapa de direção abre com a linha **SUJEITO**: quem/o quê é, de onde vem a imagem dele (real livre · personagem 3D) e em quais cenas aparece (gancho obrigatório, ≥ 40%). Cena de apoio diz a EMOÇÃO que segura. O diretor de Cena barra o mapa que mostra o tema só por imagem genérica ou por figurante de banco.

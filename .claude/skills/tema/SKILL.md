@@ -176,3 +176,6 @@ Validação: Short em outro idioma com views ≥ 3× a mediana do próprio canal
 Se a lacuna mostrar vídeos em português do mesmo tema (mesmo fracos):
 `python3 -m viitu.tema angulo "<tema>" "<busca em PT>"` e escolha um ângulo que nenhum usou (outro porquê,
 consequência, conexão com o Brasil, mito desmentido, número surpreendente).
+
+## TESTE DO SUJEITO + ENCAIXE DE FORMATO (dono 15/12, BÍBLIA §0i)
+Cada tema recomendado ganha 2 linhas: **Sujeito:** quem/o quê aparece e de onde vem a imagem (real livre · licenciada · personagem 3D · não dá → guardar o tema). Tema cujo sujeito não tem imagem real nem cabe no 3D é descartado. **Formato que encaixa:** F2 flagrante real (existe filmagem livre/licenciada forte do sujeito, 10–15 s) · F3 história de pessoa (sem filmagem: personagem 3D + raio/cenário real de apoio, 20–25 s) · F4 explicação longa (mecanismo que precisa de passos, 45–60 s) · F1 3D ~20 s. O formato sai do TEMA, equilibrando o teste (`dados/experimentos.md`) pela semana, não de uma tabela fixa.
