@@ -1,0 +1,347 @@
+{
+ "_versao": "v1 automático 15/12: F3 história de pessoa — raio real (Pexels/Pixabay) + homem de colete na mata (Pexels); sem 3D e sem foto do Sullivan (nenhuma livre no Commons); contador 7; CTA pergunta; loop no céu do gancho",
+ "formato": "recorde_historia",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "sete",
+  "raios",
+  "vivo",
+  "alto",
+  "serra",
+  "cabelo",
+  "fogo",
+  "Guinness",
+  "para-raios"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/chefe_masmorra_kevin_macleod.mp3",
+ "cta": {
+  "em": "emprego",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "revisao_pt_ok": "revisão manual do Claude (15/12): texto sem erro de português; dono pediu o lote no automático",
+ "creditos_descricao": "Vídeos (Pexels): Martin Alargent, Rufina Rusakova, Ron Lach, Anil Sharma, azra melek, F 植生记, cottonbro studio. Vídeos (Pixabay): AlexPhoto83, Relaxing_Guru. Música: \"8bit Dungeon Boss\" Kevin MacLeod (incompetech.com), CC BY 4.0. Sons: Sonniss GDC (livre) e ElevenLabs.",
+ "excecao_dono": {
+  "teste_formatos": "F3 — dono 15/12",
+  "3d_intercalado": "não se aplica: F3 história de pessoa com imagem real; sem foto livre de Roy Sullivan",
+  "loop_visual": "dono 13/12: último clipe = mesmo clipe do gancho, termina onde o vídeo começa"
+ },
+ "cenas": [
+  {
+   "em": "Esse",
+   "clipe": "pexels_39130215.mp4",
+   "inicio": 1.4,
+   "alvo": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.04,
+    1.18
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "gancho real: o raio cortando o céu sobre a mata (Pexels)",
+   "_enquadramento": "AÇÃO: o raio estala no céu sobre a floresta (centro = o raio e as árvores)",
+   "foley": "vento_alto",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3",
+     "db": -8,
+     "dur": 1.6,
+     "desc": "a thunder crack",
+     "em": "Esse",
+     "no_clipe": 2.0
+    }
+   ],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "levou",
+   "clipe": "pexels_38321123.mp4",
+   "inicio": 0.7,
+   "alvo": [
+    0.5,
+    0.25
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "tensão",
+   "_funcao": "vários raios ramificados sobre as árvores (Pexels)",
+   "_enquadramento": "AÇÃO: raios ramificados sobre a copa das árvores (centro = os raios)",
+   "foley": "vento_alto",
+   "sfx_cena": [],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "continuou",
+   "clipe": "pexels_10365992.mp4",
+   "inicio": 9.0,
+   "alvo": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "alívio",
+   "_funcao": "o homem de colete laranja na mata, vivo e calmo (Pexels)",
+   "_enquadramento": "AÇÃO: o homem de colete olhando pro lado, rádio na mão (centro = o rosto)",
+   "foley": "floresta_dia",
+   "sfx_cena": [],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Sete mesmo",
+   "clipe": "pixabay_222308.mp4",
+   "inicio": 0.8,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "incredulidade",
+   "_funcao": "outro raio caindo no morro (Pixabay) com o contador 7",
+   "_enquadramento": "AÇÃO: o raio cai no morro (centro = o raio)",
+   "foley": "vento_alto",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3",
+     "db": -11,
+     "dur": 1.6,
+     "desc": "a thunder crack",
+     "em": "Sete mesmo",
+     "no_clipe": 1.2
+    }
+   ],
+   "som_original": false,
+   "revisao": "manual",
+   "contador": {
+    "ate": 7,
+    "em": "Sete",
+    "ate_palavra": "mesmo"
+   }
+  },
+  {
+   "em": "E ele",
+   "clipe": "pexels_34964339.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.4,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "persistência",
+   "_funcao": "o homem de chapéu e machado no ombro subindo a trilha (Pexels)",
+   "_enquadramento": "AÇÃO: o homem de chapéu amarelo subindo a trilha com a ferramenta no ombro (centro = o homem)",
+   "foley": "floresta_dia",
+   "sfx_cena": [],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "O serviço",
+   "clipe": "pexels_34661167.mp4",
+   "inicio": 4.0,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "escala",
+   "_funcao": "a serra e o céu fechando (Pexels)",
+   "_enquadramento": "AÇÃO: a serra com o céu escuro e a grama balançando no vento (centro = o morro)",
+   "foley": "vento_alto",
+   "sfx_cena": [],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "E raio",
+   "clipe": "pixabay_31342.mp4",
+   "inicio": 7.3,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "perigo",
+   "_funcao": "raio caindo no pico da montanha (Pixabay)",
+   "_enquadramento": "AÇÃO: raios batem no pico mais alto (centro = o pico)",
+   "foley": "vento_alto",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3",
+     "db": -11,
+     "dur": 1.6,
+     "desc": "a thunder crack",
+     "em": "E raio",
+     "no_clipe": 8.0
+    }
+   ],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Mas",
+   "clipe": "pexels_10365992.mp4",
+   "inicio": 15.0,
+   "alvo": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "apreensão",
+   "_funcao": "o homem de colete encarando, apreensivo (Pexels)",
+   "_enquadramento": "AÇÃO: o homem de colete de frente, olhando pra cima (centro = o rosto)",
+   "foley": "floresta_dia",
+   "sfx_cena": [],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "cabelo",
+   "clipe": "pexels_35621390.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "choque",
+   "_funcao": "labaredas: o cabelo pegou fogo (Pexels)",
+   "_enquadramento": "AÇÃO: as chamas subindo (centro = a chama)",
+   "foley": null,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -11,
+     "dur": 1.4,
+     "desc": "flames whoosh",
+     "em": "cabelo",
+     "no_clipe": 0.1
+    }
+   ],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Entrou",
+   "clipe": "pexels_34661167.mp4",
+   "inicio": 9.0,
+   "alvo": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "fama",
+   "_funcao": "céu de tempestade sobre o morro (Pexels)",
+   "_enquadramento": "AÇÃO: nuvens pesadas rolando sobre o morro (centro = as nuvens)",
+   "foley": "vento_alto",
+   "sfx_cena": [],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "para-raios",
+   "clipe": "pixabay_31342.mp4",
+   "inicio": 14.8,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "humor",
+   "_funcao": "outro raio no topo da serra (Pixabay): o para-raios",
+   "_enquadramento": "AÇÃO: raio no topo da serra (centro = o pico)",
+   "foley": "vento_alto",
+   "sfx_cena": [],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "E você",
+   "clipe": "pexels_6636081.mp4",
+   "inicio": 12.0,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "CTA",
+   "_sensacao": "dúvida",
+   "_funcao": "o trabalhador da mata caminhando sozinho (Pexels)",
+   "_enquadramento": "AÇÃO: o homem andando pela trilha na mata com a ferramenta (centro = o homem)",
+   "foley": "floresta_dia",
+   "sfx_cena": [],
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Comenta",
+   "clipe": "pexels_39130215.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.04,
+    1.18
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "gancho de volta",
+   "_funcao": "loop visual: o céu do gancho, termina no 1º quadro",
+   "_enquadramento": "AÇÃO: o mesmo céu do gancho, 0,9 s antes do 1º quadro (centro = o céu)",
+   "foley": "vento_alto",
+   "sfx_cena": [],
+   "som_original": false,
+   "revisao": "manual"
+  }
+ ]
+}
