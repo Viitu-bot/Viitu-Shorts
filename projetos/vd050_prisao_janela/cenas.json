@@ -301,7 +301,7 @@
    "foley": "caverna",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/trava_metal_solta.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
      "db": -15,
      "dur": 0.8,
      "desc": "a metal latch",

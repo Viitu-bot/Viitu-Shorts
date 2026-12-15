@@ -1734,5 +1734,61 @@
    "ice cubes in a glass",
    "lego bricks clicking"
   ]
+ },
+ "gen_a_heavy_steel_prison_door_slamming_shut_with_an_ec.mp3|1797187325615817479|a heavy metal door slamming": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a snare hit",
+   "a big drum hit"
+  ]
+ },
+ "vento_alto.mp3|1797046659458237553|a gust of wind rushing past": {
+  "verdict": "strong",
+  "z": 3.9,
+  "parece": [
+   "a gust of wind rushing past",
+   "a downlifter falling sweep"
+  ]
+ },
+ "cc0_whoosh_fs-683101-quick-woosh.ogg|1797046659470237553|a quick whoosh": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a snare hit",
+   "a fast whoosh"
+  ]
+ },
+ "gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3|1797046659470237553|a metallic ding": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a glass ting",
+   "a triangle hit"
+  ]
+ },
+ "gen_quick_footsteps_hopping_on_a_concrete_floor.mp3|1797187323070494501|footsteps on a hard floor": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "footsteps on wood",
+   "a punchy impact hit"
+  ]
+ },
+ "gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3|1797187324104519149|a heavy thud": {
+  "verdict": "strong",
+  "z": 3.0,
+  "parece": [
+   "a punchy impact hit",
+   "a kick drum"
+  ]
+ },
+ "trava_metal_solta.mp3|1797046659486237554|a metal latch": {
+  "verdict": "weak",
+  "z": 2.3,
+  "parece": [
+   "a plastic object falling on a table",
+   "an old typewriter"
+  ]
  }
 }
