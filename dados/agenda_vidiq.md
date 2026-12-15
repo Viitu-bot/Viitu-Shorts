@@ -19,3 +19,6 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
 - vd049 (25/12 06:00) ENVIADO ao YouTube em 15/12 ~08:20Z: https://www.youtube.com/watch?v=fhbuo0J6CaM (privado até a hora; provar "não encontrado" = privado). Conferir o horário no Studio.
 - vd050 (26/12 06:00) ENVIADO ao YouTube em 15/12 ~08:25Z: https://www.youtube.com/watch?v=i2IyQfpwEvw (privado até a hora). Conferir o horário no Studio. Sobra 1 envio hoje (reset 16/12 08:00Z).
 - Título de vd049 («Pilotos comem pratos diferentes ✈️») e vd050 («Cela com janela de só 10 cm 🔒») já saíram no estilo novo; os 7 anteriores (vd043–vd048) trocam em 17/12.
+- 15/12: TÍTULOS TROCADOS no YouTube via vidIQ (dono: "pode trocar agora"; 5 créditos cada; só o título mudou, continuam privados com publishAt 06:00 Brasília):
+  vd043 lBlAjbIdHyQ «Guindaste que constrói a si mesmo 🏗️» · vd044 OHJKNEc0xZM «SEAL treina amarrado na piscina 😨» · vd045 0g6irZN-xnk «Antiveneno de cobra vem do cavalo 🐴» · vd046 uoCyVfoyIlg «Uma descarga afundou um submarino 🚽» · vd047 c21Cg19wHLE «Água que explode no micro-ondas 💥» · vd048 NvGcLICNUJA «A guerra parou pra jogar bola ⚽».
+  Lembrete de 17/12 (trig_01V8f…) cancelado. Ainda no estilo antigo, agendados antes: US87jzBTufE (trem, 16/12), r2O4siTZ8Ng (calça motosserra, 17/12), zHHCqwHHrrw (pedra 100 t, 18/12).
