@@ -1798,5 +1798,53 @@
    "a door slam",
    "a latch clicking shut"
   ]
+ },
+ "gen_a_sharp_close_lightning_strike_thunder_crack.mp3|1797351203249278481|a thunder crack": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "an explosion",
+   "fireworks exploding"
+  ]
+ },
+ "gen_walkie_talkie_radio_squelch_and_beep.mp3|1797351444485228720|a radio beep": {
+  "verdict": "strong",
+  "z": 3.0,
+  "parece": [
+   "an error buzz",
+   "an alarm clock beeping"
+  ]
+ },
+ "gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3|1797351442926264998|footsteps on a trail": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "footsteps on gravel",
+   "an apple falling on grass"
+  ]
+ },
+ "gen_strong_wind_gust_through_pine_trees.mp3|1797351446096152086|a wind gust": {
+  "verdict": "no match",
+  "z": 1.4,
+  "parece": [
+   "a waterfall",
+   "ocean waves"
+  ]
+ },
+ "gen_flames_igniting_with_a_sudden_fire_whoosh.mp3|1797351206111870067|flames whoosh": {
+  "verdict": "strong",
+  "z": 5.3,
+  "parece": [
+   "a match being struck",
+   "a crackling fire"
+  ]
+ },
+ "gen_deep_distant_thunder_rumble_rolling.mp3|1797351204474256305|a thunder rumble": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a sub bass drop",
+   "a deep cinematic boom"
+  ]
  }
 }

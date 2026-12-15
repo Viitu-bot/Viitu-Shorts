@@ -202,16 +202,7 @@
    "_funcao": "a serra e o céu fechando (Pexels)",
    "_enquadramento": "AÇÃO: a serra com o céu escuro e a grama balançando no vento (centro = o morro)",
    "foley": "vento_alto",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_strong_wind_gust_through_pine_trees.mp3",
-     "db": -16,
-     "dur": 2.0,
-     "desc": "a wind gust",
-     "em": "O serviço",
-     "no_clipe": 4.2
-    }
-   ],
+   "sfx_cena": [],
    "som_original": false,
    "revisao": "manual"
   },
