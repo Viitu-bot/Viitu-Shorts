@@ -122,3 +122,9 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Erro:** títulos longos com a premissa no fim ("Como funciona o guindaste de torre que sobe sozinho?", "Treinamento Navy SEAL: amarrado e jogado na piscina", "Por que piloto e copiloto nunca comem a mesma comida"): no Feed só as primeiras palavras contam.
 - **Proposta (esperando o "pode" do dono; regra nova passa pelo /conselho antes de entrar na skill /publicar):** a premissa absurda nas 3–4 primeiras palavras, 4–6 palavras no total, afirmação (não pergunta que só faz sentido no fim), 1 emoji.
 - vidIQ (gerar/pontuar/trocar título) custa 5 créditos por chamada; saldo 0 até 17/12.
+
+## #42 — 15/12, vd051 Roy Sullivan (dono): "o início deveria ser ele… todas as imagens são fracas e genéricas"
+- **Erro:** tema = UM guarda-parque atingido por 7 raios, e o vídeo não mostrou ele em lugar nenhum: raio de banco de imagem + figurantes genéricos (homem de colete, caminhante) que a descrição ainda teve de avisar "não é ele". O /clipes escolheu por PALAVRA (raio, mata, fogo), não pelo SUJEITO do tema e pela emoção.
+- **Regra do dono (princípio, vale para qualquer tema específico):** pessoa, coisa, lugar ou acontecimento específico (o guarda-parque, uma certa escada, os painéis solares nas montanhas da China) TEM QUE APARECER no vídeo, já no gancho e em boa parte das cenas. Imagem genérica não substitui o sujeito. O que NÃO é o sujeito (apoio) entra por função psicológica: humor, surpresa, escala, perigo, reação, o que mantém a pessoa vendo, e não só por casar com a palavra.
+- **Quando não existe imagem livre do sujeito:** o personagem do canal em 3D (BÍBLIA §0f: gente = personagem do canal) ou animação 3D dele/da coisa; figurante de banco nunca vira "ele".
+- **Em andamento:** /conselho de 15/12 (embasamento + trava na montagem). O vd051 NÃO foi publicado; refazer com o sujeito na tela.
