@@ -6,7 +6,7 @@
 5. 7.4-9.0s [INÍCIO] "E ele" — pexels_34964339.mp4 @0.5s — o homem de chapéu e ferramenta no ombro subindo a trilha (Pexels) — sons: ['gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 @0.8s']
 6. 9.0-11.4s [MEIO] "O serviço" — pexels_34661167.mp4 @4.0s — a serra e o céu fechando (Pexels) — sons: []
 7. 11.4-13.2s [MEIO] "E raio" — pixabay_31342.mp4 @7.3s — raios batem no pico da montanha (Pixabay) — sons: ['gen_a_sharp_close_lightning_strike_thunder_crack.mp3 @8.0s']
-8. 13.2-14.9s [MEIO] "Mas" — pexels_10367203.mp4 @3.0s — o homem olhando pra cima, apreensivo (Pexels) — sons: []
+8. 13.2-14.9s [MEIO] "Mas" — pexels_8727837.mp4 @3.0s — o homem olhando pro céu de mãos erguidas, apreensivo (Pexels) — sons: []
 9. 14.9-16.1s [MEIO] "cabelo" — pexels_35621390.mp4 @0.0s — labaredas: o cabelo pegou fogo (Pexels) — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @0.1s']
 10. 16.1-17.7s [MEIO] "Entrou" — pixabay_281342.mp4 @5.4s — raio no céu fechado sobre a serra (Pixabay) — sons: ['gen_deep_distant_thunder_rumble_rolling.mp3 @5.6s']
 11. 17.7-18.9s [MEIO] "para-raios" — pixabay_341898.mp4 @1.6s — raio caindo na crista da serra (Pixabay): o para-raios — sons: ['gen_a_sharp_close_lightning_strike_thunder_crack.mp3 @2.0s']
