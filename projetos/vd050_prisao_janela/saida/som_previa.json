@@ -2,8 +2,8 @@
  "previa": "projetos/vd050_prisao_janela/saida/previa.mp4",
  "medidas": {
   "musica_sob_voz_db": {
-   "valor": -19.7,
-   "ok": false
+   "valor": -17.7,
+   "ok": true
   },
   "musica_respira_db": {
    "valor": 10.5,
