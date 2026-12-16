@@ -24,3 +24,5 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
   Lembrete de 17/12 (trig_01V8f…) cancelado. Ainda no estilo antigo, agendados antes: US87jzBTufE (trem, 16/12), r2O4siTZ8Ng (calça motosserra, 17/12), zHHCqwHHrrw (pedra 100 t, 18/12).
 
 - vd051 (27/12 06:00, F3 Roy Sullivan): RASCUNHO criado na vidIQ 15/12 — postId 234d3a7b-2d64-4cee-99a5-31ca10ac44ab, revision 09d0e457; capa imageId f8cd6448-9d37-4c76-b239-842d0557b35f. AGUARDA o "pode" do dono para publicar (usa o último upload grátis de 15/12).
+- vd051 PUBLICADO (agendado) via vidIQ em 16/12 após 'Publicar como está' do dono; revision 19a95191. Verificar com viitu.provar (não encontrado = privado até 27/12 06:00).
+- vd051 YouTube ID EJECqflRBU0 (27/12 06:00).

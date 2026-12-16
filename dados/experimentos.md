@@ -31,3 +31,7 @@ Detalhe e hipóteses: `dados/estrategia_canal.md` §1–3. Conselho: `dados/cons
 | F2 | — | — | — | — | — | — |
 | F3 | — | — | — | — | — | — |
 | F4 | — | — | — | — | — | — |
+
+
+## Nota 16/12 (dono: formato "vídeo bruto + edição")
+O dono apontou (Short da estátua "Karma", Polaco sem Polônia, 37 mil views — `analises_concorrencia/2026-12-16_polaco_sem_polonia_estatua.md`) que o formato dos canais grandes é achar o vídeo BRUTO do sujeito e editar por cima, como ele fazia antes (fase A, mediana 13,6 mil). Isso é o F2 ampliado: vale para qualquer tema em que exista filmagem real do sujeito. Prioridade de produção: tema com filmagem real licenciável → F2; sem filmagem → F3 com personagem 3D. Bloqueio: fonte legal de filmagem (ver `dados/fontes_de_imagem.md`).
