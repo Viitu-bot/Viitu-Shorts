@@ -21,3 +21,11 @@ Como o dono fazia na fase A (12/10–05/11, mediana 13,6 mil views): achava o br
 - `excecao_dono.teste_formatos = "F2-bruto"`; 1 única fonte repetida (R1 liberado para janelas diferentes do mesmo bruto).
 - Áudio original desligado (R22), crédito do autor na descrição, `viitu.direitos` sem ❌ (exceto o item "licença de terceiro", que o dono assume).
 - Medir: views, retenção e se houve reivindicação de direitos, comparando com a mediana da fase A (13,6 mil) e da fase B (3,3 mil).
+
+## O que a nuvem alcança (testado 16/12)
+- **TikTok:** `yt-dlp` lista perfis e BAIXA vídeo por link daqui (testado com um vídeo público da NASA). OK.
+- **X (Twitter):** `yt-dlp` por link de post com vídeo — a testar com um link real (o teste com id falso só deu "sem vídeo").
+- **Reddit:** BLOQUEADO daqui (403; o yt-dlp pede login). Caminho: o dono manda o link ou salva o vídeo no Drive (pasta "brutos").
+- **Internet Archive:** API aberta, funciona (acervo livre: NASA, domínio público).
+- **vidIQ (já conectado):** `vidiq_instagram_tiktok_outlier_search` (5 créditos/chamada, acha Reels/TikTok que estouraram, por tema ou por perfil) e `vidiq_x_trending_post_search` (5 créditos, posts de X com vídeo e views). Servem de RADAR, não de licença.
+- **Falta:** (1) a decisão do dono sobre o risco de licença; (2) para Reddit, chave de API/login (não vale: o dono acha os brutos pelo celular); (3) opcional: conta Jukin para o caminho 100% legal.
