@@ -46,6 +46,7 @@ import {MicroondasToy3D} from './animacoes/MicroondasToy3D';
 import {TrincheiraToy3D} from './animacoes/TrincheiraToy3D';
 import {AviaoToy3D} from './animacoes/AviaoToy3D';
 import {CelaToy3D} from './animacoes/CelaToy3D';
+import {EjetorToy3D} from './animacoes/EjetorToy3D';
 import {Reabastece3D} from './animacoes/Reabastece3D';
 
 // fonte local (o navegador do render não baixa do Google Fonts atrás do proxy)
@@ -376,6 +377,7 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
           {a.nome === 'microondastoy3d' && <MicroondasToy3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'trincheiratoy3d' && <TrincheiraToy3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'aviaotoy3d' && <AviaoToy3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
+          {a.nome === 'ejetortoy3d' && <EjetorToy3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'celatoy3d' && <CelaToy3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'friotoy3d' && <FrioToy3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'tanque3d' && <Tanque3D fase={a.fase as FaseTanque} dur={a.f1 - a.f0} eventos={a.eventos} />}

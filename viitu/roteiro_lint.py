@@ -78,7 +78,14 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
     info = {"palavras": total, "segundos": round(dur, 1), "linhas": len(linhas)}
 
     # 1) tamanho / ritmo (alvo ~20 s, máx. 25 s — BÍBLIA §0e)
-    if total > 75 or dur > 24.5:
+    # Teste de formatos (dono 15/12, dados/experimentos.md): F4 explicação longa = 45–60 s (~140–190 palavras)
+    f4 = bool(re.search(r"Formato do teste:\s*\**\s*F4", md))
+    if f4:
+        if total > 190 or dur > 60:
+            err.append(f"TAMANHO (F4): {total} palavras ≈ {dur:.1f} s — passa de 60 s. Cortar informação.")
+        elif total < 130:
+            err.append(f"TAMANHO (F4): {total} palavras ≈ {dur:.1f} s — curto para F4 (45–60 s, mín. 130).")
+    elif total > 75 or dur > 24.5:
         err.append(f"TAMANHO: {total} palavras ≈ {dur:.1f} s — passa do máximo (≤ 75 palavras / 25 s). Cortar informação, nunca acelerar.")
     elif total < 48:
         err.append(f"TAMANHO: {total} palavras ≈ {dur:.1f} s — curto demais para a escada (mín. 48).")
