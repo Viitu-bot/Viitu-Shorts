@@ -47,7 +47,7 @@ Roteiro = história com início, meio e fim, escrita JÁ para ~20–25 s (nunca 
 Daqui pra frente o dono NÃO manda mensagem pedindo nada a ninguém. Só entram imagens que dispensam permissão: Pexels/Pixabay, Commons/domínio público (NASA, forças armadas oficiais), CC com crédito, 3D nosso. NADA de clipe de TikTok/X de terceiro sem licença (o vd031 foi o último). Tema sem imagem livre boa vira 3D ou é guardado; `/tema` já checa isso.
 
 ## Sujeito do tema na tela (dono 15/12, BÍBLIA §0i)
-Tema específico (pessoa, coisa, lugar, acontecimento) → ele aparece no gancho e em ≥ 40% das cenas. Sem imagem real livre dele: personagem 3D do canal fazendo o papel (nunca figurante de banco). Apoio escolhido pela emoção, não pela palavra. Trava R23 + teste do sujeito no `/tema`. Reclamação #42.
+Tema específico (pessoa, coisa, lugar, acontecimento) → ele aparece no gancho e em ≥ 40% das cenas. Sem imagem real livre dele: personagem 3D do canal fazendo o papel (nunca figurante de banco). Apoio escolhido pela emoção, não pela palavra. Aviso R23 (não barra o vídeo; dono 16/12) + teste do sujeito no `/tema`. Reclamação #42.
 
 ## Teste de formatos (dono 15/12)
 De vd051 em diante, 9 vídeos testam F2 flagrante real 10–15 s · F3 história de pessoa 20–25 s · F4 explicação longa 45–60 s contra o F1 (3D ~20 s, vd043–vd050). Cada vídeo do teste leva `excecao_dono.teste_formatos` no `cenas.json`; loop, CTA-ponte, voz, trilha e horário não mudam. Regras e resultados: `dados/experimentos.md`; estratégia e rotinas semanal/mensal com vidIQ: `dados/estrategia_canal.md`.

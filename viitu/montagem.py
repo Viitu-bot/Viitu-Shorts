@@ -23,7 +23,7 @@ palavras.json (tempos reais da voz) e os arquivos dos clipes. Com qualquer ❌ o
   R16 OLHAR      cena real sem "alvo" medido ou com câmera parada (zoom < 0,12) barra — dono 28/11.
   R17 3D         vídeo sem bloco 3D do mecanismo barra (exceção: "sem_3d" com o motivo do dono) — dono 28/11.
   R20 ROTEIRO    (vd026+) roteiro reprovado pelo verificador viitu/roteiro_lint.py (enchimento, resposta cedo, sem Mapa do espectador…) — dono 01/12.
-  R23 SUJEITO    (vd051+) tema específico (pessoa/coisa/lugar/evento): o cenas.json declara "sujeito" e o gancho + ≥ 40% das cenas mostram o
+  R23 SUJEITO    (AVISO, não barra; dono 16/12 "não quero ficar barrando") (vd051+) tema específico (pessoa/coisa/lugar/evento): o cenas.json declara "sujeito" e o gancho + ≥ 40% das cenas mostram o
                  SUJEITO ("_sujeito": true); pessoa nunca é figurante de banco: só 3D do personagem do canal ou foto/clipe REAL dela
                  (commons_*) — dono 15/12, reclamação #42. Tema de mecanismo/geral: "sujeito": {"tipo": "generico"}.
   R22 SOM ORIGINAL (vd026+) toda cena precisa de "som_original": false (áudio do clipe de terceiro vazou no 3D) — dono 01/12.
@@ -489,20 +489,20 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
         suj = cfg.get("sujeito") or {}
         tipo = str(suj.get("tipo", "")).lower()
         if tipo not in ("pessoa", "coisa", "lugar", "evento", "generico"):
-            erros.append('R23 SUJEITO: declare no cenas.json "sujeito": {"nome": "...", "tipo": "pessoa|coisa|lugar|evento|generico"} '
+            avisos.append('⚠️ R23 SUJEITO (aviso, não barra — dono 16/12): declare no cenas.json "sujeito": {"nome": "...", "tipo": "pessoa|coisa|lugar|evento|generico"} '
                          "(generico só para tema de mecanismo sem sujeito específico).")
         elif tipo != "generico":
             marc = [bool(c.get("_sujeito")) for c in cenas]
             if not marc or not marc[0]:
-                erros.append(f"R23 SUJEITO: o gancho (cena 1) tem que mostrar \"{suj.get('nome', '?')}\" (_sujeito: true) — o tema não pode "
+                avisos.append(f"⚠️ R23 SUJEITO (aviso, não barra — dono 16/12): o gancho (cena 1) tem que mostrar \"{suj.get('nome', '?')}\" (_sujeito: true) — o tema não pode "
                              "começar em imagem genérica.")
             corpo = [m for k, m in enumerate(marc) if cenas[k].get("_parte") != "FINAL"]
             if corpo and sum(corpo) < math.ceil(0.4 * len(corpo)):
-                erros.append(f"R23 SUJEITO: só {sum(corpo)}/{len(corpo)} cenas mostram o sujeito (mínimo 40%).")
+                avisos.append(f"⚠️ R23 SUJEITO (aviso, não barra — dono 16/12): só {sum(corpo)}/{len(corpo)} cenas mostram o sujeito (mínimo 40%).")
             if tipo == "pessoa":
                 for k, c in enumerate(cenas):
                     if c.get("_sujeito") and not eh_3d[k] and not str(c.get("clipe", "")).startswith("commons_") and not c.get("sujeito_real_fonte"):
-                        erros.append(f"R23 SUJEITO: cena {k + 1} diz mostrar a pessoa mas usa {c.get('clipe')} (banco de imagem). Pessoa = 3D do "
+                        avisos.append(f"⚠️ R23 SUJEITO (aviso, não barra — dono 16/12): cena {k + 1} diz mostrar a pessoa mas usa {c.get('clipe')} (banco de imagem). Pessoa = 3D do "
                                      'personagem do canal, foto/clipe REAL dela (commons_*) ou "sujeito_real_fonte" com a fonte.')
     # R19 3D BONITO (dono 29/11, vd024: "o personagem… os braços dele ficam no meio do corpo, ele fica feio"; bom
     # exemplo = vd018 Stuka, modelo real do Sketchfab + céu HDRI). Do vd025 em diante o componente do bloco 3D precisa
