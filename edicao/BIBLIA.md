@@ -188,3 +188,12 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
 - **Hierarquia do sujeito:** (1) imagem REAL livre do próprio sujeito (Commons/domínio público/órgão oficial/CC com crédito, ou licenciada) · (2) se não existe: o PERSONAGEM DO CANAL em 3D fazendo o papel dele (§0f), o gancho já com ele · (3) NUNCA figurante de banco de imagem fingindo ser a pessoa/coisa. Gancho e ≥ 40% das cenas mostram o sujeito.
 - **Apoio (o que não é o sujeito):** escolhido pela EMOÇÃO que segura quem assiste (humor, surpresa, escala, perigo, reação) — coluna "sensação" do storyboard —, não pela palavra da fala.
 - **Aplicação:** trava declarativa R23 em `viitu.montagem` (vd051+: `"sujeito"` no cenas.json, `_sujeito` por cena) + conferência visual na prancha e no `/direcao`. Tema de mecanismo sem sujeito específico declara `"tipo": "generico"`. Antes de aprovar o tema, o `/tema` faz o TESTE DO SUJEITO (existe imagem real livre dele? senão, dá para contar com o personagem 3D?).
+
+## §0j. FORMATO BRUTO + EDIÇÃO (dono 17/12, autorizado no chat: "Eu assumo o risco")
+- Exceção à regra de 05/12 (só imagem livre): o canal pode usar flagrante de TERCEIRO baixado do TikTok, com 4 condições do dono:
+  1. **Viral** de verdade (milhões de views, número conferido) — "não quero fazer conteúdo que não seja viral".
+  2. **Neutro/cru**: filmagem original de quem estava lá (celular, câmera de segurança, dashcam), NUNCA um vídeo já editado por outro criador (narração, montagem, música por cima). Texto de jornal por cima: cortar/cobrir.
+  3. **Transformação** (a ideia do uso justo/fair use): roteiro próprio que EXPLICA o que aconteceu (o pulo do gato), voz Otto, cortes de 1,5–2 s com zoom/pan, legenda, seta/círculo, música do canal, áudio original desligado, crédito do autor/fonte na descrição.
+  4. O dono assume o risco de reivindicação de direitos; o fair use é regra dos EUA e não garante nada contra o Content ID.
+- A nuvem acha e baixa sozinha (vidIQ busca no TikTok + yt-dlp); o dono não garimpa nada. YouTube e Reddit ficam de fora (não baixam daqui).
+- Formato F2 (10–25 s), com loop, CTA-ponte, voz e trilha de sempre.

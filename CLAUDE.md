@@ -45,6 +45,7 @@ Roteiro = história com início, meio e fim, escrita JÁ para ~20–25 s (nunca 
 
 ## Sem pedir permissão (dono 05/12)
 Daqui pra frente o dono NÃO manda mensagem pedindo nada a ninguém. Só entram imagens que dispensam permissão: Pexels/Pixabay, Commons/domínio público (NASA, forças armadas oficiais), CC com crédito, 3D nosso. NADA de clipe de TikTok/X de terceiro sem licença (o vd031 foi o último). Tema sem imagem livre boa vira 3D ou é guardado; `/tema` já checa isso.
+**Exceção (dono 17/12, BÍBLIA §0j): formato BRUTO + EDIÇÃO** — a nuvem acha e baixa do TikTok um flagrante VIRAL e NEUTRO (filmagem crua, sem edição de outro criador), e o canal transforma: roteiro próprio, voz, cortes, zoom, legenda, seta, música, áudio original desligado, crédito do autor. O dono assume o risco de direitos. YouTube/Reddit fora (a nuvem não baixa). Detalhe: `dados/formato_bruto_editado.md`.
 
 ## Sujeito do tema na tela (dono 15/12, BÍBLIA §0i)
 Tema específico (pessoa, coisa, lugar, acontecimento) → ele aparece no gancho e em ≥ 40% das cenas. Sem imagem real livre dele: personagem 3D do canal fazendo o papel (nunca figurante de banco). Apoio escolhido pela emoção, não pela palavra. Aviso R23 (não barra o vídeo; dono 16/12) + teste do sujeito no `/tema`. Reclamação #42.
