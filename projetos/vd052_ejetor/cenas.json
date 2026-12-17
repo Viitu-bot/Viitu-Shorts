@@ -1,0 +1,839 @@
+{
+ "_versao": "v1 17/12: F4 explicação longa — caças reais (Pexels) + 3D ejetortoy3d (dispara, forca, coluna) intercalado; CTA elogio; loop no caça do gancho",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "baixo",
+  "foguete",
+  "dezoito",
+  "coluna",
+  "tonelada",
+  "ossinhos",
+  "amassam",
+  "quebram",
+  "polegada",
+  "reto",
+  "nove"
+ ],
+ "musica": "jogo_antigo/acao/fase2_subspaceaudio.mp3",
+ "cta": {
+  "em": "fim",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "sujeito": {
+  "nome": "o piloto que ejeta do caça",
+  "tipo": "coisa"
+ },
+ "revisao_pt_ok": "revisão manual do Claude (17/12): texto sem erro de português; dono pediu produção automática",
+ "excecao_dono": {
+  "teste_formatos": "F4 explicação longa 45–60 s (dono 15/12)",
+  "3d_intercalado": "não existe vídeo livre de ejeção real nem de dentro da coluna; o 3D entra em blocos curtos entre os clipes reais",
+  "loop_visual": "último clipe = o mesmo caça do gancho, termina onde o vídeo começa"
+ },
+ "cenas": [
+  {
+   "em": "Ejetar",
+   "clipe": "pexels_32298290.mp4",
+   "inicio": 3.4,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "perigo",
+   "_funcao": "gancho real: o caça F-16 passando colado na câmera",
+   "_enquadramento": "AÇÃO: o caça cortando o céu (centro = o caça)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3",
+     "db": -9,
+     "dur": 2.0,
+     "desc": "a fighter jet flying overhead",
+     "em": "Ejetar",
+     "no_clipe": 3.7
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "pode",
+   "clipe": "pexels_29170339.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "o caça fazendo espiral de fumaça no céu",
+   "_enquadramento": "AÇÃO: a espiral de fumaça do caça (centro = a fumaça)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "e isso",
+   "clipe": "pexels_7299358.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "dor",
+   "_funcao": "homem fazendo careta de dor (não é piada)",
+   "_enquadramento": "ROSTO: a careta de dor (centro = o rosto)",
+   "foley": "hangar",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+     "db": -9,
+     "dur": 1.0,
+     "desc": "a heavy thud",
+     "em": "e",
+     "no_clipe": 0.8
+    }
+   ]
+  },
+  {
+   "acao_continua": "o assento disparando pra cima",
+   "em": "Embaixo",
+   "animacao": {
+    "nome": "ejetortoy3d",
+    "fase": "dispara",
+    "eventos": {
+     "b1": "foguete.",
+     "fogo": "dispara"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3",
+      "db": -8,
+      "dur": 1.5,
+      "desc": "a rocket motor igniting",
+      "evento": "fogo"
+     }
+    ],
+    "cortes": [
+     {
+      "em": "Ele",
+      "zoom": 1.3,
+      "foco": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "clipe": "pexels_32298290.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "impacto",
+   "_funcao": "3D: o personagem do canal no assento ejetor; balão FOGUETE embaixo do assento; o foguete acende e o assento sobe de uma vez",
+   "_enquadramento": "AÇÃO: o assento com o piloto disparando pra cima (centro = o piloto)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "A força",
+   "animacao": {
+    "nome": "ejetortoy3d",
+    "fase": "forca",
+    "eventos": {
+     "b1": "dezoito"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "a heavy thud",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_32298290.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "pressão",
+   "_funcao": "3D: o assento no ar, seta vermelha de baixo pra cima: 18 G",
+   "_enquadramento": "AÇÃO: o piloto esmagado no assento (centro = o piloto)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "É",
+   "clipe": "pexels_32336092.mp4",
+   "inicio": 6.0,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.25,
+    1.45
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "escala",
+   "_funcao": "caça subindo com fumaça (a força da subida)",
+   "_enquadramento": "AÇÃO: o caça puxando pra cima (centro = o caça)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3",
+     "db": -9,
+     "dur": 2.0,
+     "desc": "a fighter jet flying overhead",
+     "em": "É",
+     "no_clipe": 6.3
+    }
+   ],
+   "suave_ok": "céu liso, conferido quadro a quadro"
+  },
+  {
+   "em": "empurrando",
+   "clipe": "pexels_7299337.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "dor",
+   "_funcao": "mão nas costas, bem em cima da coluna",
+   "_enquadramento": "CLOSE: a mão apertando a coluna (centro = a mão)",
+   "foley": "hangar",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+     "db": -9,
+     "dur": 1.0,
+     "desc": "a heavy thud",
+     "em": "empurrando",
+     "no_clipe": 0.8
+    }
+   ],
+   "suave_ok": "pele e roupa lisas, conferido quadro a quadro"
+  },
+  {
+   "em": "Um piloto",
+   "clipe": "pexels_10419525.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "a cabine do avião, onde o piloto senta",
+   "_enquadramento": "AÇÃO: painel aceso da cabine (centro = o painel)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3",
+     "db": -9,
+     "dur": 2.0,
+     "desc": "a fighter jet flying overhead",
+     "em": "Um",
+     "no_clipe": 0.4
+    }
+   ]
+  },
+  {
+   "em": "vira",
+   "animacao": {
+    "nome": "ejetortoy3d",
+    "fase": "forca",
+    "eventos": {
+     "b1": "vira",
+     "b2": "tonelada"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "a heavy thud",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "pexels_32298290.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "peso",
+   "_funcao": "3D: o bloco de 1,4 tonelada desce em cima do piloto (80 KG = 1,4 TON)",
+   "_enquadramento": "AÇÃO: o peso esmagando o piloto (centro = o piloto)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "em cima da",
+   "clipe": "pexels_5030439.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "detalhe",
+   "_funcao": "raio-x da coluna (onde o peso cai)",
+   "_enquadramento": "CLOSE: a coluna no raio-x (centro = a coluna)",
+   "foley": "hangar",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+     "db": -9,
+     "dur": 0.6,
+     "desc": "a quick whoosh",
+     "em": "em",
+     "no_clipe": 0.8
+    }
+   ]
+  },
+  {
+   "em": "Só",
+   "clipe": "pexels_9196825.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "torre de bloquinhos: a coluna não é uma barra, é peça em cima de peça",
+   "_enquadramento": "AÇÃO: a torre de bloquinhos (centro = a torre)",
+   "foley": "hangar",
+   "som_original": false,
+   "revisao": "manual",
+   "suave_ok": "fundo branco liso, conferido quadro a quadro"
+  },
+  {
+   "em": "São",
+   "clipe": "pexels_6952627.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "fragilidade",
+   "_funcao": "bloquinhos empilhados um em cima do outro (ossinhos empilhados)",
+   "_enquadramento": "MÃO: a mão empilhando (centro = a pilha)",
+   "foley": "hangar",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+     "db": -9,
+     "dur": 1.0,
+     "desc": "a heavy thud",
+     "em": "São",
+     "no_clipe": 0.8
+    }
+   ],
+   "suave_ok": "mesa lisa, conferido quadro a quadro"
+  },
+  {
+   "em": "na pancada",
+   "animacao": {
+    "nome": "ejetortoy3d",
+    "fase": "coluna",
+    "eventos": {
+     "b1": "amassam"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "a heavy thud",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_32298290.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "choque",
+   "_funcao": "3D: a coluna de ossinhos; a força empurra de baixo e os discos amassam (AMASSA)",
+   "_enquadramento": "AÇÃO: os ossinhos se amassando (centro = a coluna)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Mas",
+   "clipe": "pexels_8460389.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "virada",
+   "_funcao": "médicos olhando o exame: a notícia ruim",
+   "_enquadramento": "ROSTO: os médicos olhando o exame (centro = o exame)",
+   "foley": "hangar",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+     "db": -9,
+     "dur": 1.0,
+     "desc": "a heavy thud",
+     "em": "Mas",
+     "no_clipe": 0.8
+    }
+   ]
+  },
+  {
+   "em": "dois",
+   "animacao": {
+    "nome": "ejetortoy3d",
+    "fase": "coluna",
+    "eventos": {
+     "b1": "dois",
+     "b2": "quebram"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "a heavy thud",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_dry_bone_cracking_snap.mp3",
+      "db": -10,
+      "dur": 0.8,
+      "desc": "a bone cracking",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "pexels_32298290.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "dor",
+   "_funcao": "3D: a coluna amassa e dois ossinhos ficam vermelhos: QUEBRA",
+   "_enquadramento": "AÇÃO: os ossinhos rachando (centro = os ossinhos vermelhos)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Um tripulante",
+   "clipe": "pexels_32187305.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "um paraquedas descendo (o tripulante que ejetou)",
+   "_enquadramento": "AÇÃO: o paraquedas no céu (centro = o paraquedas)",
+   "foley": "vento",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+     "db": -9,
+     "dur": 0.7,
+     "desc": "a deep whoosh",
+     "em": "Um",
+     "no_clipe": 1.3
+    }
+   ],
+   "suave_ok": "céu liso, conferido quadro a quadro"
+  },
+  {
+   "em": "contou",
+   "animacao": {
+    "nome": "ejetortoy3d",
+    "fase": "coluna",
+    "eventos": {
+     "b1": "contou",
+     "b3": "polegada"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "a heavy thud",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b3"
+     }
+    ]
+   },
+   "clipe": "pexels_32298290.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "espanto",
+   "_funcao": "3D: a coluna amassa e a régua mostra a altura que ele perdeu: −2,5 CM",
+   "_enquadramento": "AÇÃO: a régua marcando −2,5 CM (centro = a régua)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Isso",
+   "clipe": "pexels_8460014.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "humor",
+   "_funcao": "a fita métrica medindo (dois centímetros e meio)",
+   "_enquadramento": "MÃO: a fita métrica (centro = a fita)",
+   "foley": "hangar",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+     "db": -9,
+     "dur": 0.6,
+     "desc": "a quick whoosh",
+     "em": "Isso",
+     "no_clipe": 0.8
+    }
+   ]
+  },
+  {
+   "em": "Os estudos",
+   "clipe": "pexels_27430390.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "identificação",
+   "_funcao": "o cara sentado torto com dor no pescoço (o contrário de sentar reto)",
+   "_enquadramento": "ROSTO: a careta de quem senta torto (centro = o rosto)",
+   "foley": "hangar",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+     "db": -9,
+     "dur": 1.0,
+     "desc": "a heavy thud",
+     "em": "Os",
+     "no_clipe": 1.3
+    }
+   ]
+  },
+  {
+   "em": "ajuda",
+   "animacao": {
+    "nome": "ejetortoy3d",
+    "fase": "dispara",
+    "eventos": {
+     "fogo": "ajuda"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3",
+      "db": -8,
+      "dur": 1.5,
+      "desc": "a rocket motor igniting",
+      "evento": "fogo"
+     }
+    ]
+   },
+   "clipe": "pexels_32298290.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "firmeza",
+   "_funcao": "3D: o piloto bem reto no assento aguenta o tranco e sobe",
+   "_enquadramento": "AÇÃO: o piloto reto disparando (centro = o piloto)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "E mesmo",
+   "clipe": "pexels_19320146.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "PAYOFF",
+   "_sensacao": "alívio",
+   "_funcao": "o paraquedas aberto: o assento salvou",
+   "_enquadramento": "AÇÃO: o paraquedas descendo (centro = o paraquedas)",
+   "foley": "vento",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+     "db": -9,
+     "dur": 0.7,
+     "desc": "a deep whoosh",
+     "em": "E",
+     "no_clipe": 1.3
+    }
+   ],
+   "suave_ok": "céu liso, conferido quadro a quadro"
+  },
+  {
+   "em": "cerca",
+   "clipe": "pexels_33800546.mp4",
+   "inicio": 2.0,
+   "alvo": [
+    0.55,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "PAYOFF",
+   "_sensacao": "orgulho",
+   "_funcao": "o caça de volta na pista",
+   "_enquadramento": "AÇÃO: o caça taxiando (centro = o caça)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3",
+     "db": -9,
+     "dur": 2.0,
+     "desc": "a fighter jet flying overhead",
+     "em": "cerca",
+     "no_clipe": 2.3
+    }
+   ]
+  },
+  {
+   "em": "Quem",
+   "clipe": "pexels_10373958.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "CTA",
+   "_sensacao": "elogio",
+   "_funcao": "o cara fazendo joinha (quem ficou até o fim)",
+   "_enquadramento": "ROSTO: o joinha sorrindo (centro = o rosto)",
+   "foley": "hangar",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+     "db": -9,
+     "dur": 0.6,
+     "desc": "a quick whoosh",
+     "em": "Quem",
+     "no_clipe": 0.8
+    }
+   ]
+  },
+  {
+   "em": "Se",
+   "clipe": "pexels_32298290.mp4",
+   "inicio": 1.95,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "loop",
+   "_funcao": "LOOP: o mesmo caça do gancho, termina onde o vídeo começa",
+   "_enquadramento": "AÇÃO: o caça (centro = o caça)",
+   "foley": "voo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3",
+     "db": -9,
+     "dur": 2.0,
+     "desc": "a fighter jet flying overhead",
+     "em": "Se",
+     "no_clipe": 2.25
+    }
+   ],
+   "suave_ok": "céu liso, conferido quadro a quadro"
+  }
+ ]
+}

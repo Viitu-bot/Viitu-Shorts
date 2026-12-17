@@ -63,7 +63,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3",
      "db": -9,
      "dur": 2.0,
-     "desc": "wet fish pouring",
+     "desc": "a squishy wet squelch",
      "em": "Eles",
      "no_clipe": 2.5
     }
@@ -211,7 +211,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3",
      "db": -9,
      "dur": 2.0,
-     "desc": "wet fish pouring",
+     "desc": "a squishy wet squelch",
      "em": "o",
      "no_clipe": 48.2
     }
@@ -243,7 +243,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3",
      "db": -11,
      "dur": 1.2,
-     "desc": "wet fish pouring",
+     "desc": "a squishy wet squelch",
      "em": "cai",
      "no_clipe": 1.3
     }
@@ -304,7 +304,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3",
      "db": -9,
      "dur": 1.5,
-     "desc": "wet fish pouring",
+     "desc": "a squishy wet squelch",
      "em": "ele",
      "no_clipe": 57.6
     }
@@ -335,7 +335,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_wet_fish_sliding_fast_down_a_metal_chute.mp3",
      "db": -9,
      "dur": 1.5,
-     "desc": "fish sliding down a chute",
+     "desc": "a squishy wet squelch",
      "em": "desce",
      "no_clipe": 62.3
     }
@@ -409,7 +409,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3",
      "db": -10,
      "dur": 1.8,
-     "desc": "wet fish pouring",
+     "desc": "a squishy wet squelch",
      "em": "tem",
      "no_clipe": 0.6
     }

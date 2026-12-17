@@ -1878,5 +1878,29 @@
    "water splashing",
    "an object plunging into water"
   ]
+ },
+ "gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3|1797500161326355240|wet fish pouring": {
+  "verdict": "no match",
+  "z": 1.3,
+  "parece": [
+   "walking through dry leaves",
+   "a squishy wet squelch"
+  ]
+ },
+ "gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3|1797500163027728006|rope pulled tight": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a rubber stretch",
+   "a zipper"
+  ]
+ },
+ "gen_wet_fish_sliding_fast_down_a_metal_chute.mp3|1797500164172430534|fish sliding down a chute": {
+  "verdict": "no match",
+  "z": 1.8,
+  "parece": [
+   "a squishy wet squelch",
+   "walking through dry leaves"
+  ]
  }
 }

@@ -116,10 +116,10 @@ export const EjetorToy3D: React.FC<{fase: string; dur: number; eventos: Record<s
     alvo = [0, 1.9 + seg * 0.92, 0];
     pose = sentado({'Spine1': [0.02, 0, 0], 'Head 05': [-0.1 * pot, 0, 0]});
     if (fogo) pose['Head 05'] = [-0.25 * pot, 0, sh * 0.04 * pot];
-    baloes.push({txt: 'FOGUETE', f0: e('b1', Math.round(dur * 0.18)), s: [0.5, 0.2], cor: 'v', tam: 1.3});
+    baloes.push({txt: 'FOGUETE', f0: e('b1', 99999), s: [0.5, 0.2], cor: 'v', tam: 1.3});
   } else if (fase === 'forca') {
     // assento já no ar (enquadramento fechado): seta vermelha de baixo pra cima "18 G"; o peso do piloto vira um bloco de ~1,4 t sobre a coluna dele
-    const f0 = e('b1', Math.round(dur * 0.2)), f1 = e('b2', Math.round(dur * 0.55));
+    const f0 = e('b1', Math.round(dur * 0.2)), f1 = e('b2', 99999);
     yAss = 6 + 40 * Math.max(0, f / fps) * 0.0 + k * 3;
     fogo = 1; pot = 0.9;
     peso = interpolate(f, [f1, f1 + 10], [0, 1], suave);
@@ -132,7 +132,7 @@ export const EjetorToy3D: React.FC<{fase: string; dur: number; eventos: Record<s
   } else if (fase === 'coluna') {
     // só a coluna de ossinhos: câmera chega, a força empurra de baixo, discos amassam, 2 ossinhos ficam vermelhos, régua marca a altura perdida
     mostraAss = false; mostraPers = false; mostraColuna = true;
-    const fA = e('b1', Math.round(dur * 0.12)), fB = e('b2', Math.round(dur * 0.5)), fC = e('b3', Math.round(dur * 0.78));
+    const fA = e('b1', Math.round(dur * 0.12)), fB = e('b2', 99999), fC = e('b3', 99999);
     comp = interpolate(f, [fA, fA + 12], [0, 1], {...cl, easing: Easing.out(Easing.cubic)});
     comp = comp + Math.sin((f - fA) * 0.9) * 0.05 * Math.exp(-(f - fA) / 8) * (f > fA ? 1 : 0);
     fratura = f >= fB ? 2 : 0;
