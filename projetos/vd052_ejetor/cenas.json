@@ -67,19 +67,19 @@
   },
   {
    "em": "pode",
-   "clipe": "dod52563_a10.mp4",
-   "inicio": 4.6,
+   "clipe": "dod52563_a10perto.mp4",
+   "inicio": 1.5,
    "alvo": [
-    0.45,
-    0.6
+    0.5,
+    0.45
    ],
    "zoom": [
-    1.15,
-    1.3
+    1.0,
+    1.12
    ],
    "_parte": "GANCHO",
    "_sensacao": "espanto",
-   "_funcao": "EJEÇÃO REAL: o foguete do assento acende e o piloto sai voando de dentro do caça (filme da Força Aérea dos EUA)",
+   "_funcao": "EJEÇÃO REAL de perto: a cobertura voa, o foguete do assento explode e o piloto sai voando de dentro do caça (filme da Força Aérea dos EUA)",
    "_enquadramento": "AÇÃO: o assento saindo do caça com o foguete aceso (centro = o assento)",
    "foley": "voo",
    "som_original": false,
@@ -91,7 +91,7 @@
      "dur": 1.5,
      "desc": "a rocket motor igniting",
      "em": "pode",
-     "no_clipe": 4.9
+     "no_clipe": 1.8
     }
    ],
    "_sujeito": true,
@@ -222,20 +222,20 @@
   },
   {
    "em": "É",
-   "clipe": "dod52563_cambanco.mp4",
-   "inicio": 0.8,
+   "clipe": "dod52563_a10.mp4",
+   "inicio": 5.6,
    "alvo": [
     0.5,
     0.45
    ],
    "zoom": [
-    1.05,
-    1.2
+    1.0,
+    1.12
    ],
    "_parte": "INÍCIO",
    "_sensacao": "susto",
-   "_funcao": "EJEÇÃO REAL: câmera atrás do assento, o piloto sendo empurrado pra cima na ejeção (filme da Força Aérea dos EUA)",
-   "_enquadramento": "AÇÃO: o piloto de costas subindo no assento (centro = o piloto)",
+   "_funcao": "EJEÇÃO REAL de longe: o rastro do foguete subindo e o assento lá no alto, longe do caça (filme da Força Aérea dos EUA)",
+   "_enquadramento": "AÇÃO: o rastro do foguete e o assento no alto (centro = o rastro)",
    "foley": "vento",
    "som_original": false,
    "revisao": "manual",
@@ -246,10 +246,11 @@
      "dur": 0.7,
      "desc": "a deep whoosh",
      "em": "É",
-     "no_clipe": 1.1
+     "no_clipe": 5.9
     }
    ],
-   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro"
+   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro",
+   "layout": "inteiro"
   },
   {
    "em": "empurrando",
@@ -554,14 +555,14 @@
   {
    "em": "Um tripulante",
    "clipe": "dod52563_chute.mp4",
-   "inicio": 0.0,
+   "inicio": 5.6,
    "alvo": [
-    0.5,
-    0.45
+    0.55,
+    0.55
    ],
    "zoom": [
-    1.25,
-    1.4
+    1.38,
+    1.52
    ],
    "_parte": "MEIO",
    "_sensacao": "alívio",
@@ -577,11 +578,12 @@
      "dur": 0.7,
      "desc": "a deep whoosh",
      "em": "Um",
-     "no_clipe": 0.3
+     "no_clipe": 5.9
     }
    ],
    "_sujeito": true,
-   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro"
+   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro",
+   "layout": "inteiro"
   },
   {
    "em": "contou",
@@ -737,14 +739,14 @@
   {
    "em": "E mesmo",
    "clipe": "dod52563_separa.mp4",
-   "inicio": 5.6,
+   "inicio": 6.5,
    "alvo": [
-    0.5,
-    0.5
+    0.45,
+    0.45
    ],
    "zoom": [
-    1.2,
-    1.35
+    1.0,
+    1.12
    ],
    "_parte": "PAYOFF",
    "_sensacao": "alívio",
@@ -760,11 +762,12 @@
      "dur": 0.7,
      "desc": "a deep whoosh",
      "em": "E",
-     "no_clipe": 5.9
+     "no_clipe": 6.8
     }
    ],
    "_sujeito": true,
-   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro"
+   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro",
+   "layout": "inteiro"
   },
   {
    "em": "cerca",

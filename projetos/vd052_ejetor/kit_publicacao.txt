@@ -5,7 +5,7 @@ PROVA DE VIEWS: 7,96 mi Zack D. Films — https://youtube.com/shorts/Ej7CtOpwYlo
 1. TÍTULO E DESCRIÇÃO CURTA
 Título: Ejetar do caça te deixa mais baixo ✈️
 Descrição: Embaixo do assento ejetor tem um foguete. Na ejeção, a força chega a uns 18 G, e a coluna, que é uma pilha de ossinhos, se amassa de baixo pra cima. De cada dez que se salvam, dois ou três quebram a coluna, e um tripulante de bombardeiro contou que perdeu uma polegada de altura. Mesmo assim, o assento salva cerca de 9 em cada 10.
-Vídeos (Pexels): Ali, Betül Taşdemir, Asya Birinci, Giannis Brakopoulos, Kindel Media, Ivan S, Los Muertos Crew, Ron Lach, Artem Podrez, Muhammed siyad, Osman Başkurt, RDNE Stock project, RingTheBell.com. Personagem 3D: "Mini Chibi Kid" by joaobaltieri (CC BY). Assento e coluna 3D: animação Viitu Shorts. Música: "5 Action Chiptunes – Stage 2" Juhani Junkala/SubspaceAudio (CC0). Sons: ElevenLabs.
+Vídeos (Pexels): Ali, Giannis Brakopoulos, Kindel Media, Ivan S, Los Muertos Crew, Ron Lach, Artem Podrez, Osman Başkurt, RDNE Stock project, RingTheBell.com. Ejeções reais: filme "Ejection Decision – A Second Too Late" (1981), Departamento de Defesa dos EUA (domínio público, archive.org). Caça 3D: "F-16 jet" by rickslash (CC BY). Personagem 3D: "Mini Chibi Kid" by joaobaltieri (CC BY). Assento e coluna 3D: animação Viitu Shorts. Música: "5 Action Chiptunes – Stage 2" Juhani Junkala/SubspaceAudio (CC0). Sons: ElevenLabs.
 Fontes: Notre Dame "Biomechanics in the Wild" (2021/2023); Forces News/BFBS (20/10/2025).
 #curiosidades #aviação #caça #pilotodecaça #comofunciona
 
@@ -22,9 +22,9 @@ D) 100 vezes
 Explicação: a ejeção chega a uns 18 G. Um piloto de 80 kg "pesa" mais de uma tonelada em cima da própria coluna naquele instante.
 
 4. CAPA
-capa.jpg (o caça no céu; título: EJETAR TE DEIXA | MAIS BAIXO).
+capa.jpg (título: EJETAR TE DEIXA | MAIS BAIXO).
 
 5. AVISOS PARA O DONO
 - Teste F4 (vídeo longo, ~50 s): é o 1º do canal nesse tamanho; o resultado entra em dados/experimentos.md.
-- Não existe filmagem livre de ejeção real: a ejeção e a coluna são 3D (personagem do canal no assento).
+- Versão 2 (tua reclamação de 17/12): no 3D o personagem voa no caça com a câmera na janela, o foguete aparece embaixo do assento e ele ejeta na palavra "dispara"; no "reto" ele se endireita e ejeta de novo. Entraram 4 ejeções REAIS de um filme da Força Aérea dos EUA de 1981 (domínio público).
 - "Perdeu uma polegada" é RELATO do tripulante (o texto diz "contou"); "nove em cada dez" vem de fonte única (Notre Dame citando o Sydney Morning Herald).
