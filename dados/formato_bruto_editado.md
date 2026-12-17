@@ -42,3 +42,18 @@ Como o dono fazia na fase A (12/10–05/11, mediana 13,6 mil views): achava o br
 ## DECISÃO (dono 17/12): sem garimpo manual
 O dono NÃO vai procurar, baixar nem mandar bruto pro Drive. "Se não der pra fazer no formato que a gente quer, a gente não faz." Prazo: terminar os vídeos até 31/12.
 Caminho automático que sobra: (1) acervo livre achado pela nuvem (NASA/NOAA/Marinha/Archive/Commons) = F2 sem risco, usado nos slots F2 (vd055 corrente de retorno e os F2 de 01–04/01); (2) TikTok de terceiro baixado pelo yt-dlp SÓ se o dono disser "assumo o risco" (ainda não disse); (3) YouTube e Reddit ficam fora (a nuvem não baixa). Sem (2), o formato "bruto viral de terceiro" fica de fora e os slots seguem o plano de formatos já registrado.
+
+## MÉTODO "VÍDEO DE PROCESSO" (dono 17/12: "o método que a gente usa pra achar os temas é o mesmo pra achar os vídeos e de onde eles tiraram")
+Referência: atum (Animal Verso, 107 mil) = compilação de 20 clipes crus de processo de várias fontes, recortados em 9:16, voz, legenda, seta. É o nosso tipo 4 "motivo que ninguém conta" com filmagem REAL do processo.
+1. **TEMA (igual ao /tema):** `vidiq_outliers` Shorts EN/ES "por que fazem esse passo estranho" com ≥ 2 mi views (5 créditos) → `viitu.provar` → lacuna PT (`viitu.tema lacuna`, 3 frases). Fica o que não tem ou tem fraco no Brasil + pulo do gato que dá pra conferir.
+2. **DE ONDE ELES TIRARAM:** `vidiq_watch_shortform_content` no vídeo gringo (10 créditos) descreve cada cena, quantas fontes, marca d'água e créditos.
+3. **ACHAR O BRUTO:** `vidiq_instagram_tiktok_outlier_search` com a descrição da cena (5 créditos) acha o vídeo CRU original no TikTok (o pescador/a fábrica que filmou); o perfil desse autor é listado de graça (`yt-dlp --flat-playlist @perfil`) e costuma ter mais tomadas do mesmo processo.
+4. **BAIXAR:** `yt-dlp` pelo link do TikTok (funciona daqui). Bilibili acha mas não baixa (bloqueio 567); Douyin/YouTube/Reddit não baixam.
+5. **EDITAR:** roteiro próprio que CONFERE o fato (o gringo às vezes erra), 8–12 cortes de 3–6 fontes, zoom tira a marca d'água, áudio original desligado, crédito dos @ na descrição.
+Custo por vídeo ≈ 20 créditos do vidIQ.
+
+### Teste de 17/12 (funcionou de ponta a ponta)
+- Gringo: "Why Destroy Fish Caught Net" — ✅ 17.586.454 views (conferido) https://youtube.com/shorts/czJTSID351Y · 4 fontes cruas de pescador (rede cortada sobre o porão, rede subindo a rampa, peixe no convés, costura da rede).
+- PT: fraco (252 mil, M Curiosidade).
+- Bruto achado no TikTok: @fishermanmark265 "Opening the cod end and emptying the bag" (2,1 mi, cru, som ambiente) — baixado; o perfil tem 30+ tomadas do mesmo barco. + @sundaycanbemonday (2,3 mi, cru).
+- Ângulo nosso (mito derrubado): eles NÃO destroem a rede — o fundo (o "saco", cod end) é fechado com um cabo e um nó que solta com um puxão. Fonte: NOAA (fotos "emptying the cod end") + manuais de nós. Conferir mais antes do roteiro.

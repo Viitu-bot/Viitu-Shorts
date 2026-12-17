@@ -1,0 +1,23 @@
+# Decupagem vd056_onda_traicoeira — formato erro_perigo — música jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3
+1. 0.0-2.5s [GANCHO] "A" — tiktok_cna_77119912664975639 @6.2s — gancho real: a onda já derrubando o homem na escada (polícia de Cannon Beach) — sons: ['gen_wave_crest_breaking_with_a_water_splash.mp3 @0.3s']
+2. 2.5-5.2s [INÍCIO] "Ele" — tiktok_weatherchannel_771188 @3.0s — o homem parado na escada e o cachorro na areia, minutos antes — sons: []
+3. 5.2-6.3s [INÍCIO] "E" — pexels_36493035.mp4 @1.0s — mar cinzento e manso (apoio: a falsa calma) — sons: []
+4. 6.3-8.3s [INÍCIO] "uns" — pexels_29845366.mp4 @0.5s — onda fraquinha atrás de onda fraquinha (apoio) — sons: ['gen_sea_wave_swell_deep_water_surge.mp3 @1.0s']
+5. 8.3-10.0s [MEIO] "Mas" — tiktok_weatherchannel_771188 @4.8s — a água sobe muito além das outras e engole a areia onde o cachorro estava — sons: ['gen_sea_wave_swell_deep_water_surge.mp3 @0.4s']
+6. 10.0-12.5s [MEIO] "uma" — pexels_35494719.mp4 @1.0s — a onda grande se levantando (apoio: a traiçoeira chegando) — sons: ['gen_big_ocean_wave_crashing_on_a_ship_bow.mp3 @0.6s']
+7. 12.5-13.6s [MEIO] "Levou" — tiktok_weatherchannel_771188 @6.3s — a onda bate no homem e a coleira puxa — sons: ['gen_wave_crest_breaking_with_a_water_splash.mp3 @0.2s']
+8. 13.6-16.1s [MEIO] "derrubou" — tiktok_weatherchannel_771188 @7.8s — o homem derrubado e arrastado pela água — sons: ['gen_wave_crest_breaking_with_a_water_splash.mp3 @0.3s']
+9. 16.1-18.5s [MEIO] "Os dois saíram" — tiktok_weatherchannel_771188 @12.3s — o homem se agarrando na escada, ainda vivo — sons: ['gen_sea_wave_swell_deep_water_surge.mp3 @0.3s']
+10. 18.5-19.5s [CTA] "Você" — pexels_13057015.mp4 @1.0s — um cara de longe, de frente pro mar (o esperto) — sons: ['gen_sea_wave_swell_deep_water_surge.mp3 @0.5s']
+11. 19.5-21.2s [CTA] "nunca" — pexels_32994229.mp4 @2.0s — surfista parado olhando as ondas, sem dar as costas pro mar (apoio) — sons: []
+12. 21.2-22.7s [FINAL] "Se" — tiktok_cna_77119912664975639 @4.6s — loop: a onda chegando no homem da escada, termina onde o vídeo começa — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: gen_wave_crest_breaking_with_a_water_splash.mp3 — pedido "water splashing" → strong (z 3.4)
+✅ cena 4: gen_sea_wave_swell_deep_water_surge.mp3 — pedido "a deep sea swell surge" → strong (z 3.1)
+✅ cena 5: gen_sea_wave_swell_deep_water_surge.mp3 — pedido "a deep sea swell surge" → strong (z 3.1)
+⚠️ cena 6: gen_big_ocean_wave_crashing_on_a_ship_bow.mp3 — pedido "a big ocean wave crashing" → plausible (z 2.9); soa como: bubbles underwater, a waterfall
+✅ cena 7: gen_wave_crest_breaking_with_a_water_splash.mp3 — pedido "water splashing" → strong (z 3.4)
+✅ cena 8: gen_wave_crest_breaking_with_a_water_splash.mp3 — pedido "water splashing" → strong (z 3.4)
+✅ cena 9: gen_sea_wave_swell_deep_water_surge.mp3 — pedido "a deep sea swell surge" → strong (z 3.1)
+✅ cena 10: gen_sea_wave_swell_deep_water_surge.mp3 — pedido "a deep sea swell surge" → strong (z 3.1)

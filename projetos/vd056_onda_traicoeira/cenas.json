@@ -17,7 +17,7 @@
  ],
  "musica": "jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3",
  "cta": {
-  "em": "esperto",
+  "em": "inscreve",
   "texto": "🔔 SE INSCREVE"
  },
  "cta_tipo": "elogio",
@@ -60,7 +60,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
      "db": -8,
      "dur": 1.8,
-     "desc": "a wave crashing with a splash",
+     "desc": "water splashing",
      "em": "A",
      "no_clipe": 0.3
     }
@@ -227,7 +227,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
      "db": -7,
      "dur": 1.8,
-     "desc": "a wave crashing with a splash",
+     "desc": "water splashing",
      "em": "Levou",
      "no_clipe": 0.2
     }
@@ -260,7 +260,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
      "db": -10,
      "dur": 1.5,
-     "desc": "a wave crashing with a splash",
+     "desc": "water splashing",
      "em": "derrubou",
      "no_clipe": 0.3
     }

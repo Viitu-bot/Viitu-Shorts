@@ -1846,5 +1846,37 @@
    "a sub bass drop",
    "a deep cinematic boom"
   ]
+ },
+ "gen_wave_crest_breaking_with_a_water_splash.mp3|1797046659478237554|a wave crashing with a splash": {
+  "verdict": "no match",
+  "z": 1.9,
+  "parece": [
+   "water splashing",
+   "an object plunging into water"
+  ]
+ },
+ "gen_sea_wave_swell_deep_water_surge.mp3|1797046659474237554|a deep sea swell surge": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "bubbles underwater",
+   "ocean waves"
+  ]
+ },
+ "gen_big_ocean_wave_crashing_on_a_ship_bow.mp3|1797046659470237553|a big ocean wave crashing": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "bubbles underwater",
+   "a waterfall"
+  ]
+ },
+ "gen_wave_crest_breaking_with_a_water_splash.mp3|1797046659478237554|water splashing": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "water splashing",
+   "an object plunging into water"
+  ]
  }
 }
