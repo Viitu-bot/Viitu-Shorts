@@ -133,3 +133,8 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Erro:** o 3D do assento ejetor ficou um assento solto em cima da pista (sem avião, sem voo), câmera quase parada; a ejeção não sai DE DENTRO do caça; poucos clipes reais de ejeção.
 - **O que o dono pediu:** durante a explicação, o piloto VOANDO no caça; câmera posicionada na janela/canopi mostrando que o avião está em movimento (nuvens e chão passando); na palavra da ejeção, ele É EJETADO do avião (canopi voa, foguete acende, o caça segue embaixo); e mais clipes reais de piloto ejetando.
 - **Princípio (vale para todo 3D de máquina/veículo):** o 3D mostra a coisa NO CONTEXTO em que acontece e em movimento (veículo andando/voando, câmera acompanhando como câmera de bordo ou de perseguição), nunca a peça isolada num cenário parado; a ação dita na fala acontece no 3D na palavra.
+
+## #44 — 17/12, vd052 Ejetor v2 (dono): "esse clipe dessas pessoas tendo reações… parece tanto um canal antigo. Mas ficou bom"
+- **Erro:** as cenas de apoio usaram reação de banco de imagem (velho fazendo careta, mão nas costas, médicos olhando exame, criança com fita métrica, cara com dor no pescoço, joinha). Pessoa genérica posando reação = cara de canal antigo de curiosidade; destoa do 3D e das imagens reais do tema.
+- **Princípio:** reação/emoção vem de quem está NA história (o personagem do canal reagindo no 3D, ou gente real do próprio acontecimento), não de figurante de banco posando. Apoio de banco só quando mostra uma COISA/ação concreta (o raio-x da coluna, a pilha de bloquinhos), nunca alguém fazendo cara.
+- **Vale:** a partir do próximo vídeo (vd053). O vd052 ficou aprovado pelo resto ("ficou bom"); trocar as reações dele depende da escolha do dono.
