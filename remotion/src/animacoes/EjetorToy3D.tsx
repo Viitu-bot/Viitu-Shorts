@@ -276,7 +276,7 @@ export const EjetorToy3D: React.FC<{fase: string; dur: number; eventos: Record<s
     const ang = interpolate(k, [0, 1], [0.55, 0.15]);                    // órbita lenta em volta da coluna
     const rr = interpolate(k, [0, 1], [15.0, 12.5]);
     cam = [Math.sin(ang) * rr, seat[1] + 5.6, Math.cos(ang) * rr]; alvo = [0.2, seat[1] + 4.6, 0];
-    baloes.push({txt: 'AMASSA', f0: fA, w: new THREE.Vector3(1.4, seat[1] + 4.6, 0), cor: 'v', tam: 1.5});
+    baloes.push({txt: 'AMASSA', f0: fA, ...(fC < 99999 ? {f1: fC - 1} : {}), w: new THREE.Vector3(1.4, seat[1] + 4.6, 0), cor: 'v', tam: 1.5});
     baloes.push({txt: 'QUEBRA', f0: fB, w: new THREE.Vector3(1.3, seat[1] + 3.2, 0), cor: 'v', tam: 1.2});
     baloes.push({txt: '−2,5 CM', f0: fC, s: [0.5, 0.5], cor: 'a', tam: 1.3});
   } else if (fase === 'paraquedas') {
@@ -295,9 +295,9 @@ export const EjetorToy3D: React.FC<{fase: string; dur: number; eventos: Record<s
     paraq = {P, abre, giro, seatQ: [2.4 + 0.4 * tq, P[1] - 1.0 - 1.7 * tq * tq, -0.8], seatR: tq * 2.1};
     dy = -6 * T; dx = 2 * T;
     const kk = interpolate(k, [0, 1], [0, 1]);
-    cam = [2.2 - kk * 0.6, P[1] + 2.4, 12.5 - kk * 1.2]; alvo = [0, P[1] + 2.3, 0];
+    cam = [2.2 - kk * 0.6, P[1] + 2.2, 18.5 - kk * 1.5]; alvo = [0, P[1] + 1.55, 0];
     seat = [P[0], P[1] - 16, 0];
-    baloes.push({txt: 'MAIS ALTO', f0: fJ + 2, w: new THREE.Vector3(1.9, P[1] + 3.4, 0.3), cor: 'g', tam: 1.3});
+    baloes.push({txt: 'MAIS ALTO', f0: fJ + 2, w: new THREE.Vector3(2.3, P[1] + 1.2, 0.3), cor: 'g', tam: 1.3});
   } else if (fase === 'teste') {
     cam = [(eventos.cx ?? 1200) / 100, (eventos.cy ?? 300) / 100, (eventos.cz ?? 1800) / 100]; alvo = [(eventos.ax ?? 0) / 100, (eventos.ay ?? 0) / 100, 0];
     pose = sentado(); xray = (eventos.xray ?? 0) / 100; brilho = xray;

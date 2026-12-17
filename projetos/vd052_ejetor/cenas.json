@@ -107,7 +107,7 @@
    ],
    "zoom": [
     1.0,
-    1.15
+    1.12
    ],
    "_parte": "GANCHO",
    "_sensacao": "tensão",
@@ -127,8 +127,9 @@
     }
    ],
    "_sujeito": true,
-   "velocidade": 0.85,
-   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro"
+   "velocidade": 0.7,
+   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro",
+   "layout": "inteiro"
   },
   {
    "acao_continua": "o caça voando e o piloto ejetando",
@@ -631,9 +632,9 @@
     "cortes": [
      {
       "em": "isso",
-      "zoom": 1.3,
+      "zoom": 1.25,
       "foco": [
-       0.55,
+       0.66,
        0.45
       ]
      }
