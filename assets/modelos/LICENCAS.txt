@@ -13,3 +13,4 @@ trena.glb — "Tape Measure", Exact (Sketchfab, CC BY 4.0)
 - MarchaToy3D (engrenagens em código) + toy_car.glb já listado acima (antonmoek, CC BY)
 - cavalo.glb — "Horse Rigged(Game Ready)" by abhayexe — Sketchfab bc64f4ff7966474ca9bacd42fa73a754 — CC BY 4.0 (crédito na descrição). Usado no vd045 (soro do cavalo).
 - submarino.glb — "Type VII D U-boat" by martyn169 — Sketchfab da8cc9fafbb7440d9b9203349302eb35 — CC BY 4.0 (https://sketchfab.com/3d-models/da8cc9fafbb7440d9b9203349302eb35) — vd046
+- f16.glb — "F-16 jet", rickslash (Sketchfab, CC BY 4.0, https://sketchfab.com/3d-models/f-16-jet-69c32a15b8e24d6ebf276b76dde3ab95). Crédito: "Modelo 3D F-16: rickslash (CC BY)".

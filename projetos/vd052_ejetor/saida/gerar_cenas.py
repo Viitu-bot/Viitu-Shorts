@@ -1,0 +1,81 @@
+import json
+F = "biblioteca_sfx/03_foley_textura/"; T = "biblioteca_sfx/02_transicoes_sutis/"
+JET = (F + "gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3", -9, 2.0, "a fighter jet flying overhead")
+ROCK = (F + "gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3", -8, 1.5, "a rocket motor igniting")
+THUD = (F + "gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3", -9, 1.0, "a heavy thud")
+BONE = (F + "gen_a_dry_bone_cracking_snap.mp3", -10, 0.8, "a bone cracking")
+W = (T + "whoosh_grave.mp3", -9, 0.7, "a deep whoosh")
+QW = (T + "cc0_whoosh_fs-683101-quick-woosh.ogg", -9, 0.6, "a quick whoosh")
+
+
+def sx(t, em, ini=None, ev=None):
+    d = {"arquivo": t[0], "db": t[1], "dur": t[2], "desc": t[3]}
+    if ev:
+        d["evento"] = ev
+    else:
+        d["em"] = em
+    if ini is not None:
+        d["no_clipe"] = ini
+    return d
+
+
+def real(em, clipe, ini, alvo, zoom, parte, sens, func, enq, foley="voo", sfx=None, **kw):
+    d = {"em": em, "clipe": clipe, "inicio": ini, "alvo": alvo, "zoom": zoom, "_parte": parte, "_sensacao": sens,
+         "_funcao": func, "_enquadramento": enq, "foley": foley, "som_original": False, "revisao": "manual"}
+    if sfx:
+        d["sfx_cena"] = [sx(sfx, em.split()[0], round(ini + 0.3, 2))]
+    d.update(kw)
+    return d
+
+
+def tres(em, fase, ev, sfx, parte, sens, func, enq, cortes=None, **kw):
+    an = {"nome": "ejetortoy3d", "fase": fase, "eventos": ev, "sfx": sfx}
+    if cortes: an["cortes"] = cortes
+    return {**kw, "em": em, "animacao": an,
+            "clipe": "pexels_32298290.mp4", "inicio": 0, "manter": True, "_parte": parte, "_sensacao": sens,
+            "_funcao": func, "_enquadramento": enq, "foley": "voo", "som_original": False, "revisao": "manual", "_sujeito": True}
+
+
+cenas = [
+    real("Ejetar", "pexels_32298290.mp4", 3.4, [0.5, 0.4], [1.2, 1.35], "GANCHO", "perigo", "gancho real: o caça F-16 passando colado na câmera", "AÇÃO: o caça cortando o céu (centro = o caça)", sfx=JET, _sujeito=True),
+    real("pode", "dod52563_a10.mp4", 4.6, [0.45, 0.6], [1.15, 1.3], "GANCHO", "espanto", "EJEÇÃO REAL: o foguete do assento acende e o piloto sai voando de dentro do caça (filme da Força Aérea dos EUA)", "AÇÃO: o assento saindo do caça com o foguete aceso (centro = o assento)", sfx=ROCK, _sujeito=True),
+    real("e isso", "pexels_7299358.mp4", 0.5, [0.5, 0.4], [1.05, 1.2], "GANCHO", "dor", "homem fazendo careta de dor (não é piada)", "ROSTO: a careta de dor (centro = o rosto)", foley="hangar", sfx=THUD),
+    tres("Embaixo", "voo", {"foguete": "foguete.", "fogo": "dispara"}, [sx(JET, None), sx(QW, None, ev="foguete"), sx(ROCK, None, ev="fogo")], "INÍCIO", "impacto", "3D: o personagem do canal pilotando o caça em voo, câmera na janela da cabine (nuvens e chão passando); no 'foguete' o caça fica transparente e mostra o foguete embaixo do assento; no 'dispara' a cobertura voa e o assento sai do caça", "AÇÃO: o piloto voando na cabine e ejetando do caça (centro = o piloto)", acao_continua="o caça voando e o piloto ejetando", cortes=[{"em": "foguete.", "zoom": 1.0, "foco": [0.5, 0.5]}]),
+    tres("A força", "forca", {"b1": "dezoito"}, [sx(W, None), sx(THUD, None, ev="b1")], "INÍCIO", "pressão", "3D: o assento no ar, seta vermelha de baixo pra cima: 18 G", "AÇÃO: o piloto esmagado no assento (centro = o piloto)"),
+    real("É", "dod52563_cambanco.mp4", 0.8, [0.5, 0.45], [1.05, 1.2], "INÍCIO", "pressão", "EJEÇÃO REAL: câmera atrás do assento, o piloto sendo empurrado pra cima na ejeção (filme da Força Aérea dos EUA)", "AÇÃO: o piloto de costas subindo no assento (centro = o piloto)", foley="vento", sfx=W),
+    real("empurrando", "pexels_7299337.mp4", 0.5, [0.5, 0.5], [1.0, 1.15], "INÍCIO", "dor", "mão nas costas, bem em cima da coluna", "CLOSE: a mão apertando a coluna (centro = a mão)", foley="hangar", sfx=THUD, suave_ok="pele e roupa lisas, conferido quadro a quadro"),
+    real("Um piloto", "pexels_10419525.mp4", 0.1, [0.5, 0.5], [1.1, 1.25], "MEIO", "tensão", "a cabine do avião, onde o piloto senta", "AÇÃO: painel aceso da cabine (centro = o painel)", sfx=JET),
+    tres("vira", "forca", {"b1": "vira", "b2": "tonelada"}, [sx(W, None), sx(QW, None, ev="b1"), sx(THUD, None, ev="b2")], "MEIO", "peso", "3D: o bloco de 1,4 tonelada desce em cima do piloto (80 KG = 1,4 TON)", "AÇÃO: o peso esmagando o piloto (centro = o piloto)"),
+    real("em cima da", "pexels_5030439.mp4", 0.5, [0.5, 0.4], [1.2, 1.35], "MEIO", "detalhe", "raio-x da coluna (onde o peso cai)", "CLOSE: a coluna no raio-x (centro = a coluna)", foley="hangar", sfx=QW),
+    real("Só", "pexels_9196825.mp4", 0.5, [0.5, 0.45], [1.0, 1.15], "MEIO", "curiosidade", "torre de bloquinhos: a coluna não é uma barra, é peça em cima de peça", "AÇÃO: a torre de bloquinhos (centro = a torre)", foley="hangar", suave_ok="fundo branco liso, conferido quadro a quadro"),
+    real("São", "pexels_6952627.mp4", 0.5, [0.45, 0.5], [1.1, 1.25], "MEIO", "fragilidade", "bloquinhos empilhados um em cima do outro (ossinhos empilhados)", "MÃO: a mão empilhando (centro = a pilha)", foley="hangar", sfx=THUD, suave_ok="mesa lisa, conferido quadro a quadro"),
+    tres("na pancada", "coluna", {"b1": "amassam"}, [sx(W, None), sx(THUD, None, ev="b1")], "MEIO", "choque", "3D: a coluna de ossinhos; a força empurra de baixo e os discos amassam (AMASSA)", "AÇÃO: os ossinhos se amassando (centro = a coluna)"),
+    real("Mas", "pexels_8460389.mp4", 0.5, [0.5, 0.4], [1.05, 1.2], "MEIO", "virada", "médicos olhando o exame: a notícia ruim", "ROSTO: os médicos olhando o exame (centro = o exame)", foley="hangar", sfx=THUD),
+    tres("dois", "coluna", {"b1": "dois", "b2": "quebram"}, [sx(W, None), sx(THUD, None, ev="b1"), sx(BONE, None, ev="b2")], "MEIO", "dor", "3D: a coluna amassa e dois ossinhos ficam vermelhos: QUEBRA", "AÇÃO: os ossinhos rachando (centro = os ossinhos vermelhos)"),
+    real("Um tripulante", "dod52563_chute.mp4", 0.0, [0.5, 0.45], [1.25, 1.4], "MEIO", "alívio", "EJEÇÃO REAL: o tripulante que ejetou caindo e o paraquedas saindo (filme da Força Aérea dos EUA)", "AÇÃO: o piloto e o paraquedas no céu (centro = o piloto)", foley="vento", sfx=W, _sujeito=True),
+    tres("contou", "coluna", {"b1": "contou", "b3": "polegada"}, [sx(W, None), sx(THUD, None, ev="b1"), sx(QW, None, ev="b3")], "MEIO", "espanto", "3D: a coluna amassa e a régua mostra a altura que ele perdeu: −2,5 CM", "AÇÃO: a régua marcando −2,5 CM (centro = a régua)"),
+    real("Isso", "pexels_8460014.mp4", 0.5, [0.5, 0.5], [1.1, 1.25], "MEIO", "humor", "a fita métrica medindo (dois centímetros e meio)", "MÃO: a fita métrica (centro = a fita)", foley="hangar", sfx=QW),
+    real("Os estudos", "pexels_27430390.mp4", 0.7, [0.5, 0.4], [1.05, 1.2], "MEIO", "identificação", "o cara sentado torto com dor no pescoço (o contrário de sentar reto)", "ROSTO: a careta de quem senta torto (centro = o rosto)", foley="hangar", sfx=THUD),
+    tres("bem", "reto", {"b1": "reto", "fogo": "tranco."}, [sx(W, None), sx(QW, None, ev="b1"), sx(ROCK, None, ev="fogo")], "MEIO", "firmeza", "3D: o piloto curvado na cabine se endireita no 'reto' (balão COLUNA RETA) e ejeta do caça no 'tranco'", "AÇÃO: o piloto se endireitando e ejetando (centro = o piloto)", acao_continua="o piloto se endireita e ejeta"),
+    real("E mesmo", "dod52563_separa.mp4", 5.6, [0.5, 0.5], [1.2, 1.35], "PAYOFF", "alívio", "EJEÇÃO REAL: o piloto se solta do assento e o paraquedas abre: o assento salvou (filme da Força Aérea dos EUA)", "AÇÃO: o paraquedas abrindo (centro = o piloto)", foley="vento", sfx=W, _sujeito=True),
+    real("cerca", "pexels_33800546.mp4", 3.5, [0.55, 0.6], [1.3, 1.45], "PAYOFF", "orgulho", "o caça de volta na pista", "AÇÃO: o caça taxiando (centro = o caça)", sfx=JET),
+    real("Quem", "pexels_10373958.mp4", 0.5, [0.5, 0.35], [1.05, 1.2], "CTA", "elogio", "o cara fazendo joinha (quem ficou até o fim)", "ROSTO: o joinha sorrindo (centro = o rosto)", foley="hangar", sfx=QW),
+    real("Se", "pexels_32298290.mp4", 1.95, [0.5, 0.4], [1.2, 1.35], "FINAL", "loop", "LOOP: o mesmo caça do gancho, termina onde o vídeo começa", "AÇÃO: o caça (centro = o caça)", sfx=JET, suave_ok="céu liso, conferido quadro a quadro"),
+]
+cfg = {"_versao": "v2 17/12 (reclamação #43): 3D com o caça voando e a ejeção na palavra + ejeções reais do filme da Força Aérea (domínio público); antes v1: F4 explicação longa — caças reais (Pexels) + 3D ejetortoy3d (dispara, forca, coluna) intercalado; CTA elogio; loop no caça do gancho",
+       "formato": "por_dentro", "impacto_em": ["Mas tem"],
+       "destaques": ["baixo", "foguete", "dezoito", "coluna", "tonelada", "ossinhos", "amassam", "quebram", "polegada", "reto", "nove"],
+       "musica": "jogo_antigo/acao/fase2_subspaceaudio.mp3",
+       "cta": {"em": "fim", "texto": "🔔 SE INSCREVE"}, "cta_tipo": "elogio",
+       "sujeito": {"nome": "o piloto que ejeta do caça", "tipo": "coisa"},
+       "revisao_pt_ok": "revisão manual do Claude (17/12): texto sem erro de português; dono pediu produção automática",
+       "excecao_dono": {"teste_formatos": "F4 explicação longa 45–60 s (dono 15/12)",
+                        "3d_intercalado": "não existe vídeo livre de ejeção real nem de dentro da coluna; o 3D entra em blocos curtos entre os clipes reais",
+                        "loop_visual": "último clipe = o mesmo caça do gancho, termina onde o vídeo começa"},
+       "cenas": cenas}
+cfg["creditos_descricao"] = ('Vídeos (Pexels): Ali, Giannis Brakopoulos, Kindel Media, Ivan S, Los Muertos Crew, Ron Lach, Artem Podrez, Osman Başkurt, RDNE Stock project, RingTheBell.com. '
+ 'Ejeções reais: filme "Ejection Decision – A Second Too Late" (1981), Departamento de Defesa dos EUA (domínio público, archive.org). '
+ 'Caça 3D: "F-16 jet" by rickslash (CC BY). Personagem 3D: "Mini Chibi Kid" by joaobaltieri (CC BY). Assento e coluna 3D: animação Viitu Shorts. '
+ 'Música: "5 Action Chiptunes – Stage 2" Juhani Junkala/SubspaceAudio (CC0). Sons: ElevenLabs.')
+json.dump(cfg, open("/home/user/Viitu-Shorts/projetos/vd052_ejetor/cenas.json", "w"), ensure_ascii=False, indent=1)
+print("ok", len(cenas))

@@ -1,5 +1,5 @@
 {
- "_versao": "v1 17/12: F4 explicação longa — caças reais (Pexels) + 3D ejetortoy3d (dispara, forca, coluna) intercalado; CTA elogio; loop no caça do gancho",
+ "_versao": "v2 17/12 (reclamação #43): 3D com o caça voando e a ejeção na palavra + ejeções reais do filme da Força Aérea (domínio público); antes v1: F4 explicação longa — caças reais (Pexels) + 3D ejetortoy3d (dispara, forca, coluna) intercalado; CTA elogio; loop no caça do gancho",
  "formato": "por_dentro",
  "impacto_em": [
   "Mas tem"
@@ -67,25 +67,35 @@
   },
   {
    "em": "pode",
-   "clipe": "pexels_29170339.mp4",
-   "inicio": 4.2,
+   "clipe": "dod52563_a10.mp4",
+   "inicio": 4.6,
    "alvo": [
-    0.55,
-    0.45
+    0.45,
+    0.6
    ],
    "zoom": [
-    1.1,
-    1.25
+    1.15,
+    1.3
    ],
    "_parte": "GANCHO",
    "_sensacao": "espanto",
-   "_funcao": "o caça fazendo espiral de fumaça no céu",
-   "_enquadramento": "AÇÃO: o caça puxando a fumaça em espiral (centro = o caça)",
+   "_funcao": "EJEÇÃO REAL: o foguete do assento acende e o piloto sai voando de dentro do caça (filme da Força Aérea dos EUA)",
+   "_enquadramento": "AÇÃO: o assento saindo do caça com o foguete aceso (centro = o assento)",
    "foley": "voo",
    "som_original": false,
    "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3",
+     "db": -8,
+     "dur": 1.5,
+     "desc": "a rocket motor igniting",
+     "em": "pode",
+     "no_clipe": 4.9
+    }
+   ],
    "_sujeito": true,
-   "suave_ok": "céu liso, conferido quadro a quadro"
+   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro"
   },
   {
    "em": "e isso",
@@ -118,21 +128,21 @@
    ]
   },
   {
-   "acao_continua": "o assento disparando pra cima",
+   "acao_continua": "o caça voando e o piloto ejetando",
    "em": "Embaixo",
    "animacao": {
     "nome": "ejetortoy3d",
-    "fase": "dispara",
+    "fase": "voo",
     "eventos": {
-     "b1": "foguete.",
+     "foguete": "foguete.",
      "fogo": "dispara"
     },
     "sfx": [
      {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3",
       "db": -9,
-      "dur": 0.7,
-      "desc": "a deep whoosh",
+      "dur": 2.0,
+      "desc": "a fighter jet flying overhead",
       "em": null
      },
      {
@@ -140,7 +150,7 @@
       "db": -9,
       "dur": 0.6,
       "desc": "a quick whoosh",
-      "evento": "b1"
+      "evento": "foguete"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3",
@@ -152,8 +162,8 @@
     ],
     "cortes": [
      {
-      "em": "Ele",
-      "zoom": 1.3,
+      "em": "foguete",
+      "zoom": 1.0,
       "foco": [
        0.5,
        0.5
@@ -166,8 +176,8 @@
    "manter": true,
    "_parte": "INÍCIO",
    "_sensacao": "impacto",
-   "_funcao": "3D: o personagem do canal no assento ejetor; balão FOGUETE embaixo do assento; o foguete acende e o assento sobe de uma vez",
-   "_enquadramento": "AÇÃO: o assento com o piloto disparando pra cima (centro = o piloto)",
+   "_funcao": "3D: o personagem do canal pilotando o caça em voo, câmera na janela da cabine (nuvens e chão passando); no 'foguete' o caça fica transparente e mostra o foguete embaixo do assento; no 'dispara' a cobertura voa e o assento sai do caça",
+   "_enquadramento": "AÇÃO: o piloto voando na cabine e ejetando do caça (centro = o piloto)",
    "foley": "voo",
    "som_original": false,
    "revisao": "manual",
@@ -212,34 +222,34 @@
   },
   {
    "em": "É",
-   "clipe": "pexels_32336092.mp4",
-   "inicio": 6.0,
+   "clipe": "dod52563_cambanco.mp4",
+   "inicio": 0.8,
    "alvo": [
     0.5,
     0.45
    ],
    "zoom": [
-    1.25,
-    1.45
+    1.05,
+    1.2
    ],
    "_parte": "INÍCIO",
-   "_sensacao": "escala",
-   "_funcao": "caça subindo com fumaça (a força da subida)",
-   "_enquadramento": "AÇÃO: o caça puxando pra cima (centro = o caça)",
-   "foley": "voo",
+   "_sensacao": "susto",
+   "_funcao": "EJEÇÃO REAL: câmera atrás do assento, o piloto sendo empurrado pra cima na ejeção (filme da Força Aérea dos EUA)",
+   "_enquadramento": "AÇÃO: o piloto de costas subindo no assento (centro = o piloto)",
+   "foley": "vento",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3",
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
      "db": -9,
-     "dur": 2.0,
-     "desc": "a fighter jet flying overhead",
+     "dur": 0.7,
+     "desc": "a deep whoosh",
      "em": "É",
-     "no_clipe": 6.3
+     "no_clipe": 1.1
     }
    ],
-   "suave_ok": "céu liso, conferido quadro a quadro"
+   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro"
   },
   {
    "em": "empurrando",
@@ -543,20 +553,20 @@
   },
   {
    "em": "Um tripulante",
-   "clipe": "pexels_32187305.mp4",
-   "inicio": 1.0,
+   "clipe": "dod52563_chute.mp4",
+   "inicio": 0.0,
    "alvo": [
     0.5,
-    0.4
+    0.45
    ],
    "zoom": [
-    1.1,
-    1.25
+    1.25,
+    1.4
    ],
    "_parte": "MEIO",
    "_sensacao": "alívio",
-   "_funcao": "um paraquedas descendo (o tripulante que ejetou)",
-   "_enquadramento": "AÇÃO: o paraquedas no céu (centro = o paraquedas)",
+   "_funcao": "EJEÇÃO REAL: o tripulante que ejetou caindo e o paraquedas saindo (filme da Força Aérea dos EUA)",
+   "_enquadramento": "AÇÃO: o piloto e o paraquedas no céu (centro = o piloto)",
    "foley": "vento",
    "som_original": false,
    "revisao": "manual",
@@ -567,10 +577,11 @@
      "dur": 0.7,
      "desc": "a deep whoosh",
      "em": "Um",
-     "no_clipe": 1.3
+     "no_clipe": 0.3
     }
    ],
-   "suave_ok": "céu liso, conferido quadro a quadro"
+   "_sujeito": true,
+   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro"
   },
   {
    "em": "contou",
@@ -650,7 +661,7 @@
   {
    "em": "Os estudos",
    "clipe": "pexels_27430390.mp4",
-   "inicio": 1.0,
+   "inicio": 0.7,
    "alvo": [
     0.5,
     0.4
@@ -673,17 +684,19 @@
      "dur": 1.0,
      "desc": "a heavy thud",
      "em": "Os",
-     "no_clipe": 1.3
+     "no_clipe": 1.0
     }
    ]
   },
   {
-   "em": "ajuda",
+   "acao_continua": "o piloto se endireita e ejeta",
+   "em": "bem",
    "animacao": {
     "nome": "ejetortoy3d",
-    "fase": "dispara",
+    "fase": "reto",
     "eventos": {
-     "fogo": "ajuda"
+     "b1": "reto",
+     "fogo": "tranco."
     },
     "sfx": [
      {
@@ -692,6 +705,13 @@
       "dur": 0.7,
       "desc": "a deep whoosh",
       "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3",
@@ -707,8 +727,8 @@
    "manter": true,
    "_parte": "MEIO",
    "_sensacao": "firmeza",
-   "_funcao": "3D: o piloto bem reto no assento aguenta o tranco e sobe",
-   "_enquadramento": "AÇÃO: o piloto reto disparando (centro = o piloto)",
+   "_funcao": "3D: o piloto curvado na cabine se endireita no 'reto' (balão COLUNA RETA) e ejeta do caça no 'tranco'",
+   "_enquadramento": "AÇÃO: o piloto se endireitando e ejetando (centro = o piloto)",
    "foley": "voo",
    "som_original": false,
    "revisao": "manual",
@@ -716,20 +736,20 @@
   },
   {
    "em": "E mesmo",
-   "clipe": "pexels_19320146.mp4",
-   "inicio": 1.0,
+   "clipe": "dod52563_separa.mp4",
+   "inicio": 5.6,
    "alvo": [
     0.5,
-    0.4
+    0.5
    ],
    "zoom": [
-    1.1,
-    1.25
+    1.2,
+    1.35
    ],
    "_parte": "PAYOFF",
    "_sensacao": "alívio",
-   "_funcao": "o paraquedas aberto: o assento salvou",
-   "_enquadramento": "AÇÃO: o paraquedas descendo (centro = o paraquedas)",
+   "_funcao": "EJEÇÃO REAL: o piloto se solta do assento e o paraquedas abre: o assento salvou (filme da Força Aérea dos EUA)",
+   "_enquadramento": "AÇÃO: o paraquedas abrindo (centro = o piloto)",
    "foley": "vento",
    "som_original": false,
    "revisao": "manual",
@@ -740,10 +760,11 @@
      "dur": 0.7,
      "desc": "a deep whoosh",
      "em": "E",
-     "no_clipe": 1.3
+     "no_clipe": 5.9
     }
    ],
-   "suave_ok": "céu liso, conferido quadro a quadro"
+   "_sujeito": true,
+   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro"
   },
   {
    "em": "cerca",
@@ -837,5 +858,5 @@
    "suave_ok": "céu liso, conferido quadro a quadro"
   }
  ],
- "creditos_descricao": "Vídeos (Pexels): Ali, Betül Taşdemir, Asya Birinci, Giannis Brakopoulos, Kindel Media, Ivan S, Los Muertos Crew, Ron Lach, Artem Podrez, Muhammed siyad, Osman Başkurt, RDNE Stock project, RingTheBell.com. Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Assento e coluna 3D: animação Viitu Shorts. Música: \"5 Action Chiptunes – Stage 2\" Juhani Junkala/SubspaceAudio (CC0). Sons: ElevenLabs."
+ "creditos_descricao": "Vídeos (Pexels): Ali, Giannis Brakopoulos, Kindel Media, Ivan S, Los Muertos Crew, Ron Lach, Artem Podrez, Osman Başkurt, RDNE Stock project, RingTheBell.com. Ejeções reais: filme \"Ejection Decision – A Second Too Late\" (1981), Departamento de Defesa dos EUA (domínio público, archive.org). Caça 3D: \"F-16 jet\" by rickslash (CC BY). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Assento e coluna 3D: animação Viitu Shorts. Música: \"5 Action Chiptunes – Stage 2\" Juhani Junkala/SubspaceAudio (CC0). Sons: ElevenLabs."
 }

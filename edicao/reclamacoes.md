@@ -128,3 +128,8 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Regra do dono (princípio, vale para qualquer tema específico):** pessoa, coisa, lugar ou acontecimento específico (o guarda-parque, uma certa escada, os painéis solares nas montanhas da China) TEM QUE APARECER no vídeo, já no gancho e em boa parte das cenas. Imagem genérica não substitui o sujeito. O que NÃO é o sujeito (apoio) entra por função psicológica: humor, surpresa, escala, perigo, reação, o que mantém a pessoa vendo, e não só por casar com a palavra.
 - **Quando não existe imagem livre do sujeito:** o personagem do canal em 3D (BÍBLIA §0f: gente = personagem do canal) ou animação 3D dele/da coisa; figurante de banco nunca vira "ele".
 - **Em andamento:** /conselho de 15/12 (embasamento + trava na montagem). O vd051 NÃO foi publicado; refazer com o sujeito na tela.
+
+## #43 — 17/12, vd052 Ejetor (dono): "a parte do 3D ficou muito mal feitinho… falta dinamismo na cena 3D"
+- **Erro:** o 3D do assento ejetor ficou um assento solto em cima da pista (sem avião, sem voo), câmera quase parada; a ejeção não sai DE DENTRO do caça; poucos clipes reais de ejeção.
+- **O que o dono pediu:** durante a explicação, o piloto VOANDO no caça; câmera posicionada na janela/canopi mostrando que o avião está em movimento (nuvens e chão passando); na palavra da ejeção, ele É EJETADO do avião (canopi voa, foguete acende, o caça segue embaixo); e mais clipes reais de piloto ejetando.
+- **Princípio (vale para todo 3D de máquina/veículo):** o 3D mostra a coisa NO CONTEXTO em que acontece e em movimento (veículo andando/voando, câmera acompanhando como câmera de bordo ou de perseguição), nunca a peça isolada num cenário parado; a ação dita na fala acontece no 3D na palavra.
