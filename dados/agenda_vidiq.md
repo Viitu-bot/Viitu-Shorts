@@ -30,3 +30,4 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
 - vd056 MUDADO para 28/12/2026 06:00 (09:00 UTC) em 17/12 — dono: "estava programado até o dia 27… era pra continuar dia 28". Feito pelo vidiq_update_video (5 créditos) no vídeo ZjhZFBR0RPo.
 - vd057 rede de pesca: RASCUNHO no vidIQ (17/12) postId 29922645-c26f-44b7-b13e-efa193c998a8 rev 6736ffdf · uploadId 171067ad-c35d-4edd-8b86-0b7fe7982f2b · capa imageId 1cff2fd3-3cf8-474c-b81e-8203e1fd871f · sugerido 01/01/2027 18:00 (21:00 UTC, 2º vídeo do dia) · ESPERANDO o 'pode' do dono
 - vd057 rede de pesca AGENDADO com o 'pode' do dono (17/12): 01/01/2027 18:00 (21:00 UTC) · YouTube 91NKblZZo20 (privado até a hora)
+- vd052 ejetor: RASCUNHO no vidIQ (17/12) postId 9e557759-f1ae-4f98-a19f-46cf516fb12f rev 55c87750 · uploadId 5207e89d-eef8-4306-a90a-7b3cef85a9d1 · capa imageId 313a3ec4-3f22-483a-950c-58b377122f88 · 29/12/2026 06:00 (09:00 UTC) · ESPERANDO o 'pode' do dono
