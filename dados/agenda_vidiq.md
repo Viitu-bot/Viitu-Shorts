@@ -29,3 +29,4 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
 - vd056 (01/01/2027 06:00, teste BRUTO+EDIÇÃO onda traiçoeira): AGENDADO via vidIQ em 17/12 após "Pode, agenda pra 01/01" do dono — postId 0fed3490-93e1-4b9e-8155-903a516c8d1a, YouTube ID ZjhZFBR0RPo, capa imageId 7bf0bb85-6452-49da-befc-d9b8dab7eb4f. Privado até 01/01 06:00.
 - vd056 MUDADO para 28/12/2026 06:00 (09:00 UTC) em 17/12 — dono: "estava programado até o dia 27… era pra continuar dia 28". Feito pelo vidiq_update_video (5 créditos) no vídeo ZjhZFBR0RPo.
 - vd057 rede de pesca: RASCUNHO no vidIQ (17/12) postId 29922645-c26f-44b7-b13e-efa193c998a8 rev 6736ffdf · uploadId 171067ad-c35d-4edd-8b86-0b7fe7982f2b · capa imageId 1cff2fd3-3cf8-474c-b81e-8203e1fd871f · sugerido 01/01/2027 18:00 (21:00 UTC, 2º vídeo do dia) · ESPERANDO o 'pode' do dono
+- vd057 rede de pesca AGENDADO com o 'pode' do dono (17/12): 01/01/2027 18:00 (21:00 UTC) · YouTube 91NKblZZo20 (privado até a hora)
