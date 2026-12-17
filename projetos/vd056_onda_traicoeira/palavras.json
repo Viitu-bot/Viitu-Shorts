@@ -1,0 +1,372 @@
+[
+ {
+  "palavra": "A",
+  "inicio": 0.0,
+  "fim": 0.08
+ },
+ {
+  "palavra": "polícia",
+  "inicio": 0.16,
+  "fim": 0.48
+ },
+ {
+  "palavra": "avisou",
+  "inicio": 0.6,
+  "fim": 0.8
+ },
+ {
+  "palavra": "esse",
+  "inicio": 0.92,
+  "fim": 1.04
+ },
+ {
+  "palavra": "cara",
+  "inicio": 1.12,
+  "fim": 1.28
+ },
+ {
+  "palavra": "pra",
+  "inicio": 1.36,
+  "fim": 1.44
+ },
+ {
+  "palavra": "sair",
+  "inicio": 1.52,
+  "fim": 1.76
+ },
+ {
+  "palavra": "dali…",
+  "inicio": 1.85,
+  "fim": 2.437
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 2.517,
+  "fim": 2.597
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 2.677,
+  "fim": 2.837
+ },
+ {
+  "palavra": "na",
+  "inicio": 2.877,
+  "fim": 2.917
+ },
+ {
+  "palavra": "escada",
+  "inicio": 3.007,
+  "fim": 3.447
+ },
+ {
+  "palavra": "só",
+  "inicio": 3.527,
+  "fim": 3.687
+ },
+ {
+  "palavra": "pra",
+  "inicio": 3.767,
+  "fim": 3.927
+ },
+ {
+  "palavra": "ver",
+  "inicio": 4.007,
+  "fim": 4.087
+ },
+ {
+  "palavra": "o",
+  "inicio": 4.127,
+  "fim": 4.167
+ },
+ {
+  "palavra": "mar",
+  "inicio": 4.247,
+  "fim": 4.327
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.447,
+  "fim": 4.567
+ },
+ {
+  "palavra": "perto.",
+  "inicio": 4.657,
+  "fim": 5.164
+ },
+ {
+  "palavra": "E",
+  "inicio": 5.191,
+  "fim": 5.217
+ },
+ {
+  "palavra": "o",
+  "inicio": 5.244,
+  "fim": 5.284
+ },
+ {
+  "palavra": "mar",
+  "inicio": 5.324,
+  "fim": 5.404
+ },
+ {
+  "palavra": "tava",
+  "inicio": 5.484,
+  "fim": 5.724
+ },
+ {
+  "palavra": "manso,",
+  "inicio": 5.814,
+  "fim": 6.254
+ },
+ {
+  "palavra": "uns",
+  "inicio": 6.344,
+  "fim": 6.504
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 6.584,
+  "fim": 6.744
+ },
+ {
+  "palavra": "minutos",
+  "inicio": 6.824,
+  "fim": 7.224
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.264,
+  "fim": 7.304
+ },
+ {
+  "palavra": "onda",
+  "inicio": 7.384,
+  "fim": 7.464
+ },
+ {
+  "palavra": "fraquinha.",
+  "inicio": 7.544,
+  "fim": 8.264
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 8.344,
+  "fim": 8.424
+ },
+ {
+  "palavra": "a",
+  "inicio": 8.464,
+  "fim": 8.504
+ },
+ {
+  "palavra": "onda",
+  "inicio": 8.584,
+  "fim": 8.744
+ },
+ {
+  "palavra": "traiçoeira",
+  "inicio": 8.784,
+  "fim": 9.304
+ },
+ {
+  "palavra": "é",
+  "inicio": 9.344,
+  "fim": 9.384
+ },
+ {
+  "palavra": "assim:",
+  "inicio": 9.474,
+  "fim": 9.914
+ },
+ {
+  "palavra": "uma",
+  "inicio": 9.994,
+  "fim": 10.234
+ },
+ {
+  "palavra": "sobe",
+  "inicio": 10.314,
+  "fim": 10.634
+ },
+ {
+  "palavra": "muito",
+  "inicio": 10.724,
+  "fim": 11.044
+ },
+ {
+  "palavra": "mais",
+  "inicio": 11.084,
+  "fim": 11.284
+ },
+ {
+  "palavra": "longe",
+  "inicio": 11.374,
+  "fim": 11.534
+ },
+ {
+  "palavra": "que",
+  "inicio": 11.574,
+  "fim": 11.614
+ },
+ {
+  "palavra": "as",
+  "inicio": 11.654,
+  "fim": 11.734
+ },
+ {
+  "palavra": "outras.",
+  "inicio": 11.814,
+  "fim": 12.454
+ },
+ {
+  "palavra": "Levou",
+  "inicio": 12.534,
+  "fim": 12.694
+ },
+ {
+  "palavra": "o",
+  "inicio": 12.734,
+  "fim": 12.774
+ },
+ {
+  "palavra": "cachorro,",
+  "inicio": 12.854,
+  "fim": 13.574
+ },
+ {
+  "palavra": "derrubou",
+  "inicio": 13.627,
+  "fim": 13.974
+ },
+ {
+  "palavra": "o",
+  "inicio": 14.014,
+  "fim": 14.054
+ },
+ {
+  "palavra": "tiozinho",
+  "inicio": 14.134,
+  "fim": 14.614
+ },
+ {
+  "palavra": "e",
+  "inicio": 14.704,
+  "fim": 14.784
+ },
+ {
+  "palavra": "arrastou",
+  "inicio": 14.864,
+  "fim": 15.264
+ },
+ {
+  "palavra": "os",
+  "inicio": 15.344,
+  "fim": 15.424
+ },
+ {
+  "palavra": "dois.",
+  "inicio": 15.504,
+  "fim": 16.064
+ },
+ {
+  "palavra": "Os",
+  "inicio": 16.144,
+  "fim": 16.224
+ },
+ {
+  "palavra": "dois",
+  "inicio": 16.264,
+  "fim": 16.384
+ },
+ {
+  "palavra": "saíram",
+  "inicio": 16.464,
+  "fim": 16.784
+ },
+ {
+  "palavra": "vivos",
+  "inicio": 16.864,
+  "fim": 17.184
+ },
+ {
+  "palavra": "por",
+  "inicio": 17.264,
+  "fim": 17.344
+ },
+ {
+  "palavra": "outra",
+  "inicio": 17.424,
+  "fim": 17.664
+ },
+ {
+  "palavra": "escada.",
+  "inicio": 17.744,
+  "fim": 18.384
+ },
+ {
+  "palavra": "Você",
+  "inicio": 18.474,
+  "fim": 18.634
+ },
+ {
+  "palavra": "que",
+  "inicio": 18.674,
+  "fim": 18.714
+ },
+ {
+  "palavra": "é",
+  "inicio": 18.754,
+  "fim": 18.794
+ },
+ {
+  "palavra": "esperto",
+  "inicio": 18.884,
+  "fim": 19.404
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 19.494,
+  "fim": 19.894
+ },
+ {
+  "palavra": "dá",
+  "inicio": 19.934,
+  "fim": 20.027
+ },
+ {
+  "palavra": "as",
+  "inicio": 20.081,
+  "fim": 20.134
+ },
+ {
+  "palavra": "costas",
+  "inicio": 20.214,
+  "fim": 20.534
+ },
+ {
+  "palavra": "pro",
+  "inicio": 20.614,
+  "fim": 20.694
+ },
+ {
+  "palavra": "mar.",
+  "inicio": 20.784,
+  "fim": 21.144
+ },
+ {
+  "palavra": "Se",
+  "inicio": 21.184,
+  "fim": 21.224
+ },
+ {
+  "palavra": "inscreve,",
+  "inicio": 21.304,
+  "fim": 22.024
+ },
+ {
+  "palavra": "porque",
+  "inicio": 22.114,
+  "fim": 22.714
+ }
+]

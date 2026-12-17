@@ -1,0 +1,372 @@
+{
+ "_versao": "v1 17/12: TESTE BRUTO+EDIÇÃO (BÍBLIA §0j) — flagrante da polícia de Cannon Beach baixado do TikTok (@weatherchannel e @channelnewsasia), tarjas cortadas no zoom; apoio Pexels; CTA elogio; loop na onda chegando",
+ "formato": "erro_perigo",
+ "impacto_em": [
+  "Mas a"
+ ],
+ "destaques": [
+  "polícia",
+  "escada",
+  "manso",
+  "vinte",
+  "traiçoeira",
+  "longe",
+  "cachorro",
+  "vivos",
+  "costas"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3",
+ "cta": {
+  "em": "esperto",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "sujeito": {
+  "nome": "o homem e o cachorro de Cannon Beach",
+  "tipo": "evento"
+ },
+ "sujeito_real_fonte": "vídeo de testemunha divulgado pela polícia de Cannon Beach (Oregon), via TikTok @weatherchannel / @channelnewsasia",
+ "bruto_cronologico": "tiktok_weatherchannel_7711888950171864333.mp4",
+ "sem_3d": "teste do formato bruto+edição (dono 17/12, BÍBLIA §0j): flagrante real do início ao fim",
+ "revisao_pt_ok": "revisão manual do Claude (17/12): texto sem erro de português; dono pediu produção automática",
+ "creditos_descricao": "Vídeo original: testemunha / Cannon Beach Police Department (Oregon, EUA), divulgado por The Weather Channel e CNA. Apoio (Pexels): Aibek Skakov, Karography, Mario Krimer, Henrique Feiten. Música: \"Chefe NES\" SketchyLogic (OpenGameArt, CC0). Sons: ElevenLabs.",
+ "excecao_dono": {
+  "teste_formatos": "F2-bruto — dono 17/12 (\"Eu assumo o risco\")",
+  "bruto_de_terceiro": "BÍBLIA §0j: flagrante viral cru do TikTok, transformado; áudio original desligado; crédito na descrição",
+  "loop_visual": "último clipe = o mesmo do gancho, termina onde o vídeo começa"
+ },
+ "cenas": [
+  {
+   "em": "A",
+   "clipe": "tiktok_cna_7711991266497563905.mp4",
+   "inicio": 6.2,
+   "alvo": [
+    0.35,
+    0.62
+   ],
+   "zoom": [
+    1.32,
+    1.5
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "choque",
+   "_funcao": "gancho real: a onda já derrubando o homem na escada (polícia de Cannon Beach)",
+   "_enquadramento": "AÇÃO: o homem caindo na água junto da escada (centro = o homem)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
+     "db": -8,
+     "dur": 1.8,
+     "desc": "a wave crashing with a splash",
+     "em": "A",
+     "no_clipe": 0.3
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Ele",
+   "clipe": "tiktok_weatherchannel_7711888950171864333.mp4",
+   "inicio": 3.0,
+   "alvo": [
+    0.45,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.42
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "teimosia",
+   "_funcao": "o homem parado na escada e o cachorro na areia, minutos antes",
+   "_enquadramento": "AÇÃO: o homem na escada olhando o mar (centro = homem e cachorro)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "velocidade": 0.65,
+   "_sujeito": true,
+   "marca_erro": "x",
+   "marca_em": "escada"
+  },
+  {
+   "em": "E",
+   "clipe": "pexels_36493035.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "calma",
+   "_funcao": "mar cinzento e manso (apoio: a falsa calma)",
+   "_enquadramento": "AÇÃO: ondas pequenas chegando (centro = a espuma)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "uns",
+   "clipe": "pexels_29845366.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "espera",
+   "_funcao": "onda fraquinha atrás de onda fraquinha (apoio)",
+   "_enquadramento": "AÇÃO: a onda pequena morrendo na areia (centro = a linha da água)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_sea_wave_swell_deep_water_surge.mp3",
+     "db": -12,
+     "dur": 1.5,
+     "desc": "a deep sea swell surge",
+     "em": "uns",
+     "no_clipe": 1.0
+    }
+   ]
+  },
+  {
+   "em": "Mas",
+   "clipe": "tiktok_weatherchannel_7711888950171864333.mp4",
+   "inicio": 4.8,
+   "alvo": [
+    0.55,
+    0.62
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "susto",
+   "_funcao": "a água sobe muito além das outras e engole a areia onde o cachorro estava",
+   "_enquadramento": "AÇÃO: a onda invadindo a areia até a escada (centro = a água subindo)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_sea_wave_swell_deep_water_surge.mp3",
+     "db": -9,
+     "dur": 1.8,
+     "desc": "a deep sea swell surge",
+     "em": "Mas",
+     "no_clipe": 0.4
+    }
+   ],
+   "velocidade": 0.6,
+   "_sujeito": true
+  },
+  {
+   "em": "uma",
+   "clipe": "pexels_35494719.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "ameaça",
+   "_funcao": "a onda grande se levantando (apoio: a traiçoeira chegando)",
+   "_enquadramento": "AÇÃO: a onda gigante quebrando (centro = a crista)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_big_ocean_wave_crashing_on_a_ship_bow.mp3",
+     "db": -8,
+     "dur": 1.8,
+     "desc": "a big ocean wave crashing",
+     "em": "uma",
+     "no_clipe": 0.6
+    }
+   ]
+  },
+  {
+   "em": "Levou",
+   "clipe": "tiktok_weatherchannel_7711888950171864333.mp4",
+   "inicio": 6.3,
+   "alvo": [
+    0.35,
+    0.62
+   ],
+   "zoom": [
+    1.55,
+    1.8
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "choque",
+   "_funcao": "a onda bate no homem e a coleira puxa",
+   "_enquadramento": "AÇÃO: o homem sendo puxado da escada (centro = o homem)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
+     "db": -7,
+     "dur": 1.8,
+     "desc": "a wave crashing with a splash",
+     "em": "Levou",
+     "no_clipe": 0.2
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "derrubou",
+   "clipe": "tiktok_weatherchannel_7711888950171864333.mp4",
+   "inicio": 7.8,
+   "alvo": [
+    0.4,
+    0.66
+   ],
+   "zoom": [
+    1.28,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "agonia",
+   "_funcao": "o homem derrubado e arrastado pela água",
+   "_enquadramento": "AÇÃO: o homem rolando na espuma (centro = o homem)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "velocidade": 0.8,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
+     "db": -10,
+     "dur": 1.5,
+     "desc": "a wave crashing with a splash",
+     "em": "derrubou",
+     "no_clipe": 0.3
+    }
+   ]
+  },
+  {
+   "em": "Os dois saíram",
+   "clipe": "tiktok_weatherchannel_7711888950171864333.mp4",
+   "inicio": 12.3,
+   "alvo": [
+    0.3,
+    0.62
+   ],
+   "zoom": [
+    1.35,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "o homem se agarrando na escada, ainda vivo",
+   "_enquadramento": "AÇÃO: o homem se segurando perto da escada (centro = o homem)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_sea_wave_swell_deep_water_surge.mp3",
+     "db": -14,
+     "dur": 1.4,
+     "desc": "a deep sea swell surge",
+     "em": "Os",
+     "no_clipe": 0.3
+    }
+   ]
+  },
+  {
+   "em": "Você",
+   "clipe": "pexels_13057015.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "CTA",
+   "_sensacao": "orgulho",
+   "_funcao": "um cara de longe, de frente pro mar (o esperto)",
+   "_enquadramento": "AÇÃO: homem olhando o mar de longe, de frente (centro = o homem)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_sea_wave_swell_deep_water_surge.mp3",
+     "db": -14,
+     "dur": 1.4,
+     "desc": "a deep sea swell surge",
+     "em": "Você",
+     "no_clipe": 0.5
+    }
+   ]
+  },
+  {
+   "em": "nunca",
+   "clipe": "pexels_32994229.mp4",
+   "inicio": 2.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.18,
+    1.04
+   ],
+   "_parte": "CTA",
+   "_sensacao": "respeito",
+   "_funcao": "surfista parado olhando as ondas, sem dar as costas pro mar (apoio)",
+   "_enquadramento": "AÇÃO: surfista de frente pro mar com as ondas quebrando (centro = surfista)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Se",
+   "clipe": "tiktok_cna_7711991266497563905.mp4",
+   "inicio": 4.6,
+   "alvo": [
+    0.35,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.32
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "tensão",
+   "_funcao": "loop: a onda chegando no homem da escada, termina onde o vídeo começa",
+   "_enquadramento": "AÇÃO: a onda chegando na escada (centro = homem)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  }
+ ]
+}
