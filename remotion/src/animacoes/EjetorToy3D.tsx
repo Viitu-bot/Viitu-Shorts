@@ -182,6 +182,7 @@ export const EjetorToy3D: React.FC<{fase: string; dur: number; eventos: Record<s
   let dx = T * VEL, dy = 0;                                 // quanto o mundo andou (nuvens/chão)
   let mostraJato = usaJato, mostraPers = true, mostraColuna = false, riscosVert = false, fumaca = 0, tFogo = 0;
   let tremor = 0;
+  let paraq: null | {P: [number, number, number]; abre: number; giro: number; seatQ: [number, number, number]; seatR: number} = null;
   const sentado = (extra: Record<string, [number, number, number]> = {}) => ({
     'LeftUpLeg': [-1.45, 0, 0.05], 'RightUpLeg': [-1.45, 0, -0.05], 'LeftLeg ': [1.5, 0, 0], 'RightLeg ': [1.5, 0, 0],
     'LeftArm': [-0.25, 0, 0.55], 'RightArm': [-0.25, 0, -0.55], 'LeftForeArm': [-1.1, 0, 0], 'RightForeArm': [-1.1, 0, 0], ...extra,
@@ -278,6 +279,25 @@ export const EjetorToy3D: React.FC<{fase: string; dur: number; eventos: Record<s
     baloes.push({txt: 'AMASSA', f0: fA, w: new THREE.Vector3(1.4, seat[1] + 4.6, 0), cor: 'v', tam: 1.5});
     baloes.push({txt: 'QUEBRA', f0: fB, w: new THREE.Vector3(1.3, seat[1] + 3.2, 0), cor: 'v', tam: 1.2});
     baloes.push({txt: '−2,5 CM', f0: fC, s: [0.5, 0.5], cor: 'a', tam: 1.3});
+  } else if (fase === 'paraquedas') {
+    // CTA: o piloto já salvo, descendo de paraquedas no céu; o assento vazio cai lá embaixo; no b1 ele faz joinha (balão MAIS ALTO)
+    mostraJato = false; mostraPers = false;
+    const fJ = e('b1', Math.round(dur * 0.5));
+    const abre = interpolate(f, [0, 10], [0.75, 1], {...cl, easing: Easing.out(Easing.back(1.6))});
+    const P: [number, number, number] = [0, 30 - 2.2 * T + Math.sin(f * 0.08) * 0.12, 0];
+    const giro = Math.sin(f * 0.05) * 0.18;
+    const jo = interpolate(f, [fJ, fJ + 7], [0, 1], {...cl, easing: Easing.out(Easing.back(2))});
+    pose = {'LeftArm': [-1.0, -0.6, 1.2], 'LeftForeArm': [-0.4, 0, 0],
+      'RightArm': [-0.1 * jo, 0.6 * jo, -1.2 * jo],                                   // punho erguido de comemoração
+      'LeftUpLeg': [-0.15 + Math.sin(f * 0.11) * 0.08, 0, 0.05], 'RightUpLeg': [-0.1 - Math.sin(f * 0.11) * 0.08, 0, -0.05],
+      'LeftLeg ': [0.25, 0, 0], 'RightLeg ': [0.2, 0, 0], 'Head 05': [0.05, -0.25 * jo, 0]};
+    const tq = T + 0.6;
+    paraq = {P, abre, giro, seatQ: [2.4 + 0.4 * tq, P[1] - 1.0 - 1.7 * tq * tq, -0.8], seatR: tq * 2.1};
+    dy = -6 * T; dx = 2 * T;
+    const kk = interpolate(k, [0, 1], [0, 1]);
+    cam = [2.2 - kk * 0.6, P[1] + 2.4, 12.5 - kk * 1.2]; alvo = [0, P[1] + 2.3, 0];
+    seat = [P[0], P[1] - 16, 0];
+    baloes.push({txt: 'MAIS ALTO', f0: fJ + 2, w: new THREE.Vector3(1.9, P[1] + 3.4, 0.3), cor: 'g', tam: 1.3});
   } else if (fase === 'teste') {
     cam = [(eventos.cx ?? 1200) / 100, (eventos.cy ?? 300) / 100, (eventos.cz ?? 1800) / 100]; alvo = [(eventos.ax ?? 0) / 100, (eventos.ay ?? 0) / 100, 0];
     pose = sentado(); xray = (eventos.xray ?? 0) / 100; brilho = xray;
@@ -288,7 +308,7 @@ export const EjetorToy3D: React.FC<{fase: string; dur: number; eventos: Record<s
     const a = 0.07 * tremor;
     cam = [cam[0] + Math.sin(f * 2.7) * a, cam[1] + Math.sin(f * 3.3) * a, cam[2]];
   }
-  if (pers && mostraPers) posar(pers, pose);
+  if (pers && (mostraPers || paraq)) posar(pers, pose);
   if (jato) {
     jato.mats.forEach((m: any) => { m.opacity = 1 - 0.78 * xray; m.depthWrite = xray < 0.5; });
     const c = jato.canopi;
@@ -329,8 +349,39 @@ export const EjetorToy3D: React.FC<{fase: string; dur: number; eventos: Record<s
             <mesh position={[-COMP * 0.46, -0.55, 0]} rotation={[0, 0, Math.PI / 2]}><coneGeometry args={[0.32, 1.4, 12]} /><meshBasicMaterial color="#fff2b8" /></mesh>
           </group>
         )}
+        {paraq && (() => {
+          const {P, abre, giro, seatQ, seatR} = paraq;
+          const topo = 5.6, R = 2.7 * abre;
+          const ombro = new THREE.Vector3(0, 0.9, -0.45);
+          return (
+            <>
+              <group position={P} rotation={[0, giro, Math.sin(f * 0.06) * 0.06]}>
+                {pers && <group position={[0, 0.2, 0]} rotation={[0, 0.3, 0]} scale={1.7}><primitive object={pers.cena} /></group>}
+                {/* cúpula do paraquedas: gomos vermelho e branco */}
+                {Array.from({length: 12}, (_, i) => (
+                  <mesh key={i} position={[0, topo, 0]} scale={[1, 0.62, 1]}>
+                    <sphereGeometry args={[R, 6, 10, (i * Math.PI * 2) / 12, Math.PI * 2 / 12, 0, Math.PI / 2]} />
+                    <meshStandardMaterial color={i % 2 ? '#ffffff' : VERM} roughness={0.7} side={THREE.DoubleSide} />
+                  </mesh>
+                ))}
+                {/* cordas: da borda da cúpula até os ombros */}
+                {Array.from({length: 8}, (_, i) => {
+                  const a = (i * Math.PI * 2) / 8;
+                  const borda = new THREE.Vector3(Math.cos(a) * R * 0.98, topo, Math.sin(a) * R * 0.98);
+                  const d = borda.clone().sub(ombro), meio = borda.clone().add(ombro).multiplyScalar(0.5);
+                  const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize());
+                  return <mesh key={i} position={meio} quaternion={q}><cylinderGeometry args={[0.015, 0.015, d.length(), 4]} /><meshStandardMaterial color="#e9e4d8" /></mesh>;
+                })}
+              </group>
+              {/* o assento vazio caindo lá embaixo, girando */}
+              <group position={seatQ} rotation={[seatR * 0.4, 0.5, seatR]} scale={SA}>
+                <Assento fogo={0} pot={0} brilho={0} f={f} />
+              </group>
+            </>
+          );
+        })()}
         {/* assento + personagem */}
-        <group position={seat} rotation={[0, 0, seatRz]}>
+        {!paraq && <group position={seat} rotation={[0, 0, seatRz]}>
           <group scale={mostraColuna ? 1.4 : SA}>
             <Assento fogo={fogo} pot={pot} brilho={brilho} f={f} />
             {pers && mostraPers && (
@@ -373,7 +424,7 @@ export const EjetorToy3D: React.FC<{fase: string; dur: number; eventos: Record<s
               </group>
             )}
           </group>
-        </group>
+        </group>}
         {fumaca > 0 && <Fumaca base={fogoBase} t={Math.min(fumaca, 0.7)} dx={fase === 'forca' || fase === 'coluna' ? -0.2 : -1} />}
       </ThreeCanvas>
       <Baloes lista={baloes} f={f} fps={fps} projeta={projeta} />

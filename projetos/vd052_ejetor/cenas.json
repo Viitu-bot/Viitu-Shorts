@@ -1,5 +1,5 @@
 {
- "_versao": "v2 17/12 (reclamação #43): 3D com o caça voando e a ejeção na palavra + ejeções reais do filme da Força Aérea (domínio público); antes v1: F4 explicação longa — caças reais (Pexels) + 3D ejetortoy3d (dispara, forca, coluna) intercalado; CTA elogio; loop no caça do gancho",
+ "_versao": "v3 17/12 (reclamação #44: sem reação de banco de imagem; personagem e filme real no lugar) · v2 (reclamação #43): 3D com o caça voando e a ejeção na palavra + ejeções reais do filme da Força Aérea (domínio público); antes v1: F4 explicação longa — caças reais (Pexels) + 3D ejetortoy3d (dispara, forca, coluna) intercalado; CTA elogio; loop no caça do gancho",
  "formato": "por_dentro",
  "impacto_em": [
   "Mas tem"
@@ -99,20 +99,20 @@
   },
   {
    "em": "e isso",
-   "clipe": "pexels_7299358.mp4",
-   "inicio": 0.5,
+   "clipe": "dod52563_alca2.mp4",
+   "inicio": 1.0,
    "alvo": [
     0.5,
-    0.4
+    0.5
    ],
    "zoom": [
-    1.05,
-    1.2
+    1.0,
+    1.15
    ],
    "_parte": "GANCHO",
-   "_sensacao": "dor",
-   "_funcao": "homem fazendo careta de dor (não é piada)",
-   "_enquadramento": "ROSTO: a careta de dor (centro = o rosto)",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: dentro da cabine, o assento arranca e sai pra cima (filme da Força Aérea dos EUA)",
+   "_enquadramento": "AÇÃO: o assento saindo da cabine (centro = o assento)",
    "foley": "hangar",
    "som_original": false,
    "revisao": "manual",
@@ -123,9 +123,12 @@
      "dur": 1.0,
      "desc": "a heavy thud",
      "em": "e",
-     "no_clipe": 0.8
+     "no_clipe": 1.3
     }
-   ]
+   ],
+   "_sujeito": true,
+   "velocidade": 0.85,
+   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro"
   },
   {
    "acao_continua": "o caça voando e o piloto ejetando",
@@ -254,34 +257,40 @@
   },
   {
    "em": "empurrando",
-   "clipe": "pexels_7299337.mp4",
-   "inicio": 0.5,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.15
-   ],
+   "animacao": {
+    "nome": "ejetortoy3d",
+    "fase": "coluna",
+    "eventos": {
+     "b1": "cima."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "a heavy thud",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_32298290.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "INÍCIO",
-   "_sensacao": "dor",
-   "_funcao": "mão nas costas, bem em cima da coluna",
-   "_enquadramento": "CLOSE: a mão apertando a coluna (centro = a mão)",
-   "foley": "hangar",
+   "_sensacao": "pressão",
+   "_funcao": "3D: a coluna de ossinhos em cima do assento, a seta vermelha empurra de baixo pra cima e os discos encolhem no 'cima'",
+   "_enquadramento": "AÇÃO: a coluna sendo empurrada pra cima (centro = a coluna)",
+   "foley": "voo",
    "som_original": false,
    "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
-     "db": -9,
-     "dur": 1.0,
-     "desc": "a heavy thud",
-     "em": "empurrando",
-     "no_clipe": 0.8
-    }
-   ],
-   "suave_ok": "pele e roupa lisas, conferido quadro a quadro"
+   "_sujeito": true
   },
   {
    "em": "Um piloto",
@@ -479,21 +488,21 @@
   },
   {
    "em": "Mas",
-   "clipe": "pexels_8460389.mp4",
-   "inicio": 0.5,
+   "clipe": "dod52563_formacao.mp4",
+   "inicio": 0.2,
    "alvo": [
-    0.5,
-    0.4
+    0.6,
+    0.5
    ],
    "zoom": [
-    1.05,
-    1.2
+    1.1,
+    1.24
    ],
    "_parte": "MEIO",
    "_sensacao": "virada",
-   "_funcao": "médicos olhando o exame: a notícia ruim",
-   "_enquadramento": "ROSTO: os médicos olhando o exame (centro = o exame)",
-   "foley": "hangar",
+   "_funcao": "REAL: quatro caças voando juntos: mas tem um porém, de cada dez pilotos que se salvam… (filme da Força Aérea dos EUA)",
+   "_enquadramento": "AÇÃO: os caças em formação (centro = os caças)",
+   "foley": "voo",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
@@ -503,9 +512,11 @@
      "dur": 1.0,
      "desc": "a heavy thud",
      "em": "Mas",
-     "no_clipe": 0.8
+     "no_clipe": 0.5
     }
-   ]
+   ],
+   "baixa_res_ok": "filme real de 1981 da Força Aérea dos EUA: único registro livre de ejeção real, conferido quadro a quadro",
+   "layout": "inteiro"
   },
   {
    "em": "dois",
@@ -616,6 +627,16 @@
       "desc": "a quick whoosh",
       "evento": "b3"
      }
+    ],
+    "cortes": [
+     {
+      "em": "isso",
+      "zoom": 1.3,
+      "foco": [
+       0.55,
+       0.45
+      ]
+     }
     ]
    },
    "clipe": "pexels_32298290.mp4",
@@ -631,68 +652,8 @@
    "_sujeito": true
   },
   {
-   "em": "Isso",
-   "clipe": "pexels_8460014.mp4",
-   "inicio": 0.5,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.1,
-    1.25
-   ],
-   "_parte": "MEIO",
-   "_sensacao": "humor",
-   "_funcao": "a fita métrica medindo (dois centímetros e meio)",
-   "_enquadramento": "MÃO: a fita métrica (centro = a fita)",
-   "foley": "hangar",
-   "som_original": false,
-   "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
-     "db": -9,
-     "dur": 0.6,
-     "desc": "a quick whoosh",
-     "em": "Isso",
-     "no_clipe": 0.8
-    }
-   ]
-  },
-  {
-   "em": "Os estudos",
-   "clipe": "pexels_27430390.mp4",
-   "inicio": 0.7,
-   "alvo": [
-    0.5,
-    0.4
-   ],
-   "zoom": [
-    1.05,
-    1.2
-   ],
-   "_parte": "MEIO",
-   "_sensacao": "identificação",
-   "_funcao": "o cara sentado torto com dor no pescoço (o contrário de sentar reto)",
-   "_enquadramento": "ROSTO: a careta de quem senta torto (centro = o rosto)",
-   "foley": "hangar",
-   "som_original": false,
-   "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
-     "db": -9,
-     "dur": 1.0,
-     "desc": "a heavy thud",
-     "em": "Os",
-     "no_clipe": 1.0
-    }
-   ]
-  },
-  {
    "acao_continua": "o piloto se endireita e ejeta",
-   "em": "bem",
+   "em": "Os estudos",
    "animacao": {
     "nome": "ejetortoy3d",
     "fase": "reto",
@@ -721,6 +682,16 @@
       "dur": 1.5,
       "desc": "a rocket motor igniting",
       "evento": "fogo"
+     }
+    ],
+    "cortes": [
+     {
+      "em": "reto",
+      "zoom": 1.12,
+      "foco": [
+       0.5,
+       0.45
+      ]
      }
     ]
    },
@@ -801,33 +772,40 @@
   },
   {
    "em": "Quem",
-   "clipe": "pexels_10373958.mp4",
-   "inicio": 0.5,
-   "alvo": [
-    0.5,
-    0.35
-   ],
-   "zoom": [
-    1.05,
-    1.2
-   ],
+   "animacao": {
+    "nome": "ejetortoy3d",
+    "fase": "paraquedas",
+    "eventos": {
+     "b1": "alto."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_32298290.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "CTA",
    "_sensacao": "elogio",
-   "_funcao": "o cara fazendo joinha (quem ficou até o fim)",
-   "_enquadramento": "ROSTO: o joinha sorrindo (centro = o rosto)",
-   "foley": "hangar",
+   "_funcao": "3D: o personagem do canal descendo de paraquedas, salvo, o assento vazio caindo; no 'alto' ele ergue o punho (balão MAIS ALTO)",
+   "_enquadramento": "AÇÃO: o piloto no paraquedas comemorando (centro = o piloto)",
+   "foley": "voo",
    "som_original": false,
    "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
-     "db": -9,
-     "dur": 0.6,
-     "desc": "a quick whoosh",
-     "em": "Quem",
-     "no_clipe": 0.8
-    }
-   ]
+   "_sujeito": true
   },
   {
    "em": "Se",
@@ -861,5 +839,5 @@
    "suave_ok": "céu liso, conferido quadro a quadro"
   }
  ],
- "creditos_descricao": "Vídeos (Pexels): Ali, Giannis Brakopoulos, Kindel Media, Ivan S, Los Muertos Crew, Ron Lach, Artem Podrez, Osman Başkurt, RDNE Stock project, RingTheBell.com. Ejeções reais: filme \"Ejection Decision – A Second Too Late\" (1981), Departamento de Defesa dos EUA (domínio público, archive.org). Caça 3D: \"F-16 jet\" by rickslash (CC BY). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Assento e coluna 3D: animação Viitu Shorts. Música: \"5 Action Chiptunes – Stage 2\" Juhani Junkala/SubspaceAudio (CC0). Sons: ElevenLabs."
+ "creditos_descricao": "Vídeos (Pexels): Ali, Giannis Brakopoulos, Ivan S, Ron Lach, Artem Podrez, Osman Başkurt. Ejeções reais: filme \"Ejection Decision – A Second Too Late\" (1981), Departamento de Defesa dos EUA (domínio público, archive.org). Caça 3D: \"F-16 jet\" by rickslash (CC BY). Personagem 3D: \"Mini Chibi Kid\" by joaobaltieri (CC BY). Assento e coluna 3D: animação Viitu Shorts. Música: \"5 Action Chiptunes – Stage 2\" Juhani Junkala/SubspaceAudio (CC0). Sons: ElevenLabs."
 }
