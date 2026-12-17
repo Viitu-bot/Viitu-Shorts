@@ -29,3 +29,12 @@ Como o dono fazia na fase A (12/10–05/11, mediana 13,6 mil views): achava o br
 - **Internet Archive:** API aberta, funciona (acervo livre: NASA, domínio público).
 - **vidIQ (já conectado):** `vidiq_instagram_tiktok_outlier_search` (5 créditos/chamada, acha Reels/TikTok que estouraram, por tema ou por perfil) e `vidiq_x_trending_post_search` (5 créditos, posts de X com vídeo e views). Servem de RADAR, não de licença.
 - **Falta:** (1) a decisão do dono sobre o risco de licença; (2) para Reddit, chave de API/login (não vale: o dono acha os brutos pelo celular); (3) opcional: conta Jukin para o caminho 100% legal.
+
+## Radar de 17/12 (vidIQ, 10 créditos: 1 busca TikTok + 1 busca YouTube Shorts) — números do vidIQ, conferir antes de citar
+- Os canais que garimpam bruto (Douyin etc.) existem: ex. "China Trends" (293 mil inscritos), "Xiaoying Ying" (112 mil), "Developing World" (9 mil inscritos, 1,7 mi views).
+- YouTube (só radar: a nuvem NÃO baixa do YouTube; o bruto vem do arquivo do dono ou do mesmo clipe no TikTok):
+  1. Caminhão-guindaste "presença opressiva" · 19 s · ~1 mi em 1 semana · https://youtube.com/shorts/K46u4nUUhgY
+  2. Ponte sem pilares com caminhões de 45 t (China) · 1:15 · 3,4 mi · https://youtube.com/shorts/sM6MmUCq1_w
+  3. Construção gigante na China · 23 s · 1,7 mi · https://youtube.com/shorts/4ojMVJgg8DA
+- TikTok (baixável daqui): Ford GT chega ao posto e para todo mundo (@rootcars, BR, 28 s, 1,5 mi) https://www.tiktok.com/@rootcars/video/7711478834020781364
+- A busca do TikTok veio fraca pro nosso nicho (jogos, carros, memes); o YouTube achou mais coisa de "máquina/obra".
