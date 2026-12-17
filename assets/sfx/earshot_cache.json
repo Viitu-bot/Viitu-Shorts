@@ -1902,5 +1902,53 @@
    "a squishy wet squelch",
    "walking through dry leaves"
   ]
+ },
+ "gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3|1797500161326355240|a squishy wet squelch": {
+  "verdict": "strong",
+  "z": 3.5,
+  "parece": [
+   "walking through dry leaves",
+   "a squishy wet squelch"
+  ]
+ },
+ "gen_wet_fish_sliding_fast_down_a_metal_chute.mp3|1797500164172430534|a squishy wet squelch": {
+  "verdict": "strong",
+  "z": 4.8,
+  "parece": [
+   "a squishy wet squelch",
+   "walking through dry leaves"
+  ]
+ },
+ "gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3|1797504576568332711|a fighter jet flying overhead": {
+  "verdict": "plausible",
+  "z": 3.0,
+  "parece": [
+   "a fast whoosh",
+   "a downlifter falling sweep"
+  ]
+ },
+ "gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3|1797504579548822126|a heavy thud": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a kick drum",
+   "a punchy kick drum pattern"
+  ]
+ },
+ "gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3|1797504577923749040|a rocket motor igniting": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "an explosion",
+   "a big drum hit"
+  ]
+ },
+ "gen_a_dry_bone_cracking_snap.mp3|1797504580733706379|a bone cracking": {
+  "verdict": "strong",
+  "z": 3.5,
+  "parece": [
+   "a can opening",
+   "lego bricks clicking"
+  ]
  }
 }

@@ -1,0 +1,60 @@
+# Decupagem vd052_ejetor — formato por_dentro — música jogo_antigo/acao/fase2_subspaceaudio.mp3
+1. 0.0-1.2s [GANCHO] "Ejetar" — pexels_32298290.mp4 @3.4s — gancho real: o caça F-16 passando colado na câmera — sons: ['gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 @3.7s']
+2. 1.2-3.0s [GANCHO] "pode" — pexels_29170339.mp4 @0.0s — o caça fazendo espiral de fumaça no céu — sons: []
+3. 3.0-4.7s [GANCHO] "e isso" — pexels_7299358.mp4 @0.5s — homem fazendo careta de dor (não é piada) — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @0.8s']
+4. 4.7-9.2s [INÍCIO] "Embaixo" — 3D ejetortoy3d — 3D: o personagem do canal no assento ejetor; balão FOGUETE embaixo do assento; o foguete acende e o assento sobe de uma vez — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3']
+5. 9.2-11.3s [INÍCIO] "A força" — 3D ejetortoy3d — 3D: o assento no ar, seta vermelha de baixo pra cima: 18 G — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3']
+6. 11.3-13.7s [INÍCIO] "É" — pexels_32336092.mp4 @6.0s — caça subindo com fumaça (a força da subida) — sons: ['gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 @6.3s']
+7. 13.7-15.9s [INÍCIO] "empurrando" — pexels_7299337.mp4 @0.5s — mão nas costas, bem em cima da coluna — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @0.8s']
+8. 15.9-17.3s [MEIO] "Um piloto" — pexels_10419525.mp4 @0.1s — a cabine do avião, onde o piloto senta — sons: ['gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 @0.4s']
+9. 17.3-19.0s [MEIO] "vira" — 3D ejetortoy3d — 3D: o bloco de 1,4 tonelada desce em cima do piloto (80 KG = 1,4 TON) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3']
+10. 19.0-20.4s [MEIO] "em cima da" — pexels_5030439.mp4 @0.5s — raio-x da coluna (onde o peso cai) — sons: ['cc0_whoosh_fs-683101-quick-woosh.ogg @0.8s']
+11. 20.4-22.4s [MEIO] "Só" — pexels_9196825.mp4 @0.5s — torre de bloquinhos: a coluna não é uma barra, é peça em cima de peça — sons: []
+12. 22.4-24.0s [MEIO] "São" — pexels_6952627.mp4 @0.5s — bloquinhos empilhados um em cima do outro (ossinhos empilhados) — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @0.8s']
+13. 24.0-26.6s [MEIO] "na pancada" — 3D ejetortoy3d — 3D: a coluna de ossinhos; a força empurra de baixo e os discos amassam (AMASSA) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3']
+14. 26.6-29.3s [MEIO] "Mas" — pexels_8460389.mp4 @0.5s — médicos olhando o exame: a notícia ruim — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @0.8s']
+15. 29.3-31.2s [MEIO] "dois" — 3D ejetortoy3d — 3D: a coluna amassa e dois ossinhos ficam vermelhos: QUEBRA — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_dry_bone_cracking_snap.mp3']
+16. 31.2-32.6s [MEIO] "Um tripulante" — pexels_32187305.mp4 @1.0s — um paraquedas descendo (o tripulante que ejetou) — sons: ['whoosh_grave.mp3 @1.3s']
+17. 32.6-35.0s [MEIO] "contou" — 3D ejetortoy3d — 3D: a coluna amassa e a régua mostra a altura que ele perdeu: −2,5 CM — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg']
+18. 35.0-37.1s [MEIO] "Isso" — pexels_8460014.mp4 @0.5s — a fita métrica medindo (dois centímetros e meio) — sons: ['cc0_whoosh_fs-683101-quick-woosh.ogg @0.8s']
+19. 37.1-39.5s [MEIO] "Os estudos" — pexels_27430390.mp4 @1.0s — o cara sentado torto com dor no pescoço (o contrário de sentar reto) — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @1.3s']
+20. 39.5-41.5s [MEIO] "ajuda" — 3D ejetortoy3d — 3D: o piloto bem reto no assento aguenta o tranco e sobe — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3']
+21. 41.5-43.9s [PAYOFF] "E mesmo" — pexels_19320146.mp4 @1.0s — o paraquedas aberto: o assento salvou — sons: ['whoosh_grave.mp3 @1.3s']
+22. 43.9-46.3s [PAYOFF] "cerca" — pexels_33800546.mp4 @2.0s — o caça de volta na pista — sons: ['gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 @2.3s']
+23. 46.3-48.7s [CTA] "Quem" — pexels_10373958.mp4 @0.5s — o cara fazendo joinha (quem ficou até o fim) — sons: ['cc0_whoosh_fs-683101-quick-woosh.ogg @0.8s']
+24. 48.7-50.1s [FINAL] "Se" — pexels_32298290.mp4 @1.95s — LOOP: o mesmo caça do gancho, termina onde o vídeo começa — sons: ['gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 @2.25s']
+
+## OUVIDO (earshot)
+⚠️ cena 1: gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 — pedido "a fighter jet flying overhead" → plausible (z 3.0); soa como: a fast whoosh, a downlifter falling sweep
+⚠️ cena 3: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+✅ cena 4: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 4: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 4: gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3 — pedido "a rocket motor igniting" → plausible (z 2.9); soa como: an explosion, a big drum hit
+✅ cena 5: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+⚠️ cena 5: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+⚠️ cena 6: gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 — pedido "a fighter jet flying overhead" → plausible (z 3.0); soa como: a fast whoosh, a downlifter falling sweep
+⚠️ cena 7: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+⚠️ cena 8: gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 — pedido "a fighter jet flying overhead" → plausible (z 3.0); soa como: a fast whoosh, a downlifter falling sweep
+✅ cena 9: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 9: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 9: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+✅ cena 10: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 12: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+✅ cena 13: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+⚠️ cena 13: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+⚠️ cena 14: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+✅ cena 15: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+⚠️ cena 15: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+✅ cena 15: gen_a_dry_bone_cracking_snap.mp3 — pedido "a bone cracking" → strong (z 3.5)
+✅ cena 16: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 17: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+⚠️ cena 17: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+✅ cena 17: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 18: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 19: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+✅ cena 20: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+⚠️ cena 20: gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3 — pedido "a rocket motor igniting" → plausible (z 2.9); soa como: an explosion, a big drum hit
+✅ cena 21: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+⚠️ cena 22: gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 — pedido "a fighter jet flying overhead" → plausible (z 3.0); soa como: a fast whoosh, a downlifter falling sweep
+✅ cena 23: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 24: gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 — pedido "a fighter jet flying overhead" → plausible (z 3.0); soa como: a fast whoosh, a downlifter falling sweep

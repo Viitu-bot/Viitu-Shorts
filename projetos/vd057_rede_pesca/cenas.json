@@ -32,7 +32,7 @@
  ],
  "sem_3d": "teste do formato bruto+edição, método vídeo de processo (dono 17/12, BÍBLIA §0j): processo real do início ao fim",
  "revisao_pt_ok": "revisão manual do Claude (17/12): texto sem erro de português; dono pediu produção automática",
- "creditos_descricao": "Vídeos originais: @fishermanmark265 e @sundaycanbemonday (TikTok). Música: \"Mapa NES\" SketchyLogic (OpenGameArt, CC0). Sons: ElevenLabs.",
+ "creditos_descricao": "Vídeos originais: @fishermanmark265 e @sundaycanbemonday (TikTok). Música: \"Map\" SketchyLogic (OpenGameArt, CC0). Sons: ElevenLabs.",
  "excecao_dono": {
   "teste_formatos": "F2-bruto processo — dono 17/12 (\"Eu assumo o risco\"; \"faz o da rede\")",
   "bruto_de_terceiro": "BÍBLIA §0j: vídeos crus de pescador, transformados; áudio original desligado; crédito na descrição",
@@ -125,14 +125,14 @@
   {
    "em": "fechado",
    "clipe": "tiktok_fishermanmark265_7691412523265920278.mp4",
-   "inicio": 56.8,
+   "inicio": 37.5,
    "alvo": [
     0.4,
-    0.45
+    0.5
    ],
    "zoom": [
-    1.25,
-    1.4
+    1.15,
+    1.3
    ],
    "_parte": "INÍCIO",
    "_sensacao": "detalhe",
@@ -148,7 +148,7 @@
      "dur": 1.5,
      "desc": "rope pulled tight",
      "em": "fechado",
-     "no_clipe": 57.1
+     "no_clipe": 37.8
     }
    ],
    "_sujeito": true,
@@ -366,10 +366,10 @@
   {
    "em": "Comenta",
    "clipe": "tiktok_fishermanmark265_7691412523265920278.mp4",
-   "inicio": 37.6,
+   "inicio": 56.8,
    "alvo": [
     0.5,
-    0.45
+    0.5
    ],
    "zoom": [
     1.0,
@@ -377,8 +377,8 @@
    ],
    "_parte": "CTA",
    "_sensacao": "expectativa",
-   "_funcao": "o pescador de capacete ao lado do saco cheio",
-   "_enquadramento": "AÇÃO: o pescador e o saco de peixe (centro = o pescador)",
+   "_funcao": "o saco já vazio no convés: o peixe foi todo pro porão",
+   "_enquadramento": "AÇÃO: a rede vazia e a escotilha cheia (centro = a escotilha)",
    "foley": "mar_costa",
    "som_original": false,
    "revisao": "manual",
