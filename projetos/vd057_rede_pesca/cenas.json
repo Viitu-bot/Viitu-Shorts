@@ -1,0 +1,420 @@
+{
+ "_versao": "v1 17/12: TESTE BRUTO+EDIÇÃO método VÍDEO DE PROCESSO (BÍBLIA §0j) — brutos crus do pescador @fishermanmark265 e do barco de atum @sundaycanbemonday (TikTok); CTA pergunta; loop no saco estourando",
+ "formato": "processo",
+ "impacto_em": [
+  "Mas no"
+ ],
+ "destaques": [
+  "cortam",
+  "falir",
+  "saco",
+  "nó",
+  "puxa",
+  "porão",
+  "atum",
+  "cesto",
+  "escorregador",
+  "comenta"
+ ],
+ "musica": "jogo_antigo/aventura_descoberta/mapa_nes_sketchylogic.mp3",
+ "cta": {
+  "em": "Comenta",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "sujeito": {
+  "nome": "a rede de pesca cheia e o pescador que solta",
+  "tipo": "coisa"
+ },
+ "sujeito_real_fonte": "vídeos crus de pescador no TikTok: @fishermanmark265 (traineira Pathway PD165) e @sundaycanbemonday (barco de atum)",
+ "bruto_livre": [
+  "tiktok_fishermanmark265_7691412523265920278.mp4"
+ ],
+ "sem_3d": "teste do formato bruto+edição, método vídeo de processo (dono 17/12, BÍBLIA §0j): processo real do início ao fim",
+ "revisao_pt_ok": "revisão manual do Claude (17/12): texto sem erro de português; dono pediu produção automática",
+ "creditos_descricao": "Vídeos originais: @fishermanmark265 e @sundaycanbemonday (TikTok). Música: \"Mapa NES\" SketchyLogic (OpenGameArt, CC0). Sons: ElevenLabs.",
+ "excecao_dono": {
+  "teste_formatos": "F2-bruto processo — dono 17/12 (\"Eu assumo o risco\"; \"faz o da rede\")",
+  "bruto_de_terceiro": "BÍBLIA §0j: vídeos crus de pescador, transformados; áudio original desligado; crédito na descrição",
+  "loop_visual": "último clipe = o mesmo do gancho, termina onde o vídeo começa"
+ },
+ "cenas": [
+  {
+   "em": "Eles",
+   "clipe": "tiktok_fishermanmark265_7691412523265920278.mp4",
+   "inicio": 2.2,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "gancho real: o saco da rede estourando de peixe em cima do porão, pescador do lado",
+   "_enquadramento": "AÇÃO: peixe despencando da rede (centro = a rede cheia)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3",
+     "db": -9,
+     "dur": 2.0,
+     "desc": "wet fish pouring",
+     "em": "Eles",
+     "no_clipe": 2.5
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Rasgar",
+   "clipe": "tiktok_fishermanmark265_7708511633168977174.mp4",
+   "inicio": 20.0,
+   "alvo": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "peso",
+   "_funcao": "a rede gigante sendo arrastada no mar pelo barco: rede enorme, cara",
+   "_enquadramento": "AÇÃO: a rede preta esticada na água (centro = a rede)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "rope pulled tight",
+     "em": "Rasgar",
+     "no_clipe": 20.3
+    }
+   ]
+  },
+  {
+   "em": "O fundo",
+   "clipe": "tiktok_fishermanmark265_7691412523265920278.mp4",
+   "inicio": 22.3,
+   "alvo": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "o saco da rede fechado, pendurado em cima do convés",
+   "_enquadramento": "AÇÃO: o saco cheio balançando no guindaste (centro = o saco)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "fechado",
+   "clipe": "tiktok_fishermanmark265_7691412523265920278.mp4",
+   "inicio": 56.8,
+   "alvo": [
+    0.4,
+    0.45
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "detalhe",
+   "_funcao": "as cordas verdes amarradas em volta do saco",
+   "_enquadramento": "CLOSE: a corda verde com o nó em cima do saco (centro = o nó)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+     "db": -9,
+     "dur": 1.5,
+     "desc": "rope pulled tight",
+     "em": "fechado",
+     "no_clipe": 57.1
+    }
+   ],
+   "_sujeito": true,
+   "marca_auto": {
+    "texto": "a green rope knot"
+   }
+  },
+  {
+   "em": "O tiozinho",
+   "clipe": "tiktok_fishermanmark265_7691412523265920278.mp4",
+   "inicio": 8.0,
+   "alvo": [
+    0.6,
+    0.4
+   ],
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "o pescador segurando a corda enquanto o peixe cai",
+   "_enquadramento": "AÇÃO: o homem de capacete vermelho segurando a corda (centro = o homem)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+     "db": -9,
+     "dur": 1.5,
+     "desc": "rope pulled tight",
+     "em": "O",
+     "no_clipe": 8.3
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "o nó",
+   "clipe": "tiktok_fishermanmark265_7691412523265920278.mp4",
+   "inicio": 47.9,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "satisfação",
+   "_funcao": "o saco aberto e o peixe escorrendo pro buraco do porão",
+   "_enquadramento": "AÇÃO: peixe escorrendo pela escotilha (centro = a escotilha)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3",
+     "db": -9,
+     "dur": 2.0,
+     "desc": "wet fish pouring",
+     "em": "o",
+     "no_clipe": 48.2
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "cai",
+   "clipe": "tiktok_fishermanmark265_7716117964453399830.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "escala",
+   "_funcao": "o porão lotado de peixe por dentro, pescador lá embaixo",
+   "_enquadramento": "AÇÃO: montanha de peixe no porão (centro = o pescador)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3",
+     "db": -11,
+     "dur": 1.2,
+     "desc": "wet fish pouring",
+     "em": "cai",
+     "no_clipe": 1.3
+    }
+   ]
+  },
+  {
+   "em": "Mas",
+   "clipe": "tiktok_sundaycanbemonday_7709578079970036998.mp4",
+   "inicio": 32.5,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "virada",
+   "_funcao": "o cesto de atum saindo do mar pingando",
+   "_enquadramento": "AÇÃO: o cesto cheio de atum subindo (centro = o cesto)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
+     "db": -12,
+     "dur": 1.5,
+     "desc": "water splashing",
+     "em": "Mas",
+     "no_clipe": 32.8
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "ele",
+   "clipe": "tiktok_sundaycanbemonday_7709578079970036998.mp4",
+   "inicio": 57.3,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "revelação",
+   "_funcao": "o cesto de atum encaixando na escotilha e esvaziando por baixo",
+   "_enquadramento": "AÇÃO: o cesto afundando na escotilha (centro = o fundo do cesto)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3",
+     "db": -9,
+     "dur": 1.5,
+     "desc": "wet fish pouring",
+     "em": "ele",
+     "no_clipe": 57.6
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "desce",
+   "clipe": "tiktok_sundaycanbemonday_7709578079970036998.mp4",
+   "inicio": 62.0,
+   "alvo": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "satisfação",
+   "_funcao": "o atum escorregando pela calha até o porão",
+   "_enquadramento": "AÇÃO: atum descendo o escorregador (centro = a calha)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wet_fish_sliding_fast_down_a_metal_chute.mp3",
+     "db": -9,
+     "dur": 1.5,
+     "desc": "fish sliding down a chute",
+     "em": "desce",
+     "no_clipe": 62.3
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Confiaria",
+   "clipe": "tiktok_sundaycanbemonday_7709578079970036998.mp4",
+   "inicio": 76.0,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "CTA",
+   "_sensacao": "prova",
+   "_funcao": "PROVA: o cesto sobe vazio, com o fundo aberto, e o atum já no porão",
+   "_enquadramento": "AÇÃO: o fundo aberto do cesto em cima da escotilha cheia (centro = a escotilha)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Comenta",
+   "clipe": "tiktok_fishermanmark265_7691412523265920278.mp4",
+   "inicio": 37.6,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "CTA",
+   "_sensacao": "expectativa",
+   "_funcao": "o pescador de capacete ao lado do saco cheio",
+   "_enquadramento": "AÇÃO: o pescador e o saco de peixe (centro = o pescador)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "tem",
+   "clipe": "tiktok_fishermanmark265_7691412523265920278.mp4",
+   "inicio": 0.3,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "loop",
+   "_funcao": "LOOP: o mesmo saco estourando de peixe do gancho, termina onde o vídeo começa",
+   "_enquadramento": "AÇÃO: peixe despencando da rede (centro = a rede cheia)",
+   "foley": "mar_costa",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3",
+     "db": -10,
+     "dur": 1.8,
+     "desc": "wet fish pouring",
+     "em": "tem",
+     "no_clipe": 0.6
+    }
+   ]
+  }
+ ],
+ "bruto_cronologico": "tiktok_sundaycanbemonday_7709578079970036998.mp4"
+}

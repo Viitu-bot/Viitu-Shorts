@@ -27,3 +27,4 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
 - vd051 PUBLICADO (agendado) via vidIQ em 16/12 após 'Publicar como está' do dono; revision 19a95191. Verificar com viitu.provar (não encontrado = privado até 27/12 06:00).
 - vd051 YouTube ID EJECqflRBU0 (27/12 06:00).
 - vd056 (01/01/2027 06:00, teste BRUTO+EDIÇÃO onda traiçoeira): AGENDADO via vidIQ em 17/12 após "Pode, agenda pra 01/01" do dono — postId 0fed3490-93e1-4b9e-8155-903a516c8d1a, YouTube ID ZjhZFBR0RPo, capa imageId 7bf0bb85-6452-49da-befc-d9b8dab7eb4f. Privado até 01/01 06:00.
+- vd056 MUDADO para 28/12/2026 06:00 (09:00 UTC) em 17/12 — dono: "estava programado até o dia 27… era pra continuar dia 28". Feito pelo vidiq_update_video (5 créditos) no vídeo ZjhZFBR0RPo.
