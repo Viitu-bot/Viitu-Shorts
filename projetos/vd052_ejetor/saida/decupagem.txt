@@ -1,6 +1,6 @@
 # Decupagem vd052_ejetor — formato por_dentro — música jogo_antigo/acao/fase2_subspaceaudio.mp3
 1. 0.0-1.2s [GANCHO] "Ejetar" — pexels_32298290.mp4 @3.4s — gancho real: o caça F-16 passando colado na câmera — sons: ['gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 @3.7s']
-2. 1.2-3.0s [GANCHO] "pode" — pexels_29170339.mp4 @0.0s — o caça fazendo espiral de fumaça no céu — sons: []
+2. 1.2-3.0s [GANCHO] "pode" — pexels_29170339.mp4 @4.2s — o caça fazendo espiral de fumaça no céu — sons: []
 3. 3.0-4.7s [GANCHO] "e isso" — pexels_7299358.mp4 @0.5s — homem fazendo careta de dor (não é piada) — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @0.8s']
 4. 4.7-9.2s [INÍCIO] "Embaixo" — 3D ejetortoy3d — 3D: o personagem do canal no assento ejetor; balão FOGUETE embaixo do assento; o foguete acende e o assento sobe de uma vez — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3']
 5. 9.2-11.3s [INÍCIO] "A força" — 3D ejetortoy3d — 3D: o assento no ar, seta vermelha de baixo pra cima: 18 G — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3']
@@ -20,7 +20,7 @@
 19. 37.1-39.5s [MEIO] "Os estudos" — pexels_27430390.mp4 @1.0s — o cara sentado torto com dor no pescoço (o contrário de sentar reto) — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @1.3s']
 20. 39.5-41.5s [MEIO] "ajuda" — 3D ejetortoy3d — 3D: o piloto bem reto no assento aguenta o tranco e sobe — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3']
 21. 41.5-43.9s [PAYOFF] "E mesmo" — pexels_19320146.mp4 @1.0s — o paraquedas aberto: o assento salvou — sons: ['whoosh_grave.mp3 @1.3s']
-22. 43.9-46.3s [PAYOFF] "cerca" — pexels_33800546.mp4 @2.0s — o caça de volta na pista — sons: ['gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 @2.3s']
+22. 43.9-46.3s [PAYOFF] "cerca" — pexels_33800546.mp4 @3.5s — o caça de volta na pista — sons: ['gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 @3.8s']
 23. 46.3-48.7s [CTA] "Quem" — pexels_10373958.mp4 @0.5s — o cara fazendo joinha (quem ficou até o fim) — sons: ['cc0_whoosh_fs-683101-quick-woosh.ogg @0.8s']
 24. 48.7-50.1s [FINAL] "Se" — pexels_32298290.mp4 @1.95s — LOOP: o mesmo caça do gancho, termina onde o vídeo começa — sons: ['gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 @2.25s']
 

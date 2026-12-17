@@ -64,6 +64,13 @@ def previa(p: str) -> None:
 
 def final(p: str, titulo: str, cena: int = 0, t: float = 0.6) -> None:
     pasta = RAIZ / "projetos" / p
+    # PLANO DE OUTRO VÍDEO (vd057, 17/12): remotion/public/plano.json é um só; a prévia de outro projeto rodando
+    # depois troca o plano e o render sai com o vídeo errado. Antes de renderizar, o plano tem que ser DESTE cenas.json.
+    from viitu.montagem import hash_cenas
+    pl_pub = RAIZ / "remotion" / "public" / "plano.json"
+    pl = json.loads(pl_pub.read_text(encoding="utf-8")) if pl_pub.exists() else {}
+    if pl.get("_cenas_hash") != hash_cenas(json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))):
+        _rodar("0/4 plano é de outro vídeo → editor de novo", [PY, "-m", "viitu.editar", p, "--remotion"])
     _rodar("1/4 render (último passo)", ["npm", "run", "render"], cwd=RAIZ / "remotion", barra=None)
     shutil.move(str(RAIZ / "remotion" / "out" / "short_remotion.mp4"), str(RAIZ / "remotion" / "out" / f"{p}.mp4"))
     _rodar("2/4 entrega (trava completa)", [PY, "-m", "viitu.entrega", p], barra=r"ENTREGA: BLOQUEADA")

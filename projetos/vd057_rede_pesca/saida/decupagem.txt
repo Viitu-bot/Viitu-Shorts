@@ -2,7 +2,7 @@
 1. 0.0-2.9s [GANCHO] "Eles" — tiktok_fishermanmark265_7691 @2.2s — gancho real: o saco da rede estourando de peixe em cima do porão, pescador do lado — sons: ['gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3 @2.5s']
 2. 2.9-5.9s [INÍCIO] "Rasgar" — tiktok_fishermanmark265_7708 @20.0s — a rede gigante sendo arrastada no mar pelo barco: rede enorme, cara — sons: ['gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 @20.3s']
 3. 5.9-7.6s [INÍCIO] "O fundo" — tiktok_fishermanmark265_7691 @22.3s — o saco da rede fechado, pendurado em cima do convés — sons: []
-4. 7.6-9.3s [INÍCIO] "fechado" — tiktok_fishermanmark265_7691 @56.8s — as cordas verdes amarradas em volta do saco — sons: ['gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 @57.1s']
+4. 7.6-9.3s [INÍCIO] "fechado" — tiktok_fishermanmark265_7691 @37.5s — as cordas verdes amarradas em volta do saco — sons: ['gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 @37.8s']
 5. 9.3-10.9s [MEIO] "O tiozinho" — tiktok_fishermanmark265_7691 @8.0s — o pescador segurando a corda enquanto o peixe cai — sons: ['gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 @8.3s']
 6. 10.9-12.2s [MEIO] "o nó" — tiktok_fishermanmark265_7691 @47.9s — o saco aberto e o peixe escorrendo pro buraco do porão — sons: ['gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3 @48.2s']
 7. 12.2-13.0s [MEIO] "cai" — tiktok_fishermanmark265_7716 @1.0s — o porão lotado de peixe por dentro, pescador lá embaixo — sons: ['gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3 @1.3s']
@@ -10,7 +10,7 @@
 9. 15.7-17.3s [MEIO] "ele" — tiktok_sundaycanbemonday_770 @57.3s — o cesto de atum encaixando na escotilha e esvaziando por baixo — sons: ['gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3 @57.6s']
 10. 17.3-18.6s [MEIO] "desce" — tiktok_sundaycanbemonday_770 @62.0s — o atum escorregando pela calha até o porão — sons: ['gen_wet_fish_sliding_fast_down_a_metal_chute.mp3 @62.3s']
 11. 18.6-20.9s [CTA] "Confiaria" — tiktok_sundaycanbemonday_770 @76.0s — PROVA: o cesto sobe vazio, com o fundo aberto, e o atum já no porão — sons: []
-12. 20.9-21.8s [CTA] "Comenta" — tiktok_fishermanmark265_7691 @37.6s — o pescador de capacete ao lado do saco cheio — sons: []
+12. 20.9-21.8s [CTA] "Comenta" — tiktok_fishermanmark265_7691 @56.8s — o saco já vazio no convés: o peixe foi todo pro porão — sons: []
 13. 21.8-23.5s [FINAL] "tem" — tiktok_fishermanmark265_7691 @0.3s — LOOP: o mesmo saco estourando de peixe do gancho, termina onde o vídeo começa — sons: ['gen_a_large_pile_of_wet_fish_sliding_and_pouring_out_o.mp3 @0.6s']
 
 ## OUVIDO (earshot)
