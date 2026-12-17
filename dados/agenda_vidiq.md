@@ -26,3 +26,4 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
 - vd051 (27/12 06:00, F3 Roy Sullivan): RASCUNHO criado na vidIQ 15/12 — postId 234d3a7b-2d64-4cee-99a5-31ca10ac44ab, revision 09d0e457; capa imageId f8cd6448-9d37-4c76-b239-842d0557b35f. AGUARDA o "pode" do dono para publicar (usa o último upload grátis de 15/12).
 - vd051 PUBLICADO (agendado) via vidIQ em 16/12 após 'Publicar como está' do dono; revision 19a95191. Verificar com viitu.provar (não encontrado = privado até 27/12 06:00).
 - vd051 YouTube ID EJECqflRBU0 (27/12 06:00).
+- vd056 (01/01/2027 06:00, teste BRUTO+EDIÇÃO onda traiçoeira): AGENDADO via vidIQ em 17/12 após "Pode, agenda pra 01/01" do dono — postId 0fed3490-93e1-4b9e-8155-903a516c8d1a, YouTube ID ZjhZFBR0RPo, capa imageId 7bf0bb85-6452-49da-befc-d9b8dab7eb4f. Privado até 01/01 06:00.
