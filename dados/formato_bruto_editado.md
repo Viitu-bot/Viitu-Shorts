@@ -38,3 +38,7 @@ Como o dono fazia na fase A (12/10–05/11, mediana 13,6 mil views): achava o br
   3. Construção gigante na China · 23 s · 1,7 mi · https://youtube.com/shorts/4ojMVJgg8DA
 - TikTok (baixável daqui): Ford GT chega ao posto e para todo mundo (@rootcars, BR, 28 s, 1,5 mi) https://www.tiktok.com/@rootcars/video/7711478834020781364
 - A busca do TikTok veio fraca pro nosso nicho (jogos, carros, memes); o YouTube achou mais coisa de "máquina/obra".
+
+## DECISÃO (dono 17/12): sem garimpo manual
+O dono NÃO vai procurar, baixar nem mandar bruto pro Drive. "Se não der pra fazer no formato que a gente quer, a gente não faz." Prazo: terminar os vídeos até 31/12.
+Caminho automático que sobra: (1) acervo livre achado pela nuvem (NASA/NOAA/Marinha/Archive/Commons) = F2 sem risco, usado nos slots F2 (vd055 corrente de retorno e os F2 de 01–04/01); (2) TikTok de terceiro baixado pelo yt-dlp SÓ se o dono disser "assumo o risco" (ainda não disse); (3) YouTube e Reddit ficam fora (a nuvem não baixa). Sem (2), o formato "bruto viral de terceiro" fica de fora e os slots seguem o plano de formatos já registrado.
