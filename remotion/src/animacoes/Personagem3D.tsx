@@ -14,7 +14,7 @@ export type Pose = Record<string, [number, number, number]>;
 
 // ROUPA por contexto (dono 01/12: "no vídeo são soldados então quero ele como soldado"): o personagem é SEMPRE o mesmo
 // (rosto, olhos grandes, barba, pele, cachos aparecendo) e só troca a roupa: 'padrao' (logo) · 'soldado' (tanquista).
-export type Roupa = 'padrao' | 'soldado' | 'fazendeiro' | 'operario' | 'instrutor' | 'jaleco' | 'piloto' | 'preso';
+export type Roupa = 'padrao' | 'soldado' | 'fazendeiro' | 'operario' | 'instrutor' | 'jaleco' | 'piloto' | 'preso' | 'japones' | 'livreiro';
 export const usePersonagem = (arquivo = 'pers_chibi.glb', altura = 1.6, cores = true, roupa: Roupa = 'padrao') => {
   const m = useModelo(arquivo);
   const [h] = useState(() => (arquivo ? delayRender('personagem', {timeoutInMilliseconds: 120000}) : 0));
@@ -39,6 +39,7 @@ export const usePersonagem = (arquivo = 'pers_chibi.glb', altura = 1.6, cores = 
 // (pele → morena · roupa clara → moletom preto · azul → calça preta · escuro → tênis branco). Boné sai (vira cabelo).
 const pintarLogo = (c: THREE.Group, roupa: Roupa = 'padrao') => {
   const sold = roupa === 'soldado', faz = roupa === 'fazendeiro', inst = roupa === 'instrutor', jal = roupa === 'jaleco', pil = roupa === 'piloto', pre = roupa === 'preso';
+  const jap = roupa === 'japones', liv = roupa === 'livreiro';   // vd053: soldado japonês de 1944 (farda cáqui) | o chefe que virou livreiro (terno marrom)
   const somas = [new THREE.Vector3(), new THREE.Vector3()], ns = [0, 0];
   c.traverse((o) => {                                               // centro de cada olho (esquerdo/direito) nas 2 malhas dos olhos
     const mm = o as THREE.Mesh;
@@ -82,17 +83,19 @@ const pintarLogo = (c: THREE.Group, roupa: Roupa = 'padrao') => {
       const lum = (r + g + b) / 3;
       if (!olhos) {
         if (r > g && g > b && r > 170 && r - b > 25 && lum > 150) { const f = lum / 215; r = 226 * f; g = 156 * f; b = 110 * f; }   // pele morena clara (dono 01/12: um pouco mais clara)
-        else if (cabeca) { r = 20; g = 18; b = 18; }                                                                                 // resto da cabeça (sob o boné) → cabelo preto
-        else if (b > r + 25) { if (pre) { r = 236; g = 108; b = 14; } else if (sold) { r = 74; g = 78; b = 50; } else if (faz) { r = 52; g = 82; b = 128; } else if (inst) { r = 181; g = 156; b = 108; } else { r = 22; g = 23; b = 30; } }   // inst: bermuda cáqui   // calça: preta | oliva | JEANS                            // azul → calça (preta | verde-oliva)
+        else if (cabeca) { if (liv) { r = 170; g = 170; b = 166; } else { r = 20; g = 18; b = 18; } }                                                                                 // resto da cabeça (sob o boné) → cabelo preto
+        else if (b > r + 25) { if (jap) { r = 118; g = 106; b = 70; } else if (liv) { r = 58; g = 58; b = 64; } else if (pre) { r = 236; g = 108; b = 14; } else if (sold) { r = 74; g = 78; b = 50; } else if (faz) { r = 52; g = 82; b = 128; } else if (inst) { r = 181; g = 156; b = 108; } else { r = 22; g = 23; b = 30; } }   // inst: bermuda cáqui   // calça: preta | oliva | JEANS                            // azul → calça (preta | verde-oliva)
         else if (lum > 190) {                                                                                                         // roupa clara → moletom preto | farda camuflada
-          if (sold) { const m = (i * 2654435761 >>> 0) % 3; [r, g, b] = m === 0 ? [96, 102, 62] : m === 1 ? [70, 76, 46] : [118, 110, 78]; }
+          if (jap) { const m = (i * 2654435761 >>> 0) % 3; [r, g, b] = m === 0 ? [146, 132, 88] : m === 1 ? [134, 121, 80] : [152, 139, 94]; }   // farda cáqui do exército japonês (foto de 1944)
+          else if (liv) { r = 104; g = 74; b = 50; }   // paletó marrom do livreiro
+          else if (sold) { const m = (i * 2654435761 >>> 0) % 3; [r, g, b] = m === 0 ? [96, 102, 62] : m === 1 ? [70, 76, 46] : [118, 110, 78]; }
           else if (faz) { const P = geo.getAttribute('position'); if (!geo.boundingBox) geo.computeBoundingBox(); const bx = geo.boundingBox!; const q = (Math.floor((P.getX(i) - bx.min.x) / (bx.max.x - bx.min.x + 1e-6) * 10) + Math.floor((P.getY(i) - bx.min.y) / (bx.max.y - bx.min.y + 1e-6) * 14)) & 1; [r, g, b] = q ? [178, 38, 34] : [92, 22, 20]; }   // camisa XADREZ
           else if (inst) { r = 30; g = 44; b = 92; }   // instrutor da piscina (vd044): camiseta azul-marinho
           else if (pre) { r = 244; g = 116; b = 16; }   // macacão laranja de presidiário (vd050)
           else if (jal || pil) { r = 238; g = 240; b = 244; }   // jaleco branco de laboratório (vd045) | camisa branca de piloto (vd049)
           else { r = 26; g = 27; b = 34; }
         }
-        else if (lum < 90) { if (sold || faz || inst) { r = 52; g = 40; b = 28; } else { r = 236; g = 236; b = 236; } }   // tênis branco | bota/coturno                          // escuro → tênis branco | coturno
+        else if (lum < 90) { if (liv) { r = 28; g = 26; b = 26; } else if (sold || faz || inst || jap) { r = 52; g = 40; b = 28; } else { r = 236; g = 236; b = 236; } }   // tênis branco | bota/coturno                          // escuro → tênis branco | coturno
       }
       cor[i * 3] = Math.pow(r / 255, 2.2); cor[i * 3 + 1] = Math.pow(g / 255, 2.2); cor[i * 3 + 2] = Math.pow(b / 255, 2.2);
     }
@@ -114,6 +117,7 @@ const prender = (osso: THREE.Bone, obj: THREE.Object3D) => {
 };
 const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao') => {
   const sold = roupa === 'soldado', faz = roupa === 'fazendeiro', oper = roupa === 'operario', inst = roupa === 'instrutor', pil = roupa === 'piloto';
+  const jap = roupa === 'japones', liv = roupa === 'livreiro';
   c.updateMatrixWorld(true);
   const ach = (n: string, sem = '#') => ossos.find((o) => o.name.includes(n) && !o.name.includes(sem));
   const cab = ach('Head', 'Nub') ?? ach('Head_'), topo = ach('HeadNub') ?? ach('HeadTop'), pesc = ach('Neck'), peito = ach('Spine2', 'Dummy') ?? ach('Spine1');
@@ -123,7 +127,7 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
   const H = pt.distanceTo(pc);                                     // altura da cabeça (m)
   const oe = ach('LeftArm'), od = ach('RightArm');
   const S = oe && od ? oe.getWorldPosition(new THREE.Vector3()).distanceTo(od.getWorldPosition(new THREE.Vector3())) : H;   // largura dos ombros (m)
-  const preto = new THREE.MeshStandardMaterial({color: '#141212', roughness: 0.85});
+  const preto = new THREE.MeshStandardMaterial({color: liv ? '#b4b4b0' : '#141212', roughness: 0.85});   // livreiro: cabelo e barba grisalhos (30 anos depois)
   // cabelo cacheado: caixa da cabeça medida nos vértices que o osso da cabeça move → cachos numa calota elipsoidal
   const cx0 = new THREE.Box3();
   const iCab = ossos.indexOf(cab);
@@ -150,7 +154,7 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     const th = u * Math.PI * 2, ph = Math.acos(1 - v * 1.12);                       // calota de cima + nuca
     const dir = new THREE.Vector3(Math.sin(ph) * Math.cos(th), Math.cos(ph), Math.sin(ph) * Math.sin(th));
     if (dir.z > 0.3 && dir.y < 0.75) continue;                       // testa e rosto livres
-    if ((sold || faz || oper || inst || pil) && dir.y > 0.25) continue;                               // soldado: o capacete cobre o alto, os cachos escapam nos lados e na nuca
+    if ((sold || faz || oper || inst || pil || jap) && dir.y > 0.25) continue;                               // soldado: o capacete cobre o alto, os cachos escapam nos lados e na nuca
     const m = new THREE.Mesh(cacho, preto);
     m.position.set(dir.x * tam.x * 0.47, dir.y * tam.y * 0.5, dir.z * tam.z * 0.55);
     m.scale.setScalar(0.8 + 0.4 * ((i * 7) % 5) / 4);
@@ -170,6 +174,33 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     });
     cap.position.set(cc.x, cc.y + tam.y * 0.06, cc.z - tam.z * 0.02);
     prender(cab, cap);
+  }
+  if (jap) {
+    // quepe de campanha japonês (foto de 1944): copa de pano cáqui ARREDONDADA e maior que os cachos (reclamação #45: nada quadrado
+    // na cabeça), aba curta de couro marrom e a estrela amarela na frente
+    const q = new THREE.Group();
+    const pano = new THREE.MeshStandardMaterial({color: '#8a7c52', roughness: 0.9});
+    const copa = new THREE.Mesh(new THREE.SphereGeometry(0.5, 26, 14, 0, Math.PI * 2, 0, Math.PI * 0.5), pano);
+    copa.scale.set(tam.x * 1.12, tam.y * 0.95, tam.z * 1.16); q.add(copa);
+    const faixa = new THREE.Mesh(new THREE.CylinderGeometry(tam.x * 0.565, tam.x * 0.57, tam.y * 0.12, 28, 1, true), pano);
+    faixa.scale.set(1, 1, 1.03); faixa.position.y = -tam.y * 0.04; q.add(faixa);
+    const aba = new THREE.Mesh(new THREE.CylinderGeometry(tam.x * 0.36, tam.x * 0.36, tam.y * 0.03, 20, 1, false, -Math.PI * 0.5, Math.PI), new THREE.MeshStandardMaterial({color: '#4a3220', roughness: 0.4}));
+    aba.position.set(0, -tam.y * 0.08, tam.z * 0.52); aba.scale.set(1.05, 1.2, 0.8); aba.rotation.x = 0.1; q.add(aba);
+    const forma = new THREE.Shape();
+    for (let i = 0; i < 10; i++) { const a = Math.PI / 2 + (i * Math.PI) / 5, rr = (i % 2 ? 0.42 : 1) * tam.x * 0.085; i ? forma.lineTo(Math.cos(a) * rr, Math.sin(a) * rr) : forma.moveTo(Math.cos(a) * rr, Math.sin(a) * rr); }
+    const estrela = new THREE.Mesh(new THREE.ShapeGeometry(forma), new THREE.MeshStandardMaterial({color: '#ffd23f', emissive: '#ffb000', emissiveIntensity: 0.25, side: THREE.DoubleSide}));
+    estrela.position.set(0, tam.y * 0.07, tam.z * 0.59); estrela.rotation.x = -0.25; q.add(estrela);
+    q.position.set(cc.x, cc.y + tam.y * 0.24, cc.z - tam.z * 0.02);
+    prender(cab, q);
+  }
+  if (liv) {
+    // óculos redondos de aro fino (o livreiro)
+    const ocu = new THREE.Group();
+    const aro = new THREE.MeshStandardMaterial({color: '#2a2016', roughness: 0.4, metalness: 0.3});
+    [-1, 1].forEach((sx) => { const a = new THREE.Mesh(new THREE.TorusGeometry(tam.x * 0.12, tam.x * 0.014, 8, 24), aro); a.position.set(sx * tam.x * 0.17, 0, 0); ocu.add(a); });
+    const ponte = new THREE.Mesh(new THREE.CylinderGeometry(tam.x * 0.012, tam.x * 0.012, tam.x * 0.1, 6), aro); ponte.rotation.z = Math.PI / 2; ocu.add(ponte);
+    ocu.position.set(cc.x, cc.y - tam.y * 0.15, cc.z + tam.z * 0.53); ocu.scale.setScalar(0.92);
+    prender(cab, ocu);
   }
   if (faz) {
     // chapéu de palha: aba larga + copa, cor de palha
@@ -271,7 +302,7 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     corrente.add(m);
   }
   corrente.position.set(bc.x, bb.max.y - bt.y * 0.04, bc.z);
-  if (!sold && !faz && !inst) prender(peito, corrente);
+  if (!sold && !faz && !inst && !jap && !liv) prender(peito, corrente);
   if (inst) {   // apito prateado pendurado num cordão
     const ap = new THREE.Group();
     const cord = new THREE.Mesh(new THREE.TorusGeometry(bt.x * 0.36, bt.x * 0.008, 6, 28), new THREE.MeshStandardMaterial({color: '#d8d8d8'}));
@@ -290,7 +321,7 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     const n = new THREE.Mesh(new THREE.CircleGeometry(bt.x * r * 0.75, 16), branco); n.position.set(bt.x * x * 0.75, bt.x * y * 0.75, 0.002); est.add(n);
   });
   est.position.set(bc.x - bt.x * 0.05, bc.y + bt.y * 0.05, bb.max.z + 0.004);
-  if (sold || faz || inst) { est.scale.setScalar(0.5); est.position.set(bc.x + bt.x * 0.22, bc.y + bt.y * 0.2, bb.max.z + 0.004); }   // patch da lua no peito da farda
+  if (sold || faz || inst || jap || liv) { est.scale.setScalar(0.5); est.position.set(bc.x + bt.x * 0.22, bc.y + bt.y * 0.2, bb.max.z + 0.004); }   // patch da lua no peito da farda
   prender(peito, est);
 };
 
@@ -307,7 +338,7 @@ export const posar = (p: NonNullable<ReturnType<typeof usePersonagem>>, pose: Po
 export const Personagem3D: React.FC<{fase: string; dur: number; eventos: Record<string, number>}> = ({eventos}) => {
   const {width, height} = useVideoConfig();
   const {tex, pronto, h} = useTexturas(['ceu_nuvens_hdri', 'asphalt_02_diff']);
-  const a = usePersonagem('pers_chibi.glb', 1.6, !eventos.cru, eventos.sold ? 'soldado' : eventos.faz ? 'fazendeiro' : 'padrao');
+  const a = usePersonagem('pers_chibi.glb', 1.6, !eventos.cru, eventos.sold ? 'soldado' : eventos.faz ? 'fazendeiro' : eventos.jap ? 'japones' : eventos.liv ? 'livreiro' : 'padrao');
   const ang = (eventos.ang ?? 0) / 100, ax = eventos.ax ?? 2;
   const v = (k: number): [number, number, number] => [ax === 0 ? k : 0, ax === 1 ? k : 0, ax === 2 ? k : 0];
   if (a) posar(a, {'LeftArm': v(ang), 'RightArm': v(-ang)});
