@@ -14,3 +14,7 @@ trena.glb — "Tape Measure", Exact (Sketchfab, CC BY 4.0)
 - cavalo.glb — "Horse Rigged(Game Ready)" by abhayexe — Sketchfab bc64f4ff7966474ca9bacd42fa73a754 — CC BY 4.0 (crédito na descrição). Usado no vd045 (soro do cavalo).
 - submarino.glb — "Type VII D U-boat" by martyn169 — Sketchfab da8cc9fafbb7440d9b9203349302eb35 — CC BY 4.0 (https://sketchfab.com/3d-models/da8cc9fafbb7440d9b9203349302eb35) — vd046
 - f16.glb — "F-16 jet", rickslash (Sketchfab, CC BY 4.0, https://sketchfab.com/3d-models/f-16-jet-69c32a15b8e24d6ebf276b76dde3ab95). Crédito: "Modelo 3D F-16: rickslash (CC BY)".
+- palmeiras.glb — "Palm Trees", yadrogames (Sketchfab 55690379305145488e20afb05fc687e6, CC BY 4.0) — vd053
+- plantas.glb — "Low Poly Jungle Plant Package", PerfectioNH3 (Sketchfab e1c0f45bd6a44fd7b554339740d97768, CC BY 4.0) — vd053
+- arisaka.glb — "Low-Poly Arisaka Type 99", TastyTony (Sketchfab 08a6005e99dc476fb91897260769d5b7, CC BY 4.0) — vd053
+- vaca_a.glb — "Low Poly Cow", kenchoo (Sketchfab db348b9230764659b33c1f6e764c4359, CC BY 4.0) — vd053

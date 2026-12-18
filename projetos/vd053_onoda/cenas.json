@@ -1,0 +1,554 @@
+{
+ "_versao": "v1 18/12: F3 história de pessoa — fotos reais do Onoda (domínio público) + filme da rendição 1945 + gado Nelore (Pexels) + 3D onodatoy3d (personagem do canal no papel dele); CTA pergunta; loop 3D na selva do gancho; reclamações #43 #44 #45 aplicadas",
+ "formato": "recorde_historia",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "29",
+  "anos",
+  "guerra",
+  "selva",
+  "ordem",
+  "Panfleto",
+  "Truque",
+  "chefe",
+  "livreiro",
+  "1974",
+  "gado",
+  "Mato"
+ ],
+ "musica": "jogo_antigo/misterio/castelo_assombrado_wolfgang.mp3",
+ "cta": {
+  "em": "fim",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "sujeito": {
+  "nome": "Hiroo Onoda",
+  "tipo": "pessoa"
+ },
+ "revisao_pt_ok": "revisão manual do Claude (18/12): texto sem erro de português; dono pediu produção automática",
+ "excecao_dono": {
+  "teste_formatos": "F3 história de pessoa 20–25 s (dono 15/12)",
+  "3d_intercalado": "não existe vídeo livre do Onoda na selva; fotos reais dele + o personagem do canal no papel dele (R23)",
+  "loop_visual": "último clipe = a mesma selva real do gancho, outro trecho"
+ },
+ "cenas": [
+  {
+   "em": "Esse",
+   "clipe": "pexels_31447876.mp4",
+   "inicio": 0.3,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.35
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "mistério",
+   "_funcao": "REAL: a selva fechada das Filipinas, a câmera procurando no meio do mato (o soldado está escondido ali)",
+   "_enquadramento": "AÇÃO: a câmera varrendo a selva (centro = o mato)",
+   "foley": "floresta_dia",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3",
+     "db": -11,
+     "dur": 1.2,
+     "desc": "boots footsteps on dirt",
+     "em": "Esse",
+     "no_clipe": 0.6
+    }
+   ]
+  },
+  {
+   "em": "lutou",
+   "animacao": {
+    "nome": "onodatoy3d",
+    "fase": "selva",
+    "eventos": {
+     "mira": "29"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3",
+      "db": -11,
+      "dur": 1.2,
+      "desc": "boots footsteps on dirt",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/trava_metal_solta.mp3",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a metal latch clicking",
+      "evento": "mira"
+     }
+    ]
+   },
+   "clipe": "pexels_39522542.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "3D: o personagem do canal no papel do Onoda, mirando o fuzil no meio da selva; câmera chegando; contador 0→29 ANOS no '29'",
+   "_enquadramento": "AÇÃO: o soldado mirando na selva (centro = o soldado)",
+   "foley": "floresta_dia",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "contador": {
+    "ate": 29,
+    "em": "29",
+    "ate_palavra": "anos"
+   }
+  },
+  {
+   "em": "numa",
+   "clipe": "commons_President_Marcos_and_Hiroo_Onoda.jpg",
+   "inicio": 0,
+   "alvo": [
+    0.8,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "incredulidade",
+   "_funcao": "FOTO REAL 1974: o Onoda de verdade entregando a espada (a guerra já tinha acabado)",
+   "_enquadramento": "ROSTO: o Onoda real de quepe (centro = o Onoda)",
+   "foley": "escritorio",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/obturador.mp3",
+     "db": -10,
+     "dur": 0.6,
+     "desc": "a camera shutter",
+     "em": "numa",
+     "no_clipe": 0.3
+    }
+   ],
+   "_sujeito": true,
+   "baixa_res_ok": "fotos reais de 1944/1974 (domínio público): únicas imagens livres do Onoda, conferidas quadro a quadro"
+  },
+  {
+   "em": "O Japão",
+   "clipe": "pexels_34181253.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "prova",
+   "_funcao": "a bandeira do Japão: o país que se rendeu em 1945",
+   "_enquadramento": "AÇÃO: a bandeira do Japão balançando (centro = a bandeira)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+     "db": -9,
+     "dur": 0.7,
+     "desc": "a deep whoosh",
+     "em": "O",
+     "no_clipe": 1.3
+    }
+   ]
+  },
+  {
+   "em": "ele",
+   "animacao": {
+    "nome": "onodatoy3d",
+    "fase": "patrulha",
+    "eventos": {
+     "b1": "Filipinas."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3",
+      "db": -11,
+      "dur": 1.2,
+      "desc": "boots footsteps on dirt",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_39522542.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "teimosia",
+   "_funcao": "3D: o Onoda patrulhando a selva com o fuzil; balão FILIPINAS",
+   "_enquadramento": "AÇÃO: o soldado andando na selva (centro = o soldado)",
+   "foley": "floresta_dia",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "A ordem:",
+   "clipe": "commons_Hiroo_Onoda_young.jpg",
+   "inicio": 0,
+   "alvo": [
+    0.5,
+    0.38
+   ],
+   "zoom": [
+    1.05,
+    1.22
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "seriedade",
+   "_funcao": "FOTO REAL 1944: o jovem oficial Onoda, que recebeu a ordem de nunca se render",
+   "_enquadramento": "ROSTO: o Onoda jovem de quepe (centro = o rosto)",
+   "foley": "escritorio",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/obturador.mp3",
+     "db": -10,
+     "dur": 0.6,
+     "desc": "a camera shutter",
+     "em": "A",
+     "no_clipe": 0.3
+    }
+   ],
+   "_sujeito": true,
+   "baixa_res_ok": "fotos reais de 1944/1974 (domínio público): únicas imagens livres do Onoda, conferidas quadro a quadro",
+   "suave_ok": "fotos reais de 1944/1974 (domínio público): únicas imagens livres do Onoda, conferidas quadro a quadro"
+  },
+  {
+   "em": "Panfleto",
+   "animacao": {
+    "nome": "onodatoy3d",
+    "fase": "panfleto",
+    "eventos": {
+     "b1": "acabou?",
+     "b2": "Truque"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_sheet_of_paper_being_torn_in_half_quickly.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "paper being torn",
+      "evento": "b2"
+     }
+    ],
+    "cortes": [
+     {
+      "em": "Truque",
+      "zoom": 1.15,
+      "foco": [
+       0.5,
+       0.45
+      ]
+     }
+    ]
+   },
+   "clipe": "pexels_39522542.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "humor",
+   "_funcao": "3D: panfletos A GUERRA ACABOU caem; ele pega, lê e RASGA no 'Truque' (balão TRUQUE!)",
+   "_enquadramento": "AÇÃO: o soldado rasgando o panfleto (centro = o panfleto)",
+   "foley": "floresta_dia",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "o soldado pega o panfleto e rasga"
+  },
+  {
+   "em": "Mas",
+   "animacao": {
+    "nome": "onodatoy3d",
+    "fase": "marcas",
+    "eventos": {
+     "b1": "porém:"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a dry knock on wood",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_39522542.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "tempo",
+   "_funcao": "3D: o tronco cheio de risquinhos, um por mês, e o ano correndo 1945→1973",
+   "_enquadramento": "AÇÃO: o soldado riscando o tronco (centro = os risquinhos)",
+   "foley": "floresta_dia",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "só",
+   "animacao": {
+    "nome": "onodatoy3d",
+    "fase": "livraria",
+    "eventos": {
+     "b1": "chefe"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_39522542.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D: o antigo chefe, grisalho de óculos, na livraria dele (balão O CHEFE)",
+   "_enquadramento": "AÇÃO: o chefe arrumando os livros (centro = o chefe)",
+   "foley": "escritorio",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false
+  },
+  {
+   "em": "O chefe",
+   "animacao": {
+    "nome": "onodatoy3d",
+    "fase": "chefe",
+    "eventos": {
+     "b1": "livreiro,",
+     "b2": "1974"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3",
+      "db": -11,
+      "dur": 1.2,
+      "desc": "boots footsteps on dirt",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a fast whoosh",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "pexels_39522542.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "ironia",
+   "_funcao": "3D: o chefe livreiro atravessa a selva com os livros e a ORDEM na mão; balões LIVREIRO → 1974",
+   "_enquadramento": "AÇÃO: o chefe andando na selva com a ordem (centro = o chefe)",
+   "foley": "floresta_dia",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false
+  },
+  {
+   "em": "mandar",
+   "animacao": {
+    "nome": "onodatoy3d",
+    "fase": "encontro",
+    "eventos": {
+     "b1": "parar."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_wooden_rifle_dropping_onto_soft_jungle_dirt_with_a_d.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "a rifle dropping on dirt",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_39522542.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "PAYOFF",
+   "_sensacao": "alívio",
+   "_funcao": "3D: o chefe mostra a ordem PODE PARAR e o Onoda larga o fuzil no chão no 'parar' (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: o soldado largando o fuzil (centro = os dois)",
+   "foley": "floresta_dia",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "o chefe mostra a ordem e o fuzil cai"
+  },
+  {
+   "em": "Depois,",
+   "clipe": "pexels_39522542.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "PAYOFF",
+   "_sensacao": "virada",
+   "_funcao": "o gado Nelore no pasto brasileiro: ele virou fazendeiro no Mato Grosso do Sul",
+   "_enquadramento": "AÇÃO: o gado andando no pasto (centro = o gado)",
+   "foley": "fazenda",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+     "db": -9,
+     "dur": 0.7,
+     "desc": "a deep whoosh",
+     "em": "Depois,",
+     "no_clipe": 1.3
+    }
+   ]
+  },
+  {
+   "em": "Você",
+   "animacao": {
+    "nome": "onodatoy3d",
+    "fase": "fazenda",
+    "eventos": {
+     "b1": "anos?"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pexels_39522542.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "CTA",
+   "_sensacao": "dúvida",
+   "_funcao": "3D: o Onoda fazendeiro de chapéu, gado atrás, dá de ombros; balão 29 ANOS? (CTA pergunta)",
+   "_enquadramento": "AÇÃO: o fazendeiro dando de ombros (centro = o fazendeiro)",
+   "foley": "fazenda",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Comenta",
+   "clipe": "pexels_31447876.mp4",
+   "inicio": 4.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.35
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "loop",
+   "_funcao": "LOOP REAL: a mesma selva do gancho, outro trecho da câmera — emenda no 'Esse soldado'",
+   "_enquadramento": "AÇÃO: a câmera varrendo a selva (centro = o mato)",
+   "foley": "floresta_dia",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+     "db": -9,
+     "dur": 0.7,
+     "desc": "a deep whoosh",
+     "em": "Comenta",
+     "no_clipe": 4.3
+    }
+   ]
+  }
+ ],
+ "creditos_descricao": "Fotos do Hiroo Onoda (1944 e 1974): domínio público, Wikimedia Commons (Palácio Malacañang). Vídeos (Pexels): Syed Imtiaz, Jr Sardo, Dr. Mohammad Hoque. Modelos 3D (CC BY): \"Palm Trees\" by yadrogames, \"Low Poly Jungle Plant Package\" by PerfectioNH3, \"Low-Poly Arisaka Type 99\" by TastyTony, \"Low Poly Cow\" by kenchoo, \"Mini Chibi Kid\" by joaobaltieri. Música: \"Castelo assombrado\" Wolfgang_ (CC0). Sons: ElevenLabs."
+}

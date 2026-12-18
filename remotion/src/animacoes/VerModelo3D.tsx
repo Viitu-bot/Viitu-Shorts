@@ -4,7 +4,7 @@ import {ThreeCanvas} from '@remotion/three';
 import {Ambiente, Camera, Liberar, useModelo, useTexturas} from './comum3d';
 
 // Teste: mostra um modelo de public/modelos (eventos.m = índice da lista), enquadrado pelo tamanho; eventos.ang = giro (graus)
-const LISTA = ['plantas.glb', 'palmeiras.glb', 'arisaka.glb', 'vaca_a.glb', 'vaca_b.glb', 'pers_casual.glb'];
+const LISTA = ['plantas.glb', 'palmeiras.glb', 'arisaka.glb', 'vaca_a.glb',  'pers_casual.glb'];
 export const VerModelo3D: React.FC<{fase: string; dur: number; eventos: Record<string, number>}> = ({eventos}) => {
   const {width, height} = useVideoConfig();
   const {tex, pronto, h} = useTexturas(['ceu_nuvens_hdri']);

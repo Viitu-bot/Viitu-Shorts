@@ -198,7 +198,7 @@ export const OnodaToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     const z = z0 + (z1 - z0) * kk;
     cam = [0.45 + balanco * 8, 1.05 + balanco * 3, z]; alvo = [0.05, 0.95, 0];
     oRot = 0.6; rif = RIF_MIRA; oPose = {...MIRA, 'Spine': [0.12, 0, 0], 'LeftUpLeg': [-0.35, 0, 0.05], 'LeftLeg ': [0.55, 0, 0], 'RightUpLeg': [0.15, 0, -0.05]};
-    if (!loop) baloes.push({txt: '29 ANOS', f0: e('b1', 30), w: V(-0.7, 2.1, 0), cor: 'v', tam: 1.55});
+    if (!loop && eventos.b1 !== undefined) baloes.push({txt: '29 ANOS', f0: e('b1', 30), w: V(-0.7, 2.1, 0), cor: 'v', tam: 1.55});
   } else if (fase === 'patrulha') {
     // ele anda pela selva (da esquerda pra direita), câmera de lado acompanhando; palmeiras passam na frente
     const x = -2.2 + T * 1.25;
