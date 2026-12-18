@@ -39,21 +39,21 @@ def tres(em, fase, ev, sfx, parte, sens, func, enq, cortes=None, **kw):
 STEP = (F + "gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3", -11, 1.2, "boots footsteps on dirt")
 TEAR = (F + "gen_a_sheet_of_paper_being_torn_in_half_quickly.mp3", -9, 1.2, "paper being torn")
 DROP = (F + "gen_a_wooden_rifle_dropping_onto_soft_jungle_dirt_with_a_d.mp3", -9, 1.2, "a rifle dropping on dirt")
-KNOCK = (F + "batida_seca_madeira.mp3", -10, 0.6, "a dry knock on wood")
+KNOCK = (F + "gen_a_knife_scratching_a_notch_into_tree_bark.mp3", -10, 0.8, "scratching wood")
 CLICK = (F + "obturador.mp3", -10, 0.6, "a camera shutter")
 RISE = (T + "whoosh_rapido.mp3", -10, 0.6, "a fast whoosh")
-COCK = (F + "trava_metal_solta.mp3", -10, 0.6, "a metal latch clicking")
+COCK = (F + "gen_a_rifle_bolt_being_cocked_metallic_click_clack.mp3", -10, 0.8, "a rifle bolt being cocked")
 BR = "fotos reais de 1944/1974 (domínio público): únicas imagens livres do Onoda, conferidas quadro a quadro"
 FILME = "filme real de 1945 do Arquivo Nacional dos EUA (domínio público): único registro livre da rendição, conferido quadro a quadro"
 
 cenas = [
     real("Esse", "pexels_31447876.mp4", 0.3, [0.5, 0.5], [1.15, 1.35], "GANCHO", "mistério", "REAL: a selva fechada das Filipinas, a câmera procurando no meio do mato (o soldado está escondido ali)", "AÇÃO: a câmera varrendo a selva (centro = o mato)", foley="floresta_dia", sfx=STEP),
-    tres("lutou", "selva", {"mira": "29"}, [sx(STEP, None), sx(COCK, None, ev="mira")], "GANCHO", "espanto", "3D: o personagem do canal no papel do Onoda, mirando o fuzil no meio da selva; câmera chegando; contador 0→29 ANOS no '29'", "AÇÃO: o soldado mirando na selva (centro = o soldado)", contador={"ate": 29, "em": "29", "ate_palavra": "anos"}),
-    real("numa", "commons_President_Marcos_and_Hiroo_Onoda.jpg", 0, [0.8, 0.35], [1.0, 1.18], "GANCHO", "incredulidade", "FOTO REAL 1974: o Onoda de verdade entregando a espada (a guerra já tinha acabado)", "ROSTO: o Onoda real de quepe (centro = o Onoda)", foley="escritorio", sfx=CLICK, _sujeito=True, baixa_res_ok=BR),
+    tres("lutou", "selva", {"mira": "29"}, [sx(STEP, None), sx(COCK, None, ev="mira")], "GANCHO", "espanto", "3D: o personagem do canal no papel do Onoda, mirando o fuzil no meio da selva; câmera chegando; contador 0→29 ANOS no '29'", "AÇÃO: o soldado mirando na selva (centro = o soldado)", contador={"ate": 29, "em": "29", "ate_palavra": "anos", "sufixo": " ANOS"}),
+    real("numa", "commons_President_Marcos_and_Hiroo_Onoda.jpg", 0, [0.8, 0.35], [1.0, 1.18], "GANCHO", "incredulidade", "FOTO REAL 1974: o Onoda de verdade entregando a espada (a guerra já tinha acabado)", "ROSTO: o Onoda real de quepe (centro = o Onoda)", foley="escritorio", sfx=QW, _sujeito=True, baixa_res_ok=BR, foco=[0.82, 0.3]),
     real("O Japão", "pexels_34181253.mp4", 1.0, [0.5, 0.45], [1.0, 1.15], "INÍCIO", "prova", "a bandeira do Japão: o país que se rendeu em 1945", "AÇÃO: a bandeira do Japão balançando (centro = a bandeira)", foley="vento_alto", sfx=W),
     tres("ele", "patrulha", {"b1": "Filipinas."}, [sx(STEP, None), sx(QW, None, ev="b1")], "INÍCIO", "teimosia", "3D: o Onoda patrulhando a selva com o fuzil; balão FILIPINAS", "AÇÃO: o soldado andando na selva (centro = o soldado)"),
-    real("A ordem:", "commons_Hiroo_Onoda_young.jpg", 0, [0.5, 0.38], [1.05, 1.22], "INÍCIO", "seriedade", "FOTO REAL 1944: o jovem oficial Onoda, que recebeu a ordem de nunca se render", "ROSTO: o Onoda jovem de quepe (centro = o rosto)", foley="escritorio", sfx=CLICK, _sujeito=True, baixa_res_ok=BR, suave_ok=BR),
-    tres("Panfleto", "panfleto", {"b1": "acabou?", "b2": "Truque"}, [sx(W, None), sx(QW, None, ev="b1"), sx(TEAR, None, ev="b2")], "MEIO", "humor", "3D: panfletos A GUERRA ACABOU caem; ele pega, lê e RASGA no 'Truque' (balão TRUQUE!)", "AÇÃO: o soldado rasgando o panfleto (centro = o panfleto)", acao_continua="o soldado pega o panfleto e rasga", cortes=[{"em": "Truque", "zoom": 1.15, "foco": [0.5, 0.45]}]),
+    real("A ordem:", "commons_Hiroo_Onoda_young.jpg", 0, [0.5, 0.38], [1.05, 1.22], "INÍCIO", "seriedade", "FOTO REAL 1944: o jovem oficial Onoda, que recebeu a ordem de nunca se render", "ROSTO: o Onoda jovem de quepe (centro = o rosto)", foley="escritorio", sfx=QW, _sujeito=True, baixa_res_ok=BR, suave_ok=BR, foco=[0.5, 0.4]),
+    tres("Panfleto", "panfleto", {"b1": "acabou?", "b2": "Truque"}, [sx(W, None), sx(QW, None, ev="b1"), sx(TEAR, None, ev="b2")], "MEIO", "humor", "3D: panfletos A GUERRA ACABOU caem; ele pega, lê e RASGA no 'Truque' (balão TRUQUE!)", "AÇÃO: o soldado rasgando o panfleto (centro = o panfleto)", acao_continua="o soldado pega o panfleto e rasga"),
     tres("Mas", "marcas", {"b1": "porém:"}, [sx(W, None), sx(KNOCK, None, ev="b1")], "MEIO", "tempo", "3D: o tronco cheio de risquinhos, um por mês, e o ano correndo 1945→1973", "AÇÃO: o soldado riscando o tronco (centro = os risquinhos)"),
     tres("só", "livraria", {"b1": "chefe"}, [sx(W, None), sx(QW, None, ev="b1")], "MEIO", "curiosidade", "3D: o antigo chefe, grisalho de óculos, na livraria dele (balão O CHEFE)", "AÇÃO: o chefe arrumando os livros (centro = o chefe)", foley="escritorio", _sujeito=False),
     tres("O chefe", "chefe", {"b1": "livreiro,", "b2": "1974"}, [sx(STEP, None), sx(QW, None, ev="b1"), sx(RISE, None, ev="b2")], "MEIO", "ironia", "3D: o chefe livreiro atravessa a selva com os livros e a ORDEM na mão; balões LIVREIRO → 1974", "AÇÃO: o chefe andando na selva com a ordem (centro = o chefe)", _sujeito=False),
@@ -66,7 +66,7 @@ cfg = {"_versao": "v1 18/12: F3 história de pessoa — fotos reais do Onoda (do
        "formato": "recorde_historia", "impacto_em": ["Mas tem"],
        "destaques": ["29", "anos", "guerra", "selva", "ordem", "Panfleto", "Truque", "chefe", "livreiro", "1974", "gado", "Mato"],
        "musica": "jogo_antigo/misterio/castelo_assombrado_wolfgang.mp3",
-       "cta": {"em": "fim", "texto": "💬 COMENTA"}, "cta_tipo": "pergunta",
+       "cta": {"em": "ordem por", "texto": "💬 COMENTA"}, "cta_tipo": "pergunta",
        "sujeito": {"nome": "Hiroo Onoda", "tipo": "pessoa"},
        "revisao_pt_ok": "revisão manual do Claude (18/12): texto sem erro de português; dono pediu produção automática",
        "excecao_dono": {"teste_formatos": "F3 história de pessoa 20–25 s (dono 15/12)",

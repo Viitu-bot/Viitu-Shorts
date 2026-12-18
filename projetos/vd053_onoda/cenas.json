@@ -20,7 +20,7 @@
  ],
  "musica": "jogo_antigo/misterio/castelo_assombrado_wolfgang.mp3",
  "cta": {
-  "em": "fim",
+  "em": "ordem por",
   "texto": "💬 COMENTA"
  },
  "cta_tipo": "pergunta",
@@ -82,10 +82,10 @@
       "em": null
      },
      {
-      "arquivo": "biblioteca_sfx/03_foley_textura/trava_metal_solta.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_rifle_bolt_being_cocked_metallic_click_clack.mp3",
       "db": -10,
-      "dur": 0.6,
-      "desc": "a metal latch clicking",
+      "dur": 0.8,
+      "desc": "a rifle bolt being cocked",
       "evento": "mira"
      }
     ]
@@ -104,7 +104,8 @@
    "contador": {
     "ate": 29,
     "em": "29",
-    "ate_palavra": "anos"
+    "ate_palavra": "anos",
+    "sufixo": " ANOS"
    }
   },
   {
@@ -128,16 +129,20 @@
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/obturador.mp3",
-     "db": -10,
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+     "db": -9,
      "dur": 0.6,
-     "desc": "a camera shutter",
+     "desc": "a quick whoosh",
      "em": "numa",
      "no_clipe": 0.3
     }
    ],
    "_sujeito": true,
-   "baixa_res_ok": "fotos reais de 1944/1974 (domínio público): únicas imagens livres do Onoda, conferidas quadro a quadro"
+   "baixa_res_ok": "fotos reais de 1944/1974 (domínio público): únicas imagens livres do Onoda, conferidas quadro a quadro",
+   "foco": [
+    0.82,
+    0.3
+   ]
   },
   {
    "em": "O Japão",
@@ -227,17 +232,21 @@
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/obturador.mp3",
-     "db": -10,
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+     "db": -9,
      "dur": 0.6,
-     "desc": "a camera shutter",
+     "desc": "a quick whoosh",
      "em": "A",
      "no_clipe": 0.3
     }
    ],
    "_sujeito": true,
    "baixa_res_ok": "fotos reais de 1944/1974 (domínio público): únicas imagens livres do Onoda, conferidas quadro a quadro",
-   "suave_ok": "fotos reais de 1944/1974 (domínio público): únicas imagens livres do Onoda, conferidas quadro a quadro"
+   "suave_ok": "fotos reais de 1944/1974 (domínio público): únicas imagens livres do Onoda, conferidas quadro a quadro",
+   "foco": [
+    0.5,
+    0.4
+   ]
   },
   {
    "em": "Panfleto",
@@ -269,16 +278,6 @@
       "dur": 1.2,
       "desc": "paper being torn",
       "evento": "b2"
-     }
-    ],
-    "cortes": [
-     {
-      "em": "Truque",
-      "zoom": 1.15,
-      "foco": [
-       0.5,
-       0.45
-      ]
      }
     ]
    },
@@ -312,10 +311,10 @@
       "em": null
      },
      {
-      "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_knife_scratching_a_notch_into_tree_bark.mp3",
       "db": -10,
-      "dur": 0.6,
-      "desc": "a dry knock on wood",
+      "dur": 0.8,
+      "desc": "scratching wood",
       "evento": "b1"
      }
     ]

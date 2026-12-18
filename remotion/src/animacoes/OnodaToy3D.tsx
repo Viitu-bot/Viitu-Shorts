@@ -196,16 +196,16 @@ export const OnodaToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     const z0 = loop ? 10.5 : 7.6, z1 = loop ? 7.6 : 4.6;
     const kk = interpolate(f, [0, dur], [0, 1], {...cl, easing: loop ? Easing.in(Easing.quad) : Easing.out(Easing.cubic)});
     const z = z0 + (z1 - z0) * kk;
-    cam = [0.45 + balanco * 8, 1.05 + balanco * 3, z]; alvo = [0.05, 0.95, 0];
+    cam = [0.45 + balanco * 8, 1.15 + balanco * 3, z]; alvo = [0.05, 1.35, 0];
     oRot = 0.6; rif = RIF_MIRA; oPose = {...MIRA, 'Spine': [0.12, 0, 0], 'LeftUpLeg': [-0.35, 0, 0.05], 'LeftLeg ': [0.55, 0, 0], 'RightUpLeg': [0.15, 0, -0.05]};
     if (!loop && eventos.b1 !== undefined) baloes.push({txt: '29 ANOS', f0: e('b1', 30), w: V(-0.7, 2.1, 0), cor: 'v', tam: 1.55});
   } else if (fase === 'patrulha') {
     // ele anda pela selva (da esquerda pra direita), câmera de lado acompanhando; palmeiras passam na frente
-    const x = -2.2 + T * 1.25;
-    oPos = [x, 0, 0]; oRot = Math.PI / 2;
-    oPose = {...PORTA, ...passo(9.5), 'Head': [0, -0.35, 0]}; rif = RIF_PORTA;
-    cam = [x + 0.8 + balanco * 6, 1.05, 4.9]; alvo = [x + 0.35, 0.85, 0];
-    baloes.push({txt: 'FILIPINAS', f0: e('b1', 25), w: V(x, 2.15, 0), cor: 'a', tam: 1.35});
+    const x = -1.5 + T * 0.85, zp = -1.0 + T * 0.75;
+    oPos = [x, 0, zp]; oRot = 0.8;
+    oPose = {...PORTA, ...passo(9.5), 'Head': [0, -0.2, 0]}; rif = RIF_PORTA;
+    cam = [x + 0.7 + balanco * 6, 1.15, zp + 5.6]; alvo = [x + 0.1, 0.9, zp];
+    baloes.push({txt: 'FILIPINAS', f0: e('b1', 25), w: V(x, 2.15, zp), cor: 'a', tam: 1.35});
   } else if (fase === 'panfleto') {
     // panfletos caindo entre as palmeiras; ele olha pra cima, pega um no b1 e rasga no b2
     const fP = e('b1', 18), fR = e('b2', 38);
@@ -222,8 +222,8 @@ export const OnodaToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     // o panfleto que ele pega: desce até as mãos e fica na frente do peito; rasga em dois
     const yP = interpolate(f, [0, fP], [3.2, 0.5], {...cl, easing: Easing.in(Easing.quad)});
     papel = {p: [0.05 + Math.sin(f * 0.25) * 0.15 * (1 - pega), yP, 0.55], r: [-0.1 + Math.sin(f * 0.3) * 0.5 * (1 - pega), 0.25, Math.sin(f * 0.2) * 0.4 * (1 - pega)], s: 0.42, rasga, tex: panfletoTex};
-    const zc = interpolate(f, [0, fP, dur], [5.2, 3.6, 3.2], suave);
-    cam = [0.5 + balanco * 5, interpolate(f, [0, fP], [1.5, 1.05], suave), zc]; alvo = [0.05, interpolate(f, [0, fP], [1.6, 0.95], suave), 0];
+    const zc = interpolate(f, [0, fP, dur], [5.4, 4.5, 4.1], suave);
+    cam = [0.5 + balanco * 5, interpolate(f, [0, fP], [1.35, 1.15], suave), zc]; alvo = [0.05, interpolate(f, [0, fP], [1.35, 1.05], suave), 0];
     baloes.push({txt: 'TRUQUE!', f0: fR + 1, w: V(-0.55, 1.9, 0.2), cor: 'v', tam: 1.6});
   } else if (fase === 'marcas') {
     // o tronco com os risquinhos: 29 anos de dias contados; o ano corre na placa
@@ -261,8 +261,8 @@ export const OnodaToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     oPose = {'RightArm': [-1.0 * ct - 0.1, -0.6 * ct, -0.4 - 0.4 * ct], 'RightForeArm': [0, -2.1 * ct, 0], 'LeftArm': [-0.1, 0, 0.9], 'Head': [0.05, 0, 0]};
     const cai = interpolate(f, [fC, fC + 10], [0, 1], {...cl, easing: Easing.in(Easing.quad)});
     if (f < fC) rif = RIF_PORTA; else fz = {p: [0.85 + cai * 0.35, 0.5 - cai * 0.44, 0.35], r: [0, 0.4, 0.75 - cai * 0.75]};
-    cam = [0.05, 1.2, 8.2 - k * 0.6]; alvo = [0.05, 1.0, 0];
-    baloes.push({txt: 'PODE PARAR', f0: fC + 1, w: V(0, 2.05, 0), cor: 'g', tam: 1.4});
+    cam = [0.05, 1.1, 6.9 - k * 0.5]; alvo = [0.05, 1.2, 0];
+    baloes.push({txt: 'PODE PARAR', f0: fC + 1, w: V(-0.45, 1.55, 0.3), cor: 'g', tam: 1.3});
   } else if (fazenda) {
     // pasto do Mato Grosso do Sul: o Onoda fazendeiro na cerca, gado pastando; no b1 dá de ombros
     const fO = e('b1', 30);

@@ -1,0 +1,41 @@
+# Decupagem vd053_onoda — formato recorde_historia — música jogo_antigo/misterio/castelo_assombrado_wolfgang.mp3
+1. 0.0-0.7s [GANCHO] "Esse" — pexels_31447876.mp4 @0.3s — REAL: a selva fechada das Filipinas, a câmera procurando no meio do mato (o soldado está escondido ali) — sons: ['gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 @0.6s']
+2. 0.7-1.9s [GANCHO] "lutou" — 3D onodatoy3d — 3D: o personagem do canal no papel do Onoda, mirando o fuzil no meio da selva; câmera chegando; contador 0→29 ANOS no '29' — sons: ['biblioteca_sfx/03_foley_textura/gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_rifle_bolt_being_cocked_metallic_click_clack.mp3']
+3. 1.9-3.3s [GANCHO] "numa" — commons_President_Marcos_and @0s — FOTO REAL 1974: o Onoda de verdade entregando a espada (a guerra já tinha acabado) — sons: ['cc0_whoosh_fs-683101-quick-woosh.ogg @0.3s']
+4. 3.3-5.8s [INÍCIO] "O Japão" — pexels_34181253.mp4 @1.0s — a bandeira do Japão: o país que se rendeu em 1945 — sons: ['whoosh_grave.mp3 @1.3s']
+5. 5.8-7.5s [INÍCIO] "ele" — 3D onodatoy3d — 3D: o Onoda patrulhando a selva com o fuzil; balão FILIPINAS — sons: ['biblioteca_sfx/03_foley_textura/gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg']
+6. 7.5-9.1s [INÍCIO] "A ordem:" — commons_Hiroo_Onoda_young.jp @0s — FOTO REAL 1944: o jovem oficial Onoda, que recebeu a ordem de nunca se render — sons: ['cc0_whoosh_fs-683101-quick-woosh.ogg @0.3s']
+7. 9.1-11.4s [MEIO] "Panfleto" — 3D onodatoy3d — 3D: panfletos A GUERRA ACABOU caem; ele pega, lê e RASGA no 'Truque' (balão TRUQUE!) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_a_sheet_of_paper_being_torn_in_half_quickly.mp3']
+8. 11.4-12.4s [MEIO] "Mas" — 3D onodatoy3d — 3D: o tronco cheio de risquinhos, um por mês, e o ano correndo 1945→1973 — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_knife_scratching_a_notch_into_tree_bark.mp3']
+9. 12.4-14.4s [MEIO] "só" — 3D onodatoy3d — 3D: o antigo chefe, grisalho de óculos, na livraria dele (balão O CHEFE) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg']
+10. 14.4-16.6s [MEIO] "O chefe" — 3D onodatoy3d — 3D: o chefe livreiro atravessa a selva com os livros e a ORDEM na mão; balões LIVREIRO → 1974 — sons: ['biblioteca_sfx/03_foley_textura/gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3']
+11. 16.6-18.0s [PAYOFF] "mandar" — 3D onodatoy3d — 3D: o chefe mostra a ordem PODE PARAR e o Onoda larga o fuzil no chão no 'parar' (ÁPICE VISÍVEL: sim) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_wooden_rifle_dropping_onto_soft_jungle_dirt_with_a_d.mp3']
+12. 18.0-20.5s [PAYOFF] "Depois," — pexels_39522542.mp4 @1.0s — o gado Nelore no pasto brasileiro: ele virou fazendeiro no Mato Grosso do Sul — sons: ['whoosh_grave.mp3 @1.3s']
+13. 20.5-22.7s [CTA] "Você" — 3D onodatoy3d — 3D: o Onoda fazendeiro de chapéu, gado atrás, dá de ombros; balão 29 ANOS? (CTA pergunta) — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg']
+14. 22.7-23.8s [FINAL] "Comenta" — pexels_31447876.mp4 @4.0s — LOOP REAL: a mesma selva do gancho, outro trecho da câmera — emenda no 'Esse soldado' — sons: ['whoosh_grave.mp3 @4.3s']
+
+## OUVIDO (earshot)
+✅ cena 1: gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 — pedido "boots footsteps on dirt" → strong (z 4.4)
+✅ cena 2: gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 — pedido "boots footsteps on dirt" → strong (z 4.4)
+⚠️ cena 2: gen_a_rifle_bolt_being_cocked_metallic_click_clack.mp3 — pedido "a rifle bolt being cocked" → plausible (z 3.0); soa como: a camera shutter click, an old typewriter
+✅ cena 3: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 4: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 5: gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 — pedido "boots footsteps on dirt" → strong (z 4.4)
+✅ cena 5: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 6: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 7: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 7: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 7: gen_a_sheet_of_paper_being_torn_in_half_quickly.mp3 — pedido "paper being torn" → plausible (z 2.8); soa como: a digital glitch, a rubber stretch
+✅ cena 8: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 8: gen_a_knife_scratching_a_notch_into_tree_bark.mp3 — pedido "scratching wood" → strong (z 3.4)
+✅ cena 9: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 9: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 10: gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 — pedido "boots footsteps on dirt" → strong (z 4.4)
+✅ cena 10: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 10: whoosh_rapido.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+✅ cena 11: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+⚠️ cena 11: gen_a_wooden_rifle_dropping_onto_soft_jungle_dirt_with_a_d.mp3 — pedido "a rifle dropping on dirt" → plausible (z 2.6); soa como: an apple falling on grass, a body falling on the ground
+✅ cena 12: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 13: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 13: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 14: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)

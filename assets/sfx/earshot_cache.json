@@ -1950,5 +1950,77 @@
    "a can opening",
    "lego bricks clicking"
   ]
+ },
+ "gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3|1797351442926264998|boots footsteps on dirt": {
+  "verdict": "strong",
+  "z": 4.4,
+  "parece": [
+   "footsteps on gravel",
+   "an apple falling on grass"
+  ]
+ },
+ "trava_metal_solta.mp3|1797046659486237554|a metal latch clicking": {
+  "verdict": "no match",
+  "z": 1.9,
+  "parece": [
+   "a plastic object falling on a table",
+   "an old typewriter"
+  ]
+ },
+ "obturador.mp3|1797046659482237554|a camera shutter": {
+  "verdict": "weak",
+  "z": 2.5,
+  "parece": [
+   "an old typewriter",
+   "a ratchet clicking"
+  ]
+ },
+ "gen_a_sheet_of_paper_being_torn_in_half_quickly.mp3|1797626272945331936|paper being torn": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a digital glitch",
+   "a rubber stretch"
+  ]
+ },
+ "batida_seca_madeira.mp3|1797046659458237553|a dry knock on wood": {
+  "verdict": "weak",
+  "z": 2.5,
+  "parece": [
+   "a heavy thud",
+   "a soft thump"
+  ]
+ },
+ "whoosh_rapido.mp3|1797046659486237554|a fast whoosh": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a fast whoosh",
+   "a stick swung fast through the air"
+  ]
+ },
+ "gen_a_wooden_rifle_dropping_onto_soft_jungle_dirt_with_a_d.mp3|1797626274100949277|a rifle dropping on dirt": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "an apple falling on grass",
+   "a body falling on the ground"
+  ]
+ },
+ "gen_a_rifle_bolt_being_cocked_metallic_click_clack.mp3|1797627118871908495|a rifle bolt being cocked": {
+  "verdict": "plausible",
+  "z": 3.0,
+  "parece": [
+   "a camera shutter click",
+   "an old typewriter"
+  ]
+ },
+ "gen_a_knife_scratching_a_notch_into_tree_bark.mp3|1797627120844518439|scratching wood": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "crisp hi-hats",
+   "a rubber stretch"
+  ]
  }
 }
