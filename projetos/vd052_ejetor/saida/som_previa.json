@@ -2,11 +2,11 @@
  "previa": "projetos/vd052_ejetor/saida/previa.mp4",
  "medidas": {
   "musica_sob_voz_db": {
-   "valor": -13.0,
+   "valor": -12.9,
    "ok": true
   },
   "musica_respira_db": {
-   "valor": 6.9,
+   "valor": 7.0,
    "ok": true
   },
   "efeitos_acao_audiveis": {
