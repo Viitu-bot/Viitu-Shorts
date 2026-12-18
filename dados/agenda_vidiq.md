@@ -32,3 +32,4 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
 - vd057 rede de pesca AGENDADO com o 'pode' do dono (17/12): 01/01/2027 18:00 (21:00 UTC) · YouTube 91NKblZZo20 (privado até a hora)
 - vd052 ejetor: RASCUNHO no vidIQ (17/12) postId 9e557759-f1ae-4f98-a19f-46cf516fb12f rev 55c87750 · uploadId 5207e89d-eef8-4306-a90a-7b3cef85a9d1 · capa imageId 313a3ec4-3f22-483a-950c-58b377122f88 · 29/12/2026 06:00 (09:00 UTC) · ESPERANDO o 'pode' do dono
 - vd052 Ejetor v2 (reclamação #43, 17/12): rascunho ATUALIZADO — postId 9e557759-f1ae-4f98-a19f-46cf516fb12f, rev 93b0fcfa, uploadId 9c8fd3d9-1b0c-471f-907b-3ee5953a1d5e, capa imageId d8d2f075-f8f5-4bcf-a134-bae1e8f31008, 29/12 06:00 (09:00 UTC), ESPERANDO o pode do dono.
+- vd052 v3 (17–18/12, reclamação #44: sem reação de banco): rascunho 9e557759 rev a3149649 · vídeo uploadId 878a37af-b31f-43eb-9442-41566671f6b7 · capa imageId d8d2f075 (a mesma) · 29/12 06:00 (09:00 UTC) · ESPERANDO pode
