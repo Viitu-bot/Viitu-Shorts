@@ -33,9 +33,9 @@ const Caixa: React.FC<{p: [number, number, number]; s: [number, number, number];
 const Assento: React.FC<{fogo: number; pot: number; brilho?: number; f: number}> = ({fogo, pot, brilho = 0, f}) => (
   <group>
     <Caixa p={[-0.05, 1.25, 0]} s={[1.1, 0.14, 0.9]} c="#37404a" />
-    <Caixa p={[-0.6, 1.95, 0]} s={[0.16, 2.1, 0.9]} c="#2a323b" />
-    <Caixa p={[-0.5, 2.85, 0]} s={[0.3, 0.45, 0.7]} c="#444e5a" />
-    <Caixa p={[-0.5, 3.18, 0]} s={[0.14, 0.16, 0.5]} c="#ffd23f" emis={0.3} />
+    {/* encosto termina ABAIXO da nuca (reclamação #45: a caixa de cima virava um "capacete" quadrado na cabeça do personagem) */}
+    <Caixa p={[-0.6, 1.75, 0]} s={[0.16, 1.7, 0.9]} c="#2a323b" />
+    <Caixa p={[-0.6, 2.62, 0]} s={[0.18, 0.08, 0.7]} c="#ffd23f" emis={0.3} />
     <Caixa p={[0.75, 0.3, 0]} s={[0.9, 0.08, 1.0]} c="#6b7480" />
     {[-0.45, 0.45].map((z) => <Caixa key={z} p={[0.2, 1.55, z]} s={[0.6, 0.1, 0.1]} c="#ffd23f" />)}
     {/* foguete embaixo do banco (amarelo e preto, de foguete): brilha por cima de tudo no raio-X */}

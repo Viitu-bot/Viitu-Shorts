@@ -138,3 +138,8 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Erro:** as cenas de apoio usaram reação de banco de imagem (velho fazendo careta, mão nas costas, médicos olhando exame, criança com fita métrica, cara com dor no pescoço, joinha). Pessoa genérica posando reação = cara de canal antigo de curiosidade; destoa do 3D e das imagens reais do tema.
 - **Princípio:** reação/emoção vem de quem está NA história (o personagem do canal reagindo no 3D, ou gente real do próprio acontecimento), não de figurante de banco posando. Apoio de banco só quando mostra uma COISA/ação concreta (o raio-x da coluna, a pilha de bloquinhos), nunca alguém fazendo cara.
 - **Vale:** a partir do próximo vídeo (vd053). O vd052 ficou aprovado pelo resto ("ficou bom"); trocar as reações dele depende da escolha do dono.
+
+## #45 — 18/12, vd052 Ejetor v3 (dono): "o único problema é o capacete do personagem… parece um retângulo cinza saindo da cabeça"
+- **Erro:** o encosto de cabeça do assento ejetor (caixa cinza + faixa amarela, atrás e ACIMA da cabeça) ficou colado na silhueta do personagem; de frente/lado ele lê como um "capacete" quadrado saindo da cabeça.
+- **Princípio:** objeto de cenário atrás da cabeça do personagem nunca pode passar da altura nem do contorno da cabeça (a silhueta da cabeça fica limpa); peça de equipamento que encosta no personagem ganha forma arredondada/de verdade ou sai. Conferir a prancha olhando a SILHUETA do personagem: tudo que gruda nela vira parte dele.
+- **Feito:** `EjetorToy3D.tsx` — encosto rebaixado (termina abaixo da nuca), sem a caixa de cima. Vídeo publicado como estava (dono: "pode").
