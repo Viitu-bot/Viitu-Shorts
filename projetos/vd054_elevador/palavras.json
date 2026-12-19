@@ -1,0 +1,847 @@
+[
+ {
+  "palavra": "Se",
+  "inicio": 0.0,
+  "fim": 0.109
+ },
+ {
+  "palavra": "o",
+  "inicio": 0.145,
+  "fim": 0.181
+ },
+ {
+  "palavra": "cabo",
+  "inicio": 0.218,
+  "fim": 0.411
+ },
+ {
+  "palavra": "do",
+  "inicio": 0.435,
+  "fim": 0.544
+ },
+ {
+  "palavra": "elevador",
+  "inicio": 0.58,
+  "fim": 0.943
+ },
+ {
+  "palavra": "arrebentar,",
+  "inicio": 1.016,
+  "fim": 1.596
+ },
+ {
+  "palavra": "pular",
+  "inicio": 1.678,
+  "fim": 2.113
+ },
+ {
+  "palavra": "não",
+  "inicio": 2.195,
+  "fim": 2.34
+ },
+ {
+  "palavra": "te",
+  "inicio": 2.413,
+  "fim": 2.558
+ },
+ {
+  "palavra": "salva.",
+  "inicio": 2.639,
+  "fim": 3.002
+ },
+ {
+  "palavra": "Caindo",
+  "inicio": 3.084,
+  "fim": 3.447
+ },
+ {
+  "palavra": "dez",
+  "inicio": 3.528,
+  "fim": 3.637
+ },
+ {
+  "palavra": "andares,",
+  "inicio": 3.71,
+  "fim": 4.29
+ },
+ {
+  "palavra": "ele",
+  "inicio": 4.363,
+  "fim": 4.435
+ },
+ {
+  "palavra": "chega",
+  "inicio": 4.508,
+  "fim": 4.653
+ },
+ {
+  "palavra": "lá",
+  "inicio": 4.689,
+  "fim": 4.726
+ },
+ {
+  "palavra": "embaixo",
+  "inicio": 4.798,
+  "fim": 5.161
+ },
+ {
+  "palavra": "a",
+  "inicio": 5.197,
+  "fim": 5.234
+ },
+ {
+  "palavra": "quase",
+  "inicio": 5.306,
+  "fim": 5.524
+ },
+ {
+  "palavra": "noventa",
+  "inicio": 5.596,
+  "fim": 6.032
+ },
+ {
+  "palavra": "por",
+  "inicio": 6.113,
+  "fim": 6.186
+ },
+ {
+  "palavra": "hora.",
+  "inicio": 6.259,
+  "fim": 6.585
+ },
+ {
+  "palavra": "Teu",
+  "inicio": 6.667,
+  "fim": 6.812
+ },
+ {
+  "palavra": "pulo",
+  "inicio": 6.884,
+  "fim": 7.175
+ },
+ {
+  "palavra": "tira",
+  "inicio": 7.247,
+  "fim": 7.392
+ },
+ {
+  "palavra": "uns",
+  "inicio": 7.465,
+  "fim": 7.537
+ },
+ {
+  "palavra": "dez.",
+  "inicio": 7.61,
+  "fim": 8.082
+ },
+ {
+  "palavra": "É",
+  "inicio": 8.19,
+  "fim": 8.227
+ },
+ {
+  "palavra": "igual",
+  "inicio": 8.263,
+  "fim": 8.408
+ },
+ {
+  "palavra": "pular",
+  "inicio": 8.481,
+  "fim": 8.698
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 8.771,
+  "fim": 8.989
+ },
+ {
+  "palavra": "de",
+  "inicio": 9.061,
+  "fim": 9.098
+ },
+ {
+  "palavra": "um",
+  "inicio": 9.134,
+  "fim": 9.206
+ },
+ {
+  "palavra": "carro",
+  "inicio": 9.279,
+  "fim": 9.497
+ },
+ {
+  "palavra": "batendo",
+  "inicio": 9.605,
+  "fim": 9.859
+ },
+ {
+  "palavra": "no",
+  "inicio": 9.896,
+  "fim": 9.932
+ },
+ {
+  "palavra": "muro.",
+  "inicio": 10.005,
+  "fim": 10.295
+ },
+ {
+  "palavra": "Na",
+  "inicio": 10.376,
+  "fim": 10.449
+ },
+ {
+  "palavra": "real,",
+  "inicio": 10.522,
+  "fim": 10.957
+ },
+ {
+  "palavra": "elevador",
+  "inicio": 10.993,
+  "fim": 11.392
+ },
+ {
+  "palavra": "quase",
+  "inicio": 11.474,
+  "fim": 11.764
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 11.846,
+  "fim": 12.063
+ },
+ {
+  "palavra": "cai.",
+  "inicio": 12.136,
+  "fim": 12.426
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 12.508,
+  "fim": 12.58
+ },
+ {
+  "palavra": "fica",
+  "inicio": 12.653,
+  "fim": 12.798
+ },
+ {
+  "palavra": "pendurado",
+  "inicio": 12.871,
+  "fim": 13.234
+ },
+ {
+  "palavra": "em",
+  "inicio": 13.315,
+  "fim": 13.424
+ },
+ {
+  "palavra": "vários",
+  "inicio": 13.46,
+  "fim": 13.787
+ },
+ {
+  "palavra": "cabos",
+  "inicio": 13.868,
+  "fim": 14.05
+ },
+ {
+  "palavra": "de",
+  "inicio": 14.122,
+  "fim": 14.195
+ },
+ {
+  "palavra": "aço,",
+  "inicio": 14.268,
+  "fim": 14.63
+ },
+ {
+  "palavra": "e",
+  "inicio": 14.703,
+  "fim": 14.776
+ },
+ {
+  "palavra": "cada",
+  "inicio": 14.848,
+  "fim": 15.066
+ },
+ {
+  "palavra": "um",
+  "inicio": 15.138,
+  "fim": 15.211
+ },
+ {
+  "palavra": "sozinho",
+  "inicio": 15.32,
+  "fim": 15.719
+ },
+ {
+  "palavra": "segura",
+  "inicio": 15.8,
+  "fim": 16.054
+ },
+ {
+  "palavra": "ele",
+  "inicio": 16.136,
+  "fim": 16.245
+ },
+ {
+  "palavra": "cheio.",
+  "inicio": 16.327,
+  "fim": 16.689
+ },
+ {
+  "palavra": "E",
+  "inicio": 16.771,
+  "fim": 16.844
+ },
+ {
+  "palavra": "se",
+  "inicio": 16.916,
+  "fim": 16.989
+ },
+ {
+  "palavra": "todos",
+  "inicio": 17.061,
+  "fim": 17.279
+ },
+ {
+  "palavra": "arrebentarem?",
+  "inicio": 17.351,
+  "fim": 18.041
+ },
+ {
+  "palavra": "Um",
+  "inicio": 18.15,
+  "fim": 18.222
+ },
+ {
+  "palavra": "regulador",
+  "inicio": 18.295,
+  "fim": 18.73
+ },
+ {
+  "palavra": "sente",
+  "inicio": 18.803,
+  "fim": 19.093
+ },
+ {
+  "palavra": "a",
+  "inicio": 19.117,
+  "fim": 19.141
+ },
+ {
+  "palavra": "velocidade",
+  "inicio": 19.166,
+  "fim": 19.746
+ },
+ {
+  "palavra": "e",
+  "inicio": 19.819,
+  "fim": 19.891
+ },
+ {
+  "palavra": "trava",
+  "inicio": 19.964,
+  "fim": 20.254
+ },
+ {
+  "palavra": "garras",
+  "inicio": 20.327,
+  "fim": 20.617
+ },
+ {
+  "palavra": "de",
+  "inicio": 20.653,
+  "fim": 20.689
+ },
+ {
+  "palavra": "freio",
+  "inicio": 20.771,
+  "fim": 20.989
+ },
+ {
+  "palavra": "nos",
+  "inicio": 21.07,
+  "fim": 21.179
+ },
+ {
+  "palavra": "trilhos",
+  "inicio": 21.215,
+  "fim": 21.469
+ },
+ {
+  "palavra": "do",
+  "inicio": 21.542,
+  "fim": 21.578
+ },
+ {
+  "palavra": "poço.",
+  "inicio": 21.615,
+  "fim": 22.086
+ },
+ {
+  "palavra": "Esse",
+  "inicio": 22.168,
+  "fim": 22.385
+ },
+ {
+  "palavra": "truque",
+  "inicio": 22.458,
+  "fim": 22.748
+ },
+ {
+  "palavra": "tem",
+  "inicio": 22.83,
+  "fim": 22.939
+ },
+ {
+  "palavra": "dono:",
+  "inicio": 22.975,
+  "fim": 23.447
+ },
+ {
+  "palavra": "em",
+  "inicio": 23.519,
+  "fim": 23.592
+ },
+ {
+  "palavra": "1854,",
+  "inicio": 23.664,
+  "fim": 25.224
+ },
+ {
+  "palavra": "Elisha",
+  "inicio": 25.306,
+  "fim": 25.669
+ },
+ {
+  "palavra": "Otis",
+  "inicio": 25.741,
+  "fim": 26.032
+ },
+ {
+  "palavra": "subiu",
+  "inicio": 26.141,
+  "fim": 26.322
+ },
+ {
+  "palavra": "numa",
+  "inicio": 26.395,
+  "fim": 26.503
+ },
+ {
+  "palavra": "plataforma",
+  "inicio": 26.54,
+  "fim": 27.048
+ },
+ {
+  "palavra": "em",
+  "inicio": 27.084,
+  "fim": 27.12
+ },
+ {
+  "palavra": "Nova",
+  "inicio": 27.193,
+  "fim": 27.338
+ },
+ {
+  "palavra": "York.",
+  "inicio": 27.41,
+  "fim": 27.846
+ },
+ {
+  "palavra": "Mandou",
+  "inicio": 27.882,
+  "fim": 28.136
+ },
+ {
+  "palavra": "cortar",
+  "inicio": 28.209,
+  "fim": 28.499
+ },
+ {
+  "palavra": "a",
+  "inicio": 28.571,
+  "fim": 28.608
+ },
+ {
+  "palavra": "corda",
+  "inicio": 28.644,
+  "fim": 28.934
+ },
+ {
+  "palavra": "na",
+  "inicio": 29.007,
+  "fim": 29.079
+ },
+ {
+  "palavra": "frente",
+  "inicio": 29.152,
+  "fim": 29.37
+ },
+ {
+  "palavra": "do",
+  "inicio": 29.442,
+  "fim": 29.515
+ },
+ {
+  "palavra": "público,",
+  "inicio": 29.587,
+  "fim": 30.023
+ },
+ {
+  "palavra": "e",
+  "inicio": 30.095,
+  "fim": 30.132
+ },
+ {
+  "palavra": "ela",
+  "inicio": 30.168,
+  "fim": 30.313
+ },
+ {
+  "palavra": "caiu",
+  "inicio": 30.385,
+  "fim": 30.531
+ },
+ {
+  "palavra": "uns",
+  "inicio": 30.603,
+  "fim": 30.676
+ },
+ {
+  "palavra": "centímetros",
+  "inicio": 30.757,
+  "fim": 31.338
+ },
+ {
+  "palavra": "e",
+  "inicio": 31.42,
+  "fim": 31.456
+ },
+ {
+  "palavra": "travou.",
+  "inicio": 31.492,
+  "fim": 31.964
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 32.073,
+  "fim": 32.363
+ },
+ {
+  "palavra": "tem",
+  "inicio": 32.435,
+  "fim": 32.508
+ },
+ {
+  "palavra": "um",
+  "inicio": 32.544,
+  "fim": 32.58
+ },
+ {
+  "palavra": "porém:",
+  "inicio": 32.653,
+  "fim": 33.161
+ },
+ {
+  "palavra": "em",
+  "inicio": 33.234,
+  "fim": 33.306
+ },
+ {
+  "palavra": "1945,",
+  "inicio": 33.379,
+  "fim": 34.83
+ },
+ {
+  "palavra": "um",
+  "inicio": 34.902,
+  "fim": 34.975
+ },
+ {
+  "palavra": "bombardeiro",
+  "inicio": 35.011,
+  "fim": 35.556
+ },
+ {
+  "palavra": "bateu",
+  "inicio": 35.637,
+  "fim": 35.855
+ },
+ {
+  "palavra": "no",
+  "inicio": 35.891,
+  "fim": 35.927
+ },
+ {
+  "palavra": "Empire",
+  "inicio": 36.036,
+  "fim": 36.29
+ },
+ {
+  "palavra": "State",
+  "inicio": 36.363,
+  "fim": 36.726
+ },
+ {
+  "palavra": "e",
+  "inicio": 36.762,
+  "fim": 36.798
+ },
+ {
+  "palavra": "estragou",
+  "inicio": 36.907,
+  "fim": 37.306
+ },
+ {
+  "palavra": "os",
+  "inicio": 37.379,
+  "fim": 37.451
+ },
+ {
+  "palavra": "cabos.",
+  "inicio": 37.524,
+  "fim": 38.032
+ },
+ {
+  "palavra": "Uma",
+  "inicio": 38.104,
+  "fim": 38.177
+ },
+ {
+  "palavra": "ascensorista",
+  "inicio": 38.249,
+  "fim": 38.757
+ },
+ {
+  "palavra": "ferida",
+  "inicio": 38.839,
+  "fim": 39.166
+ },
+ {
+  "palavra": "foi",
+  "inicio": 39.202,
+  "fim": 39.383
+ },
+ {
+  "palavra": "posta",
+  "inicio": 39.465,
+  "fim": 39.61
+ },
+ {
+  "palavra": "no",
+  "inicio": 39.646,
+  "fim": 39.683
+ },
+ {
+  "palavra": "elevador",
+  "inicio": 39.719,
+  "fim": 40.118
+ },
+ {
+  "palavra": "pra",
+  "inicio": 40.19,
+  "fim": 40.263
+ },
+ {
+  "palavra": "descer,",
+  "inicio": 40.345,
+  "fim": 40.707
+ },
+ {
+  "palavra": "e",
+  "inicio": 40.744,
+  "fim": 40.78
+ },
+ {
+  "palavra": "ele",
+  "inicio": 40.889,
+  "fim": 40.998
+ },
+ {
+  "palavra": "despencou",
+  "inicio": 41.07,
+  "fim": 41.578
+ },
+ {
+  "palavra": "setenta",
+  "inicio": 41.66,
+  "fim": 42.095
+ },
+ {
+  "palavra": "e",
+  "inicio": 42.168,
+  "fim": 42.24
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 42.313,
+  "fim": 42.458
+ },
+ {
+  "palavra": "andares.",
+  "inicio": 42.531,
+  "fim": 43.256
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 43.293,
+  "fim": 43.474
+ },
+ {
+  "palavra": "sobreviveu.",
+  "inicio": 43.522,
+  "fim": 44.248
+ },
+ {
+  "palavra": "O",
+  "inicio": 44.297,
+  "fim": 44.345
+ },
+ {
+  "palavra": "ar",
+  "inicio": 44.417,
+  "fim": 44.49
+ },
+ {
+  "palavra": "espremido",
+  "inicio": 44.562,
+  "fim": 44.925
+ },
+ {
+  "palavra": "no",
+  "inicio": 44.998,
+  "fim": 45.143
+ },
+ {
+  "palavra": "poço",
+  "inicio": 45.215,
+  "fim": 45.506
+ },
+ {
+  "palavra": "e",
+  "inicio": 45.542,
+  "fim": 45.578
+ },
+ {
+  "palavra": "o",
+  "inicio": 45.651,
+  "fim": 45.723
+ },
+ {
+  "palavra": "cabo",
+  "inicio": 45.796,
+  "fim": 45.941
+ },
+ {
+  "palavra": "amontoado",
+  "inicio": 45.977,
+  "fim": 46.449
+ },
+ {
+  "palavra": "lá",
+  "inicio": 46.485,
+  "fim": 46.522
+ },
+ {
+  "palavra": "embaixo",
+  "inicio": 46.594,
+  "fim": 47.102
+ },
+ {
+  "palavra": "amorteceram",
+  "inicio": 47.175,
+  "fim": 47.755
+ },
+ {
+  "palavra": "a",
+  "inicio": 47.828,
+  "fim": 47.9
+ },
+ {
+  "palavra": "queda.",
+  "inicio": 47.982,
+  "fim": 48.345
+ },
+ {
+  "palavra": "Sorte",
+  "inicio": 48.426,
+  "fim": 48.644
+ },
+ {
+  "palavra": "desse",
+  "inicio": 48.717,
+  "fim": 48.862
+ },
+ {
+  "palavra": "tamanho",
+  "inicio": 48.934,
+  "fim": 49.297
+ },
+ {
+  "palavra": "é",
+  "inicio": 49.37,
+  "fim": 49.442
+ },
+ {
+  "palavra": "rara,",
+  "inicio": 49.515,
+  "fim": 49.878
+ },
+ {
+  "palavra": "igual",
+  "inicio": 49.95,
+  "fim": 50.095
+ },
+ {
+  "palavra": "você,",
+  "inicio": 50.168,
+  "fim": 50.603
+ },
+ {
+  "palavra": "inscrito",
+  "inicio": 50.712,
+  "fim": 51.039
+ },
+ {
+  "palavra": "do",
+  "inicio": 51.111,
+  "fim": 51.184
+ },
+ {
+  "palavra": "canal.",
+  "inicio": 51.256,
+  "fim": 51.716
+ },
+ {
+  "palavra": "Se",
+  "inicio": 51.74,
+  "fim": 51.764
+ },
+ {
+  "palavra": "não",
+  "inicio": 51.837,
+  "fim": 51.909
+ },
+ {
+  "palavra": "é,",
+  "inicio": 51.982,
+  "fim": 52.297
+ },
+ {
+  "palavra": "se",
+  "inicio": 52.32,
+  "fim": 52.345
+ },
+ {
+  "palavra": "inscreve,",
+  "inicio": 52.417,
+  "fim": 52.998
+ },
+ {
+  "palavra": "porque",
+  "inicio": 53.107,
+  "fim": 53.651
+ }
+]
