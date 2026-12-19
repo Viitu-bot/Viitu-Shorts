@@ -1,0 +1,337 @@
+[
+ {
+  "palavra": "Olha",
+  "inicio": 0.0,
+  "fim": 0.175
+ },
+ {
+  "palavra": "a",
+  "inicio": 0.2,
+  "fim": 0.225
+ },
+ {
+  "palavra": "praia",
+  "inicio": 0.3,
+  "fim": 0.525
+ },
+ {
+  "palavra": "lá",
+  "inicio": 0.6,
+  "fim": 0.676
+ },
+ {
+  "palavra": "atrás:",
+  "inicio": 0.751,
+  "fim": 1.276
+ },
+ {
+  "palavra": "o",
+  "inicio": 1.314,
+  "fim": 1.351
+ },
+ {
+  "palavra": "mar",
+  "inicio": 1.426,
+  "fim": 1.651
+ },
+ {
+  "palavra": "puxou",
+  "inicio": 1.726,
+  "fim": 2.027
+ },
+ {
+  "palavra": "esses",
+  "inicio": 2.111,
+  "fim": 2.261
+ },
+ {
+  "palavra": "três.",
+  "inicio": 2.336,
+  "fim": 2.824
+ },
+ {
+  "palavra": "Todo",
+  "inicio": 2.909,
+  "fim": 3.134
+ },
+ {
+  "palavra": "mundo",
+  "inicio": 3.209,
+  "fim": 3.434
+ },
+ {
+  "palavra": "tenta",
+  "inicio": 3.509,
+  "fim": 3.734
+ },
+ {
+  "palavra": "nadar",
+  "inicio": 3.772,
+  "fim": 4.034
+ },
+ {
+  "palavra": "reto",
+  "inicio": 4.109,
+  "fim": 4.41
+ },
+ {
+  "palavra": "pra",
+  "inicio": 4.447,
+  "fim": 4.485
+ },
+ {
+  "palavra": "areia.",
+  "inicio": 4.569,
+  "fim": 5.057
+ },
+ {
+  "palavra": "E",
+  "inicio": 5.082,
+  "fim": 5.107
+ },
+ {
+  "palavra": "é",
+  "inicio": 5.132,
+  "fim": 5.207
+ },
+ {
+  "palavra": "isso",
+  "inicio": 5.282,
+  "fim": 5.507
+ },
+ {
+  "palavra": "que",
+  "inicio": 5.545,
+  "fim": 5.583
+ },
+ {
+  "palavra": "afoga:",
+  "inicio": 5.667,
+  "fim": 6.23
+ },
+ {
+  "palavra": "corrente",
+  "inicio": 6.305,
+  "fim": 6.605
+ },
+ {
+  "palavra": "de",
+  "inicio": 6.68,
+  "fim": 6.718
+ },
+ {
+  "palavra": "retorno",
+  "inicio": 6.755,
+  "fim": 7.206
+ },
+ {
+  "palavra": "pode",
+  "inicio": 7.281,
+  "fim": 7.431
+ },
+ {
+  "palavra": "correr",
+  "inicio": 7.506,
+  "fim": 7.731
+ },
+ {
+  "palavra": "mais",
+  "inicio": 7.816,
+  "fim": 8.041
+ },
+ {
+  "palavra": "que",
+  "inicio": 8.078,
+  "fim": 8.116
+ },
+ {
+  "palavra": "nadador",
+  "inicio": 8.191,
+  "fim": 8.566
+ },
+ {
+  "palavra": "olímpico.",
+  "inicio": 8.641,
+  "fim": 9.317
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 9.392,
+  "fim": 9.467
+ },
+ {
+  "palavra": "ela",
+  "inicio": 9.542,
+  "fim": 9.617
+ },
+ {
+  "palavra": "é",
+  "inicio": 9.642,
+  "fim": 9.667
+ },
+ {
+  "palavra": "estreita:",
+  "inicio": 9.692,
+  "fim": 10.443
+ },
+ {
+  "palavra": "nadando",
+  "inicio": 10.518,
+  "fim": 10.743
+ },
+ {
+  "palavra": "de",
+  "inicio": 10.78,
+  "fim": 10.818
+ },
+ {
+  "palavra": "lado,",
+  "inicio": 10.893,
+  "fim": 11.343
+ },
+ {
+  "palavra": "você",
+  "inicio": 11.381,
+  "fim": 11.568
+ },
+ {
+  "palavra": "sai",
+  "inicio": 11.644,
+  "fim": 11.869
+ },
+ {
+  "palavra": "dela.",
+  "inicio": 11.906,
+  "fim": 12.282
+ },
+ {
+  "palavra": "Esses",
+  "inicio": 12.394,
+  "fim": 12.694
+ },
+ {
+  "palavra": "três",
+  "inicio": 12.769,
+  "fim": 12.92
+ },
+ {
+  "palavra": "tiveram",
+  "inicio": 12.995,
+  "fim": 13.37
+ },
+ {
+  "palavra": "sorte:",
+  "inicio": 13.454,
+  "fim": 13.905
+ },
+ {
+  "palavra": "surfista",
+  "inicio": 13.989,
+  "fim": 14.327
+ },
+ {
+  "palavra": "segurou",
+  "inicio": 14.402,
+  "fim": 14.777
+ },
+ {
+  "palavra": "e",
+  "inicio": 14.862,
+  "fim": 14.937
+ },
+ {
+  "palavra": "o",
+  "inicio": 14.962,
+  "fim": 14.986
+ },
+ {
+  "palavra": "jet",
+  "inicio": 15.012,
+  "fim": 15.237
+ },
+ {
+  "palavra": "ski",
+  "inicio": 15.321,
+  "fim": 15.434
+ },
+ {
+  "palavra": "virou",
+  "inicio": 15.509,
+  "fim": 15.659
+ },
+ {
+  "palavra": "táxi.",
+  "inicio": 15.734,
+  "fim": 16.335
+ },
+ {
+  "palavra": "E",
+  "inicio": 16.36,
+  "fim": 16.384
+ },
+ {
+  "palavra": "você,",
+  "inicio": 16.41,
+  "fim": 16.935
+ },
+ {
+  "palavra": "pulando",
+  "inicio": 16.985,
+  "fim": 17.31
+ },
+ {
+  "palavra": "sete",
+  "inicio": 17.386,
+  "fim": 17.686
+ },
+ {
+  "palavra": "ondas,",
+  "inicio": 17.761,
+  "fim": 18.211
+ },
+ {
+  "palavra": "ia",
+  "inicio": 18.286,
+  "fim": 18.361
+ },
+ {
+  "palavra": "nadar",
+  "inicio": 18.399,
+  "fim": 18.662
+ },
+ {
+  "palavra": "reto",
+  "inicio": 18.737,
+  "fim": 19.112
+ },
+ {
+  "palavra": "ou",
+  "inicio": 19.196,
+  "fim": 19.271
+ },
+ {
+  "palavra": "de",
+  "inicio": 19.346,
+  "fim": 19.422
+ },
+ {
+  "palavra": "lado?",
+  "inicio": 19.459,
+  "fim": 19.947
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 20.022,
+  "fim": 20.247
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 20.322,
+  "fim": 20.622
+ },
+ {
+  "palavra": "porque",
+  "inicio": 20.707,
+  "fim": 21.27
+ }
+]
