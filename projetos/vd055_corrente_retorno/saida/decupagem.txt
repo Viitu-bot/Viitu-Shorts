@@ -3,7 +3,7 @@
 2. 1.3-2.9s [GANCHO] "o mar" — tiktok_user98059378063344_76 @73.0s — REAL: de perto, os três agarrados nas pranchas dos surfistas — sons: []
 3. 2.9-5.1s [INÍCIO] "Todo" — tiktok_user98059378063344_76 @35.5s — REAL: banhistas na espuma perto da areia, a praia cheia atrás (onde todo mundo tenta voltar) — sons: ['gen_wave_crest_breaking_with_a_water_splash.mp3 @35.9s']
 4. 5.1-7.3s [INÍCIO] "E é isso" — tiktok_user98059378063344_76 @64.5s — REAL: o grupo cansado no meio do mar, a praia longe (isso que afoga: tentar voltar reto) — sons: []
-5. 7.3-9.4s [INÍCIO] "pode correr" — tiktok_user98059378063344_76 @49.0s — REAL: o drone voando rápido pra fora, por cima das ondas (a força pra fora) — sons: ['gen_sea_wave_swell_deep_water_surge.mp3 @49.3s']
+5. 7.3-9.4s [INÍCIO] "pode correr" — tiktok_user98059378063344_76 @20.3s — REAL: o drone sai da areia lotada e dispara pro mar, por cima das ondas (a força pra fora; troca 19/12: o mar vazio de antes era fraco) — sons: ['gen_sea_wave_swell_deep_water_surge.mp3 @20.6s']
 6. 9.4-10.5s [MEIO] "Mas ela" — tiktok_user98059378063344_76 @29.5s — REAL: a faixa de água escura e lisa entre a espuma das ondas (o corredor estreito) — sons: []
 7. 10.5-12.4s [MEIO] "nadando" — pixabay_175032.mp4 @2.0s — APOIO: nadador indo DE LADO em mar aberto, visto de cima (o pulo do gato) — sons: ['gen_a_swimmer_doing_freestyle_strokes_splashing_water_.mp3 @2.2s']
 8. 12.4-14.9s [MEIO] "Esses três" — tiktok_user98059378063344_76 @76.5s — REAL: os surfistas segurando os três nas pranchas e o jet ski vindo lá da areia (a sorte chegando) — sons: ['gen_wave_crest_breaking_with_a_water_splash.mp3 @76.8s']

@@ -18,7 +18,7 @@
  ],
  "musica": "jogo_antigo/tensao_perigo/grande_chefe_springspring.mp3",
  "cta": {
-  "em": "Comenta",
+  "em": "ia",
   "texto": "💬 COMENTA"
  },
  "cta_tipo": "pergunta",
@@ -148,7 +148,7 @@
   {
    "em": "pode correr",
    "clipe": "tiktok_user98059378063344_7687273270479031565.mp4",
-   "inicio": 49.0,
+   "inicio": 20.3,
    "alvo": [
     0.5,
     0.5
@@ -159,8 +159,8 @@
    ],
    "_parte": "INÍCIO",
    "_sensacao": "velocidade",
-   "_funcao": "REAL: o drone voando rápido pra fora, por cima das ondas (a força pra fora)",
-   "_enquadramento": "AÇÃO: o mar passando rápido embaixo (centro = as ondas)",
+   "_funcao": "REAL: o drone sai da areia lotada e dispara pro mar, por cima das ondas (a força pra fora; troca 19/12: o mar vazio de antes era fraco)",
+   "_enquadramento": "AÇÃO: a praia cheia ficando pra trás e as ondas passando rápido (centro = a linha das ondas)",
    "foley": "mar_costa",
    "som_original": false,
    "revisao": "manual",
@@ -171,7 +171,7 @@
      "dur": 1.5,
      "desc": "ocean waves",
      "em": "pode",
-     "no_clipe": 49.3
+     "no_clipe": 20.6
     }
    ],
    "velocidade": 1.4,
