@@ -27,6 +27,6 @@ capa.jpg (título: PULAR NÃO | TE SALVA).
 5. AVISOS PARA O DONO
 - Teste F4 (explicação longa, ~54 s). O resultado entra em dados/experimentos.md.
 - O elevador aparece em quase todas as cenas: poço real no começo e no fim, elevador de vidro real, e o 3D com o poço aberto, os cabos, o regulador e as garras de freio.
-- Quem faz o passageiro, o Otis e a ascensorista é o personagem do canal em 3D, sem chapéu e sem nada grudado na cabeça (reclamação #45). O cabo arrebenta no "arrebentarem", as garras travam no "trava", a plataforma do Otis trava no "travou" e as portas fecham no "descer" (reclamação #43). Não tem gente de banco de imagem fazendo reação (reclamação #44).
+- Quem faz o passageiro, o Otis e a ascensorista é o personagem do canal em 3D, sem chapéu e sem nada grudado na cabeça (reclamação #45). Como a ascensorista é mulher, nesse papel ele aparece sem barba, de uniforme vermelho. O cabo arrebenta no "arrebentarem", as garras travam no "trava", o machado corta a corda no "público", a plataforma do Otis trava no "travou", as portas fecham no "descer", ela acena no "você" e pula de braços abertos no "inscrito" (reclamação #43). Não tem gente de banco de imagem fazendo reação (reclamação #44).
 - O Otis de verdade aparece na gravura de 1854, e o incêndio de 1945 numa foto real (as duas de domínio público).
 - O gancho e o final são o mesmo poço real (Pixabay), em trechos diferentes: o loop emenda no "Se o cabo do elevador arrebentar…".
