@@ -20,7 +20,7 @@ Detalhe e hipóteses: `dados/estrategia_canal.md` §1–3. Conselho: `dados/cons
 | 27/12 | vd051 | Roy Sullivan, 7 raios | F3 |
 | 28/12 | vd052 | Ejetor do caça deixa mais baixo | F4 |
 | 29/12 | vd053 | Hiroo Onoda | F3 |
-| 30/12 | vd054 | Cabo do elevador | F4 |
+| 19/12 18:00 | vd054 | Cabo do elevador (adiantado pelo dono; horário fora do padrão 06:00 e 2º vídeo do dia: comparar com cuidado) | F4 |
 | 31/12 | vd055 | Corrente de retorno (NOAA real) | F2 |
 | 01–04/01 | vd056–vd059 | a definir no /tema: 2×F2, 1×F3, 1×F4 | completam a 1ª rodada |
 
