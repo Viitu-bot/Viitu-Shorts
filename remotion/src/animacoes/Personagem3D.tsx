@@ -14,7 +14,7 @@ export type Pose = Record<string, [number, number, number]>;
 
 // ROUPA por contexto (dono 01/12: "no vídeo são soldados então quero ele como soldado"): o personagem é SEMPRE o mesmo
 // (rosto, olhos grandes, barba, pele, cachos aparecendo) e só troca a roupa: 'padrao' (logo) · 'soldado' (tanquista).
-export type Roupa = 'padrao' | 'soldado' | 'fazendeiro' | 'operario' | 'instrutor' | 'jaleco' | 'piloto' | 'preso' | 'japones' | 'livreiro';
+export type Roupa = 'padrao' | 'soldado' | 'fazendeiro' | 'operario' | 'instrutor' | 'jaleco' | 'piloto' | 'preso' | 'japones' | 'livreiro' | 'otis' | 'ascensorista';
 export const usePersonagem = (arquivo = 'pers_chibi.glb', altura = 1.6, cores = true, roupa: Roupa = 'padrao') => {
   const m = useModelo(arquivo);
   const [h] = useState(() => (arquivo ? delayRender('personagem', {timeoutInMilliseconds: 120000}) : 0));
@@ -40,6 +40,7 @@ export const usePersonagem = (arquivo = 'pers_chibi.glb', altura = 1.6, cores = 
 const pintarLogo = (c: THREE.Group, roupa: Roupa = 'padrao') => {
   const sold = roupa === 'soldado', faz = roupa === 'fazendeiro', inst = roupa === 'instrutor', jal = roupa === 'jaleco', pil = roupa === 'piloto', pre = roupa === 'preso';
   const jap = roupa === 'japones', liv = roupa === 'livreiro';   // vd053: soldado japonês de 1944 (farda cáqui) | o chefe que virou livreiro (terno marrom)
+  const oti = roupa === 'otis', asc = roupa === 'ascensorista';  // vd054: Elisha Otis em 1854 (sobrecasaca marrom-escura) | ascensorista de 1945 (uniforme vermelho)
   const somas = [new THREE.Vector3(), new THREE.Vector3()], ns = [0, 0];
   c.traverse((o) => {                                               // centro de cada olho (esquerdo/direito) nas 2 malhas dos olhos
     const mm = o as THREE.Mesh;
@@ -84,10 +85,12 @@ const pintarLogo = (c: THREE.Group, roupa: Roupa = 'padrao') => {
       if (!olhos) {
         if (r > g && g > b && r > 170 && r - b > 25 && lum > 150) { const f = lum / 215; r = 226 * f; g = 156 * f; b = 110 * f; }   // pele morena clara (dono 01/12: um pouco mais clara)
         else if (cabeca) { if (liv) { r = 170; g = 170; b = 166; } else { r = 20; g = 18; b = 18; } }                                                                                 // resto da cabeça (sob o boné) → cabelo preto
-        else if (b > r + 25) { if (jap) { r = 118; g = 106; b = 70; } else if (liv) { r = 58; g = 58; b = 64; } else if (pre) { r = 236; g = 108; b = 14; } else if (sold) { r = 74; g = 78; b = 50; } else if (faz) { r = 52; g = 82; b = 128; } else if (inst) { r = 181; g = 156; b = 108; } else { r = 22; g = 23; b = 30; } }   // inst: bermuda cáqui   // calça: preta | oliva | JEANS                            // azul → calça (preta | verde-oliva)
+        else if (b > r + 25) { if (oti) { r = 84; g = 82; b = 80; } else if (asc) { r = 24; g = 24; b = 30; } else if (jap) { r = 118; g = 106; b = 70; } else if (liv) { r = 58; g = 58; b = 64; } else if (pre) { r = 236; g = 108; b = 14; } else if (sold) { r = 74; g = 78; b = 50; } else if (faz) { r = 52; g = 82; b = 128; } else if (inst) { r = 181; g = 156; b = 108; } else { r = 22; g = 23; b = 30; } }   // inst: bermuda cáqui   // calça: preta | oliva | JEANS                            // azul → calça (preta | verde-oliva)
         else if (lum > 190) {                                                                                                         // roupa clara → moletom preto | farda camuflada
           if (jap) { const m = (i * 2654435761 >>> 0) % 3; [r, g, b] = m === 0 ? [146, 132, 88] : m === 1 ? [134, 121, 80] : [152, 139, 94]; }   // farda cáqui do exército japonês (foto de 1944)
           else if (liv) { r = 104; g = 74; b = 50; }   // paletó marrom do livreiro
+          else if (oti) { r = 66; g = 46; b = 34; }    // sobrecasaca marrom-escura (gravura de 1854)
+          else if (asc) { r = 172; g = 28; b = 36; }   // uniforme vermelho de ascensorista (anos 1940)
           else if (sold) { const m = (i * 2654435761 >>> 0) % 3; [r, g, b] = m === 0 ? [96, 102, 62] : m === 1 ? [70, 76, 46] : [118, 110, 78]; }
           else if (faz) { const P = geo.getAttribute('position'); if (!geo.boundingBox) geo.computeBoundingBox(); const bx = geo.boundingBox!; const q = (Math.floor((P.getX(i) - bx.min.x) / (bx.max.x - bx.min.x + 1e-6) * 10) + Math.floor((P.getY(i) - bx.min.y) / (bx.max.y - bx.min.y + 1e-6) * 14)) & 1; [r, g, b] = q ? [178, 38, 34] : [92, 22, 20]; }   // camisa XADREZ
           else if (inst) { r = 30; g = 44; b = 92; }   // instrutor da piscina (vd044): camiseta azul-marinho
@@ -95,7 +98,7 @@ const pintarLogo = (c: THREE.Group, roupa: Roupa = 'padrao') => {
           else if (jal || pil) { r = 238; g = 240; b = 244; }   // jaleco branco de laboratório (vd045) | camisa branca de piloto (vd049)
           else { r = 26; g = 27; b = 34; }
         }
-        else if (lum < 90) { if (liv) { r = 28; g = 26; b = 26; } else if (sold || faz || inst || jap) { r = 52; g = 40; b = 28; } else { r = 236; g = 236; b = 236; } }   // tênis branco | bota/coturno                          // escuro → tênis branco | coturno
+        else if (lum < 90) { if (liv || oti || asc) { r = 28; g = 26; b = 26; } else if (sold || faz || inst || jap) { r = 52; g = 40; b = 28; } else { r = 236; g = 236; b = 236; } }   // tênis branco | bota/coturno                          // escuro → tênis branco | coturno
       }
       cor[i * 3] = Math.pow(r / 255, 2.2); cor[i * 3 + 1] = Math.pow(g / 255, 2.2); cor[i * 3 + 2] = Math.pow(b / 255, 2.2);
     }
@@ -118,6 +121,7 @@ const prender = (osso: THREE.Bone, obj: THREE.Object3D) => {
 const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao') => {
   const sold = roupa === 'soldado', faz = roupa === 'fazendeiro', oper = roupa === 'operario', inst = roupa === 'instrutor', pil = roupa === 'piloto';
   const jap = roupa === 'japones', liv = roupa === 'livreiro';
+  const oti = roupa === 'otis', asc = roupa === 'ascensorista';
   c.updateMatrixWorld(true);
   const ach = (n: string, sem = '#') => ossos.find((o) => o.name.includes(n) && !o.name.includes(sem));
   const cab = ach('Head', 'Nub') ?? ach('Head_'), topo = ach('HeadNub') ?? ach('HeadTop'), pesc = ach('Neck'), peito = ach('Spine2', 'Dummy') ?? ach('Spine1');
@@ -302,7 +306,7 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     corrente.add(m);
   }
   corrente.position.set(bc.x, bb.max.y - bt.y * 0.04, bc.z);
-  if (!sold && !faz && !inst && !jap && !liv) prender(peito, corrente);
+  if (!sold && !faz && !inst && !jap && !liv && !oti && !asc) prender(peito, corrente);
   if (inst) {   // apito prateado pendurado num cordão
     const ap = new THREE.Group();
     const cord = new THREE.Mesh(new THREE.TorusGeometry(bt.x * 0.36, bt.x * 0.008, 6, 28), new THREE.MeshStandardMaterial({color: '#d8d8d8'}));
@@ -321,7 +325,16 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
     const n = new THREE.Mesh(new THREE.CircleGeometry(bt.x * r * 0.75, 16), branco); n.position.set(bt.x * x * 0.75, bt.x * y * 0.75, 0.002); est.add(n);
   });
   est.position.set(bc.x - bt.x * 0.05, bc.y + bt.y * 0.05, bb.max.z + 0.004);
-  if (sold || faz || inst || jap || liv) { est.scale.setScalar(0.5); est.position.set(bc.x + bt.x * 0.22, bc.y + bt.y * 0.2, bb.max.z + 0.004); }   // patch da lua no peito da farda
+  if (asc) {   // botões dourados do uniforme (duas fileiras) — nada na cabeça (reclamação #45)
+    const ouro = new THREE.MeshStandardMaterial({color: '#e8c24a', metalness: 0.8, roughness: 0.3});
+    [-1, 1].forEach((sx) => [0, 1, 2].forEach((j) => { const bt2 = new THREE.Mesh(new THREE.SphereGeometry(bt.x * 0.035, 10, 8), ouro); bt2.position.set(bc.x + sx * bt.x * 0.13, bc.y + bt.y * (0.12 - j * 0.2), bb.max.z + 0.006); prender(peito, bt2); }));
+  }
+  if (oti) {   // gravata-borboleta preta (cavalheiro de 1854)
+    const gb = new THREE.Group(); const pr = new THREE.MeshStandardMaterial({color: '#0e0e10', roughness: 0.6});
+    [-1, 1].forEach((sx) => { const a = new THREE.Mesh(new THREE.ConeGeometry(bt.x * 0.07, bt.x * 0.14, 4), pr); a.rotation.z = sx * Math.PI / 2; a.position.x = sx * bt.x * 0.06; gb.add(a); });
+    gb.position.set(bc.x, bb.max.y - bt.y * 0.1, bb.max.z + 0.01); prender(peito, gb);
+  }
+  if (sold || faz || inst || jap || liv || oti || asc) { est.scale.setScalar(0.5); est.position.set(bc.x + bt.x * 0.22, bc.y + bt.y * 0.2, bb.max.z + 0.004); }   // patch da lua no peito da farda
   prender(peito, est);
 };
 
