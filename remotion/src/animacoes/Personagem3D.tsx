@@ -275,7 +275,7 @@ const acessorios = (c: THREE.Group, ossos: THREE.Bone[], roupa: Roupa = 'padrao'
   }
   // (sem bigode — dono 01/12: "retirar o bigode para ele ficar um pouco mais infantilizado")
   barba.position.copy(cc);
-  prender(cab, barba);
+  if (!asc) prender(cab, barba);   // vd054: a ascensorista (mulher) sem barba
   // caixa do TRONCO (vértices movidos pelos ossos da coluna), para corrente e estampa ficarem por fora do corpo
   const bb = new THREE.Box3();
   c.traverse((o) => {

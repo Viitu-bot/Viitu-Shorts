@@ -2022,5 +2022,109 @@
    "crisp hi-hats",
    "a rubber stretch"
   ]
+ },
+ "gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3|1797646210136708500|a metallic clang": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a triangle hit",
+   "a metallic clang"
+  ]
+ },
+ "queda_vento.mp3|1797046659482237554|rushing wind": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a fast whoosh",
+   "cloth whipping through the air"
+  ]
+ },
+ "gen_quick_footsteps_hopping_on_a_concrete_floor.mp3|1797187323070494501|footsteps on concrete": {
+  "verdict": "strong",
+  "z": 4.3,
+  "parece": [
+   "footsteps on wood",
+   "a punchy impact hit"
+  ]
+ },
+ "gen_a_small_toy_car_crashing_into_a_brick_wall_with_crunch.mp3|1797646211638519618|a car crash": {
+  "verdict": "strong",
+  "z": 4.1,
+  "parece": [
+   "a punchy impact hit",
+   "an explosion"
+  ]
+ },
+ "gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3|1797046659470237553|a bell ding": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a glass ting",
+   "a triangle hit"
+  ]
+ },
+ "gen_a_single_loud_heavy_iron_clang.mp3|1797646412153130437|a metallic clang": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a triangle hit",
+   "a glass ting"
+  ]
+ },
+ "gen_a_metal_flywheel_spinning_up_fast_then_a_sharp_mechani.mp3|1797646215119043350|a ratchet clicking": {
+  "verdict": "strong",
+  "z": 3.0,
+  "parece": [
+   "a ratchet clicking",
+   "a balloon squeak"
+  ]
+ },
+ "gen_metal_brake_shoes_grinding_hard_against_a_steel_rail_w.mp3|1797646213618457156|metal grinding screech": {
+  "verdict": "strong",
+  "z": 4.8,
+  "parece": [
+   "a metal scrape",
+   "a triangle hit"
+  ]
+ },
+ "gen_an_axe_chopping_through_a_thick_rope.mp3|1797646216104846700|an axe chop": {
+  "verdict": "plausible",
+  "z": 3.0,
+  "parece": [
+   "a small object dropping on a table",
+   "a punchy impact hit"
+  ]
+ },
+ "swish_pano.mp3|1797046659486237554|cloth swish": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "cloth whipping through the air",
+   "an apple falling on grass"
+  ]
+ },
+ "aviao_passa.mp3|1797181661563480791|an airplane flying overhead": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a big braam",
+   "a deep cinematic whoosh"
+  ]
+ },
+ "gen_fire_crackling_and_roaring_inside_a_room.mp3|1797646220408298683|fire crackling": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a crackling fire",
+   "a match being struck"
+  ]
+ },
+ "gen_a_metal_sliding_door_rolling_shut.mp3|1797646413325323495|a sliding door closing": {
+  "verdict": "strong",
+  "z": 4.0,
+  "parece": [
+   "a drawer closing",
+   "a metal scrape"
+  ]
  }
 }

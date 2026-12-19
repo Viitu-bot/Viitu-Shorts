@@ -1,0 +1,32 @@
+KIT DE PUBLICAÇÃO — vd054 (quinta 31/12/2026 às 06:00) · TESTE F4 explicação longa (45–60 s) · tipo 3 (truque dentro da máquina) · CTA = ELOGIO
+
+PROVA DE VIEWS: 11,52 mi VidXiv — https://youtube.com/shorts/ctzGApeibmQ (lote 13/12). Em português: fraco (354 mil). Busca no Brasil: "o que fazer se o elevador cair".
+
+1. TÍTULO E DESCRIÇÃO CURTA
+Título: Elevador caindo: pular não salva 🛗
+Descrição: Se o cabo do elevador arrebentar, pular na hora não adianta: caindo dez andares, a cabine chega a quase 90 km/h e o teu pulo tira só uns 10. Mas elevador quase nunca cai. Ele fica pendurado em vários cabos de aço, e cada um sozinho segura a cabine cheia. Se todos arrebentarem, um regulador sente a velocidade e trava garras de freio nos trilhos do poço. Quem provou isso foi Elisha Otis, em 1854, em Nova York: mandou cortar a corda da plataforma na frente do público, e ela travou. Em 1945, um bombardeiro bateu no Empire State e estragou os cabos. A ascensorista Betty Lou Oliver despencou 75 andares dentro do elevador e sobreviveu.
+Vídeos: tiburi (Pixabay); Marlon Castor e Laura Tancredi (Pexels). Gravura do teste de Elisha Otis (1854) e foto do Empire State em 1945 (International News Photos): domínio público, Wikimedia Commons. Modelos 3D (CC BY): "Cartoon Low Poly Car" by antonmoek, "Mini Chibi Kid" by joaobaltieri. Música: "Complexo Mecânico" HydroGene (CC0). Sons: ElevenLabs.
+Fontes: Wikipedia "Elisha Otis" e "1945 Empire State Building B-25 crash"; Guinness World Records (maior queda de elevador sobrevivida, Betty Lou Oliver); história da Otis Elevator Company.
+#curiosidades #elevador #engenharia #empirestate #comofunciona
+
+2. COMENTÁRIO FIXADO
+O pulo do gato: o freio do elevador não precisa de energia. Passou da velocidade, o regulador trava as garras sozinho nos trilhos 🛗
+E você, também achava que pular na hora salvava? 👇
+
+3. POST DE TRIVIA (aba Comunidade) — enquete
+Quantos andares o elevador da ascensorista despencou no Empire State em 1945?
+A) 15 andares
+B) 40 andares
+C) 75 andares  ✅ (correta)
+D) 102 andares
+Explicação: em 28/07/1945 um bombardeiro B-25 bateu no prédio e estragou os cabos. Betty Lou Oliver caiu 75 andares e sobreviveu. É recorde no Guinness até hoje.
+
+4. CAPA
+capa.jpg (título: PULAR NÃO | TE SALVA).
+
+5. AVISOS PARA O DONO
+- Teste F4 (explicação longa, ~54 s). O resultado entra em dados/experimentos.md.
+- O elevador aparece em quase todas as cenas: poço real no começo e no fim, elevador de vidro real, e o 3D com o poço aberto, os cabos, o regulador e as garras de freio.
+- Quem faz o passageiro, o Otis e a ascensorista é o personagem do canal em 3D, sem chapéu e sem nada grudado na cabeça (reclamação #45). O cabo arrebenta no "arrebentarem", as garras travam no "trava", a plataforma do Otis trava no "travou" e as portas fecham no "descer" (reclamação #43). Não tem gente de banco de imagem fazendo reação (reclamação #44).
+- O Otis de verdade aparece na gravura de 1854, e o incêndio de 1945 numa foto real (as duas de domínio público).
+- O gancho e o final são o mesmo poço real (Pixabay), em trechos diferentes: o loop emenda no "Se o cabo do elevador arrebentar…".

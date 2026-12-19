@@ -394,7 +394,7 @@ export const ElevadorToy3D: React.FC<{fase: string; dur: number; eventos: Record
     pPos = [0.1, 0, -0.2]; pRot = 0.2; pPose = {'Head': [-0.3 * k, 0, 0]};
     cam = [interpolate(f, [0, dur], [1.5, 1.1], suave), interpolate(f, [0, dur], [cy + 1.4, cy + 3.4], suave), interpolate(f, [0, dur], [5.6, 4.4], suave)];
     alvo = [0, interpolate(f, [0, dur], [cy + 1.5, cy + 5.8], suave), -0.15];
-    baloes.push({txt: '6 CABOS', f0: fB, w: V(0.85, cy + CH + 3.0, 0), cor: 'a', tam: 1.4});
+    baloes.push({txt: '6 CABOS', f0: fB, w: V(0.85, cy + CH + 1.4, 0), cor: 'a', tam: 1.4});
   } else if (fase === 'cada') {
     // 5 cabos arrebentam um a um; a cabine nem balança; o último segura tudo
     altura = 40; topo = 10 + CH + 5.2;
@@ -505,17 +505,17 @@ export const ElevadorToy3D: React.FC<{fase: string; dur: number; eventos: Record
       const ap = interpolate(f, [4, 14], [0, 1], {...cl, easing: Easing.out(Easing.back(1.5))});
       pPose = {'RightArm': [-1.15 * ap, 0, -0.5 * ap], 'Head': [0.05, 0.1, 0]};
       cam = [0.4, 2.35, interpolate(f, [0, dur], [9.4, 7.8], suave)]; alvo = [0, 1.85, 0];
-      baloes.push({txt: 'O DONO', f0: e('b1', 24), w: V(0.95, 2.85, 0.3), cor: 'a', tam: 1.35});
+      baloes.push({txt: 'O DONO', f0: e('b1', 24), w: V(1.25, 1.35, 0.6), cor: 'a', tam: 1.35});
     } else if (fase === 'subiu') {
       const ac = Math.sin(T * 9) * 0.35;
       pPose = {'RightArm': [-1.55 + ac * 0.5, 0, 0], 'RightForeArm': [-0.6, 0, 0], 'Head': [-0.1, 0, 0]};
       cam = [0.7, interpolate(f, [0, dur], [1.6, 4.3], suave), 9.0]; alvo = [0, yP + 1.1, 0];
-      baloes.push({txt: 'NOVA YORK 1854', f0: e('b1', 31), w: V(0, yP + 3.0, 0.3), cor: 'a', tam: 1.05});
+      baloes.push({txt: 'NOVA YORK 1854', f0: e('b1', 31), w: V(0, yP - 0.55, 0.9), cor: 'a', tam: 1.05});
     } else {
       // Otis abre os braços pro público (confiante); quando a corda é cortada ele nem se mexe
       const ab = interpolate(f, [0, 8], [0.4, 1], cl);
       pPose = {'LeftArm': [-1.25 * ab, 0, -0.35 * ab], 'RightArm': [-1.25 * ab, 0, -0.35 * ab], 'Head': [0.1, 0, 0]};
-      if (f < fC2) { cam = [0.6, 2.1, 12.5]; alvo = [0, 5.7, 0]; }
+      if (f < fC2) { cam = [0.4, 7.0, 12.0]; alvo = [-0.2, 8.1, 0]; }   // ajudante + machado + corda + Otis no mesmo quadro (#43)
       else { cam = [0.25, py + 2.35, 3.6]; alvo = [0.85, py + 2.3, 0]; }
       treme = travou ? 0.04 * Math.exp(-(f - fTv) / 5) : 0;
       if (f >= fTv) baloes.push({txt: 'TRAVOU!', f0: fTv + 1, w: V(0.75, py + 3.05, 0.3), cor: 'g', tam: 1.35});
@@ -603,9 +603,10 @@ export const ElevadorToy3D: React.FC<{fase: string; dur: number; eventos: Record
         <Caixa p={[-0.85, gy - 0.05, -0.2]} s={[0.8, 0.05, 0.6]} cor="#6a6e72" m={0.6} rot={[0.4, 0.3, 0.6]} />
         <Caixa p={[0.75, gy - 0.1, -0.5]} s={[0.6, 0.05, 0.45]} cor="#55595e" m={0.6} rot={[-0.5, 0.8, 0.2]} />
         <pointLight position={[-0.6, gy + 0.3, 0.6]} intensity={14 * fogo} distance={8} color="#ff7a2a" />
-        {Array.from({length: 40}, (_, i) => {
-          const tt = (T * (0.8 + random(`fg${i}`) * 0.6) + random(`fo${i}`)) % 1;
-          return <mesh key={i} position={[-1.0 + random(`fx${i}`) * 2.0, gy - 0.3 + tt * 1.3, -0.9 + random(`fz${i}`) * 0.9]}><sphereGeometry args={[0.04 + (1 - tt) * 0.08, 8, 6]} /><meshBasicMaterial color={tt < 0.4 ? '#ffc04a' : '#ff5a1a'} transparent opacity={0.7 * (1 - tt)} toneMapped={false} depthWrite={false} blending={THREE.AdditiveBlending} /></mesh>;
+        {Array.from({length: 110}, (_, i) => {
+          const tt = (T * (0.9 + random(`fg${i}`) * 0.7) + random(`fo${i}`)) % 1;
+          const fx = -1.0 + random(`fx${i}`) * 2.0, oz = Math.sin(T * 7 + i) * 0.04 * tt;
+          return <mesh key={i} position={[fx + oz, gy - 0.3 + tt * (0.7 + random(`fh${i}`) * 0.6), -0.9 + random(`fz${i}`) * 0.9]}><sphereGeometry args={[0.012 + (1 - tt) * 0.03, 6, 5]} /><meshBasicMaterial color={tt < 0.4 ? '#ffc04a' : '#ff5a1a'} transparent opacity={0.7 * (1 - tt)} toneMapped={false} depthWrite={false} blending={THREE.AdditiveBlending} /></mesh>;
         })}
         {Array.from({length: 10}, (_, i) => {
           const tt = (T * 0.35 + random(`sm${i}`)) % 1;
@@ -623,12 +624,12 @@ export const ElevadorToy3D: React.FC<{fase: string; dur: number; eventos: Record
       const fP = e('b1', 60);
       const anda = interpolate(f, [0, 44], [0, 1], cl), vira = interpolate(f, [44, 58], [0, 1], suave);
       pDentro = false;
-      pPos = [0.35 - 0.35 * anda, piso, 3.1 - 3.25 * anda]; pRot = Math.PI + vira * Math.PI;
+      pPos = [1.0 - 1.0 * anda, piso, 1.9 - 2.05 * anda]; pRot = Math.PI + 0.45 * (1 - anda) + vira * Math.PI;
       pPose = {...(anda < 1 ? passo(8, 0.4, 1) : {}), 'LeftArm': [0, 0, -0.9], 'RightArm': [-0.2, 0, -0.7], 'Head': [0.15, 0, 0.1]};
       portasCab = 0;
       const fecha = interpolate(f, [fP, fP + 10], [0, 1], suave);
-      cam = [interpolate(f, [0, dur], [1.6, 1.0], suave), piso + 1.7, interpolate(f, [0, dur], [8.6, 7.4], suave)]; alvo = [0, piso + 1.45, 0.6];
-      baloes.push({txt: '75º ANDAR', f0: 3, w: V(0, piso + 3.25, 1.2), cor: 'a', tam: 1.3});
+      cam = [interpolate(f, [0, dur], [-1.4, -0.6], suave), piso + 2.3, interpolate(f, [0, dur], [8.8, 7.6], suave)]; alvo = [0.1, piso + 1.3, 0.4];
+      baloes.push({txt: '75º ANDAR', f0: 3, w: V(-0.2, piso + 3.85, 1.2), cor: 'a', tam: 1.3});
       extra = (
         <group>
           <Saguao y={piso} fecha={fecha} deco={false} />
@@ -639,15 +640,18 @@ export const ElevadorToy3D: React.FC<{fase: string; dur: number; eventos: Record
       const fA = e('b1', 52), fJ = e('b2', 68);
       const anda = interpolate(f, [0, 32], [0, 1], cl);
       pDentro = false; portasCab = 0;
-      pPos = [0, piso, -0.15 + 1.55 * anda]; pRot = 0;
       const bate = f > 32 && f < fA ? Math.sin(T * 16) : 0;
       const ap = interpolate(f, [fA, fA + 6], [0, 1], {...cl, easing: Easing.out(Easing.back(2))});
       const jo = interpolate(f, [fJ, fJ + 6], [0, 1], {...cl, easing: Easing.out(Easing.back(2))});
+      // gestos que a cabeça grande não esconde: aponta na diagonal (você) e pulinho de braços abertos (inscrito)
+      const hop = f >= fJ ? Math.max(0, Math.sin(Math.min(1, (f - fJ) / 12) * Math.PI)) * 0.32 : 0;
+      pPos = [0, piso + hop, -0.15 + 1.55 * anda]; pRot = 0;
       pPose = {
         ...(anda < 1 ? passo(9, 0.42) : {}),
-        'LeftArm': [0, 0, -0.7 - bate * 0.35],
-        'RightArm': [-0.5 * ap * (1 - jo) - 1.3 * jo, 0, (-0.7 + bate * 0.35) * (1 - ap) - 1.2 * ap * (1 - jo)], 'RightForeArm': [-1.5 * jo, 0, 0],
-        'Head': [0.05, 0, 0],
+        'LeftArm': [-1.05 * jo, 0, (-0.7 - bate * 0.35) * (1 - jo) - 0.3 * jo],
+        'RightArm': [-1.12 * ap * (1 - jo) - 1.05 * jo, 0, (-0.7 + bate * 0.35) * (1 - ap) - 0.25 * ap * (1 - jo) - 0.3 * jo],
+        'RightForeArm': [(-0.75 + 0.45 * Math.sin(T * 15)) * ap * (1 - jo), 0, 0],   // aceno pra você
+        'Head': [0.05 - 0.15 * jo, -0.12 * ap * (1 - jo), 0],
       };
       cam = [0.4, piso + 1.5, interpolate(f, [0, dur], [8.4, 7.4], suave)]; alvo = [0, piso + 1.25, 0.8];
       extra = (
@@ -672,7 +676,7 @@ export const ElevadorToy3D: React.FC<{fase: string; dur: number; eventos: Record
       <group>
         {Array.from({length: 18}, (_, i) => {
           const yy = cy + ((random(`rs${i}`) * 12 + T * 30) % 12) - 3;
-          return <Caixa key={i} p={[(random(`rx${i}`) - 0.5) * 2.2, yy, 1.0 + random(`rz${i}`) * 0.6]} s={[0.012, 1.2, 0.012]} cor="#ffffff" em="#ffffff" emi={0.6} />;
+          return <Caixa key={i} p={[(random(`rx${i}`) < 0.5 ? -1 : 1) * (0.75 + random(`rx${i}b`) * 0.45), yy, 1.0 + random(`rz${i}`) * 0.6]} s={[0.012, 1.2, 0.012]} cor="#ffffff" em="#ffffff" emi={0.6} />;
         })}
       </group>
     );
@@ -686,7 +690,7 @@ export const ElevadorToy3D: React.FC<{fase: string; dur: number; eventos: Record
       cy = yMonte + 0.02;
       const pu = interpolate(f, [fS, fS + 6], [0, 1], {...cl, easing: Easing.out(Easing.back(2))});
       pPos = [0, 0, -0.1];
-      pPose = {'LeftArm': [-1.7 * pu, 0, 0], 'RightArm': [-1.7 * pu, 0, 0], 'Head': [0.05, 0, 0]};
+      pPose = {'LeftArm': [-1.05 * pu, 0, -0.3 * pu], 'RightArm': [-1.05 * pu, 0, -0.3 * pu], 'Head': [0.05 - 0.15 * pu, 0, 0]};
       cam = [0.75, 1.75, 5.6]; alvo = [0, 1.55, 0];
       baloes.push({txt: 'SOBREVIVEU', f0: fS + 1, w: V(0, 3.75, 0.4), cor: 'g', tam: 1.3});
       achata = 0.55;
