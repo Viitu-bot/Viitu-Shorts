@@ -1,0 +1,939 @@
+{
+ "_versao": "v1 19/12: F4 explicação longa — poço real (Pixabay) + elevador de vidro e Empire State (Pexels) + gravura do Otis e foto de 1945 (domínio público) + 3D elevadortoy3d (poço em corte, regulador, garras, Otis e ascensorista = personagem do canal); CTA elogio; reclamações #43 #44 #45 aplicadas",
+ "formato": "por_dentro",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "pular",
+  "noventa",
+  "carro",
+  "muro",
+  "cabos",
+  "segura",
+  "regulador",
+  "trava",
+  "1854",
+  "Otis",
+  "travou",
+  "bombardeiro",
+  "despencou",
+  "sobreviveu",
+  "amorteceram"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/complexo_mecanico_hydrogene.mp3",
+ "cta": {
+  "em": "inscrito",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "sujeito": {
+  "nome": "o elevador",
+  "tipo": "coisa"
+ },
+ "revisao_pt_ok": "revisão manual do Claude (19/12): texto sem erro de português; dono pediu produção automática",
+ "excecao_dono": {
+  "teste_formatos": "F4 explicação longa 45–60 s (dono 15/12)",
+  "3d_intercalado": "o mecanismo (cabos, regulador, garras), o teste do Otis e a queda de 1945 não existem em vídeo livre; clipes reais e fotos de domínio público entre os blocos 3D",
+  "loop_visual": "último clipe = o mesmo poço real do gancho, outro trecho"
+ },
+ "cenas": [
+  {
+   "em": "Se",
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 16.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: o poço do elevador visto de cima, trilhos e cabos correndo e o topo da cabine subindo na direção da câmera",
+   "_enquadramento": "AÇÃO: os cabos correndo no poço (centro = os cabos)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3",
+     "db": -8,
+     "dur": 1.0,
+     "desc": "a metallic clang",
+     "em": "Se",
+     "no_clipe": 17.0
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "pular",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "pulo",
+    "eventos": {
+     "b1": "pular",
+     "b2": "não"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/queda_vento.mp3",
+      "db": -11,
+      "dur": 1.6,
+      "desc": "rushing wind",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
+      "db": -11,
+      "dur": 0.8,
+      "desc": "footsteps on concrete",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "GANCHO",
+   "_sensacao": "susto",
+   "_funcao": "3D: a cabine despencando no poço, o personagem PULA lá dentro no 'pular'; balão NÃO SALVA",
+   "_enquadramento": "AÇÃO: o personagem pulando na cabine que cai (centro = ele)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Caindo",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "queda",
+    "eventos": {
+     "c2": "quase",
+     "imp": "hora"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/queda_vento.mp3",
+      "db": -11,
+      "dur": 1.6,
+      "desc": "rushing wind",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+      "db": -8,
+      "dur": 1.0,
+      "desc": "a heavy thud",
+      "evento": "imp"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: dez andares vistos de fora com a cabine caindo; no 'quase' a câmera vai pro fundo do poço e a cabine bate nos para-choques no 'hora'; contador 0→90 KM/H",
+   "_enquadramento": "AÇÃO: a cabine caindo no poço (centro = a cabine)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "contador": {
+    "ate": 90,
+    "em": "noventa",
+    "ate_palavra": "hora",
+    "sufixo": " KM/H"
+   }
+  },
+  {
+   "em": "Teu",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "pulo2",
+    "eventos": {
+     "b1": "pulo",
+     "b2": "dez"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
+      "db": -11,
+      "dur": 0.8,
+      "desc": "footsteps on concrete",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "ironia",
+   "_funcao": "3D: ele pula dentro da cabine caindo; balões 90 KM/H e −10 no 'dez'",
+   "_enquadramento": "AÇÃO: o personagem pulando (centro = ele)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "É",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "carro",
+    "eventos": {
+     "b1": "pular",
+     "b2": "muro"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
+      "db": -11,
+      "dur": 0.8,
+      "desc": "footsteps on concrete",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_small_toy_car_crashing_into_a_brick_wall_with_crunch.mp3",
+      "db": -8,
+      "dur": 1.2,
+      "desc": "a car crash",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "humor",
+   "_funcao": "3D: o carrinho vermelho indo contra o muro de tijolo; ele pula no 'pular' e a batida vem no 'muro' (comparação pop)",
+   "_enquadramento": "AÇÃO: o carro batendo no muro (centro = o carro)",
+   "foley": "rua_cidade",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Na real,",
+   "clipe": "pexels_37149347.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: elevador de vidro descendo tranquilo no poço aberto de um prédio",
+   "_enquadramento": "AÇÃO: a cabine de vidro descendo (centro = a cabine)",
+   "foley": "escritorio",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
+     "db": -12,
+     "dur": 0.6,
+     "desc": "a bell ding",
+     "em": "Na",
+     "no_clipe": 2.2
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Ele",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "cabos",
+    "eventos": {
+     "b1": "cabos"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D: a câmera sobe pelos 6 cabos de aço até a polia; balão 6 CABOS no 'cabos'",
+   "_enquadramento": "AÇÃO: a câmera subindo pelos cabos (centro = os cabos)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "e cada",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "cada",
+    "eventos": {
+     "s0": "cada",
+     "b1": "segura"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3",
+      "db": -8,
+      "dur": 1.0,
+      "desc": "a metallic clang",
+      "evento": "s0"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_single_loud_heavy_iron_clang.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "a metallic clang",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "mentira!",
+   "_funcao": "3D: 5 cabos estouram um a um e a cabine nem balança; o último brilha; balão 1 SEGURA TUDO",
+   "_enquadramento": "AÇÃO: os cabos estourando (centro = o topo da cabine)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "E se todos",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "freio",
+    "eventos": {
+     "a": "arrebentarem",
+     "c2": "regulador",
+     "b1": "velocidade",
+     "c3": "trava",
+     "b2": "garras"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3",
+      "db": -8,
+      "dur": 1.0,
+      "desc": "a metallic clang",
+      "evento": "a"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_flywheel_spinning_up_fast_then_a_sharp_mechani.mp3",
+      "db": -10,
+      "dur": 1.2,
+      "desc": "a ratchet clicking",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_metal_brake_shoes_grinding_hard_against_a_steel_rail_w.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "metal grinding screech",
+      "evento": "c3"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_single_loud_heavy_iron_clang.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "a metallic clang",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "ápice",
+   "_funcao": "3D: o último cabo arrebenta e a cabine cai; corte pro REGULADOR girando, os pesinhos abrem e disparam; corte pras GARRAS mordendo o trilho com faísca no 'trava'; balão TRAVOU! (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: as garras travando no trilho (centro = as garras)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "a cabine cai, o regulador dispara e as garras travam no trilho"
+  },
+  {
+   "em": "Esse",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "otis",
+    "eventos": {
+     "b1": "dono"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "admiração",
+   "_funcao": "3D: Nova York 1854, o Otis (personagem do canal de sobrecasaca, sem chapéu) na plataforma diante do público; balão O DONO",
+   "_enquadramento": "AÇÃO: o Otis apresentando a plataforma (centro = o Otis)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "em 1854,",
+   "clipe": "commons_Elisha_OTIS_1854.jpg",
+   "inicio": 0,
+   "alvo": [
+    0.63,
+    0.36
+   ],
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "prova",
+   "_funcao": "GRAVURA REAL: o Otis na plataforma, a corda sendo cortada diante do público (domínio público)",
+   "_enquadramento": "ROSTO: o Otis na plataforma (centro = o Otis)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_an_axe_chopping_through_a_thick_rope.mp3",
+     "db": -8,
+     "dur": 0.9,
+     "desc": "an axe chop",
+     "em": "em",
+     "no_clipe": 0.9
+    }
+   ],
+   "_sujeito": true,
+   "baixa_res_ok": "gravura/foto de domínio público (Wikimedia Commons): a única imagem livre do acontecimento real, conferida quadro a quadro",
+   "foco": [
+    0.63,
+    0.36
+   ]
+  },
+  {
+   "em": "subiu",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "subiu",
+    "eventos": {
+     "b1": "Nova"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: a plataforma sobe pela torre de madeira, ele acena; balão NOVA YORK 1854",
+   "_enquadramento": "AÇÃO: a plataforma subindo (centro = o Otis)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Mandou",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "corta",
+    "eventos": {
+     "c": "cortar",
+     "ch": "público",
+     "c2": "e ela",
+     "q": "caiu",
+     "t": "travou"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/swish_pano.mp3",
+      "db": -11,
+      "dur": 0.6,
+      "desc": "cloth swish",
+      "evento": "c"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_an_axe_chopping_through_a_thick_rope.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "an axe chop",
+      "evento": "ch"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/queda_vento.mp3",
+      "db": -11,
+      "dur": 1.6,
+      "desc": "rushing wind",
+      "evento": "q"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_single_loud_heavy_iron_clang.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "a metallic clang",
+      "evento": "t"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "PAYOFF",
+   "_sensacao": "ápice",
+   "_funcao": "3D: o ajudante ergue o machado no 'cortar' e corta no 'público'; close na mola achatando e na lingueta entrando no dente: cai no 'caiu', TRAVA no 'travou' (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a lingueta travando no dente (centro = a trava)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "o machado corta a corda, a plataforma cai e trava"
+  },
+  {
+   "em": "Mas",
+   "clipe": "pexels_7076539.mp4",
+   "inicio": 2.0,
+   "alvo": [
+    0.46,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "VIRADA",
+   "_sensacao": "virada",
+   "_funcao": "REAL: o Empire State visto do alto, Nova York de verdade",
+   "_enquadramento": "AÇÃO: o Empire State no meio da cidade (centro = o prédio)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/aviao_passa.mp3",
+     "db": -10,
+     "dur": 1.5,
+     "desc": "an airplane flying overhead",
+     "em": "Mas",
+     "no_clipe": 3.8
+    }
+   ],
+   "_sujeito": false
+  },
+  {
+   "em": "um bombardeiro",
+   "clipe": "commons_Empire_State_Building_on_fire_1945_by_INP.jpg",
+   "inicio": 0,
+   "alvo": [
+    0.55,
+    0.32
+   ],
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "_parte": "VIRADA",
+   "_sensacao": "choque",
+   "_funcao": "FOTO REAL 1945: o Empire State pegando fogo depois da batida do bombardeiro (domínio público)",
+   "_enquadramento": "AÇÃO: o fogo no topo do prédio (centro = a fumaça)",
+   "foley": "rua_cidade",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_fire_crackling_and_roaring_inside_a_room.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "fire crackling",
+     "em": "um",
+     "no_clipe": 0.4
+    }
+   ],
+   "_sujeito": false,
+   "baixa_res_ok": "gravura/foto de domínio público (Wikimedia Commons): a única imagem livre do acontecimento real, conferida quadro a quadro",
+   "foco": [
+    0.55,
+    0.32
+   ]
+  },
+  {
+   "em": "e estragou",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "estrago",
+    "eventos": {
+     "b1": "estragou"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_fire_crackling_and_roaring_inside_a_room.mp3",
+      "db": -11,
+      "dur": 1.5,
+      "desc": "fire crackling",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3",
+      "db": -8,
+      "dur": 1.0,
+      "desc": "a metallic clang",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "VIRADA",
+   "_sensacao": "perigo",
+   "_funcao": "3D: a casa de máquinas em chamas, faíscas e os cabos estourando no 'estragou'",
+   "_enquadramento": "AÇÃO: os cabos estourando no fogo (centro = a polia)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Uma",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "entra",
+    "eventos": {
+     "b1": "descer"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
+      "db": -11,
+      "dur": 0.8,
+      "desc": "footsteps on concrete",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_sliding_door_rolling_shut.mp3",
+      "db": -10,
+      "dur": 1.0,
+      "desc": "a sliding door closing",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "VIRADA",
+   "_sensacao": "apreensão",
+   "_funcao": "3D: corredor do 75º andar com fumaça; a ascensorista (uniforme vermelho, sem chapéu) entra mancando, vira e as portas fecham no 'descer'",
+   "_enquadramento": "AÇÃO: a ascensorista entrando na cabine (centro = ela)",
+   "foley": "escritorio",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "e ele despencou",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "despenca",
+    "eventos": {
+     "c": "despencou"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/queda_vento.mp3",
+      "db": -11,
+      "dur": 1.6,
+      "desc": "rushing wind",
+      "evento": "c"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "VIRADA",
+   "_sensacao": "pavor",
+   "_funcao": "3D: a cabine despenca no poço e o número do andar corre 75→1 no balão",
+   "_enquadramento": "AÇÃO: a cabine despencando (centro = a cabine)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Ela",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "fundo",
+    "eventos": {
+     "s": "sobreviveu",
+     "c2": "ar",
+     "c3": "cabo",
+     "c4": "amorteceram"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/swish_pano.mp3",
+      "db": -11,
+      "dur": 0.6,
+      "desc": "cloth swish",
+      "evento": "s"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "c3"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+      "db": -8,
+      "dur": 1.0,
+      "desc": "a heavy thud",
+      "evento": "c4"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "PAYOFF",
+   "_sensacao": "alívio",
+   "_funcao": "3D: ela levanta os braços (SOBREVIVEU); setas do AR ESPREMIDO embaixo da cabine no 'ar'; o monte de cabo brilha (CABO = MOLA) no 'cabo'; a cabine pousa e o monte achata no 'amorteceram'",
+   "_enquadramento": "AÇÃO: a cabine pousando no monte de cabo (centro = a cabine)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "o ar e o cabo amortecem a cabine até ela pousar"
+  },
+  {
+   "em": "Sorte",
+   "animacao": {
+    "nome": "elevadortoy3d",
+    "fase": "sai",
+    "eventos": {
+     "b1": "você",
+     "b2": "inscrito"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
+      "db": -11,
+      "dur": 0.8,
+      "desc": "footsteps on concrete",
+      "em": null
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/swish_pano.mp3",
+      "db": -11,
+      "dur": 0.6,
+      "desc": "cloth swish",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "CTA",
+   "_sensacao": "elogio",
+   "_funcao": "3D CTA: ela sai da cabine no saguão do térreo, bate a poeira, aponta pra você no 'você' e comemora no 'inscrito'; botão SE INSCREVE",
+   "_enquadramento": "AÇÃO: a ascensorista apontando pra câmera (centro = ela)",
+   "foley": "escritorio",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Se não",
+   "clipe": "pixabay_18162.mp4",
+   "inicio": 3.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "loop",
+   "_funcao": "LOOP REAL: o mesmo poço do gancho, outro trecho dos cabos correndo — emenda no 'Se o cabo do elevador arrebentar'",
+   "_enquadramento": "AÇÃO: os cabos correndo no poço (centro = os cabos)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+     "db": -9,
+     "dur": 0.7,
+     "desc": "a deep whoosh",
+     "em": "Se",
+     "no_clipe": 3.3
+    }
+   ],
+   "_sujeito": true
+  }
+ ],
+ "creditos_descricao": "Vídeos: tiburi (Pixabay); Marlon Castor e Laura Tancredi (Pexels). Gravura do teste de Elisha Otis (1854) e foto do Empire State em 1945 (International News Photos): domínio público, Wikimedia Commons. Modelos 3D (CC BY): \"Cartoon Low Poly Car\" by antonmoek, \"Mini Chibi Kid\" by joaobaltieri. Música: \"Complexo Mecânico\" HydroGene (CC0). Sons: ElevenLabs."
+}

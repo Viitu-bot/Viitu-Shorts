@@ -626,7 +626,7 @@ export const ElevadorToy3D: React.FC<{fase: string; dur: number; eventos: Record
       pPos = [0.35 - 0.35 * anda, piso, 3.1 - 3.25 * anda]; pRot = Math.PI + vira * Math.PI;
       pPose = {...(anda < 1 ? passo(8, 0.4, 1) : {}), 'LeftArm': [0, 0, -0.9], 'RightArm': [-0.2, 0, -0.7], 'Head': [0.15, 0, 0.1]};
       portasCab = 0;
-      const fecha = interpolate(f, [fP, fP + 18], [0, 1], suave);
+      const fecha = interpolate(f, [fP, fP + 10], [0, 1], suave);
       cam = [interpolate(f, [0, dur], [1.6, 1.0], suave), piso + 1.7, interpolate(f, [0, dur], [8.6, 7.4], suave)]; alvo = [0, piso + 1.45, 0.6];
       baloes.push({txt: '75º ANDAR', f0: 3, w: V(0, piso + 3.25, 1.2), cor: 'a', tam: 1.3});
       extra = (
