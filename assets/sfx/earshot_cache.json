@@ -2126,5 +2126,29 @@
    "a drawer closing",
    "a metal scrape"
   ]
+ },
+ "gen_a_swimmer_doing_freestyle_strokes_splashing_water_.mp3|1797687717177921684|water splashing": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "an object plunging into water",
+   "bubbles underwater"
+  ]
+ },
+ "gen_a_jet_ski_engine_revving_and_speeding_across_the_o.mp3|1797686935600190205|a jet ski engine": {
+  "verdict": "strong",
+  "z": 3.3,
+  "parece": [
+   "a motorcycle revving",
+   "a snare hit"
+  ]
+ },
+ "gen_a_crowd_of_people_on_a_busy_beach_with_waves_and_s.mp3|1797687718443928369|a crowd at the beach": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "ocean waves",
+   "bubbles underwater"
+  ]
  }
 }
