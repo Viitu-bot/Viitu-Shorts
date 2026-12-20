@@ -2332,5 +2332,99 @@
     0.08
    ]
   ]
+ },
+ "trem_passando.mp3|1797046659486237554|train wheels on rails": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "an electric guitar",
+   "a printer printing"
+  ]
+ },
+ "gen_coffee_cups_and_glasses_clinking_on_a_small_cafe_table.mp3|1797809121103770832|glass clinking": {
+  "verdict": "strong",
+  "z": 3.7,
+  "parece": [
+   "a glass ting",
+   "glass clinking"
+  ]
+ },
+ "gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3|1797806476394651975|train wheels on rails": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a printer printing",
+   "a body falling on the ground"
+  ]
+ },
+ "gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3|1797809180255183749|a motorbike": {
+  "verdict": "strong",
+  "z": 3.5,
+  "parece": [
+   "a motorcycle revving",
+   "a power drill"
+  ]
+ },
+ "gen_footsteps_walking_on_gravel_between_railway_tracks.mp3|1797809125351365019|footsteps on gravel": {
+  "verdict": "strong",
+  "z": 4.9,
+  "parece": [
+   "footsteps on gravel",
+   "walking through dry leaves"
+  ]
+ },
+ "gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3|1797809124002708440|a crowd chattering": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a crowd cheering",
+   "a man shouting"
+  ]
+ },
+ "gen_plastic_stools_and_small_tables_being_dragged_quickly_o.mp3|1797806473716547709|furniture being dragged": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a metal scrape",
+   "a snare roll"
+  ]
+ },
+ "gen_a_police_whistle_blowing_two_sharp_blasts.mp3|1797806475250357485|a whistle": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a kettle whistling",
+   "a balloon squeak"
+  ]
+ },
+ "describe|feira.mp3|1797046659450237552": {
+  "top": [
+   [
+    "a busy cafe",
+    3.1
+   ],
+   [
+    "an office ambience",
+    2.7
+   ],
+   [
+    "a printer printing",
+    2.5
+   ]
+  ],
+  "audioset": [
+   [
+    "Speech",
+    0.69
+   ],
+   [
+    "Inside, public space",
+    0.3
+   ],
+   [
+    "Inside, large room or hall",
+    0.09
+   ]
+  ]
  }
 }

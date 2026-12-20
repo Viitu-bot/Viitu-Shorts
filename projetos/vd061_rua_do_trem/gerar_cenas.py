@@ -13,7 +13,7 @@ PASSOS = (F + "gen_footsteps_walking_on_gravel_between_railway_tracks.mp3", -14,
 BANCO = (F + "gen_plastic_stools_and_small_tables_being_dragged_quickly_o.mp3", -13, 1.5, "furniture being dragged")  # earshot 20/12: plausible
 
 # Brutos crus do TikTok (turista filmando; áudio original desligado; crédito na descrição)
-NAC = "tiktok_travelwithnac_7700944078623624479.mp4"     # moça com coco na mesa, o trem passa colado (444 mil)
+NAC = "tiktok_travelwithnac_7700944078623624479.mp4"     # moça com coco na mesa, o trem passa colado (444 mil); letreiro de local dela em y 0,32–0,36 → zoom ≥ 1,6 com alvo embaixo
 ISA = "tiktok_isabellenihan_7700625474841546006.mp4"     # mesa do café, trem passando do lado (413 mil); legenda dela no MEIO → recorte de cima
 # Apoio livre (Pexels/Pixabay)
 P359 = "pexels_37581359.mp4"    # trem passando a centímetros dos celulares (Na)
@@ -41,7 +41,7 @@ def real(em, clipe, ini, alvo, zoom, parte, sens, func, enq, sfx=None, sfx_t=0.3
 
 cenas = [
     # GANCHO — o trem passando colado na mesa (o quadro mais forte)
-    real("Nessa", NAC, 4.2, [0.55, 0.5], [1.0, 1.15], "GANCHO", "espanto",
+    real("Nessa", NAC, 4.2, [0.45, 0.75], [1.6, 1.75], "GANCHO", "espanto",
          "REAL (gancho): o trem chegando colado na mesa onde a moça toma coco (ÁPICE VISÍVEL: sim)",
          "AÇÃO: o trem passando atrás da mesa (centro = o trem e a moça)", sfx=TREM, sfx_t=0.1, _sujeito=True),
     real("E o povo", ISA, 0.4, TOPO["alvo"], TOPO["zoom"], "GANCHO", "absurdo",
@@ -137,10 +137,10 @@ cenas = [
     real("passageiro", P091, 4.0, [0.5, 0.5], [1.05, 1.2], "MEIO", "nostalgia",
          "REAL: a rua do trem vista do alto (o que pode acabar)", "AÇÃO de longe: a rua inteira (centro = o trilho)", _sujeito=True),
     # CTA — elogio com a prova na tela
-    real("Quem toma", NAC, 1.5, [0.55, 0.5], [1.0, 1.15], "CTA", "admiração",
+    real("Quem toma", NAC, 1.5, [0.5, 0.75], [1.6, 1.75], "CTA", "admiração",
          "REAL (prova na tela): a moça tomando coco de boa com o trem vindo atrás dela", "ROSTO: a moça bebendo, o trem atrás (centro = o rosto)",
          _sujeito=True),
-    real("igual você", NAC, 7.0, [0.65, 0.55], [1.35, 1.5], "CTA", "orgulho",
+    real("igual você", NAC, 7.0, [0.65, 0.7], [1.6, 1.75], "CTA", "orgulho",
          "REAL: a moça rindo com o trem passando a um palmo (rosto positivo no elogio)", "REAÇÃO: o rosto da moça rindo (centro = o rosto)",
          _sujeito=True),
     # FINAL — loop: o farol do trem chegando no fim da rua; o primeiro quadro é o trem raspando na mesa

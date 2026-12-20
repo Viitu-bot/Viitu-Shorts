@@ -58,12 +58,12 @@
    "clipe": "tiktok_travelwithnac_7700944078623624479.mp4",
    "inicio": 4.2,
    "alvo": [
-    0.55,
-    0.5
+    0.45,
+    0.75
    ],
    "zoom": [
-    1.0,
-    1.15
+    1.6,
+    1.75
    ],
    "_parte": "GANCHO",
    "_sensacao": "espanto",
@@ -934,12 +934,12 @@
    "clipe": "tiktok_travelwithnac_7700944078623624479.mp4",
    "inicio": 1.5,
    "alvo": [
-    0.55,
-    0.5
+    0.5,
+    0.75
    ],
    "zoom": [
-    1.0,
-    1.15
+    1.6,
+    1.75
    ],
    "_parte": "CTA",
    "_sensacao": "admiração",
@@ -966,11 +966,11 @@
    "inicio": 7.0,
    "alvo": [
     0.65,
-    0.55
+    0.7
    ],
    "zoom": [
-    1.35,
-    1.5
+    1.6,
+    1.75
    ],
    "_parte": "CTA",
    "_sensacao": "orgulho",
