@@ -1,0 +1,1001 @@
+{
+ "_versao": "v1 20/12: F5 processo (formato d'A Vida, 60–90 s) — ouro do lixo eletrônico, 3 brutos do TikTok @goldman.germany + apoio Pexels/Pixabay; CTA elogio; loop no maçarico → ovo",
+ "formato": "processo",
+ "impacto_em": [
+  "Mas aquilo"
+ ],
+ "destaques": [
+  "ouro",
+  "lixo",
+  "buraco",
+  "cem",
+  "dentinhos",
+  "enferruja",
+  "ácido",
+  "purpurina",
+  "verde",
+  "sujeira",
+  "maçarico",
+  "quilos",
+  "pulmão",
+  "esperta"
+ ],
+ "musica": "jogo_antigo/aventura_descoberta/pixelland_kevin_macleod.mp3",
+ "cta": {
+  "em": "igual",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "sujeito": {
+  "nome": "o ouro tirado do lixo eletrônico",
+  "tipo": "coisa"
+ },
+ "sujeito_real_fonte": "filmagem própria da refinaria @goldman.germany (TikTok), 3 vídeos do mesmo processo",
+ "bruto_cronologico": "tiktok_goldman.germany_7701778328323132705.mp4",
+ "bruto_livre": [
+  "tiktok_goldman.germany_7700693416534969632.mp4",
+  "tiktok_goldman.germany_7695338906845252897.mp4",
+  "pexels_35761695.mp4"
+ ],
+ "sem_3d": "teste F5 processo (dono 20/12): imagem real do processo do começo ao fim, como A Vida é uma Maravilha",
+ "revisao_pt_ok": "revisão manual do Claude (20/12): texto sem erro de português; dono pediu produção automática",
+ "creditos_descricao": "Imagens do processo: @goldman.germany no TikTok. Apoio: ELLUJE, boudib islam, Sasha Poberailo e Kindel Media (Pexels); ke_nny (Pixabay). Música: \"Pixelland\" Kevin MacLeod (incompetech.com), licença CC BY 4.0. Sons: ElevenLabs. Fatos: Fórum Econômico Mundial / Coalizão da ONU para Lixo Eletrônico (2019), World Gold Council, Transcend.",
+ "excecao_dono": {
+  "teste_formatos": "F5 processo 60–90 s — dono 20/12 (formatos d'A Vida, dados/experimentos.md Rodada 2)",
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: vários brutos virais do TikTok da mesma refinaria, transformados; áudio original desligado; crédito na descrição",
+  "loop_visual": "último clipe = o maçarico derretendo; o primeiro = o ovo pronto (o fim desemboca no começo)"
+ },
+ "cenas": [
+  {
+   "em": "Esse ovo",
+   "clipe": "tiktok_goldman.germany_7700693416534969632.mp4",
+   "inicio": 34.8,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL (gancho): o ovo de ouro maciço na palma da mão",
+   "_enquadramento": "CLOSE no objeto: o ovo brilhando na mão (centro = o ovo)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "trecho_conferido": "34,75–36,25 s conferido quadro a quadro: a mesma mão com o ovo, sem corte",
+   "_sujeito": true
+  },
+  {
+   "em": "lixo de",
+   "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
+   "inicio": 4.8,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "nojo",
+   "_funcao": "REAL: saco de placas velhas despejado (o lixo de computador)",
+   "_enquadramento": "AÇÃO: as placas caindo do saco (centro = as placas)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "small hard objects pouring into a bucket",
+     "em": "lixo",
+     "no_clipe": 4.9
+    }
+   ]
+  },
+  {
+   "em": "E ninguém",
+   "clipe": "pexels_35761695.mp4",
+   "inicio": 0.3,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "escala",
+   "_funcao": "APOIO: pedreira com trator (o jeito velho de achar ouro: cavar)",
+   "_enquadramento": "AÇÃO de longe: o trator na cava (centro = o trator)",
+   "foley": "obra",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "no chão",
+   "clipe": "pexels_35761695.mp4",
+   "inicio": 15.5,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.12,
+    1.27
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "peso",
+   "_funcao": "APOIO: terra e pedra sendo revirada",
+   "_enquadramento": "CLOSE: a pedra/terra (centro = a terra)",
+   "foley": "obra",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Celular",
+   "clipe": "pexels_12271136.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "reconhecimento",
+   "_funcao": "APOIO: computadores velhos empilhados (o que todo mundo joga fora)",
+   "_enquadramento": "CLOSE no objeto: os gabinetes e o teclado (centro = os computadores)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "escondem",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 13.25,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "REAL: a mão revirando o monte de beiradas douradas (o ouro escondido)",
+   "_enquadramento": "CLOSE: a mão no monte (centro = a mão)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "velocidade": 0.75,
+   "_sujeito": true
+  },
+  {
+   "em": "só que",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 2.8,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "detalhe",
+   "_funcao": "REAL: lasquinhas de ouro fininhas saindo da placa (bem fininho)",
+   "_enquadramento": "CLOSE (detalhe): a lâmina tirando a película (centro = as lascas)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_knife_scratching_a_notch_into_tree_bark.mp3",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "a knife scraping",
+     "em": "só",
+     "no_clipe": 2.95
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Uma tonelada",
+   "clipe": "pixabay_140076.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "escala",
+   "_funcao": "APOIO: monte de placas trituradas (a tonelada de sucata)",
+   "_enquadramento": "CLOSE: o monte de placas (centro = as placas)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "foco": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "em": "cem vezes",
+   "clipe": "tiktok_goldman.germany_7700693416534969632.mp4",
+   "inicio": 56.3,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "ganância",
+   "_funcao": "REAL: pilha de barras de ouro (o tamanho do prêmio)",
+   "_enquadramento": "CLOSE no objeto: as barras empilhadas (centro = as barras)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_glass_marble_clink.mp3",
+     "db": -12,
+     "dur": 0.8,
+     "desc": "a single clink",
+     "em": "cem",
+     "no_clipe": 56.6
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "que uma",
+   "clipe": "pexels_35761695.mp4",
+   "inicio": 4.0,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "contraste",
+   "_funcao": "APOIO: a pedreira de novo, pedra bruta sem brilho (a comparação)",
+   "_enquadramento": "AÇÃO de longe: a cava de pedra (centro = a pedra)",
+   "foley": "obra",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "O tesouro",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 7.0,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "REAL: o montinho de lascas douradas do lado da memória",
+   "_enquadramento": "CLOSE (detalhe): as lascas e a placa (centro = as lascas)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "velocidade": 0.97,
+   "_sujeito": true
+  },
+  {
+   "em": "dentinhos",
+   "clipe": "tiktok_goldman.germany_7700693416534969632.mp4",
+   "inicio": 0.3,
+   "alvo": [
+    0.62,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "detalhe",
+   "_funcao": "REAL: a faca raspando os dentinhos dourados da memória (o tesouro de perto)",
+   "_enquadramento": "CLOSE (detalhe): a faca nos dentinhos (centro = os contatos)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_knife_scratching_a_notch_into_tree_bark.mp3",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "a knife scraping",
+     "em": "dentinhos",
+     "no_clipe": 0.5
+    }
+   ],
+   "seta": [
+    700,
+    860,
+    150
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Ouro não",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 15.0,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "satisfação",
+   "_funcao": "REAL: punhado de contatos dourados na mão, brilhando sem ferrugem",
+   "_enquadramento": "CLOSE: a mão cheia (centro = os contatos)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3",
+     "db": -14,
+     "dur": 1.0,
+     "desc": "small hard objects pouring into a bucket",
+     "em": "Ouro",
+     "no_clipe": 15.6
+    }
+   ],
+   "velocidade": 0.9,
+   "trecho_conferido": "15,0–16,4 s conferido no quadro: mão com os contatos, sem corte",
+   "_sujeito": true
+  },
+  {
+   "em": "o contato",
+   "clipe": "pexels_10470834.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.23
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "reconhecimento",
+   "_funcao": "APOIO: memória de computador acesa (o contato que nunca falha quando você encaixa)",
+   "_enquadramento": "CLOSE no objeto: a memória (centro = a placa)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
+     "db": -13,
+     "dur": 1.0,
+     "desc": "switches clicking",
+     "em": "o",
+     "no_clipe": 2.8
+    }
+   ]
+  },
+  {
+   "em": "Primeiro",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "ação",
+   "_funcao": "REAL: o tiozinho raspando a beirada da placa",
+   "_enquadramento": "CLOSE (detalhe): a lâmina na beirada (centro = a beirada)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "beirada dourada",
+   "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
+   "inicio": 10.0,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "fartura",
+   "_funcao": "REAL: as beiradas douradas despencando na caixa",
+   "_enquadramento": "AÇÃO: as beiradas caindo (centro = o monte)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "small hard objects pouring into a bucket",
+     "em": "beirada",
+     "no_clipe": 10.1
+    }
+   ]
+  },
+  {
+   "em": "e o resto",
+   "clipe": "tiktok_goldman.germany_7700693416534969632.mp4",
+   "inicio": 5.65,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "desprezo",
+   "_funcao": "REAL: o monte de placas velhas que sobra (a sucata)",
+   "_enquadramento": "CLOSE: as placas amontoadas (centro = as placas)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "velocidade": 0.6,
+   "trecho_conferido": "5,6–6,8 s: corte detectado em 5,60 e 6,83; a cena usa 5,65–6,81"
+  },
+  {
+   "em": "Aí entra",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 17.3,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "perigo",
+   "_funcao": "REAL: o ácido sendo despejado no balde de contatos",
+   "_enquadramento": "AÇÃO: o líquido caindo no balde (centro = o jato)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_water_jet_splashing_down_into_a_pool.mp3",
+     "db": -13,
+     "dur": 1.5,
+     "desc": "liquid pouring and splashing",
+     "em": "Aí",
+     "no_clipe": 17.5
+    }
+   ]
+  },
+  {
+   "em": "que come",
+   "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
+   "inicio": 12.35,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: a mão de luva mexendo os contatos dentro do banho",
+   "_enquadramento": "CLOSE: a mão dentro do líquido (centro = a mão)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3",
+     "db": -12,
+     "dur": 1.5,
+     "desc": "liquid bubbling",
+     "em": "que",
+     "no_clipe": 13.25
+    }
+   ],
+   "velocidade": 0.6,
+   "trecho_conferido": "12,3–13,8 s conferido no quadro: mão no banho, sem corte"
+  },
+  {
+   "em": "Sem chão",
+   "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
+   "inicio": 14.1,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "revelação",
+   "_funcao": "REAL: o balde com a película dourada soltando e boiando",
+   "_enquadramento": "CLOSE: a película no balde (centro = o dourado)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_calm_sea_water_settling_gentle_quiet_ripple.mp3",
+     "db": -12,
+     "dur": 1.5,
+     "desc": "water rippling",
+     "em": "Sem",
+     "no_clipe": 16.1
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "fica boiando",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 8.5,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "encanto",
+   "_funcao": "REAL: o tubo cheio de lasquinhas douradas, igual purpurina",
+   "_enquadramento": "CLOSE (detalhe): as lascas no tubo (centro = o tubo)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "velocidade": 0.88,
+   "_sujeito": true
+  },
+  {
+   "em": "Esse caldo",
+   "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
+   "inicio": 18.0,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "nojo",
+   "_funcao": "REAL: o caldo verde (o cobre dissolvido) no balde",
+   "_enquadramento": "CLOSE: a superfície verde (centro = o caldo)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "velocidade": 0.67
+  },
+  {
+   "em": "o ouro fica",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 36.6,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: o caldo passando pelo pano e o ouro ficando preso",
+   "_enquadramento": "AÇÃO: o despejo no pano (centro = o pano)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/water_drip.mp3",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "water dripping",
+     "em": "o",
+     "no_clipe": 36.8
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Mas aquilo",
+   "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
+   "inicio": 22.6,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "virada",
+   "_funcao": "REAL: a borra dourada no pano, ainda suja",
+   "_enquadramento": "CLOSE: a borra no pano (centro = a borra)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "velocidade": 0.72,
+   "_sujeito": true
+  },
+  {
+   "em": "Ele dissolve",
+   "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
+   "inicio": 25.1,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "mistério",
+   "_funcao": "REAL: a mão de luva trabalhando no balde de inox",
+   "_enquadramento": "AÇÃO: a mão no balde (centro = a mão)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_calm_sea_water_settling_gentle_quiet_ripple.mp3",
+     "db": -12,
+     "dur": 1.5,
+     "desc": "water rippling",
+     "em": "Ele",
+     "no_clipe": 25.8
+    }
+   ]
+  },
+  {
+   "em": "e outro",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 29.3,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "química",
+   "_funcao": "REAL: o tambor azul com o líquido da química",
+   "_enquadramento": "CLOSE: o tambor (centro = o líquido)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "voltar",
+   "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
+   "inicio": 27.8,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "satisfação",
+   "_funcao": "REAL: a esponja de ouro limpinha no fundo do balde",
+   "_enquadramento": "CLOSE no objeto: a esponja dourada (centro = a esponja)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/water_drip.mp3",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "water dripping",
+     "em": "voltar",
+     "no_clipe": 28.9
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Sobra",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 39.6,
+   "alvo": [
+    0.5,
+    0.64
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: a esponja amarela no pano",
+   "_enquadramento": "CLOSE: a esponja (centro = a esponja)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "que vai",
+   "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
+   "inicio": 30.1,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "calor",
+   "_funcao": "REAL: o maçarico derretendo o ouro na cumbuca",
+   "_enquadramento": "AÇÃO: a chama no ouro (centro = a cumbuca)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -9,
+     "dur": 1.5,
+     "desc": "flames igniting",
+     "em": "que",
+     "no_clipe": 30.2
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Derrete",
+   "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
+   "inicio": 38.4,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "orgulho",
+   "_funcao": "REAL: a pepita pronta na mão, perto da balança",
+   "_enquadramento": "CLOSE no objeto: a pepita na mão (centro = o ouro)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "e a balança",
+   "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
+   "inicio": 42.9,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: a balança subindo até 2.000 g com a pepita em cima (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "CLOSE (detalhe): o visor (centro = o número)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
+     "db": -10,
+     "dur": 0.8,
+     "desc": "a short metallic ding",
+     "em": "e",
+     "no_clipe": 44.0
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Só que",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 23.3,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alerta",
+   "_funcao": "REAL: o caldo da química no balde (não é coisa de quintal)",
+   "_enquadramento": "CLOSE: o caldo verde (centro = a superfície)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "o vapor",
+   "clipe": "pexels_8326949.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "perigo",
+   "_funcao": "APOIO: homem de jaleco cheirando o vapor do frasco de química (o perigo do vapor)",
+   "_enquadramento": "CLOSE: o rosto e o frasco (centro = o nariz no vapor)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3",
+     "db": -12,
+     "dur": 1.5,
+     "desc": "a soft hiss",
+     "em": "o",
+     "no_clipe": 1.2
+    }
+   ]
+  },
+  {
+   "em": "Tirar ouro",
+   "clipe": "tiktok_goldman.germany_7700693416534969632.mp4",
+   "inicio": 52.0,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "CTA",
+   "_sensacao": "satisfação",
+   "_funcao": "REAL (prova na tela): as barras de ouro rolando prontas",
+   "_enquadramento": "AÇÃO: as barras passando (centro = as barras)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_glass_marbles_rolling_on_spinning_metal_rollers_ra.mp3",
+     "db": -12,
+     "dur": 1.5,
+     "desc": "objects rolling on metal rollers",
+     "em": "Tirar",
+     "no_clipe": 52.8
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "igual você",
+   "clipe": "tiktok_goldman.germany_7700693416534969632.mp4",
+   "inicio": 49.1,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "_parte": "CTA",
+   "_sensacao": "orgulho",
+   "_funcao": "REAL (prova na tela): a pilha de barras sendo acertada no martelo",
+   "_enquadramento": "AÇÃO: o martelo nas barras (centro = as barras)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_glass_marble_clink.mp3",
+     "db": -12,
+     "dur": 0.8,
+     "desc": "a single clink",
+     "em": "igual",
+     "no_clipe": 49.8
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Se ainda",
+   "clipe": "tiktok_goldman.germany_7695338906845252897.mp4",
+   "inicio": 48.55,
+   "alvo": [
+    0.5,
+    0.64
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "loop: o maçarico derretendo o ouro (o próximo quadro é o ovo pronto do gancho)",
+   "_enquadramento": "AÇÃO: a chama na cumbuca (centro = a cumbuca)",
+   "foley": "oficina",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_fire_crackling_and_roaring_inside_a_room.mp3",
+     "db": -12,
+     "dur": 2.0,
+     "desc": "fire roaring",
+     "em": "Se",
+     "no_clipe": 48.85
+    }
+   ],
+   "velocidade": 0.82,
+   "_sujeito": true
+  }
+ ]
+}
