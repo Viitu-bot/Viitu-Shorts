@@ -5,7 +5,7 @@
   "voz": 0,
   "musica_fala": -16,
   "musica_pausa": -10,
-  "ambiencia": -20,
+  "ambiencia": -26,
   "foley_detalhe": -16,
   "som_original": -16,
   "whoosh": -14,
@@ -54,5 +54,6 @@
  "whoosh_longe_de_efeito_s": 0.3,
  "whoosh_intervalo_s": 0.0,
  "_whoosh_24_11": "dono 24/11 (vd017): cortes no seco → whoosh suave (−14) em toda troca; efeitos de AÇÃO continuam 1 a cada 3 s",
- "_whoosh_27_11": "dono 27/11 (escolheu no chat): whoosh em TODA troca, alternando suave/rápido/grave da biblioteca dele; só pula se um efeito cair a menos de 0,3 s do corte. Efeito de AÇÃO continua 1 a cada 3 s."
+ "_whoosh_27_11": "dono 27/11 (escolheu no chat): whoosh em TODA troca, alternando suave/rápido/grave da biblioteca dele; só pula se um efeito cair a menos de 0,3 s do corte. Efeito de AÇÃO continua 1 a cada 3 s.",
+ "_mix_20_12": "Reclamação #47 (dono 20/12, vd059: 'a zoeira do caralho de fundo… insuportável'): a ambiência 'oficina' era furadeira + serra tocando 75 s sob a voz. /conselho 20/12 (dados/conselho/2026-12-20_2250_…): ambiência −20 → −26 (fica como AR do lugar, sem sumir: #26 'filme mudo'); ambiência só TOM DE LUGAR calmo (trava no viitu.ouvir: ferramenta, buzina, rajada, coisa passando = ❌); leito inteiro (música + ambiência) segue entre −19 e −12 sob a voz e a ambiência sozinha ≤ −22 (SOM MEDIDO). Música continua −16 (dono quer ouvir a música)."
 }

@@ -67,7 +67,7 @@ escala a cada 1,5–2 s; imagem indireta que antecipa a frase; tensão no meio; 
 - Máx. 1 efeito de AÇÃO a cada 3 s; whoosh (−14) em TODA troca, alternando suave/rápido/grave, só pula se um efeito cair a < 0,3 s do corte (dono 27/11); tremida leve nos impactos (tiro/explosão). O som apoia, não aparece mais que a história.
 - Mixagem automática (`viitu/som_final.py`, `edicao/especificacao.json`): voz NA FRENTE com tratamento leve · música −16 na mixagem (audível sob a voz contínua) · efeitos −10 a −5 dB
   (dono 24/11: voz B escolhida de ouvido; música subiu no vd017; teste A/B só se ele pedir) · voz ≥ 3,0 palavras/s · abertura no nível da voz (identidade). Música SEMPRE dentro do arquivo (trilha própria licenciada).
-- **Imersão (dono 27/11):** ambiência do lugar (`biblioteca_sfx/05_ambiencia`) + foley do que aparece + whoosh em toda troca — as 3 camadas em todo vídeo.
+- **Imersão (dono 27/11):** ambiência do lugar (`biblioteca_sfx/05_ambiencia`) + foley do que aparece + whoosh em toda troca — as 3 camadas em todo vídeo. **Ambiência = só o AR do lugar, calmo, a −26 (dono 20/12, #47 'zoeira de fundo'):** ferramenta/máquina/rajada/buzina nunca vira fundo; o ouvido barra.
 - Todo efeito passa pelo OUVIDO (`viitu.ouvir`, earshot) na decupagem: som que não soa como o pedido barra o render.
 
 ## Aleatoriedade programada 70/20/10 (`edicao/matriz_702010.md`)

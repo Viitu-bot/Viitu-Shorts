@@ -57,6 +57,51 @@ def _match(arq: Path, desc: str, cache: dict) -> dict:
     return res
 
 
+# AMBIÊNCIA = TOM DE LUGAR (reclamação #47, dono 20/12, vd059: "a zoeira do caralho de fundo… insuportável"): a ambiência
+# "oficina" era uma furadeira + serra (earshot: power drill z+4,9) tocando 75 s embaixo da voz. Ambiência é o AR do lugar,
+# contínuo e calmo; ferramenta, máquina em ação, rajada, buzina ou coisa passando é EFEITO pontual na cena, nunca fundo.
+# (A contagem de ataques/s do earshot não serve aqui: tom de sala calmo dá 9–10/s.)
+AMB_PROIBIDO = ("drill", "saw", "power tool", "tool", "vacuum", "hair dryer", "horn", "siren", "alarm", "explosion",
+                "firework", "gun", "gust", "swoosh", "driving past", "hammer", "chainsaw", "grinder", "jackhammer")
+
+
+def _descrever(arq: Path, cache: dict) -> dict:
+    chave = f"describe|{arq.resolve().name}|{arq.resolve().stat().st_mtime_ns}"
+    if chave in cache:
+        return cache[chave]
+    env = {**os.environ, "EARSHOT_THREADS": os.environ.get("EARSHOT_THREADS", "3")}
+    r = subprocess.run([BIN, "describe", str(arq), "--json"], capture_output=True, text=True, env=env, timeout=300)
+    d = json.loads(r.stdout)
+    res = {"top": [(t.get("term", ""), round(float(t.get("z", 0)), 1)) for t in (d.get("top_tags") or [])[:3]],
+           "audioset": [(a.get("label", ""), round(float(a.get("p", 0)), 2)) for a in (d.get("audioset") or [])[:3]]}
+    cache[chave] = res
+    return res
+
+
+def _ambiencias(cfg: dict, cache: dict) -> tuple[list[str], list[str], list[str]]:
+    erros, avisos, linhas = [], [], []
+    for nome in sorted({c.get("foley") for c in cfg["cenas"] if c.get("foley")}):
+        arq = RAIZ / "biblioteca_sfx" / "05_ambiencia" / f"{nome}.mp3"
+        if not arq.exists():
+            continue
+        d = _descrever(arq, cache)
+        ruim = lambda s: any(p in s.lower() for p in AMB_PROIBIDO)
+        primeiro = d["top"][0][0] if d["top"] else ""
+        as_ruim = [f"{l} {p}" for l, p in d["audioset"] if p >= 0.15 and ruim(l)]
+        outros = [f"{t} (z {z})" for t, z in d["top"][1:] if z >= 2.5 and ruim(t)]
+        txt = f"ambiência '{nome}': soa como {', '.join(f'{t} (z {z})' for t, z in d['top'])}"
+        if ruim(primeiro) or as_ruim:
+            txt = "❌ " + txt + " — é EFEITO, não fundo: trocar por tom de lugar calmo (reclamação #47)"
+            erros.append(txt)
+        elif outros:
+            txt = "⚠️ " + txt + f" — tem pedaço de evento no fundo: {', '.join(outros)}"
+            avisos.append(txt)
+        else:
+            txt = "✅ " + txt
+        linhas.append(txt)
+    return erros, avisos, linhas
+
+
 def ouvir(projeto: str) -> tuple[list[str], list[str], list[str]]:
     """→ (erros, avisos, linhas para a decupagem)."""
     if not Path(BIN).exists():
@@ -81,6 +126,8 @@ def ouvir(projeto: str) -> tuple[list[str], list[str], list[str]]:
                 erros.append(txt)
             elif marca == "⚠️":
                 avisos.append(txt)
+    e2, a2, l2 = _ambiencias(cfg, cache)
+    erros += e2; avisos += a2; linhas += l2
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
     return erros, avisos, linhas
 

@@ -39,7 +39,7 @@ Timing (mesmo pacote): whoosh começa 2 quadros ANTES do corte; o riser TERMINA 
 
 ## Imersão (dono 27/11, vd021: "faltou atenção nos efeitos… o foley, a ambientação… toda aquela imersão")
 Todo vídeo tem as 3 camadas, conferidas na decupagem:
-1. **Ambiência** (05_ambiencia) em ≥ 70% das cenas — o lugar soa (oficina na serra, feira na demonstração…).
+1. **Ambiência** (05_ambiencia) em ≥ 70% das cenas — o lugar soa (oficina na serra, feira na demonstração…). **Só TOM DE LUGAR calmo e contínuo, a −26 sob a voz (reclamação #47, 20/12: a 'oficina' era uma furadeira e virou 'zoeira de fundo')** — ferramenta, máquina em ação, rajada, buzina ou carro passando é EFEITO pontual (03/01), nunca fundo; o `viitu.ouvir` barra ambiência que soa assim (`vento_alto`, `vento_gelado`, `rua_cidade`, `rodovia` estão barradas: usar `vento_calmo`, `feira`…).
 2. **Foley do que aparece** (03_foley_textura) — a coisa na tela faz barulho NA palavra/no ápice: motor da serra ligada
    (`serra_ligada`), a lâmina afundando (`lamina_afunda_mesa`), batida seca (`batida_seca_madeira`), freio (`freio_serra_clack`).
 3. **Transição** (02_transicoes_sutis) em TODA troca: `whoosh_rapido` (cena de ação), `whoosh_grave` (antes da revelação),

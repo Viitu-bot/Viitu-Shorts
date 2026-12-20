@@ -102,6 +102,12 @@ def medir(projeto: str, plano: dict) -> dict:
     tapa = float(np.percentile((F - V)[fala], 98))
     dg = _ler(st / "ding.wav") if (st / "ding.wav").exists() else np.zeros(1600, np.float32)
     dpk = float(max(db(dg[i:i + w]) for i in range(0, 4 * w, w // 2)) - vref)                 # efeito acima da voz em plena fala
+    # AMBIÊNCIA SOZINHA sob a voz (reclamação #47, dono 20/12: "zoeira de fundo"): o ar do lugar, não barulho por cima da fala
+    am_arq = st / "ambiencia_m.wav"
+    am = _ler(am_arq)[:n] if am_arq.exists() else np.zeros(n, np.float32)
+    A = jan(np.pad(am, (0, max(n - len(am), 0))))
+    tem_amb = fala & (A > -80)
+    amb_sob = float(np.median(A[tem_amb] - vref)) if tem_amb.sum() >= 10 else None
     app = str(json.loads((pasta_proj(projeto) / "cenas.json").read_text(encoding="utf-8")).get("musica", "")).startswith("app:")
     r = {
         "musica_sob_voz_db": ("pelo app" if app else round(sob, 1), app or -19 <= sob <= -12),   # dono 24/11: música AUDÍVEL sob a voz (vd017: −17 não dava pra ouvir)       # BÍBLIA §4: audível no celular
@@ -110,6 +116,7 @@ def medir(projeto: str, plano: dict) -> dict:
         "impacto_virada_db": ([round(x, 1) for x in imp], all(x >= -8 for x in imp)),   # som B (dono 24/11): virada entre −8 e 0 da voz
         "efeito_sobre_voz_db": (round(tapa, 1), tapa <= 0),
         "ding_frame0_db": (round(dpk, 1), dpk >= -3),                   # BÍBLIA §2: o ding tem que ser OUVIDO
+        "ambiencia_sob_voz_db": ("sem ambiência" if amb_sob is None else round(amb_sob, 1), amb_sob is None or amb_sob <= -22),   # #47: −26 no alvo
     }
     print("SOM MEDIDO:")
     for k, (val, ok) in r.items():
@@ -211,7 +218,7 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
     fx += vir                                                                     # boom medido: no nível da voz
     st = pasta / "saida" / "stems"
     st.mkdir(parents=True, exist_ok=True)
-    for nome, x in (("voz", voz), ("leito", leito), ("efeitos", fx)):
+    for nome, x in (("voz", voz), ("leito", leito), ("efeitos", fx), ("ambiencia", (0 * amb if limpo else amb) * vac)):
         _wav(x, st / f"{nome}.wav")
     # ABERTURA DO CANAL (dono, 20/11 — opção D): o ding em DOIS toques colados (0,12 s) + eco estéreo que atravessa
     # a cabeça e some em ~1,3 s. Estéreo de verdade (o resto do mix continua igual nos dois lados). No nível da voz.
@@ -230,11 +237,13 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
     mix = st / "mix.wav"
     grafo = (
         # VOZ TRATADA (dono 24/11, vd016): tira grave/embolado, dá presença e brilho, segura o "s" e comprime para ficar na frente
-        f"[0:a]{CADEIA_VOZ[ESP.get('voz_cadeia', 'suave')]},asplit=3[v][vk1][vk2];"
+        f"[0:a]{CADEIA_VOZ[ESP.get('voz_cadeia', 'suave')]},asplit=4[v][vk1][vk2][vk3];"
         # leito: sidechain real pela voz — abaixa ~10 dB quando a voz fala, sobe nas pausas (soltura 250 ms: sem bombear)
         f"[1:a][vk1]sidechaincompress=threshold=0.05:ratio={ESP.get('duck_ratio', 2)}:attack=15:release=250:knee=4[l];"
         # efeitos curtos: só encostam (ratio baixo), continuam claros
         "[2:a][vk2]sidechaincompress=threshold=0.05:ratio=1.5:attack=5:release=150[f];"
+        # ambiência sozinha (já está dentro do leito), com o mesmo abaixamento do leito: só para o SOM MEDIDO (#47)
+        f"[4:a][vk3]sidechaincompress=threshold=0.05:ratio={ESP.get('duck_ratio', 2)}:attack=15:release=250:knee=4[am];"
         "[l]asplit=2[l1][l2];[f]asplit=2[f1][f2];[v]asplit=2[v1][v2];"
         # saída ESTÉREO (a abertura tem eco esquerda/direita); voz, leito e efeitos iguais nos dois lados
         "[v1]aformat=channel_layouts=stereo[vs];[l1]aformat=channel_layouts=stereo[ls];[f1]aformat=channel_layouts=stereo[fs];"
@@ -243,9 +252,9 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
         "loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[out]"
     )
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(st / "voz.wav"), "-i", str(st / "leito.wav"),
-                    "-i", str(st / "efeitos.wav"), "-i", str(st / "ding.wav"), "-filter_complex", grafo, "-map", "[out]", "-c:a", "pcm_s16le",
+                    "-i", str(st / "efeitos.wav"), "-i", str(st / "ding.wav"), "-i", str(st / "ambiencia.wav"), "-filter_complex", grafo, "-map", "[out]", "-c:a", "pcm_s16le",
                     str(mix), "-map", "[v2]", str(st / "voz_m.wav"), "-map", "[l2]", str(st / "leito_m.wav"),
-                    "-map", "[f2]", str(st / "efeitos_m.wav")], check=True)
+                    "-map", "[f2]", str(st / "efeitos_m.wav"), "-map", "[am]", str(st / "ambiencia_m.wav")], check=True)
     medidas = medir(projeto, plano)
     if previa:
         # PRÉVIA ANTES DO RENDER (dono 26/11: "todo o vídeo deve ser revisado antes de renderizado"): o som final inteiro

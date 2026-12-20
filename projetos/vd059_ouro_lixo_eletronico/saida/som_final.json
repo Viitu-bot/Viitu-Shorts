@@ -1,15 +1,15 @@
 {
  "voz_db": -14.9,
- "leito_db": -22.3,
+ "leito_db": -23.2,
  "efeitos_db": -31.9,
  "mp4": "remotion/out/vd059_ouro_lixo_eletronico.mp4",
  "medidas": {
   "musica_sob_voz_db": {
-   "valor": -13.5,
+   "valor": -15.3,
    "ok": true
   },
   "musica_respira_db": {
-   "valor": 6.2,
+   "valor": 6.5,
    "ok": true
   },
   "efeitos_acao_audiveis": {
@@ -28,6 +28,10 @@
   },
   "ding_frame0_db": {
    "valor": 4.8,
+   "ok": true
+  },
+  "ambiencia_sob_voz_db": {
+   "valor": -24.0,
    "ok": true
   }
  }
