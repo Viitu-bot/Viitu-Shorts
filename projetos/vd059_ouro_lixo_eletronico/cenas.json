@@ -92,7 +92,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3",
      "db": -11,
      "dur": 1.5,
-     "desc": "small hard objects pouring into a bucket",
+     "desc": "coins dropping",
      "em": "lixo",
      "no_clipe": 4.9
     }
@@ -177,6 +177,16 @@
    "foley": "oficina",
    "som_original": false,
    "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3",
+     "db": -14,
+     "dur": 1.0,
+     "desc": "coins dropping",
+     "em": "escondem",
+     "no_clipe": 13.45
+    }
+   ],
    "velocidade": 0.75,
    "_sujeito": true
   },
@@ -201,12 +211,12 @@
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_knife_scratching_a_notch_into_tree_bark.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_metal_blade_scraping_circuit_board.mp3",
      "db": -10,
      "dur": 1.2,
-     "desc": "a knife scraping",
+     "desc": "a metal scrape",
      "em": "só",
-     "no_clipe": 2.95
+     "no_clipe": 3.4
     }
    ],
    "_sujeito": true
@@ -256,12 +266,12 @@
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_glass_marble_clink.mp3",
-     "db": -12,
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
+     "db": -14,
      "dur": 0.8,
-     "desc": "a single clink",
+     "desc": "a short metallic ding",
      "em": "cem",
-     "no_clipe": 56.6
+     "no_clipe": 56.65
     }
    ],
    "_sujeito": true
@@ -329,18 +339,18 @@
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_knife_scratching_a_notch_into_tree_bark.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_metal_blade_scraping_circuit_board.mp3",
      "db": -10,
      "dur": 1.2,
-     "desc": "a knife scraping",
+     "desc": "a metal scrape",
      "em": "dentinhos",
      "no_clipe": 0.5
     }
    ],
    "seta": [
-    700,
-    860,
-    150
+    430,
+    760,
+    140
    ],
    "_sujeito": true
   },
@@ -368,7 +378,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3",
      "db": -14,
      "dur": 1.0,
-     "desc": "small hard objects pouring into a bucket",
+     "desc": "coins dropping",
      "em": "Ouro",
      "no_clipe": 15.6
     }
@@ -395,17 +405,7 @@
    "_enquadramento": "CLOSE no objeto: a memória (centro = a placa)",
    "foley": "oficina",
    "som_original": false,
-   "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
-     "db": -13,
-     "dur": 1.0,
-     "desc": "switches clicking",
-     "em": "o",
-     "no_clipe": 2.8
-    }
-   ]
+   "revisao": "manual"
   },
   {
    "em": "Primeiro",
@@ -451,7 +451,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3",
      "db": -11,
      "dur": 1.5,
-     "desc": "small hard objects pouring into a bucket",
+     "desc": "coins dropping",
      "em": "beirada",
      "no_clipe": 10.1
     }
@@ -613,6 +613,16 @@
    "foley": "oficina",
    "som_original": false,
    "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/underwater_bubbles.mp3",
+     "db": -14,
+     "dur": 1.2,
+     "desc": "liquid bubbling",
+     "em": "Esse",
+     "no_clipe": 18.6
+    }
+   ],
    "velocidade": 0.67
   },
   {
@@ -639,7 +649,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/water_drip.mp3",
      "db": -10,
      "dur": 1.2,
-     "desc": "water dripping",
+     "desc": "pouring water",
      "em": "o",
      "no_clipe": 36.8
     }
@@ -739,12 +749,12 @@
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/water_drip.mp3",
-     "db": -10,
-     "dur": 1.2,
-     "desc": "water dripping",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_calm_sea_water_settling_gentle_quiet_ripple.mp3",
+     "db": -12,
+     "dur": 1.5,
+     "desc": "water rippling",
      "em": "voltar",
-     "no_clipe": 28.9
+     "no_clipe": 28.7
     }
    ],
    "_sujeito": true
@@ -804,10 +814,10 @@
   {
    "em": "Derrete",
    "clipe": "tiktok_goldman.germany_7701778328323132705.mp4",
-   "inicio": 38.4,
+   "inicio": 33.15,
    "alvo": [
     0.5,
-    0.62
+    0.64
    ],
    "zoom": [
     1.25,
@@ -815,11 +825,13 @@
    ],
    "_parte": "MEIO",
    "_sensacao": "orgulho",
-   "_funcao": "REAL: a pepita pronta na mão, perto da balança",
-   "_enquadramento": "CLOSE no objeto: a pepita na mão (centro = o ouro)",
+   "_funcao": "REAL: a pepita pronta na mão (o ovo do gancho, agora com a resposta)",
+   "_enquadramento": "CLOSE no objeto: o ovo na mão (centro = o ouro)",
    "foley": "oficina",
    "som_original": false,
    "revisao": "manual",
+   "velocidade": 0.97,
+   "trecho_conferido": "33,1–35,0 s conferido no quadro: mão com o ovo, sem corte",
    "_sujeito": true
   },
   {
@@ -955,10 +967,10 @@
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_glass_marble_clink.mp3",
-     "db": -12,
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
+     "db": -13,
      "dur": 0.8,
-     "desc": "a single clink",
+     "desc": "a short metallic ding",
      "em": "igual",
      "no_clipe": 49.8
     }

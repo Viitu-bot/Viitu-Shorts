@@ -2150,5 +2150,117 @@
    "ocean waves",
    "bubbles underwater"
   ]
+ },
+ "gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3|1797046659474237554|small hard objects pouring into a bucket": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "coins dropping",
+   "dominoes falling"
+  ]
+ },
+ "gen_a_knife_scratching_a_notch_into_tree_bark.mp3|1797627120844518439|a knife scraping": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "crisp hi-hats",
+   "a rubber stretch"
+  ]
+ },
+ "gen_single_glass_marble_clink.mp3|1797046659474237554|a single clink": {
+  "verdict": "no match",
+  "z": 1.2,
+  "parece": [
+   "a triangle hit",
+   "ice cubes in a glass"
+  ]
+ },
+ "gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3|1797186643983268382|switches clicking": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "a single mechanical keyboard key press",
+   "a spacebar press"
+  ]
+ },
+ "gen_water_jet_splashing_down_into_a_pool.mp3|1797046659478237554|liquid pouring and splashing": {
+  "verdict": "strong",
+  "z": 3.9,
+  "parece": [
+   "an object plunging into water",
+   "a squishy wet squelch"
+  ]
+ },
+ "underwater_bubbles.mp3|1797154890134998095|liquid bubbling": {
+  "verdict": "strong",
+  "z": 4.7,
+  "parece": [
+   "bubbles underwater",
+   "being underwater"
+  ]
+ },
+ "gen_calm_sea_water_settling_gentle_quiet_ripple.mp3|1797046659470237553|water rippling": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "water splashing",
+   "an object plunging into water"
+  ]
+ },
+ "gen_flames_igniting_with_a_sudden_fire_whoosh.mp3|1797351206111870067|flames igniting": {
+  "verdict": "strong",
+  "z": 4.8,
+  "parece": [
+   "a match being struck",
+   "a crackling fire"
+  ]
+ },
+ "gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3|1797046659470237553|a short metallic ding": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a glass ting",
+   "a triangle hit"
+  ]
+ },
+ "gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3|1797046659474237554|a soft hiss": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "a spray can hissing",
+   "crisp hi-hats"
+  ]
+ },
+ "gen_glass_marbles_rolling_on_spinning_metal_rollers_ra.mp3|1797046659474237554|objects rolling on metal rollers": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "coins dropping",
+   "dominoes falling"
+  ]
+ },
+ "gen_fire_crackling_and_roaring_inside_a_room.mp3|1797646220408298683|fire roaring": {
+  "verdict": "strong",
+  "z": 3.8,
+  "parece": [
+   "a crackling fire",
+   "a match being struck"
+  ]
+ },
+ "gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3|1797046659474237554|coins dropping": {
+  "verdict": "strong",
+  "z": 4.3,
+  "parece": [
+   "coins dropping",
+   "dominoes falling"
+  ]
+ },
+ "gen_metal_blade_scraping_circuit_board.mp3|1797800041980535312|a metal scrape": {
+  "verdict": "strong",
+  "z": 4.1,
+  "parece": [
+   "a metal scrape",
+   "a triangle hit"
+  ]
  }
 }

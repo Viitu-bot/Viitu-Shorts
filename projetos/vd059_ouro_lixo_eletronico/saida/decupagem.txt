@@ -1,0 +1,59 @@
+# Decupagem vd059_ouro_lixo_eletronico — formato processo — música jogo_antigo/aventura_descoberta/pixelland_kevin_macleod.mp3
+1. 0.0-1.5s [GANCHO] "Esse ovo" — tiktok_goldman.germany_77006 @34.8s — REAL (gancho): o ovo de ouro maciço na palma da mão — sons: []
+2. 1.5-2.7s [GANCHO] "lixo de" — tiktok_goldman.germany_77017 @4.8s — REAL: saco de placas velhas despejado (o lixo de computador) — sons: ['gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3 @4.9s']
+3. 2.7-4.4s [INÍCIO] "E ninguém" — pexels_35761695.mp4 @0.3s — APOIO: pedreira com trator (o jeito velho de achar ouro: cavar) — sons: []
+4. 4.4-5.9s [INÍCIO] "no chão" — pexels_35761695.mp4 @15.5s — APOIO: terra e pedra sendo revirada — sons: []
+5. 5.9-7.3s [INÍCIO] "Celular" — pexels_12271136.mp4 @1.0s — APOIO: computadores velhos empilhados (o que todo mundo joga fora) — sons: []
+6. 7.3-8.9s [INÍCIO] "escondem" — tiktok_goldman.germany_76953 @13.25s — REAL: a mão revirando o monte de beiradas douradas (o ouro escondido) — sons: ['gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3 @13.45s']
+7. 8.9-10.2s [INÍCIO] "só que" — tiktok_goldman.germany_76953 @2.8s — REAL: lasquinhas de ouro fininhas saindo da placa (bem fininho) — sons: ['gen_metal_blade_scraping_circuit_board.mp3 @3.4s']
+8. 10.2-12.0s [INÍCIO] "Uma tonelada" — pixabay_140076.mp4 @1.0s — APOIO: monte de placas trituradas (a tonelada de sucata) — sons: []
+9. 12.0-13.4s [INÍCIO] "cem vezes" — tiktok_goldman.germany_77006 @56.3s — REAL: pilha de barras de ouro (o tamanho do prêmio) — sons: ['gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 @56.65s']
+10. 13.4-15.3s [INÍCIO] "que uma" — pexels_35761695.mp4 @4.0s — APOIO: a pedreira de novo, pedra bruta sem brilho (a comparação) — sons: []
+11. 15.3-16.5s [MEIO] "O tesouro" — tiktok_goldman.germany_76953 @7.0s — REAL: o montinho de lascas douradas do lado da memória — sons: []
+12. 16.5-18.8s [MEIO] "dentinhos" — tiktok_goldman.germany_77006 @0.3s — REAL: a faca raspando os dentinhos dourados da memória (o tesouro de perto) — sons: ['gen_metal_blade_scraping_circuit_board.mp3 @0.5s']
+13. 18.8-20.4s [MEIO] "Ouro não" — tiktok_goldman.germany_76953 @15.0s — REAL: punhado de contatos dourados na mão, brilhando sem ferrugem — sons: ['gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3 @15.6s']
+14. 20.4-23.2s [MEIO] "o contato" — pexels_10470834.mp4 @1.0s — APOIO: memória de computador acesa (o contato que nunca falha quando você encaixa) — sons: []
+15. 23.2-24.7s [MEIO] "Primeiro" — tiktok_goldman.germany_76953 @0.1s — REAL: o tiozinho raspando a beirada da placa — sons: []
+16. 24.7-25.8s [MEIO] "beirada dourada" — tiktok_goldman.germany_77017 @10.0s — REAL: as beiradas douradas despencando na caixa — sons: ['gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3 @10.1s']
+17. 25.8-27.7s [MEIO] "e o resto" — tiktok_goldman.germany_77006 @5.65s — REAL: o monte de placas velhas que sobra (a sucata) — sons: []
+18. 27.7-29.4s [MEIO] "Aí entra" — tiktok_goldman.germany_76953 @17.3s — REAL: o ácido sendo despejado no balde de contatos — sons: ['gen_water_jet_splashing_down_into_a_pool.mp3 @17.5s']
+19. 29.4-31.8s [MEIO] "que come" — tiktok_goldman.germany_77017 @12.35s — REAL: a mão de luva mexendo os contatos dentro do banho — sons: ['underwater_bubbles.mp3 @13.25s']
+20. 31.8-34.1s [MEIO] "Sem chão" — tiktok_goldman.germany_77017 @14.1s — REAL: o balde com a película dourada soltando e boiando — sons: ['gen_calm_sea_water_settling_gentle_quiet_ripple.mp3 @16.1s']
+21. 34.1-36.0s [MEIO] "fica boiando" — tiktok_goldman.germany_76953 @8.5s — REAL: o tubo cheio de lasquinhas douradas, igual purpurina — sons: []
+22. 36.0-38.9s [MEIO] "Esse caldo" — tiktok_goldman.germany_77017 @18.0s — REAL: o caldo verde (o cobre dissolvido) no balde — sons: ['underwater_bubbles.mp3 @18.6s']
+23. 38.9-40.6s [MEIO] "o ouro fica" — tiktok_goldman.germany_76953 @36.6s — REAL: o caldo passando pelo pano e o ouro ficando preso — sons: ['water_drip.mp3 @36.8s']
+24. 40.6-43.5s [MEIO] "Mas aquilo" — tiktok_goldman.germany_77017 @22.6s — REAL: a borra dourada no pano, ainda suja — sons: []
+25. 43.5-45.5s [MEIO] "Ele dissolve" — tiktok_goldman.germany_77017 @25.1s — REAL: a mão de luva trabalhando no balde de inox — sons: ['gen_calm_sea_water_settling_gentle_quiet_ripple.mp3 @25.8s']
+26. 45.5-46.9s [MEIO] "e outro" — tiktok_goldman.germany_76953 @29.3s — REAL: o tambor azul com o líquido da química — sons: []
+27. 46.9-48.7s [MEIO] "voltar" — tiktok_goldman.germany_77017 @27.8s — REAL: a esponja de ouro limpinha no fundo do balde — sons: ['gen_calm_sea_water_settling_gentle_quiet_ripple.mp3 @28.7s']
+28. 48.7-50.2s [MEIO] "Sobra" — tiktok_goldman.germany_76953 @39.6s — REAL: a esponja amarela no pano — sons: []
+29. 50.2-52.6s [MEIO] "que vai" — tiktok_goldman.germany_77017 @30.1s — REAL: o maçarico derretendo o ouro na cumbuca — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @30.2s']
+30. 52.6-54.4s [MEIO] "Derrete" — tiktok_goldman.germany_77017 @33.15s — REAL: a pepita pronta na mão (o ovo do gancho, agora com a resposta) — sons: []
+31. 54.4-56.5s [MEIO] "e a balança" — tiktok_goldman.germany_77017 @42.9s — REAL: a balança subindo até 2.000 g com a pepita em cima (ÁPICE VISÍVEL: sim) — sons: ['gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 @44.0s']
+32. 56.5-58.1s [MEIO] "Só que" — tiktok_goldman.germany_76953 @23.3s — REAL: o caldo da química no balde (não é coisa de quintal) — sons: []
+33. 58.1-60.3s [MEIO] "o vapor" — pexels_8326949.mp4 @1.0s — APOIO: homem de jaleco cheirando o vapor do frasco de química (o perigo do vapor) — sons: ['gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 @1.2s']
+34. 60.3-62.9s [CTA] "Tirar ouro" — tiktok_goldman.germany_77006 @52.0s — REAL (prova na tela): as barras de ouro rolando prontas — sons: ['gen_glass_marbles_rolling_on_spinning_metal_rollers_ra.mp3 @52.8s']
+35. 62.9-64.7s [CTA] "igual você" — tiktok_goldman.germany_77006 @49.1s — REAL (prova na tela): a pilha de barras sendo acertada no martelo — sons: ['gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 @49.8s']
+36. 64.7-67.3s [FINAL] "Se ainda" — tiktok_goldman.germany_76953 @48.55s — loop: o maçarico derretendo o ouro (o próximo quadro é o ovo pronto do gancho) — sons: ['gen_fire_crackling_and_roaring_inside_a_room.mp3 @48.85s']
+
+## OUVIDO (earshot)
+✅ cena 2: gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3 — pedido "coins dropping" → strong (z 4.3)
+✅ cena 6: gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3 — pedido "coins dropping" → strong (z 4.3)
+✅ cena 7: gen_metal_blade_scraping_circuit_board.mp3 — pedido "a metal scrape" → strong (z 4.1)
+✅ cena 9: gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 — pedido "a short metallic ding" → strong (z 3.2)
+✅ cena 12: gen_metal_blade_scraping_circuit_board.mp3 — pedido "a metal scrape" → strong (z 4.1)
+✅ cena 13: gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3 — pedido "coins dropping" → strong (z 4.3)
+✅ cena 16: gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3 — pedido "coins dropping" → strong (z 4.3)
+✅ cena 18: gen_water_jet_splashing_down_into_a_pool.mp3 — pedido "liquid pouring and splashing" → strong (z 3.9)
+✅ cena 19: underwater_bubbles.mp3 — pedido "liquid bubbling" → strong (z 4.7)
+✅ cena 20: gen_calm_sea_water_settling_gentle_quiet_ripple.mp3 — pedido "water rippling" → strong (z 3.6)
+✅ cena 22: underwater_bubbles.mp3 — pedido "liquid bubbling" → strong (z 4.7)
+✅ cena 23: water_drip.mp3 — pedido "pouring water" → strong (z 3.6)
+✅ cena 25: gen_calm_sea_water_settling_gentle_quiet_ripple.mp3 — pedido "water rippling" → strong (z 3.6)
+✅ cena 27: gen_calm_sea_water_settling_gentle_quiet_ripple.mp3 — pedido "water rippling" → strong (z 3.6)
+✅ cena 29: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "flames igniting" → strong (z 4.8)
+✅ cena 31: gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 — pedido "a short metallic ding" → strong (z 3.2)
+⚠️ cena 33: gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 — pedido "a soft hiss" → plausible (z 2.7); soa como: a spray can hissing, crisp hi-hats
+✅ cena 34: gen_glass_marbles_rolling_on_spinning_metal_rollers_ra.mp3 — pedido "objects rolling on metal rollers" → strong (z 3.2)
+✅ cena 35: gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 — pedido "a short metallic ding" → strong (z 3.2)
+✅ cena 36: gen_fire_crackling_and_roaring_inside_a_room.mp3 — pedido "fire roaring" → strong (z 3.8)

@@ -2,10 +2,10 @@ import json
 from pathlib import Path
 
 F = "biblioteca_sfx/03_foley_textura/"
-FACA = (F + "gen_a_knife_scratching_a_notch_into_tree_bark.mp3", -10, 1.2, "a knife scraping")
-DESPEJA = (F + "gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3", -11, 1.5, "small hard objects pouring into a bucket")
+FACA = (F + "gen_metal_blade_scraping_circuit_board.mp3", -10, 1.2, "a metal scrape")   # gerado 20/12, earshot strong
+DESPEJA = (F + "gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3", -11, 1.5, "coins dropping")   # earshot 20/12: strong
 BOLHA = (F + "underwater_bubbles.mp3", -12, 1.5, "liquid bubbling")
-PINGO = (F + "water_drip.mp3", -10, 1.2, "water dripping")
+PINGO = (F + "water_drip.mp3", -10, 1.2, "pouring water")   # earshot 20/12: strong
 FOGO = (F + "gen_flames_igniting_with_a_sudden_fire_whoosh.mp3", -9, 1.5, "flames igniting")
 DING = (F + "gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3", -10, 0.8, "a short metallic ding")
 CHIADO = (F + "gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3", -12, 1.5, "a soft hiss")
@@ -54,28 +54,27 @@ cenas = [
     real("Celular", S, 1.0, [0.5, 0.5], [1.05, 1.2], "INÍCIO", "reconhecimento",
          "APOIO: computadores velhos empilhados (o que todo mundo joga fora)", "CLOSE no objeto: os gabinetes e o teclado (centro = os computadores)"),
     real("escondem", C, 13.25, [0.5, 0.62], [1.3, 1.45], "INÍCIO", "curiosidade",
-         "REAL: a mão revirando o monte de beiradas douradas (o ouro escondido)", "CLOSE: a mão no monte (centro = a mão)", velocidade=0.75, _sujeito=True),
+         "REAL: a mão revirando o monte de beiradas douradas (o ouro escondido)", "CLOSE: a mão no monte (centro = a mão)", velocidade=0.75, sfx=(DESPEJA[0], -14, 1.0, DESPEJA[3]), sfx_t=0.2, _sujeito=True),
     real("só que", C, 2.8, [0.5, 0.62], [1.3, 1.45], "INÍCIO", "detalhe",
          "REAL: lasquinhas de ouro fininhas saindo da placa (bem fininho)", "CLOSE (detalhe): a lâmina tirando a película (centro = as lascas)",
-         sfx=FACA, sfx_t=0.15, _sujeito=True),
+         sfx=FACA, sfx_t=0.6, _sujeito=True),
     real("Uma tonelada", T, 1.0, [0.5, 0.6], [1.1, 1.25], "INÍCIO", "escala",
          "APOIO: monte de placas trituradas (a tonelada de sucata)", "CLOSE: o monte de placas (centro = as placas)", foco=[0.3, 0.5]),
     real("cem vezes", B, 56.3, [0.5, 0.6], [1.25, 1.4], "INÍCIO", "ganância",
-         "REAL: pilha de barras de ouro (o tamanho do prêmio)", "CLOSE no objeto: as barras empilhadas (centro = as barras)", sfx=TINIDO, sfx_t=0.3, _sujeito=True),
+         "REAL: pilha de barras de ouro (o tamanho do prêmio)", "CLOSE no objeto: as barras empilhadas (centro = as barras)", sfx=(DING[0], -14, 0.8, DING[3]), sfx_t=0.35, _sujeito=True),
     real("que uma", Q, 4.0, [0.5, 0.55], [1.1, 1.25], "INÍCIO", "contraste",
          "APOIO: a pedreira de novo, pedra bruta sem brilho (a comparação)", "AÇÃO de longe: a cava de pedra (centro = a pedra)", foley="obra"),
     real("O tesouro", C, 7.0, [0.5, 0.62], [1.3, 1.45], "MEIO", "curiosidade",
          "REAL: o montinho de lascas douradas do lado da memória", "CLOSE (detalhe): as lascas e a placa (centro = as lascas)", velocidade=0.97, _sujeito=True),
     real("dentinhos", B, 0.3, [0.62, 0.6], [1.3, 1.45], "MEIO", "detalhe",
          "REAL: a faca raspando os dentinhos dourados da memória (o tesouro de perto)", "CLOSE (detalhe): a faca nos dentinhos (centro = os contatos)",
-         sfx=FACA, sfx_t=0.2, seta=[700, 860, 150], _sujeito=True),
+         sfx=FACA, sfx_t=0.2, seta=[430, 760, 140], _sujeito=True),
     real("Ouro não", C, 15.0, [0.5, 0.62], [1.3, 1.45], "MEIO", "satisfação",
          "REAL: punhado de contatos dourados na mão, brilhando sem ferrugem", "CLOSE: a mão cheia (centro = os contatos)",
          sfx=(DESPEJA[0], -14, 1.0, DESPEJA[3]), sfx_t=0.6, velocidade=0.9,
          trecho_conferido="15,0–16,4 s conferido no quadro: mão com os contatos, sem corte", _sujeito=True),
     real("o contato", R, 1.0, [0.5, 0.5], [1.08, 1.23], "MEIO", "reconhecimento",
-         "APOIO: memória de computador acesa (o contato que nunca falha quando você encaixa)", "CLOSE no objeto: a memória (centro = a placa)",
-         sfx=CLIQUE, sfx_t=1.8),
+         "APOIO: memória de computador acesa (o contato que nunca falha quando você encaixa)", "CLOSE no objeto: a memória (centro = a placa)"),
     real("Primeiro", C, 0.1, [0.5, 0.62], [1.3, 1.45], "MEIO", "ação",
          "REAL: o tiozinho raspando a beirada da placa", "CLOSE (detalhe): a lâmina na beirada (centro = a beirada)"),
     real("beirada dourada", A, 10.0, [0.5, 0.62], [1.25, 1.4], "MEIO", "fartura",
@@ -93,7 +92,7 @@ cenas = [
     real("fica boiando", C, 8.5, [0.5, 0.62], [1.3, 1.45], "MEIO", "encanto",
          "REAL: o tubo cheio de lasquinhas douradas, igual purpurina", "CLOSE (detalhe): as lascas no tubo (centro = o tubo)", velocidade=0.88, _sujeito=True),
     real("Esse caldo", A, 18.0, [0.5, 0.62], [1.25, 1.4], "MEIO", "nojo",
-         "REAL: o caldo verde (o cobre dissolvido) no balde", "CLOSE: a superfície verde (centro = o caldo)", velocidade=0.67),
+         "REAL: o caldo verde (o cobre dissolvido) no balde", "CLOSE: a superfície verde (centro = o caldo)", velocidade=0.67, sfx=(BOLHA[0], -14, 1.2, BOLHA[3]), sfx_t=0.6),
     real("o ouro fica", C, 36.6, [0.5, 0.62], [1.3, 1.45], "MEIO", "alívio",
          "REAL: o caldo passando pelo pano e o ouro ficando preso", "AÇÃO: o despejo no pano (centro = o pano)", sfx=PINGO, sfx_t=0.2, _sujeito=True),
     real("Mas aquilo", A, 22.6, [0.5, 0.62], [1.25, 1.4], "MEIO", "virada",
@@ -103,13 +102,14 @@ cenas = [
     real("e outro", C, 29.3, [0.5, 0.62], [1.3, 1.45], "MEIO", "química",
          "REAL: o tambor azul com o líquido da química", "CLOSE: o tambor (centro = o líquido)"),
     real("voltar", A, 27.8, [0.5, 0.62], [1.25, 1.4], "MEIO", "satisfação",
-         "REAL: a esponja de ouro limpinha no fundo do balde", "CLOSE no objeto: a esponja dourada (centro = a esponja)", sfx=PINGO, sfx_t=1.1, _sujeito=True),
+         "REAL: a esponja de ouro limpinha no fundo do balde", "CLOSE no objeto: a esponja dourada (centro = a esponja)", sfx=RIPPLE, sfx_t=0.9, _sujeito=True),
     real("Sobra", C, 39.6, [0.5, 0.64], [1.3, 1.45], "MEIO", "expectativa",
          "REAL: a esponja amarela no pano", "CLOSE: a esponja (centro = a esponja)", _sujeito=True),
     real("que vai", A, 30.1, [0.5, 0.62], [1.25, 1.4], "MEIO", "calor",
          "REAL: o maçarico derretendo o ouro na cumbuca", "AÇÃO: a chama no ouro (centro = a cumbuca)", sfx=FOGO, sfx_t=0.1, _sujeito=True),
-    real("Derrete", A, 38.4, [0.5, 0.62], [1.25, 1.4], "MEIO", "orgulho",
-         "REAL: a pepita pronta na mão, perto da balança", "CLOSE no objeto: a pepita na mão (centro = o ouro)", _sujeito=True),
+    real("Derrete", A, 33.15, [0.5, 0.64], [1.25, 1.4], "MEIO", "orgulho",
+         "REAL: a pepita pronta na mão (o ovo do gancho, agora com a resposta)", "CLOSE no objeto: o ovo na mão (centro = o ouro)", velocidade=0.97,
+         trecho_conferido="33,1–35,0 s conferido no quadro: mão com o ovo, sem corte", _sujeito=True),
     real("e a balança", A, 42.9, [0.5, 0.6], [1.25, 1.4], "MEIO", "espanto",
          "REAL: a balança subindo até 2.000 g com a pepita em cima (ÁPICE VISÍVEL: sim)", "CLOSE (detalhe): o visor (centro = o número)",
          sfx=DING, sfx_t=1.1, _sujeito=True),
@@ -122,7 +122,7 @@ cenas = [
          "REAL (prova na tela): as barras de ouro rolando prontas", "AÇÃO: as barras passando (centro = as barras)", sfx=ROLOS, sfx_t=0.8, _sujeito=True),
     real("igual você", B, 49.1, [0.5, 0.62], [1.25, 1.4], "CTA", "orgulho",
          "REAL (prova na tela): a pilha de barras sendo acertada no martelo", "AÇÃO: o martelo nas barras (centro = as barras)",
-         sfx=TINIDO, sfx_t=0.7, _sujeito=True),
+         sfx=(DING[0], -13, 0.8, DING[3]), sfx_t=0.7, _sujeito=True),
     real("Se ainda", C, 48.55, [0.5, 0.64], [1.3, 1.45], "FINAL", "expectativa",
          "loop: o maçarico derretendo o ouro (o próximo quadro é o ovo pronto do gancho)", "AÇÃO: a chama na cumbuca (centro = a cumbuca)",
          velocidade=0.82, sfx=RUGIDO, sfx_t=0.3, _sujeito=True),
