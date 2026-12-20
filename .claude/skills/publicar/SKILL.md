@@ -14,15 +14,25 @@ tags, `publishAt` com fuso -03:00, `privacyStatus` "public", capa) → mostrar o
 `vidiq_social_post_publish`. O comentário fixado e a trivia da Comunidade continuam manuais no app. Se o vidIQ falhar ou o
 vídeo travar em privado, o dono agenda no app do YouTube Studio como antes.
 
-## 1. Título
-- **Busca do YouTube (dono 01/12):** se o tema veio de uma busca real (`viitu.buscas_yt`), o título e a 1ª linha da descrição usam a FRASE BUSCADA (ex.: "Por que o navio não afunda?").
-- Repete a LACUNA do gancho e não pressupõe conhecimento ("O olho da cabra faz algo que o seu não faz", não
-  "Por que o olho da cabra gira?").
-- Fórmulas validadas nos canais BR: "A/O [coisa] que [faz algo incrível]" e "Esse [coisa] [faz algo absurdo]!?".
-- 3ª fórmula (A vida é uma maravilha: "Por que não colocam tela no motor do avião?" 2,6 mi; "Por que tampa tem anel
-  que arrebenta" 2,4 mi): **"Por que [objeto que TODO MUNDO conhece] (não) tem [detalhe/solução óbvia]?"** — é a pergunta
-  que o próprio espectador faria. Vale quando o objeto é conhecido; título vago ("O inimigo do avião...") é o pior caso.
-- 4–8 palavras, 1 emoji no fim, sem CAIXA ALTA gritando. Só em português (dublagem automática está ativa).
+## 1. Título — PADRÃO DOS CANAIS GRANDES (dono 20/12, reclamação #46; conselho `dados/conselho/2026-12-20_0455_…`)
+Dono: "manter um padrão dos títulos, baseado nos canais como A Vida é uma Maravilha… evitar restrição pelo que escreve".
+Base: top 60 d'A Vida e da GeneralTV têm dois-pontos em 1 de 120 títulos e mediana de 7–8 palavras. Os nossos dois títulos com dois-pontos tiveram 56 e 164 views.
+- **Frase natural e completa, com artigo/sujeito, 6–10 palavras, 1 emoji no fim.** A premissa absurda fica nas 4–5 primeiras palavras (reclamação de 14/12).
+- **Só estes moldes:**
+  1. "O/A [coisa] que [faz algo absurdo]" — «A privada que afundou um submarino inteiro 🚽»
+  2. "Esse/Essa [coisa] [faz algo absurdo]" — «Essa cadeira tranca a porta melhor que a chave 🔒»
+  3. "O homem/soldado que [fez algo]" ou "Ele [fez algo]" — «O homem que levou 7 raios e sobreviveu ⚡»
+  4. "Por que [quem/objeto conhecido] [faz algo]?" — «Por que bombeiro sai de cabeça pela janela? 🔥». O "?" no fim sobe a mediana 1,3x n'A Vida.
+  5. "Como [fazem algo]?" — «Como arrastaram uma pedra de 100 toneladas? 🧊»
+  6. "O erro/segredo/perigo/dia [de algo]" — «O erro que todo mundo comete quando o mar puxa 🌊»
+- **PROIBIDO:**
+  - dois-pontos e estilo telegrama («Elevador caindo: pular não salva»)
+  - frase sem artigo ou sem sujeito («Guindaste que constrói a si mesmo», «Lutou 29 anos…»)
+  - verbo de morte ou tragédia acontecendo (morre, afoga, caindo, mata, acidente): usar erro/perigo/risco. As regras de anunciante do YouTube valem para o título; alcance cortado por palavra não é comprovado, mas evitar não custa nada.
+  - hashtag no título
+  - CAIXA ALTA gritando
+- **Busca do YouTube (dono 01/12):** se o tema veio de uma busca real (`viitu.buscas_yt`), use a FRASE BUSCADA, desde que caiba num molde. A 1ª linha da descrição repete essa frase.
+- Repete a LACUNA do gancho e não pressupõe conhecimento. Título vago ("O inimigo do avião…") é o pior caso. Só em português (a dublagem automática está ativa).
 
 ## 1b. Música famosa (cenas.json com "musica": "app:<faixa>")
 Passo extra para o dono no envio: **Adicionar som** → buscar a faixa → volume da faixa em ~10–15% e o som original em 100%.
