@@ -2262,5 +2262,75 @@
    "a metal scrape",
    "a triangle hit"
   ]
+ },
+ "gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3|1797805390030776815|a gust of wind": {
+  "verdict": "strong",
+  "z": 3.9,
+  "parece": [
+   "a gust of wind rushing past",
+   "a fast whoosh"
+  ]
+ },
+ "gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3|1797805391174574944|metal creaking": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "a metal scrape",
+   "a snare roll"
+  ]
+ },
+ "gen_boots_stepping_on_a_metal_grate_walkway.mp3|1797805392341138137|footsteps on metal": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "footsteps on wood",
+   "a wooden knock"
+  ]
+ },
+ "gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3|1797805393815942715|a pen click": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "a plastic toy snapping together",
+   "scissors cutting"
+  ]
+ },
+ "gen_boots_climbing_metal_ladder_rungs_metallic_clanks.mp3|1797805394913962913|metallic clanks": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a metal scrape",
+   "a metallic clang"
+  ]
+ },
+ "describe|vento_calmo.mp3|1797806981313797143": {
+  "top": [
+   [
+    "a quiet room at night",
+    2.8
+   ],
+   [
+    "a quiet room tone",
+    2.6
+   ],
+   [
+    "wind blowing",
+    2.4
+   ]
+  ],
+  "audioset": [
+   [
+    "Silence",
+    0.35
+   ],
+   [
+    "Hum",
+    0.18
+   ],
+   [
+    "Throbbing",
+    0.08
+   ]
+  ]
  }
 }

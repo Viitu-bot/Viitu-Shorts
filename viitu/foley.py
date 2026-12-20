@@ -76,7 +76,9 @@ def escolher(segs: list[dict], pasta: Path, fps: int) -> list[dict]:
         por_cena.append(nomes[i] if p[i] > 0.35 else None)
     faixas = []
     for s, som in zip(segs, por_cena):
-        if not som or not ((FOLEY / f"{som}.mp3").exists() or som in CAMADAS):
+        # biblioteca própria (05_ambiencia) também vale: sem isso, ambiência nova (vento_calmo, feira…) sumia calada (20/12)
+        if not som or not ((FOLEY / f"{som}.mp3").exists() or som in CAMADAS
+                           or (RAIZ / "biblioteca_sfx" / "05_ambiencia" / f"{som}.mp3").exists()):
             continue
         if faixas and faixas[-1]["_som"] == som and abs(faixas[-1]["f1"] - s["f0"]) <= 1:
             faixas[-1]["f1"] = s["f1"]           # continua a mesma ambiência através do corte

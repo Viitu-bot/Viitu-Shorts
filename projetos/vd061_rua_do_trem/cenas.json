@@ -1,5 +1,5 @@
 {
- "_versao": "v1 20/12: F7 achado temático (formato d'A Vida, 60–90 s) — a Rua do Trem de Hanói; brutos do TikTok + apoio Pexels/Pixabay; CTA elogio; loop na moça do coco",
+ "_versao": "v1 20/12: F7 achado temático (formato d'A Vida, 60–90 s) — a Rua do Trem de Hanói; brutos do TikTok + apoio Pexels/Pixabay; CTA elogio; loop no trem chegando",
  "formato": "motivo_oculto",
  "impacto_em": [
   "Mas essa"
@@ -50,8 +50,7 @@
  "creditos_descricao": "Imagens: @travelwithnac e @isabellenihan (TikTok); Na, Long Bui, Huyen Vu e Natalie Birdy (Pexels); Anewlifetraveling (Pixabay). Música: \"Happy Adventure\" TinyWorlds (OpenGameArt), CC0. Sons: ElevenLabs. Fatos: Wikipedia (Hanoi Train Street), VnExpress, AFP.",
  "excecao_dono": {
   "teste_formatos": "F7 achado temático 60–90 s — dono 20/12 (formatos d'A Vida, dados/experimentos.md Rodada 2)",
-  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: 2 brutos virais crus do TikTok (turistas filmando), transformados; legenda da @isabellenihan cortada no recorte; áudio original desligado; crédito na descrição",
-  "loop_visual": "último clipe = o mesmo do gancho (outro momento): a moça do coco com o trem vindo lá atrás; o primeiro quadro é o trem chegando"
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: 2 brutos virais crus do TikTok (turistas filmando), transformados; legenda da @isabellenihan cortada no recorte; áudio original desligado; crédito na descrição"
  },
  "cenas": [
   {
@@ -83,7 +82,8 @@
      "no_clipe": 4.3
     }
    ],
-   "_sujeito": true
+   "_sujeito": true,
+   "acao_continua": "o trem passando colado na mesa da moça até a cara dela de susto"
   },
   {
    "em": "E o povo",
@@ -104,7 +104,17 @@
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_coffee_cups_and_glasses_clinking_on_a_small_cafe_table.mp3",
+     "db": -14,
+     "dur": 1.2,
+     "desc": "glass clinking",
+     "em": "E",
+     "no_clipe": 0.7
+    }
+   ]
   },
   {
    "em": "como se",
@@ -198,7 +208,17 @@
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3",
+     "db": -14,
+     "dur": 1.8,
+     "desc": "a motorbike",
+     "em": "em",
+     "no_clipe": 0.8
+    }
+   ]
   },
   {
    "em": "As casinhas",
@@ -240,7 +260,17 @@
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3",
+     "db": -14,
+     "dur": 1.5,
+     "desc": "footsteps on gravel",
+     "em": "eram",
+     "no_clipe": 9.3
+    }
+   ]
   },
   {
    "em": "E o trilho",
@@ -261,7 +291,17 @@
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3",
+     "db": -15,
+     "dur": 2.0,
+     "desc": "a crowd chattering",
+     "em": "E",
+     "no_clipe": 0.8
+    }
+   ]
   },
   {
    "em": "em alguns",
@@ -303,7 +343,17 @@
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_coffee_cups_and_glasses_clinking_on_a_small_cafe_table.mp3",
+     "db": -14,
+     "dur": 1.2,
+     "desc": "glass clinking",
+     "em": "Aí",
+     "no_clipe": 17.3
+    }
+   ]
   },
   {
    "em": "sala de casa",
@@ -345,7 +395,17 @@
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3",
+     "db": -15,
+     "dur": 2.0,
+     "desc": "a crowd chattering",
+     "em": "E",
+     "no_clipe": 3.3
+    }
+   ]
   },
   {
    "em": "sentar do",
@@ -450,7 +510,7 @@
   {
    "em": "puxa banquinho",
    "clipe": "pexels_34549846.mp4",
-   "inicio": 3.3,
+   "inicio": 4.3,
    "alvo": [
     0.5,
     0.5
@@ -466,12 +526,22 @@
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_plastic_stools_and_small_tables_being_dragged_quickly_o.mp3",
+     "db": -13,
+     "dur": 1.5,
+     "desc": "furniture being dragged",
+     "em": "puxa",
+     "no_clipe": 4.5
+    }
+   ]
   },
   {
    "em": "E o trem passa",
    "clipe": "pexels_37581359.mp4",
-   "inicio": 0.3,
+   "inicio": 1.5,
    "alvo": [
     0.4,
     0.45
@@ -494,7 +564,7 @@
      "dur": 2.0,
      "desc": "train wheels on rails",
      "em": "E",
-     "no_clipe": 0.5
+     "no_clipe": 1.7
     }
    ],
    "contador": {
@@ -529,7 +599,7 @@
   {
    "em": "Tem turista",
    "clipe": "pexels_37581359.mp4",
-   "inicio": 3.0,
+   "inicio": 4.5,
    "alvo": [
     0.55,
     0.6
@@ -539,7 +609,7 @@
     1.2
    ],
    "_parte": "MEIO",
-   "_sensacao": "aflição",
+   "_sensacao": "agonia",
    "_funcao": "REAL: as mãos com celular a centímetros do trem passando",
    "_enquadramento": "MÃO: as mãos e o trem (centro = as mãos)",
    "foley": "feira",
@@ -552,7 +622,7 @@
      "dur": 2.0,
      "desc": "train wheels on rails",
      "em": "Tem",
-     "no_clipe": 3.2
+     "no_clipe": 4.7
     }
    ],
    "_sujeito": true
@@ -560,7 +630,7 @@
   {
    "em": "no último",
    "clipe": "tiktok_isabellenihan_7700625474841546006.mp4",
-   "inicio": 20.5,
+   "inicio": 4.1,
    "alvo": [
     0.45,
     0.3
@@ -571,8 +641,8 @@
    ],
    "_parte": "MEIO",
    "_sensacao": "susto",
-   "_funcao": "REAL: o cabelo da moça voando com o trem passando colado",
-   "_enquadramento": "CLOSE: o cabelo e o trem (centro = o trem)",
+   "_funcao": "REAL: a lateral do trem passando a um palmo da mesa",
+   "_enquadramento": "CLOSE: o trem a centímetros (centro = o trem)",
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
@@ -580,20 +650,20 @@
   },
   {
    "em": "Mas essa",
-   "clipe": "tiktok_travelwithnac_7700944078623624479.mp4",
-   "inicio": 7.0,
+   "clipe": "pixabay_183314.mp4",
+   "inicio": 40.0,
    "alvo": [
-    0.65,
-    0.55
+    0.5,
+    0.5
    ],
    "zoom": [
-    1.35,
-    1.5
+    1.1,
+    1.25
    ],
    "_parte": "MEIO",
-   "_sensacao": "susto",
-   "_funcao": "REAL: a cara da moça com o trem passando a um palmo (reação de verdade)",
-   "_enquadramento": "REAÇÃO: o rosto da moça (centro = o rosto)",
+   "_sensacao": "perigo",
+   "_funcao": "REAL: o trem passando colado na câmera do chão (a festa que deu ruim)",
+   "_enquadramento": "POV: as rodas passando (centro = o trem)",
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
@@ -618,7 +688,17 @@
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3",
+     "db": -15,
+     "dur": 2.0,
+     "desc": "a crowd chattering",
+     "em": "Em",
+     "no_clipe": 7.2
+    }
+   ]
   },
   {
    "em": "fez o trem",
@@ -722,7 +802,17 @@
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3",
+     "db": -14,
+     "dur": 1.8,
+     "desc": "a motorbike",
+     "em": "Não",
+     "no_clipe": 9.8
+    }
+   ]
   },
   {
    "em": "e os cafés",
@@ -747,20 +837,20 @@
   },
   {
    "em": "Teve até",
-   "clipe": "tiktok_isabellenihan_7700625474841546006.mp4",
-   "inicio": 16.0,
+   "clipe": "pexels_37581359.mp4",
+   "inicio": 12.5,
    "alvo": [
-    0.45,
-    0.3
+    0.55,
+    0.55
    ],
    "zoom": [
-    1.8,
-    1.95
+    1.05,
+    1.2
    ],
    "_parte": "MEIO",
-   "_sensacao": "perigo",
-   "_funcao": "REAL: a lateral do trem passando colada na mesa do café",
-   "_enquadramento": "CLOSE: o trem a centímetros (centro = o trem)",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: o turista grudado no trem que passa, celular na mão",
+   "_enquadramento": "MÃO: o celular a centímetros do trem (centro = a mão)",
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
@@ -841,50 +931,8 @@
   },
   {
    "em": "Quem toma",
-   "clipe": "tiktok_isabellenihan_7700625474841546006.mp4",
-   "inicio": 23.5,
-   "alvo": [
-    0.45,
-    0.3
-   ],
-   "zoom": [
-    1.8,
-    1.95
-   ],
-   "_parte": "CTA",
-   "_sensacao": "admiração",
-   "_funcao": "REAL (prova na tela): a moça de óculos rindo com o trem passando atrás",
-   "_enquadramento": "ROSTO: a moça sorrindo (centro = o rosto)",
-   "foley": "feira",
-   "som_original": false,
-   "revisao": "manual",
-   "_sujeito": true
-  },
-  {
-   "em": "igual você",
-   "clipe": "tiktok_isabellenihan_7700625474841546006.mp4",
-   "inicio": 11.0,
-   "alvo": [
-    0.4,
-    0.3
-   ],
-   "zoom": [
-    1.8,
-    1.95
-   ],
-   "_parte": "CTA",
-   "_sensacao": "orgulho",
-   "_funcao": "REAL: a moça gargalhando do lado do trem (rosto positivo no elogio)",
-   "_enquadramento": "ROSTO: a gargalhada (centro = o rosto)",
-   "foley": "feira",
-   "som_original": false,
-   "revisao": "manual",
-   "_sujeito": true
-  },
-  {
-   "em": "Se ainda",
    "clipe": "tiktok_travelwithnac_7700944078623624479.mp4",
-   "inicio": 0.3,
+   "inicio": 1.5,
    "alvo": [
     0.55,
     0.5
@@ -893,14 +941,76 @@
     1.0,
     1.15
    ],
-   "_parte": "FINAL",
-   "_sensacao": "expectativa",
-   "_funcao": "loop: a moça bebendo coco com o trem vindo lá atrás (o próximo quadro é o trem chegando, do gancho)",
-   "_enquadramento": "AÇÃO: a moça e o trem vindo (centro = a moça)",
+   "_parte": "CTA",
+   "_sensacao": "admiração",
+   "_funcao": "REAL (prova na tela): a moça tomando coco de boa com o trem vindo atrás dela",
+   "_enquadramento": "ROSTO: a moça bebendo, o trem atrás (centro = o rosto)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3",
+     "db": -12,
+     "dur": 2.0,
+     "desc": "train wheels on rails",
+     "em": "Quem",
+     "no_clipe": 2.0
+    }
+   ]
+  },
+  {
+   "em": "igual você",
+   "clipe": "tiktok_travelwithnac_7700944078623624479.mp4",
+   "inicio": 7.0,
+   "alvo": [
+    0.65,
+    0.55
+   ],
+   "zoom": [
+    1.35,
+    1.5
+   ],
+   "_parte": "CTA",
+   "_sensacao": "orgulho",
+   "_funcao": "REAL: a moça rindo com o trem passando a um palmo (rosto positivo no elogio)",
+   "_enquadramento": "REAÇÃO: o rosto da moça rindo (centro = o rosto)",
    "foley": "feira",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true
+  },
+  {
+   "em": "Se ainda",
+   "clipe": "pexels_37581334.mp4",
+   "inicio": 22.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "loop: o trem vindo de frente no fim da rua lotada (o próximo quadro é ele raspando na mesa do café, do gancho)",
+   "_enquadramento": "AÇÃO de longe: o farol do trem chegando (centro = o trem)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/trem_passando.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "train wheels on rails",
+     "em": "Se",
+     "no_clipe": 22.3
+    }
+   ]
   }
  ]
 }

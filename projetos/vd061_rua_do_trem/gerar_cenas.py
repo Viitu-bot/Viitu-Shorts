@@ -6,6 +6,11 @@ TREM = (F + "trem_passando.mp3", -11, 2.0, "train wheels on rails")             
 TREM2 = (F + "gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3", -12, 2.0, "train wheels on rails")  # earshot 20/12: plausible
 APITO = (F + "gen_a_police_whistle_blowing_two_sharp_blasts.mp3", -13, 1.2, "a whistle")                          # earshot 20/12: plausible
 THUD = (F + "gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3", -9, 1.0, "a heavy thud")                      # usado no vd053/vd054
+XICARA = (F + "gen_coffee_cups_and_glasses_clinking_on_a_small_cafe_table.mp3", -14, 1.2, "glass clinking")     # earshot 20/12: strong
+MOTO = (F + "gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3", -14, 1.8, "a motorbike")             # earshot 20/12: strong
+MULTIDAO = (F + "gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3", -15, 2.0, "a crowd chattering")     # earshot 20/12: plausible
+PASSOS = (F + "gen_footsteps_walking_on_gravel_between_railway_tracks.mp3", -14, 1.5, "footsteps on gravel")     # earshot 20/12: strong
+BANCO = (F + "gen_plastic_stools_and_small_tables_being_dragged_quickly_o.mp3", -13, 1.5, "furniture being dragged")  # earshot 20/12: plausible
 
 # Brutos crus do TikTok (turista filmando; áudio original desligado; crédito na descrição)
 NAC = "tiktok_travelwithnac_7700944078623624479.mp4"     # moça com coco na mesa, o trem passa colado (444 mil)
@@ -89,24 +94,24 @@ cenas = [
     real("Quando o", P334, 19.5, [0.5, 0.5], [1.05, 1.2], "MEIO", "tensão",
          "REAL: o farol do trem aparecendo no fim da rua, o povo de lado", "AÇÃO de longe: o trem vindo (centro = o farol)",
          _sujeito=True),
-    real("puxa banquinho", P846, 3.3, [0.5, 0.5], [1.05, 1.2], "MEIO", "correria",
+    real("puxa banquinho", P846, 4.3, [0.5, 0.5], [1.05, 1.2], "MEIO", "correria",
          "REAL: o povo encostado nas mesas, o trem chegando de frente", "AÇÃO: o trem vindo na direção das mesas (centro = o trem)",
          _sujeito=True),
-    real("E o trem passa", P359, 0.3, [0.4, 0.45], [1.05, 1.2], "MEIO", "pavor",
+    real("E o trem passa", P359, 1.5, [0.4, 0.45], [1.05, 1.2], "MEIO", "pavor",
          "REAL: o trem vindo de frente pra câmera, a centímetros dos celulares (ÁPICE VISÍVEL: sim)", "AÇÃO: a frente do trem (centro = o trem)",
          contador={"ate": 10, "em": "dez", "ate_palavra": "hora", "sufixo": " KM/H"}, sfx=TREM, sfx_t=0.2, _sujeito=True),
     real("a um palmo", PX, 22.0, [0.5, 0.5], [1.05, 1.2], "MEIO", "aflição",
          "REAL: a lateral do trem passando colada na câmera do chão", "POV: o trem a um palmo (centro = as rodas)",
          _sujeito=True),
-    real("Tem turista", P359, 3.0, [0.55, 0.6], [1.05, 1.2], "MEIO", "aflição",
+    real("Tem turista", P359, 4.5, [0.55, 0.6], [1.05, 1.2], "MEIO", "agonia",
          "REAL: as mãos com celular a centímetros do trem passando", "MÃO: as mãos e o trem (centro = as mãos)",
          sfx=TREM2, sfx_t=0.2, _sujeito=True),
-    real("no último", ISA, 20.5, TOPO["alvo"], TOPO["zoom"], "MEIO", "susto",
-         "REAL: o cabelo da moça voando com o trem passando colado", "CLOSE: o cabelo e o trem (centro = o trem)",
+    real("no último", ISA, 4.1, TOPO["alvo"], TOPO["zoom"], "MEIO", "susto",
+         "REAL: a lateral do trem passando a um palmo da mesa", "CLOSE: o trem a centímetros (centro = o trem)",
          _sujeito=True),
     # VIRADA
-    real("Mas essa", NAC, 7.0, [0.65, 0.55], [1.35, 1.5], "MEIO", "susto",
-         "REAL: a cara da moça com o trem passando a um palmo (reação de verdade)", "REAÇÃO: o rosto da moça (centro = o rosto)",
+    real("Mas essa", PX, 40.0, [0.5, 0.5], [1.1, 1.25], "MEIO", "perigo",
+         "REAL: o trem passando colado na câmera do chão (a festa que deu ruim)", "POV: as rodas passando (centro = o trem)",
          _sujeito=True),
     real("Em dois", P334, 7.0, [0.5, 0.55], [1.05, 1.2], "MEIO", "caos",
          "REAL: a multidão em cima do trilho à noite", "AÇÃO: a multidão no trilho (centro = as pessoas)", _sujeito=True),
@@ -122,8 +127,8 @@ cenas = [
          "REAL: o povo e as motos passando pelo trilho do mesmo jeito", "AÇÃO: as motos cruzando (centro = as pessoas)", _sujeito=True),
     real("e os cafés", P091, 23.0, [0.5, 0.5], [1.05, 1.2], "MEIO", "volta",
          "REAL: os cafés cheios de novo na beira do trilho", "AÇÃO de longe: as mesas cheias (centro = os cafés)", _sujeito=True),
-    real("Teve até", ISA, 16.0, TOPO["alvo"], TOPO["zoom"], "MEIO", "perigo",
-         "REAL: a lateral do trem passando colada na mesa do café", "CLOSE: o trem a centímetros (centro = o trem)", _sujeito=True),
+    real("Teve até", P359, 12.5, [0.55, 0.55], [1.05, 1.2], "MEIO", "tensão",
+         "REAL: o turista grudado no trem que passa, celular na mão", "MÃO: o celular a centímetros do trem (centro = a mão)", _sujeito=True),
     real("pancada", PX, 30.0, [0.5, 0.5], [1.1, 1.25], "MEIO", "impacto",
          "REAL: o trem passando colado na câmera do chão (a pancada)", "POV: as rodas passando (centro = o trem)",
          sfx=THUD, sfx_t=0.1, _sujeito=True),
@@ -132,18 +137,30 @@ cenas = [
     real("passageiro", P091, 4.0, [0.5, 0.5], [1.05, 1.2], "MEIO", "nostalgia",
          "REAL: a rua do trem vista do alto (o que pode acabar)", "AÇÃO de longe: a rua inteira (centro = o trilho)", _sujeito=True),
     # CTA — elogio com a prova na tela
-    real("Quem toma", ISA, 23.5, TOPO["alvo"], TOPO["zoom"], "CTA", "admiração",
-         "REAL (prova na tela): a moça de óculos rindo com o trem passando atrás", "ROSTO: a moça sorrindo (centro = o rosto)", _sujeito=True),
-    real("igual você", ISA, 11.0, [0.4, 0.3], [1.8, 1.95], "CTA", "orgulho",
-         "REAL: a moça gargalhando do lado do trem (rosto positivo no elogio)", "ROSTO: a gargalhada (centro = o rosto)", _sujeito=True),
-    # FINAL — loop: a moça tomando coco e o trem vindo lá atrás; o primeiro quadro é o trem chegando
-    real("Se ainda", NAC, 0.3, [0.55, 0.5], [1.0, 1.15], "FINAL", "expectativa",
-         "loop: a moça bebendo coco com o trem vindo lá atrás (o próximo quadro é o trem chegando, do gancho)",
-         "AÇÃO: a moça e o trem vindo (centro = a moça)", _sujeito=True),
+    real("Quem toma", NAC, 1.5, [0.55, 0.5], [1.0, 1.15], "CTA", "admiração",
+         "REAL (prova na tela): a moça tomando coco de boa com o trem vindo atrás dela", "ROSTO: a moça bebendo, o trem atrás (centro = o rosto)",
+         _sujeito=True),
+    real("igual você", NAC, 7.0, [0.65, 0.55], [1.35, 1.5], "CTA", "orgulho",
+         "REAL: a moça rindo com o trem passando a um palmo (rosto positivo no elogio)", "REAÇÃO: o rosto da moça rindo (centro = o rosto)",
+         _sujeito=True),
+    # FINAL — loop: o farol do trem chegando no fim da rua; o primeiro quadro é o trem raspando na mesa
+    real("Se ainda", P334, 22.0, [0.5, 0.5], [1.05, 1.2], "FINAL", "expectativa",
+         "loop: o trem vindo de frente no fim da rua lotada (o próximo quadro é ele raspando na mesa do café, do gancho)",
+         "AÇÃO de longe: o farol do trem chegando (centro = o trem)", _sujeito=True),
 ]
 
+# SOM DO QUE APARECE (R8: metade das cenas), baixo e espaçado (reclamação #47: nada de zoeira por cima da voz)
+EXTRA = {"E o povo": (XICARA, 0.3), "em mil": (MOTO, 0.3), "eram dos": (PASSOS, 0.3), "E o trilho": (MULTIDAO, 0.3),
+         "Aí o povo": (XICARA, 0.3), "E turista": (MULTIDAO, 0.3), "puxa banquinho": (BANCO, 0.2), "Em dois": (MULTIDAO, 0.2),
+         "Não adiantou": (MOTO, 0.8), "Quem toma": (TREM2, 0.5), "Se ainda": (TREM, 0.3)}
+for c in cenas:
+    if c["em"] in EXTRA and "sfx_cena" not in c:
+        (arq, db, dur, desc), t = EXTRA[c["em"]]
+        c["sfx_cena"] = [{"arquivo": arq, "db": db, "dur": dur, "desc": desc, "em": c["em"].split()[0], "no_clipe": round(c["inicio"] + t, 2)}]
+cenas[0]["acao_continua"] = "o trem passando colado na mesa da moça até a cara dela de susto"
+
 cfg = {
-    "_versao": "v1 20/12: F7 achado temático (formato d'A Vida, 60–90 s) — a Rua do Trem de Hanói; brutos do TikTok + apoio Pexels/Pixabay; CTA elogio; loop na moça do coco",
+    "_versao": "v1 20/12: F7 achado temático (formato d'A Vida, 60–90 s) — a Rua do Trem de Hanói; brutos do TikTok + apoio Pexels/Pixabay; CTA elogio; loop no trem chegando",
     "formato": "motivo_oculto",
     "impacto_em": ["Mas essa"],
     "destaques": ["trem", "café", "Hanói", "franceses", "metro", "cafeteria", "foto", "relógio", "sete", "parede", "dez",
@@ -162,7 +179,6 @@ cfg = {
     "excecao_dono": {
         "teste_formatos": "F7 achado temático 60–90 s — dono 20/12 (formatos d'A Vida, dados/experimentos.md Rodada 2)",
         "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: 2 brutos virais crus do TikTok (turistas filmando), transformados; legenda da @isabellenihan cortada no recorte; áudio original desligado; crédito na descrição",
-        "loop_visual": "último clipe = o mesmo do gancho (outro momento): a moça do coco com o trem vindo lá atrás; o primeiro quadro é o trem chegando",
     },
     "cenas": cenas,
 }

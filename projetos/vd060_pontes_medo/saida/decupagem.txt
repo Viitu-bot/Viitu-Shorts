@@ -1,0 +1,67 @@
+# Decupagem vd060_pontes_medo — formato recorde_historia — música jogo_antigo/tensao_perigo/chefe_masmorra_kevin_macleod.mp3
+1. 0.0-2.9s [GANCHO] "O vento" — tiktok_abcnews_7712035729592 @36.3s — REAL (gancho): a ponte pênsil torcendo de lado com o turista agarrado (ÁPICE VISÍVEL: sim) — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @36.4s']
+2. 2.9-4.3s [INÍCIO] "E ela" — tiktok_foxnews_7712157175216 @18.3s — REAL: o turista de mochila agarrado nos cabos da ponte balançando — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @18.5s']
+3. 4.3-7.1s [INÍCIO] "tem três" — pexels_35218744.mp4 @0.2s — APOIO: fila de gente agarrada no cabo do paredão (ninguém atravessa tranquilo) — sons: []
+4. 7.1-9.4s [INÍCIO] "Vou da" — tiktok_jetsetting_jacki_7696 @62.6s — REAL: alguém pendurado entre cabos em cima do vazio (amostra do que vem) — sons: []
+5. 9.4-11.3s [INÍCIO] "A número três" — pexels_14866029.mp4 @0.5s — APOIO: o paredão de Lauterbrunnen com a cachoeira (a Suíça, onde fica a ponte) — sons: []
+6. 11.3-13.3s [INÍCIO] "grade de" — tiktok_camtravelz_7709182502 @0.2s — REAL: POV dos pés na grade de metal estreitinha, a ponte na frente — sons: ['gen_boots_stepping_on_a_metal_grate_walkway.mp3 @0.4s']
+7. 13.3-15.2s [INÍCIO] "Embaixo" — tiktok_camtravelz_7709182502 @2.7s — REAL: a grade inclina e aparece o cânion lá embaixo (o buraco de 400 m) — sons: []
+8. 15.2-16.8s [INÍCIO] "quatrocentos" — pexels_14866029.mp4 @5.0s — APOIO: o paredão de 400 m de Lauterbrunnen com a cachoeira caindo (o tamanho do buraco) — sons: []
+9. 16.8-18.9s [INÍCIO] "E você enxerga" — tiktok_camtravelz_7709182502 @5.2s — REAL: o vale lá embaixo visto de cima do paredão (o que você vê pelos furinhos) — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @5.4s']
+10. 18.9-19.9s [INÍCIO] "a cada passo" — pexels_35218744.mp4 @3.2s — APOIO: os pés andando devagar no paredão, a mão no cabo — sons: ['gen_boots_stepping_on_a_metal_grate_walkway.mp3 @3.3s']
+11. 19.9-21.6s [INÍCIO] "O pulo" — pexels_35218744.mp4 @6.5s — APOIO: o grupo preso no cabo de aço do paredão (o pulo do gato) — sons: []
+12. 21.6-23.1s [INÍCIO] "preso num" — pexels_35218744.mp4 @9.5s — APOIO: as pessoas presas no cabo de aço no paredão (o que te segura) — sons: ['gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3 @9.9s']
+13. 23.1-24.9s [INÍCIO] "Escorregou" — tiktok_jetsetting_jacki_7696 @45.3s — REAL: alguém pendurado no paredão, o cabo segurando — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @45.6s']
+14. 24.9-26.3s [INÍCIO] "o susto" — tiktok_camtravelz_7709182502 @9.0s — REAL: o vale da Suíça lá de cima (o susto que fica) — sons: []
+15. 26.3-28.9s [MEIO] "A número dois" — tiktok_alessandro.ippati_769 @3.55s — REAL: a escada colorida grudada no paredão da montanha — sons: []
+16. 28.9-31.0s [MEIO] "é uma escada" — tiktok_alessandro.ippati_769 @7.6s — REAL: a escada deitada no céu entre dois picos, com gente andando (ÁPICE VISÍVEL: sim) — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @7.8s']
+17. 31.0-32.8s [MEIO] "São cento" — tiktok_jetsetting_jacki_7696 @78.2s — REAL: a escada sumindo na neblina com gente pendurada — sons: ['gen_boots_climbing_metal_ladder_rungs_metallic_clanks.mp3 @78.5s']
+18. 32.8-34.9s [MEIO] "de degrau" — tiktok_jetsetting_jacki_7696 @99.6s — REAL: os degraus saindo do paredão para dentro da nuvem — sons: []
+19. 34.9-36.5s [MEIO] "Ela fica" — pixabay_385520.mp4 @1.0s — APOIO: os paredões de Zhangjiajie no meio da neblina (a altitude) — sons: []
+20. 36.5-38.6s [MEIO] "mil e quinhentos" — tiktok_jetsetting_jacki_7696 @117.0s — REAL: a moça pendurada na escada colada no paredão, a floresta lá embaixo — sons: []
+21. 38.6-39.7s [MEIO] "meio das nuvens" — pixabay_385520.mp4 @7.0s — APOIO: os picos de Zhangjiajie aparecendo no meio das nuvens — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @7.2s']
+22. 39.7-41.7s [MEIO] "O passeio" — tiktok_jetsetting_jacki_7696 @107.0s — REAL: alguém subindo degrau por degrau no paredão — sons: ['gen_boots_climbing_metal_ladder_rungs_metallic_clanks.mp3 @107.4s']
+23. 41.7-44.4s [MEIO] "com o vazio" — tiktok_jetsetting_jacki_7696 @83.3s — REAL: POV dos pés pendurados com o vazio lá embaixo (ÁPICE VISÍVEL: sim) — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @83.6s']
+24. 44.4-45.8s [MEIO] "Só que" — tiktok_7newsaustralia_771199 @24.0s — REAL: a ponte da Patagônia balançando com o turista (a número um) — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @24.2s']
+25. 45.8-47.4s [MEIO] "chega perto" — tiktok_abcnews_7712035729592 @29.2s — REAL: a ponte da Patagônia comprida e fina no meio do paredão — sons: []
+26. 47.4-49.2s [MEIO] "A número um" — tiktok_abcnews_7712035729592 @10.8s — REAL: o turista no meio da ponte, o paredão atrás — sons: []
+27. 49.2-50.3s [MEIO] "e esse alemão" — tiktok_foxnews_7712157175216 @5.5s — REAL: o turista de costas com a mochila enorme, segurando os cabos — sons: []
+28. 50.3-52.3s [MEIO] "uma mochila" — tiktok_foxnews_7712157175216 @8.6s — REAL: o turista se equilibrando com a mochila enorme na ponte balançando — sons: ['gen_boots_stepping_on_a_metal_grate_walkway.mp3 @8.9s']
+29. 52.3-53.4s [MEIO] "No meio da ponte" — tiktok_foxnews_7712157175216 @11.5s — REAL: a ponte começa a balançar debaixo dele — sons: []
+30. 53.4-55.8s [MEIO] "a rajada chegou" — tiktok_7newsaustralia_771199 @27.0s — REAL: a rajada vira a ponte de lado com ele em cima (ÁPICE VISÍVEL: sim) — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @27.1s']
+31. 55.8-57.4s [MEIO] "Ele ficou" — tiktok_7newsaustralia_771199 @9.3s — REAL: as mãos agarradas no poste da ponte — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @9.5s']
+32. 57.4-59.6s [MEIO] "igual roupa" — tiktok_abcnews_7712035729592 @39.5s — REAL: o homem pendurado na ponte torta, igual roupa no varal — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @39.7s']
+33. 59.6-61.5s [MEIO] "A namorada" — tiktok_abcnews_7712035729592 @6.3s — REAL: a ponte parada, o turista andando de boa no começo — sons: []
+34. 61.5-62.7s [MEIO] "com o vento" — tiktok_foxnews_7712157175216 @33.05s — REAL: a ponte reta e quieta lá na frente (o vento calminho) — sons: []
+35. 62.7-64.3s [MEIO] "Mas ali" — tiktok_abcnews_7712035729592 @22.0s — REAL: de costas, ele trava segurando os dois cabos — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @22.2s']
+36. 64.3-66.5s [MEIO] "cem por" — tiktok_abcnews_7712035729592 @42.4s — REAL: a ponte torcendo de novo com a rajada — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @42.5s']
+37. 66.5-68.5s [MEIO] "O caboclo" — tiktok_foxnews_7712157175216 @27.2s — REAL: o turista chegando no fim da ponte, lá longe — sons: []
+38. 68.5-70.8s [MEIO] "e o guarda" — tiktok_abcnews_7712035729592 @52.0s — REAL: a ponte vista de trás, vazia na frente dele (a passagem fechada depois) — sons: ['gen_boots_stepping_on_a_metal_grate_walkway.mp3 @52.3s']
+39. 70.8-72.8s [CTA] "E aí" — tiktok_7newsaustralia_771199 @31.0s — REAL (prova na tela): a ponte torta com ele agarrado — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @31.2s']
+40. 72.8-74.2s [CTA] "esperava" — tiktok_foxnews_7712157175216 @14.5s — REAL (prova na tela): de costas, segurando os cabos, esperando o vento — sons: []
+41. 74.2-75.5s [FINAL] "Comenta" — tiktok_abcnews_7712035729592 @17.0s — loop: o turista de costas entrando no meio da ponte (o próximo quadro é a ponte torcendo do gancho) — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @17.3s']
+
+## OUVIDO (earshot)
+✅ cena 1: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "a gust of wind" → strong (z 3.9)
+✅ cena 2: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "metal creaking" → strong (z 3.4)
+⚠️ cena 6: gen_boots_stepping_on_a_metal_grate_walkway.mp3 — pedido "footsteps on metal" → plausible (z 2.6); soa como: footsteps on wood, a wooden knock
+✅ cena 9: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "a gust of wind" → strong (z 3.9)
+⚠️ cena 10: gen_boots_stepping_on_a_metal_grate_walkway.mp3 — pedido "footsteps on metal" → plausible (z 2.6); soa como: footsteps on wood, a wooden knock
+✅ cena 12: gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3 — pedido "a pen click" → strong (z 3.1)
+✅ cena 13: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "metal creaking" → strong (z 3.4)
+✅ cena 16: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "a gust of wind" → strong (z 3.9)
+✅ cena 17: gen_boots_climbing_metal_ladder_rungs_metallic_clanks.mp3 — pedido "metallic clanks" → strong (z 3.2)
+✅ cena 21: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "a gust of wind" → strong (z 3.9)
+✅ cena 22: gen_boots_climbing_metal_ladder_rungs_metallic_clanks.mp3 — pedido "metallic clanks" → strong (z 3.2)
+✅ cena 23: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "a gust of wind" → strong (z 3.9)
+✅ cena 24: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "metal creaking" → strong (z 3.4)
+⚠️ cena 28: gen_boots_stepping_on_a_metal_grate_walkway.mp3 — pedido "footsteps on metal" → plausible (z 2.6); soa como: footsteps on wood, a wooden knock
+✅ cena 30: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "a gust of wind" → strong (z 3.9)
+✅ cena 31: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "metal creaking" → strong (z 3.4)
+✅ cena 32: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "a gust of wind" → strong (z 3.9)
+✅ cena 35: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "metal creaking" → strong (z 3.4)
+✅ cena 36: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "a gust of wind" → strong (z 3.9)
+⚠️ cena 38: gen_boots_stepping_on_a_metal_grate_walkway.mp3 — pedido "footsteps on metal" → plausible (z 2.6); soa como: footsteps on wood, a wooden knock
+✅ cena 39: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "metal creaking" → strong (z 3.4)
+✅ cena 41: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "a gust of wind" → strong (z 3.9)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

@@ -167,7 +167,7 @@ cfg = {
     "destaques": ["vento", "três", "grade", "quatrocentos", "furinhos", "cabo", "escada", "nuvens", "número", "dezoito",
                   "rajada", "varal", "cem", "guarda"],
     "musica": "jogo_antigo/tensao_perigo/chefe_masmorra_kevin_macleod.mp3",
-    "cta": {"em": "Comenta", "texto": "💬 COMENTA"},
+    "cta": {"em": "encarava", "texto": "💬 COMENTA"},
     "cta_tipo": "pergunta",
     "sujeito": {"nome": "as 3 pontes que dão medo (e o turista na ponte da Patagônia)", "tipo": "coisa"},
     "sujeito_real_fonte": "filmagem crua dos turistas: Patagônia (Henry Thomas, via 7NEWS/ABC News/Fox News no TikTok), Suíça (@camtravelz), China (@alessandro.ippati, @jetsetting_jacki)",
