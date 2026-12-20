@@ -1,0 +1,1052 @@
+{
+ "_versao": "v1 20/12: F6 top 3 (formato d'A Vida, 60–90 s) — 3 pontes que dão medo (Suíça, China, Patagônia); brutos do TikTok + apoio Pexels/Pixabay; CTA pergunta; loop no turista entrando na ponte",
+ "formato": "recorde_historia",
+ "impacto_em": [
+  "Só que"
+ ],
+ "destaques": [
+  "vento",
+  "três",
+  "grade",
+  "quatrocentos",
+  "furinhos",
+  "cabo",
+  "escada",
+  "nuvens",
+  "número",
+  "dezoito",
+  "rajada",
+  "varal",
+  "cem",
+  "guarda"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/chefe_masmorra_kevin_macleod.mp3",
+ "cta": {
+  "em": "Comenta",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "sujeito": {
+  "nome": "as 3 pontes que dão medo (e o turista na ponte da Patagônia)",
+  "tipo": "coisa"
+ },
+ "sujeito_real_fonte": "filmagem crua dos turistas: Patagônia (Henry Thomas, via 7NEWS/ABC News/Fox News no TikTok), Suíça (@camtravelz), China (@alessandro.ippati, @jetsetting_jacki)",
+ "bruto_livre": [
+  "tiktok_abcnews_7712035729592831263.mp4",
+  "tiktok_7newsaustralia_7711998329890016519.mp4",
+  "tiktok_foxnews_7712157175216344350.mp4",
+  "tiktok_camtravelz_7709182502077811982.mp4",
+  "tiktok_alessandro.ippati_7696175604684590358.mp4",
+  "tiktok_jetsetting_jacki_7696351839431822613.mp4",
+  "pexels_35218744.mp4"
+ ],
+ "sem_3d": "teste F6 top 3 (dono 20/12): imagem real das 3 pontes, como A Vida é uma Maravilha",
+ "revisao_pt_ok": "revisão manual do Claude (20/12): texto sem erro de português; dono pediu produção automática",
+ "creditos_descricao": "Imagens: Patagônia — vídeo do turista Henry Thomas, via 7NEWS, ABC News e Fox News (TikTok); Suíça — @camtravelz (TikTok); China — @alessandro.ippati e @jetsetting_jacki (TikTok). Apoio: Ani Kameraj, Edward Rode e Tima Miroshnichenko (Pexels); Razzak_100 (Pixabay). Música: \"8bit Dungeon Boss\" Kevin MacLeod (incompetech.com), licença CC BY 4.0. Sons: ElevenLabs. Fatos: Euronews, ABC News, CNN, China Daily, Swissactivities.",
+ "excecao_dono": {
+  "teste_formatos": "F6 top 3 60–90 s — dono 20/12 (formatos d'A Vida, dados/experimentos.md Rodada 2)",
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: vários brutos virais crus do TikTok (filmagem de turista), transformados; logos de TV cortados no zoom; áudio original desligado; crédito na descrição",
+  "loop_visual": "último clipe = o mesmo do gancho (outro momento): o turista entrando na ponte; o primeiro quadro é a ponte torcendo"
+ },
+ "cenas": [
+  {
+   "em": "O vento",
+   "clipe": "tiktok_abcnews_7712035729592831263.mp4",
+   "inicio": 36.3,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "pavor",
+   "_funcao": "REAL (gancho): a ponte pênsil torcendo de lado com o turista agarrado (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO de longe: a ponte virando com o homem (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -9,
+     "dur": 2.0,
+     "desc": "a gust of wind",
+     "em": "O",
+     "no_clipe": 36.4
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "E ela",
+   "clipe": "tiktok_foxnews_7712157175216344350.mp4",
+   "inicio": 22.5,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: a mesma ponte de longe, o turista no meio",
+   "_enquadramento": "AÇÃO de longe: o homem na ponte (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "metal creaking",
+     "em": "E",
+     "no_clipe": 22.7
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "tem três",
+   "clipe": "pexels_35218744.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "APOIO: fila de gente agarrada no cabo do paredão (ninguém atravessa tranquilo)",
+   "_enquadramento": "AÇÃO de longe: as pessoas no paredão (centro = a fila)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "Vou da",
+   "clipe": "tiktok_jetsetting_jacki_7696351839431822613.mp4",
+   "inicio": 62.6,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: alguém pendurado entre cabos em cima do vazio (amostra do que vem)",
+   "_enquadramento": "AÇÃO de longe: a pessoa nos cabos (centro = a pessoa)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "velocidade": 0.7,
+   "trecho_conferido": "62,57–64,27 s (cortes detectados): a cena usa 62,6–64,2",
+   "_sujeito": true
+  },
+  {
+   "em": "A número três",
+   "clipe": "pexels_14866029.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "escala",
+   "_funcao": "APOIO: o paredão de Lauterbrunnen com a cachoeira (a Suíça, onde fica a ponte)",
+   "_enquadramento": "AÇÃO de longe: o paredão (centro = a cachoeira)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "grade de",
+   "clipe": "tiktok_camtravelz_7709182502077811982.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "frio na barriga",
+   "_funcao": "REAL: POV dos pés na grade de metal estreitinha, a ponte na frente",
+   "_enquadramento": "POV: os pés na grade (centro = a grade)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_boots_stepping_on_a_metal_grate_walkway.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "footsteps on metal",
+     "em": "grade",
+     "no_clipe": 0.4
+    }
+   ],
+   "velocidade": 0.8,
+   "_sujeito": true
+  },
+  {
+   "em": "Embaixo",
+   "clipe": "tiktok_camtravelz_7709182502077811982.mp4",
+   "inicio": 2.7,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: a grade inclina e aparece o cânion lá embaixo (o buraco de 400 m)",
+   "_enquadramento": "POV: a grade e o vazio (centro = o vão)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "velocidade": 0.6,
+   "contador": {
+    "ate": 400,
+    "em": "quatrocentos",
+    "ate_palavra": "metros",
+    "sufixo": " M"
+   },
+   "_sujeito": true
+  },
+  {
+   "em": "E você enxerga",
+   "clipe": "tiktok_camtravelz_7709182502077811982.mp4",
+   "inicio": 5.2,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "pavor",
+   "_funcao": "REAL: o vale lá embaixo visto de cima do paredão (o que você vê pelos furinhos)",
+   "_enquadramento": "POV: o vale lá embaixo (centro = o fundo)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -14,
+     "dur": 1.5,
+     "desc": "a gust of wind",
+     "em": "E",
+     "no_clipe": 5.4
+    }
+   ],
+   "velocidade": 0.65,
+   "trecho_conferido": "corte detectado em 6,67 s; a cena usa 5,2–6,55"
+  },
+  {
+   "em": "a cada passo",
+   "clipe": "pexels_35218744.mp4",
+   "inicio": 3.2,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "APOIO: os pés andando devagar no paredão, a mão no cabo",
+   "_enquadramento": "AÇÃO: a pessoa dando o passo (centro = os pés)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_boots_stepping_on_a_metal_grate_walkway.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "footsteps on metal",
+     "em": "a",
+     "no_clipe": 3.3
+    }
+   ]
+  },
+  {
+   "em": "O pulo",
+   "clipe": "pexels_35218744.mp4",
+   "inicio": 6.5,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "alívio",
+   "_funcao": "APOIO: o grupo preso no cabo de aço do paredão (o pulo do gato)",
+   "_enquadramento": "AÇÃO: as mãos no cabo (centro = o cabo)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "preso num",
+   "clipe": "pexels_5916717.mp4",
+   "inicio": 2.5,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "segurança",
+   "_funcao": "APOIO: o mosquetão fechando no cabo (o que te segura)",
+   "_enquadramento": "CLOSE (detalhe): a mão e o mosquetão (centro = o mosquetão)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3",
+     "db": -10,
+     "dur": 0.8,
+     "desc": "a pen click",
+     "em": "preso",
+     "no_clipe": 2.9
+    }
+   ]
+  },
+  {
+   "em": "Escorregou",
+   "clipe": "tiktok_jetsetting_jacki_7696351839431822613.mp4",
+   "inicio": 45.3,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: alguém pendurado no paredão, o cabo segurando",
+   "_enquadramento": "AÇÃO: a pessoa presa no cabo (centro = a pessoa)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "metal creaking",
+     "em": "Escorregou",
+     "no_clipe": 45.6
+    }
+   ],
+   "trecho_conferido": "42,97–48,6 s (cortes detectados): a cena usa 45,3–47,1",
+   "_sujeito": true
+  },
+  {
+   "em": "o susto",
+   "clipe": "tiktok_camtravelz_7709182502077811982.mp4",
+   "inicio": 9.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "respiro",
+   "_funcao": "REAL: o vale da Suíça lá de cima (o susto que fica)",
+   "_enquadramento": "POV: o vale (centro = o fundo)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "trecho_conferido": "9,0–10,4 s: antes do letreiro que entra aos 11 s"
+  },
+  {
+   "em": "A número dois",
+   "clipe": "tiktok_alessandro.ippati_7696175604684590358.mp4",
+   "inicio": 3.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: a escada colorida grudada no paredão da montanha",
+   "_enquadramento": "AÇÃO de longe: a escada no paredão (centro = a escada)",
+   "foley": "vento_gelado",
+   "som_original": false,
+   "revisao": "manual",
+   "velocidade": 0.9,
+   "_sujeito": true
+  },
+  {
+   "em": "é uma escada",
+   "clipe": "tiktok_alessandro.ippati_7696175604684590358.mp4",
+   "inicio": 7.0,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "absurdo",
+   "_funcao": "REAL: a escada deitada no céu entre dois picos, com gente andando (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO de longe: as pessoas na escada (centro = a escada)",
+   "foley": "vento_gelado",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -9,
+     "dur": 2.0,
+     "desc": "a gust of wind",
+     "em": "é",
+     "no_clipe": 7.2
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "São cento",
+   "clipe": "tiktok_jetsetting_jacki_7696351839431822613.mp4",
+   "inicio": 78.2,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "escala",
+   "_funcao": "REAL: a escada sumindo na neblina com gente pendurada",
+   "_enquadramento": "AÇÃO de longe: a escada na neblina (centro = a escada)",
+   "foley": "vento_gelado",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_boots_climbing_metal_ladder_rungs_metallic_clanks.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "metallic clanks",
+     "em": "São",
+     "no_clipe": 78.5
+    }
+   ],
+   "trecho_conferido": "77,97–83,03 s (cortes detectados)",
+   "_sujeito": true
+  },
+  {
+   "em": "de degrau",
+   "clipe": "tiktok_jetsetting_jacki_7696351839431822613.mp4",
+   "inicio": 99.6,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: os degraus saindo do paredão para dentro da nuvem",
+   "_enquadramento": "AÇÃO de longe: a escada saindo do paredão (centro = a escada)",
+   "foley": "vento_gelado",
+   "som_original": false,
+   "revisao": "manual",
+   "trecho_conferido": "93,77–102,13 s (cortes detectados)",
+   "_sujeito": true
+  },
+  {
+   "em": "Ela fica",
+   "clipe": "pixabay_385520.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "grandeza",
+   "_funcao": "APOIO: os paredões de Zhangjiajie no meio da neblina (a altitude)",
+   "_enquadramento": "AÇÃO de longe: os pilares na neblina (centro = os pilares)",
+   "foley": "vento_gelado",
+   "som_original": false,
+   "revisao": "manual"
+  },
+  {
+   "em": "meio das nuvens",
+   "clipe": "tiktok_jetsetting_jacki_7696351839431822613.mp4",
+   "inicio": 124.9,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: a escada subindo no branco da nuvem, gente pendurada",
+   "_enquadramento": "AÇÃO de longe: a escada no céu branco (centro = as pessoas)",
+   "foley": "vento_gelado",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -14,
+     "dur": 1.5,
+     "desc": "a gust of wind",
+     "em": "meio",
+     "no_clipe": 125.1
+    }
+   ],
+   "trecho_conferido": "124,8–127,5 s (cortes detectados)",
+   "_sujeito": true
+  },
+  {
+   "em": "O passeio",
+   "clipe": "tiktok_jetsetting_jacki_7696351839431822613.mp4",
+   "inicio": 107.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "cansaço",
+   "_funcao": "REAL: alguém subindo degrau por degrau no paredão",
+   "_enquadramento": "AÇÃO: a pessoa na escada (centro = a pessoa)",
+   "foley": "vento_gelado",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_boots_climbing_metal_ladder_rungs_metallic_clanks.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "metallic clanks",
+     "em": "O",
+     "no_clipe": 107.4
+    }
+   ],
+   "trecho_conferido": "106,77–116,63 s (cortes detectados)",
+   "_sujeito": true
+  },
+  {
+   "em": "com o vazio",
+   "clipe": "tiktok_jetsetting_jacki_7696351839431822613.mp4",
+   "inicio": 83.3,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "pavor",
+   "_funcao": "REAL: POV dos pés pendurados com o vazio lá embaixo (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "POV: os pés no vazio (centro = os pés)",
+   "foley": "vento_gelado",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -14,
+     "dur": 1.5,
+     "desc": "a gust of wind",
+     "em": "com",
+     "no_clipe": 83.6
+    }
+   ],
+   "velocidade": 0.9,
+   "trecho_conferido": "83,03–87,0 s (cortes detectados): a cena usa 83,3–85,7",
+   "_sujeito": true
+  },
+  {
+   "em": "Só que",
+   "clipe": "tiktok_7newsaustralia_7711998329890016519.mp4",
+   "inicio": 24.0,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "virada",
+   "_funcao": "REAL: a ponte da Patagônia balançando com o turista (a número um)",
+   "_enquadramento": "AÇÃO de longe: o homem na ponte torta (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "metal creaking",
+     "em": "Só",
+     "no_clipe": 24.2
+    }
+   ],
+   "trecho_conferido": "23,87–29,9 s (cortes detectados): a cena usa 24,0–27,0",
+   "_sujeito": true
+  },
+  {
+   "em": "A número um",
+   "clipe": "tiktok_abcnews_7712035729592831263.mp4",
+   "inicio": 10.8,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: o turista no meio da ponte, o paredão atrás",
+   "_enquadramento": "AÇÃO de longe: o homem na ponte (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "e esse alemão",
+   "clipe": "tiktok_foxnews_7712157175216344350.mp4",
+   "inicio": 5.5,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "peso",
+   "_funcao": "REAL: o turista de costas com a mochila enorme, segurando os cabos",
+   "_enquadramento": "AÇÃO: o homem de costas com a mochila (centro = a mochila)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_boots_stepping_on_a_metal_grate_walkway.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "footsteps on metal",
+     "em": "e",
+     "no_clipe": 5.9
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "No meio da ponte",
+   "clipe": "tiktok_foxnews_7712157175216344350.mp4",
+   "inicio": 9.5,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: a ponte começa a balançar debaixo dele",
+   "_enquadramento": "AÇÃO: o homem se equilibrando (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "a rajada chegou",
+   "clipe": "tiktok_7newsaustralia_7711998329890016519.mp4",
+   "inicio": 27.0,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "pavor",
+   "_funcao": "REAL: a rajada vira a ponte de lado com ele em cima (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO de longe: a ponte torta (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -9,
+     "dur": 2.0,
+     "desc": "a gust of wind",
+     "em": "a",
+     "no_clipe": 27.1
+    }
+   ],
+   "trecho_conferido": "23,87–29,9 s (cortes detectados): a cena usa 27,0–29,3",
+   "_sujeito": true
+  },
+  {
+   "em": "Ele ficou",
+   "clipe": "tiktok_7newsaustralia_7711998329890016519.mp4",
+   "inicio": 9.3,
+   "alvo": [
+    0.6,
+    0.38
+   ],
+   "zoom": [
+    1.6,
+    1.75
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: as mãos agarradas no poste da ponte",
+   "_enquadramento": "CLOSE: as mãos no poste (centro = as mãos)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "metal creaking",
+     "em": "Ele",
+     "no_clipe": 9.5
+    }
+   ],
+   "trecho_conferido": "4,93–11,9 s (cortes detectados): a cena usa 9,3–10,9; zoom 1,6 tira a legenda de baixo e o logo",
+   "_sujeito": true
+  },
+  {
+   "em": "igual roupa",
+   "clipe": "tiktok_abcnews_7712035729592831263.mp4",
+   "inicio": 39.5,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "humor",
+   "_funcao": "REAL: o homem pendurado na ponte torta, igual roupa no varal",
+   "_enquadramento": "AÇÃO de longe: o homem na ponte torta (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -13,
+     "dur": 1.5,
+     "desc": "a gust of wind",
+     "em": "igual",
+     "no_clipe": 39.7
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "A namorada",
+   "clipe": "tiktok_foxnews_7712157175216344350.mp4",
+   "inicio": 29.0,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "contraste",
+   "_funcao": "REAL: a ponte mais calma, o turista andando devagar",
+   "_enquadramento": "AÇÃO de longe: o homem andando (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Mas ali",
+   "clipe": "tiktok_abcnews_7712035729592831263.mp4",
+   "inicio": 22.0,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "virada",
+   "_funcao": "REAL: de costas, ele trava segurando os dois cabos",
+   "_enquadramento": "AÇÃO: o homem segurando os cabos (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "metal creaking",
+     "em": "Mas",
+     "no_clipe": 22.2
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "cem por",
+   "clipe": "tiktok_abcnews_7712035729592831263.mp4",
+   "inicio": 43.5,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "pavor",
+   "_funcao": "REAL: a ponte torcendo de novo com a rajada",
+   "_enquadramento": "AÇÃO de longe: a ponte torta (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -9,
+     "dur": 2.0,
+     "desc": "a gust of wind",
+     "em": "cem",
+     "no_clipe": 43.6
+    }
+   ],
+   "contador": {
+    "ate": 100,
+    "em": "cem",
+    "ate_palavra": "hora",
+    "sufixo": " KM/H"
+   },
+   "_sujeito": true
+  },
+  {
+   "em": "O caboclo",
+   "clipe": "tiktok_foxnews_7712157175216344350.mp4",
+   "inicio": 40.0,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: o turista chegando perto do fim da ponte",
+   "_enquadramento": "AÇÃO de longe: o homem andando (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "e o guarda",
+   "clipe": "tiktok_abcnews_7712035729592831263.mp4",
+   "inicio": 52.0,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "desfecho",
+   "_funcao": "REAL: a ponte vista de trás, vazia na frente dele (a passagem fechada depois)",
+   "_enquadramento": "AÇÃO de longe: a ponte (centro = a ponte)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_boots_stepping_on_a_metal_grate_walkway.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "footsteps on metal",
+     "em": "e",
+     "no_clipe": 52.3
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "E aí",
+   "clipe": "tiktok_7newsaustralia_7711998329890016519.mp4",
+   "inicio": 31.0,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "CTA",
+   "_sensacao": "dúvida",
+   "_funcao": "REAL (prova na tela): a ponte torta com ele agarrado",
+   "_enquadramento": "AÇÃO de longe: o homem na ponte (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "metal creaking",
+     "em": "E",
+     "no_clipe": 31.2
+    }
+   ],
+   "trecho_conferido": "29,9 s em diante (corte detectado em 29,9)",
+   "_sujeito": true
+  },
+  {
+   "em": "esperava",
+   "clipe": "tiktok_foxnews_7712157175216344350.mp4",
+   "inicio": 14.5,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "CTA",
+   "_sensacao": "dúvida",
+   "_funcao": "REAL (prova na tela): de costas, segurando os cabos, esperando o vento",
+   "_enquadramento": "AÇÃO: o homem parado nos cabos (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Comenta",
+   "clipe": "tiktok_abcnews_7712035729592831263.mp4",
+   "inicio": 17.0,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "loop: o turista de costas entrando no meio da ponte (o próximo quadro é a ponte torcendo do gancho)",
+   "_enquadramento": "AÇÃO: o homem andando de costas (centro = o homem)",
+   "foley": "vento_alto",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -13,
+     "dur": 1.5,
+     "desc": "a gust of wind",
+     "em": "Comenta",
+     "no_clipe": 17.3
+    }
+   ],
+   "_sujeito": true
+  }
+ ]
+}
