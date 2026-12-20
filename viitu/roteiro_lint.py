@@ -80,7 +80,16 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
     # 1) tamanho / ritmo (alvo ~20 s, máx. 25 s — BÍBLIA §0e)
     # Teste de formatos (dono 15/12, dados/experimentos.md): F4 explicação longa = 45–60 s (~140–190 palavras)
     f4 = bool(re.search(r"Formato do teste:\s*\**\s*F4", md))
-    if f4:
+    # Formatos d'A Vida (dono 20/12, analises_concorrencia/2026-12-20_avida_formatos.md): F5 processo, F6 top 3,
+    # F7 achado temático = 60–90 s (~185–285 palavras); loop e CTA-ponte continuam.
+    f567 = re.search(r"Formato do teste:\s*\**\s*(F[567])", md)
+    if f567:
+        fx = f567.group(1)
+        if total > 285 or dur > 90:
+            err.append(f"TAMANHO ({fx}): {total} palavras ≈ {dur:.1f} s — passa de 90 s. Cortar informação.")
+        elif total < 185:
+            err.append(f"TAMANHO ({fx}): {total} palavras ≈ {dur:.1f} s — curto para {fx} (60–90 s, mín. 185).")
+    elif f4:
         if total > 190 or dur > 60:
             err.append(f"TAMANHO (F4): {total} palavras ≈ {dur:.1f} s — passa de 60 s. Cortar informação.")
         elif total < 130:

@@ -35,3 +35,27 @@ Detalhe e hipóteses: `dados/estrategia_canal.md` §1–3. Conselho: `dados/cons
 
 ## Nota 16/12 (dono: formato "vídeo bruto + edição")
 O dono apontou (Short da estátua "Karma", Polaco sem Polônia, 37 mil views — `analises_concorrencia/2026-12-16_polaco_sem_polonia_estatua.md`) que o formato dos canais grandes é achar o vídeo BRUTO do sujeito e editar por cima, como ele fazia antes (fase A, mediana 13,6 mil). Isso é o F2 ampliado: vale para qualquer tema em que exista filmagem real do sujeito. Prioridade de produção: tema com filmagem real licenciável → F2; sem filmagem → F3 com personagem 3D. Bloqueio: fonte legal de filmagem (ver `dados/fontes_de_imagem.md`).
+
+## Rodada 2 — formatos d'A Vida é uma Maravilha (dono 20/12)
+Estudo: `analises_concorrencia/2026-12-20_avida_formatos.md`. Foram 161 vídeos assistidos pelo Gemini; as views vêm da API.
+Mediana d'A Vida de 01/10 a 13/12: processo 1,67 mi (n=41) · top N 5,07 mi (n=4) · achado temático 414 mil (n=50).
+Nossa queda: fase A (dono editando clipes reais) 13,6 mil → fase 3D ~2,5 mil.
+
+| Formato | O que é | Fonte da imagem | Duração |
+|---|---|---|---|
+| **F5 PROCESSO** | 1 bruto com 5–7 etapas de como algo é feito; a voz acompanha cada etapa e diz o PORQUÊ dela | 1 bruto do TikTok (`bruto_cronologico`) + até 3 clipes de apoio | 60–90 s |
+| **F6 TOP 3** | 3 itens; a mesma frase-molde abre cada item; o mais forte vai por último | 1 bruto do TikTok por item (`bruto_livre`) | 60–90 s |
+| **F7 ACHADO TEMÁTICO** | tema UAU + corrente de fatos surpreendentes | 8–12 clipes (TikTok cru + Pexels/Pixabay/Commons) | 60–90 s |
+
+**Decisões do dono 20/12 (AskUserQuestion):**
+- Duração 60–90 s, igual A Vida, SÓ nesses 3 testes; a regra geral de 25 s continua. A trava `roteiro_lint` aceita "Formato do teste: F5|F6|F7" com 185–285 palavras.
+- Loop e CTA-ponte CONTINUAM (A Vida termina em corte seco; aqui o teste muda só o formato).
+- VÁRIOS brutos do TikTok no mesmo vídeo, com as regras da exceção de 17/12: cru, neutro, áudio original desligado, crédito de cada autor na descrição. O dono assume o risco. Vale para F5–F7 (`excecao_dono.teste_formatos` = "F5|F6|F7 — dono 20/12").
+- Fica o DNA: voz Otto, legenda amarela, seta vermelha, música de jogo antigo, ding, humor de boteco.
+- Sem 3D quando houver imagem real (A Vida não usa 3D); `excecao_dono.sem_3d` com o motivo.
+- Medida: mediana de views em 7 dias contra o F1 e a fase A. Com 1 vídeo por formato, é só pista; se algum passar de 13,6 mil, faz mais 2 do mesmo formato.
+- **Conselho 20/12** (`dados/conselho/2026-12-20_0548_…`): aprovou com ajustes. 2 dos 5 conselheiros não responderam (erro de modelo).
+  1. Começar pelo F5 PROCESSO (a maior aposta).
+  2. No F6, abrir como papo de bar ("3 coisas absurdas que têm motivo genial"), nunca uma lista fria do tipo "número 3…". Personagem 3D só se encaixar.
+  3. No F7, o conselho pediu 4–6 clipes para baixar o risco. Fica 6–12 fontes, porque A Vida usa 12 e a trava R1 limita cada fonte a 2 cenas. Clipe fraco sai.
+  4. Ding, música de jogo antigo, legenda amarela, loop e CTA-ponte em todos.
