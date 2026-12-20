@@ -17,7 +17,6 @@ AL = "tiktok_alessandro.ippati_7696175604684590358.mp4"  # China, escada do céu
 JK = "tiktok_jetsetting_jacki_7696351839431822613.mp4"   # China, escada do céu (vlog; só os planos sem rosto)
 VF = "pexels_35218744.mp4"                               # via ferrata: gente presa no cabo no paredão (Ani Kameraj, Pexels)
 LB = "pexels_14866029.mp4"                               # paredão de Lauterbrunnen, Suíça (Edward Rode, Pexels)
-MO = "pexels_5916717.mp4"                                # mosquetão fechando no cabo (Tima Miroshnichenko, Pexels)
 NU = "pixabay_385520.mp4"                                # pilares de Zhangjiajie na neblina (Razzak_100, Pixabay)
 
 # zoom ≥ 1,3 com alvo y ≥ 0,6 nos reposts de TV: corta os logos do topo e a faixa lateral
@@ -57,7 +56,10 @@ cenas = [
          velocidade=0.8, sfx=PASSOS, sfx_t=0.2, _sujeito=True),
     real("Embaixo", SU, 2.7, [0.5, 0.55], [1.1, 1.25], "INÍCIO", "vertigem",
          "REAL: a grade inclina e aparece o cânion lá embaixo (o buraco de 400 m)", "POV: a grade e o vazio (centro = o vão)",
-         velocidade=0.6, trecho_conferido="2,6–4,8 s: a câmera vira para o vão de propósito (conferido quadro a quadro, sem corte)", contador={"ate": 400, "em": "quatrocentos", "ate_palavra": "metros", "sufixo": " M"}, _sujeito=True),
+         velocidade=0.6, trecho_conferido="2,6–4,0 s: a câmera vira para o vão de propósito (conferido quadro a quadro, sem corte)", _sujeito=True),
+    real("quatrocentos", LB, 5.0, [0.5, 0.55], [1.1, 1.25], "INÍCIO", "escala",
+         "APOIO: o paredão de 400 m de Lauterbrunnen com a cachoeira caindo (o tamanho do buraco)", "AÇÃO de longe: o paredão e a cachoeira (centro = a queda)",
+         contador={"ate": 400, "em": "quatrocentos", "ate_palavra": "metros", "sufixo": " M"}),
     real("E você enxerga", SU, 5.2, [0.5, 0.5], [1.1, 1.25], "INÍCIO", "pavor",
          "REAL: o vale lá embaixo visto de cima do paredão (o que você vê pelos furinhos)", "POV: o vale lá embaixo (centro = o fundo)",
          velocidade=0.65, trecho_conferido="corte detectado em 6,67 s; a cena usa 5,2–6,55", sfx=(RAJADA[0], -14, 1.5, RAJADA[3]), sfx_t=0.2),
@@ -65,8 +67,8 @@ cenas = [
          "APOIO: os pés andando devagar no paredão, a mão no cabo", "AÇÃO: a pessoa dando o passo (centro = os pés)", sfx=PASSOS, sfx_t=0.1),
     real("O pulo", VF, 6.5, [0.5, 0.45], [1.1, 1.25], "INÍCIO", "alívio",
          "APOIO: o grupo preso no cabo de aço do paredão (o pulo do gato)", "AÇÃO: as mãos no cabo (centro = o cabo)"),
-    real("preso num", MO, 2.5, [0.5, 0.5], [1.05, 1.2], "INÍCIO", "segurança",
-         "APOIO: o mosquetão fechando no cabo (o que te segura)", "CLOSE (detalhe): a mão e o mosquetão (centro = o mosquetão)",
+    real("preso num", VF, 9.5, [0.5, 0.5], [1.1, 1.25], "INÍCIO", "segurança",
+         "APOIO: as pessoas presas no cabo de aço no paredão (o que te segura)", "MÃO: as mãos no cabo (centro = o cabo)",
          sfx=CLIQUE, sfx_t=0.4),
     real("Escorregou", JK, 45.3, [0.5, 0.5], [1.15, 1.3], "INÍCIO", "susto",
          "REAL: alguém pendurado no paredão, o cabo segurando", "AÇÃO: a pessoa presa no cabo (centro = a pessoa)",
@@ -90,9 +92,12 @@ cenas = [
     real("Ela fica", NU, 1.0, [0.5, 0.5], [1.05, 1.2], "MEIO", "grandeza",
          "APOIO: os paredões de Zhangjiajie no meio da neblina (a altitude)", "AÇÃO de longe: os pilares na neblina (centro = os pilares)",
          foley="vento_calmo"),
-    real("meio das nuvens", JK, 121.5, [0.5, 0.5], [1.1, 1.25], "MEIO", "deslumbre",
-         "REAL: o sol nascendo em cima do mar de nuvens, visto do alto da montanha", "POV: o mar de nuvens lá de cima (centro = o sol)",
-         trecho_conferido="121,25–123,2 s (cortes detectados)", sfx=(RAJADA[0], -14, 1.5, RAJADA[3]), sfx_t=0.2, foley="vento_calmo", _sujeito=True),
+    real("mil e quinhentos", JK, 117.0, [0.5, 0.5], [1.15, 1.3], "MEIO", "vertigem",
+         "REAL: a moça pendurada na escada colada no paredão, a floresta lá embaixo", "AÇÃO: a moça na escada (centro = a moça)",
+         trecho_conferido="116,75–119,7 s (cortes detectados): a cena usa 117,0–119,1", foley="vento_calmo", _sujeito=True),
+    real("meio das nuvens", NU, 7.0, [0.5, 0.5], [1.05, 1.2], "MEIO", "deslumbre",
+         "APOIO: os picos de Zhangjiajie aparecendo no meio das nuvens", "AÇÃO de longe: os picos na nuvem (centro = os picos)",
+         sfx=(RAJADA[0], -14, 1.5, RAJADA[3]), sfx_t=0.2, foley="vento_calmo"),
     real("O passeio", JK, 107.0, [0.5, 0.5], [1.15, 1.3], "MEIO", "cansaço",
          "REAL: alguém subindo degrau por degrau no paredão", "AÇÃO: a pessoa na escada (centro = a pessoa)",
          trecho_conferido="106,77–116,63 s (cortes detectados)", sfx=DEGRAU, sfx_t=0.4, foley="vento_calmo", _sujeito=True),
@@ -166,12 +171,12 @@ cfg = {
     "cta_tipo": "pergunta",
     "sujeito": {"nome": "as 3 pontes que dão medo (e o turista na ponte da Patagônia)", "tipo": "coisa"},
     "sujeito_real_fonte": "filmagem crua dos turistas: Patagônia (Henry Thomas, via 7NEWS/ABC News/Fox News no TikTok), Suíça (@camtravelz), China (@alessandro.ippati, @jetsetting_jacki)",
-    "bruto_livre": [AB, SE, FX, SU, AL, JK, VF],
+    "bruto_livre": [AB, SE, FX, SU, AL, JK, VF, LB, NU],
     "sem_3d": "teste F6 top 3 (dono 20/12): imagem real das 3 pontes, como A Vida é uma Maravilha",
     "revisao_pt_ok": "revisão manual do Claude (20/12): texto sem erro de português; dono pediu produção automática",
     "creditos_descricao": ("Imagens: Patagônia — vídeo do turista Henry Thomas, via 7NEWS, ABC News e Fox News (TikTok); "
                            "Suíça — @camtravelz (TikTok); China — @alessandro.ippati e @jetsetting_jacki (TikTok). "
-                           "Apoio: Ani Kameraj, Edward Rode e Tima Miroshnichenko (Pexels); Razzak_100 (Pixabay). "
+                           "Apoio: Ani Kameraj e Edward Rode (Pexels); Razzak_100 (Pixabay). "
                            "Música: \"8bit Dungeon Boss\" Kevin MacLeod (incompetech.com), licença CC BY 4.0. Sons: ElevenLabs. "
                            "Fatos: Euronews, ABC News, CNN, China Daily, Swissactivities."),
     "excecao_dono": {

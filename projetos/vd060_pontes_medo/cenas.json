@@ -38,11 +38,13 @@
   "tiktok_camtravelz_7709182502077811982.mp4",
   "tiktok_alessandro.ippati_7696175604684590358.mp4",
   "tiktok_jetsetting_jacki_7696351839431822613.mp4",
-  "pexels_35218744.mp4"
+  "pexels_35218744.mp4",
+  "pexels_14866029.mp4",
+  "pixabay_385520.mp4"
  ],
  "sem_3d": "teste F6 top 3 (dono 20/12): imagem real das 3 pontes, como A Vida é uma Maravilha",
  "revisao_pt_ok": "revisão manual do Claude (20/12): texto sem erro de português; dono pediu produção automática",
- "creditos_descricao": "Imagens: Patagônia — vídeo do turista Henry Thomas, via 7NEWS, ABC News e Fox News (TikTok); Suíça — @camtravelz (TikTok); China — @alessandro.ippati e @jetsetting_jacki (TikTok). Apoio: Ani Kameraj, Edward Rode e Tima Miroshnichenko (Pexels); Razzak_100 (Pixabay). Música: \"8bit Dungeon Boss\" Kevin MacLeod (incompetech.com), licença CC BY 4.0. Sons: ElevenLabs. Fatos: Euronews, ABC News, CNN, China Daily, Swissactivities.",
+ "creditos_descricao": "Imagens: Patagônia — vídeo do turista Henry Thomas, via 7NEWS, ABC News e Fox News (TikTok); Suíça — @camtravelz (TikTok); China — @alessandro.ippati e @jetsetting_jacki (TikTok). Apoio: Ani Kameraj e Edward Rode (Pexels); Razzak_100 (Pixabay). Música: \"8bit Dungeon Boss\" Kevin MacLeod (incompetech.com), licença CC BY 4.0. Sons: ElevenLabs. Fatos: Euronews, ABC News, CNN, China Daily, Swissactivities.",
  "excecao_dono": {
   "teste_formatos": "F6 top 3 60–90 s — dono 20/12 (formatos d'A Vida, dados/experimentos.md Rodada 2)",
   "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: vários brutos virais crus do TikTok (filmagem de turista), transformados; logos de TV cortados no zoom; áudio original desligado; crédito na descrição",
@@ -226,14 +228,34 @@
    "som_original": false,
    "revisao": "manual",
    "velocidade": 0.6,
-   "trecho_conferido": "2,6–4,8 s: a câmera vira para o vão de propósito (conferido quadro a quadro, sem corte)",
+   "trecho_conferido": "2,6–4,0 s: a câmera vira para o vão de propósito (conferido quadro a quadro, sem corte)",
+   "_sujeito": true
+  },
+  {
+   "em": "quatrocentos",
+   "clipe": "pexels_14866029.mp4",
+   "inicio": 5.0,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "escala",
+   "_funcao": "APOIO: o paredão de 400 m de Lauterbrunnen com a cachoeira caindo (o tamanho do buraco)",
+   "_enquadramento": "AÇÃO de longe: o paredão e a cachoeira (centro = a queda)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
    "contador": {
     "ate": 400,
     "em": "quatrocentos",
     "ate_palavra": "metros",
     "sufixo": " M"
-   },
-   "_sujeito": true
+   }
   },
   {
    "em": "E você enxerga",
@@ -319,20 +341,20 @@
   },
   {
    "em": "preso num",
-   "clipe": "pexels_5916717.mp4",
-   "inicio": 2.5,
+   "clipe": "pexels_35218744.mp4",
+   "inicio": 9.5,
    "alvo": [
     0.5,
     0.5
    ],
    "zoom": [
-    1.05,
-    1.2
+    1.1,
+    1.25
    ],
    "_parte": "INÍCIO",
    "_sensacao": "segurança",
-   "_funcao": "APOIO: o mosquetão fechando no cabo (o que te segura)",
-   "_enquadramento": "CLOSE (detalhe): a mão e o mosquetão (centro = o mosquetão)",
+   "_funcao": "APOIO: as pessoas presas no cabo de aço no paredão (o que te segura)",
+   "_enquadramento": "MÃO: as mãos no cabo (centro = o cabo)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
@@ -343,7 +365,7 @@
      "dur": 0.8,
      "desc": "a pen click",
      "em": "preso",
-     "no_clipe": 2.9
+     "no_clipe": 9.9
     }
    ]
   },
@@ -528,21 +550,43 @@
    "revisao": "manual"
   },
   {
-   "em": "meio das nuvens",
+   "em": "mil e quinhentos",
    "clipe": "tiktok_jetsetting_jacki_7696351839431822613.mp4",
-   "inicio": 121.5,
+   "inicio": 117.0,
    "alvo": [
     0.5,
     0.5
    ],
    "zoom": [
-    1.1,
-    1.25
+    1.15,
+    1.3
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: a moça pendurada na escada colada no paredão, a floresta lá embaixo",
+   "_enquadramento": "AÇÃO: a moça na escada (centro = a moça)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "trecho_conferido": "116,75–119,7 s (cortes detectados): a cena usa 117,0–119,1",
+   "_sujeito": true
+  },
+  {
+   "em": "meio das nuvens",
+   "clipe": "pixabay_385520.mp4",
+   "inicio": 7.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
    ],
    "_parte": "MEIO",
    "_sensacao": "deslumbre",
-   "_funcao": "REAL: o sol nascendo em cima do mar de nuvens, visto do alto da montanha",
-   "_enquadramento": "POV: o mar de nuvens lá de cima (centro = o sol)",
+   "_funcao": "APOIO: os picos de Zhangjiajie aparecendo no meio das nuvens",
+   "_enquadramento": "AÇÃO de longe: os picos na nuvem (centro = os picos)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
@@ -553,11 +597,9 @@
      "dur": 1.5,
      "desc": "a gust of wind",
      "em": "meio",
-     "no_clipe": 121.7
+     "no_clipe": 7.2
     }
-   ],
-   "trecho_conferido": "121,25–123,2 s (cortes detectados)",
-   "_sujeito": true
+   ]
   },
   {
    "em": "O passeio",
