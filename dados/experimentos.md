@@ -59,3 +59,4 @@ Nossa queda: fase A (dono editando clipes reais) 13,6 mil → fase 3D ~2,5 mil.
   2. No F6, abrir como papo de bar ("3 coisas absurdas que têm motivo genial"), nunca uma lista fria do tipo "número 3…". Personagem 3D só se encaixar.
   3. No F7, o conselho pediu 4–6 clipes para baixar o risco. Fica 6–12 fontes, porque A Vida usa 12 e a trava R1 limita cada fonte a 2 cenas. Clipe fraco sai.
   4. Ding, música de jogo antigo, legenda amarela, loop e CTA-ponte em todos.
+- **Entregues 20–21/12 (todos com ENTREGA LIBERADA e o som novo da #47):** F5 vd059 ouro do lixo eletrônico (67 s) · F6 vd060 pontes que dão medo (75 s) · F7 vd061 rua do trem em Hanói (73 s). Datas: esperando o dono.
