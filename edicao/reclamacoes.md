@@ -163,3 +163,9 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Erro de fato achado no vd061:** em 2019 o trem fez parada de emergência (Reuters), não "mudou de rota". Corrigido na v2 (vd061 original NÃO publicar).
 - **Feito (versão de teste, opcional por vídeo, padrão ainda não mudou):** `som_v2` (trilha própria `assets/musica/misterio/`, ~−8 dB sob a voz, whoosh só nas trocas de assunto, poucos efeitos), `visual_v2` (legenda branca quicando + câmera por cena), `noticias` (cartão nosso com fonte, sem imitar o site). Conselho 22/12: aprovar com ajuste (preferia legenda amarela e música um pouco mais baixa); vale a escolha do dono.
 - **Falta:** dono aprovar para virar padrão; gancho do vd060; regra de sensações; teste do roteiro em cadeia.
+
+## #49 — 22/12, vd059/vd061 v2 (dono): "começo do ouro fraco… quero que você saiba o que prende… balão no meio… sinto falta de efeitos"
+- **Pedidos:** conhecimento de retenção dentro do processo; balão no MEIO, com entrada, balanço leve, saída e som, escolhendo o lugar; mais balões em clipes fracos; pop/clique no padrão dele (3 de um, 3 do outro); frase comum só prende com imagem forte/engraçada (cair no buraco); roteiro deve MOSTRAR a consequência (e, se der, voltar a fita) antes do conserto.
+- **Gostou:** o cartão de notícia e a mixagem da música/voz.
+- **Feito:** `edicao/manual_retencao.md` (ligado em /roteiro, /direcao, /clipes); balões notícia/fato/aviso (`cfg["baloes"]`, meio da tela, sem dois juntos, legenda sobe); `som_v2.transicao` (pop 3x, clique 3x) + som de entrada/saída no balão; vd059 v3 com o tombo no buraco (@funvibe54) no lugar da pedreira.
+- **Falta:** aprovação do estilo como padrão; gancho do vd060 no momento que a pessoa mais balança; primeiro roteiro em corrente com "volta a fita".

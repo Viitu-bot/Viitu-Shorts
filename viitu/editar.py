@@ -79,9 +79,9 @@ def _baloes(cfg: dict, palavras: list[dict], segs: list[dict], fundo, legendas: 
         quadros = [f0 + int(dur * k) for k in (0.1, 0.4, 0.7, 0.95)]
         alvos = [s.get("_alvo_y_out", s.get("alvo", [0.5, 0.5])[1] * H) for s in segs if s["f0"] < f0 + dur and s["f1"] > f0]
         nota = {}
-        for c in (900, 1010, 1130):                       # meio da tela (dono 22/12: "ficou muito embaixo")
+        for c in (880, 960, 1060):                        # meio da tela (dono 22/12: "ficou muito embaixo")
             cobre = sum(1 for a in alvos if abs(a - c) < 200) / max(len(alvos), 1)
-            nota[c] = _peso_na_faixa(fundo, quadros, c - 190, c + 190) + 0.5 * cobre + abs(c - 1000) / 900
+            nota[c] = _peso_na_faixa(fundo, quadros, c - 190, c + 190) + 0.5 * cobre + abs(c - 960) / 600
         y = min(nota, key=nota.get)
         for w in legendas:                                # a legenda sobe para não ficar embaixo do balão
             if f0 - 2 <= w["f0"] < f0 + dur - 4:
