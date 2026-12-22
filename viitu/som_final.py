@@ -108,10 +108,12 @@ def medir(projeto: str, plano: dict) -> dict:
     A = jan(np.pad(am, (0, max(n - len(am), 0))))
     tem_amb = fala & (A > -80)
     amb_sob = float(np.median(A[tem_amb] - vref)) if tem_amb.sum() >= 10 else None
-    app = str(json.loads((pasta_proj(projeto) / "cenas.json").read_text(encoding="utf-8")).get("musica", "")).startswith("app:")
+    cfg_m = json.loads((pasta_proj(projeto) / "cenas.json").read_text(encoding="utf-8"))
+    app = str(cfg_m.get("musica", "")).startswith("app:")
+    v2 = cfg_m.get("som_v2")
     r = {
-        "musica_sob_voz_db": ("pelo app" if app else round(sob, 1), app or -19 <= sob <= -12),   # dono 24/11: música AUDÍVEL sob a voz (vd017: −17 não dava pra ouvir)       # BÍBLIA §4: audível no celular
-        "musica_respira_db": ("pelo app" if app else round(respira, 1), app or respira >= 3 or pausa.sum() < 3),
+        "musica_sob_voz_db": ("pelo app" if app else round(sob, 1), app or (-11 <= sob <= -5 if v2 else -19 <= sob <= -12)),   # dono 24/11: música AUDÍVEL sob a voz (vd017: −17 não dava pra ouvir)       # BÍBLIA §4: audível no celular
+        "musica_respira_db": ("pelo app" if app else round(respira, 1), app or bool(v2) or respira >= 3 or pausa.sum() < 3),   # v2: música constante (A Vida)
         "efeitos_acao_audiveis": (f"{acao_ok}/{len(picos)}", not picos or acao_ok >= 0.7 * len(picos)),   # só os que existem
         "impacto_virada_db": ([round(x, 1) for x in imp], all(x >= -8 for x in imp)),   # som B (dono 24/11): virada entre −8 e 0 da voz
         "efeito_sobre_voz_db": (round(tapa, 1), tapa <= 0),
@@ -124,6 +126,26 @@ def medir(projeto: str, plano: dict) -> dict:
     return {k: {"valor": val, "ok": bool(ok)} for k, (val, ok) in r.items()}
 
 
+def _plano_v2(projeto: str, plano: dict, cfg: dict, v2: dict) -> dict:
+    """Só os efeitos das cenas cujo arquivo casa com sfx_manter; whoosh só nas palavras de whoosh_em (trocas de assunto)."""
+    from viitu.editar import achar_palavra
+    pal = json.loads((pasta_proj(projeto) / "palavras.json").read_text(encoding="utf-8"))
+    pal = pal if isinstance(pal, list) else pal["palavras"]
+    ini, depois = [], 0                                       # quadro em que cada cena do cenas.json começa
+    for c in cfg["cenas"]:
+        i = achar_palavra(pal, c["em"], depois)
+        depois = i + 1
+        ini.append(round(pal[i]["inicio"] * mx.FPS))
+    faixas = []
+    for k, c in enumerate(cfg["cenas"]):
+        if any(n in str(x.get("arquivo", "")) for x in c.get("sfx_cena", []) for n in v2.get("sfx_manter", [])):
+            faixas.append((ini[k] - 2, ini[k + 1] - 2 if k + 1 < len(ini) else plano["duracao_frames"]))
+    sfx = [e for e in plano.get("sfx", []) if e["som"].startswith("cena_sfx") and any(a <= e["f"] < b for a, b in faixas)]
+    cortes = [round(pal[achar_palavra(pal, w, 0)]["inicio"] * mx.FPS) for w in v2.get("whoosh_em", [])]
+    print(f"Som v2: {len(sfx)} efeitos (de {len(plano.get('sfx', []))}) · {len(cortes)} whoosh nas trocas de assunto")
+    return {**plano, "sfx": sfx, "cortes": sorted(cortes) + [plano["duracao_frames"]]}
+
+
 def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa: bool = False) -> dict:
     """limpo=True: a RECEITA DOS CANAIS ANALISADOS (logica_editor.md) — trilha constante + whoosh nos cortes + riser/boom
     na virada + ding; sem efeito de ação por cena e sem ambiência (os efeitos escolhidos por CLAP "não encaixavam")."""
@@ -134,6 +156,10 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
     MD = ESP["mix_db"]   # níveis MEDIDOS (35 Shorts)
     if limpo:
         plano = {**plano, "sfx": [e for e in plano.get("sfx", []) if False], "foley_mix": False}
+    cfg_c = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
+    v2 = cfg_c.get("som_v2")          # estilo novo (dono 21/12, "copiar a mixagem d'A Vida"): música alta e constante, pouco efeito
+    if v2:
+        plano = _plano_v2(projeto, plano, cfg_c, v2)
     sr_antigo, mx.SR = mx.SR, SR                         # mesma reconstrução, em qualidade de entrega
     try:
         voz, L = mx._camadas({k: v for k, v in plano.items() if k not in ("duck", "duck_fx")})
@@ -163,7 +189,7 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
         extra_mus = float(json.loads((pasta / "som_ajuste.json").read_text(encoding="utf-8")).get("musica_extra_db", 0))
     except Exception:
         extra_mus = 0.0
-    mus = L["musica"][:n] * para(L["musica"][:n], MD["musica_fala"] + 6 + extra_mus, fala_m)   # o sidechain tira ~6 dB → trilha em musica_fala (−24) sob a voz
+    mus = L["musica"][:n] * para(L["musica"][:n], (v2["musica_alvo_db"] + 1.5) if v2 else MD["musica_fala"] + 6 + extra_mus, fala_m)   # o sidechain tira ~6 dB → trilha em musica_fala (−24) sob a voz
     # a música "respira": sobe nas pausas da voz (só com som_ajuste.json {"musica_pausa_extra_db": N}); rampa de 0,15 s para não dar clique
     try:
         ex_p = float(json.loads((pasta / "som_ajuste.json").read_text(encoding="utf-8")).get("musica_pausa_extra_db", 0))
@@ -200,6 +226,9 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
         if pico > 0:
             alvo = max(MD["sfx_min"], min(MD["sfx_max"], 20 * np.log10(max(e.get("vol", 0.5), 1e-3)) - 6))   # dono 24/11 (vd016): −8 a −3 da voz
             fx += seg * (vref * 10 ** (alvo / 20) / pico)
+    if v2 and np.abs(fx).max() > 1e-5:                  # efeitos sem o brilho agudo e um pouco mais baixos
+        fx = _filtrar(fx, f"lowpass=f={v2.get('sfx_passa_baixa', 6500)}") * 10 ** (v2.get("sfx_db", 0) / 20)
+        fx = fx.astype(np.float32)
     def pico_para(x, alvo_db):
         p = env(x).max() if np.abs(x).max() > 1e-5 else 0
         return 0.0 if p == 0 else vref * 10 ** (alvo_db / 20) / p
@@ -239,7 +268,7 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
         # VOZ TRATADA (dono 24/11, vd016): tira grave/embolado, dá presença e brilho, segura o "s" e comprime para ficar na frente
         f"[0:a]{CADEIA_VOZ[ESP.get('voz_cadeia', 'suave')]},asplit=4[v][vk1][vk2][vk3];"
         # leito: sidechain real pela voz — abaixa ~10 dB quando a voz fala, sobe nas pausas (soltura 250 ms: sem bombear)
-        f"[1:a][vk1]sidechaincompress=threshold=0.05:ratio={ESP.get('duck_ratio', 2)}:attack=15:release=250:knee=4[l];"
+        f"[1:a][vk1]sidechaincompress=threshold=0.05:ratio={1.2 if v2 else ESP.get('duck_ratio', 2)}:attack=15:release=250:knee=4[l];"
         # efeitos curtos: só encostam (ratio baixo), continuam claros
         "[2:a][vk2]sidechaincompress=threshold=0.05:ratio=1.5:attack=5:release=150[f];"
         # ambiência sozinha (já está dentro do leito), com o mesmo abaixamento do leito: só para o SOM MEDIDO (#47)

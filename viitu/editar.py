@@ -890,7 +890,11 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
         "foley": [{"f0": f["f0"], "f1": f["f1"], "som": f["som"], "vol": f["vol"]} for f in faixas_foley],
         "foley_mix": True,
         "kit": kit_plano,
-        "visual": {k: v for k, v in espec()["visual"].items() if isinstance(v, (bool, int, float))},
+        "visual": {**{k: v for k, v in espec()["visual"].items() if isinstance(v, (bool, int, float))},
+                   **({"v2": True} if cfg.get("visual_v2") else {})},   # estilo novo (dono 21/12): legenda branca quicando + câmera
+        # CARTÃO DE NOTÍCIA (dono 21/12): aparece na frase que cita a notícia; título nosso + fonte, sem imitar o site
+        "noticias": [{"f0": round(palavras[achar_palavra(palavras, x["em"], 0)]["inicio"] * FPS), "dur": int(x.get("dur", 3) * FPS),
+                      "data": x["data"], "titulo": x["titulo"], "fonte": x["fonte"]} for x in cfg.get("noticias", [])],
         # volume da trilha: sob a fala / nas pausas (cfg "mix" sobrescreve) — ver logica_editor.md
         # MIXAGEM POR REGRA: ganhos tirados de edicao/especificacao.json (dB relativos à voz; viitu/mix.py)
         "mix": {k: round(10 ** (v / 20), 4) for k, v in {**espec()["mix_db"], **cfg.get("mix_db", {})}.items()},

@@ -1,0 +1,1052 @@
+{
+ "_versao": "v1 20/12: F7 achado temático (formato d'A Vida, 60–90 s) — a Rua do Trem de Hanói; brutos do TikTok + apoio Pexels/Pixabay; CTA elogio; loop no trem chegando",
+ "formato": "motivo_oculto",
+ "impacto_em": [
+  "Mas essa"
+ ],
+ "destaques": [
+  "trem",
+  "café",
+  "Hanói",
+  "franceses",
+  "metro",
+  "cafeteria",
+  "foto",
+  "relógio",
+  "sete",
+  "parede",
+  "dez",
+  "palmo",
+  "dezenove",
+  "polícia",
+  "pancada",
+  "frio"
+ ],
+ "musica": "misterio/misterio_123bpm.mp3",
+ "visual_v2": true,
+ "som_v2": {
+  "musica_alvo_db": -11,
+  "whoosh_em": [
+   "Isso é",
+   "O pulo",
+   "Mas essa",
+   "Agora a"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "trem_passando",
+   "diesel_train",
+   "police_whistle",
+   "heavy_weight"
+  ],
+  "sfx_db": -2
+ },
+ "noticias": [
+  {
+   "em": "Em dois",
+   "dur": 3.4,
+   "data": "OUTUBRO DE 2019",
+   "titulo": "Trem faz parada de emergência para não atropelar turistas",
+   "fonte": "Reuters"
+  },
+  {
+   "em": "Teve até",
+   "dur": 3.4,
+   "data": "SETEMBRO DE 2022",
+   "titulo": "Trem atinge turista da Coreia do Sul que tentava tirar foto",
+   "fonte": "Tuoi Tre News"
+  }
+ ],
+ "cta": {
+  "em": "igual",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "sujeito": {
+  "nome": "a Rua do Trem de Hanói (o trem passando colado nos cafés)",
+  "tipo": "lugar"
+ },
+ "sujeito_real_fonte": "filmagem crua de turistas na rua do trem: @travelwithnac e @isabellenihan (TikTok) + Pexels/Pixabay",
+ "bruto_livre": [
+  "tiktok_travelwithnac_7700944078623624479.mp4",
+  "tiktok_isabellenihan_7700625474841546006.mp4",
+  "pexels_37581359.mp4",
+  "pexels_37581334.mp4",
+  "pexels_28170091.mp4",
+  "pexels_33572956.mp4",
+  "pexels_34549846.mp4",
+  "pexels_34549875.mp4",
+  "pexels_34549877.mp4",
+  "pixabay_183314.mp4"
+ ],
+ "sem_3d": "teste F7 achado temático (dono 20/12): imagem real do lugar, como A Vida é uma Maravilha",
+ "revisao_pt_ok": "revisão manual do Claude (20/12): texto sem erro de português; dono pediu produção automática",
+ "creditos_descricao": "Imagens: @travelwithnac e @isabellenihan (TikTok); Na, Long Bui, Huyen Vu e Natalie Birdy (Pexels); Anewlifetraveling (Pixabay). Música: \"Happy Adventure\" TinyWorlds (OpenGameArt), CC0. Sons: ElevenLabs. Fatos: Wikipedia (Hanoi Train Street), VnExpress, AFP.",
+ "excecao_dono": {
+  "teste_formatos": "F7 achado temático 60–90 s — dono 20/12 (formatos d'A Vida, dados/experimentos.md Rodada 2)",
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: 2 brutos virais crus do TikTok (turistas filmando), transformados; legenda da @isabellenihan cortada no recorte; áudio original desligado; crédito na descrição"
+ },
+ "cenas": [
+  {
+   "em": "Nessa",
+   "clipe": "pexels_34549846.mp4",
+   "inicio": 7.4,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL (gancho): o trem chegando colado na mesa onde a moça toma coco (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: o trem passando atrás da mesa (centro = o trem e a moça)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/trem_passando.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "train wheels on rails",
+     "em": "Nessa",
+     "no_clipe": 7.5
+    }
+   ],
+   "_sujeito": true,
+   "acao_continua": "o trem passando colado na mesa da moça até a cara dela de susto"
+  },
+  {
+   "em": "E o povo",
+   "clipe": "tiktok_isabellenihan_7700625474841546006.mp4",
+   "inicio": 0.4,
+   "alvo": [
+    0.45,
+    0.3
+   ],
+   "zoom": [
+    1.8,
+    1.95
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "absurdo",
+   "_funcao": "REAL: a moça bebendo tranquila com o trem passando atrás",
+   "_enquadramento": "ROSTO: a moça bebendo, o trem atrás (centro = o rosto)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_coffee_cups_and_glasses_clinking_on_a_small_cafe_table.mp3",
+     "db": -14,
+     "dur": 1.2,
+     "desc": "glass clinking",
+     "em": "E",
+     "no_clipe": 0.7
+    }
+   ]
+  },
+  {
+   "em": "como se",
+   "clipe": "tiktok_travelwithnac_7700944078623624479.mp4",
+   "inicio": 4.2,
+   "alvo": [
+    0.45,
+    0.75
+   ],
+   "zoom": [
+    1.6,
+    1.75
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "humor",
+   "_funcao": "REAL: o trem encostando nas mesas do café à noite, igual ônibus no ponto",
+   "_enquadramento": "AÇÃO: o trem do lado das mesas (centro = o trem)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3",
+     "db": -12,
+     "dur": 2.0,
+     "desc": "train wheels on rails",
+     "em": "como",
+     "no_clipe": 4.4
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Isso é",
+   "clipe": "pexels_28170091.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "escala",
+   "_funcao": "REAL: a rua do trem vista do alto, cafés dos dois lados do trilho",
+   "_enquadramento": "AÇÃO de longe: a rua inteira (centro = o trilho)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "num trilho",
+   "clipe": "pixabay_183314.mp4",
+   "inicio": 2.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "REAL: câmera no chão entre os trilhos, as casas coladas dos dois lados",
+   "_enquadramento": "POV: o trilho no meio das casas (centro = o trilho)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "em mil",
+   "clipe": "pexels_34549877.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "movimento",
+   "_funcao": "REAL: o trilho velho cortando a rua, gente e moto passando em cima",
+   "_enquadramento": "AÇÃO: as motos cruzando o trilho (centro = o trilho)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3",
+     "db": -14,
+     "dur": 1.8,
+     "desc": "a motorbike",
+     "em": "em",
+     "no_clipe": 0.8
+    }
+   ]
+  },
+  {
+   "em": "As casinhas",
+   "clipe": "pixabay_183314.mp4",
+   "inicio": 7.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aperto",
+   "_funcao": "REAL: as casinhas encostadas no trilho, vistas do chão",
+   "_enquadramento": "POV: as portas das casas na beira do trilho (centro = as casas)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "eram dos",
+   "clipe": "pexels_28170091.mp4",
+   "inicio": 9.0,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "cotidiano",
+   "_funcao": "REAL: moradora andando no trilho, as casas dos ferroviários dos dois lados",
+   "_enquadramento": "AÇÃO de longe: a moradora no trilho (centro = a pessoa)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3",
+     "db": -14,
+     "dur": 1.5,
+     "desc": "footsteps on gravel",
+     "em": "eram",
+     "no_clipe": 9.3
+    }
+   ]
+  },
+  {
+   "em": "E o trilho",
+   "clipe": "pexels_34549875.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aperto",
+   "_funcao": "REAL: o trilho tomando a rua, a multidão espremida em volta",
+   "_enquadramento": "AÇÃO: a multidão em volta do trilho (centro = o trilho)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3",
+     "db": -15,
+     "dur": 2.0,
+     "desc": "a crowd chattering",
+     "em": "E",
+     "no_clipe": 0.8
+    }
+   ]
+  },
+  {
+   "em": "em alguns",
+   "clipe": "pixabay_183314.mp4",
+   "inicio": 11.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: o vão estreito entre o trilho e a parede (menos de um metro)",
+   "_enquadramento": "POV: o vão entre o trilho e a casa (centro = o vão)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Aí o povo",
+   "clipe": "pexels_28170091.mp4",
+   "inicio": 17.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "esperteza",
+   "_funcao": "REAL: os cafés montados na beira do trilho, cheios de gente",
+   "_enquadramento": "AÇÃO de longe: as mesas na beira do trilho (centro = os cafés)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_coffee_cups_and_glasses_clinking_on_a_small_cafe_table.mp3",
+     "db": -14,
+     "dur": 1.2,
+     "desc": "glass clinking",
+     "em": "Aí",
+     "no_clipe": 17.3
+    }
+   ]
+  },
+  {
+   "em": "sala de casa",
+   "clipe": "pexels_34549846.mp4",
+   "inicio": 0.3,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aconchego",
+   "_funcao": "REAL: as mesinhas do café na porta das casas, gente sentada na beira do trilho",
+   "_enquadramento": "AÇÃO: as pessoas nas mesas (centro = as mesas)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "E turista",
+   "clipe": "pexels_37581334.mp4",
+   "inicio": 3.0,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "multidão",
+   "_funcao": "REAL: turista do mundo inteiro na beira do trilho, celular pro alto",
+   "_enquadramento": "AÇÃO: os braços com celular (centro = os celulares)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3",
+     "db": -15,
+     "dur": 2.0,
+     "desc": "a crowd chattering",
+     "em": "E",
+     "no_clipe": 3.3
+    }
+   ]
+  },
+  {
+   "em": "sentar do",
+   "clipe": "pexels_37581359.mp4",
+   "inicio": 9.4,
+   "alvo": [
+    0.55,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "diversão",
+   "_funcao": "REAL: o tiozinho filmando o trem passando na cara dele",
+   "_enquadramento": "MÃO: o celular filmando o trem (centro = a mão e o celular)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "O pulo",
+   "clipe": "pexels_37581334.mp4",
+   "inicio": 10.5,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: a multidão no trilho olhando pro fim da rua, esperando a hora",
+   "_enquadramento": "AÇÃO: as pessoas esperando (centro = o trilho)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "passam uns",
+   "clipe": "pexels_33572956.mp4",
+   "inicio": 9.0,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "ritmo",
+   "_funcao": "REAL: o trem cruzando a rua de Hanói",
+   "_enquadramento": "AÇÃO: o trem passando (centro = o trem)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/trem_passando.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "train wheels on rails",
+     "em": "passam",
+     "no_clipe": 9.2
+    }
+   ],
+   "contador": {
+    "ate": 7,
+    "em": "sete",
+    "ate_palavra": "dia",
+    "sufixo": " TRENS"
+   },
+   "_sujeito": true
+  },
+  {
+   "em": "Quando o",
+   "clipe": "pexels_37581334.mp4",
+   "inicio": 19.5,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: o farol do trem aparecendo no fim da rua, o povo de lado",
+   "_enquadramento": "AÇÃO de longe: o trem vindo (centro = o farol)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "puxa banquinho",
+   "clipe": "pexels_34549846.mp4",
+   "inicio": 4.3,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "correria",
+   "_funcao": "REAL: o povo encostado nas mesas, o trem chegando de frente",
+   "_enquadramento": "AÇÃO: o trem vindo na direção das mesas (centro = o trem)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_plastic_stools_and_small_tables_being_dragged_quickly_o.mp3",
+     "db": -13,
+     "dur": 1.5,
+     "desc": "furniture being dragged",
+     "em": "puxa",
+     "no_clipe": 4.5
+    }
+   ]
+  },
+  {
+   "em": "E o trem passa",
+   "clipe": "pexels_37581359.mp4",
+   "inicio": 1.5,
+   "alvo": [
+    0.4,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "pavor",
+   "_funcao": "REAL: o trem vindo de frente pra câmera, a centímetros dos celulares (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a frente do trem (centro = o trem)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/trem_passando.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "train wheels on rails",
+     "em": "E",
+     "no_clipe": 1.7
+    }
+   ],
+   "contador": {
+    "ate": 10,
+    "em": "dez",
+    "ate_palavra": "hora",
+    "sufixo": " KM/H"
+   },
+   "_sujeito": true
+  },
+  {
+   "em": "a um palmo",
+   "clipe": "pixabay_183314.mp4",
+   "inicio": 22.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: a lateral do trem passando colada na câmera do chão",
+   "_enquadramento": "POV: o trem a um palmo (centro = as rodas)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Tem turista",
+   "clipe": "pexels_37581359.mp4",
+   "inicio": 4.5,
+   "alvo": [
+    0.55,
+    0.6
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "agonia",
+   "_funcao": "REAL: as mãos com celular a centímetros do trem passando",
+   "_enquadramento": "MÃO: as mãos e o trem (centro = as mãos)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3",
+     "db": -12,
+     "dur": 2.0,
+     "desc": "train wheels on rails",
+     "em": "Tem",
+     "no_clipe": 4.7
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "no último",
+   "clipe": "tiktok_isabellenihan_7700625474841546006.mp4",
+   "inicio": 4.1,
+   "alvo": [
+    0.45,
+    0.3
+   ],
+   "zoom": [
+    1.8,
+    1.95
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: a lateral do trem passando a um palmo da mesa",
+   "_enquadramento": "CLOSE: o trem a centímetros (centro = o trem)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Mas essa",
+   "clipe": "pixabay_183314.mp4",
+   "inicio": 40.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "perigo",
+   "_funcao": "REAL: o trem passando colado na câmera do chão (a festa que deu ruim)",
+   "_enquadramento": "POV: as rodas passando (centro = o trem)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Em dois",
+   "clipe": "pexels_37581334.mp4",
+   "inicio": 7.0,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "caos",
+   "_funcao": "REAL: a multidão em cima do trilho à noite",
+   "_enquadramento": "AÇÃO: a multidão no trilho (centro = as pessoas)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3",
+     "db": -15,
+     "dur": 2.0,
+     "desc": "a crowd chattering",
+     "em": "Em",
+     "no_clipe": 7.2
+    }
+   ]
+  },
+  {
+   "em": "fez o trem",
+   "clipe": "pexels_33572956.mp4",
+   "inicio": 40.0,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "consequência",
+   "_funcao": "REAL: o trem passando por outro caminho da cidade",
+   "_enquadramento": "AÇÃO: o trem cruzando a rua (centro = o trem)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/trem_passando.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "train wheels on rails",
+     "em": "fez",
+     "no_clipe": 40.2
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "A prefeitura",
+   "clipe": "pexels_34549875.mp4",
+   "inicio": 6.0,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "proibição",
+   "_funcao": "REAL: a entrada da rua do trem cheia de gente",
+   "_enquadramento": "AÇÃO: o povo na entrada do trilho (centro = a entrada)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "grade e",
+   "clipe": "pexels_34549877.mp4",
+   "inicio": 5.5,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: a entrada do trilho no cruzamento (onde botaram grade e polícia)",
+   "_enquadramento": "AÇÃO: as motos parando na entrada (centro = o trilho)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_police_whistle_blowing_two_sharp_blasts.mp3",
+     "db": -13,
+     "dur": 1.2,
+     "desc": "a whistle",
+     "em": "grade",
+     "no_clipe": 5.7
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Não adiantou",
+   "clipe": "pexels_34549877.mp4",
+   "inicio": 9.0,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "malandragem",
+   "_funcao": "REAL: o povo e as motos passando pelo trilho do mesmo jeito",
+   "_enquadramento": "AÇÃO: as motos cruzando (centro = as pessoas)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3",
+     "db": -14,
+     "dur": 1.8,
+     "desc": "a motorbike",
+     "em": "Não",
+     "no_clipe": 9.8
+    }
+   ]
+  },
+  {
+   "em": "e os cafés",
+   "clipe": "pexels_28170091.mp4",
+   "inicio": 23.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "volta",
+   "_funcao": "REAL: os cafés cheios de novo na beira do trilho",
+   "_enquadramento": "AÇÃO de longe: as mesas cheias (centro = os cafés)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Teve até",
+   "clipe": "pexels_37581359.mp4",
+   "inicio": 12.5,
+   "alvo": [
+    0.55,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: o turista grudado no trem que passa, celular na mão",
+   "_enquadramento": "MÃO: o celular a centímetros do trem (centro = a mão)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "pancada",
+   "clipe": "pixabay_183314.mp4",
+   "inicio": 30.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "impacto",
+   "_funcao": "REAL: o trem passando colado na câmera do chão (a pancada)",
+   "_enquadramento": "POV: as rodas passando (centro = o trem)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+     "db": -9,
+     "dur": 1.0,
+     "desc": "a heavy thud",
+     "em": "pancada",
+     "no_clipe": 30.1
+    }
+   ],
+   "_sujeito": true,
+   "espelhar": true
+  },
+  {
+   "em": "Agora a",
+   "clipe": "pexels_33572956.mp4",
+   "inicio": 60.0,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "incerteza",
+   "_funcao": "REAL: os vagões de passageiro passando no meio da cidade",
+   "_enquadramento": "AÇÃO: os vagões passando (centro = o trem)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "passageiro",
+   "clipe": "pexels_28170091.mp4",
+   "inicio": 4.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "nostalgia",
+   "_funcao": "REAL: a rua do trem vista do alto (o que pode acabar)",
+   "_enquadramento": "AÇÃO de longe: a rua inteira (centro = o trilho)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Quem toma",
+   "clipe": "tiktok_travelwithnac_7700944078623624479.mp4",
+   "inicio": 1.5,
+   "alvo": [
+    0.5,
+    0.75
+   ],
+   "zoom": [
+    1.6,
+    1.75
+   ],
+   "_parte": "CTA",
+   "_sensacao": "admiração",
+   "_funcao": "REAL (prova na tela): a moça tomando coco de boa com o trem vindo atrás dela",
+   "_enquadramento": "ROSTO: a moça bebendo, o trem atrás (centro = o rosto)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "a moça bebendo com o trem chegando atrás",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3",
+     "db": -12,
+     "dur": 2.0,
+     "desc": "train wheels on rails",
+     "em": "Quem",
+     "no_clipe": 2.0
+    }
+   ]
+  },
+  {
+   "em": "igual você",
+   "clipe": "tiktok_travelwithnac_7700944078623624479.mp4",
+   "inicio": 7.0,
+   "alvo": [
+    0.65,
+    0.7
+   ],
+   "zoom": [
+    1.6,
+    1.75
+   ],
+   "_parte": "CTA",
+   "_sensacao": "orgulho",
+   "_funcao": "REAL: a moça rindo com o trem passando a um palmo (rosto positivo no elogio)",
+   "_enquadramento": "REAÇÃO: o rosto da moça rindo (centro = o rosto)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Se ainda",
+   "clipe": "pexels_37581334.mp4",
+   "inicio": 22.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "loop: o trem vindo de frente no fim da rua lotada (o próximo quadro é ele raspando na mesa do café, do gancho)",
+   "_enquadramento": "AÇÃO de longe: o farol do trem chegando (centro = o trem)",
+   "foley": "feira",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/trem_passando.mp3",
+     "db": -11,
+     "dur": 2.0,
+     "desc": "train wheels on rails",
+     "em": "Se",
+     "no_clipe": 22.3
+    }
+   ]
+  }
+ ]
+}

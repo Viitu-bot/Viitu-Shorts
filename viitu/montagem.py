@@ -196,7 +196,8 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
                 erros.append("R0 CTA: marcar \"cta_tipo\": \"pergunta\" ou \"elogio\" no cenas.json (alternando vídeo a vídeo).")
             else:
                 ant = sorted(x for x in (RAIZ_PROJ / "projetos").glob("vd*/cenas.json") if x.parent.name < pasta.name)
-                ant = [x for x in ant if json.loads(x.read_text(encoding="utf-8")).get("cta_tipo")]
+                ant = [x for x in ant if json.loads(x.read_text(encoding="utf-8")).get("cta_tipo")
+                       and not pasta.name.startswith(x.parent.name.split("_")[0] + "_v")]   # versão nova do mesmo vídeo
                 if ant and json.loads(ant[-1].read_text(encoding="utf-8")).get("cta_tipo") == tipo:
                     erros.append(f"R0 CTA: mesmo tipo do vídeo anterior ({ant[-1].parent.name}: {tipo}); o dono quer alternar pergunta/elogio.")
             proib = [w for w in ("da próxima vez", "moral", "resumindo", "tchau", "até a próxima", "valeu") if w in fim_voz]
@@ -327,7 +328,7 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
         arq_m = RAIZ_PROJ / "assets" / "musica" / mus if mus else None
         if not mus or not arq_m.exists():
             erros.append(f"R18 MÚSICA: \"musica\" ausente ou arquivo inexistente ({mus or 'vazio'}).")
-        elif not mus.startswith("jogo_antigo/"):
+        elif not mus.startswith("jogo_antigo/") and not (cfg.get("som_v2") and mus.startswith("misterio/")):
             erros.append(f"R18 MÚSICA: {mus} não é da biblioteca de jogo antigo (assets/musica/jogo_antigo/LEIA.md).")
         else:
             outros = sorted((x for x in (RAIZ_PROJ / "projetos").glob("vd*/cenas.json") if x.parent != pasta),

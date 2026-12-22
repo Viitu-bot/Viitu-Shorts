@@ -71,6 +71,7 @@ export type Plano = {
   cortes: number[]; impactos: number[]; tremidas?: number[]; duck?: number[]; duck_fx?: number[]; duck_assado?: boolean; foley?: {f0: number; f1: number; som: string; vol: number}[]; foley_mix?: boolean;
   kit?: Record<string, string[]>; mix?: Record<string, number>; visual?: Record<string, number | boolean>; sfx?: {f: number; som: string; vol?: number; dur?: number}[];
   animacoes?: {nome: string; fase: string; f0: number; f1: number; eventos: Record<string, number>; cortes?: {f: number; zoom: number; foco: number[]}[]}[]; cta: {f0: number; f1?: number | null; texto: string} | null;
+  noticias?: {f0: number; dur: number; data: string; titulo: string; fonte: string}[];
   marcas_erro?: {f: number; tipo: string; dur?: number; pos?: number[]}[]; contadores?: {f0: number; f1: number; de: number; ate: number; prefixo: string; sufixo: string}[];
 };
 
@@ -184,6 +185,74 @@ const PalavraNaTela: React.FC<{p: Palavra}> = ({p}) => {
       }}>{p.texto}</div>
     </AbsoluteFill>
   );
+};
+
+// ---------- legenda v2 (dono 21/12, igual antes da pausa): branca, uma palavra por vez, quicando ----------
+const PalavraBranca: React.FC<{p: Palavra}> = ({p}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = spring({frame, fps, config: {damping: 7, stiffness: 260, mass: 0.55}});   // passa do ponto e volta = quique
+  const escala = interpolate(s, [0, 1], [0.4, 1]);
+  const subida = interpolate(s, [0, 1], [46, 0]);
+  return (
+    <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', paddingTop: p.y - 80}}>
+      <div style={{
+        fontFamily, fontSize: p.destaque ? 150 : 128, letterSpacing: 2, color: '#FBFBF5',
+        WebkitTextStroke: '15px black', paintOrder: 'stroke fill', textShadow: '0 9px 20px rgba(0,0,0,0.6)',
+        transform: `translateY(${subida}px) scale(${escala}) rotate(${p.destaque ? -3 : 0}deg)`,
+      }}>{p.texto}</div>
+    </AbsoluteFill>
+  );
+};
+
+// ---------- cartão de notícia (dono 21/12): título nosso + fonte, sobe com mola na frase que cita o fato ----------
+const Noticia: React.FC<{data: string; titulo: string; fonte: string; dur: number}> = ({data, titulo, fonte, dur}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = spring({frame, fps, config: {damping: 14, stiffness: 180}});
+  const sai = interpolate(frame, [dur - 7, dur - 1], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: 330}}>
+      <div style={{
+        width: 900, background: '#f7f4ec', borderRadius: 22, padding: '34px 42px', boxShadow: '0 24px 60px rgba(0,0,0,0.65)',
+        transform: `translateY(${interpolate(s, [0, 1], [700, 0]) + sai * 900}px) rotate(${interpolate(s, [0, 1], [8, -2])}deg)`,
+      }}>
+        <div style={{display: 'flex', alignItems: 'center', gap: 18, marginBottom: 18}}>
+          <span style={{fontFamily, fontSize: 40, color: 'white', background: '#c4161c', padding: '2px 18px', borderRadius: 8, letterSpacing: 2}}>NOTÍCIA</span>
+          <span style={{fontFamily, fontSize: 38, color: '#555', letterSpacing: 2}}>{data}</span>
+        </div>
+        <div style={{fontFamily: 'Georgia, serif', fontWeight: 700, fontSize: 62, lineHeight: 1.15, color: '#141414'}}>{titulo}</div>
+        <div style={{fontFamily: 'Georgia, serif', fontStyle: 'italic', fontSize: 34, color: '#666', marginTop: 20}}>Fonte: {fonte}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// ---------- câmera v2 (dono 21/12: "mais movimento, keyframe"): um movimento por cena, alternando ----------
+const movimentoV2 = (frame: number, cortes: number[], total: number, palavras: Palavra[]) => {
+  const limites = [0, ...cortes, total];
+  let k = 0;
+  while (k < limites.length - 2 && frame >= limites[k + 1]) k++;
+  const a = limites[k], b = limites[k + 1];
+  const p = interpolate(frame, [a, Math.max(b, a + 1)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.quad)});
+  // entrada seca do corte: começa um pouco maior e assenta em 5 quadros ("tapa" na troca)
+  const tapa = interpolate(frame - a, [0, 5], [0.06, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  let s = 1, x = 0, y = 0, r = 0;
+  switch (k % 6) {
+    case 0: s = 1.02 + 0.16 * p; break;                                             // empurra para dentro
+    case 1: s = 1.14; x = 62 - 124 * p; break;                                      // desliza para a esquerda
+    case 2: s = 1.2 - 0.17 * p; break;                                              // abre
+    case 3: s = 1.08 + 0.08 * p; r = -1.6 + 3.2 * p; break;                         // gira de leve
+    case 4: s = 1.14; x = -62 + 124 * p; break;                                     // desliza para a direita
+    default: s = 1.16; y = 90 - 180 * p; break;                                     // sobe/desce
+  }
+  // soco na palavra forte: +7% que volta em 9 quadros
+  for (const w of palavras) {
+    if (!w.destaque) continue;
+    const d = frame - w.f0;
+    if (d >= 0 && d < 9) s += interpolate(d, [0, 2, 9], [0, 0.07, 0]);
+  }
+  return {s: s + tapa, x, y, r};
 };
 
 // ---------- chamada para se inscrever (final) ----------
@@ -323,6 +392,9 @@ const Acabamento: React.FC = () => {
 export const Short: React.FC<{plano: Plano}> = ({plano}) => {
   const {durationInFrames} = useVideoConfig();
   const z = usePunch(plano.palavras);
+  const v2 = !!(plano.visual as {v2?: boolean} | undefined)?.v2;
+  const quadro = useCurrentFrame();
+  const cam = v2 ? movimentoV2(quadro, plano.cortes, durationInFrames, plano.palavras) : null;
   const t = useTremida([...plano.impactos, ...(plano.tremidas ?? [])]);
   const falando = (f: number) => plano.palavras.some((p) => f >= p.f0 - 2 && f <= p.f1 + 2);
   // VÁCUO SONORO: o mundo "prende a respiração" 10 quadros antes do impacto e volta com mais força depois
@@ -336,7 +408,9 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
   };
   return (
     <AbsoluteFill style={{backgroundColor: 'black'}}>
-      <AbsoluteFill style={{transform: `translate(${t.x}px, ${t.y}px) scale(${z * (t.x ? 1.03 : 1)})`,
+      <AbsoluteFill style={{transform: cam
+        ? `translate(${t.x + cam.x}px, ${t.y + cam.y}px) scale(${cam.s * (t.x ? 1.03 : 1)}) rotate(${cam.r}deg)`
+        : `translate(${t.x}px, ${t.y}px) scale(${z * (t.x ? 1.03 : 1)})`,
         filter: `contrast(${plano.visual?.contraste ?? 1.07}) saturate(${plano.visual?.saturacao ?? 1.12})`}}>
         <FundoComEfeitos plano={plano} />
       </AbsoluteFill>
@@ -402,7 +476,7 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
       {/* com o número grande na tela, a legenda some (dono 24/11: "aparece 625 e 625 m ao mesmo tempo") */}
       {plano.palavras.filter((p) => p.texto && !(plano.contadores ?? []).some((c) => p.f0 >= c.f0 - 2 && p.f0 < c.f1)).map((p, k) => (
         <Sequence key={k} from={p.f0} durationInFrames={Math.max(p.f1 - p.f0, 1)}>
-          <PalavraNaTela p={p} />
+          {v2 ? <PalavraBranca p={p} /> : <PalavraNaTela p={p} />}
         </Sequence>
       ))}
 
@@ -424,6 +498,9 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
       ))}
       {(plano.contadores ?? []).map((c, k) => (
         <Sequence key={`ct${k}`} from={c.f0} durationInFrames={Math.max(c.f1 - c.f0, 30)}><Contador de={c.de} ate={c.ate} prefixo={c.prefixo} sufixo={c.sufixo} /></Sequence>
+      ))}
+      {(plano.noticias ?? []).map((n, k) => (
+        <Sequence key={`nt${k}`} from={n.f0} durationInFrames={n.dur}><Noticia data={n.data} titulo={n.titulo} fonte={n.fonte} dur={n.dur} /></Sequence>
       ))}
       {plano.cta && (
         <Sequence from={plano.cta.f0} durationInFrames={Math.max(1, Math.min(75, (plano.cta.f1 ?? plano.cta.f0 + 75) - plano.cta.f0))}>

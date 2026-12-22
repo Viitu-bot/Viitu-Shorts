@@ -1,0 +1,59 @@
+# Decupagem vd061_v2 — formato motivo_oculto — música misterio/misterio_123bpm.mp3
+1. 0.0-3.0s [GANCHO] "Nessa" — pexels_34549846.mp4 @7.4s — REAL (gancho): o trem chegando colado na mesa onde a moça toma coco (ÁPICE VISÍVEL: sim) — sons: ['trem_passando.mp3 @7.5s']
+2. 3.0-5.5s [GANCHO] "E o povo" — tiktok_isabellenihan_7700625 @0.4s — REAL: a moça bebendo tranquila com o trem passando atrás — sons: ['gen_coffee_cups_and_glasses_clinking_on_a_small_cafe_table.mp3 @0.7s']
+3. 5.5-7.1s [GANCHO] "como se" — tiktok_travelwithnac_7700944 @4.2s — REAL: o trem encostando nas mesas do café à noite, igual ônibus no ponto — sons: ['gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3 @4.4s']
+4. 7.1-9.1s [INÍCIO] "Isso é" — pexels_28170091.mp4 @0.5s — REAL: a rua do trem vista do alto, cafés dos dois lados do trilho — sons: []
+5. 9.1-10.9s [INÍCIO] "num trilho" — pixabay_183314.mp4 @2.0s — REAL: câmera no chão entre os trilhos, as casas coladas dos dois lados — sons: []
+6. 10.9-12.8s [INÍCIO] "em mil" — pexels_34549877.mp4 @0.5s — REAL: o trilho velho cortando a rua, gente e moto passando em cima — sons: ['gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3 @0.8s']
+7. 12.8-14.3s [INÍCIO] "As casinhas" — pixabay_183314.mp4 @7.0s — REAL: as casinhas encostadas no trilho, vistas do chão — sons: []
+8. 14.3-16.8s [INÍCIO] "eram dos" — pexels_28170091.mp4 @9.0s — REAL: moradora andando no trilho, as casas dos ferroviários dos dois lados — sons: ['gen_footsteps_walking_on_gravel_between_railway_tracks.mp3 @9.3s']
+9. 16.8-19.1s [INÍCIO] "E o trilho" — pexels_34549875.mp4 @0.5s — REAL: o trilho tomando a rua, a multidão espremida em volta — sons: ['gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3 @0.8s']
+10. 19.1-21.7s [INÍCIO] "em alguns" — pixabay_183314.mp4 @11.0s — REAL: o vão estreito entre o trilho e a parede (menos de um metro) — sons: []
+11. 21.7-23.5s [INÍCIO] "Aí o povo" — pexels_28170091.mp4 @17.0s — REAL: os cafés montados na beira do trilho, cheios de gente — sons: ['gen_coffee_cups_and_glasses_clinking_on_a_small_cafe_table.mp3 @17.3s']
+12. 23.5-25.4s [INÍCIO] "sala de casa" — pexels_34549846.mp4 @0.3s — REAL: as mesinhas do café na porta das casas, gente sentada na beira do trilho — sons: []
+13. 25.4-27.1s [INÍCIO] "E turista" — pexels_37581334.mp4 @3.0s — REAL: turista do mundo inteiro na beira do trilho, celular pro alto — sons: ['gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3 @3.3s']
+14. 27.1-29.4s [INÍCIO] "sentar do" — pexels_37581359.mp4 @9.4s — REAL: o tiozinho filmando o trem passando na cara dele — sons: []
+15. 29.4-31.4s [MEIO] "O pulo" — pexels_37581334.mp4 @10.5s — REAL: a multidão no trilho olhando pro fim da rua, esperando a hora — sons: []
+16. 31.4-33.2s [MEIO] "passam uns" — pexels_33572956.mp4 @9.0s — REAL: o trem cruzando a rua de Hanói — sons: ['trem_passando.mp3 @9.2s']
+17. 33.2-34.9s [MEIO] "Quando o" — pexels_37581334.mp4 @19.5s — REAL: o farol do trem aparecendo no fim da rua, o povo de lado — sons: []
+18. 34.9-37.7s [MEIO] "puxa banquinho" — pexels_34549846.mp4 @4.3s — REAL: o povo encostado nas mesas, o trem chegando de frente — sons: ['gen_plastic_stools_and_small_tables_being_dragged_quickly_o.mp3 @4.5s']
+19. 37.7-39.6s [MEIO] "E o trem passa" — pexels_37581359.mp4 @1.5s — REAL: o trem vindo de frente pra câmera, a centímetros dos celulares (ÁPICE VISÍVEL: sim) — sons: ['trem_passando.mp3 @1.7s']
+20. 39.6-41.1s [MEIO] "a um palmo" — pixabay_183314.mp4 @22.0s — REAL: a lateral do trem passando colada na câmera do chão — sons: []
+21. 41.1-43.2s [MEIO] "Tem turista" — pexels_37581359.mp4 @4.5s — REAL: as mãos com celular a centímetros do trem passando — sons: ['gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3 @4.7s']
+22. 43.2-44.5s [MEIO] "no último" — tiktok_isabellenihan_7700625 @4.1s — REAL: a lateral do trem passando a um palmo da mesa — sons: []
+23. 44.5-46.3s [MEIO] "Mas essa" — pixabay_183314.mp4 @40.0s — REAL: o trem passando colado na câmera do chão (a festa que deu ruim) — sons: []
+24. 46.3-48.6s [MEIO] "Em dois" — pexels_37581334.mp4 @7.0s — REAL: a multidão em cima do trilho à noite — sons: ['gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3 @7.2s']
+25. 48.6-50.5s [MEIO] "fez o trem" — pexels_33572956.mp4 @40.0s — REAL: o trem passando por outro caminho da cidade — sons: ['trem_passando.mp3 @40.2s']
+26. 50.5-52.7s [MEIO] "A prefeitura" — pexels_34549875.mp4 @6.0s — REAL: a entrada da rua do trem cheia de gente — sons: []
+27. 52.7-54.4s [MEIO] "grade e" — pexels_34549877.mp4 @5.5s — REAL: a entrada do trilho no cruzamento (onde botaram grade e polícia) — sons: ['gen_a_police_whistle_blowing_two_sharp_blasts.mp3 @5.7s']
+28. 54.4-56.9s [MEIO] "Não adiantou" — pexels_34549877.mp4 @9.0s — REAL: o povo e as motos passando pelo trilho do mesmo jeito — sons: ['gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3 @9.8s']
+29. 56.9-58.3s [MEIO] "e os cafés" — pexels_28170091.mp4 @23.0s — REAL: os cafés cheios de novo na beira do trilho — sons: []
+30. 58.3-60.5s [MEIO] "Teve até" — pexels_37581359.mp4 @12.5s — REAL: o turista grudado no trem que passa, celular na mão — sons: []
+31. 60.5-62.6s [MEIO] "pancada" — pixabay_183314.mp4 @30.0s — REAL: o trem passando colado na câmera do chão (a pancada) — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @30.1s']
+32. 62.6-64.7s [MEIO] "Agora a" — pexels_33572956.mp4 @60.0s — REAL: os vagões de passageiro passando no meio da cidade — sons: []
+33. 64.7-66.0s [MEIO] "passageiro" — pexels_28170091.mp4 @4.0s — REAL: a rua do trem vista do alto (o que pode acabar) — sons: []
+34. 66.0-69.0s [CTA] "Quem toma" — tiktok_travelwithnac_7700944 @1.5s — REAL (prova na tela): a moça tomando coco de boa com o trem vindo atrás dela — sons: ['gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3 @2.0s']
+35. 69.0-71.0s [CTA] "igual você" — tiktok_travelwithnac_7700944 @7.0s — REAL: a moça rindo com o trem passando a um palmo (rosto positivo no elogio) — sons: []
+36. 71.0-73.4s [FINAL] "Se ainda" — pexels_37581334.mp4 @22.0s — loop: o trem vindo de frente no fim da rua lotada (o próximo quadro é ele raspando na mesa do café, do gancho) — sons: ['trem_passando.mp3 @22.3s']
+
+## OUVIDO (earshot)
+⚠️ cena 1: trem_passando.mp3 — pedido "train wheels on rails" → plausible (z 2.8); soa como: an electric guitar, a printer printing
+✅ cena 2: gen_coffee_cups_and_glasses_clinking_on_a_small_cafe_table.mp3 — pedido "glass clinking" → strong (z 3.7)
+⚠️ cena 3: gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3 — pedido "train wheels on rails" → plausible (z 2.6); soa como: a printer printing, a body falling on the ground
+✅ cena 6: gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3 — pedido "a motorbike" → strong (z 3.5)
+✅ cena 8: gen_footsteps_walking_on_gravel_between_railway_tracks.mp3 — pedido "footsteps on gravel" → strong (z 4.9)
+⚠️ cena 9: gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3 — pedido "a crowd chattering" → plausible (z 2.8); soa como: a crowd cheering, a man shouting
+✅ cena 11: gen_coffee_cups_and_glasses_clinking_on_a_small_cafe_table.mp3 — pedido "glass clinking" → strong (z 3.7)
+⚠️ cena 13: gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3 — pedido "a crowd chattering" → plausible (z 2.8); soa como: a crowd cheering, a man shouting
+⚠️ cena 16: trem_passando.mp3 — pedido "train wheels on rails" → plausible (z 2.8); soa como: an electric guitar, a printer printing
+⚠️ cena 18: gen_plastic_stools_and_small_tables_being_dragged_quickly_o.mp3 — pedido "furniture being dragged" → plausible (z 2.9); soa como: a metal scrape, a snare roll
+⚠️ cena 19: trem_passando.mp3 — pedido "train wheels on rails" → plausible (z 2.8); soa como: an electric guitar, a printer printing
+⚠️ cena 21: gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3 — pedido "train wheels on rails" → plausible (z 2.6); soa como: a printer printing, a body falling on the ground
+⚠️ cena 24: gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3 — pedido "a crowd chattering" → plausible (z 2.8); soa como: a crowd cheering, a man shouting
+⚠️ cena 25: trem_passando.mp3 — pedido "train wheels on rails" → plausible (z 2.8); soa como: an electric guitar, a printer printing
+⚠️ cena 27: gen_a_police_whistle_blowing_two_sharp_blasts.mp3 — pedido "a whistle" → plausible (z 2.9); soa como: a kettle whistling, a balloon squeak
+✅ cena 28: gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3 — pedido "a motorbike" → strong (z 3.5)
+⚠️ cena 31: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+⚠️ cena 34: gen_a_diesel_train_rumbling_slowly_past_at_close_range_stee.mp3 — pedido "train wheels on rails" → plausible (z 2.6); soa como: a printer printing, a body falling on the ground
+⚠️ cena 36: trem_passando.mp3 — pedido "train wheels on rails" → plausible (z 2.8); soa como: an electric guitar, a printer printing
+✅ ambiência 'feira': soa como a busy cafe (z 3.1), an office ambience (z 2.7), a printer printing (z 2.5)
