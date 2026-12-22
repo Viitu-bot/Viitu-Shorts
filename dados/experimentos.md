@@ -60,3 +60,14 @@ Nossa queda: fase A (dono editando clipes reais) 13,6 mil → fase 3D ~2,5 mil.
   3. No F7, o conselho pediu 4–6 clipes para baixar o risco. Fica 6–12 fontes, porque A Vida usa 12 e a trava R1 limita cada fonte a 2 cenas. Clipe fraco sai.
   4. Ding, música de jogo antigo, legenda amarela, loop e CTA-ponte em todos.
 - **Entregues 20–21/12 (todos com ENTREGA LIBERADA e o som novo da #47):** F5 vd059 ouro do lixo eletrônico (67 s) · F6 vd060 pontes que dão medo (75 s) · F7 vd061 rua do trem em Hanói (73 s). Datas: esperando o dono.
+
+## Pulso 21/12 (rotina semanal; Analytics 01/10–21/12 + Data API)
+| Fase (data do vídeo) | n | views (mediana) | passou do começo | % assistido (mediana) | duração | inscritos/1.000 |
+|---|---|---|---|---|---|---|
+| A 12–31/10 (edição do dono, clipe real) | 17 | 16.573 | 52% | 108% | 17 s | 1,4 |
+| C 16/11–03/12 | 18 | 6.308 | 52% | 90% | 25 s | 1,0 |
+| D 04–12/12 | 9 | 2.086 | 52% | 94% | 22 s | 1,8 |
+| E 13–19/12 | 8 | 2.232 | 53% | 85% | 23 s | 1,4 |
+- "Passou do começo" = visualizações engajadas ÷ views (proxy). Ficou igual: o que caiu foi o quanto assistem e revêem.
+- Views do feed de Shorts por dia: ~16,7 mil (20–29/10) · ~4,9 mil (04–12/12) · ~2,6 mil (13–19/12).
+- F2/F3/F4 ainda sem vídeo com 7 dias no ar (os do teste saem de 27/12 em diante). Sem conclusão de formato ainda.

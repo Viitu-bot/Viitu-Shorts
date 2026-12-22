@@ -16,6 +16,15 @@ algo daqui no conselho, citar o grau. Atualizar quando sair mudança (data + fon
 - **No canal (dado do dono, BÍBLIA §0c):** os 4 vídeos > 20 mil views tinham < 16 s e > 105% de visualização → casa com
   "quantos escolheram assistir" + rever (loop).
 
+## 1b. Conteúdo original no Shorts (out/2026) — vale para o nosso formato BRUTO+EDIÇÃO
+- **OFICIAL (TeamYouTube, post "Prioritizing original content on Shorts", ~1–2/10/2026):** o sistema de recomendação reduz o
+  alcance de vídeo re-enviado de outro criador **sem acrescentar nada seu**; conta como valor acrescentado comentário
+  próprio, edição única e história. "Ajustes técnicos pequenos" não contam.
+  (https://support.google.com/youtube/thread/470890423 — título conferido na página oficial; o texto citado vem de
+  Android Authority 02/10/2026 e Dexerto 05/10/2026, porque a página oficial não abre por aqui.)
+- Consequência para nós (leitura nossa, não oficial): clipe cru do TikTok precisa de roteiro, voz, cortes, zoom, seta,
+  legenda e, de preferência, mistura de fontes. Edição fraca em cima de clipe de terceiro é o risco.
+
 ## 2. Como as views contam
 - **OFICIAL:** desde 31/03/2025 a view de Short conta quando ele começa ou repete, sem tempo mínimo; a métrica antiga
   virou **"visualizações engajadas"**. Monetização (YPP) e elegibilidade continuam pelas engajadas. Para comparar com vídeos
