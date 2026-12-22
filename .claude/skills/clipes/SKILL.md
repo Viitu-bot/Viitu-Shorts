@@ -5,6 +5,11 @@ description: Escolhe e baixa os VÍDEOS que representam cada frase do roteiro do
 
 # /clipes: escolher cenas como um editor
 
+## DONO 22/12 (#49) — NOTA DE RETENÇÃO DE CADA CLIPE
+Ler `edicao/manual_retencao.md` ANTES de buscar. Cada cena leva `_nota` 0–10 (§4): gancho ≥ 8, começando no instante mais
+forte do bruto; 4–6 só com reforço (balão, seta, zoom); ≤ 3 troca. Para cada frase "comum", procurar a imagem que a vira
+em surpresa ou piada (§5), inclusive buscando por humor e reação, não só pelo objeto da frase.
+
 ## REGRA DO DONO 05/12 (vd031) — escolher pela EMOÇÃO da cena, não pela palavra
 - O roteiro é dividido em CENAS (cada trecho de frase = uma cena). Para cada cena, ANTES de buscar, escrever 2 linhas: **o que o espectador deve SENTIR** e **a imagem que causa isso em 1 s** (ex.: "ia largar ele" → mulher fazendo a mala = perda; "voou pro Japão" → caça decolando = fuga). Palavra literal + imagem neutra (pista vazia, pouso pela janela) = reprovado.
 - Buscar o clipe que causa a emoção; se não houver clipe real, usar 3D com o personagem do canal ou perguntar ao dono. Mostrar no storyboard a coluna "sentir → imagem".

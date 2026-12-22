@@ -3,6 +3,10 @@ name: roteiro
 description: Escreve o roteiro do Viitu Shorts (protocolo HISA) a partir do tema validado, com fatos verificados, gancho, virada e loop, já marcando onde entram animação, sons de função e impacto. Use quando o usuário digitar /roteiro ou pedir o texto/roteiro de um tema.
 ---
 
+## DONO 22/12 (#49) — MOSTRAR A CONSEQUÊNCIA
+Ler `edicao/manual_retencao.md`. No roteiro em corrente: problema → a imagem MOSTRA dar errado → volta a fita → conserto.
+Nunca pular do aviso direto para o conserto (§6).
+
 ## MÉTODO OBRIGATÓRIO (dono 01/12, vd026 — "falta uma skill para construir isso direito")
 Ler `edicao/molde_roteiro.md` (o molde oficial) e `.claude/skills/escada/SKILL.md` ANTES de escrever. O roteiro.md ganha a tabela **"## Mapa do espectador"** e só vai ao dono
 depois de `python3 -m viitu.roteiro_lint <p>` dar **0 ❌** (é a trava R20 da montagem, vd026+). Sem enchimento, sem narrar o que

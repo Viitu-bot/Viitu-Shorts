@@ -48,6 +48,52 @@ def _norm(t: str) -> str:
     return re.sub(r"[^a-z0-9]", "", t)
 
 
+def _peso_na_faixa(video, quadros: list[int], y0: int, y1: int) -> float:
+    """Quanto de "coisa importante" há na faixa horizontal [y0, y1] (contorno + movimento) nos quadros pedidos."""
+    import cv2
+    cap = cv2.VideoCapture(str(video))
+    total, soma, n = 0.0, 0.0, 0
+    for q in quadros:
+        cap.set(cv2.CAP_PROP_POS_FRAMES, q)
+        ok1, a = cap.read()
+        ok2, b = cap.read()
+        if not (ok1 and ok2):
+            continue
+        a = cv2.cvtColor(cv2.resize(a, (270, 480)), cv2.COLOR_BGR2GRAY)
+        b = cv2.cvtColor(cv2.resize(b, (270, 480)), cv2.COLOR_BGR2GRAY)
+        mapa = cv2.Canny(a, 60, 140).astype(np.float32) + 3 * cv2.absdiff(a, b).astype(np.float32)
+        soma += float(mapa[y0 // 4:y1 // 4, 25:245].mean())
+        total += float(mapa.mean()) + 1e-6
+        n += 1
+    cap.release()
+    return soma / total if n else 0.0
+
+
+def _baloes(cfg: dict, palavras: list[dict], segs: list[dict], fundo, legendas: list[dict]) -> list[dict]:
+    """cfg["baloes"] (e o antigo "noticias"): escolhe entre 3 alturas do meio a que menos cobre o sujeito."""
+    pedidos = list(cfg.get("baloes", [])) + [{**x, "tipo": "noticia"} for x in cfg.get("noticias", [])]
+    saida = []
+    for x in pedidos:
+        f0 = round(palavras[achar_palavra(palavras, x["em"], 0)]["inicio"] * FPS)
+        dur = int(x.get("dur", 3) * FPS)
+        quadros = [f0 + int(dur * k) for k in (0.1, 0.4, 0.7, 0.95)]
+        alvos = [s.get("_alvo_y_out", s.get("alvo", [0.5, 0.5])[1] * H) for s in segs if s["f0"] < f0 + dur and s["f1"] > f0]
+        nota = {}
+        for c in (900, 1010, 1130):                       # meio da tela (dono 22/12: "ficou muito embaixo")
+            cobre = sum(1 for a in alvos if abs(a - c) < 200) / max(len(alvos), 1)
+            nota[c] = _peso_na_faixa(fundo, quadros, c - 190, c + 190) + 0.5 * cobre + abs(c - 1000) / 900
+        y = min(nota, key=nota.get)
+        for w in legendas:                                # a legenda sobe para não ficar embaixo do balão
+            if f0 - 2 <= w["f0"] < f0 + dur - 4:
+                w["y"] = 520
+        saida.append({"f0": f0, "dur": dur, "y": y, "tipo": x.get("tipo", "fato"), "data": x.get("data", ""),
+                      "titulo": x["titulo"], "fonte": x.get("fonte", "")})
+    saida.sort(key=lambda b: b["f0"])
+    for x, y in zip(saida, saida[1:]):                    # nunca dois balões na tela ao mesmo tempo
+        x["dur"] = min(x["dur"], max(y["f0"] - x["f0"] - 2, 24))
+    return saida
+
+
 def achar_palavra(palavras: list[dict], trecho: str, depois_de: int) -> int:
     alvo = [_norm(x) for x in trecho.split() if _norm(x)]
     nomes = [_norm(p["palavra"]) for p in palavras]
@@ -892,9 +938,6 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
         "kit": kit_plano,
         "visual": {**{k: v for k, v in espec()["visual"].items() if isinstance(v, (bool, int, float))},
                    **({"v2": True} if cfg.get("visual_v2") else {})},   # estilo novo (dono 21/12): legenda branca quicando + câmera
-        # CARTÃO DE NOTÍCIA (dono 21/12): aparece na frase que cita a notícia; título nosso + fonte, sem imitar o site
-        "noticias": [{"f0": round(palavras[achar_palavra(palavras, x["em"], 0)]["inicio"] * FPS), "dur": int(x.get("dur", 3) * FPS),
-                      "data": x["data"], "titulo": x["titulo"], "fonte": x["fonte"]} for x in cfg.get("noticias", [])],
         # volume da trilha: sob a fala / nas pausas (cfg "mix" sobrescreve) — ver logica_editor.md
         # MIXAGEM POR REGRA: ganhos tirados de edicao/especificacao.json (dB relativos à voz; viitu/mix.py)
         "mix": {k: round(10 ** (v / 20), 4) for k, v in {**espec()["mix_db"], **cfg.get("mix_db", {})}.items()},
@@ -917,6 +960,8 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
                            "texto": c.get("texto", "💬 COMENTA")} if isinstance(c, dict)
                 else ({"f0": segs[-1]["f0"] + 6, "texto": "INSCREVA-SE"} if c else None))(cfg.get("cta", False)),   # canais: sem CTA explícito na maioria
     }
+    # BALÕES (dono 22/12): notícia / fato / aviso no MEIO da tela, na frase certa, sem cobrir o sujeito nem a legenda
+    plano["baloes"] = _baloes(cfg, palavras, segs, pub / "fundo.mp4", plano["palavras"])
     cta_p = plano["cta"]
     if cta_p and cta_p.get("f1") is not None and cta_p["f1"] - cta_p["f0"] < 24:
         # vd048 (14/12): a palavra do botão caía DENTRO da cena do loop → o botão durava 1 quadro e sumia

@@ -2426,5 +2426,57 @@
     0.09
    ]
   ]
+ },
+ "describe|obra.mp3|1797046659454237552": {
+  "top": [
+   [
+    "digging in soil",
+    3.5
+   ],
+   [
+    "fireworks exploding",
+    2.5
+   ],
+   [
+    "a saw cutting wood",
+    2.5
+   ]
+  ],
+  "audioset": [
+   [
+    "Music",
+    0.36
+   ],
+   [
+    "Hammer",
+    0.13
+   ],
+   [
+    "Knock",
+    0.1
+   ]
+  ]
+ },
+ "describe|oficina.mp3|1797806914588204267": {
+  "top": [
+   [
+    "a quiet room at night",
+    3.5
+   ],
+   [
+    "a quiet room tone",
+    3.0
+   ],
+   [
+    "a computer fan hum",
+    2.8
+   ]
+  ],
+  "audioset": [
+   [
+    "Silence",
+    0.31
+   ]
+  ]
  }
 }

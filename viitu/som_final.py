@@ -143,7 +143,43 @@ def _plano_v2(projeto: str, plano: dict, cfg: dict, v2: dict) -> dict:
     sfx = [e for e in plano.get("sfx", []) if e["som"].startswith("cena_sfx") and any(a <= e["f"] < b for a, b in faixas)]
     cortes = [round(pal[achar_palavra(pal, w, 0)]["inicio"] * mx.FPS) for w in v2.get("whoosh_em", [])]
     print(f"Som v2: {len(sfx)} efeitos (de {len(plano.get('sfx', []))}) · {len(cortes)} whoosh nas trocas de assunto")
-    return {**plano, "sfx": sfx, "cortes": sorted(cortes) + [plano["duracao_frames"]]}
+    return {**plano, "sfx": sfx, "cortes": sorted(cortes) + [plano["duracao_frames"]], "cortes_todos": list(plano.get("cortes", []))}
+
+
+def _camada_dos_estalos(plano: dict, v2: dict, n: int, spf: float, ganho) -> np.ndarray:
+    """Padrão do dono (22/12, o da edição manual): pop 3x, clique 3x, alternando nas trocas de imagem; e um som na
+    entrada e na saída de cada balão. As trocas que já têm whoosh ou boom ficam fora."""
+    x = np.zeros(n, np.float32)
+    t = v2.get("transicao")
+    if not t:
+        return x
+
+    def ler(rel: str) -> np.ndarray:
+        r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(RAIZ / "biblioteca_sfx" / rel), "-ac", "1", "-ar", str(SR),
+                            "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        return np.frombuffer(r, np.float32).copy()
+
+    def por(som: np.ndarray, quadro: float, db: float) -> None:
+        i = max(int(quadro * spf), 0)
+        if i < n:
+            pedaco = som[: n - i]
+            x[i: i + len(pedaco)] += pedaco * ganho(pedaco, db)
+
+    sons = [ler(f"02_transicoes_sutis/{s}.mp3") for s in t["sons"]]
+    fora = list(plano.get("cortes", [])) + list(plano.get("impactos", [])) + [b["f0"] for b in plano.get("baloes", [])]
+    trocas = [c for c in plano.get("cortes_todos", []) if all(abs(c - o) > 4 for o in fora) and c < plano["duracao_frames"] - 8]
+    for k, c in enumerate(trocas):
+        por(sons[(k // t.get("repete", 3)) % len(sons)], c - 1, t.get("db", -11))
+    if plano.get("baloes"):
+        entra = ler("03_foley_textura/gen_a_single_short_bright_notification_ding_quick_deca.mp3")[: int(0.7 * SR)]
+        chega = ler("02_transicoes_sutis/whoosh_rapido.mp3")
+        sai = ler("02_transicoes_sutis/cc0_transition_fs-850347-swipe-various.ogg")[: int(0.6 * SR)]
+        for b in plano["baloes"]:
+            por(chega, b["f0"] - 2, -12)
+            por(entra, b["f0"] + 3, -12)
+            por(sai, b["f0"] + b["dur"] - 9, -15)
+    print(f"Som v2: {len(trocas)} trocas com pop/clique · {len(plano.get('baloes', []))} balões com som")
+    return x
 
 
 def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa: bool = False) -> dict:
@@ -235,6 +271,8 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
     fx += L["whoosh"][:n] * pico_para(L["whoosh"][:n], MD["whoosh"])
     # DING do frame 0 = identidade (BÍBLIA §2): fora do abaixamento, no nível da voz. Os pops ficam nos efeitos.
     din = L["ding"][:n]
+    if v2:
+        fx += _camada_dos_estalos(plano, v2, n, spf, pico_para)
     fx += L["marcas"][:n] * pico_para(L["marcas"][:n], MD["pop"])
     din = din * pico_para(din, 0)
     # cada impacto nivelado SOZINHO (dono 25/11: "momento de impacto sem impacto"): com 2+ viradas, o boom mais alto

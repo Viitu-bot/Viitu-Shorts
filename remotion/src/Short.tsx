@@ -71,7 +71,7 @@ export type Plano = {
   cortes: number[]; impactos: number[]; tremidas?: number[]; duck?: number[]; duck_fx?: number[]; duck_assado?: boolean; foley?: {f0: number; f1: number; som: string; vol: number}[]; foley_mix?: boolean;
   kit?: Record<string, string[]>; mix?: Record<string, number>; visual?: Record<string, number | boolean>; sfx?: {f: number; som: string; vol?: number; dur?: number}[];
   animacoes?: {nome: string; fase: string; f0: number; f1: number; eventos: Record<string, number>; cortes?: {f: number; zoom: number; foco: number[]}[]}[]; cta: {f0: number; f1?: number | null; texto: string} | null;
-  noticias?: {f0: number; dur: number; data: string; titulo: string; fonte: string}[];
+  baloes?: {f0: number; dur: number; y: number; tipo?: string; data?: string; titulo: string; fonte?: string}[];
   marcas_erro?: {f: number; tipo: string; dur?: number; pos?: number[]}[]; contadores?: {f0: number; f1: number; de: number; ate: number; prefixo: string; sufixo: string}[];
 };
 
@@ -205,24 +205,45 @@ const PalavraBranca: React.FC<{p: Palavra}> = ({p}) => {
   );
 };
 
-// ---------- cartão de notícia (dono 21/12): título nosso + fonte, sobe com mola na frase que cita o fato ----------
-const Noticia: React.FC<{data: string; titulo: string; fonte: string; dur: number}> = ({data, titulo, fonte, dur}) => {
+// ---------- BALÕES (dono 21/12 e 22/12): notícia, fato (número) e aviso. Entram com mola, balançam de leve, saem ----------
+type Balao = {f0: number; dur: number; y: number; tipo?: string; data?: string; titulo: string; fonte?: string};
+const BalaoNaTela: React.FC<{b: Balao}> = ({b}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const s = spring({frame, fps, config: {damping: 14, stiffness: 180}});
-  const sai = interpolate(frame, [dur - 7, dur - 1], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const s = spring({frame, fps, config: {damping: 11, stiffness: 190, mass: 0.7}});
+  const sai = interpolate(frame, [b.dur - 9, b.dur - 1], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.in(Easing.back(1.6))});
+  const boia = Math.sin(frame / 11) * 9;                    // movimento leve enquanto está na tela
+  const gira = -1.6 + Math.sin(frame / 19) * 1.1;
+  const escala = interpolate(s, [0, 1], [0.35, 1]) * (1 - 0.7 * sai) * (1 + 0.012 * (frame / fps));
+  const caixa: React.CSSProperties = {
+    borderRadius: 26, boxShadow: '0 26px 70px rgba(0,0,0,0.7)', maxWidth: 880,
+    transform: `translateY(${interpolate(s, [0, 1], [180, 0]) + boia - sai * 260}px) rotate(${gira + interpolate(s, [0, 1], [10, 0])}deg) scale(${escala})`,
+    opacity: 1 - Math.max(0, sai),
+  };
   return (
-    <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: 330}}>
-      <div style={{
-        width: 900, background: '#f7f4ec', borderRadius: 22, padding: '34px 42px', boxShadow: '0 24px 60px rgba(0,0,0,0.65)',
-        transform: `translateY(${interpolate(s, [0, 1], [700, 0]) + sai * 900}px) rotate(${interpolate(s, [0, 1], [8, -2])}deg)`,
-      }}>
-        <div style={{display: 'flex', alignItems: 'center', gap: 18, marginBottom: 18}}>
-          <span style={{fontFamily, fontSize: 40, color: 'white', background: '#c4161c', padding: '2px 18px', borderRadius: 8, letterSpacing: 2}}>NOTÍCIA</span>
-          <span style={{fontFamily, fontSize: 38, color: '#555', letterSpacing: 2}}>{data}</span>
-        </div>
-        <div style={{fontFamily: 'Georgia, serif', fontWeight: 700, fontSize: 62, lineHeight: 1.15, color: '#141414'}}>{titulo}</div>
-        <div style={{fontFamily: 'Georgia, serif', fontStyle: 'italic', fontSize: 34, color: '#666', marginTop: 20}}>Fonte: {fonte}</div>
+    <AbsoluteFill>
+      <div style={{position: 'absolute', top: b.y, left: 0, width: '100%', display: 'flex', justifyContent: 'center', transform: 'translateY(-50%)'}}>
+        {b.tipo === 'fato' ? (
+          <div style={{...caixa, background: 'rgba(14,14,16,0.92)', border: '6px solid #FBFBF5', padding: '24px 64px', textAlign: 'center'}}>
+            <div style={{fontFamily, fontSize: 54, color: '#FBFBF5', letterSpacing: 3}}>{b.data}</div>
+            <div style={{fontFamily, fontSize: 168, lineHeight: 1.05, color: '#FFD700'}}>{b.titulo}</div>
+            {b.fonte ? <div style={{fontFamily, fontSize: 40, color: '#cfcfcf', letterSpacing: 2}}>{b.fonte}</div> : null}
+          </div>
+        ) : b.tipo === 'aviso' ? (
+          <div style={{...caixa, background: '#FFD400', border: '12px solid #111', padding: '28px 56px', textAlign: 'center'}}>
+            <div style={{fontFamily, fontSize: 100, lineHeight: 1.05, color: '#111', letterSpacing: 2}}>⚠ {b.titulo}</div>
+            {b.data ? <div style={{fontFamily, fontSize: 48, color: '#111', letterSpacing: 3}}>{b.data}</div> : null}
+          </div>
+        ) : (
+          <div style={{...caixa, width: 880, background: '#f7f4ec', padding: '32px 40px'}}>
+            <div style={{display: 'flex', alignItems: 'center', gap: 18, marginBottom: 16}}>
+              <span style={{fontFamily, fontSize: 40, color: 'white', background: '#c4161c', padding: '2px 18px', borderRadius: 8, letterSpacing: 2}}>NOTÍCIA</span>
+              <span style={{fontFamily, fontSize: 38, color: '#555', letterSpacing: 2}}>{b.data}</span>
+            </div>
+            <div style={{fontFamily: 'Georgia, serif', fontWeight: 700, fontSize: 58, lineHeight: 1.15, color: '#141414'}}>{b.titulo}</div>
+            <div style={{fontFamily: 'Georgia, serif', fontStyle: 'italic', fontSize: 32, color: '#666', marginTop: 18}}>Fonte: {b.fonte}</div>
+          </div>
+        )}
       </div>
     </AbsoluteFill>
   );
@@ -499,8 +520,8 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
       {(plano.contadores ?? []).map((c, k) => (
         <Sequence key={`ct${k}`} from={c.f0} durationInFrames={Math.max(c.f1 - c.f0, 30)}><Contador de={c.de} ate={c.ate} prefixo={c.prefixo} sufixo={c.sufixo} /></Sequence>
       ))}
-      {(plano.noticias ?? []).map((n, k) => (
-        <Sequence key={`nt${k}`} from={n.f0} durationInFrames={n.dur}><Noticia data={n.data} titulo={n.titulo} fonte={n.fonte} dur={n.dur} /></Sequence>
+      {(plano.baloes ?? []).map((b, k) => (
+        <Sequence key={`bl${k}`} from={b.f0} durationInFrames={b.dur}><BalaoNaTela b={b} /></Sequence>
       ))}
       {plano.cta && (
         <Sequence from={plano.cta.f0} durationInFrames={Math.max(1, Math.min(75, (plano.cta.f1 ?? plano.cta.f0 + 75) - plano.cta.f0))}>

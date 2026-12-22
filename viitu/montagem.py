@@ -333,7 +333,8 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
         else:
             outros = sorted((x for x in (RAIZ_PROJ / "projetos").glob("vd*/cenas.json") if x.parent != pasta),
                             key=lambda x: x.parent.name)
-            antes = [x for x in outros if x.parent.name < pasta.name]
+            antes = [x for x in outros if x.parent.name < pasta.name
+                     and not pasta.name.startswith(x.parent.name.split("_")[0] + "_v")]   # versão nova do mesmo vídeo não conta
             if antes and json.loads(antes[-1].read_text(encoding="utf-8")).get("musica") == mus:
                 erros.append(f"R18 MÚSICA: mesma faixa do vídeo anterior ({antes[-1].parent.name}); escolher outra do mesmo clima.")
     if str(cfg.get("musica", "")).startswith("app:"):

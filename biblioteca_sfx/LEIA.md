@@ -46,3 +46,7 @@ Todo vídeo tem as 3 camadas, conferidas na decupagem:
    `swish_pano` (movimento de braço), `cc0_whoosh_fs830856` (suave padrão).
 Sons novos de 27/11 gerados na ElevenLabs e aprovados no earshot (strong; `batida_seca_madeira` plausible). Recusados no
 ouvido e NÃO usar: "whoosh suave" gerado (soou como pancada), "plateia espantada" (soou como aplauso/risada).
+
+## Estilo novo em teste (dono 22/12, `som_v2` no cenas.json)
+`02_transicoes_sutis/pop_macio.mp3` (pop grave, ouvido: "bubble pop" 467 Hz) e `clique_seco.mp3` (ouvido: "soft click"):
+nas trocas de imagem, pop 3x e clique 3x, alternando. Gerados na ElevenLabs.

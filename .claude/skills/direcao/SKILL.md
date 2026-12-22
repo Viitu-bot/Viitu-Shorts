@@ -8,6 +8,10 @@ description: Sala de Direção do Viitu Shorts — 3 diretores (Cena; Arte de pe
 Fonte única dos princípios: `edicao/direcao_criativa.md` (ler inteiro). Decisão do dono: **3 diretores, 1 mapa** e
 **estilo misto, o tema decide**. Princípios têm porquê, pergunta e quando quebrar; nada de número inventado.
 
+## DONO 22/12 (#49) — RETENÇÃO
+O Diretor de Cena usa `edicao/manual_retencao.md` §3 (ordem das sensações), §6 (mostrar o estrago, câmera criativa) e §7
+(balões no meio, sem cobrir o que importa).
+
 ## Quando entra no fluxo
 `/tema` → `/roteiro` (aprovado) → **`/direcao`** → `/clipes` e `/animacao` (seguem o mapa) → `/editar` (prévia) →
 **`/direcao --prancha`** (os 3 conferem) → dono vê a prévia → render.
