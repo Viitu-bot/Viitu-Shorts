@@ -9,6 +9,7 @@ Fonte única dos princípios: `edicao/direcao_criativa.md` (ler inteiro). Decis�
 **estilo misto, o tema decide**. Princípios têm porquê, pergunta e quando quebrar; nada de número inventado.
 
 ## DONO 22/12 (#49) — RETENÇÃO
+Cena neutra ou frase parada: perguntar "isto é imagem de banco genérica ou um detalhe de impacto do universo do tema?" (§5b, dono 23/12).
 O Diretor de Cena usa `edicao/manual_retencao.md` §3 (ordem das sensações), §6 (mostrar o estrago, câmera criativa) e §7
 (balões no meio, sem cobrir o que importa).
 

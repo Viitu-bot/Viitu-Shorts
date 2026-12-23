@@ -169,3 +169,12 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Gostou:** o cartão de notícia e a mixagem da música/voz.
 - **Feito:** `edicao/manual_retencao.md` (ligado em /roteiro, /direcao, /clipes); balões notícia/fato/aviso (`cfg["baloes"]`, meio da tela, sem dois juntos, legenda sobe); `som_v2.transicao` (pop 3x, clique 3x) + som de entrada/saída no balão; vd059 v3 com o tombo no buraco (@funvibe54) no lugar da pedreira.
 - **Falta:** aprovação do estilo como padrão; gancho do vd060 no momento que a pessoa mais balança; primeiro roteiro em corrente com "volta a fita".
+
+## #50 — 23/12, vd059 v3 (dono): "ficou bom… mas ainda falta criatividade na escolha dos clipes"
+- **Pedidos:** quantidade se mostra de verdade ("tonelada de celular" = pilha enorme de celular, não sucata); frase parada,
+  sem impacto, ganha imagem forte do mesmo universo (iPhone de última geração de perto); interpretar o tema e a estrutura
+  e seguir a lógica de sensações.
+- **Gostou:** o estilo do v3 virou o padrão ("a qualidade do vídeo ficou boa").
+- **Feito:** método de caça no manual (§5b, /clipes, /direcao); `viitu/cacar.py` (dezenas de candidatos por frase, escolhidos
+  pela prancha); `viitu/tirar_faixa.py`; vd059 v4 com mar de iPhones, iPhone de perto, celulares no lixo, mina e garra.
+

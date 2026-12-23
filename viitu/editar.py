@@ -82,7 +82,7 @@ def _baloes(cfg: dict, palavras: list[dict], segs: list[dict], fundo, legendas: 
         for c in (880, 960, 1060):                        # meio da tela (dono 22/12: "ficou muito embaixo")
             cobre = sum(1 for a in alvos if abs(a - c) < 200) / max(len(alvos), 1)
             nota[c] = _peso_na_faixa(fundo, quadros, c - 190, c + 190) + 0.5 * cobre + abs(c - 960) / 600
-        y = min(nota, key=nota.get)
+        y = x.get("y") or min(nota, key=nota.get)          # "y" no cenas.json: balão que precisa cobrir algo
         for w in legendas:                                # a legenda sobe para não ficar embaixo do balão
             if f0 - 2 <= w["f0"] < f0 + dur - 4:
                 w["y"] = 520

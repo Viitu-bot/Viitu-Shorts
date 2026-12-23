@@ -64,6 +64,22 @@ Para cada frase: **"que imagem transforma isso numa surpresa ou numa piada?"** (
 - "Não tenta isso em casa" → gambiarra dando errado sem ferir ninguém.
 Busca: procurar também por **humor e reação** ("funny fail", "cai no buraco"), não só pelo objeto da frase.
 
+## 5b. Método de caça (dono 23/12, #50: "falta criatividade na escolha dos clipes")
+
+1. **Universo do tema, antes de qualquer frase:** listar o mundo do assunto em 5 gavetas: **desejo** (o objeto novo e caro,
+   bem de perto) · **montanha** (quantidade exagerada de verdade) · **destruição/satisfação** (triturar, derreter,
+   despejar) · **gente** (reação, mão fazendo, tombo) · **perigo** (fogo, explosão, máquina grande).
+2. **Classificar cada frase do roteiro:**
+   - **Forte** (tem ação própria): a versão mais intensa dela, de perto e em movimento.
+   - **Número ou tamanho:** mostrar a quantidade literal e exagerada ("tonelada de celular" = mar de celular, nunca sucata genérica).
+   - **Parada** (ligação ou explicação sem imagem própria): puxar a imagem de maior impacto do universo, de sensação
+     diferente das vizinhas (ex.: "o tesouro mora nesses" = iPhone de última geração de perto).
+3. **3 ideias por frase fraca, de gavetas diferentes**, e procurar as 3:
+   `python3 -m viitu.cacar caca.json <pasta>` (dezenas de candidatos por frase no Pexels e Pixabay) + busca no TikTok.
+4. **Escolher olhando a prancha**, nunca pelo título. Vence a de maior nota que também muda a sensação.
+5. **Limites:** a imagem continua ligada à frase e ao assunto (sujeito em ≥ 40% das cenas, trava R23) · nada de gente de
+   banco posando cara de reação (#44) · vídeo de terceiro só TikTok, viral e sem edição de outro (BÍBLIA §0j).
+
 ## 6. Roteiro em corrente, mostrando a consequência
 
 Modelo observado no Desmontando o Mundo (vídeo do mirante de vidro) [observado]:
