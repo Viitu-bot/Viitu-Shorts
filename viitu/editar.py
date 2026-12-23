@@ -85,7 +85,7 @@ def _baloes(cfg: dict, palavras: list[dict], segs: list[dict], fundo, legendas: 
         y = x.get("y") or min(nota, key=nota.get)          # "y" no cenas.json: balão que precisa cobrir algo
         for w in legendas:                                # a legenda sobe para não ficar embaixo do balão
             if f0 - 2 <= w["f0"] < f0 + dur - 4:
-                w["y"] = 520
+                w["y"] = x.get("legenda_y", 520)           # sujeito no alto: a legenda desce
         saida.append({"f0": f0, "dur": dur, "y": y, "tipo": x.get("tipo", "fato"), "data": x.get("data", ""),
                       "titulo": x["titulo"], "fonte": x.get("fonte", "")})
     saida.sort(key=lambda b: b["f0"])
