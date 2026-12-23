@@ -2478,5 +2478,77 @@
     0.31
    ]
   ]
+ },
+ "gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3|1797805391174574944|bridge rattling": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a metal scrape",
+   "a snare roll"
+  ]
+ },
+ "gen_boots_climbing_metal_ladder_rungs_metallic_clanks.mp3|1797805394913962913|ladder clanks": {
+  "verdict": "no match",
+  "z": 2.0,
+  "parece": [
+   "a metal scrape",
+   "a metallic clang"
+  ]
+ },
+ "gen_boots_stepping_on_a_metal_grate_walkway.mp3|1797805392341138137|boots on grate": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "footsteps on wood",
+   "a wooden knock"
+  ]
+ },
+ "gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3|1797805393815942715|carabiner click": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "a plastic toy snapping together",
+   "scissors cutting"
+  ]
+ },
+ "gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3|1797500163027728006|rope snapping tight": {
+  "verdict": "no match",
+  "z": 1.4,
+  "parece": [
+   "a rubber stretch",
+   "a zipper"
+  ]
+ },
+ "gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3|1797805391174574944|cable creaking": {
+  "verdict": "no match",
+  "z": 1.3,
+  "parece": [
+   "a metal scrape",
+   "a snare roll"
+  ]
+ },
+ "gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3|1797805390030776815|wind flapping": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a gust of wind rushing past",
+   "a fast whoosh"
+  ]
+ },
+ "gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3|1797805391174574944|bridge creaking": {
+  "verdict": "weak",
+  "z": 2.4,
+  "parece": [
+   "a metal scrape",
+   "a snare roll"
+  ]
+ },
+ "gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3|1797500163027728006|a rubber stretch": {
+  "verdict": "strong",
+  "z": 4.0,
+  "parece": [
+   "a rubber stretch",
+   "a zipper"
+  ]
  }
 }
