@@ -5,7 +5,7 @@
 4. 5.9-7.3s [INÍCIO] "Celular" — tiktok_findphones_7699088686 @0.0s — REAL: mão de luva revirando celulares jogados no lixo — sons: []
 5. 7.3-8.9s [INÍCIO] "escondem" — tiktok_goldman.germany_76953 @13.25s — REAL: a mão revirando o monte de beiradas douradas (o ouro escondido) — sons: ['gen_many_glass_marbles_pouring_into_a_metal_bucket.mp3 @13.45s']
 6. 8.9-10.2s [INÍCIO] "só que" — tiktok_goldman.germany_76953 @2.8s — REAL: lasquinhas de ouro fininhas saindo da placa (bem fininho) — sons: ['gen_metal_blade_scraping_circuit_board.mp3 @3.4s']
-7. 10.2-12.0s [INÍCIO] "Uma tonelada" — tiktok_funnyprank574_7721680 @2.0s — UNIVERSO: um mar de iPhones numa mesa (a tonelada de celular) — sons: []
+7. 10.2-12.0s [INÍCIO] "Uma tonelada" — tiktok_funnyprank574_7721680 @1.15s — UNIVERSO: um mar de iPhones numa mesa (a tonelada de celular) — sons: []
 8. 12.0-13.4s [INÍCIO] "cem vezes" — tiktok_goldman.germany_77006 @56.3s — REAL: pilha de barras de ouro (o tamanho do prêmio) — sons: ['gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3 @56.65s']
 9. 13.4-15.3s [INÍCIO] "que uma" — pexels_17912075.mp4 @7.0s — ESCALA: máquina na beira do paredão da mina (a pedra de mina) — sons: []
 10. 15.3-16.5s [MEIO] "O tesouro" — pexels_35272570.mp4 @3.0s — FRASE PARADA → UNIVERSO: iPhone de última geração bem de perto — sons: []
