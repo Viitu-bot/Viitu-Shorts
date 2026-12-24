@@ -17,7 +17,7 @@ import {Baloes, Balao} from './Baloes';
 //   nagasaki  · ele chega em casa e a placa diz NAGASAKI; mãos na cabeça no b1
 //   chefe     · escritório, calendário 9 AGO; o chefe aponta a cabeça (balão MALUCO! no b1)
 //   janela    · a janela fica branca no b1, os dois viram pra ela
-//   velho     · jardim com cerejeira, ele velhinho sorrindo (balão 93 ANOS no b1)
+//   velho     · jardim com cerejeira, ele velhinho sorrindo (o número 93 entra pelo contador da edição)
 //   cta       · o velhinho aponta pra câmera, trevos caindo (balão SORTE! no b1)
 //   loop      · antes de tudo: ele de costas na rua, se vira pra câmera (emenda no gancho)
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
@@ -196,7 +196,6 @@ export const YamaguchiToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     pos = [0, 0, 0.2]; rot = 0.12 - k * 0.12;
     pose = {...baixos, 'Head': [0.04, 0.06 * Math.sin(T * 2), 0.08 * Math.sin(T * 1.4)]};
     cam = [0.7 - k * 0.6 + balanco * 5, 1.3, 6.0 - k * 1.3]; alvo = [0, 1.25, 0];
-    baloes.push({txt: '93 ANOS', f0: e('b1', 56), w: V(0, 2.4, 0.2), cor: 'g', tam: 1.6});
   } else if (fase === 'cta') {
     ceu = 'linear-gradient(180deg,#8cc8f4 0%,#f3e4ef 75%)'; nevoa = '#e8e2ee';
     const a = e('b1', 30);

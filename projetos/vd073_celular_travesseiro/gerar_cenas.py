@@ -3,10 +3,10 @@ from pathlib import Path
 
 F = "biblioteca_sfx/03_foley_textura/"
 FOGO = (F + "gen_flames_igniting_with_a_sudden_fire_whoosh.mp3", -9, 1.2, "fire whoosh flames igniting")
-CHIA = (F + "gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3", -10, 1.4, "sizzling hiss")
-VAZA = (F + "gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3", -9, 1.4, "air hissing leaking")
-PANO = (F + "gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3", -11, 1.0, "fabric rubbing")
-CLIQUE = (F + "gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3", -12, 0.8, "switch click buttons")
+CHIA = (F + "gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3", -8, 1.4, "sizzling hiss")
+VAZA = (F + "gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3", -7, 1.4, "air hissing leaking")
+PANO = (F + "gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3", -6, 1.0, "fabric rubbing")
+CLIQUE = (F + "gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3", -8, 0.8, "a single keyboard key press")
 
 D = "dvids_992138_cor.mp4"               # celular soltando fumaça, bombeiros da Marinha dos EUA (domínio público; cor realçada)
 ROSTO = "pexels_7489506.mp4"             # dormindo com o celular do lado do rosto
@@ -31,9 +31,9 @@ def cena(em, clipe, ini, alvo, zoom, parte, sens, func, enq, sfx=None, sfx_t=0.3
 
 
 cenas = [
-    cena("Seu travesseiro", D, 101.3, [0.5, 0.5], [1.2, 1.45], "GANCHO", "susto",
+    cena("Seu travesseiro", D, 102.3, [0.5, 0.64], [1.2, 1.45], "GANCHO", "susto",
          "REAL (gancho): o celular soltando fumaça de verdade", "AÇÃO: o celular e a fumaça (centro = o celular)",
-         sfx=FOGO, sfx_t=0.2, _sujeito=True, _nota=9, _choque="contraste"),
+         sfx=FOGO, sfx_t=0.2, _sujeito=True, _nota=9, _choque="contraste", foco=[0.42, 0.5]),
     cena("E muita", ROSTO, 1.0, [0.38, 0.6], [1.0, 1.14], "INÍCIO", "identificação",
          "gente dormindo com o celular colado no rosto", "AÇÃO: o rosto e o celular (centro = o celular)", _sujeito=True),
     cena("com a", DEBAIXO, 0.5, [0.45, 0.55], [1.05, 1.2], "INÍCIO", "aflição",
@@ -50,15 +50,15 @@ cenas = [
          sfx=PANO, sfx_t=0.2),
     cena("Mas tem", D, 105.0, [0.5, 0.45], [1.15, 1.35], "MEIO", "perigo",
          "REAL: a fumaça estourando do celular", "AÇÃO: a nuvem de fumaça (centro = o celular)",
-         sfx=VAZA, sfx_t=0.1, _sujeito=True),
+         sfx=VAZA, sfx_t=0.1, _sujeito=True, foco=[0.36, 0.5]),
     cena("bateria quente", D, 108.0, [0.5, 0.5], [1.25, 1.55], "MEIO", "espanto",
          "REAL: a bateria pegando fogo sozinha", "AÇÃO: o celular derretendo na fumaça (centro = o celular)",
-         sfx=CHIA, sfx_t=0.2, _sujeito=True),
+         sfx=FOGO, sfx_t=0.2, _sujeito=True, foco=[0.46, 0.5]),
     cena("Os bombeiros", D, 118.5, [0.45, 0.55], [1.0, 1.15], "MEIO", "tensão",
          "REAL: a mão do bombeiro com a luva", "AÇÃO: a luva pegando o celular (centro = a mão)", _sujeito=True),
     cena("carrega em", MESA, 6.0, [0.5, 0.45], [1.0, 1.15], "MEIO", "alívio",
          "o jeito certo: celular na mesa", "AÇÃO: a mão colocando na mesa (centro = o celular)",
-         sfx=CLIQUE, sfx_t=0.5, marca_erro="certo", marca_em="mesa", _sujeito=True),
+         sfx=CLIQUE, sfx_t=0.5, marca_erro="certo", marca_em="mesa", _sujeito=True, foco=[0.22, 0.5]),
     cena("longe da", LONGE, 7.5, [0.55, 0.62], [1.0, 1.14], "MEIO", "curiosidade",
          "o celular longe, no criado-mudo", "AÇÃO: o criado-mudo com o celular (centro = o celular)",
          suave_ok="quarto com foco suave no fundo", _sujeito=True),
@@ -68,7 +68,7 @@ cenas = [
          "o celular largado em cima da cama (a pergunta: cama ou mesa?)", "AÇÃO: o celular no lençol (centro = o celular)", _sujeito=True),
     cena("Comenta", D, 98.5, [0.55, 0.55], [1.2, 1.45], "FINAL", "tensão",
          "loop: o bombeiro cutuca o celular, e ele vai soltar fumaça", "AÇÃO: a ferramenta no celular (centro = o celular)",
-         sfx=VAZA, sfx_t=0.3, _sujeito=True),
+         sfx=CLIQUE, sfx_t=0.3, _sujeito=True),
 ]
 
 cfg = {
