@@ -2732,5 +2732,21 @@
    "a kettle whistling",
    "a balloon squeak"
   ]
+ },
+ "gen_soldiers_marching_in_step.mp3|1798136727644277114|soldiers marching": {
+  "verdict": "strong",
+  "z": 3.5,
+  "parece": [
+   "a snare hit",
+   "a box lid closing"
+  ]
+ },
+ "gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3|1797646210136708500|a loud metallic clang": {
+  "verdict": "strong",
+  "z": 3.5,
+  "parece": [
+   "a triangle hit",
+   "a metallic clang"
+  ]
  }
 }
