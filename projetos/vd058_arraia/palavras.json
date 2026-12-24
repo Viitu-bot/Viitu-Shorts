@@ -1,0 +1,347 @@
+[
+ {
+  "palavra": "Um",
+  "inicio": 0.0,
+  "fim": 0.16
+ },
+ {
+  "palavra": "bicho",
+  "inicio": 0.2,
+  "fim": 0.48
+ },
+ {
+  "palavra": "desses",
+  "inicio": 0.57,
+  "fim": 0.89
+ },
+ {
+  "palavra": "matou",
+  "inicio": 0.98,
+  "fim": 1.18
+ },
+ {
+  "palavra": "o",
+  "inicio": 1.22,
+  "fim": 1.26
+ },
+ {
+  "palavra": "Caçador",
+  "inicio": 1.34,
+  "fim": 1.74
+ },
+ {
+  "palavra": "de",
+  "inicio": 1.78,
+  "fim": 1.82
+ },
+ {
+  "palavra": "Crocodilos.",
+  "inicio": 1.9,
+  "fim": 2.74
+ },
+ {
+  "palavra": "E",
+  "inicio": 2.83,
+  "fim": 2.91
+ },
+ {
+  "palavra": "olha",
+  "inicio": 2.99,
+  "fim": 3.123
+ },
+ {
+  "palavra": "o",
+  "inicio": 3.177,
+  "fim": 3.23
+ },
+ {
+  "palavra": "tamanho",
+  "inicio": 3.27,
+  "fim": 3.79
+ },
+ {
+  "palavra": "desse",
+  "inicio": 3.87,
+  "fim": 4.03
+ },
+ {
+  "palavra": "tapete",
+  "inicio": 4.11,
+  "fim": 4.51
+ },
+ {
+  "palavra": "com",
+  "inicio": 4.59,
+  "fim": 4.67
+ },
+ {
+  "palavra": "ferrão",
+  "inicio": 4.75,
+  "fim": 5.07
+ },
+ {
+  "palavra": "chegando",
+  "inicio": 5.11,
+  "fim": 5.39
+ },
+ {
+  "palavra": "no",
+  "inicio": 5.47,
+  "fim": 5.63
+ },
+ {
+  "palavra": "pé",
+  "inicio": 5.71,
+  "fim": 5.87
+ },
+ {
+  "palavra": "dos",
+  "inicio": 5.95,
+  "fim": 6.03
+ },
+ {
+  "palavra": "dois.",
+  "inicio": 6.11,
+  "fim": 6.67
+ },
+ {
+  "palavra": "Não",
+  "inicio": 6.76,
+  "fim": 6.92
+ },
+ {
+  "palavra": "é",
+  "inicio": 6.96,
+  "fim": 7.0
+ },
+ {
+  "palavra": "ataque:",
+  "inicio": 7.09,
+  "fim": 7.65
+ },
+ {
+  "palavra": "arraia",
+  "inicio": 7.74,
+  "fim": 8.06
+ },
+ {
+  "palavra": "usa",
+  "inicio": 8.18,
+  "fim": 8.3
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.327,
+  "fim": 8.353
+ },
+ {
+  "palavra": "ferrão",
+  "inicio": 8.38,
+  "fim": 8.78
+ },
+ {
+  "palavra": "só",
+  "inicio": 8.82,
+  "fim": 8.94
+ },
+ {
+  "palavra": "pra",
+  "inicio": 9.02,
+  "fim": 9.1
+ },
+ {
+  "palavra": "se",
+  "inicio": 9.18,
+  "fim": 9.26
+ },
+ {
+  "palavra": "defender.",
+  "inicio": 9.34,
+  "fim": 9.98
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 10.07,
+  "fim": 10.23
+ },
+ {
+  "palavra": "pisa",
+  "inicio": 10.32,
+  "fim": 10.56
+ },
+ {
+  "palavra": "em",
+  "inicio": 10.6,
+  "fim": 10.64
+ },
+ {
+  "palavra": "cima",
+  "inicio": 10.68,
+  "fim": 10.88
+ },
+ {
+  "palavra": "dela",
+  "inicio": 10.92,
+  "fim": 11.12
+ },
+ {
+  "palavra": "pra",
+  "inicio": 11.2,
+  "fim": 11.28
+ },
+ {
+  "palavra": "ver:",
+  "inicio": 11.37,
+  "fim": 11.73
+ },
+ {
+  "palavra": "não",
+  "inicio": 11.81,
+  "fim": 12.05
+ },
+ {
+  "palavra": "tem",
+  "inicio": 12.13,
+  "fim": 12.29
+ },
+ {
+  "palavra": "conversa.",
+  "inicio": 12.41,
+  "fim": 13.17
+ },
+ {
+  "palavra": "O",
+  "inicio": 13.21,
+  "fim": 13.25
+ },
+ {
+  "palavra": "truque",
+  "inicio": 13.33,
+  "fim": 13.57
+ },
+ {
+  "palavra": "no",
+  "inicio": 13.65,
+  "fim": 13.73
+ },
+ {
+  "palavra": "raso",
+  "inicio": 13.82,
+  "fim": 14.06
+ },
+ {
+  "palavra": "é",
+  "inicio": 14.1,
+  "fim": 14.14
+ },
+ {
+  "palavra": "arrastar",
+  "inicio": 14.22,
+  "fim": 14.62
+ },
+ {
+  "palavra": "o",
+  "inicio": 14.7,
+  "fim": 14.78
+ },
+ {
+  "palavra": "pé:",
+  "inicio": 14.86,
+  "fim": 15.18
+ },
+ {
+  "palavra": "ela",
+  "inicio": 15.27,
+  "fim": 15.43
+ },
+ {
+  "palavra": "sente",
+  "inicio": 15.47,
+  "fim": 15.91
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.99,
+  "fim": 16.15
+ },
+ {
+  "palavra": "vaza.",
+  "inicio": 16.19,
+  "fim": 16.79
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 16.817,
+  "fim": 16.87
+ },
+ {
+  "palavra": "arrasta",
+  "inicio": 16.95,
+  "fim": 17.27
+ },
+ {
+  "palavra": "o",
+  "inicio": 17.31,
+  "fim": 17.35
+ },
+ {
+  "palavra": "pé",
+  "inicio": 17.43,
+  "fim": 17.51
+ },
+ {
+  "palavra": "é",
+  "inicio": 17.59,
+  "fim": 17.67
+ },
+ {
+  "palavra": "esperto,",
+  "inicio": 17.75,
+  "fim": 18.31
+ },
+ {
+  "palavra": "igual",
+  "inicio": 18.39,
+  "fim": 18.55
+ },
+ {
+  "palavra": "você,",
+  "inicio": 18.63,
+  "fim": 19.003
+ },
+ {
+  "palavra": "inscrito.",
+  "inicio": 19.057,
+  "fim": 19.67
+ },
+ {
+  "palavra": "Se",
+  "inicio": 19.71,
+  "fim": 19.75
+ },
+ {
+  "palavra": "não",
+  "inicio": 19.83,
+  "fim": 19.99
+ },
+ {
+  "palavra": "é,",
+  "inicio": 20.07,
+  "fim": 20.39
+ },
+ {
+  "palavra": "se",
+  "inicio": 20.43,
+  "fim": 20.47
+ },
+ {
+  "palavra": "inscreve,",
+  "inicio": 20.59,
+  "fim": 21.27
+ },
+ {
+  "palavra": "porque",
+  "inicio": 21.39,
+  "fim": 21.99
+ }
+]

@@ -8,8 +8,8 @@ E muita gente dorme assim, com a cabeça em cima dele.
 Carregando, a bateria esquenta, e o pano segura todo o calor.
 Vira um forninho de pano.
 Mas tem um porém: bateria quente demais pega fogo sozinha.
-Bombeiro pede: carrega em cima da mesa, longe da cama.
-E o seu dorme onde, no travesseiro ou na mesa? Comenta aí, porque
+Os bombeiros pedem: carrega em cima da mesa, longe da cama.
+E o seu dorme onde, na cama ou na mesa? Comenta aí, porque
 
 ## Mapa do espectador
 | # | Batida (resumo) | O espectador fica sabendo | Pergunta que fica aberta | Tipo | Liga com a anterior porque |
@@ -25,8 +25,8 @@ E o seu dorme onde, no travesseiro ou na mesa? Comenta aí, porque
 ## Partes
 [GANCHO] Seu travesseiro pode cozinhar o seu celular.
 [INÍCIO] E muita gente dorme assim, com a cabeça em cima dele. Carregando, a bateria esquenta, e o pano segura todo o calor. Vira um forninho de pano.
-[MEIO] Mas tem um porém: bateria quente demais pega fogo sozinha. Bombeiro pede: carrega em cima da mesa, longe da cama.
-[CTA] E o seu dorme onde, no travesseiro ou na mesa? Comenta aí, porque  (cta_tipo "pergunta")
+[MEIO] Mas tem um porém: bateria quente demais pega fogo sozinha. Os bombeiros pedem: carrega em cima da mesa, longe da cama.
+[CTA] E o seu dorme onde, na cama ou na mesa? Comenta aí, porque  (cta_tipo "pergunta")
 [FINAL] (loop → «…Comenta aí, porque seu travesseiro pode cozinhar o seu celular.»)
 
 ## Marcações
