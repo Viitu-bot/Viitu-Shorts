@@ -27,7 +27,7 @@ def tres(em, fase, ev, sfx, parte, sens, func, enq, **kw):
 
 
 cenas = [
-    {"em": "Esse", "clipe": "archive_nagasaki_burst.mp4", "inicio": 36.5, "alvo": [0.42, 0.4], "zoom": [1.2, 1.45],
+    {"em": "Esse", "clipe": "nagasaki_burst_limpo.mp4", "inicio": 36.5, "alvo": [0.42, 0.4], "zoom": [1.2, 1.45],
      "layout": "inteiro", "_parte": "GANCHO", "_sensacao": "susto", "_nota": 9, "_choque": "contraste",
      "_funcao": "REAL (gancho): o cogumelo de Nagasaki, filmado em 1945", "_enquadramento": "AÇÃO: o cogumelo (centro = a nuvem)",
      "foley": "vento_calmo", "som_original": False, "revisao": "manual",

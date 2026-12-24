@@ -242,11 +242,11 @@ export const CordaToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
 
         {fase === 'fenda' && (
           <group>
-            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.02, 0]}><planeGeometry args={[8, 6]} /><meshStandardMaterial color="#b9dcf2" roughness={0.5} /></mesh>
+            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.02, 0]}><planeGeometry args={[8, 6]} /><meshStandardMaterial color="#6fa5c9" roughness={0.45} /></mesh>
             {[-1, 1].map((lado) => (
               <group key={lado}>
-                <mesh position={[lado * 2.05, 1.1, -0.4]} rotation={[0, 0, lado * 0.1]}><boxGeometry args={[1.8, 3.4, 4]} /><meshStandardMaterial color="#7fc3e8" roughness={0.25} metalness={0.15} /></mesh>
-                {Array.from({length: 12}, (_, i) => <mesh key={i} position={[lado * (1.2 + random(`ice${lado}${i}`) * 0.25), 0.2 + (i % 6) * 0.48, -1.8 + Math.floor(i / 6) * 1.5 + random(`icz${lado}${i}`)]} rotation={[random(`ia${lado}${i}`) * 3, random(`ib${lado}${i}`) * 3, 0]}><dodecahedronGeometry args={[0.22 + random(`is${lado}${i}`) * 0.24]} /><meshStandardMaterial color={i % 3 ? '#a9dcf5' : '#e8f7ff'} roughness={0.2} metalness={0.1} flatShading /></mesh>)}
+                <mesh position={[lado * 1.62, 1.1, -0.4]} rotation={[0, 0, lado * 0.1]}><boxGeometry args={[1.8, 3.4, 4]} /><meshStandardMaterial color="#7fc3e8" roughness={0.25} metalness={0.15} /></mesh>
+                {Array.from({length: 12}, (_, i) => <mesh key={i} position={[lado * (0.8 + random(`ice${lado}${i}`) * 0.2), 0.2 + (i % 6) * 0.48, -1.8 + Math.floor(i / 6) * 1.5 + random(`icz${lado}${i}`)]} rotation={[random(`ia${lado}${i}`) * 3, random(`ib${lado}${i}`) * 3, 0]}><dodecahedronGeometry args={[0.22 + random(`is${lado}${i}`) * 0.24]} /><meshStandardMaterial color={i % 3 ? '#a9dcf5' : '#e8f7ff'} roughness={0.2} metalness={0.1} flatShading /></mesh>)}
               </group>
             ))}
             <mesh position={[0, 1.4, -2.6]}><boxGeometry args={[4, 3.6, 0.5]} /><meshStandardMaterial color="#3d7fa8" roughness={0.35} /></mesh>
