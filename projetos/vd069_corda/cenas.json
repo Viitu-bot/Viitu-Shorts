@@ -31,7 +31,7 @@
   "gancho_3d": "BÍBLIA §0i item 2 (dono 15/12): sem imagem real livre dos alpinistas, o gancho já é com o personagem 3D (aplicado pelo Claude; avisado ao dono na entrega)"
  },
  "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
- "creditos_descricao": "Apoio (Pexels): Alex Moliski, Juan Castelblanco. Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: \"Slay the Evil\", HydroGene (CC0). Sons: ElevenLabs. Fatos: Joe Simpson e Simon Yates, Siula Grande, 1985.",
+ "creditos_descricao": "Apoio (Pexels): Juan Castelblanco. Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: \"Slay the Evil\", HydroGene (CC0). Sons: ElevenLabs. Fatos: Joe Simpson e Simon Yates, Siula Grande, 1985.",
  "cenas": [
   {
    "em": "Esse",
@@ -463,36 +463,6 @@
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true
-  },
-  {
-   "em": "Comenta",
-   "clipe": "pexels_27952580.mp4",
-   "inicio": 2.0,
-   "alvo": [
-    0.45,
-    0.52
-   ],
-   "zoom": [
-    1.08,
-    1.3
-   ],
-   "_parte": "FINAL",
-   "_sensacao": "curiosidade",
-   "_funcao": "a corda vermelha esticada num paredão de verdade",
-   "_enquadramento": "AÇÃO: o escalador e a corda (centro = a corda)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
-     "db": -8,
-     "dur": 1.4,
-     "desc": "a thick rope pulled tight",
-     "em": "Comenta",
-     "no_clipe": 2.1
-    }
-   ]
   },
   {
    "em": "lembrando",

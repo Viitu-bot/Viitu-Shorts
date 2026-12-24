@@ -19,4 +19,5 @@ imagem real só no fim, de montanha e gelo (Pexels), sem fingir que são eles. S
 | se arrastou três dias | 3D: de quatro até a barraca, DIA 1-2-3 | de laranja | acampamento |
 | E defendeu quem cortou | 3D: tapinha no ombro | os dois | céu aberto |
 | Você cortava? | 3D: corda na mão, CORTA? SEGURA? | de preto | neve |
-| Comenta / lembrando que | real: montanha e escaladores (emenda no gancho) | — | Andes |
+| Comenta aí | 3D: continua a corda na mão | de preto | neve |
+| lembrando que | real: escaladores pequenos no paredão (emenda no gancho) | — | Andes |

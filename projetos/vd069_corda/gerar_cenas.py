@@ -70,9 +70,6 @@ cenas = [
          "3D: os dois juntos, tapinha no ombro: FEZ CERTO!", "AÇÃO: o abraço (centro = os dois)"),
     tres("Você cortava", "cta", {"b1": "Você", "b2": "cortava?"}, [sx(TENSA), sx(CLIQUE, "b1"), sx(DING, "b2")], "CTA",
          "identificação", "3D: corda na mão olhando pra câmera: CORTA? SEGURA?", "AÇÃO: o boneco com a corda (centro = o boneco)"),
-    real("Comenta", CORDA, 2.0, [0.45, 0.52], [1.08, 1.3], "FINAL", "curiosidade",
-         "a corda vermelha esticada num paredão de verdade", "AÇÃO: o escalador e a corda (centro = a corda)",
-         sfx=TENSA, sfx_t=0.1),
     real("lembrando", ANDES, 25.0, [0.5, 0.47], [1.2, 1.4], "FINAL", "tensão",
          "loop: escaladores pequenos num paredão dos Andes, emenda no gancho", "AÇÃO: o paredão (centro = o escalador)",
          sfx=VENTO, sfx_t=0.1),
@@ -94,7 +91,7 @@ cfg = {
         "gancho_3d": "BÍBLIA §0i item 2 (dono 15/12): sem imagem real livre dos alpinistas, o gancho já é com o personagem 3D (aplicado pelo Claude; avisado ao dono na entrega)",
     },
     "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
-    "creditos_descricao": "Apoio (Pexels): Alex Moliski, Juan Castelblanco. Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: \"Slay the Evil\", HydroGene (CC0). Sons: ElevenLabs. Fatos: Joe Simpson e Simon Yates, Siula Grande, 1985.",
+    "creditos_descricao": "Apoio (Pexels): Juan Castelblanco. Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: \"Slay the Evil\", HydroGene (CC0). Sons: ElevenLabs. Fatos: Joe Simpson e Simon Yates, Siula Grande, 1985.",
     "cenas": cenas,
 }
 Path(__file__).with_name("cenas.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=1))

@@ -2796,5 +2796,21 @@
    "a plastic toy snapping together",
    "scissors cutting"
   ]
+ },
+ "tick.mp3|1797046659486237554|a ratchet clicking": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a scroll wheel tick",
+   "a ratchet clicking"
+  ]
+ },
+ "gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3|1797805393815942715|scissors cutting": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a plastic toy snapping together",
+   "scissors cutting"
+  ]
  }
 }
