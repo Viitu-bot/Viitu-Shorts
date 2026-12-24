@@ -88,19 +88,20 @@
    "_enquadramento": "AÇÃO: o rosto e o microfone (centro = o rosto)",
    "foley": "mar_costa",
    "som_original": false,
-   "revisao": "manual"
+   "revisao": "manual",
+   "legenda_y": 1250
   },
   {
    "em": "E olha",
    "clipe": "tiktok_news.com.au_7707228370609753362.mp4",
    "inicio": 0.0,
    "alvo": [
-    0.68,
-    0.64
+    0.75,
+    0.66
    ],
    "zoom": [
-    1.55,
-    1.75
+    1.62,
+    1.48
    ],
    "_parte": "INÍCIO",
    "_sensacao": "espanto",
@@ -159,7 +160,7 @@
    "clipe": "pexels_40092050.mp4",
    "inicio": 1.0,
    "alvo": [
-    0.68,
+    0.5,
     0.55
    ],
    "zoom": [
@@ -172,14 +173,18 @@
    "_enquadramento": "AÇÃO: o corpo da arraia balançando devagar (centro = a arraia)",
    "foley": "mar_costa",
    "som_original": false,
-   "revisao": "manual"
+   "revisao": "manual",
+   "foco": [
+    0.53,
+    0.5
+   ]
   },
   {
    "em": "arraia usa",
    "clipe": "pixabay_207042.mp4",
    "inicio": 0.5,
    "alvo": [
-    0.42,
+    0.5,
     0.55
    ],
    "zoom": [
@@ -192,7 +197,11 @@
    "_enquadramento": "AÇÃO: o rabo esticado (centro = o rabo)",
    "foley": "mar_costa",
    "som_original": false,
-   "revisao": "manual"
+   "revisao": "manual",
+   "foco": [
+    0.46,
+    0.5
+   ]
   },
   {
    "em": "Mas pisa",
