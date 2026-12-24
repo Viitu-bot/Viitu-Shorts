@@ -159,10 +159,10 @@
    "_sujeito": true,
    "acao_continua": "o botijão sobe como foguete",
    "marca_erro": "x",
-   "marca_em": "voar.",
+   "marca_em": "acha",
    "marca_pos": [
-    0.66,
-    0.36
+    740,
+    860
    ]
   },
   {

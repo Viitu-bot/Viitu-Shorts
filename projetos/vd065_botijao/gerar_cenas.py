@@ -48,7 +48,7 @@ cenas = [
     tres("A chama", "panico", {"c2": "vizinha", "b1": "grita,", "b2": "voar."}, [sx(FOGO), sx(QW, "c2"), sx(DING, "b1"), sx(QW, "b2")], "INÍCIO", "tensão",
          "3D: a vizinha grita na cerca e o botijão sobe feito foguete na imaginação (ÁPICE VISÍVEL: sim)",
          "AÇÃO: a vizinha e o botijão (centro = os dois)", acao_continua="o botijão sobe como foguete",
-         marca_erro="x", marca_em="voar.", marca_pos=[0.66, 0.36]),
+         marca_erro="x", marca_em="acha", marca_pos=[740, 860]),
     tres("Lá dentro", "dentro", {"b1": "ar,", "b2": "fora."}, [sx(W), sx(DING, "b1"), sx(FOGO, "b2")], "INÍCIO", "curiosidade",
          "3D: o botijão aberto, gás líquido e vapor, sem ar; fogo só do lado de fora", "AÇÃO: o corte do botijão (centro = o botijão)"),
     tres("E se", "plugue", {"b1": "plugue", "b2": "derrete", "b3": "gás."},
