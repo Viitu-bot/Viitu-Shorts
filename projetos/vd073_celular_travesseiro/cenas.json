@@ -36,10 +36,10 @@
   {
    "em": "Seu travesseiro",
    "clipe": "dvids_992138_cor.mp4",
-   "inicio": 101.3,
+   "inicio": 102.3,
    "alvo": [
     0.5,
-    0.5
+    0.64
    ],
    "zoom": [
     1.2,
@@ -59,12 +59,16 @@
      "dur": 1.2,
      "desc": "fire whoosh flames igniting",
      "em": "Seu",
-     "no_clipe": 101.5
+     "no_clipe": 102.5
     }
    ],
    "_sujeito": true,
    "_nota": 9,
-   "_choque": "contraste"
+   "_choque": "contraste",
+   "foco": [
+    0.42,
+    0.5
+   ]
   },
   {
    "em": "E muita",
@@ -109,7 +113,7 @@
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
-     "db": -11,
+     "db": -6,
      "dur": 1.0,
      "desc": "fabric rubbing",
      "em": "com",
@@ -142,9 +146,9 @@
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
-     "db": -12,
+     "db": -8,
      "dur": 0.8,
-     "desc": "switch click buttons",
+     "desc": "a single keyboard key press",
      "em": "Carregando",
      "no_clipe": 1.5
     }
@@ -174,7 +178,7 @@
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
-     "db": -11,
+     "db": -6,
      "dur": 1.0,
      "desc": "fabric rubbing",
      "em": "e",
@@ -205,7 +209,7 @@
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
-     "db": -11,
+     "db": -6,
      "dur": 1.0,
      "desc": "fabric rubbing",
      "em": "Vira",
@@ -235,14 +239,18 @@
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3",
-     "db": -9,
+     "db": -7,
      "dur": 1.4,
      "desc": "air hissing leaking",
      "em": "Mas",
      "no_clipe": 105.1
     }
    ],
-   "_sujeito": true
+   "_sujeito": true,
+   "foco": [
+    0.36,
+    0.5
+   ]
   },
   {
    "em": "bateria quente",
@@ -265,15 +273,19 @@
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3",
-     "db": -10,
-     "dur": 1.4,
-     "desc": "sizzling hiss",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "fire whoosh flames igniting",
      "em": "bateria",
      "no_clipe": 108.2
     }
    ],
-   "_sujeito": true
+   "_sujeito": true,
+   "foco": [
+    0.46,
+    0.5
+   ]
   },
   {
    "em": "Os bombeiros",
@@ -318,16 +330,20 @@
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
-     "db": -12,
+     "db": -8,
      "dur": 0.8,
-     "desc": "switch click buttons",
+     "desc": "a single keyboard key press",
      "em": "carrega",
      "no_clipe": 6.5
     }
    ],
    "marca_erro": "certo",
    "marca_em": "mesa",
-   "_sujeito": true
+   "_sujeito": true,
+   "foco": [
+    0.22,
+    0.5
+   ]
   },
   {
    "em": "longe da",
@@ -414,10 +430,10 @@
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3",
-     "db": -9,
-     "dur": 1.4,
-     "desc": "air hissing leaking",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
+     "db": -8,
+     "dur": 0.8,
+     "desc": "a single keyboard key press",
      "em": "Comenta",
      "no_clipe": 98.8
     }

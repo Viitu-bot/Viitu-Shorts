@@ -1,0 +1,27 @@
+# Decupagem vd073_celular_travesseiro — formato erro_perigo — música jogo_antigo/misterio/masmorra_kevin_macleod.mp3
+1. 0.0-2.6s [GANCHO] "Seu travesseiro" — dvids_992138_cor.mp4 @102.3s — REAL (gancho): o celular soltando fumaça de verdade — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @102.5s']
+2. 2.6-4.2s [INÍCIO] "E muita" — pexels_7489506.mp4 @1.0s — gente dormindo com o celular colado no rosto — sons: []
+3. 4.2-5.6s [INÍCIO] "com a" — pexels_10473647.mp4 @0.5s — o celular enfiado debaixo do travesseiro — sons: ['gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 @0.7s']
+4. 5.6-7.4s [INÍCIO] "Carregando" — pexels_4820379.mp4 @1.2s — o celular no carregador, esquentando — sons: ['gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 @1.5s']
+5. 7.4-9.2s [INÍCIO] "e o" — pexels_7986973.mp4 @0.5s — o cobertor em volta do celular — sons: ['gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 @0.9s']
+6. 9.2-10.6s [INÍCIO] "Vira um" — pexels_7986972.mp4 @0.5s — o forninho de pano: tudo fechado lá dentro — sons: ['gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 @0.7s']
+7. 10.6-11.8s [MEIO] "Mas tem" — dvids_992138_cor.mp4 @105.0s — REAL: a fumaça estourando do celular — sons: ['gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 @105.1s']
+8. 11.8-14.2s [MEIO] "bateria quente" — dvids_992138_cor.mp4 @108.0s — REAL: a bateria pegando fogo sozinha — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @108.2s']
+9. 14.2-15.3s [MEIO] "Os bombeiros" — dvids_992138_cor.mp4 @118.5s — REAL: a mão do bombeiro com a luva — sons: []
+10. 15.3-16.9s [MEIO] "carrega em" — pexels_5083547.mp4 @6.0s — o jeito certo: celular na mesa — sons: ['gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 @6.5s']
+11. 16.9-17.8s [MEIO] "longe da" — pexels_7593905.mp4 @7.5s — o celular longe, no criado-mudo — sons: []
+12. 17.8-19.0s [CTA] "E o" — pexels_6961733.mp4 @4.0s — quem assiste na cama, com o celular — sons: []
+13. 19.0-20.3s [CTA] "na cama" — pexels_8946457.mp4 @0.0s — o celular largado em cima da cama (a pergunta: cama ou mesa?) — sons: []
+14. 20.3-21.6s [FINAL] "Comenta" — dvids_992138_cor.mp4 @98.5s — loop: o bombeiro cutuca o celular, e ele vai soltar fumaça — sons: ['gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 @98.8s']
+
+## OUVIDO (earshot)
+✅ cena 1: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
+⚠️ cena 3: gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 — pedido "fabric rubbing" → plausible (z 3.0); soa como: scissors cutting, a small animal running through grass
+⚠️ cena 4: gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 — pedido "a single keyboard key press" → plausible (z 3.0); soa como: a single mechanical keyboard key press, a spacebar press
+⚠️ cena 5: gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 — pedido "fabric rubbing" → plausible (z 3.0); soa como: scissors cutting, a small animal running through grass
+⚠️ cena 6: gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 — pedido "fabric rubbing" → plausible (z 3.0); soa como: scissors cutting, a small animal running through grass
+✅ cena 7: gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 — pedido "air hissing leaking" → strong (z 4.5)
+✅ cena 8: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
+⚠️ cena 10: gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 — pedido "a single keyboard key press" → plausible (z 3.0); soa como: a single mechanical keyboard key press, a spacebar press
+⚠️ cena 14: gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 — pedido "a single keyboard key press" → plausible (z 3.0); soa como: a single mechanical keyboard key press, a spacebar press
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

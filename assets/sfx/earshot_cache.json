@@ -2596,5 +2596,45 @@
     0.06
    ]
   ]
+ },
+ "gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3|1797046659474237554|fabric rubbing": {
+  "verdict": "plausible",
+  "z": 3.0,
+  "parece": [
+   "scissors cutting",
+   "a small animal running through grass"
+  ]
+ },
+ "gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3|1797186643983268382|switch click buttons": {
+  "verdict": "no match",
+  "z": 1.6,
+  "parece": [
+   "a single mechanical keyboard key press",
+   "a spacebar press"
+  ]
+ },
+ "gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3|1797046659474237554|air hissing leaking": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a spray can hissing",
+   "crisp hi-hats"
+  ]
+ },
+ "gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3|1797046659474237554|sizzling hiss": {
+  "verdict": "strong",
+  "z": 4.0,
+  "parece": [
+   "a spray can hissing",
+   "crisp hi-hats"
+  ]
+ },
+ "gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3|1797186643983268382|a single keyboard key press": {
+  "verdict": "plausible",
+  "z": 3.0,
+  "parece": [
+   "a single mechanical keyboard key press",
+   "a spacebar press"
+  ]
  }
 }

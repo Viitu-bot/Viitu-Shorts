@@ -1,0 +1,425 @@
+{
+ "_versao": "v1 24/12: fogo real (USAF, domínio público) no gancho e no loop + 3D botijaotoy3d; CTA pergunta",
+ "formato": "erro_perigo",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "fogo",
+  "nunca",
+  "voar",
+  "ar",
+  "fora",
+  "plugue",
+  "derrete",
+  "cozinha",
+  "gás",
+  "casa"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3",
+ "cta": {
+  "em": "Seu",
+  "texto": "💬 COMENTA AÍ"
+ },
+ "cta_tipo": "pergunta",
+ "video_anterior": "vd064",
+ "sujeito": {
+  "nome": "o botijão de gás",
+  "tipo": "coisa"
+ },
+ "sujeito_real_fonte": "fogo de propano real: Senior Airman Ethan Sherwood, U.S. Air Force, DVIDS 872872 (domínio público)",
+ "bruto_livre": [
+  "dvids_872872.mp4"
+ ],
+ "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
+ "creditos_descricao": "Fogo de gás real: Senior Airman Ethan Sherwood, 17th Training Wing, U.S. Air Force / DVIDS 872872 (domínio público; a presença não significa apoio do DoD). Apoio (Pexels): MART PRODUCTION, Okan DEMİRCAN. Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: \"Boss\", SketchyLogic (CC0). Sons: ElevenLabs. Fatos: Sindigás e Corpo de Bombeiros de MG.",
+ "cenas": [
+  {
+   "em": "Botijão pegando",
+   "clipe": "dvids_872872.mp4",
+   "inicio": 20.3,
+   "alvo": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.2,
+    1.45
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "susto",
+   "_funcao": "REAL (gancho): fogo de gás rugindo num treino de bombeiros",
+   "_enquadramento": "AÇÃO: a labareda (centro = o fogo)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "fire whoosh flames igniting",
+     "em": "Botijão",
+     "no_clipe": 20.5
+    }
+   ],
+   "foco": [
+    0.09,
+    0.5
+   ],
+   "_nota": 9,
+   "_choque": "contraste"
+  },
+  {
+   "em": "quase",
+   "animacao": {
+    "nome": "botijaotoy3d",
+    "fase": "gancho",
+    "eventos": {
+     "b1": "nunca"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "3D: o botijão cuspindo fogo e o cara pulando pra trás; balão NÃO EXPLODE!",
+   "_enquadramento": "AÇÃO: o botijão em chamas (centro = o botijão)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "A chama",
+   "animacao": {
+    "nome": "botijaotoy3d",
+    "fase": "panico",
+    "eventos": {
+     "b1": "grita,",
+     "b2": "voar."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "fire whoosh flames igniting"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -11,
+      "dur": 0.7,
+      "desc": "a bright glass ting",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: a vizinha grita na cerca e o botijão sobe feito foguete na imaginação (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a vizinha e o botijão (centro = os dois)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "o botijão sobe como foguete"
+  },
+  {
+   "em": "Lá dentro",
+   "animacao": {
+    "nome": "botijaotoy3d",
+    "fase": "dentro",
+    "eventos": {
+     "b1": "ar,",
+     "b2": "fora."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -11,
+      "dur": 0.7,
+      "desc": "a bright glass ting",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "fire whoosh flames igniting",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D: o botijão aberto, gás líquido e vapor, sem ar; fogo só do lado de fora",
+   "_enquadramento": "AÇÃO: o corte do botijão (centro = o botijão)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "E se",
+   "animacao": {
+    "nome": "botijaotoy3d",
+    "fase": "plugue",
+    "eventos": {
+     "b1": "plugue",
+     "b2": "derrete",
+     "b3": "gás."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3",
+      "db": -8,
+      "dur": 1.4,
+      "desc": "sizzling hiss"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -11,
+      "dur": 0.7,
+      "desc": "a bright glass ting",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3",
+      "db": -8,
+      "dur": 1.4,
+      "desc": "sizzling hiss",
+      "evento": "b2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3",
+      "db": -7,
+      "dur": 1.4,
+      "desc": "air hissing leaking",
+      "evento": "b3"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "3D: o botijão esquenta, o plugue derrete e o gás sai",
+   "_enquadramento": "AÇÃO: o plugue (centro = o plugue)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Mas tem",
+   "animacao": {
+    "nome": "botijaotoy3d",
+    "fase": "cozinha",
+    "eventos": {
+     "b1": "explode",
+     "b2": "cozinha"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3",
+      "db": -7,
+      "dur": 1.4,
+      "desc": "air hissing leaking"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "muffled explosion boom",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "perigo",
+   "_funcao": "3D: a cozinha enche de gás e é ELA que explode",
+   "_enquadramento": "AÇÃO: a cozinha cheia de gás (centro = a cozinha)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "a nuvem de gás enche a cozinha e estoura"
+  },
+  {
+   "em": "Pegou",
+   "clipe": "dvids_872872.mp4",
+   "inicio": 32.8,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.22
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: os bombeiros avançando com a mangueira",
+   "_enquadramento": "AÇÃO: os bombeiros e o fogo (centro = a água no fogo)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "fire whoosh flames igniting",
+     "em": "Pegou",
+     "no_clipe": 32.9
+    }
+   ],
+   "foco": [
+    0.56,
+    0.5
+   ]
+  },
+  {
+   "em": "Sai de",
+   "clipe": "pexels_7698463.mp4",
+   "inicio": 1.4,
+   "alvo": [
+    0.5,
+    0.52
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "urgência",
+   "_funcao": "a mão discando de noite",
+   "_enquadramento": "AÇÃO: o dedo na tela (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+     "db": -11,
+     "dur": 0.7,
+     "desc": "a bright glass ting",
+     "em": "Sai",
+     "no_clipe": 1.9
+    }
+   ],
+   "suave_ok": "noite, só a tela acesa"
+  },
+  {
+   "em": "Seu",
+   "clipe": "pexels_39584330.mp4",
+   "inicio": 1.2,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "_parte": "CTA",
+   "_sensacao": "identificação",
+   "_funcao": "o fogão de casa acendendo (o botijão fica onde?)",
+   "_enquadramento": "AÇÃO: a chama azul (centro = o fogão)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "fire whoosh flames igniting",
+     "em": "Seu",
+     "no_clipe": 1.5
+    }
+   ]
+  },
+  {
+   "em": "Comenta",
+   "clipe": "dvids_872872.mp4",
+   "inicio": 35.6,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "tensão",
+   "_funcao": "loop: o fogo ainda rugindo, emenda no gancho",
+   "_enquadramento": "AÇÃO: o fogo e o bombeiro (centro = o fogo)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "fire whoosh flames igniting",
+     "em": "Comenta",
+     "no_clipe": 35.8
+    }
+   ],
+   "foco": [
+    0.6,
+    0.5
+   ]
+  }
+ ]
+}
