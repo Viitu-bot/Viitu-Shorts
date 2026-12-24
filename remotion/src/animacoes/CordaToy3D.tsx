@@ -16,7 +16,7 @@ import {Baloes, Balao} from './Baloes';
 //   perna    · no alto da montanha (PERU, 1985), corte no c2, o de laranja escorrega e quebra a perna (CRAC! no b1)
 //   descida  · de lado: o de preto sentado na neve desce o amigo, que fica pendurado no ar (NO AR! no b1)
 //   puxa     · o de preto escorrega para a beirada (VÃO OS DOIS! no b1)
-//   hora     · o relógio gira (1H30 no b1) e a corda arrebenta (b2)
+//   hora     · o relógio gira (contador na tela) e a corda arrebenta (b2)
 //   fenda    · o de laranja cai no fundo da fenda de gelo (FENDA! no b1), vista de cima
 //   rasteja  · o de laranja se arrasta até a barraca (DIA 1 → 2 → 3)
 //   defende  · os dois juntos; o de laranja bate no ombro do outro (FEZ CERTO! no b1)
@@ -167,7 +167,6 @@ export const CordaToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     } else {
       flash = interpolate(f, [x, x + 2, x + 9], [0, 0.85, 0], cl);
       cam = [balanco * 4, 0.35, 7.7 - interpolate(f, [x - 20, x], [0, 1.0], suave)]; alvo = [-0.05, 0.2 - queda * 0.25, 0];
-      baloes.push({txt: '1H30', f0: e('b1', 14), f1: x - 2, w: V(0.55, 1.95, 0), cor: 'a', tam: 1.7});
       baloes.push({txt: 'CORTOU!', f0: x + 1, w: V(0, 1.5, 0), cor: 'v', tam: 1.65});
     }
   } else if (fase === 'fenda') {
