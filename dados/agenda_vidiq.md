@@ -42,3 +42,7 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
 - 20/12 TÍTULOS NOVOS (reclamação #46, dono "Pode trocar todos" com a lista exata; 5 créditos cada) via vidIQ:
   ieKzh-xAkdY «Por que pular no elevador não te salva? 🛗» · OHJKNEc0xZM «Por que os SEALs treinam amarrados na piscina? 😨» · 0g6irZN-xnk «Por que o soro contra cobra vem do cavalo? 🐴» · uoCyVfoyIlg «A privada que afundou um submarino inteiro 🚽» · c21Cg19wHLE «Por que a água explode no micro-ondas? 💥» · NvGcLICNUJA «O dia em que a guerra parou pra jogar bola ⚽» · fhbuo0J6CaM «Piloto e copiloto nunca comem a mesma comida ✈️» · i2IyQfpwEvw «Essa cela tem uma janela de só 10 cm 🔒» · EJECqflRBU0 «O homem que levou 7 raios e sobreviveu ⚡» · ZjhZFBR0RPo «Ele ignorou a polícia pra ver a onda de perto 🌊» · ge6FtzsnM1s «O erro que todo mundo comete quando o mar puxa 🌊» · 91NKblZZo20 «Por que o pescador não corta a rede? 🎣»
   + depois do limite do YouTube (trocados na 2ª tentativa): sqZxWRw_3vo «Por que o piloto fica mais baixo depois de ejetar? ✈️» · vEoji7q1Vqc «O soldado que lutou 29 anos numa guerra acabada 🪖». Os 14 OK.
+- 24/12, com o 'pode' do dono — os 3 testes 60–90 s AGENDADOS às 18:00 (21:00 UTC), públicos, travados até a hora:
+  vd060 pontes 24/12 · O-L0Ltciag0 (postId d14d2f95-71d4-4d21-8823-16792242ffb1) ·
+  vd059 ouro 25/12 · iICWSLDQD2k (postId 2487e3b1-580b-433a-a2c3-9b47bce736ba) ·
+  vd061 trem 26/12 · C5mydBfdyew (postId a2e2ad07-46d6-46eb-acd4-474fffe68070). Comentário fixado e enquete: à mão no app.

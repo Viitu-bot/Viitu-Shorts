@@ -7,6 +7,12 @@ description: Escreve o roteiro do Viitu Shorts (protocolo HISA) a partir do tema
 Ler `edicao/manual_retencao.md`. No roteiro em corrente: problema → a imagem MOSTRA dar errado → volta a fita → conserto.
 Nunca pular do aviso direto para o conserto (§6).
 
+## DONO 24/12 — FRASE DE BOTECO E QUEM RECEBE (estudo ABRAhub + /conselho)
+Todo roteiro novo anota duas linhas no `roteiro.md`: `Frase de boteco: "…"` (a comparação pop ou metáfora que a pessoa
+repetiria, e que está no texto da voz) e `Quem recebe: …` (para quem ela mandaria o vídeo, e por quê). Sem resposta para
+a segunda, o tema não está bom: voltar ao /tema. No storyboard, a cena 1 leva [Contraste], [Contradição] ou [Símbolo]
+(`edicao/retencao_storyboard.md` §3).
+
 ## MÉTODO OBRIGATÓRIO (dono 01/12, vd026 — "falta uma skill para construir isso direito")
 Ler `edicao/molde_roteiro.md` (o molde oficial) e `.claude/skills/escada/SKILL.md` ANTES de escrever. O roteiro.md ganha a tabela **"## Mapa do espectador"** e só vai ao dono
 depois de `python3 -m viitu.roteiro_lint <p>` dar **0 ❌** (é a trava R20 da montagem, vd026+). Sem enchimento, sem narrar o que

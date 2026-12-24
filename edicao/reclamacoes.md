@@ -178,3 +178,11 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Feito:** método de caça no manual (§5b, /clipes, /direcao); `viitu/cacar.py` (dezenas de candidatos por frase, escolhidos
   pela prancha); `viitu/tirar_faixa.py`; vd059 v4 com mar de iPhones, iPhone de perto, celulares no lixo, mina e garra.
 
+## #51 — 24/12 (dono): "falta conhecimento, técnica, metodologia… procurar lacunas que eu não vejo"
+- **Pedido:** estudar o método do Abraham (ABRAhub) sem comprar o curso, encaixar no canal e achar o que falta no projeto.
+- **Estudo:** `analises_concorrencia/2026-12-24_abrahub_metodo.md` · conselho `dados/conselho/2026-12-24_1248_*` (aprovar com ajuste).
+- **Feito (dono: "pode tudo"):** 4 passos da cena e choque obrigatório na cena 1 (storyboard §3, `"_choque"`, aviso R21);
+  `Frase de boteco` e `Quem recebe` no roteiro (molde, /roteiro, roteiro_lint); continuação de quem passa de 20 mil em
+  2 dias (matriz, /tema); placar preenchido sozinho (`viitu/placar.py` → `dados/desempenho.md`, na rotina de segunda).
+  Tudo vale do vd062 em diante. **Fica para depois:** juntar as regras espalhadas em uma página por etapa.
+

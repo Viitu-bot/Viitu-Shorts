@@ -96,6 +96,17 @@ do vídeo (filme antigo borrado) e o "Mas…" só veio 0,9 s depois; o piloto co
 ## 3. Storyboard obrigatório (antes de buscar/baixar clipes) — salvar em `projetos/<p>/storyboard.md`
 Tabela, uma linha por cena:
 | Tempo aproximado | Trecho da narração | Tipo de imagem / ação específica na tela (no ápice) | **Sensação que causa** + **Enquadramento exigido (centro do 9:16: rosto/focinho/mão/ação/POV)** | Gatilho psicológico | Degrau (resposta → "Mas" colado, §0d) | Escala (fechado/aberto) | Fonte (real/UGC ou 3D) | Corte (em que movimento sai) | Som (só de `biblioteca_sfx/`) |
+**Como montar cada cena, em 4 passos (24/12, o "framework" — estudo ABRAhub aprovado pelo dono, ajustado no /conselho):**
+1. **O que a pessoa sente** (coluna "Sensação que causa").
+2. **Entende em 1 s sem som?** Se não, trocar a imagem.
+3. **Qual é o choque?** Obrigatório na cena 1, escrito na coluna "Gatilho psicológico" e no `cenas.json` (`"_choque"`):
+   `[Contraste]` duas coisas que não são do mesmo mundo, juntas (café + trem) · `[Contradição]` dois sentidos opostos se
+   chocando (turista sorrindo + ponte torta) · `[Símbolo]` o elemento estranho aponta para uma emoção que todo mundo
+   reconhece (perigo, solidão, poder, desejo, raiva). Vale `contraste`, `contradicao` ou `simbolo`.
+4. **É mais forte que a cena anterior?** A força sobe até o clímax (escalada).
+O símbolo vem do **sujeito real ou do Personagem 3D do canal**, nunca de figurante de banco posando emoção.
+É teste, sem prova no canal ainda: o placar (`dados/desempenho.md`) mostra o choque de cada vídeo para conferir.
+
 Depois da tabela:
 - **Termos de busca (inglês):** `[sujeito] + [verbo de ação] + [ângulo/modificador]` (ex.: "stuka dive bomb release
   cockpit view").

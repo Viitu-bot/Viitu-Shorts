@@ -59,6 +59,11 @@ description: Pesquisa e recomenda 3 temas de vídeo para o Viitu Shorts com núm
 Objetivo: entregar **3 temas** verificados com números reais, curtos de ler no celular.
 O usuário escolhe um e seguimos para `/clipes` e `/roteiro`.
 
+## Antes de tudo: quem estourou pede continuação (dono 24/12)
+Ler a seção **"Pedem continuação"** de `dados/desempenho.md`. Havendo fila, 1 dos 3 temas sugeridos é a continuação
+(outro ângulo do mesmo universo, formato visual diferente, sem "parte 2" — `edicao/matriz_702010.md`). Ela passa pelos
+mesmos filtros (nota UAU, imagem livre) e não precisa de prova gringa: a prova é o nosso próprio vídeo.
+
 ## Passos
 
 1. **Dia:** use o dia que o usuário disse (o dia em que o vídeo será POSTADO). Sem dia, use amanhã.

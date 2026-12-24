@@ -26,7 +26,7 @@ Regra de ouro: 1 variável por vez, mínimo 3 vídeos por formato, tema "nota UA
 Rodízio: 4 formatos × 3 vídeos = 12 dias. Decisão ao fim: manter, trocar ou mesclar. Registrar em `dados/experimentos.md`.
 
 ## 4. Rotinas recorrentes (agendadas aqui no projeto; usam os créditos do vidIQ)
-1. **Pulso semanal** (segunda 08:43 Brasília, ~30 créditos): top vídeos dos últimos 7 dias contra a mediana, inscritos/1.000 views, retenção dos vídeos de 3–9 dias, novidade do YouTube/Shorts (busca na web), atualizar `dados/experimentos.md`, listar 3 decisões (manter/parar/mudar).
+1. **Pulso semanal** (segunda 08:43 Brasília, ~30 créditos): top vídeos dos últimos 7 dias contra a mediana, inscritos/1.000 views, retenção dos vídeos de 3–9 dias, novidade do YouTube/Shorts (busca na web), atualizar `dados/experimentos.md`, listar 3 decisões (manter/parar/mudar). **Placar (dono 24/12):** chamar as 3 consultas do cabeçalho de `viitu/placar.py` (15 créditos) e rodar `python3 -m viitu.placar`; dizer ao dono quem está em "Pedem continuação" e propor o tema.
 2. **Revisão mensal no reset dos créditos** (dia 15, 13:17 Brasília, ~120 créditos): auditoria completa, concorrentes e estouros do nicho, títulos e capas (nota e A/B), horário, progresso da parceria (YPP), balanço do formato, orçamento do mês, `/conselho --faxina` se houver contradição.
 3. **Alertas de data**: 25/01/2027 (YPP muda em 01/02: 8 mil horas ou 20 milhões de views) e 31/12 (virada para 2 vídeos/dia a partir de 01/01).
 Cada rotina termina avisando o dono em linguagem simples, com decisão pedida e próximo comando; mudança de regra só com o "sim" dele.

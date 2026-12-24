@@ -63,4 +63,7 @@ material para 3 viradas e deve ser guardado.
 - [ ] fio condutor único; Mapa do espectador com "liga porque" em toda batida
 - [ ] fim termina em CONECTIVO e lido + gancho = UMA frase nova, sem eco
 - [ ] fato [INCERTO] fora do texto; português falado correto (sujeito+verbo, concordância)
+- [ ] **Frase de boteco** (24/12): 1 comparação pop ou metáfora forte que a pessoa repetiria; está no texto da voz e
+      anotada no roteiro.md numa linha `Frase de boteco: "…"`
+- [ ] **Quem recebe** (24/12): linha `Quem recebe: <para quem a pessoa manda e por quê>`; sem resposta, o tema volta pro /tema
 - [ ] `roteiro_lint` 0 ❌ · `--calibrar` ✅ · revisor de português (ou "ok" do dono quando o Gemini estiver sem cota)

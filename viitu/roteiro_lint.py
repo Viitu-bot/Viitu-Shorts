@@ -181,6 +181,17 @@ def checar(arq: Path, exigir_mapa: bool = True) -> tuple[list[str], list[str], d
         err.append(f"LOOP: o fim e o começo repetem «{rep[0]}» — na emenda do loop vira a mesma frase duas vezes. "
                    "O fim tem que ser um LEAD-IN do gancho (ex.: «…e me diz nos comentários…» → «Por que…?»), não um eco dele.")
 
+    # 8c) frase de boteco e quem recebe (dono 24/12, vd062+) — só avisa
+    n_vd = re.search(r"vd(\d{3})", str(arq))
+    if n_vd and int(n_vd.group(1)) >= 62:
+        boteco = re.search(r"Frase de boteco:\**\s*[\"“«](.+?)[\"”»]", md, re.I)
+        if not boteco:
+            av.append('BOTECO: falta a linha `Frase de boteco: "…"` (a comparação que a pessoa repetiria).')
+        elif " ".join(_palavras(boteco.group(1))) not in " ".join(_palavras(" ".join(linhas))):
+            av.append("BOTECO: a frase de boteco anotada não está no texto da voz.")
+        if not re.search(r"Quem recebe:\**[^\S\n]*\S", md, re.I):
+            av.append("QUEM RECEBE: falta a linha `Quem recebe: …` (para quem a pessoa manda o vídeo, e por quê).")
+
     # 9) mapa do espectador (obrigatório do vd026 em diante)
     mapa = _mapa(md)
     if mapa is None:

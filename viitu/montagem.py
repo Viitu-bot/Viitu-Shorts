@@ -548,6 +548,11 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
                 if not enq or not any(x in enq for x in ancoras):
                     erros.append(f"R21 ENQUADRAMENTO: cena real {k + 1} sem \"_enquadramento\" dizendo o que fica no CENTRO (rosto/focinho/mão/ação/POV/close). "
                                  "Corpo inteiro ou fundo não conta.")
+    # CHOQUE NA CENA 1 (dono 24/12, estudo ABRAhub + /conselho; é teste, por isso só avisa)
+    if _n21 and int(_n21.group(1)) >= 62 and cenas:
+        if str(cenas[0].get("_choque", "")).lower() not in ("contraste", "contradicao", "simbolo"):
+            avisos.append('⚠️ R21 CHOQUE (aviso, não barra): a cena 1 precisa de "_choque": contraste | contradicao | simbolo '
+                          "(retencao_storyboard.md §3).")
     # R22 SOM ORIGINAL DO CLIPE-BASE DO 3D (dono 01/12, vd026: "entre o 6 e o 18 toca uma guitarra em looping") — o clipe escondido
     # embaixo de uma cena 3D tinha música de TikTok; toda cena 3D e todo clipe de terceiro precisam de "som_original": false.
     if _n21 and int(_n21.group(1)) >= 26:
