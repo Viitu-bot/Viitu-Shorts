@@ -11,7 +11,7 @@ import {Baloes, Balao} from './Baloes';
 // O botijão é o personagem principal (de brinquedo, sem marca). Sem gente machucada: o perigo é o gás solto na cozinha.
 // Fases:
 //   gancho   · botijão cuspindo fogo na válvula, o cara do canal pula pra trás (balão NÃO EXPLODE! no b1)
-//   panico   · a janela da vizinha grita (SOCORRO! no b1) e imaginam o botijão voando feito foguete (VAI VOAR?! no b2)
+//   panico   · a chama de perto; corte no c2: a janela da vizinha grita (SOCORRO! no b1) e imaginam o botijão voando feito foguete (VAI VOAR?! no b2)
 //   dentro   · botijão aberto: gás líquido e vapor, sem ar (SEM AR no b1) e o fogo só do lado de fora (FOGO SÓ FORA no b2)
 //   plugue   · o botijão esquenta, o plugue (b1) derrete (b2) e o gás sai (b3)
 //   cozinha  · a cozinha enche de gás e é ELA que explode (b1), balão É A COZINHA! (b2)
@@ -139,6 +139,7 @@ export const BotijaoToy3D: React.FC<{fase: string; dur: number; eventos: Record<
     cam = [balanco * 6, 1.4, 6.6 - k * 0.7]; alvo = [0, 1.15, 0];
     pos = [-0.66, 0, -0.7]; rot = 0.35;
     pose = susto(interpolate(f, [g - 4, g + 4], [0.25, 1], cl));
+    if (f < e('c2', 0)) { cam = [0.3 + balanco * 4, 1.25, 4.3 - f * 0.012]; alvo = [0.35, 1.05, 0.2]; }   // a chama ruge de perto
     baloes.push({txt: 'SOCORRO!', f0: g, f1: v - 2, w: V(-0.55, 2.55, -1.2), cor: 'v', tam: 1.35});
     baloes.push({txt: 'VAI VOAR?!', f0: v - 4, w: V(0.2, 3.05, 0), cor: 'a', tam: 1.5});
   } else if (fase === 'dentro') {
@@ -161,6 +162,7 @@ export const BotijaoToy3D: React.FC<{fase: string; dur: number; eventos: Record<
     flash = interpolate(f, [x, x + 2, x + 16], [0, 0.95, 0], cl);
     const treme = f > x && f < x + 16 ? Math.sin(f * 3.1) * 0.05 * (1 - (f - x) / 16) : 0;
     cam = [balanco * 4 + treme, 1.55 + treme, 6.3 - k * 0.8]; alvo = [0, 1.05, 0];
+    if (f < e('c2', 0)) { cam = [0.55 + balanco * 4, 1.45, 3.6 - f * 0.01]; alvo = [0.3, 0.95, 0]; }   // o gás saindo, de perto
     baloes.push({txt: 'É A COZINHA!', f0: e('b2', 50), w: V(0, 2.55, 0), cor: 'v', tam: 1.45});
   }
 

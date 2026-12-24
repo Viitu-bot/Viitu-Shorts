@@ -112,6 +112,7 @@
     "nome": "botijaotoy3d",
     "fase": "panico",
     "eventos": {
+     "c2": "vizinha",
      "b1": "grita,",
      "b2": "voar."
     },
@@ -121,6 +122,13 @@
       "db": -9,
       "dur": 1.2,
       "desc": "fire whoosh flames igniting"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "c2"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
@@ -149,7 +157,13 @@
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "acao_continua": "o botijão sobe como foguete"
+   "acao_continua": "o botijão sobe como foguete",
+   "marca_erro": "x",
+   "marca_em": "voar.",
+   "marca_pos": [
+    0.66,
+    0.36
+   ]
   },
   {
    "em": "Lá dentro",
@@ -253,6 +267,7 @@
     "nome": "botijaotoy3d",
     "fase": "cozinha",
     "eventos": {
+     "c2": "quem",
      "b1": "explode",
      "b2": "cozinha"
     },
@@ -262,6 +277,13 @@
       "db": -7,
       "dur": 1.4,
       "desc": "air hissing leaking"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh",
+      "evento": "c2"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
