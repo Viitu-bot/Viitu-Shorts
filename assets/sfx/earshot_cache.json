@@ -2748,5 +2748,53 @@
    "a triangle hit",
    "a metallic clang"
   ]
+ },
+ "gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3|1797805390030776815|a strong gust of wind": {
+  "verdict": "strong",
+  "z": 5.1,
+  "parece": [
+   "a gust of wind rushing past",
+   "a fast whoosh"
+  ]
+ },
+ "gen_an_axe_chopping_through_a_thick_rope.mp3|1797646216104846700|an axe chopping a rope": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a small object dropping on a table",
+   "a punchy impact hit"
+  ]
+ },
+ "gen_a_dry_bone_cracking_snap.mp3|1797504580733706379|a dry crack snap": {
+  "verdict": "strong",
+  "z": 4.2,
+  "parece": [
+   "a can opening",
+   "lego bricks clicking"
+  ]
+ },
+ "gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3|1797500163027728006|a thick rope pulled tight": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "a rubber stretch",
+   "a zipper"
+  ]
+ },
+ "tick.mp3|1797046659486237554|a clock tick": {
+  "verdict": "weak",
+  "z": 2.1,
+  "parece": [
+   "a scroll wheel tick",
+   "a ratchet clicking"
+  ]
+ },
+ "gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3|1797805393815942715|a metal click": {
+  "verdict": "no match",
+  "z": 1.8,
+  "parece": [
+   "a plastic toy snapping together",
+   "scissors cutting"
+  ]
  }
 }

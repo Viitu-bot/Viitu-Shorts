@@ -246,7 +246,7 @@
       "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
       "db": -9,
       "dur": 0.5,
-      "desc": "a clock tick"
+      "desc": "a ratchet clicking"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
@@ -440,7 +440,7 @@
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3",
       "db": -9,
       "dur": 0.6,
-      "desc": "a metal click",
+      "desc": "scissors cutting",
       "evento": "b1"
      },
      {
