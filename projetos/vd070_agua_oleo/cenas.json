@@ -22,6 +22,7 @@
   "texto": "🔔 SE INSCREVE"
  },
  "cta_tipo": "elogio",
+ "video_anterior": "vd069_corda",
  "sujeito": {
   "nome": "a panela de óleo pegando fogo",
   "tipo": "coisa"
@@ -32,7 +33,7 @@
  ],
  "sem_3d": "a explicação é mostrada com a demonstração real dos bombeiros (domínio público) e cenas de cozinha",
  "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
- "creditos_descricao": "Demonstração de incêndio: Pierre Courtejoie / U.S. Department of Defense (domínio público, DVIDS 770021; a presença não significa apoio do DoD). Apoio (Pexels): cottonbro studio, ShotPot, Iman Gholamiyan, Kuiyibo Campos, RDNE Stock project. Apoio (Pixabay): muhammedguv, Martin_Grabo, Coverr-Free-Footage, Life-Of-Vids, Engin_Akyurt. Música: SubspaceAudio (CC0). Sons: ElevenLabs. Fatos: NFPA e Cambridge Fire Department. Não carregue a panela; se não apagar, saia e ligue 193.",
+ "creditos_descricao": "Demonstração de incêndio: Pierre Courtejoie / U.S. Department of Defense (domínio público, DVIDS 770021; a presença não significa apoio do DoD). Apoio (Pexels): cottonbro studio, ShotPot, Ivan S, Kuiyibo Campos, RDNE Stock project. Apoio (Pixabay): muhammedguv, Martin_Grabo, Coverr-Free-Footage, Life-Of-Vids, Engin_Akyurt. Música: SubspaceAudio (CC0). Sons: ElevenLabs. Fatos: NFPA e Cambridge Fire Department. Não carregue a panela; se não apagar, saia e ligue 193.",
  "cenas": [
   {
    "em": "Água nesse",
@@ -64,7 +65,8 @@
     }
    ],
    "_sujeito": true,
-   "_nota": 9
+   "_nota": 9,
+   "_choque": "contraste"
   },
   {
    "em": "E todo",
@@ -146,7 +148,8 @@
      "em": "A",
      "no_clipe": 10.4
     }
-   ]
+   ],
+   "_sujeito": true
   },
   {
    "em": "afunda",
@@ -176,7 +179,8 @@
      "em": "afunda",
      "no_clipe": 1.3
     }
-   ]
+   ],
+   "_sujeito": true
   },
   {
    "em": "O vapor",
@@ -196,7 +200,17 @@
    "_enquadramento": "AÇÃO: a nuvem de vapor subindo (centro = o vapor)",
    "foley": "cozinha",
    "som_original": false,
-   "revisao": "manual"
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "frying pan sizzling",
+     "em": "O",
+     "no_clipe": 8.5
+    }
+   ]
   },
   {
    "em": "e vira",
@@ -251,11 +265,11 @@
   },
   {
    "em": "Desliga",
-   "clipe": "pexels_41599028.mp4",
-   "inicio": 0.2,
+   "clipe": "pexels_5515634.mp4",
+   "inicio": 1.6,
    "alvo": [
-    0.25,
-    0.55
+    0.45,
+    0.35
    ],
    "zoom": [
     1.05,
@@ -263,7 +277,7 @@
    ],
    "_parte": "MEIO",
    "_sensacao": "curiosidade",
-   "_funcao": "a mão no botão do fogão",
+   "_funcao": "a mão desligando o botão",
    "_enquadramento": "AÇÃO: a mão girando o botão (centro = a mão)",
    "foley": "cozinha",
    "som_original": false,
@@ -271,7 +285,7 @@
   },
   {
    "em": "e tampa",
-   "clipe": "pexels_40801693.mp4",
+   "clipe": "tampa_recortada.mp4",
    "inicio": 0.0,
    "alvo": [
     0.5,
@@ -299,7 +313,8 @@
     }
    ],
    "marca_erro": "certo",
-   "marca_em": "tampa"
+   "marca_em": "tampa",
+   "_sujeito": true
   },
   {
    "em": "que sem",
@@ -323,7 +338,7 @@
   },
   {
    "em": "Cabeça",
-   "clipe": "pexels_40801691.mp4",
+   "clipe": "tampada_recortada.mp4",
    "inicio": 1.0,
    "alvo": [
     0.5,
@@ -339,7 +354,17 @@
    "_enquadramento": "AÇÃO: a tampa suada (centro = a tampa)",
    "foley": "cozinha",
    "som_original": false,
-   "revisao": "manual"
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
+     "db": -11,
+     "dur": 1.5,
+     "desc": "frying pan sizzling",
+     "em": "Cabeça",
+     "no_clipe": 1.2
+    }
+   ]
   },
   {
    "em": "igual",

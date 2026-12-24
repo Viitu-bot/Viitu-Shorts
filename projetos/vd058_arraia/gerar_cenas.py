@@ -27,7 +27,7 @@ def cena(em, clipe, ini, alvo, zoom, parte, sens, func, enq, sfx=None, sfx_t=0.3
 
 
 cenas = [
-    cena("Um bicho", N, 2.75, [0.48, 0.6], [1.82, 1.94], "GANCHO", "susto",
+    cena("Um bicho", N, 2.75, [0.48, 0.6], [1.8, 1.96], "GANCHO", "susto",
          "REAL (gancho): a arraia enorme encostando nos dois e a água explodindo", "AÇÃO: espuma e os dois em cima do bicho (centro = o choque)",
          sfx=SPLASH, sfx_t=0.1, _sujeito=True, _nota=9),
     cena("o Caçador", IRWIN, 0.0, [0.47, 0.45], [1.0, 1.14], "GANCHO", "perigo",

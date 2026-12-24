@@ -194,6 +194,17 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
             tipo = cfg.get("cta_tipo")
             if tipo not in ("pergunta", "elogio"):
                 erros.append("R0 CTA: marcar \"cta_tipo\": \"pergunta\" ou \"elogio\" no cenas.json (alternando vídeo a vídeo).")
+            elif cfg.get("video_anterior"):
+                # ORDEM DA AGENDA (24/12): o número da pasta nem sempre é a ordem de publicação (01/01 18h sai o vd057)
+                p_ant = RAIZ_PROJ / "projetos" / cfg["video_anterior"]
+                t_ant = None
+                if (p_ant / "cenas.json").exists():
+                    t_ant = json.loads((p_ant / "cenas.json").read_text(encoding="utf-8")).get("cta_tipo")
+                elif (p_ant / "roteiro.md").exists():
+                    m_ant = re.search(r"CTA-ponte = \*\*(\w+)\*\*", (p_ant / "roteiro.md").read_text(encoding="utf-8"))
+                    t_ant = m_ant.group(1).lower() if m_ant else None
+                if t_ant == tipo:
+                    erros.append(f"R0 CTA: mesmo tipo do vídeo anterior na agenda ({p_ant.name}: {tipo}); alternar pergunta/elogio.")
             else:
                 ant = sorted(x for x in (RAIZ_PROJ / "projetos").glob("vd*/cenas.json") if x.parent.name < pasta.name)
                 ant = [x for x in ant if json.loads(x.read_text(encoding="utf-8")).get("cta_tipo")
