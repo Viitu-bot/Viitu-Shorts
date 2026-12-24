@@ -92,6 +92,16 @@ const Chama: React.FC<{p: [number, number, number]; s?: number; f: number; rz?: 
   );
 };
 
+// mancha de fogo/fumaça: borda irregular e macia, desenhada uma vez
+const MANCHA = (() => {
+  const c = document.createElement('canvas'); c.width = c.height = 128;
+  const g = c.getContext('2d')!;
+  const bola = (x: number, y: number, r: number, a: number) => { const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(255,255,255,${a})`); q.addColorStop(0.55, `rgba(255,255,255,${a * 0.7})`); q.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = q; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); };
+  bola(64, 64, 46, 1);
+  for (let i = 0; i < 11; i++) { const a = (i / 11) * Math.PI * 2; bola(64 + Math.cos(a) * (28 + (i % 3) * 6), 64 + Math.sin(a) * (28 + ((i + 1) % 3) * 6), 17 + (i % 4) * 3, 0.85); }
+  return new THREE.CanvasTexture(c);
+})();
+
 export const BotijaoToy3D: React.FC<{fase: string; dur: number; eventos: Record<string, number>}> = ({fase, dur, eventos}) => {
   const f = useCurrentFrame();
   const {width, height, fps} = useVideoConfig();
@@ -276,12 +286,19 @@ export const BotijaoToy3D: React.FC<{fase: string; dur: number; eventos: Record<
                 const py = random(`gy${i}`) * 2.1 * enche + 0.08;
                 return <mesh key={i} position={[px + Math.sin(T * 1.3 + i) * 0.09, py, pz]}><sphereGeometry args={[0.12 + random(`gs${i}`) * 0.13, 12, 9]} /><meshStandardMaterial color="#cfe86a" emissive="#9fc420" emissiveIntensity={0.35} transparent opacity={0.17} depthWrite={false} /></mesh>;
               })}
-              {boom > 0 && Array.from({length: 110}, (_, i) => {
-                const a = random(`ex${i}`) * Math.PI * 2, b = (random(`ey${i}`) - 0.35) * 2.0, r = boom * (0.25 + random(`er${i}`) * 1.25);
+              {boom > 0 && Array.from({length: 70}, (_, i) => {
+                const a = random(`ex${i}`) * Math.PI * 2, b = (random(`ey${i}`) - 0.35) * 2.0, r = boom * (0.15 + random(`er${i}`) * 1.2);
                 const fora = random(`er${i}`);
-                const cor = fora > 0.82 ? '#5a4a44' : fora > 0.5 ? '#ff5a10' : fora > 0.22 ? '#ff9a1a' : '#ffd84a';
-                return <mesh key={i} position={[Math.cos(a) * r, 0.95 + b * boom * (1 - fora * 0.25) + Math.sin(T * 5 + i) * 0.03, Math.sin(a) * r * 0.55]}><sphereGeometry args={[(0.09 + random(`es${i}`) * 0.17) * (0.5 + boom * 0.7), 14, 10]} /><meshStandardMaterial color={cor} emissive={cor} emissiveIntensity={fora > 0.82 ? 0.05 : 0.6 * (1 - fora * 0.6)} roughness={1} /></mesh>;
+                const fumaca = fora > 0.74;
+                const cor = fumaca ? '#3a2a26' : fora > 0.45 ? '#ff5200' : fora > 0.2 ? '#ff9400' : '#ffd040';
+                const tam = (0.45 + random(`es${i}`) * 0.6) * (0.4 + boom * 0.8);
+                return (
+                  <sprite key={i} position={[Math.cos(a) * r, 0.95 + b * boom * (1 - fora * 0.2) + Math.sin(T * 6 + i) * 0.04, Math.sin(a) * r * 0.55]} scale={[tam, tam, 1]} renderOrder={fumaca ? 2 : 3}>
+                    <spriteMaterial map={MANCHA} color={cor} transparent opacity={fumaca ? 0.8 : 0.95} rotation={random(`eg${i}`) * 6.28} depthWrite={false} toneMapped={false} />
+                  </sprite>
+                );
               })}
+              {boom > 0 && <sprite position={[0, 1.0, 0.5]} scale={[1.9 * boom, 1.9 * boom, 1]} renderOrder={4}><spriteMaterial map={MANCHA} color="#fff1b0" transparent opacity={0.85 * Math.max(0.25, 1 - (f - x) / 40)} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} /></sprite>}
             </group>
           );
         })()}

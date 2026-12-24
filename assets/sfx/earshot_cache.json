@@ -2636,5 +2636,53 @@
    "a single mechanical keyboard key press",
    "a spacebar press"
   ]
+ },
+ "explosao_abafada.mp3|1797046659470237553|muffled explosion boom": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "an explosion",
+   "a deep cinematic boom"
+  ]
+ },
+ "gen_deep_distant_thunder_rumble_rolling.mp3|1797351204474256305|distant thunder rumble": {
+  "verdict": "weak",
+  "z": 2.0,
+  "parece": [
+   "a sub bass drop",
+   "a deep cinematic boom"
+  ]
+ },
+ "gen_a_sharp_close_lightning_strike_thunder_crack.mp3|1797351203249278481|lightning strike thunder crack": {
+  "verdict": "strong",
+  "z": 4.4,
+  "parece": [
+   "an explosion",
+   "fireworks exploding"
+  ]
+ },
+ "gen_single_crystal_glass_ting_bright_and_clear.mp3|1797046659474237554|a bright glass ting": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "a triangle hit",
+   "a glass ting"
+  ]
+ },
+ "gen_tiny_golden_bells_ringing_magical_shimmer.mp3|1797046659478237554|tiny bells ringing": {
+  "verdict": "weak",
+  "z": 2.4,
+  "parece": [
+   "coins dropping",
+   "a triangle hit"
+  ]
+ },
+ "gen_deep_distant_thunder_rumble_rolling.mp3|1797351204474256305|a deep cinematic boom": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "a sub bass drop",
+   "a deep cinematic boom"
+  ]
  }
 }

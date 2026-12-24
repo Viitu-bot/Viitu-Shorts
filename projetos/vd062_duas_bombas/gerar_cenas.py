@@ -4,7 +4,7 @@ from pathlib import Path
 F = "biblioteca_sfx/03_foley_textura/"; T = "biblioteca_sfx/02_transicoes_sutis/"
 BOOM = (F + "explosao_abafada.mp3", -9, 1.4, "muffled explosion boom")
 RAIO = (F + "gen_a_sharp_close_lightning_strike_thunder_crack.mp3", -9, 1.2, "lightning strike thunder crack")
-TROVAO = (F + "gen_deep_distant_thunder_rumble_rolling.mp3", -10, 1.6, "distant thunder rumble")
+TROVAO = (F + "gen_deep_distant_thunder_rumble_rolling.mp3", -10, 1.6, "a deep cinematic boom")
 PASSO = (F + "gen_footsteps_walking_on_gravel_between_railway_tracks.mp3", -11, 1.3, "footsteps on gravel")
 SINOS = (F + "gen_tiny_golden_bells_ringing_magical_shimmer.mp3", -12, 1.0, "tiny bells ringing")
 DING = (F + "gen_single_crystal_glass_ting_bright_and_clear.mp3", -11, 0.7, "a bright glass ting")
@@ -51,7 +51,7 @@ cenas = [
     tres("Sobreviveu", "velho", {"b1": "noventa"}, [sx(W), sx(DING, "b1")], "PAYOFF", "alívio",
          "3D: velhinho de 93 anos sorrindo sob a cerejeira; contador até 93", "AÇÃO: o velhinho sorrindo (centro = ele)",
          contador={"ate": 93, "em": "noventa", "ate_palavra": "três.", "sufixo": " ANOS"}),
-    tres("Sorte", "cta", {"b1": "você,", "b2": "Sorte"}, [sx(SINOS), sx(QW, "b1"), sx(DING, "b2")], "CTA", "identificação",
+    tres("Sorte", "cta", {"b1": "você,", "b2": "Sorte"}, [sx(W), sx(QW, "b1"), sx(DING, "b2")], "CTA", "identificação",
          "3D: o velhinho aponta pra quem assiste, trevos caindo; SORTE! → VOCÊ!", "AÇÃO: ele apontando (centro = ele)"),
     tres("Se não", "loop", {"b1": "inscreve,"}, [sx(PASSO), sx(W, "b1")], "FINAL", "suspense",
          "3D: antes de tudo — de costas na rua, ele se vira pra câmera (emenda no gancho)",

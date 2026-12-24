@@ -1,0 +1,528 @@
+{
+ "_versao": "v1 24/12: boneco do canal faz os dois (cordatoy3d) + montanha real (Pexels); CTA pergunta",
+ "formato": "recorde_historia",
+ "impacto_em": [
+  "Mas puxar"
+ ],
+ "destaques": [
+  "cortou",
+  "corda",
+  "perna",
+  "nevasca",
+  "ar",
+  "juntos",
+  "fenda",
+  "três",
+  "defendeu"
+ ],
+ "musica": "jogo_antigo/acao/derrote_o_mal_hydrogene.mp3",
+ "cta": {
+  "em": "Você cortava",
+  "texto": "💬 COMENTA AÍ"
+ },
+ "cta_tipo": "pergunta",
+ "video_anterior": "vd068",
+ "sujeito": {
+  "nome": "os dois alpinistas",
+  "tipo": "pessoa"
+ },
+ "excecao_dono": {
+  "teste_formatos": "F3 história de pessoa 20–25 s (dono 15/12)",
+  "gancho_3d": "BÍBLIA §0i item 2 (dono 15/12): sem imagem real livre dos alpinistas, o gancho já é com o personagem 3D (aplicado pelo Claude; avisado ao dono na entrega)"
+ },
+ "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
+ "creditos_descricao": "Apoio (Pexels): Alex Moliski, Juan Castelblanco. Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: \"Slay the Evil\", HydroGene (CC0). Sons: ElevenLabs. Fatos: Joe Simpson e Simon Yates, Siula Grande, 1985.",
+ "cenas": [
+  {
+   "em": "Esse",
+   "animacao": {
+    "nome": "cordatoy3d",
+    "fase": "gancho",
+    "eventos": {
+     "b1": "corda"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+      "db": -11,
+      "dur": 1.6,
+      "desc": "a strong gust of wind"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_an_axe_chopping_through_a_thick_rope.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "an axe chopping a rope",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "GANCHO",
+   "_sensacao": "susto",
+   "_funcao": "3D (gancho): o amigo pendurado no paredão, a lâmina na corda e ela arrebenta",
+   "_enquadramento": "AÇÃO: a corda na beirada (centro = a corda)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "contraste"
+  },
+  {
+   "em": "E você",
+   "animacao": {
+    "nome": "cordatoy3d",
+    "fase": "voce",
+    "eventos": {
+     "b1": "faria"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -11,
+      "dur": 0.7,
+      "desc": "a bright glass ting",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "identificação",
+   "_funcao": "3D: o boneco aponta pra quem assiste",
+   "_enquadramento": "AÇÃO: o rosto e o dedo (centro = o boneco)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "No Peru",
+   "animacao": {
+    "nome": "cordatoy3d",
+    "fase": "perna",
+    "eventos": {
+     "c2": "quebrou",
+     "b1": "perna"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+      "db": -11,
+      "dur": 1.6,
+      "desc": "a strong gust of wind"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_dry_bone_cracking_snap.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a dry crack snap",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "3D: os dois no cume (PERU, 1985); o de laranja escorrega e quebra a perna",
+   "_enquadramento": "AÇÃO: o tombo (centro = o de laranja)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "escorrega e quebra a perna"
+  },
+  {
+   "em": "Descia",
+   "animacao": {
+    "nome": "cordatoy3d",
+    "fase": "descida",
+    "eventos": {
+     "c2": "até",
+     "b1": "pendurado"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+      "db": -8,
+      "dur": 1.4,
+      "desc": "a thick rope pulled tight"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "c2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+      "db": -8,
+      "dur": 1.4,
+      "desc": "a thick rope pulled tight",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: desce pela beirada até ficar pendurado no ar (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: o amigo pendurado (centro = a corda)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "o amigo vai descendo até pendurar"
+  },
+  {
+   "em": "Mas puxar",
+   "animacao": {
+    "nome": "cordatoy3d",
+    "fase": "puxa",
+    "eventos": {
+     "b1": "dois"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+      "db": -8,
+      "dur": 1.4,
+      "desc": "a thick rope pulled tight",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "perigo",
+   "_funcao": "3D: o de preto escorrega para a beirada",
+   "_enquadramento": "AÇÃO: quem segura indo pro buraco (centro = o boneco)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "escorrega até a beirada"
+  },
+  {
+   "em": "Depois",
+   "animacao": {
+    "nome": "cordatoy3d",
+    "fase": "hora",
+    "eventos": {
+     "b1": "hora"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/tick.mp3",
+      "db": -9,
+      "dur": 0.5,
+      "desc": "a clock tick"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -11,
+      "dur": 0.7,
+      "desc": "a bright glass ting",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "PAYOFF",
+   "_sensacao": "angústia",
+   "_funcao": "3D: o relógio girando e o contador de minutos",
+   "_enquadramento": "AÇÃO: o relógio e a corda (centro = o relógio)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "contador": {
+    "ate": 90,
+    "em": "uma",
+    "ate_palavra": "meia,",
+    "sufixo": " MIN"
+   }
+  },
+  {
+   "em": "ele cortou",
+   "animacao": {
+    "nome": "cordatoy3d",
+    "fase": "corte",
+    "eventos": {
+     "b1": "cortou."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_an_axe_chopping_through_a_thick_rope.mp3",
+      "db": -8,
+      "dur": 0.9,
+      "desc": "an axe chopping a rope",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "PAYOFF",
+   "_sensacao": "choque",
+   "_funcao": "3D: close da lâmina e a corda arrebentando",
+   "_enquadramento": "AÇÃO: a corda (centro = o corte)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "O outro",
+   "animacao": {
+    "nome": "cordatoy3d",
+    "fase": "fenda",
+    "eventos": {
+     "b1": "fenda"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+      "db": -9,
+      "dur": 0.9,
+      "desc": "a heavy thud",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "PAYOFF",
+   "_sensacao": "medo",
+   "_funcao": "3D: cai no fundo da fenda de gelo",
+   "_enquadramento": "AÇÃO: o de laranja lá no fundo (centro = o boneco)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "e se",
+   "animacao": {
+    "nome": "cordatoy3d",
+    "fase": "rasteja",
+    "eventos": {
+     "b1": "dias"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+      "db": -11,
+      "dur": 1.6,
+      "desc": "a strong gust of wind"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -11,
+      "dur": 0.7,
+      "desc": "a bright glass ting",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "PAYOFF",
+   "_sensacao": "alívio",
+   "_funcao": "3D: se arrasta até a barraca, DIA 1, 2, 3",
+   "_enquadramento": "AÇÃO: o de laranja rastejando (centro = o boneco)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "acao_continua": "rasteja até a barraca"
+  },
+  {
+   "em": "E defendeu",
+   "animacao": {
+    "nome": "cordatoy3d",
+    "fase": "defende",
+    "eventos": {
+     "b1": "quem"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -11,
+      "dur": 0.7,
+      "desc": "a bright glass ting",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "PAYOFF",
+   "_sensacao": "ternura",
+   "_funcao": "3D: os dois juntos, tapinha no ombro: FEZ CERTO!",
+   "_enquadramento": "AÇÃO: o abraço (centro = os dois)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Você cortava",
+   "animacao": {
+    "nome": "cordatoy3d",
+    "fase": "cta",
+    "eventos": {
+     "b1": "Você",
+     "b2": "cortava?"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+      "db": -8,
+      "dur": 1.4,
+      "desc": "a thick rope pulled tight"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a metal click",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -11,
+      "dur": 0.7,
+      "desc": "a bright glass ting",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "CTA",
+   "_sensacao": "identificação",
+   "_funcao": "3D: corda na mão olhando pra câmera: CORTA? SEGURA?",
+   "_enquadramento": "AÇÃO: o boneco com a corda (centro = o boneco)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Comenta",
+   "clipe": "pexels_27952580.mp4",
+   "inicio": 2.0,
+   "alvo": [
+    0.45,
+    0.52
+   ],
+   "zoom": [
+    1.08,
+    1.3
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "curiosidade",
+   "_funcao": "a corda vermelha esticada num paredão de verdade",
+   "_enquadramento": "AÇÃO: o escalador e a corda (centro = a corda)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+     "db": -8,
+     "dur": 1.4,
+     "desc": "a thick rope pulled tight",
+     "em": "Comenta",
+     "no_clipe": 2.1
+    }
+   ]
+  },
+  {
+   "em": "lembrando",
+   "clipe": "pexels_29904835.mp4",
+   "inicio": 25.0,
+   "alvo": [
+    0.5,
+    0.47
+   ],
+   "zoom": [
+    1.2,
+    1.4
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "tensão",
+   "_funcao": "loop: escaladores pequenos num paredão dos Andes, emenda no gancho",
+   "_enquadramento": "AÇÃO: o paredão (centro = o escalador)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -11,
+     "dur": 1.6,
+     "desc": "a strong gust of wind",
+     "em": "lembrando",
+     "no_clipe": 25.1
+    }
+   ]
+  }
+ ]
+}

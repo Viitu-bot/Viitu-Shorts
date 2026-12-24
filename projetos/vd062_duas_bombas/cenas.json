@@ -120,7 +120,7 @@
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_deep_distant_thunder_rumble_rolling.mp3",
       "db": -10,
       "dur": 1.6,
-      "desc": "distant thunder rumble"
+      "desc": "a deep cinematic boom"
      },
      {
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3",
@@ -328,7 +328,7 @@
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_deep_distant_thunder_rumble_rolling.mp3",
       "db": -10,
       "dur": 1.6,
-      "desc": "distant thunder rumble",
+      "desc": "a deep cinematic boom",
       "evento": "b1"
      }
     ]
@@ -399,10 +399,10 @@
     },
     "sfx": [
      {
-      "arquivo": "biblioteca_sfx/03_foley_textura/gen_tiny_golden_bells_ringing_magical_shimmer.mp3",
-      "db": -12,
-      "dur": 1.0,
-      "desc": "tiny bells ringing"
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
      },
      {
       "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
