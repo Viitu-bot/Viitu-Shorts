@@ -132,7 +132,7 @@ export const CordaToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
       cam = [1.6 - f * 0.02, 4.6, 8.6 - f * 0.03]; alvo = [0, 0.5, 0];
       baloes.push({txt: 'PERU, 1985', f0: 2, f1: c2 - 1, s: [0.5, 0.16], cor: 'b', tam: 1.5});
     }
-    baloes.push({txt: 'CRAC!', f0: b, w: V(0.55, 1.55, 0.35), cor: 'v', tam: 1.6});
+    baloes.push({txt: 'CRAC!', f0: b, s: [0.72, 0.18], cor: 'v', tam: 1.6});
   } else if (fase === 'gancho' || fase === 'descida' || fase === 'puxa' || fase === 'hora') {
     ceu = 'linear-gradient(180deg,#4a5d78 0%,#b3c3d4 85%)'; nevoa = '#93a5bb'; nevasca = 1;
     const desce = fase === 'descida' ? interpolate(f, [0, e('b1', Math.round(dur * 0.7))], [0.12, 1], suave) : 1;
@@ -188,9 +188,9 @@ export const CordaToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     laranja.pose = {'LeftArm': [-2.3 - passo * 0.5, 0, 0.35], 'RightArm': [-2.3 + passo * 0.5, 0, -0.35], 'LeftForeArm': [0, 0.4, 0], 'RightForeArm': [0, -0.4, 0], 'LeftUpLeg': [-0.35 * Math.max(0, passo), 0, 0.15], 'LeftLeg ': [0.8 * Math.max(0, passo), 0, 0], 'RightUpLeg': [0.05, 0, -0.2], 'RightLeg ': [0.25, 0, -0.35], 'Head': [-1.05, 0, 0]};
     cam = [balanco * 4, 1.6, 6.9 - k * 0.5]; alvo = [0, 0.45, 0];
     const b = e('b1', Math.round(dur * 0.55));
-    baloes.push({txt: 'DIA 1', f0: 2, f1: Math.round(b / 2) - 1, w: V(0.5, 1.45, 0), cor: 'b', tam: 1.4});
-    baloes.push({txt: 'DIA 2', f0: Math.round(b / 2), f1: b - 1, w: V(0.25, 1.45, 0), cor: 'b', tam: 1.4});
-    baloes.push({txt: 'DIA 3!', f0: b, w: V(0, 1.55, 0), cor: 'g', tam: 1.65});
+    baloes.push({txt: 'DIA 1', f0: 2, f1: Math.round(b / 2) - 5, s: [0.7, 0.17], cor: 'b', tam: 1.4});
+    baloes.push({txt: 'DIA 2', f0: Math.round(b / 2), f1: b - 5, s: [0.6, 0.17], cor: 'b', tam: 1.4});
+    baloes.push({txt: 'DIA 3!', f0: b, s: [0.5, 0.16], cor: 'g', tam: 1.65});
   } else if (fase === 'defende') {
     ceu = 'linear-gradient(180deg,#6fa8dd 0%,#ffe9cc 85%)'; nevasca = 0.2;
     const b = e('b1', 16);
