@@ -13,7 +13,7 @@ ROSTO = "pexels_7489506.mp4"             # dormindo com o celular do lado do ros
 DEBAIXO = "pexels_10473647.mp4"          # celular debaixo do travesseiro
 CARGA = "pexels_4820379.mp4"             # mão ligando o carregador no celular
 COBERTA = "pexels_7986973.mp4"           # celular debaixo do cobertor
-FORNO = "pexels_10387411.mp4"            # a luz presa dentro do pano (o "forninho")
+FORNO = "pexels_7986972.mp4"             # pessoa enfiada no cobertor (o "forninho")
 PRONTO = "pexels_8946457.mp4"            # celular em cima do lençol
 MESA = "pexels_5083547.mp4"              # celular na mesa
 LONGE = "pexels_7593905.mp4"             # celular no criado-mudo, longe da cama
@@ -45,8 +45,8 @@ cenas = [
     cena("e o", COBERTA, 0.5, [0.45, 0.5], [1.0, 1.14], "INÍCIO", "aflição",
          "o cobertor em volta do celular", "AÇÃO: o rosto e a tela debaixo do pano (centro = o rosto)",
          sfx=PANO, sfx_t=0.4, _sujeito=True),
-    cena("Vira um", FORNO, 2.0, [0.5, 0.55], [1.0, 1.15], "INÍCIO", "espanto",
-         "o forninho de pano: a luz presa lá dentro", "AÇÃO: a cabaninha acesa (centro = a luz)",
+    cena("Vira um", FORNO, 0.5, [0.5, 0.55], [1.0, 1.15], "INÍCIO", "espanto",
+         "o forninho de pano: tudo fechado lá dentro", "AÇÃO: a pessoa dentro do cobertor (centro = o rosto)",
          sfx=PANO, sfx_t=0.2),
     cena("Mas tem", D, 105.0, [0.5, 0.45], [1.15, 1.35], "MEIO", "perigo",
          "REAL: a fumaça estourando do celular", "AÇÃO: a nuvem de fumaça (centro = o celular)",
@@ -64,7 +64,7 @@ cenas = [
          suave_ok="quarto com foco suave no fundo", _sujeito=True),
     cena("E o", CAMA, 4.0, [0.62, 0.55], [1.0, 1.15], "CTA", "identificação",
          "quem assiste na cama, com o celular", "AÇÃO: a pessoa e o celular (centro = o celular)", _sujeito=True),
-    cena("na cama", PRONTO, 26.0, [0.42, 0.55], [1.0, 1.16], "CTA", "alívio",
+    cena("na cama", PRONTO, 0.0, [0.42, 0.55], [1.0, 1.16], "CTA", "alívio",
          "o celular largado em cima da cama (a pergunta: cama ou mesa?)", "AÇÃO: o celular no lençol (centro = o celular)", _sujeito=True),
     cena("Comenta", D, 98.5, [0.55, 0.55], [1.2, 1.45], "FINAL", "tensão",
          "loop: o bombeiro cutuca o celular, e ele vai soltar fumaça", "AÇÃO: a ferramenta no celular (centro = o celular)",

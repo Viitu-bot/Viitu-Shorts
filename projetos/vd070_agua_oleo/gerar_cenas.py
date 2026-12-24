@@ -5,7 +5,7 @@ F = "biblioteca_sfx/03_foley_textura/"
 FOGO = (F + "gen_flames_igniting_with_a_sudden_fire_whoosh.mp3", -7, 1.5, "fire whoosh flames igniting")
 CHIA = (F + "gen_meat_sizzling_in_a_frying_pan.mp3", -11, 1.5, "frying pan sizzling")
 PANELA = (F + "gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3", -13, 0.8, "metal pans clinking")
-AGUA = (F + "water_drip.mp3", -10, 1.0, "water dripping")
+AGUA = (F + "water_drip.mp3", -10, 1.0, "pouring water")
 BRASA = (F + "gen_fire_crackling_and_roaring_inside_a_room.mp3", -12, 1.8, "fire crackling")
 
 DOD = "dvids_770021_bombeiros.mp4"          # demonstração dos bombeiros (DoD, domínio público)
@@ -24,7 +24,7 @@ COBERTA = "pixabay_38538.mp4"
 
 def cena(em, clipe, ini, alvo, zoom, parte, sens, func, enq, sfx=None, sfx_t=0.3, **kw):
     d = {"em": em, "clipe": clipe, "inicio": ini, "alvo": alvo, "zoom": zoom, "_parte": parte, "_sensacao": sens,
-         "_funcao": func, "_enquadramento": enq, "foley": "cozinha", "som_original": False, "revisao": "manual"}
+         "_funcao": func, "_enquadramento": enq, "foley": "vento_calmo", "som_original": False, "revisao": "manual"}
     if sfx:
         d["sfx_cena"] = [{"arquivo": sfx[0], "db": sfx[1], "dur": sfx[2], "desc": sfx[3], "em": em.split()[0],
                           "no_clipe": round(ini + sfx_t, 2)}]
@@ -33,24 +33,24 @@ def cena(em, clipe, ini, alvo, zoom, parte, sens, func, enq, sfx=None, sfx_t=0.3
 
 
 cenas = [
-    cena("Água nesse", DOD, 61.7, [0.68, 0.45], [1.0, 1.12], "GANCHO", "susto",
+    cena("Água nesse", DOD, 61.7, [0.6, 0.45], [1.0, 1.12], "GANCHO", "susto",
          "REAL (gancho): a água bate no óleo e sobe a bola de fogo", "AÇÃO: a bola de fogo (centro = o fogo)",
-         sfx=FOGO, sfx_t=0.1, _sujeito=True, _nota=9, _choque="contraste"),
+         sfx=FOGO, sfx_t=0.1, _sujeito=True, _nota=9, _choque="contraste", foco=[0.64, 0.5]),
     cena("E todo", PIA, 0.5, [0.55, 0.5], [1.0, 1.14], "INÍCIO", "identificação",
          "a pessoa indo pra pia (o reflexo de todo mundo)", "AÇÃO: a pessoa na pia (centro = a pessoa)"),
     cena("enche um", COPO, 4.9, [0.35, 0.6], [1.05, 1.2], "INÍCIO", "curiosidade",
          "o copo enchendo na torneira (o jeito errado)", "AÇÃO: o copo enchendo (centro = o copo)",
          sfx=AGUA, sfx_t=0.1, marca_erro="x", marca_em="copo"),
-    cena("A água", OLEO, 10.2, [0.5, 0.6], [1.05, 1.2], "INÍCIO", "aflição",
+    cena("A água", OLEO, 10.2, [0.5, 0.45], [1.22, 1.36], "INÍCIO", "aflição",
          "o óleo na panela, o líquido caindo", "AÇÃO: o fio caindo no óleo (centro = a panela)", sfx=CHIA, sfx_t=0.2, _sujeito=True),
     cena("afunda", FRITA, 1.0, [0.45, 0.5], [1.0, 1.18], "INÍCIO", "perigo",
          "óleo fervendo com força (o que a água vira lá embaixo)", "AÇÃO: as bolhas estourando (centro = o óleo)",
          sfx=CHIA, sfx_t=0.3, _sujeito=True),
-    cena("O vapor", VAPOR, 8.0, [0.45, 0.45], [1.0, 1.15], "INÍCIO", "espanto",
+    cena("O vapor", VAPOR, 8.0, [0.45, 0.3], [1.36, 1.5], "INÍCIO", "espanto",
          "o vapor estufando da panela", "AÇÃO: a nuvem de vapor subindo (centro = o vapor)", sfx=CHIA, sfx_t=0.5),
-    cena("e vira", DOD, 40.0, [0.66, 0.45], [1.0, 1.14], "INÍCIO", "susto",
+    cena("e vira", DOD, 40.0, [0.62, 0.45], [1.0, 1.14], "INÍCIO", "susto",
          "REAL: o lança-chamas de cozinha, outro teste dos bombeiros", "AÇÃO: a labareda gigante (centro = o fogo)",
-         sfx=FOGO, sfx_t=0.1, _sujeito=True),
+         sfx=FOGO, sfx_t=0.1, _sujeito=True, foco=[0.675, 0.5]),
     cena("Mas dá", CALMA, 1.0, [0.45, 0.55], [1.0, 1.12], "MEIO", "alívio",
          "cozinha calma: existe saída", "AÇÃO: a pessoa tranquila no fogão (centro = a pessoa)"),
     cena("Desliga", BOTAO, 1.6, [0.45, 0.35], [1.05, 1.2], "MEIO", "curiosidade",
@@ -64,9 +64,9 @@ cenas = [
          "panela tampada, tudo sob controle", "AÇÃO: a tampa suada (centro = a tampa)", sfx=CHIA, sfx_t=0.2),
     cena("igual", COBERTA, 6.0, [0.5, 0.55], [1.0, 1.14], "CTA", "identificação",
          "REAL (prova na tela): a panela coberta com o vapor preso", "AÇÃO: a panela coberta (centro = a panela)"),
-    cena("Se não", DOD, 56.5, [0.47, 0.55], [1.1, 1.3], "FINAL", "tensão",
+    cena("Se não", DOD, 59.0, [0.4, 0.55], [1.0, 1.12], "FINAL", "tensão",
          "loop: a panela pegando fogo, o bombeiro vai jogar a água", "AÇÃO: o foguinho na panela (centro = a panela)",
-         sfx=BRASA, sfx_t=0.2, _sujeito=True),
+         sfx=BRASA, sfx_t=0.2, _sujeito=True, foco=[0.354, 0.5]),
 ]
 
 cfg = {

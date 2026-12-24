@@ -1,0 +1,27 @@
+# Decupagem vd070_agua_oleo — formato erro_perigo — música jogo_antigo/acao/fase3_subspaceaudio.mp3
+1. 0.0-2.6s [GANCHO] "Água nesse" — dvids_770021_bombeiros.mp4 @61.7s — REAL (gancho): a água bate no óleo e sobe a bola de fogo — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @61.8s']
+2. 2.6-4.4s [INÍCIO] "E todo" — pixabay_143162.mp4 @0.5s — a pessoa indo pra pia (o reflexo de todo mundo) — sons: []
+3. 4.4-5.8s [INÍCIO] "enche um" — pixabay_109879.mp4 @4.9s — o copo enchendo na torneira (o jeito errado) — sons: ['water_drip.mp3 @5.0s']
+4. 5.8-7.2s [INÍCIO] "A água" — pexels_6822617.mp4 @10.2s — o óleo na panela, o líquido caindo — sons: ['gen_meat_sizzling_in_a_frying_pan.mp3 @10.4s']
+5. 7.2-9.7s [INÍCIO] "afunda" — pixabay_7271.mp4 @1.0s — óleo fervendo com força (o que a água vira lá embaixo) — sons: ['gen_meat_sizzling_in_a_frying_pan.mp3 @1.3s']
+6. 9.7-11.3s [INÍCIO] "O vapor" — pixabay_267.mp4 @8.0s — o vapor estufando da panela — sons: ['gen_meat_sizzling_in_a_frying_pan.mp3 @8.5s']
+7. 11.3-13.3s [INÍCIO] "e vira" — dvids_770021_bombeiros.mp4 @40.0s — REAL: o lança-chamas de cozinha, outro teste dos bombeiros — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @40.1s']
+8. 13.3-14.7s [MEIO] "Mas dá" — pexels_7653023.mp4 @1.0s — cozinha calma: existe saída — sons: []
+9. 14.7-15.6s [MEIO] "Desliga" — pexels_5515634.mp4 @1.6s — a mão desligando o botão — sons: []
+10. 15.6-16.6s [MEIO] "e tampa" — tampa_recortada.mp4 @0.0s — a mão com a tampa na panela — sons: ['gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3 @0.1s']
+11. 16.6-18.2s [MEIO] "que sem" — pexels_8674550.mp4 @0.3s — a chama abafada some na hora (sem ar o fogo morre) — sons: []
+12. 18.2-19.7s [CTA] "Cabeça" — tampada_recortada.mp4 @1.0s — panela tampada, tudo sob controle — sons: ['gen_meat_sizzling_in_a_frying_pan.mp3 @1.2s']
+13. 19.7-21.0s [CTA] "igual" — pixabay_38538.mp4 @6.0s — REAL (prova na tela): a panela coberta com o vapor preso — sons: []
+14. 21.0-23.2s [FINAL] "Se não" — dvids_770021_bombeiros.mp4 @59.0s — loop: a panela pegando fogo, o bombeiro vai jogar a água — sons: ['gen_fire_crackling_and_roaring_inside_a_room.mp3 @59.2s']
+
+## OUVIDO (earshot)
+✅ cena 1: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
+✅ cena 3: water_drip.mp3 — pedido "pouring water" → strong (z 3.6)
+✅ cena 4: gen_meat_sizzling_in_a_frying_pan.mp3 — pedido "frying pan sizzling" → strong (z 4.7)
+✅ cena 5: gen_meat_sizzling_in_a_frying_pan.mp3 — pedido "frying pan sizzling" → strong (z 4.7)
+✅ cena 6: gen_meat_sizzling_in_a_frying_pan.mp3 — pedido "frying pan sizzling" → strong (z 4.7)
+✅ cena 7: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
+✅ cena 10: gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3 — pedido "metal pans clinking" → strong (z 4.8)
+✅ cena 12: gen_meat_sizzling_in_a_frying_pan.mp3 — pedido "frying pan sizzling" → strong (z 4.7)
+✅ cena 14: gen_fire_crackling_and_roaring_inside_a_room.mp3 — pedido "fire crackling" → strong (z 4.5)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

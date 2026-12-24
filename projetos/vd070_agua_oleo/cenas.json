@@ -40,7 +40,7 @@
    "clipe": "dvids_770021_bombeiros.mp4",
    "inicio": 61.7,
    "alvo": [
-    0.68,
+    0.6,
     0.45
    ],
    "zoom": [
@@ -51,7 +51,7 @@
    "_sensacao": "susto",
    "_funcao": "REAL (gancho): a água bate no óleo e sobe a bola de fogo",
    "_enquadramento": "AÇÃO: a bola de fogo (centro = o fogo)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
@@ -66,7 +66,11 @@
    ],
    "_sujeito": true,
    "_nota": 9,
-   "_choque": "contraste"
+   "_choque": "contraste",
+   "foco": [
+    0.64,
+    0.5
+   ]
   },
   {
    "em": "E todo",
@@ -84,7 +88,7 @@
    "_sensacao": "identificação",
    "_funcao": "a pessoa indo pra pia (o reflexo de todo mundo)",
    "_enquadramento": "AÇÃO: a pessoa na pia (centro = a pessoa)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual"
   },
@@ -104,7 +108,7 @@
    "_sensacao": "curiosidade",
    "_funcao": "o copo enchendo na torneira (o jeito errado)",
    "_enquadramento": "AÇÃO: o copo enchendo (centro = o copo)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
@@ -112,7 +116,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/water_drip.mp3",
      "db": -10,
      "dur": 1.0,
-     "desc": "water dripping",
+     "desc": "pouring water",
      "em": "enche",
      "no_clipe": 5.0
     }
@@ -126,17 +130,17 @@
    "inicio": 10.2,
    "alvo": [
     0.5,
-    0.6
+    0.45
    ],
    "zoom": [
-    1.05,
-    1.2
+    1.22,
+    1.36
    ],
    "_parte": "INÍCIO",
    "_sensacao": "aflição",
    "_funcao": "o óleo na panela, o líquido caindo",
    "_enquadramento": "AÇÃO: o fio caindo no óleo (centro = a panela)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
@@ -167,7 +171,7 @@
    "_sensacao": "perigo",
    "_funcao": "óleo fervendo com força (o que a água vira lá embaixo)",
    "_enquadramento": "AÇÃO: as bolhas estourando (centro = o óleo)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
@@ -188,17 +192,17 @@
    "inicio": 8.0,
    "alvo": [
     0.45,
-    0.45
+    0.3
    ],
    "zoom": [
-    1.0,
-    1.15
+    1.36,
+    1.5
    ],
    "_parte": "INÍCIO",
    "_sensacao": "espanto",
    "_funcao": "o vapor estufando da panela",
    "_enquadramento": "AÇÃO: a nuvem de vapor subindo (centro = o vapor)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
@@ -217,7 +221,7 @@
    "clipe": "dvids_770021_bombeiros.mp4",
    "inicio": 40.0,
    "alvo": [
-    0.66,
+    0.62,
     0.45
    ],
    "zoom": [
@@ -228,7 +232,7 @@
    "_sensacao": "susto",
    "_funcao": "REAL: o lança-chamas de cozinha, outro teste dos bombeiros",
    "_enquadramento": "AÇÃO: a labareda gigante (centro = o fogo)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
@@ -241,7 +245,11 @@
      "no_clipe": 40.1
     }
    ],
-   "_sujeito": true
+   "_sujeito": true,
+   "foco": [
+    0.675,
+    0.5
+   ]
   },
   {
    "em": "Mas dá",
@@ -259,7 +267,7 @@
    "_sensacao": "alívio",
    "_funcao": "cozinha calma: existe saída",
    "_enquadramento": "AÇÃO: a pessoa tranquila no fogão (centro = a pessoa)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual"
   },
@@ -279,7 +287,7 @@
    "_sensacao": "curiosidade",
    "_funcao": "a mão desligando o botão",
    "_enquadramento": "AÇÃO: a mão girando o botão (centro = a mão)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual"
   },
@@ -299,7 +307,7 @@
    "_sensacao": "alívio",
    "_funcao": "a mão com a tampa na panela",
    "_enquadramento": "AÇÃO: a tampa e a mão (centro = a tampa)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
@@ -332,7 +340,7 @@
    "_sensacao": "espanto",
    "_funcao": "a chama abafada some na hora (sem ar o fogo morre)",
    "_enquadramento": "AÇÃO: o abafador cobrindo a chama (centro = a chama)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual"
   },
@@ -352,7 +360,7 @@
    "_sensacao": "alívio",
    "_funcao": "panela tampada, tudo sob controle",
    "_enquadramento": "AÇÃO: a tampa suada (centro = a tampa)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
@@ -382,27 +390,27 @@
    "_sensacao": "identificação",
    "_funcao": "REAL (prova na tela): a panela coberta com o vapor preso",
    "_enquadramento": "AÇÃO: a panela coberta (centro = a panela)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual"
   },
   {
    "em": "Se não",
    "clipe": "dvids_770021_bombeiros.mp4",
-   "inicio": 56.5,
+   "inicio": 59.0,
    "alvo": [
-    0.47,
+    0.4,
     0.55
    ],
    "zoom": [
-    1.1,
-    1.3
+    1.0,
+    1.12
    ],
    "_parte": "FINAL",
    "_sensacao": "tensão",
    "_funcao": "loop: a panela pegando fogo, o bombeiro vai jogar a água",
    "_enquadramento": "AÇÃO: o foguinho na panela (centro = a panela)",
-   "foley": "cozinha",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
@@ -412,10 +420,14 @@
      "dur": 1.8,
      "desc": "fire crackling",
      "em": "Se",
-     "no_clipe": 56.7
+     "no_clipe": 59.2
     }
    ],
-   "_sujeito": true
+   "_sujeito": true,
+   "foco": [
+    0.354,
+    0.5
+   ]
   }
  ]
 }

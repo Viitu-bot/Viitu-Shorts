@@ -2550,5 +2550,51 @@
    "a rubber stretch",
    "a zipper"
   ]
+ },
+ "gen_flames_igniting_with_a_sudden_fire_whoosh.mp3|1797351206111870067|fire whoosh flames igniting": {
+  "verdict": "strong",
+  "z": 5.8,
+  "parece": [
+   "a match being struck",
+   "a crackling fire"
+  ]
+ },
+ "gen_meat_sizzling_in_a_frying_pan.mp3|1797185928454310871|frying pan sizzling": {
+  "verdict": "strong",
+  "z": 4.7,
+  "parece": [
+   "a spray can hissing",
+   "coins dropping"
+  ]
+ },
+ "gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3|1797186648364318815|metal pans clinking": {
+  "verdict": "strong",
+  "z": 4.8,
+  "parece": [
+   "a metal scrape",
+   "ice cubes in a glass"
+  ]
+ },
+ "describe|cozinha.mp3|1797046659450219040": {
+  "top": [
+   [
+    "a microwave beep",
+    3.4
+   ],
+   [
+    "glass clinking",
+    2.7
+   ],
+   [
+    "a printer printing",
+    2.5
+   ]
+  ],
+  "audioset": [
+   [
+    "Cutlery, silverware",
+    0.06
+   ]
+  ]
  }
 }
