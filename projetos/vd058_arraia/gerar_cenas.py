@@ -27,7 +27,7 @@ def cena(em, clipe, ini, alvo, zoom, parte, sens, func, enq, sfx=None, sfx_t=0.3
 
 
 cenas = [
-    cena("Um bicho", N, 2.75, [0.48, 0.6], [1.7, 1.85], "GANCHO", "susto",
+    cena("Um bicho", N, 2.75, [0.48, 0.6], [1.82, 1.94], "GANCHO", "susto",
          "REAL (gancho): a arraia enorme encostando nos dois e a água explodindo", "AÇÃO: espuma e os dois em cima do bicho (centro = o choque)",
          sfx=SPLASH, sfx_t=0.1, _sujeito=True, _nota=9),
     cena("o Caçador", IRWIN, 0.0, [0.47, 0.45], [1.0, 1.14], "GANCHO", "perigo",
@@ -38,9 +38,9 @@ cenas = [
     cena("tapete", D, 1.3, [0.66, 0.45], [1.45, 1.7], "INÍCIO", "aflição",
          "REAL: de perto, o tapete com ferrão chega no pé e encosta", "AÇÃO: a arraia tocando os dois (centro = o encontro)",
          sfx=SWELL, sfx_t=0.4, _sujeito=True, suave_ok="água lisa vista do drone: não é desfoque"),
-    cena("Não é", PERTO, 1.0, [0.5, 0.55], [1.0, 1.12], "INÍCIO", "alívio",
+    cena("Não é", PERTO, 1.0, [0.68, 0.55], [1.0, 1.12], "INÍCIO", "alívio",
          "APOIO: arraia calma parada perto da areia (ela não está atacando)", "AÇÃO: o corpo da arraia balançando devagar (centro = a arraia)"),
-    cena("arraia usa", PINTADA, 0.5, [0.3, 0.55], [1.0, 1.15], "INÍCIO", "curiosidade",
+    cena("arraia usa", PINTADA, 0.5, [0.42, 0.55], [1.0, 1.15], "INÍCIO", "curiosidade",
          "APOIO: o rabo comprido na areia, o ferrão é a defesa", "AÇÃO: o rabo esticado (centro = o rabo)"),
     cena("Mas pisa", N, 6.2, [0.5, 0.47], [1.3, 1.5], "MEIO", "perigo",
          "REAL: os dois pisando e tropeçando em cima, espuma e areia", "AÇÃO: pernas e espuma (centro = os dois)",

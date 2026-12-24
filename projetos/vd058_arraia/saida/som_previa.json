@@ -6,8 +6,8 @@
    "ok": true
   },
   "musica_respira_db": {
-   "valor": 2.1,
-   "ok": false
+   "valor": 3.3,
+   "ok": true
   },
   "efeitos_acao_audiveis": {
    "valor": "10/12",
@@ -28,7 +28,7 @@
    "ok": true
   },
   "ambiencia_sob_voz_db": {
-   "valor": -25.0,
+   "valor": -25.1,
    "ok": true
   }
  }
