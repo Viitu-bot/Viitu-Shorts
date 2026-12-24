@@ -2,9 +2,9 @@ import json
 from pathlib import Path
 
 S = "biblioteca_sfx/03_foley_textura/"
-BOTA = (S + "gen_boots_stepping_on_a_metal_grate_walkway.mp3", -9, 1.2, "boots on metal walkway")
+BOTA = (S + "gen_soldiers_marching_in_step.mp3", -9, 1.8, "soldiers marching")
 RANGE = (S + "gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3", -10, 1.4, "metal bridge creaking")
-CABO = (S + "gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3", -8, 1.2, "metal cable snapping")
+CABO = (S + "gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3", -8, 1.2, "a loud metallic clang")
 AGUA = (S + "gen_heavy_water_slamming_into_ground_deep_rumble_and_c.mp3", -8, 1.3, "heavy water crash")
 APITO = (S + "gen_a_police_whistle_blowing_two_sharp_blasts.mp3", -12, 0.9, "police whistle blowing")
 CASCALHO = (S + "gen_footsteps_walking_on_gravel_between_railway_tracks.mp3", -11, 1.2, "footsteps on gravel")

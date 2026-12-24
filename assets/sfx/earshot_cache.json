@@ -2684,5 +2684,53 @@
    "a sub bass drop",
    "a deep cinematic boom"
   ]
+ },
+ "gen_boots_stepping_on_a_metal_grate_walkway.mp3|1797805392341138137|boots on metal walkway": {
+  "verdict": "no match",
+  "z": 0.9,
+  "parece": [
+   "footsteps on wood",
+   "a wooden knock"
+  ]
+ },
+ "gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3|1797805391174574944|metal bridge creaking": {
+  "verdict": "strong",
+  "z": 3.8,
+  "parece": [
+   "a metal scrape",
+   "a snare roll"
+  ]
+ },
+ "gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3|1797809124002708440|crowd chattering outdoors": {
+  "verdict": "plausible",
+  "z": 2.9,
+  "parece": [
+   "a crowd cheering",
+   "a man shouting"
+  ]
+ },
+ "gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3|1797646210136708500|metal cable snapping": {
+  "verdict": "no match",
+  "z": 2.0,
+  "parece": [
+   "a triangle hit",
+   "a metallic clang"
+  ]
+ },
+ "gen_heavy_water_slamming_into_ground_deep_rumble_and_c.mp3|1797046659474237554|heavy water crash": {
+  "verdict": "strong",
+  "z": 3.8,
+  "parece": [
+   "bubbles underwater",
+   "a punchy impact hit"
+  ]
+ },
+ "gen_a_police_whistle_blowing_two_sharp_blasts.mp3|1797806475250357485|police whistle blowing": {
+  "verdict": "strong",
+  "z": 4.0,
+  "parece": [
+   "a kettle whistling",
+   "a balloon squeak"
+  ]
  }
 }

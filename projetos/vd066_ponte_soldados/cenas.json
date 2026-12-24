@@ -61,10 +61,10 @@
    ],
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_boots_stepping_on_a_metal_grate_walkway.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3",
      "db": -9,
-     "dur": 1.2,
-     "desc": "boots on metal walkway",
+     "dur": 1.8,
+     "desc": "soldiers marching",
      "em": "Marchando",
      "no_clipe": 1.0
     }
@@ -303,10 +303,10 @@
    ],
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_boots_stepping_on_a_metal_grate_walkway.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3",
      "db": -9,
-     "dur": 1.2,
-     "desc": "boots on metal walkway",
+     "dur": 1.8,
+     "desc": "soldiers marching",
      "em": "cruzaram",
      "no_clipe": 1.3
     }
@@ -437,7 +437,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3",
      "db": -8,
      "dur": 1.2,
-     "desc": "metal cable snapping",
+     "desc": "a loud metallic clang",
      "em": "Um",
      "no_clipe": 2.8
     }
@@ -590,10 +590,10 @@
    ],
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_boots_stepping_on_a_metal_grate_walkway.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3",
      "db": -9,
-     "dur": 1.2,
-     "desc": "boots on metal walkway",
+     "dur": 1.8,
+     "desc": "soldiers marching",
      "em": "Setenta",
      "no_clipe": 5.0
     }
@@ -952,10 +952,10 @@
    ],
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_boots_stepping_on_a_metal_grate_walkway.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3",
      "db": -9,
-     "dur": 1.2,
-     "desc": "boots on metal walkway",
+     "dur": 1.8,
+     "desc": "soldiers marching",
      "em": "e",
      "no_clipe": 4.0
     }
