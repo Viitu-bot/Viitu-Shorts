@@ -16,27 +16,21 @@ description: Pesquisa e recomenda 3 temas de vídeo para o Viitu Shorts com núm
 
 > **GANCHO FORTE (dono 03/12 — dados do Studio, `dados/studio_diagnostico_2026-12-03.md`):** o alcance do Short é decidido pelo 1º quadro + 1ª frase no teste do Feed, não só pela retenção (cadeira 63% ficaram → 28,9 mil views; canhão 70,6% → 1,8 mil). Nenhum vídeo chegou à meta de 78%. Todo tema recomendado ganha, junto da nota 0–12, o **TESTE DO GANCHO** (precisa de 4 "sim" de 5): (1) o 1º quadro mostra um OBJETO/trabalho que qualquer brasileiro reconhece (cadeira, porta, moto, caminhão), não coisa técnica distante; (2) o 1º quadro tem ação, perigo ou absurdo SEM áudio; (3) a 1ª frase é afirmação de risco/absurdo com ≤ 8 palavras ("feito pra explodir", "sem paraquedas", "tranca melhor que a chave"); (4) quem não sabe nada do assunto sente medo ou espanto em 2 s; (5) a explicação não cabe no 1º quadro (a lacuna fica aberta). Cada tema mostra o gancho proposto (frase + quadro 0). Dados do Studio 03/12: gancho que DESCREVE uma estrutura parada («Isso é um navio…», «Repara nas rodas…», «Essa estrada passa…») fica com 43–59% e o que põe uma PESSOA/bicho em risco ou reação («devia ser um acidente fatal», «arriscou tudo», «feito pra explodir») fica com 77–81%: o gancho tem que ter CONSEQUÊNCIA PARA ALGUÉM nos 2 primeiros segundos. Carro/caminhão foi o pior assunto (mediana 1,3 mil, n=3): só 1 vídeo-teste. Gancho e loop sempre em clipe REAL (nunca IA). Postagem: só 06:00 até 31/12 — o teste é de gancho (1 variável por vez); a partir de 01/01/2027 são 2 por dia (BÍBLIA §0h).
 
-> **RADAR DO BRASIL PRIMEIRO (dono 01/12: "já pesquisar sabendo do que está sendo mais falado/pesquisado, tipo avião, e
-> recomendar com a maneira que a gente já faz: conteúdo gringo do mesmo nível ainda não postado no Brasil").** Antes de
-> escolher os 3 temas, montar a lista de ASSUNTOS QUENTES no Brasil e cruzar com os gringos validados:
-> 0. **BUSCA DO YOUTUBE BR (dono 01/12, o ponto principal):** `python3 -m viitu.buscas_yt` → as perguntas de curiosidade
->    que o Brasil MAIS digita agora na busca do YouTube (autocompletar, posição 1 = mais buscada) e
->    `python3 -m viitu.buscas_yt <assunto> …` → nota de busca 0–100 de cada candidato + as buscas reais. O tema escolhido
->    casa com uma BUSCA REAL (ex.: "como funciona a fita métrica"), e o TÍTULO e a descrição usam essa frase exata
->    (foi assim que o vd018 apareceu para quem buscou "avião"). **A busca SOMA, não substitui (dono 01/12):** o tema
->    continua tendo que passar em TUDO o que já define um bom tema (clima/pulo do gato, tipo sem repetir o anterior,
->    prova gringa com views da API, nota ≥ 9, lacuna ou ângulo em PT-BR, imagem); entre os aprovados, preferir os que
->    casam com o que o Brasil está buscando. Não é para repetir o assunto do último viral.
-> 1. `python3 -m viitu.tendencias` (Google Trends "em alta agora" BR, RSS — funciona na nuvem; o Explore/interesse 12 meses
->    costuma dar 429 daqui) → separar só o que vira OBJETO/MÁQUINA/PROFISSÃO/LUGAR com pulo do gato (ex.: "navio",
->    "jeep renegade" → carro/navio; ignorar loteria, política, fofoca).
-> 2. Termos de pesquisa do próprio canal (print do Studio: no vd018 o termo "avião" trouxe 16,5% da busca) e notícias da
->    semana (WebSearch) ligadas a aviação, carros, guerra/forças armadas, obras, trens, navios, profissões extremas.
-> 3. `python3 -m viitu.quente` quando a chave da API do YouTube voltar (hoje sem permissão → dados/plano_b.md).
-> 4. Para cada assunto quente: achar o Short GRINGO validado do mesmo assunto (dados/provas.jsonl, vidIQ outliers,
->    WebSearch TikTok/X) sem versão forte em PT-BR → esse vira tema 🔥. Cada tema mostra: assunto quente + motivo
->    (manchete/termo) + prova gringa + pulo do gato. Pelo menos 1 dos 3 temas sai do radar; os outros podem ser evergreen.
-> 5. Ressalva honesta: assunto quente ajuda, mas não é prova — no vd018 a busca foi só 2,6% das views (96% veio do feed).
+> **LÓGICA DA ONDA (dono 24/12, BÍBLIA §0h — substitui o "radar do Brasil primeiro" de 01/12):** o tema vai para onde o
+> feed está empurrando no Brasil, sem repetir o vídeo de ninguém.
+> 1. **Medir** (5 créditos, no máximo 1 vez por dia): `vidiq_trending_videos` com `videoFormat: short`,
+>    `videoTitleLanguage: pt`, `channelCountry: BR`, `titleQuery: "curiosidades: como funciona, por que"`,
+>    `videoPublishedAfter` = hoje − 10 dias, `sortBy: vph`, `limit: 30`. Agrupar por ASSUNTO (carro, corpo, avião, mar,
+>    cozinha, chuva…): onda = assunto que se repete ou um vídeo gigante. Somar o que dá para prever (janeiro = verão,
+>    praia, chuva). `viitu.tendencias` e a notícia só explicam o porquê.
+> 2. **Cruzar:** tema validado lá fora DENTRO desse assunto, passando em tudo (UAU com a 6ª pergunta, pulo do gato, imagem
+>    livre, lacuna ou ângulo PT-BR, sem repetir o molde anterior).
+> 3. **Correr:** tema de onda se escolhe perto da data (meta: até 3 dias antes de ir ao ar); o "do ano todo" pode ir em lote.
+> 4. **Dividir (a partir de 01/01):** 1 vídeo da onda + 1 do ano todo por dia. Sem tema bom na onda, não força.
+> 5. **Fora:** famoso, fofoca, esporte do momento, notícia de um dia.
+> 6. **Marcar:** `cenas.json` leva `"onda": "<assunto>"` nos vídeos de onda (o placar compara).
+> A busca do YouTube BR (`python3 -m viitu.buscas_yt <assunto>`) escolhe as palavras do título e da descrição. No vd018 o
+> feed deu 96% das views e a busca 2,6%: busca ajuda o título, não manda no tema.
 
 > **CLIMA DO CANAL (dono 28/11, BÍBLIA §0e): "Especialista de Boteco"** — só entra tema que tem um PULO DO GATO para contar ("te explico como funciona, do meu jeito malandro"). Cada tema recomendado diz em 1 linha qual é o pulo do gato. **Filtro primeiro, views depois:** usar `edicao/clima_temas.md` (os 4 tipos de vídeo do canal + checklist de 5 perguntas, precisa de 4 "sim" + a fila de temas já medidos que passam no clima). Cada tema mostra o TIPO (1 defeito de propósito · 2 como esse cara não se ferra · 3 truque dentro da máquina · 4 motivo que ninguém conta) e não repete o tipo do vídeo anterior.
 

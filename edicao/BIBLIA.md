@@ -183,6 +183,15 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
 - **Agendamento (dono 13/12):** pelo vidIQ conectado aqui (canal @viitushorts): o Claude monta o post (vídeo, título,
   descrição, capa, horário), o dono aprova no chat e o Claude agenda. Nada vai pro canal sem o "pode" do dono.
 
+- **Tema na onda (dono 24/12, "pode" no chat depois do /conselho `dados/conselho/2026-12-24_1320_*`):**
+  - A Nota UAU ganha uma pergunta: (6) é assunto para todo mundo, que qualquer brasileiro entende no dia a dia?
+  - **Medir** o que o feed está empurrando no Brasil (os assuntos que se repetem nos Shorts brasileiros subindo rápido),
+    **cruzar** com um tema validado lá fora dentro desse assunto (todas as regras do `/tema` continuam) e **postar em
+    até 3 dias** (meta).
+  - A partir de 01/01: dos 2 vídeos do dia, **1 da onda e 1 que vale o ano todo**. Sem tema bom na onda, não força.
+  - **Fora:** famoso, fofoca, esporte do momento e notícia de um dia (sem imagem livre e passa antes de publicar).
+  - É teste: o placar (`dados/desempenho.md`) marca quais eram de onda para comparar.
+
 ## §0i. O SUJEITO DO TEMA TEM QUE APARECER (dono 15/12, vd051 Roy Sullivan; autorizado no chat; conselho parcial `dados/conselho/2026-12-15_1716_*`)
 - **Por quê (dono):** "se o tema é sobre um cara que tomou 7 raios, no mínimo ele tem que aparecer no vídeo… todas as imagens eram fracas e genéricas." Escada → mostrar a escada; painéis solares nas montanhas da China → mostrar esses painéis.
 - **Hierarquia do sujeito:** (1) imagem REAL livre do próprio sujeito (Commons/domínio público/órgão oficial/CC com crédito, ou licenciada) · (2) se não existe: o PERSONAGEM DO CANAL em 3D fazendo o papel dele (§0f), o gancho já com ele · (3) NUNCA figurante de banco de imagem fingindo ser a pessoa/coisa. Gancho e ≥ 40% das cenas mostram o sujeito.

@@ -80,7 +80,7 @@ def _do_projeto(proj: str) -> dict:
     return {"formato": formato,
             "cenas3d": round(100 * sum(1 for c in cenas if c.get("animacao")) / len(cenas)) if cenas else None,
             "choque": CHOQUES.get(str(cenas[0].get("_choque", "")).lower()) if cenas else None,
-            "continuacao_de": cfg.get("continuacao_de")}
+            "continuacao_de": cfg.get("continuacao_de"), "onda": cfg.get("onda")}
 
 
 def atualizar(resultados: list[dict]) -> dict:
@@ -136,14 +136,14 @@ def _n(x) -> str:
 def tabela(base: dict) -> str:
     pub = sorted((v for v in base.items() if v[1].get("visibilidade") == "public"), key=lambda v: v[1]["publicado"], reverse=True)
     linhas = [INI, f"_Atualizado em {date.today():%d/%m/%Y} por `python3 -m viitu.placar` (números do YouTube Studio via vidIQ)._", "",
-              "| Estreia | Vídeo | Projeto | Formato | Duração | Cenas 3D | Choque na cena 1 | Views em 2 dias | Views total | Ficaram* | Retenção média | Inscritos |",
-              "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+              "| Estreia | Vídeo | Projeto | Formato | Onda | Duração | Cenas 3D | Choque na cena 1 | Views em 2 dias | Views total | Ficaram* | Retenção média | Inscritos |",
+              "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for vid, d in pub:
         v, e = d.get("views"), d.get("engajadas")
         estreia = datetime.fromisoformat(d["publicado"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/Sao_Paulo"))
         fogo = " 🔥" if (d.get("views2d") or 0) > ESTOURO else ""
         linhas.append(f"| {estreia:%d/%m} | {d['titulo'].split(' #')[0]} ({vid}) | {(d.get('projeto') or '—').split('_')[0]} | "
-                      f"{d.get('formato') or '—'} | {d.get('duracao', 0)} s | {'—' if d.get('cenas3d') is None else str(d['cenas3d']) + '%'} | "
+                      f"{d.get('formato') or '—'} | {d.get('onda') or '—'} | {d.get('duracao', 0)} s | {'—' if d.get('cenas3d') is None else str(d['cenas3d']) + '%'} | "
                       f"{d.get('choque') or '—'} | {_n(d.get('views2d'))}{fogo} | {_n(v)} | "
                       f"{'—' if not v or e is None else f'{e / v:.0%}'} | {'—' if d.get('retencao') is None else str(d['retencao']) + '%'} | "
                       f"{_n(d.get('inscritos'))} |")

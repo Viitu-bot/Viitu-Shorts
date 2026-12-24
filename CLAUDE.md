@@ -54,7 +54,7 @@ Tema específico (pessoa, coisa, lugar, acontecimento) → ele aparece no gancho
 De vd051 em diante, 9 vídeos testam F2 flagrante real 10–15 s · F3 história de pessoa 20–25 s · F4 explicação longa 45–60 s contra o F1 (3D ~20 s, vd043–vd050). Cada vídeo do teste leva `excecao_dono.teste_formatos` no `cenas.json`; loop, CTA-ponte, voz, trilha e horário não mudam. Regras e resultados: `dados/experimentos.md`; estratégia e rotinas semanal/mensal com vidIQ: `dados/estrategia_canal.md`.
 
 ## Analista de tema + calendário (dono 13/12, BÍBLIA §0h)
-Tema validado não basta: tem que ser UAU. O `/tema` passa cada candidato primeiro pela nota UAU (5 perguntas: "mentira!", gente em jogo, perto da vida/absurdo, vontade de mandar, assunto forte no canal) e só depois olha prova gringa e busca. 1 vídeo/dia até 31/12, 2/dia a partir de 01/01/2027. Agendamento pelo vidIQ conectado aqui, sempre com o "pode" do dono.
+Tema validado não basta: tem que ser UAU. O `/tema` passa cada candidato primeiro pela nota UAU (5 perguntas: "mentira!", gente em jogo, perto da vida/absurdo, vontade de mandar, assunto forte no canal) e só depois olha prova gringa e busca. 1 vídeo/dia até 31/12, 2/dia a partir de 01/01/2027. **Onda (dono 24/12):** o tema mira o que o feed está empurrando no Brasil — dos 2 do dia, 1 da onda e 1 do ano todo; nada de famoso, fofoca ou notícia de um dia (BÍBLIA §0h, `/tema`). Agendamento pelo vidIQ conectado aqui, sempre com o "pode" do dono.
 
 ## Retenção (dono 26/11 — caiu de 76–80% para 58%)
 Gancho nos primeiros 2 s + psicologia da retenção em todo o vídeo. **B-roll nunca sem o storyboard** de

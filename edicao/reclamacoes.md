@@ -186,3 +186,7 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
   2 dias (matriz, /tema); placar preenchido sozinho (`viitu/placar.py` → `dados/desempenho.md`, na rotina de segunda).
   Tudo vale do vd062 em diante. **Fica para depois:** juntar as regras espalhadas em uma página por etapa.
 
+## #52 — 24/12 (dono): "o tema que vende é para onde o algoritmo está empurrando" (ex.: o vídeo do avião pegou a onda da aviação)
+- **Feito (conselho + "pode"):** lógica da onda no `/tema` e na BÍBLIA §0h (medir → cruzar → correr → dividir 1+1 →
+  conferir), pergunta "é para todo mundo?" na Nota UAU, coluna "Onda" no placar. Fora: famoso, fofoca, notícia de um dia.
+
