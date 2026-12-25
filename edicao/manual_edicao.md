@@ -77,7 +77,7 @@ o foley cai 15%); efeito de edição nunca em cima de palavra-gatilho (exceto o 
 - **Look por clima (futuro)** — perigo: mais frio/contraste; curiosidade leve: mais quente. ⏳
 
 ## 5. Gráficos e texto
-- Legenda 1 palavra, Anton, branca/amarela com contorno, centro-inferior (y 1180) ou topo se o sujeito estiver
+- Legenda 1 palavra, Anton, branca com contorno (dono 25/12), centro-inferior (y 1180) ou topo se o sujeito estiver
   embaixo; nunca abaixo de 1400. ✅
 - Círculo vermelho que se desenha e segue o objeto (+ pop); seta vermelha no frame 0. ✅
 - Texto na tela só com o que a voz NÃO diz (número, pergunta do gancho). 🔧

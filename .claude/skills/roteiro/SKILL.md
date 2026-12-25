@@ -121,7 +121,7 @@ Todo fato com [CONFIRMADO] + fonte ou [INCERTO]. Nada [INCERTO] no texto final.
 
 ## 4. Marcações para a edição (entregar junto)
 - `impacto_em`: a frase da virada (1, no máx. 2).
-- `destaques`: 6–10 palavras-chave (punch + legenda amarela).
+- `destaques`: 6–10 palavras-chave (punch + legenda branca maior).
 - `animacao`: quais frases viram animação e o que ela mostra (1 ideia por animação).
 - `sfx_em`: só onde houver um GRÁFICO correspondente na tela (X no mito, ✓ na resposta, contador no número).
   Sem gráfico, não marque (som de função sem imagem soa aleatório e atropela a narração).

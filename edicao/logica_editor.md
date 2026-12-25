@@ -63,7 +63,7 @@ Dados: `pesquisa/canais/avidamaravilha_edicao.md` (ficha cena a cena, `python3 -
 | Câmera | punch-in nas palavras-chave (25 vezes em 13 vídeos); zoom in lento em clipe parado | Punch-in / Ken Burns | igual (punch 4,5%) |
 | Marcação | seta vermelha no começo; círculo raro | — | igual |
 | Música | constante, baixa (phonk/suspense cinematográfico), **sobe no fim** para o loop | — | falta subir no fim |
-| Legenda | branca, 1 palavra, **palavra-chave colorida** (amarelo/ciano/verde), centro-inferior, entra quicando | Quicar (bounce) | nosso formato: dourada no terço superior (manter; testar só o destaque) |
+| Legenda | branca, 1 palavra, **palavra-chave colorida** (amarelo/ciano/verde), centro-inferior, entra quicando | Quicar (bounce) | nosso formato: branca no terço superior (dono 25/12; antes era dourada) |
 | Voz | IA masculina grave | — | Otto |
 | Estrutura | gancho visual chocante → pergunta → explicação → prova real → virada → fecho que emenda | — | igual ao HISA |
 
@@ -93,7 +93,7 @@ qualquer trecho de música/filme/meme famoso (Content ID). Boom só 1–2 por v�
 |---|---|---|---|
 | Frame 0 / gancho | flash identidade + seta vermelha | ding próprio + foley alto da cena | voz em 0,0 s |
 | "A maioria acha…" (mito) | legenda riscada / X vermelho | `errado_mito` | 1 por vídeo |
-| "…mas o motivo real é" | punch-in + legenda amarela | `certo_resposta` ou ding | |
+| "…mas o motivo real é" | punch-in + legenda branca maior | `certo_resposta` ou ding | |
 | Número / dado | número grande animado (contador) | `ding_fato` | auto: dígitos, mil, milhões |
 | Dinheiro / preço | contador + R$ | `dinheiro` | auto: reais, dólares, caro |
 | Tempo / urgência | relógio/contagem | `relogio_tempo` (baixo) | |

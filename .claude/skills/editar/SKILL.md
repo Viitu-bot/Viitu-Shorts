@@ -69,9 +69,9 @@ aval do dono). Não renderizar planta reprovada.
 | Frame 0 | flash branco→amarelo 0,2 s + seta vermelha | ding próprio |
 | Corte | corte SECO | kit `whoosh_corte` (alterna 3) |
 | Virada (`impacto_em`) | zoom blur + RGB + flash + tremida | riser → vácuo → boom |
-| Palavra-chave (`destaques`) | punch 4,5% + legenda amarela maior | — |
+| Palavra-chave (`destaques`) | punch 4,5% + legenda branca maior | — |
 | Detalhe | círculo vermelho que se desenha e segue o objeto | pop |
-- **Legenda:** 1 palavra, Anton, branca/amarela com contorno; longe do sujeito (y 1180 ou 420), nunca abaixo de 1400.
+- **Legenda:** 1 palavra, Anton, BRANCA quicando com contorno preto (dono 25/12); longe do sujeito (y 1180 ou 420), nunca abaixo de 1400.
 - **Som:** ambiência da biblioteca própria (`biblioteca_sfx/05_ambiencia`, entra primeiro) e, se faltar, foley em 2 camadas (Sonniss: ambiência + ASMR de perto; conferir nomes novos em
   `assets/sonniss/escolhas.json`); áudio original de terceiro desligado; corte J/L e pan automáticos.
 - **Som de função** (buzzer, acerto, ding, moeda) só com gráfico correspondente na tela e na pausa. Na dúvida, não.
