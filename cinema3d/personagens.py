@@ -169,6 +169,9 @@ def vo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose='cintura', boc
         rolinho('braco', pts, .05, PELE, omb, raios=[1.1] + [1] * (len(pts) - 3) + [.9, .85])
         mx = pts[-1]
         bolha('mao', [(mx, (.056, .05, .05)), ((mx[0] - s * .03, mx[1] - .03, mx[2] + .012), (mx[0] - s * .075, mx[1] - .05, mx[2] + .01), .021, .018), ((mx[0] - s * .03, mx[1] - .035, mx[2] - .022), (mx[0] - s * .075, mx[1] - .055, mx[2] - .022), .021, .018)], PELE, .007, 5, omb)
+    for zp in PN.values():          # a perna gira no quadril
+        zp.location = (0, 0, .34)
+        for c in zp.children: c.location.z -= .34
     # gola de crochê
     for k in range(18):
         a = k * math.tau / 18; bola('gola', (math.cos(a) * .128, math.sin(a) * .115 - .01, .908 - .022 * (1 - math.sin(a))), (.027, .027, .013), massa('#FFF6E4', digital=0), z, seg=14)
@@ -259,6 +262,7 @@ def braco_vo(loc=(0, 0, 0), rot=(0, 0, 0)):
 
 def acertar_brilhos():
     for e, p in PARES:
+        if e.get('oculto'): continue
         fecha = (math.degrees(p.rotation_euler[0]) + 62) / 100
         l = sorted([c for c in e.children if '_l' in c.name], key=lambda o: -o.scale[0])
         l[0].hide_render = fecha > .47; l[1].hide_render = fecha > .8

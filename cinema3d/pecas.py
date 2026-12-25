@@ -8,10 +8,15 @@ SOL_DIR = Vector((0, 0, -1))
 def luz(noite=False):
     global SOL_DIR
     if noite:
-        ceu('#6d86d8', '#2b3f94', .62); s = sol((40, 8, 30), 1.5, '#a9c2ff', 6); area((-2.2, -3.2, 2.2), (0, 0, .6), 2.4, 26, '#b9caff')
+        ceu('#8fa4f2', '#3b52b4', .95); s = sol((40, 8, 30), 2.5, '#c6d4ff', 6); area((-2.2, -3.2, 2.2), (0, 0, .6), 2.4, 52, '#d3dcff')
     else:
         ceu('#d5efff', '#5fb6ee', .95); s = sol((46, 6, -36), 3.4, '#ffdca6', 7); area((-2.2, -3.2, 2.2), (0, 0, .6), 2.4, 55, '#fff0dc')
     bpy.context.view_layer.update(); SOL_DIR = s.matrix_world.to_3x3() @ Vector((0, 0, -1)); return s
+
+
+def de_noite(n):
+    """Parede de noite é lilás-azulada (o amarelo sob luz azul vira cinza sujo)."""
+    PAL.update(parede='#A9B4F5' if n else '#FFE3A3', barrado='#2C7FC4' if n else '#1F8FA3')
 
 
 def lua(x=.75, y=3.4, z=3.35, r=.20):
@@ -20,8 +25,8 @@ def lua(x=.75, y=3.4, z=3.35, r=.20):
     for _ in range(9): bola('est', (rd.uniform(-1.2, 1.2), y, rd.uniform(3.0, 3.75)), .016, emissao('#FFFFFF', 1.2), seg=8)
 
 
-def quintal(noite=False, roupa=True, cob=True, xf=1.7, y0=-1.9):
-    limpar(); PARES.clear(); caquinho(-xf, xf, y0, 1.5, PAL['caco'], PAL['rejunte']); parede(-xf - .5, xf + .5, 1.5); telhado(-xf - .3, xf + .3, 1.33, 2.40); luz(noite)
+def quintal(noite=False, roupa=True, cob=True, xf=1.7, y0=-2.7):
+    limpar(); PARES.clear(); de_noite(noite); caquinho(-xf, xf, y0, 1.5, PAL['caco'], PAL['rejunte']); parede(-xf - .5, xf + .5, 1.5); telhado(-xf - .3, xf + .3, 1.33, 2.40); luz(noite)
     if cob: cobogo(-.62, 1.47, 1.62, 3, 2)
     if roupa: varal(-1.7, 1.7, 1.02, 2.12)
     if noite: lua()
@@ -39,7 +44,7 @@ def fura(nomes, loc, tam):
 
 def cozinha(noite=False, janela=(-.62, 1.50), porta=.55, gente=True, portao=None):
     """Parede da cozinha: porta aberta com luz quente e janela com a vó lá dentro."""
-    limpar(); PARES.clear(); caquinho(-1.9, 1.9, -1.9, 1.5, PAL['caco'], PAL['rejunte']); parede(-2.6, 2.6, 1.5); telhado(-2.2, 2.2, 1.33, 2.40); luz(noite)
+    limpar(); PARES.clear(); de_noite(noite); caquinho(-2.3, 2.3, -2.7, 1.5, PAL['caco'], PAL['rejunte']); parede(-2.6, 2.6, 1.5); telhado(-2.2, 2.2, 1.33, 2.40); luz(noite)
     A = ('parede', 'barrado', 'friso'); MD = massa(PAL['porta']); CR = massa('#FFF6E4'); R_ = {}
     q = emissao('#FFD48A', .85 if noite else .55)
     if porta is not None:
@@ -61,6 +66,7 @@ def cozinha(noite=False, janela=(-.62, 1.50), porta=.55, gente=True, portao=None
         for k in range(5): bolha('cortina', [((jx - .36 + k * .18, 1.50, jz + .30), (.095, .03, .11))], massa('#F2668B'), .014, 4)
         prato('floreira', (jx, 1.30, jz - .50), .06, .8, massa('#C9553F'), rot=(0, 90, 0), chanfro=.02); rd = random.Random(2)
         for k in range(14): bola('fl', (jx - .36 + k * .055, 1.27 + rd.uniform(-.03, .03), jz - .42 + rd.uniform(0, .06)), .04, massa(rd.choice(['#4FA45A', '#5DB565', '#F2668B', '#F4B92E']), digital=0), seg=12)
+        lj = bpy.data.lights.new('luzjan', 'AREA'); lj.size = .6; lj.energy = 9; lj.color = (1, .86, .66); lj_ = bpy.data.objects.new('luzjan', lj); bpy.context.scene.collection.objects.link(lj_); lj_.location = (jx - .1, 1.62, jz + .34); olhar(lj_, (jx, 2.1, jz - .1)); R_['luzj'] = lj
         if gente: R_['vo'] = vo((jx + .04, 2.02, .42), vira=8, mira=(.1, -.5), cabeca=(14, 0, 6), boca='feliz')
     if noite: lua(-.2)
     else: nuvem(-.6, 3.6, 3.55, 1.1)
@@ -79,6 +85,10 @@ def arvore(loc, e=1.0):
 def gate(x, y=1.40):
     """Portão de ferro azul claro, meio torto."""
     M = massa('#F2EAD8', digital=0, brilho=.6)
+    tijolo('rua', (x, y + .02, .80), (1.06, .05, 1.56), massa('#4A63D0'), .01, cortes=0); tijolo('calcada', (x, y - .015, .16), (1.06, .03, .28), massa('#8C97C9'), .008, cortes=0)
+    for dx, w, h, c in ((-.30, .36, .62, '#E8607A'), (.06, .30, .78, '#F4B92E'), (.36, .30, .54, '#12A5A0')):
+        tijolo('casinhar', (x + dx, y - .012, .30 + h / 2), (w, .03, h), massa(c), .012, cortes=0); tijolo('telr', (x + dx, y - .02, .33 + h), (w + .06, .03, .07), massa('#CB5A36'), .02, cortes=0)
+        for d2 in (-.07, .07): tijolo('janr', (x + dx + d2, y - .03, .30 + h * .62), (.075, .012, .10), emissao('#FFE08A', .95), .006, cortes=0, torto=0)
     for s in (-1, 1): tijolo('pilar', (x + s * .62, y, .85), (.2, .24, 1.7), massa('#E9A25B'), .03); bola('bolap', (x + s * .62, y, 1.80), .12, massa('#F2EAD8'))
     for k in range(7): rolinho('barra', [(x - .45 + k * .15, y - .05, .12), (x - .45 + k * .15, y - .05, .8), (x - .45 + k * .15, y - .05, 1.42 + .12 * math.sin(k * math.pi / 6))], .022, M)
     for zz in (.25, 1.2): rolinho('barra', [(x - .5, y - .06, zz), (x, y - .06, zz + .01), (x + .5, y - .06, zz)], .026, M)
@@ -86,12 +96,15 @@ def gate(x, y=1.40):
 
 
 # ---------- casas ----------
-def corte(loc=(0, 0, 0), L=1.45, H=.78, P=.8, hexa='#F47C6C', rot=0, dentro='#FFD9B0', telha=True):
+def corte(loc=(0, 0, 0), L=1.45, H=.78, P=.8, hexa='#F47C6C', rot=0, dentro='#FFD9B0', telha=True, aberta=False):
     """Casinha aberta na frente (casa de boneca): dá para ver o cachorro lá dentro."""
     g = vazio('corte', loc, rot=(0, 0, rot)); M = massa(hexa); I = massa(dentro)
     tijolo('chao', (0, 0, .05), (L + .06, P + .04, .09), massa('#A9683E'), .015, pai=g)
     for i in range(5): tijolo('tras', (0, P / 2, .10 + (i + .5) * H / 5), (L, .05, H / 5 - .006), I, .012, pai=g, semente=i)
     for s in (-1, 1):
+        if s == -1 and aberta:      # porta do lado esquerdo: só o batente
+            for yy in (-P / 2 + .03, P / 2 - .03): tijolo('lado', (-L / 2, yy, .10 + H / 2), (.07, .07, H), massa(PAL['friso']), .012, pai=g)
+            continue
         for i in range(5): tijolo('lado', (s * L / 2, 0, .10 + (i + .5) * H / 5), (.06, P, H / 5 - .006), M, .012, pai=g, semente=i + 7)
     bm = bmesh.new(); v = [bm.verts.new(c) for c in ((-L / 2, 0, 0), (L / 2, 0, 0), (0, 0, L * .30))]; f = bm.faces.new(v); ex = bmesh.ops.extrude_face_region(bm, geom=[f])
     [setattr(q, 'co', q.co + Vector((0, .05, 0))) for q in ex['geom'] if isinstance(q, bmesh.types.BMVert)]; bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
@@ -101,6 +114,7 @@ def corte(loc=(0, 0, 0), L=1.45, H=.78, P=.8, hexa='#F47C6C', rot=0, dentro='#FF
         Z = massa(PAL['zinco'], digital=.5, brilho=.72, sss=0); an = math.degrees(math.atan2(L * .30, L / 2)); c = math.hypot(L * .30, L / 2)
         for s in (-1, 1): tijolo('zinc', (s * L * .27, 0, .10 + H + L * .155), (c + .16, P + .16, .045), Z, .016, (0, s * an, 0), g, torto=.008)
         rolinho('cum', [(0, -P / 2 - .1, .13 + H + L * .30), (0, 0, .135 + H + L * .30), (0, P / 2 + .1, .13 + H + L * .30)], .04, Z, g)
+    q = bpy.data.lights.new('dentro', 'AREA'); q.size = .7; q.energy = 24; q.color = (1, .82, .6); o = bpy.data.objects.new('dentro', q); bpy.context.scene.collection.objects.link(o); o.parent = g; o.location = (0, -P * 1.3, H * .75); o.rotation_euler = (R(84), 0, 0)
     return g
 
 
@@ -145,9 +159,10 @@ def juninho(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None, boc
     """Juninho, o neto. Assinatura: magrelo, boné amarelo para trás, orelhão, bigodinho ralo, regata verde, bermuda azul."""
     PELE, CA, BE, N = massa('#D89B72', sss=.2), massa('#7CC75B'), massa('#2D5FA8'), massa(ESC, digital=0, brilho=.5); pose = pose or {}
     z = vazio('juninho', loc, rot=(0, 0, vira)); PN, BR = {}, {}
-    bolha('tronco', [((0, 0, .62), (0, 0, .98), .135, .165), ((0, -.03, .74), (.155, .135, .14)), ((0, 0, 1.02), (.19, .11, .08))], CA, .013, 8, z, mao=.01)
+    bolha('tronco', [((0, 0, .74), (0, 0, .98), .140, .165), ((0, -.03, .80), (.158, .138, .13)), ((0, 0, 1.02), (.19, .11, .08))], CA, .013, 8, z, mao=.01)
     bolha('bermuda', [((0, 0, .60), (.165, .13, .09)), ((.085, 0, .56), (.105, 0, .36), .092, .105), ((-.085, 0, .56), (-.105, 0, .36), .092, .105)], BE, .013, 7, z)
-    letras('JR', (0, -.178, .86), .16, massa('#FFF6E4', digital=0), FONTE, (86, 0, 0), .008, z)
+    rolinho('cos', [(M_ * .162, N_ * .130, .665) for M_, N_ in [(math.cos(k * math.tau / 12), math.sin(k * math.tau / 12)) for k in range(12)]], .020, massa('#FFF6E4', digital=0), z, fechado=True)
+    letras('JR', (0, -.178, .90), .16, massa('#FFF6E4', digital=0), FONTE, (86, 0, 0), .008, z)
     bolha('pescoco', [((0, 0, 1.02), (0, -.01, 1.16), .062, .055)], PELE, .01, 5, z)
     for s in (1, -1):
         q = PN[s] = vazio('pernaj', (s * .10, 0, .40), z)
