@@ -70,6 +70,13 @@ def _quebrar(t: str) -> list[str]:
 def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float = 1.1, y: int = 230) -> Path:
     pasta = RAIZ / "projetos" / projeto
     cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
+    # cena em 3D não tem clipe: o arquivo dela é só um clipe de reserva (vd069_v2, 25/12: a capa saiu com uma panela)
+    if cfg["cenas"][cena].get("animacao"):
+        reais = [k for k, c in enumerate(cfg["cenas"]) if not c.get("animacao")]
+        if not reais:
+            raise SystemExit("❌ CAPA: vídeo todo em 3D; fazer a capa a partir de um quadro do 3D e olhar antes de mandar.")
+        print(f"⚠️ CAPA: a cena {cena} é 3D (sem quadro próprio); usando a cena real {reais[0]}. OLHAR a capa.")
+        cena, t = reais[0], min(t, 0.6)
     im = _quadro(pasta / "saida" / "cenas" / f"{cena:03d}.mp4", t)
     # zoom leve: tira texto queimado e fio de borda do clipe de origem; a seta acompanha o mesmo zoom
     oy = 1920 * 0.55
