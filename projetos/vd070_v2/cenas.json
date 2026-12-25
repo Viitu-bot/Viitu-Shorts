@@ -298,24 +298,25 @@
   },
   {
    "em": "Desliga",
-   "clipe": "pexels_5515634.mp4",
-   "inicio": 1.6,
+   "clipe": "pexels_5515634_desliga.mp4",
+   "inicio": 0.1,
    "alvo": [
-    0.45,
-    0.35
+    0.55,
+    0.36
    ],
    "zoom": [
-    1.05,
-    1.2
+    1.0,
+    1.14
    ],
    "_parte": "MEIO",
    "_sensacao": "curiosidade",
-   "_funcao": "a mão desligando o botão",
-   "_enquadramento": "AÇÃO: a mão girando o botão (centro = a mão)",
+   "_funcao": "a mão girando o botão até desligar (trecho ao contrário: no original ela liga)",
+   "_enquadramento": "AÇÃO: a mão girando o botão (centro = o botão)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_nota": 7
+   "_nota": 7,
+   "legenda_y": 1180
   },
   {
    "em": "e tampa",
