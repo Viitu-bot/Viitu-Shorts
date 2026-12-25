@@ -136,11 +136,24 @@ def _plano_v2(projeto: str, plano: dict, cfg: dict, v2: dict) -> dict:
         i = achar_palavra(pal, c["em"], depois)
         depois = i + 1
         ini.append(round(pal[i]["inicio"] * mx.FPS))
+    def fica(k: int, arq: str) -> bool:                       # "nome" = em todas as cenas; "nome@1,7" = só nas cenas 1 e 7
+        for n in v2.get("sfx_manter", []):
+            nome, _, onde = n.partition("@")
+            if nome in arq and (not onde or str(k + 1) in onde.split(",")):
+                return True
+        return False
+
     faixas = []
     for k, c in enumerate(cfg["cenas"]):
-        if any(n in str(x.get("arquivo", "")) for x in c.get("sfx_cena", []) for n in v2.get("sfx_manter", [])):
+        if any(fica(k, str(x.get("arquivo", ""))) for x in c.get("sfx_cena", [])):
             faixas.append((ini[k] - 2, ini[k + 1] - 2 if k + 1 < len(ini) else plano["duracao_frames"]))
     sfx = [e for e in plano.get("sfx", []) if e["som"].startswith("cena_sfx") and any(a <= e["f"] < b for a, b in faixas)]
+    # cena em 3D: só os momentos escolhidos, "fase:evento" (25/12; antes o 3D ficava mudo nesta mixagem)
+    do_3d = [e for e in plano.get("sfx", []) if e.get("de_3d") in v2.get("sfx_3d", [])]
+    faltou = set(v2.get("sfx_3d", [])) - {e["de_3d"] for e in do_3d}
+    if faltou:
+        raise SystemExit(f"som_v2.sfx_3d não existe neste vídeo: {', '.join(sorted(faltou))}")
+    sfx += do_3d
     cortes = [round(pal[achar_palavra(pal, w, 0)]["inicio"] * mx.FPS) for w in v2.get("whoosh_em", [])]
     print(f"Som v2: {len(sfx)} efeitos (de {len(plano.get('sfx', []))}) · {len(cortes)} whoosh nas trocas de assunto")
     return {**plano, "sfx": sfx, "cortes": sorted(cortes) + [plano["duracao_frames"]], "cortes_todos": list(plano.get("cortes", []))}

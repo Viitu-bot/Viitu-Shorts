@@ -1,0 +1,51 @@
+{
+ "projeto": "vd073_v2",
+ "aberta_em": "2026-12-25",
+ "respostas": {
+  "gente": {
+   "nota": 1,
+   "porque": "tem gente dormindo com o celular, mas não é uma história de pessoa"
+  },
+  "resposta_tarde": {
+   "nota": 1,
+   "porque": "a explicação começa aos 6 s de 21, dentro do limite, sem folga"
+  },
+  "rever": {
+   "nota": 1,
+   "porque": "a fumaça saindo do celular passa rápido e volta no fim"
+  },
+  "cena1": {
+   "nota": 2,
+   "porque": "fumaça de verdade saindo do aparelho no primeiro quadro"
+  },
+  "imagem_prova": {
+   "nota": 2,
+   "porque": "12 de 14 cenas mostram o que a voz diz"
+  },
+  "duracao": {
+   "nota": 1,
+   "porque": "22 segundos",
+   "auto": true
+  },
+  "cenas3d": {
+   "nota": 2,
+   "porque": "0% das cenas em 3D",
+   "auto": true
+  },
+  "estetica": {
+   "nota": 2,
+   "porque": "exagero limpo ligado",
+   "auto": true
+  },
+  "mandar": {
+   "nota": 2,
+   "porque": "frase de boteco: sim · quem recebe: sim",
+   "auto": true
+  },
+  "som": {
+   "nota": 2,
+   "porque": "nota de som 10.0",
+   "auto": true
+  }
+ }
+}

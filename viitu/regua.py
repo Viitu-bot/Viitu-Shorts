@@ -51,6 +51,8 @@ def numero(p: str) -> int:
 
 
 def exige(p: str) -> bool:
+    if ler(RAIZ / "projetos" / p / "cenas.json", {}).get("estetica"):      # refeito no estilo aprovado: entra na régua
+        return True
     return numero(p) >= DESDE and numero(p) not in JA_PRONTOS
 
 

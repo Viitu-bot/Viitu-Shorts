@@ -1,0 +1,46 @@
+{
+ "projeto": "vd066_v2",
+ "aberta_em": "2026-12-25",
+ "respostas": {
+  "gente": {
+   "nota": 2,
+   "porque": "soldados e pedestres fazendo a ponte balançar"
+  },
+  "resposta_tarde": {
+   "nota": 2,
+   "porque": "o nome do efeito só sai aos 20 s de 50"
+  },
+  "rever": {
+   "nota": 1,
+   "porque": "o final volta para as botas marchando"
+  },
+  "cena1": {
+   "nota": 1,
+   "porque": "botas marchando: tem ação, mas a ponte ainda não balança"
+  },
+  "imagem_prova": {
+   "nota": 1,
+   "porque": "cerca de 24 de 30; soldados e pontes de banco de imagens, não os do caso"
+  },
+  "duracao": {
+   "nota": 0,
+   "porque": "50 segundos",
+   "auto": true
+  },
+  "cenas3d": {
+   "nota": 2,
+   "porque": "0% das cenas em 3D",
+   "auto": true
+  },
+  "estetica": {
+   "nota": 2,
+   "porque": "exagero limpo ligado",
+   "auto": true
+  },
+  "mandar": {
+   "nota": 2,
+   "porque": "frase de boteco: sim · quem recebe: sim",
+   "auto": true
+  }
+ }
+}

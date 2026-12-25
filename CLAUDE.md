@@ -19,7 +19,7 @@ em `edicao/identidade.md`.
 - **Som:** música "sans." (Toby Fox) em 7/12 (só pelo app). **No arquivo: biblioteca de música de JOGO ANTIGO livre** (`assets/musica/jogo_antigo/`, clima escolhido pelo gatilho — dono 27/11) · abertura = DING (hoje em 2 toques
   com eco estéreo) · whoosh nas trocas · riser antes da revelação.
 - **3D (dono 29/11, BÍBLIA §0f):** "simples e bem feito" — modelo real (padrão vd018 Stuka), céu HDRI + texturas, física em escala real; gente = PERSONAGEM DO CANAL, o cara do LOGO em versão caricata low poly de cabeção (cabelo cacheado, barba, roupa preta, corrente prateada, lua no peito — `Personagem3D.tsx`, logo em `assets/identidade/`). Trava R19; sem modelo bom → perguntar ao dono.
-- **Visual:** legenda de 1 palavra, amarela (às vezes branca), contorno preto forte, grande (30% assiste na TV);
+- **Visual = EXAGERO LIMPO (dono 25/12, `edicao/estetica.md`, trava R25):** a história é exagerada, a imagem é clara (sem canto escuro) com uma coisa só para olhar; legenda de 1 palavra, branca quicando (era amarela), contorno preto forte, grande (30% assiste na TV);
   círculo/seta vermelha no detalhe; corte a cada 2–3 s; clipe real em movimento; cada fonte UMA vez,
   perto/longe intercalado (travas R1, R9, R10 da `viitu.montagem`).
 
@@ -103,7 +103,7 @@ Travas: R0–R25 em `viitu/montagem.py` (cada reclamação de `edicao/reclamacoe
 instalação do ambiente reinstala ffmpeg, torch, librosa, Remotion e o ouvido (earshot) a cada sessão nova.
 
 ## Mapa
-BÍBLIA `edicao/BIBLIA.md` · retenção (o que prende e por quê) `edicao/manual_retencao.md` · **régua `dados/regua.md`** · nicho `dados/nicho.json` · estética (proposta) `edicao/estetica.md` · **direção criativa `edicao/direcao_criativa.md`** (skill `/direcao`) · **molde do roteiro `edicao/molde_roteiro.md`** (skill `/escada`, trava R20) · manual do 3D `edicao/manual_3d.md` · identidade `edicao/identidade.md` · ganchos `edicao/ganchos_gatilhos.md` · nicho `edicao/biblioteca_nicho.md` · formatos
+BÍBLIA `edicao/BIBLIA.md` · retenção (o que prende e por quê) `edicao/manual_retencao.md` · **régua `dados/regua.md`** · nicho `dados/nicho.json` · estética `edicao/estetica.md` · **direção criativa `edicao/direcao_criativa.md`** (skill `/direcao`) · **molde do roteiro `edicao/molde_roteiro.md`** (skill `/escada`, trava R20) · manual do 3D `edicao/manual_3d.md` · identidade `edicao/identidade.md` · ganchos `edicao/ganchos_gatilhos.md` · nicho `edicao/biblioteca_nicho.md` · formatos
 `edicao/formatos.json` · reclamações `edicao/reclamacoes.md` · base das regras `edicao/fontes_das_regras.md` · sons
 `biblioteca_sfx/` · projetos `projetos/<vdNNN>/` · código `viitu/` e `remotion/src/`.
 

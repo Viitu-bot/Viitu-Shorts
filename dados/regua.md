@@ -31,7 +31,7 @@ _Arquivo vivo, gerado por `python3 -m viitu.regua` a partir de `dados/regua.json
 - **A cena 1 mostra a ação estranha ACONTECENDO, sem precisar de som nem explicação?** (INDÍCIO, trava) — Primeiro segundo: cadeira 185%, dedo 179%, piso molhado 175% × mergulhador 133%, SEAL 127%.
 - **Cada cena mostra exatamente o que a voz diz? (escrever quantas de quantas)** (INDÍCIO) — O vídeo de 186 mil do Mattos: 9 clipes, os 9 do assunto. É o que mais separa os nossos fortes de outubro dos de dezembro (olhado quadro a quadro).
 - **No máximo 30% das cenas em 3D? (máquina grande pode mais)** (INDÍCIO) — Até 30%: 5,7 mil views típicas; acima: 2,0 mil. Exceção: Stuka, 83% em 3D e 121 mil. Medido agora: 1.23x contra vídeos da mesma época (11 com, 10 sem).
-- **Está na estética do canal (exagero limpo)?** (APOSTA) — Ideia do dono em 25/12. Nossas bordas estão com um terço do brilho de outubro (45 × 131). Falta o sim do dono na amostra.
+- **Está na estética do canal (exagero limpo)?** (APOSTA) — Aprovada pelo dono em 25/12. As bordas dos vídeos de dezembro tinham um terço do brilho de outubro (45 × 131). Falta provar que segura mais gente.
 
 ### Som
 - **Passou na nota de som do vídeo pronto?** (APOSTA, trava) — Principal reclamação do dono (#26, #47, #48). Não há dado aqui ligando som a views; é padrão de qualidade.

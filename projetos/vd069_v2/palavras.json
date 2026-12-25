@@ -1,0 +1,377 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.219
+ },
+ {
+  "palavra": "alpinista",
+  "inicio": 0.255,
+  "fim": 0.801
+ },
+ {
+  "palavra": "cortou",
+  "inicio": 0.874,
+  "fim": 1.165
+ },
+ {
+  "palavra": "a",
+  "inicio": 1.202,
+  "fim": 1.238
+ },
+ {
+  "palavra": "corda",
+  "inicio": 1.311,
+  "fim": 1.602
+ },
+ {
+  "palavra": "do",
+  "inicio": 1.639,
+  "fim": 1.675
+ },
+ {
+  "palavra": "próprio",
+  "inicio": 1.757,
+  "fim": 2.049
+ },
+ {
+  "palavra": "parceiro.",
+  "inicio": 2.121,
+  "fim": 2.777
+ },
+ {
+  "palavra": "E",
+  "inicio": 2.859,
+  "fim": 2.932
+ },
+ {
+  "palavra": "você",
+  "inicio": 2.968,
+  "fim": 3.296
+ },
+ {
+  "palavra": "faria",
+  "inicio": 3.378,
+  "fim": 3.669
+ },
+ {
+  "palavra": "igual.",
+  "inicio": 3.706,
+  "fim": 4.034
+ },
+ {
+  "palavra": "No",
+  "inicio": 4.115,
+  "fim": 4.188
+ },
+ {
+  "palavra": "Peru,",
+  "inicio": 4.261,
+  "fim": 4.698
+ },
+ {
+  "palavra": "o",
+  "inicio": 4.735,
+  "fim": 4.771
+ },
+ {
+  "palavra": "amigo",
+  "inicio": 4.844,
+  "fim": 5.062
+ },
+ {
+  "palavra": "quebrou",
+  "inicio": 5.135,
+  "fim": 5.427
+ },
+ {
+  "palavra": "a",
+  "inicio": 5.463,
+  "fim": 5.499
+ },
+ {
+  "palavra": "perna",
+  "inicio": 5.572,
+  "fim": 5.864
+ },
+ {
+  "palavra": "lá",
+  "inicio": 5.946,
+  "fim": 6.091
+ },
+ {
+  "palavra": "no",
+  "inicio": 6.164,
+  "fim": 6.237
+ },
+ {
+  "palavra": "alto.",
+  "inicio": 6.31,
+  "fim": 6.71
+ },
+ {
+  "palavra": "Descia",
+  "inicio": 6.792,
+  "fim": 7.084
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.12,
+  "fim": 7.157
+ },
+ {
+  "palavra": "amigo",
+  "inicio": 7.229,
+  "fim": 7.448
+ },
+ {
+  "palavra": "na",
+  "inicio": 7.484,
+  "fim": 7.521
+ },
+ {
+  "palavra": "corda,",
+  "inicio": 7.603,
+  "fim": 8.04
+ },
+ {
+  "palavra": "na",
+  "inicio": 8.076,
+  "fim": 8.113
+ },
+ {
+  "palavra": "nevasca,",
+  "inicio": 8.185,
+  "fim": 8.914
+ },
+ {
+  "palavra": "até",
+  "inicio": 9.023,
+  "fim": 9.205
+ },
+ {
+  "palavra": "ele",
+  "inicio": 9.278,
+  "fim": 9.351
+ },
+ {
+  "palavra": "ficar",
+  "inicio": 9.424,
+  "fim": 9.642
+ },
+ {
+  "palavra": "pendurado",
+  "inicio": 9.715,
+  "fim": 10.298
+ },
+ {
+  "palavra": "no",
+  "inicio": 10.371,
+  "fim": 10.443
+ },
+ {
+  "palavra": "ar.",
+  "inicio": 10.553,
+  "fim": 10.771
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 10.853,
+  "fim": 10.999
+ },
+ {
+  "palavra": "puxar",
+  "inicio": 11.035,
+  "fim": 11.436
+ },
+ {
+  "palavra": "não",
+  "inicio": 11.484,
+  "fim": 11.582
+ },
+ {
+  "palavra": "dava:",
+  "inicio": 11.618,
+  "fim": 12.091
+ },
+ {
+  "palavra": "os",
+  "inicio": 12.201,
+  "fim": 12.31
+ },
+ {
+  "palavra": "dois",
+  "inicio": 12.383,
+  "fim": 12.601
+ },
+ {
+  "palavra": "iam",
+  "inicio": 12.674,
+  "fim": 12.82
+ },
+ {
+  "palavra": "cair",
+  "inicio": 12.893,
+  "fim": 13.038
+ },
+ {
+  "palavra": "juntos.",
+  "inicio": 13.12,
+  "fim": 13.667
+ },
+ {
+  "palavra": "Depois",
+  "inicio": 13.776,
+  "fim": 14.067
+ },
+ {
+  "palavra": "de",
+  "inicio": 14.149,
+  "fim": 14.258
+ },
+ {
+  "palavra": "uma",
+  "inicio": 14.331,
+  "fim": 14.55
+ },
+ {
+  "palavra": "hora",
+  "inicio": 14.623,
+  "fim": 14.768
+ },
+ {
+  "palavra": "e",
+  "inicio": 14.805,
+  "fim": 14.841
+ },
+ {
+  "palavra": "meia,",
+  "inicio": 14.914,
+  "fim": 15.351
+ },
+ {
+  "palavra": "ele",
+  "inicio": 15.424,
+  "fim": 15.497
+ },
+ {
+  "palavra": "cortou.",
+  "inicio": 15.57,
+  "fim": 16.116
+ },
+ {
+  "palavra": "O",
+  "inicio": 16.225,
+  "fim": 16.298
+ },
+ {
+  "palavra": "outro",
+  "inicio": 16.371,
+  "fim": 16.589
+ },
+ {
+  "palavra": "caiu",
+  "inicio": 16.662,
+  "fim": 16.881
+ },
+ {
+  "palavra": "numa",
+  "inicio": 16.953,
+  "fim": 17.172
+ },
+ {
+  "palavra": "fenda",
+  "inicio": 17.208,
+  "fim": 17.463
+ },
+ {
+  "palavra": "e",
+  "inicio": 17.545,
+  "fim": 17.618
+ },
+ {
+  "palavra": "se",
+  "inicio": 17.655,
+  "fim": 17.691
+ },
+ {
+  "palavra": "arrastou",
+  "inicio": 17.764,
+  "fim": 18.201
+ },
+ {
+  "palavra": "três",
+  "inicio": 18.274,
+  "fim": 18.638
+ },
+ {
+  "palavra": "dias",
+  "inicio": 18.711,
+  "fim": 19.002
+ },
+ {
+  "palavra": "até",
+  "inicio": 19.075,
+  "fim": 19.221
+ },
+ {
+  "palavra": "a",
+  "inicio": 19.245,
+  "fim": 19.269
+ },
+ {
+  "palavra": "base.",
+  "inicio": 19.293,
+  "fim": 19.767
+ },
+ {
+  "palavra": "E",
+  "inicio": 19.849,
+  "fim": 19.922
+ },
+ {
+  "palavra": "defendeu",
+  "inicio": 20.004,
+  "fim": 20.477
+ },
+ {
+  "palavra": "quem",
+  "inicio": 20.514,
+  "fim": 20.623
+ },
+ {
+  "palavra": "cortou.",
+  "inicio": 20.659,
+  "fim": 21.133
+ },
+ {
+  "palavra": "Você",
+  "inicio": 21.215,
+  "fim": 21.433
+ },
+ {
+  "palavra": "cortava?",
+  "inicio": 21.47,
+  "fim": 22.052
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 22.134,
+  "fim": 22.426
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 22.498,
+  "fim": 22.863
+ },
+ {
+  "palavra": "lembrando",
+  "inicio": 22.935,
+  "fim": 23.3
+ },
+ {
+  "palavra": "que",
+  "inicio": 23.372,
+  "fim": 23.81
+ }
+]

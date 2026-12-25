@@ -202,4 +202,5 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 
 ## #54 — 25/12 (dono): "o Abraham fala que o canal dele tem uma estética… exagero limpo… atribuir isso ao canal"
 - **Feito:** proposta em `edicao/estetica.md`, ligada por vídeo com `"estetica": "exagero_limpo"` (sem borda escura, cor de assinatura). Nada mudou nos outros vídeos.
-- **Falta:** o "pode" do dono depois da amostra; escolher a letra (amarela ou branca quicando).
+- **Aprovado (dono, 25/12):** "Prefiro o exagero limpo, pode trocar o som dos 7" e "os 7 com exagero limpo também né". Virou trava R25 e os 7 foram refeitos.
+- **Achado no caminho:** a mixagem da ponte só conhecia efeito de cena real; em cena 3D ficava muda. Corrigido (`som_v2.sfx_3d`).

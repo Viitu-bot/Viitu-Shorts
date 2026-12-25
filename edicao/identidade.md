@@ -16,7 +16,7 @@ abertura). Views: YouTube Data API. Os 8 vídeos mais vistos do canal são desta
 - Pergunta direta ao espectador: "Você pegou o truque de primeira ou também bugou?", "Você sobreviveria na selva só com
   um graveto?", "Você conseguiria trabalhar desse jeito vendo que…".
 - Fecho: loop por conjunção ("…vendo que", "…porque"); vários tinham CTA de inscrição (desde 24/11 o CTA no fim sai).
-- Visual: legenda 1 palavra amarela/branca, contorno preto, centro-baixo; círculo e seta vermelhos no detalhe;
+- Visual (25/12: exagero limpo, `edicao/estetica.md`): legenda 1 palavra branca quicando, contorno preto, centro-baixo; círculo e seta vermelhos no detalhe;
   figurinha/meme visual pontual (gato "?" no vídeo do tiozinho).
 
 ## 1. Música = "sans." — Toby Fox (trilha de Undertale) — A MARCA SONORA DO CANAL

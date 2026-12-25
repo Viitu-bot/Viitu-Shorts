@@ -847,7 +847,8 @@ def _sons_da_animacao(segs: list[dict], animacoes: list[dict], pub: Path) -> lis
             normalizar(corte, pub / nome, "pontual")
             corte.unlink(missing_ok=True)
             out.append({"f": max(f, 0), "som": nome, "vol": round(10 ** (e.get("db", -6) / 20), 4),
-                        "dur": int(dur * FPS) + 10, "desc": e.get("desc", e.get("busca", ""))})
+                        "dur": int(dur * FPS) + 10, "desc": e.get("desc", e.get("busca", "")),
+                        "de_3d": f"{s['animacao'].get('fase', '')}:{ev or 'inicio'}"})
             n += 1
     if out:
         print("Sons do 3D:", ", ".join(f"{o['som']}@{o['f'] / FPS:.1f}s" for o in out))

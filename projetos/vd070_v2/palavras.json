@@ -1,0 +1,367 @@
+[
+ {
+  "palavra": "Água",
+  "inicio": 0.0,
+  "fim": 0.24
+ },
+ {
+  "palavra": "nesse",
+  "inicio": 0.32,
+  "fim": 0.56
+ },
+ {
+  "palavra": "fogo",
+  "inicio": 0.64,
+  "fim": 0.96
+ },
+ {
+  "palavra": "vira",
+  "inicio": 1.04,
+  "fim": 1.2
+ },
+ {
+  "palavra": "uma",
+  "inicio": 1.28,
+  "fim": 1.36
+ },
+ {
+  "palavra": "bola",
+  "inicio": 1.45,
+  "fim": 1.69
+ },
+ {
+  "palavra": "gigante.",
+  "inicio": 1.77,
+  "fim": 2.53
+ },
+ {
+  "palavra": "E",
+  "inicio": 2.62,
+  "fim": 2.74
+ },
+ {
+  "palavra": "todo",
+  "inicio": 2.83,
+  "fim": 3.07
+ },
+ {
+  "palavra": "mundo",
+  "inicio": 3.15,
+  "fim": 3.31
+ },
+ {
+  "palavra": "corre",
+  "inicio": 3.4,
+  "fim": 3.64
+ },
+ {
+  "palavra": "pra",
+  "inicio": 3.72,
+  "fim": 3.8
+ },
+ {
+  "palavra": "pia",
+  "inicio": 3.88,
+  "fim": 4.12
+ },
+ {
+  "palavra": "e",
+  "inicio": 4.21,
+  "fim": 4.29
+ },
+ {
+  "palavra": "enche",
+  "inicio": 4.37,
+  "fim": 4.53
+ },
+ {
+  "palavra": "um",
+  "inicio": 4.61,
+  "fim": 4.69
+ },
+ {
+  "palavra": "copo",
+  "inicio": 4.78,
+  "fim": 4.94
+ },
+ {
+  "palavra": "na",
+  "inicio": 4.98,
+  "fim": 5.14
+ },
+ {
+  "palavra": "pressa.",
+  "inicio": 5.23,
+  "fim": 5.71
+ },
+ {
+  "palavra": "A",
+  "inicio": 5.75,
+  "fim": 5.79
+ },
+ {
+  "palavra": "água",
+  "inicio": 5.87,
+  "fim": 6.11
+ },
+ {
+  "palavra": "é",
+  "inicio": 6.15,
+  "fim": 6.19
+ },
+ {
+  "palavra": "mais",
+  "inicio": 6.23,
+  "fim": 6.35
+ },
+ {
+  "palavra": "pesada,",
+  "inicio": 6.43,
+  "fim": 7.15
+ },
+ {
+  "palavra": "afunda",
+  "inicio": 7.24,
+  "fim": 7.56
+ },
+ {
+  "palavra": "no",
+  "inicio": 7.64,
+  "fim": 7.72
+ },
+ {
+  "palavra": "óleo",
+  "inicio": 7.8,
+  "fim": 8.12
+ },
+ {
+  "palavra": "e",
+  "inicio": 8.16,
+  "fim": 8.2
+ },
+ {
+  "palavra": "vira",
+  "inicio": 8.28,
+  "fim": 8.44
+ },
+ {
+  "palavra": "vapor",
+  "inicio": 8.48,
+  "fim": 8.84
+ },
+ {
+  "palavra": "na",
+  "inicio": 8.92,
+  "fim": 9.08
+ },
+ {
+  "palavra": "hora.",
+  "inicio": 9.16,
+  "fim": 9.64
+ },
+ {
+  "palavra": "O",
+  "inicio": 9.68,
+  "fim": 9.72
+ },
+ {
+  "palavra": "vapor",
+  "inicio": 9.76,
+  "fim": 10.04
+ },
+ {
+  "palavra": "estufa",
+  "inicio": 10.12,
+  "fim": 10.52
+ },
+ {
+  "palavra": "mil",
+  "inicio": 10.61,
+  "fim": 10.77
+ },
+ {
+  "palavra": "vezes",
+  "inicio": 10.86,
+  "fim": 11.18
+ },
+ {
+  "palavra": "e",
+  "inicio": 11.26,
+  "fim": 11.34
+ },
+ {
+  "palavra": "vira",
+  "inicio": 11.38,
+  "fim": 11.58
+ },
+ {
+  "palavra": "lança-chamas",
+  "inicio": 11.66,
+  "fim": 12.38
+ },
+ {
+  "palavra": "de",
+  "inicio": 12.42,
+  "fim": 12.46
+ },
+ {
+  "palavra": "cozinha.",
+  "inicio": 12.54,
+  "fim": 13.18
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 13.27,
+  "fim": 13.39
+ },
+ {
+  "palavra": "dá",
+  "inicio": 13.43,
+  "fim": 13.55
+ },
+ {
+  "palavra": "pra",
+  "inicio": 13.59,
+  "fim": 13.63
+ },
+ {
+  "palavra": "apagar",
+  "inicio": 13.67,
+  "fim": 13.95
+ },
+ {
+  "palavra": "facinho.",
+  "inicio": 14.04,
+  "fim": 14.6
+ },
+ {
+  "palavra": "Desliga",
+  "inicio": 14.69,
+  "fim": 14.97
+ },
+ {
+  "palavra": "o",
+  "inicio": 15.01,
+  "fim": 15.05
+ },
+ {
+  "palavra": "fogo",
+  "inicio": 15.13,
+  "fim": 15.53
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.62,
+  "fim": 15.74
+ },
+ {
+  "palavra": "tampa",
+  "inicio": 15.82,
+  "fim": 15.98
+ },
+ {
+  "palavra": "a",
+  "inicio": 16.02,
+  "fim": 16.06
+ },
+ {
+  "palavra": "panela,",
+  "inicio": 16.15,
+  "fim": 16.55
+ },
+ {
+  "palavra": "que",
+  "inicio": 16.63,
+  "fim": 16.71
+ },
+ {
+  "palavra": "sem",
+  "inicio": 16.8,
+  "fim": 16.92
+ },
+ {
+  "palavra": "ar",
+  "inicio": 17.01,
+  "fim": 17.17
+ },
+ {
+  "palavra": "o",
+  "inicio": 17.25,
+  "fim": 17.33
+ },
+ {
+  "palavra": "fogo",
+  "inicio": 17.41,
+  "fim": 17.57
+ },
+ {
+  "palavra": "morre.",
+  "inicio": 17.65,
+  "fim": 18.13
+ },
+ {
+  "palavra": "Cabeça",
+  "inicio": 18.21,
+  "fim": 18.53
+ },
+ {
+  "palavra": "fria",
+  "inicio": 18.62,
+  "fim": 18.86
+ },
+ {
+  "palavra": "é",
+  "inicio": 18.94,
+  "fim": 19.02
+ },
+ {
+  "palavra": "rara,",
+  "inicio": 19.06,
+  "fim": 19.58
+ },
+ {
+  "palavra": "igual",
+  "inicio": 19.66,
+  "fim": 19.82
+ },
+ {
+  "palavra": "você,",
+  "inicio": 19.9,
+  "fim": 20.273
+ },
+ {
+  "palavra": "inscrito.",
+  "inicio": 20.327,
+  "fim": 20.94
+ },
+ {
+  "palavra": "Se",
+  "inicio": 20.98,
+  "fim": 21.02
+ },
+ {
+  "palavra": "não",
+  "inicio": 21.1,
+  "fim": 21.18
+ },
+ {
+  "palavra": "é,",
+  "inicio": 21.26,
+  "fim": 21.58
+ },
+ {
+  "palavra": "se",
+  "inicio": 21.66,
+  "fim": 21.74
+ },
+ {
+  "palavra": "inscreve,",
+  "inicio": 21.83,
+  "fim": 22.51
+ },
+ {
+  "palavra": "porque",
+  "inicio": 22.59,
+  "fim": 23.23
+ }
+]

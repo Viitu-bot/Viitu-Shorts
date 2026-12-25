@@ -1,4 +1,4 @@
-# Estética do canal: "exagero limpo" (PROPOSTA de 25/12/2026, falta o "pode" do dono)
+# Estética do canal: "exagero limpo" (APROVADA pelo dono em 25/12/2026: "prefiro o exagero limpo")
 
 **Pedido do dono (25/12):** o Abraham fala que o canal dele tem uma estética, dita de maneira técnica ("acho que é um exagero
 limpo"), e queremos algo assim, "mais parecido com o clima que a gente já tinha discutido".
@@ -23,7 +23,7 @@ limpa**. O clima diz como o canal FALA; a estética diz como o canal APARECE.
 | **Luz** | clara de ponta a ponta, sem canto escuro | `"estetica": "exagero_limpo"` tira as duas bordas escuras |
 | **Cor de assinatura** | luz quente em cima (lâmpada de boteco), sombra azulada embaixo, leve | entra sozinha com o mesmo item |
 | **Câmera** | sempre andando devagar para o sujeito; tremida só no impacto | `visual_v2` |
-| **Letra** | uma palavra por vez, a mesma em todo vídeo | amarela (vídeos curtos de hoje) ou branca quicando (ponte): **o dono escolhe na amostra** |
+| **Letra** | uma palavra por vez, a mesma em todo vídeo | **branca quicando** (a da amostra B, que o dono escolheu) |
 | **Som** | a mixagem da ponte: música constante, poucos efeitos, pop/clique nas trocas | `som_v2` + nota de som |
 | **Personagem** | o cara do logo quando é 3D, com cara de quem é em 1 s | `/direcao` |
 
@@ -32,6 +32,8 @@ limpa**. O clima diz como o canal FALA; a estética diz como o canal APARECE.
   das bordas (13 vídeos). **Não está provado** que isso derrubou as views.
 - **Aposta:** estética repetida faz a pessoa reconhecer o canal e parar. Entra na régua como APOSTA e só sobe com 8 vídeos.
 
-## Amostra
-`projetos/vd073_v2` (celular na cama) com esta ficha, para comparar com `projetos/vd073_celular_travesseiro` (agendado).
-Depois do "pode": vira padrão do vd063 em diante e a trava R25 passa a pedir também `"estetica"`.
+## Onde vale
+- **Obrigatória do vd063 em diante** (trava R25: `som_v2` + `visual_v2` + `"estetica": "exagero_limpo"`).
+- Os 7 de janeiro que já estavam agendados com o estilo antigo foram refeitos: vd058, 062, 065, 066, 069, 070 e 073 (pastas `_v2`).
+- A BÍBLIA §2 ainda diz "legenda amarelo ouro": só muda com o "pode" escrito do dono para aquela linha.
+- Escolha feita pela IMAGEM (comparação lado a lado); o dono ainda não tinha ouvido a amostra. O que ele disser do som vai para a ficha.

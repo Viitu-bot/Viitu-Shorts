@@ -23,7 +23,7 @@ palavras.json (tempos reais da voz) e os arquivos dos clipes. Com qualquer ❌ o
   R16 OLHAR      cena real sem "alvo" medido ou com câmera parada (zoom < 0,12) barra — dono 28/11.
   R17 3D         vídeo sem bloco 3D do mecanismo barra (exceção: "sem_3d" com o motivo do dono) — dono 28/11.
   R20 ROTEIRO    (vd026+) roteiro reprovado pelo verificador viitu/roteiro_lint.py (enchimento, resposta cedo, sem Mapa do espectador…) — dono 01/12.
-  R25 MIXAGEM    (vd063+) "som_v2" obrigatório: a mixagem da ponte, aprovada pelo dono em 23/12.
+  R25 ESTILO     (vd063+) som_v2 (mixagem da ponte, dono 23/12) + visual_v2 + estetica "exagero_limpo" (dono 25/12) obrigatórios.
   R24 RÉGUA      (vd063+) ficha do vídeo (viitu.regua) respondida até a etapa das cenas; nota 0 em critério-trava barra.
   R23 SUJEITO    (AVISO, não barra; dono 16/12 "não quero ficar barrando") (vd051+) tema específico (pessoa/coisa/lugar/evento): o cenas.json declara "sujeito" e o gancho + ≥ 40% das cenas mostram o
                  SUJEITO ("_sujeito": true); pessoa nunca é figurante de banco: só 3D do personagem do canal ou foto/clipe REAL dela
@@ -618,9 +618,11 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
     from viitu import regua
     if regua.exige(projeto):
         erros += [f"R24 RÉGUA: {x} → python3 -m viitu.regua responder {projeto} <critério> <0|1|2> \"por quê\"" for x in regua.pendencias(projeto)]
-        if not cfg.get("som_v2"):
-            erros.append("R25 MIXAGEM: falta \"som_v2\" no cenas.json (a mixagem que o dono aprovou). Copiar de projetos/vd060_v2/cenas.json "
-                         "e escolher sfx_manter e whoosh_em deste vídeo.")
+        falta = [k for k, ok in (("som_v2", cfg.get("som_v2")), ("visual_v2", cfg.get("visual_v2")),
+                                 ("estetica", cfg.get("estetica") == "exagero_limpo")) if not ok]
+        if falta:
+            erros.append(f"R25 ESTILO DO CANAL: falta {', '.join(falta)} no cenas.json (som da ponte + exagero limpo, aprovados pelo dono em 25/12). "
+                         "Copiar os 3 de projetos/vd073_v2/cenas.json e escolher sfx_manter, sfx_3d e whoosh_em deste vídeo.")
     return erros, avisos
 
 
