@@ -1,9 +1,71 @@
-{"planos": [["A", 3.7], ["B", 1.8], ["C", 2.1], ["D", 2.0]],
- "musica": ["assets/musica/upbeat_brincalhao.mp3", -11],
+{
+ "planos": [
+  [
+   "A",
+   2.25
+  ],
+  [
+   "E",
+   1.5
+  ],
+  [
+   "B",
+   1.75
+  ],
+  [
+   "C",
+   2.0834
+  ],
+  [
+   "D",
+   2.0
+  ]
+ ],
+ "musica": [
+  "assets/musica/upbeat_brincalhao.mp3",
+  2
+ ],
  "max_som": 2.2,
- "sons": [["biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3", 0.12, -14],
-          ["biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3", 3.62, -14],
-          ["biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3", 5.42, -16],
-          ["biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3", 7.6, -15],
-          ["biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3", 7.5, -15],
-          ["biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3", 8.42, -13]]}
+ "sons": [
+  [
+   "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+   0.14,
+   -7
+  ],
+  [
+   "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+   0.0,
+   -16
+  ],
+  [
+   "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+   2.17,
+   -15
+  ],
+  [
+   "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
+   3.65,
+   -17
+  ],
+  [
+   "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+   5.42,
+   -15
+  ],
+  [
+   "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+   7.48,
+   -16
+  ],
+  [
+   "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
+   7.5,
+   -11
+  ],
+  [
+   "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
+   8.42,
+   -14
+  ]
+ ]
+}

@@ -246,3 +246,20 @@ def acertar_brilhos():
         fecha = (math.degrees(p.rotation_euler[0]) + 62) / 100
         l = sorted([c for c in e.children if '_l' in c.name], key=lambda o: -o.scale[0])
         l[0].hide_render = fecha > .47; l[1].hide_render = fecha > .8
+
+
+def gamba(loc=(0, 0, 0), vira=0, palp=.45):
+    """Cabeça e ombros do gambá (dorme na casinha dos outros). Focinho para -Y."""
+    g = vazio('gamba', loc, rot=(0, 0, vira)); CZ, CR, PR, RS = massa('#A39EAD'), massa('#F6EFE4'), massa('#3A231C'), massa('#F29AA6', digital=0)
+    bolha('gcorpo', [((0, .02, -.16), (.115, .10, .12)), ((0, .01, -.07), (.07, .065, .07))], CZ, .012, 8, g)
+    c = vazio('gcab', (0, 0, 0), g)
+    bolha('gcab', [((0, 0, .02), (.088, .080, .080))], CZ, .010, 8, c)
+    bolha('gface', [((0, -.045, .010), (.066, .052, .058)), ((0, -.055, -.004), (0, -.150, -.022), .044, .017)], CR, .009, 8, c)
+    bola('gnariz', (0, -.168, -.020), (.017, .013, .013), massa('#F2808F', digital=0, brilho=.8), c)
+    for s in (-1, 1):
+        bolha('gor', [((s * .074, .012, .098), (.040, .013, .044))], PR, .007, 6, c, rot=(0, 0, 0)); bola('gor2', (s * .074, .000, .096), (.024, .008, .028), RS, c)
+    olhos, pal = [], []
+    for s in (-1, 1):
+        e = vazio('goz', (s * .036, -.082, .036), c); bola('gb', (0, 0, 0), (.021, .015, .023), massa('#1B1210', digital=0, brilho=.95), e); bola('gl', (-.006, -.014, .008), (.0055, .004, .0055), emissao('#FFFFFF', 1.4), e)
+        olhos.append(e)
+    return {'raiz': g, 'cabeca': c, 'olhos': olhos}

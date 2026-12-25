@@ -1,6 +1,6 @@
 # Canal novo — plano (25/12/2026)
 
-**Estado:** dono deu "pode" para o piloto do caramelo (25/12) e, em seguida, pediu primeiro o estudo a fundo, a NOSSA estética e o fluxo automático. Feito: `estudo_modelos.md` (de onde sai o tema) · `estetica.md` (Casa da Vó em massinha, código em `cinema3d/`) · radar `python3 -m viitu.radar_bichos` + `fontes_tema.json` · skill `/bichos` · trecho-teste `projetos/bv000_estetica`. **Falta:** dono dizer se gostou da cara → piloto inteiro, fora do ar. O canal só abre com novo "pode".
+**Estado:** dono deu "pode" para o piloto do caramelo (25/12) e, em seguida, pediu primeiro o estudo a fundo, a NOSSA estética e o fluxo automático. Feito: `estudo_modelos.md` (de onde sai o tema) · `estetica.md` (Casa da Vó em massinha, código em `cinema3d/`) · radar `python3 -m viitu.radar_bichos` + `fontes_tema.json` · skill `/bichos` · trecho-teste `projetos/bv000_estetica`. Roteiro do piloto já corrigido com os fatos (`roteiro_piloto.txt`). **Falta:** dono dizer se gostou da cara → piloto inteiro, fora do ar. O canal só abre com novo "pode".
 
 Pedido do dono (25/12): "não quero seguir a mesma formula errada… modelar um outro canal ainda no nicho de curiosidades… pesquisa técnica
 e profunda pra entrar em uma massa de gente… a gente pega 3 canais de exemplo depois de definir o nicho… sem ficar fazendo varios teates".
@@ -48,7 +48,7 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 | Piso levantado do chão | ✅ | tamu (acima) · winnipeghumanesociety.ca |
 | Tamanho: entra, dá uma volta e deita | ✅ "just enough room for your dog to make a complete turn" | tamu · ottawahumane.ca |
 | Porta no canto, cama seca | ✅ | winnipeghumanesociety.ca · princegeorgescountymd.gov |
-| "pano molhado rouba o calor" | trocar por "deixa ele molhado e com frio"; **falta fonte aberta** (a de Albuquerque saiu do ar) | — |
+| "pano segura a água: ele ia dormir no molhado" | ✅ "Blankets, towels and cloth pet beds attract and retain moisture" (guia de gatos de rua; vale para o pano, não falar "cachorro" na descrição) | humanepro.org/magazine/articles/fact-sheet-straw-outdoor-paws |
 | Dorme pior longe do dono | ✅ com cuidado: "considerably less time in deep sleep… when their owner was absent" (9 cães, em laboratório) → dizer "um estudo pequeno viu", não "a ciência provou" | pmc.ncbi.nlm.nih.gov/articles/PMC12608857 |
 | Pano preferido dele dentro, petisco, nunca empurrar | ✅ (texto é de caixa de transporte, mesmo princípio) "put your dog's favorite blanket inside… Never force a dog into the crate" | bestfriends.org/node/547009 |
 | Quer ficar com a família (no lugar de "bicho de grupo") | ✅ "Dogs are social animals… need to have the company of their family members"; "sleeps indoors at night" | spca.org/?p=1206 |

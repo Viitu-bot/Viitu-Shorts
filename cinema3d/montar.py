@@ -36,14 +36,22 @@ def main():
     leg = [(cartao(t), a, b) for t, a, b in legendas(json.loads((proj / "palavras.json").read_text()))]
     lista = [f for p, d in plano["planos"] for f in [pasta / f"{p}_{q:03d}.png" for q in range(round(d * DES))]]
     dur = len(lista) / DES
-    ent, filt, mix = ["-i", str(proj / "voz.mp3")], ["[1:a]aresample=48000,highpass=f=75,equalizer=f=3200:t=q:w=1.2:g=2,loudnorm=I=-15:TP=-1.5:LRA=7,apad,asplit=2[voz][chave]"], ["[voz]"]
+    ent, filt, mix = ["-i", str(proj / "voz.mp3")], ["[1:a]aresample=48000,highpass=f=75,equalizer=f=3200:t=q:w=1.2:g=2,loudnorm=I=-15:TP=-1.5:LRA=7,apad,asplit=3[voz][chave][vs]"], ["[voz]"]
     m, db = plano["musica"]; ent += ["-stream_loop", "-1", "-i", str(RAIZ / m)]
-    filt.append(f"[2:a]aresample=48000,loudnorm=I=-16,volume={db}dB[mus0];[mus0][chave]sidechaincompress=threshold=0.05:ratio=3:attack=20:release=350[mus]"); mix.append("[mus]")
+    filt.append(f"[2:a]aresample=48000,loudnorm=I=-16,volume={db}dB[mus0];[mus0][chave]sidechaincompress=threshold=0.10:ratio=2:attack=20:release=300,asplit=2[mus][ms]"); mix.append("[mus]")
     for k, (arq, t, db) in enumerate(plano["sons"]):
         ent += ["-i", str(RAIZ / arq)]; n = 3 + k; mix.append(f"[s{k}]")
-        filt.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{plano.get('max_som', 2.2)},afade=t=out:st={plano.get('max_som', 2.2) - .4}:d=.4,volume={db}dB,adelay={int(t * 1000)}:all=1[s{k}]")
-    filt.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{dur},afade=t=out:st={dur - .15}:d=.15,loudnorm=I=-14:TP=-1.2:LRA=9,aresample=48000[a]")
-    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", *ent, "-filter_complex", ";".join(filt), "-map", "0:v", "-map", "[a]",
+        filt.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{plano.get('max_som', 2.2)},afade=t=out:st={plano.get('max_som', 2.2) - .4}:d=0.4,volume={db}dB,adelay={int(t * 1000)}:all=1[s{k}]")
+    filt.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{dur},afade=t=out:st={dur - .15}:d=0.15[a]")
+    # o som sai primeiro; o volume final é um ganho único (sem "bombear") com limitador no pico
+    st = proj / "saida" / "stems"; st.mkdir(parents=True, exist_ok=True)
+    wav = str(Path(saida).with_suffix(".wav")); ent = ["-f", "lavfi", "-i", "anullsrc", *ent]
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *ent, "-filter_complex", ";".join(filt), "-map", "[a]", "-t", str(dur), "-ar", "48000", wav,
+                    "-map", "[vs]", "-t", str(dur), str(st / "voz_m.wav"), "-map", "[ms]", "-t", str(dur), str(st / "leito_m.wav")], check=True)   # camadas para o viitu.nota_som
+    m = subprocess.run(["ffmpeg", "-hide_banner", "-i", wav, "-af", "loudnorm=print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
+    if "--so-som" in sys.argv: return
+    ganho = -14 - float(json.loads(m[m.rindex("{"):m.rindex("}") + 1])["input_i"])
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav, "-af", f"volume={ganho:.2f}dB,alimiter=limit=0.84:level=false:attack=3:release=60",
            "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-t", str(dur), "-movflags", "+faststart", saida]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     ult = None
@@ -53,9 +61,9 @@ def main():
             t = i / DES + k / FPS; q = base
             for im, a, b in leg:
                 if a - .02 <= t < b:
-                    u = (t - a) / .16; e = 1.0 if u >= 1 else .72 + .40 * u if u < .7 else 1.0 + .0 + (1 - u) * .0 + .0
+                    u = (t - a) / .16; e = 1.0 if u >= 1 else .74 + .44 * u if u < .75 else 1.07 - .28 * (u - .75)
                     c = im if e == 1 else im.resize((int(im.width * e), int(im.height * e)), Image.BICUBIC)
-                    q = base.copy(); q.paste(c, ((W - c.width) // 2, int(H * .665) - c.height // 2), c)
+                    q = base.copy(); q.paste(c, ((W - c.width) // 2, int(H * .775) - c.height // 2), c)
             p.stdin.write(q.tobytes())
     p.stdin.close(); raise SystemExit(p.wait())
 

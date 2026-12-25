@@ -7,15 +7,17 @@ Pedido: "montar a nossa própria estética. Essa é a parte mais importante, mon
 |---|---|---|
 | Matéria | tudo é massinha: marca de dedo, quina amassada, nada reto | nenhum canal do estudo usa; tira a cara de "3D de computador" |
 | Lugar | sempre a mesma casa: piso de caquinho, parede amarela com barrado azul, cobogó, telha de barro, varal com a calçola da vó, planta na lata de tinta | brasileiro reconhece em 1 segundo; os modelos usam casa de filme americano |
-| Turma | **vó** (bobes coloridos, óculos de gatinho, pano de prato, chinelo) · **caramelo** (uma orelha em pé e outra dobrada, dente torto, cara de desconfiado) · **Juninho** (faz errado) · **gambá** (dois olhos no escuro; quase ninguém repara) | o personagem é o que o público mais elogia nos modelos |
+| Turma | **vó** (bobes coloridos, óculos de gatinho, pano de prato, chinelo) · **caramelo** (uma orelha em pé e outra dobrada, dente torto, cara de desconfiado) · **Juninho** (faz errado) · **gambá** (focinho comprido, orelha de couro; dorme na casinha dos outros e olha para quem assiste; às vezes só dois olhos no escuro) | o personagem é o que o público mais elogia nos modelos |
 | Luz | sol de fim de tarde de um lado, sombra azul clara, sem canto escuro | "exagero limpo" do dono: exagero na história, imagem clara |
 | Movimento | 12 desenhos por segundo, com peso: objeto cai, passa um pouco do ponto e assenta | é a cadência da massinha de verdade e corta o tempo de render pela metade |
+| 1º segundo | alguma coisa grande cai, quebra ou aparece no quadro em ≤ 0,2 s, com a turma reagindo (a casinha despenca do céu) | começo fraco foi reclamação do dono (#49) |
+| Ângulo de quem não devia | 1 cena por vídeo vista de um lugar impossível: de dentro da casinha, de dentro da panela, do chão do ralo | dá quadro novo e deixa o gambá contar a piada sem fala |
 | Câmera | na altura do bicho; aberto → rosto → detalhe; corte a cada 1,8–2,5 s | o mais dinâmico do estudo (O Bicho) corta a cada 1,8 s |
 | Degrau | cada solução ganha apelido em letras de ímã de geladeira, uma cor por letra, caindo na palavra falada | é o "Esse é o…" que funciona nos modelos, com cara nossa |
 | Piada impossível | 1 imagem absurda e clara por degrau (ovo fritando na telha de zinco) | explica sem texto e é o quadro que a pessoa manda para alguém |
 | Reação | todo degrau termina na cara de alguém: caramelo, vó ou gambá | "a melhor parte é as reações" (1.016 curtidas) |
-| Legenda | branca, 1–2 palavras, letra gordinha, contorno marrom, no terço de baixo | dono: legenda branca; o marrom combina com a massinha |
-| Som | voz na frente, música leve própria, baque macio nos objetos; nada de fundo barulhento | #47 e #48 |
+| Legenda | branca, 1–2 palavras, letra gordinha, contorno marrom, sempre na mesma altura (77% da tela, acima dos botões do YouTube) | dono: legenda branca; o marrom combina com a massinha |
+| Som | voz na frente, música leve própria (−12 dB contra a voz no alto-falante do celular, medido no `viitu.nota_som`), baque macio nos objetos; nada de fundo barulhento | #47 e #48 |
 
 **Cores:** parede `#FFE3A3` · barrado `#1F8FA3` · casinha `#F47C6C` · caramelo `#E2913A` · vestido `#6A5ACD` · óculos `#12A5A0` · creme `#FFF6E4` · escuro `#3A231C` (nunca preto puro).
 

@@ -33,7 +33,7 @@ def rapido():
 
 
 def plano_A():
-    """0,0–3,7 s · Se você dá uma casinha pro seu cachorro, ele já tem onde dormir."""
+    """0,0–2,25 s · Se você dá uma casinha pro seu cachorro..."""
     base(); cobogo(-.62, 1.47, 1.62, 3, 2); nuvem(-.6, 3.6, 3.55, 1.1); nuvem(.95, 4.2, 3.25, .8); varal(-1.7, 1.7, 1.02, 2.12)
     cs = casinha((.60, .72, .02), -14, 'CARAMELO', FONTE, olhos=True); tapete((-.20, -.46, .02), 8)
     car = caramelo((-.17, -.40, .05), vira=14, mira=(.75, .12), cabeca=(4, 0, 18), palp=(.52, .40), sobr=(0, 10), boca='triste')
@@ -44,9 +44,16 @@ def plano_A():
     oz = [o for o in bpy.data.objects if o.name.startswith('oz')]
     for o in oz: o['z0'] = o.scale[2]
 
+    po = [fumaca((0, 0, 0)) for _ in range(4)]
+
     def pose(t):
-        cam.data.lens = rampa(t, 0, 3.7, 70, 80)
-        k = cai(t, .0, .55); cs.scale = (1 + .06 * (1 - k), 1 + .06 * (1 - k), .82 + .18 * k); cs.location.z = .02  # assenta no chão com peso
+        cam.data.lens = rampa(t, 0, 2.25, 74, 86)
+        q = min(1, t / .17); k = cai(t, .17, .5)                      # a casinha despenca do céu e amassa no chão
+        cs.location.z = .02 + .95 * (1 - q * q); a_ = 0 if t < .17 else 1 - k
+        cs.scale = (1 + .10 * a_, 1 + .10 * a_, 1 - .22 * a_ if t >= .17 else 1.06)
+        car['raiz'].location.z = .05 + .10 * math.sin(math.pi * min(1, max(0, (t - .2) / .3)))
+        for n, (o, (x, y)) in enumerate(zip(po, ((.0, .25), (1.12, .2), (.25, .12), (.9, .08)))):
+            u = min(1, max(0, (t - .17) / .55)); o.location = (x + (-.22 if n % 2 == 0 else .2) * u, y - .12 * u, .08 + .10 * u); o.scale = (max(.001, math.sin(u * math.pi)) * 1.5,) * 3
         yaw = rampa(t, 2.55, 2.95, 18, -12)
         car['cabeca'].rotation_euler = (R(4 + 2 * math.sin(t * 2.2)), R(rampa(t, 2.6, 3.0, 0, -6)), R(yaw + rampa(t, .1, .4, -26, 0)))
         mx = rampa(t, .05, .25, -.2, .85) if t < 1 else rampa(t, 2.35, 2.5, .85, -.05); mz = rampa(t, 2.35, 2.5, .15, 0)
@@ -59,7 +66,32 @@ def plano_A():
         for p in v['palp']: piscar(p, pisca(t, (.95, 2.7), .42))
         for i, o in enumerate(roupa): o.rotation_euler = (R(5 * math.sin(t * 2.6 + i)), 0, 0)
         for o in oz: o.scale[2] = o['z0'] * (0.01 if t < 1.35 else .12 if abs(t - 2.1) < .08 or abs(t - 3.3) < .05 else 1)
-    return pose, 3.7
+    return pose, 2.25
+
+
+def plano_E():
+    """2,25–3,7 s · ...ele já tem onde dormir. Visto DE DENTRO da casinha: quem dorme ali é o gambá."""
+    base(); cobogo(-.62, 1.47, 1.62, 3, 2); varal(-1.7, 1.7, 1.02, 1.75); lata((.95, 1.0, .02), 'espada', '#4FB0E5')
+    g = casinha((0, -1.45, .02), 180, None, FONTE); tapete((.13, .52, .02), 8)
+    car = caramelo((.13, .56, .05), vira=0, mira=(0, 0), cabeca=(4, 0, 0), palp=(.40, .30), sobr=(0, 10), boca='triste')
+    v = vo((-.36, 1.02, .02), vira=6, mira=(.1, -.4), cabeca=(8, 0, 0), boca='torta')
+    gm = gamba((-.10, -1.22, .245), 180)
+    for o in bpy.context.scene.objects:
+        if o.name.startswith('fundo'): o.hide_render = True          # sem a parede de trás: a câmera fica ali
+    area((-.30, -2.2, .95), (0, -1.1, .35), .5, 13, '#ffd2a0'); area((.42, -1.75, .30), (-.1, -1.2, .3), .25, 2.2, '#ff9f6a')
+    cam = camera((.0, -2.12, .34), (.0, 0, .47), 30, (0, -.5, .5), 4.0)
+
+    def pose(t):
+        cam.data.lens = rampa(t, 0, 1.45, 33, 38)
+        gm['raiz'].location.x = rampa(t, .04, .34, -.52, -.12); gm['raiz'].location.z = .245 + .022 * abs(math.sin(t * 14)) * (t < .34)
+        gm['cabeca'].rotation_euler = (R(rampa(t, .3, .5, 6, -6)), R(rampa(t, .80, .95, 0, 8)), R(rampa(t, .78, .95, 0, -128)))   # no fim ele olha para quem assiste
+        for e in gm['olhos']: e.scale = (1, 1, max(.08, 1 - max(0, 1 - abs(t - 1.18) / .09)))
+        car['cabeca'].rotation_euler = (R(4), R(rampa(t, .45, .65, 0, 13)), R(4 * math.sin(t * 3)))
+        for e in car['olhos']: mirar(e, -.05, rampa(t, .2, .35, .2, -.15))
+        for i, p in enumerate(car['palp']): piscar(p, pisca(t, (.42, .72), rampa(t, .45, .65, (.40, .30)[i], (.05, .45)[i])))
+        v['cabeca'].rotation_euler = (R(8), 0, R(8 * math.sin(t * 9) * rampa(t, .5, .6, 0, 1)))
+        for e in v['olhos']: mirar(e, .3, -.5)
+    return pose, 1.5
 
 
 def plano_B():
@@ -88,18 +120,20 @@ def forno(g, loc=(0, -.12, .35)):
 
 def plano_C():
     """5,5–7,6 s · Aí você põe a mão lá dentro..."""
-    base(); g = casinha((.10, .55, .02), -10, 'CARAMELO', FONTE); d = forno(g, (0, -.05, .35)); lata((-.98, .45, .02), 'mj', '#F2668B')
+    base(); g = casinha((.10, .55, .02), -10, 'CARAMELO', FONTE, olhos=True); oz = [o for o in bpy.context.scene.objects if o.name.startswith('oz')]; e0 = {o.name: tuple(o.scale) for o in oz}; d = forno(g, (0, -.05, .35)); lata((-.98, .45, .02), 'mj', '#F2668B')
     m = braco_vo((.55, -1.6, .55), (0, 0, 14)); fum = [fumaca((0, 0, 0)) for _ in range(2)]
-    cam = camera((-.25, -4.6, 1.55), (.12, .1, .60), 88, (.05, .05, .42), 2.4)
+    cam = camera((-.35, -4.3, .95), (.10, .1, .52), 112, (.05, .05, .42), 2.4)
 
     def pose(t):
-        cam.location.z = rampa(t, 0, 2.1, 1.6, 1.35); olhar(cam, (.12, .1, .60))
-        ent = rampa(t, .15, .95, 0, 1); sai = rampa(t, 1.42, 1.62, 0, 1)
+        cam.location.y = rampa(t, 0, 1.3, -4.3, -3.95); olhar(cam, (.10, .1, .52))
+        ent = rampa(t, -.25, .78, 0, 1); sai = rampa(t, 1.42, 1.62, 0, 1)
         y = -1.75 + 1.72 * ent - 1.05 * sai; treme = .02 * math.sin(t * 60) * (rampa(t, 1.3, 1.35, 0, 1))
         m.location = (.34 - .20 * ent + .22 * sai + treme, y, .30 + .05 * math.sin(t * 5) + .34 * sai); m.rotation_euler = (R(-4 + 22 * sai), R(18 * math.sin(t * 34) * sai), R(8))
         d.energy = rampa(t, .7, 1.4, 6, 44) + 5 * math.sin(t * 17)
         for i, f in enumerate(fum):
             u = (max(0, t - 1.15) * .8 + i * .5) % 1; f.location = (-.02 + i * .1, -.02 - u * .15, .62 + u * .5); f.scale = (max(.001, math.sin(u * math.pi)) * 1.15 * (t > 1.15),) * 3
+        ab = 1 - .95 * max(0, 1 - abs(t - .42) / .12) if t < .8 else rampa(t, 1.0, 1.08, 1, 1.45)   # o gambá pisca e arregala quando a mão entra
+        for o in oz: o.scale = (e0[o.name][0] * max(1, ab), e0[o.name][1], e0[o.name][2] * max(.06, ab))
         s_ = 1 + .03 * math.sin(t * 40) * rampa(t, 1.3, 1.4, 0, 1); g.scale = (s_, 1, 2 - s_)
     return pose, 2.1
 

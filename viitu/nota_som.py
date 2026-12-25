@@ -85,7 +85,7 @@ def medir(projeto: str, mp4: Path | None = None) -> dict:
     mp4 = mp4 or next((p for p in (RAIZ / "remotion" / "out" / f"{projeto}.mp4", pasta / f"{projeto}.mp4", pasta / "saida" / "previa.mp4") if p.exists()), None)
     if mp4 is None:
         raise SystemExit(f"nota_som: não achei o vídeo de {projeto}")
-    cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
+    cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8")) if (pasta / "cenas.json").exists() else {"som_v2": True}   # canal novo (cinema3d/montar.py) não usa cenas.json
     from viitu.regua import exige
     novo = exige(projeto)                         # do vd063 em diante a mixagem aprovada (som_v2) é obrigatória
     lufs, pico = volume(mp4)
