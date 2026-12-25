@@ -46,6 +46,11 @@
   "imagem_prova": {
    "nota": 2,
    "porque": "9 de 10: só em 'no Brasil' a abelha da tela é a do Texas"
+  },
+  "som": {
+   "nota": 2,
+   "porque": "nota de som 10.0",
+   "auto": true
   }
  }
 }

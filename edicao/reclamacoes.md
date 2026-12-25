@@ -217,3 +217,6 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Capa com clipe de reserva do 3D (vd069_v2):** saiu uma panela. Agora `viitu.capa` pula cena 3D e avisa.
 - **Abertura em faixa borrada (vd062_v2):** foto antiga em alta, colorida e animada em tela cheia, vale mais que filme pequeno e borrado (avisar na descrição que a cor e o movimento são da edição).
 - **Música com grave demais no celular (vd066_v2):** `som_v2.musica_grave_db` (opcional) baixa só o grave da trilha.
+- **Transição em cima da fala (vd077, 25/12, achado por nós):** o whoosh caía junto de "nem" e "com" e o celular entendia 87% das palavras (só a voz: 93%). `whoosh_em` vai nas trocas em que a voz faz pausa. A nota de som agora roda também na PRÉVIA (`pipeline`, etapa 6b), antes do render.
+- **Legenda em cima do rosto (vd074 e vd077, 25/12, achado por nós):** clipe com rosto no terço de cima pede `legenda_y` na cena (430 acima da cabeça, ou 960–1200 abaixo). Conferir na prancha das partes.
+- **Capa com título em cima do rosto (vd074, 25/12):** `viitu.capa … --y 1400` põe o título embaixo.

@@ -49,6 +49,8 @@ def previa(p: str) -> None:
     if any(c.get("animacao") for c in cfg["cenas"]):
         _rodar("5b/7 NOTA DA ANIMAÇÃO 3D (vazia · câmera · vivo · balões+som)", [PY, "-m", "viitu.animacao_nota", p])
     _rodar("6/7 som final + SOM MEDIDO", [PY, "-m", "viitu.som_final", p, "--previa"])
+    # vd077 (25/12): a transição caía em cima da fala e só a entrega, depois do render, percebeu → mesma nota já na prévia
+    _rodar("6b/7 NOTA DE SOM na prévia", [PY, "-m", "viitu.nota_som", p, str(pasta / "saida" / "previa.mp4")])
     r = subprocess.run([PY, "-c", f"from viitu.entrega import _tarjas; print(_tarjas('{p}'))"], cwd=RAIZ,
                        capture_output=True, text=True).stdout.strip()
     print(f"\n▶ 7/7 faixa preta: {r or '[]'}")
