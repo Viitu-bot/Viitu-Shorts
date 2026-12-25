@@ -46,3 +46,12 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
   vd060 pontes 24/12 · O-L0Ltciag0 (postId d14d2f95-71d4-4d21-8823-16792242ffb1) ·
   vd059 ouro 25/12 · iICWSLDQD2k (postId 2487e3b1-580b-433a-a2c3-9b47bce736ba) ·
   vd061 trem 26/12 · C5mydBfdyew (postId a2e2ad07-46d6-46eb-acd4-474fffe68070). Comentário fixado e enquete: à mão no app.
+- 25/12 (~16:00 UTC), com o 'pode' do dono — os 7 de janeiro TROCADOS pelas versões _v2 (exagero limpo + som da ponte + cenas de impacto). Mesmo título, dia e hora. Conferido na lista do YouTube: 7 novos com data, 7 antigos privados e sem data (guardados, não apagados), os outros 9 da fila iguais:
+  vd058_v2 01/01 06h · wDG5Nn81UlA (postId 05f72aaa-a130-41c3-8f83-37f522709765) · antigo Qbd8TDQHWb8 desprogramado
+  vd062_v2 02/01 06h · wirLaCuhqoo (postId 073e9905-a929-4063-b446-cf35d19be481) · antigo K-k9FQNF41U desprogramado
+  vd065_v2 03/01 18h · jkxVF2LaN24 (postId 857305c1-0d32-4d02-9ef4-e03167247e34) · antigo hY6brsBvhGE desprogramado
+  vd066_v2 04/01 06h · ZqTSIDpCyac (postId d9d4a64f-e704-459c-b704-4e73ac856f1b) · antigo 47a9jxKw-Lw desprogramado
+  vd069_v2 05/01 18h · LZQPzD2DcNQ (postId 0d53d946-67a7-4221-87dc-6c14cf9320e2) · antigo Yfb5tX09K3M desprogramado
+  vd070_v2 06/01 06h · 1HoeYx-OrM4 (postId 2a8a802a-797d-4e4b-998e-2a2619d6f78b) · antigo Te5Isl9VDGc desprogramado
+  vd073_v2 07/01 18h · ukuPOhdeHnE (postId 3fbcc358-1c73-4078-b2b8-f907da761a4f) · antigo IJx8FNmZxcw desprogramado
+  Aprendido: 14 envios no mesmo dia passaram (7 às 05:32 UTC e 7 às 15:53 UTC) — o limite de 3 por dia de meados de dezembro não apareceu. Tirar da fila = vidiq_update_video com privacyStatus private e sem publishAt (5 créditos). Comentário fixado e enquete: à mão no app.

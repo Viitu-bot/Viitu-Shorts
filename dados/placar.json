@@ -44,6 +44,16 @@
   "views": 26437,
   "visibilidade": "public"
  },
+ "1HoeYx-OrM4": {
+  "agendado": "2027-01-06T09:00:00Z",
+  "cenas3d": 31,
+  "choque": "Contraste",
+  "duracao": 23,
+  "projeto": "vd070_v2",
+  "publicado": "2026-12-25T15:53:13Z",
+  "titulo": "O erro que transforma o óleo numa bola de fogo 🔥",
+  "visibilidade": "private"
+ },
  "1c9X3GiZqaU": {
   "agendado": null,
   "compart": 0,
@@ -69,17 +79,6 @@
   "titulo": "A confiança surreal desse cachorrinho 🐕",
   "views": 6608,
   "visibilidade": "public"
- },
- "47a9jxKw-Lw": {
-  "agendado": "2027-01-04T09:00:00Z",
-  "cenas3d": 0,
-  "choque": "Contraste",
-  "duracao": 51,
-  "formato": "F4",
-  "projeto": "vd066_ponte_soldados",
-  "publicado": "2026-12-25T05:33:12Z",
-  "titulo": "Por que soldado não pode marchar em cima de ponte? 😳",
-  "visibilidade": "private"
  },
  "52_RUDzYYz4": {
   "agendado": null,
@@ -423,16 +422,6 @@
   "views2d": 28230,
   "visibilidade": "public"
  },
- "IJx8FNmZxcw": {
-  "agendado": "2027-01-07T21:00:00Z",
-  "cenas3d": 0,
-  "choque": "Contraste",
-  "duracao": 22,
-  "projeto": "vd073_v2",
-  "publicado": "2026-12-25T05:33:33Z",
-  "titulo": "O erro de deixar o celular carregando na cama 🔥",
-  "visibilidade": "private"
- },
  "IY-Jv7qBPVc": {
   "agendado": null,
   "compart": 0,
@@ -473,17 +462,6 @@
   "views2d": 1509,
   "visibilidade": "public"
  },
- "K-k9FQNF41U": {
-  "agendado": "2027-01-02T09:00:00Z",
-  "cenas3d": 91,
-  "choque": "Contraste",
-  "duracao": 24,
-  "formato": "F3",
-  "projeto": "vd062_duas_bombas",
-  "publicado": "2026-12-25T05:32:09Z",
-  "titulo": "O homem que sobreviveu a duas bombas atômicas 😳",
-  "visibilidade": "private"
- },
  "Km-zgINDMMU": {
   "agendado": null,
   "compart": 0,
@@ -509,6 +487,17 @@
   "titulo": "Eles apostaram corrida de bike no galpão e o ponteiro estourou 🤯🚲",
   "views": 16481,
   "visibilidade": "public"
+ },
+ "LZQPzD2DcNQ": {
+  "agendado": "2027-01-05T21:00:00Z",
+  "cenas3d": 58,
+  "choque": "Contraste",
+  "duracao": 24,
+  "formato": "F3",
+  "projeto": "vd069_v2",
+  "publicado": "2026-12-25T15:53:12Z",
+  "titulo": "O alpinista que cortou a corda do próprio amigo 😳",
+  "visibilidade": "private"
  },
  "MtiKIIs44ME": {
   "agendado": null,
@@ -619,16 +608,6 @@
   "views2d": 11165,
   "visibilidade": "public"
  },
- "Qbd8TDQHWb8": {
-  "agendado": "2027-01-01T09:00:00Z",
-  "cenas3d": 0,
-  "duracao": 22,
-  "formato": "F2",
-  "projeto": "vd058_arraia",
-  "publicado": "2026-12-25T05:32:01Z",
-  "titulo": "O bicho que venceu o Caçador de Crocodilos 🌊",
-  "visibilidade": "private"
- },
  "ShjwFkOv0W4": {
   "agendado": null,
   "cenas3d": 0,
@@ -657,16 +636,6 @@
   "titulo": "Piscou o olho, perdeu o dedo! 🥩",
   "views": 25862,
   "visibilidade": "public"
- },
- "Te5Isl9VDGc": {
-  "agendado": "2027-01-06T09:00:00Z",
-  "cenas3d": 0,
-  "choque": "Contraste",
-  "duracao": 23,
-  "projeto": "vd070_agua_oleo",
-  "publicado": "2026-12-25T05:33:23Z",
-  "titulo": "O erro que transforma o óleo numa bola de fogo 🔥",
-  "visibilidade": "private"
  },
  "Tfu1SEB0Izw": {
   "agendado": null,
@@ -762,17 +731,6 @@
   "views": 27,
   "visibilidade": "public"
  },
- "Yfb5tX09K3M": {
-  "agendado": "2027-01-05T21:00:00Z",
-  "cenas3d": 92,
-  "choque": "Contraste",
-  "duracao": 24,
-  "formato": "F3",
-  "projeto": "vd069_corda",
-  "publicado": "2026-12-25T05:33:20Z",
-  "titulo": "O alpinista que cortou a corda do próprio amigo 😳",
-  "visibilidade": "private"
- },
  "ZT3rCGDRVdY": {
   "agendado": null,
   "cenas3d": 67,
@@ -802,6 +760,17 @@
   "retencao": 36,
   "titulo": "Ele ignorou a polícia pra ver a onda de perto 🌊",
   "views": 3,
+  "visibilidade": "private"
+ },
+ "ZqTSIDpCyac": {
+  "agendado": "2027-01-04T09:00:00Z",
+  "cenas3d": 40,
+  "choque": "Contraste",
+  "duracao": 51,
+  "formato": "F4",
+  "projeto": "vd066_v2",
+  "publicado": "2026-12-25T15:53:12Z",
+  "titulo": "Por que soldado não pode marchar em cima de ponte? 😳",
   "visibilidade": "private"
  },
  "c21Cg19wHLE": {
@@ -927,16 +896,6 @@
   "views": 4380,
   "visibilidade": "public"
  },
- "hY6brsBvhGE": {
-  "agendado": "2027-01-03T21:00:00Z",
-  "cenas3d": 50,
-  "choque": "Contraste",
-  "duracao": 24,
-  "projeto": "vd065_botijao",
-  "publicado": "2026-12-25T05:32:21Z",
-  "titulo": "Por que botijão pegando fogo quase nunca explode? 🔥",
-  "visibilidade": "private"
- },
  "hoMoGxAfteg": {
   "agendado": null,
   "compart": 1,
@@ -992,6 +951,16 @@
   "views": 1897,
   "views2d": 1683,
   "visibilidade": "public"
+ },
+ "jkxVF2LaN24": {
+  "agendado": "2027-01-03T21:00:00Z",
+  "cenas3d": 33,
+  "choque": "Contraste",
+  "duracao": 24,
+  "projeto": "vd065_v2",
+  "publicado": "2026-12-25T15:53:11Z",
+  "titulo": "Por que botijão pegando fogo quase nunca explode? 🔥",
+  "visibilidade": "private"
  },
  "lBlAjbIdHyQ": {
   "agendado": null,
@@ -1102,6 +1071,16 @@
   "views": 7515,
   "visibilidade": "public"
  },
+ "ukuPOhdeHnE": {
+  "agendado": "2027-01-07T21:00:00Z",
+  "cenas3d": 12,
+  "choque": "Contraste",
+  "duracao": 22,
+  "projeto": "vd073_v2",
+  "publicado": "2026-12-25T15:53:14Z",
+  "titulo": "O erro de deixar o celular carregando na cama 🔥",
+  "visibilidade": "private"
+ },
  "uoCyVfoyIlg": {
   "agendado": null,
   "cenas3d": 56,
@@ -1156,6 +1135,27 @@
   "views": 121131,
   "views2d": 91277,
   "visibilidade": "public"
+ },
+ "wDG5Nn81UlA": {
+  "agendado": "2027-01-01T09:00:00Z",
+  "cenas3d": 0,
+  "duracao": 22,
+  "formato": "F2",
+  "projeto": "vd058_v2",
+  "publicado": "2026-12-25T15:53:10Z",
+  "titulo": "O bicho que venceu o Caçador de Crocodilos 🌊",
+  "visibilidade": "private"
+ },
+ "wirLaCuhqoo": {
+  "agendado": "2027-01-02T09:00:00Z",
+  "cenas3d": 46,
+  "choque": "Contraste",
+  "duracao": 24,
+  "formato": "F3",
+  "projeto": "vd062_v2",
+  "publicado": "2026-12-25T15:53:10Z",
+  "titulo": "O homem que sobreviveu a duas bombas atômicas 😳",
+  "visibilidade": "private"
  },
  "zHHCqwHHrrw": {
   "agendado": null,

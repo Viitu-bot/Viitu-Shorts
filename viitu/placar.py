@@ -124,6 +124,15 @@ def atualizar(resultados: list[dict]) -> dict:
             janela = [por_dia.get(x.isoformat(), (0, 0)) for x in (estreia, seguinte)]
             if sum(v for v, _ in janela):
                 d["views2d"] = sum(v for v, _ in janela)
+    por_titulo: dict[str, list[str]] = {}
+    for vid, d in base.items():
+        por_titulo.setdefault(_norm(d.get("titulo", "")), []).append(vid)
+    for vids in por_titulo.values():                                  # versão trocada antes de sair (25/12, os _v2): privada,
+        if len(vids) > 1:                                             # sem data e sem views = guardada, não conta no placar
+            for vid in vids:
+                d = base[vid]
+                if d.get("visibilidade") == "private" and not d.get("agendado") and not d.get("views"):
+                    del base[vid]
     titulos = _projetos_por_titulo()
     for d in base.values():
         k = _norm(d.get("titulo", ""))
