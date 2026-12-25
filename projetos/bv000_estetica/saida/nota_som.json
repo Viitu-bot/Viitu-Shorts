@@ -1,7 +1,7 @@
 {
- "arquivo": "/tmp/claude-0/s/679921025614/scratchpad/bl/teste.mp4",
- "nota": 8.0,
- "liberado": true,
+ "arquivo": "projetos/bv000_estetica/saida/trecho_casa_da_vo.mp4",
+ "nota": 6.0,
+ "liberado": false,
  "itens": [
   {
    "item": "volume geral",
@@ -11,26 +11,26 @@
   },
   {
    "item": "pico",
-   "valor": "-1.4 dBTP (até −0,5; ideal −1)",
+   "valor": "-1.5 dBTP (até −0,5; ideal −1)",
    "ok": true,
    "obrigatorio": true
   },
   {
    "item": "música no celular",
-   "valor": "-30 dB contra a voz (bom: -16 a -9)",
-   "ok": false,
+   "valor": "-14 dB contra a voz (bom: -16 a -9)",
+   "ok": true,
    "obrigatorio": false
   },
   {
    "item": "mixagem aprovada pelo dono",
-   "valor": "som_v2 ligado",
-   "ok": true,
+   "valor": "mixagem do canal novo, o dono ainda não avaliou",
+   "ok": false,
    "obrigatorio": false
   },
   {
    "item": "palavras entendidas no celular",
-   "valor": "93% (só a voz: 93%)",
-   "ok": true,
+   "valor": "87% (só a voz: 93%)",
+   "ok": false,
    "obrigatorio": true
   }
  ]

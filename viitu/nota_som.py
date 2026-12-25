@@ -85,7 +85,7 @@ def medir(projeto: str, mp4: Path | None = None) -> dict:
     mp4 = mp4 or next((p for p in (RAIZ / "remotion" / "out" / f"{projeto}.mp4", pasta / f"{projeto}.mp4", pasta / "saida" / "previa.mp4") if p.exists()), None)
     if mp4 is None:
         raise SystemExit(f"nota_som: não achei o vídeo de {projeto}")
-    cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8")) if (pasta / "cenas.json").exists() else {"som_v2": True}   # canal novo (cinema3d/montar.py) não usa cenas.json
+    cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8")) if (pasta / "cenas.json").exists() else {"canal_novo": True}   # canal novo (cinema3d/montar.py) não usa cenas.json
     from viitu.regua import exige
     novo = exige(projeto)                         # do vd063 em diante a mixagem aprovada (som_v2) é obrigatória
     lufs, pico = volume(mp4)
@@ -94,7 +94,7 @@ def medir(projeto: str, mp4: Path | None = None) -> dict:
     mus = musica_no_celular(st) if (st / "leito_m.wav").exists() else None
     itens.append(("música no celular", "sem as camadas para medir" if mus is None else f"{mus:.0f} dB contra a voz (bom: {MUSICA_OK[0]:.0f} a {MUSICA_OK[1]:.0f})",
                   mus is not None and MUSICA_OK[0] <= mus <= MUSICA_OK[1], novo))
-    itens.append(("mixagem aprovada pelo dono", "som_v2 ligado" if cfg.get("som_v2") else "mixagem antiga (sem som_v2)", bool(cfg.get("som_v2")), novo))
+    itens.append(("mixagem aprovada pelo dono", "som_v2 ligado" if cfg.get("som_v2") else "mixagem do canal novo, o dono ainda não avaliou" if cfg.get("canal_novo") else "mixagem antiga (sem som_v2)", bool(cfg.get("som_v2")), novo))
     alvo = _norm(" ".join(q["palavra"] for q in _palavras(pasta)))
     voz = _ler(st / "voz_m.wav") if (st / "voz_m.wav").exists() else np.zeros(0, np.float32)
     ent = entendidas([_ler(mp4, CELULAR)] + ([voz] if len(voz) else []), alvo)
