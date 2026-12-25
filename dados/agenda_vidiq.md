@@ -55,3 +55,9 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
   vd070_v2 06/01 06h · 1HoeYx-OrM4 (postId 2a8a802a-797d-4e4b-998e-2a2619d6f78b) · antigo Te5Isl9VDGc desprogramado
   vd073_v2 07/01 18h · ukuPOhdeHnE (postId 3fbcc358-1c73-4078-b2b8-f907da761a4f) · antigo IJx8FNmZxcw desprogramado
   Aprendido: 14 envios no mesmo dia passaram (7 às 05:32 UTC e 7 às 15:53 UTC) — o limite de 3 por dia de meados de dezembro não apareceu. Tirar da fila = vidiq_update_video com privacyStatus private e sem publishAt (5 créditos). Comentário fixado e enquete: à mão no app.
+- 25/12 (~18:47 UTC), com o 'pode' do dono ("Pode, agenda os 4") — teste CENA REAL 12–18 s, todos às 18:00 (21:00 UTC), privados até a hora. Lembrete da comparação: 02/01 14:12 (trig_01VdgKvMp1WRkQNhF3iySp8n):
+  vd074 28/12 18h · vaqkzl1Obxs (postId ceebb46e-336c-41d5-8e5a-6fac0ce86aae)
+  vd075 29/12 18h · NwCTC3lf8z8 (postId d9289894-3197-41e3-b8f4-b7e3aad98c12)
+  vd076 30/12 18h · TN_JFMIQKc4 (postId 9e433d80-899d-4558-a62d-fb17c9eb59b1)
+  vd077 31/12 18h · Fx_eDGKmFN0 (postId 017a0d3b-7e82-46ee-8317-754a6095a87c)
+  'Conteúdo alterado' ficou sem resposta (cenas reais, sem IA na imagem). Comentário fixado e enquete: à mão no app.
