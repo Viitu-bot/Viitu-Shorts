@@ -47,6 +47,7 @@ import {TrincheiraToy3D} from './animacoes/TrincheiraToy3D';
 import {AviaoToy3D} from './animacoes/AviaoToy3D';
 import {CelaToy3D} from './animacoes/CelaToy3D';
 import {TravesseiroToy3D} from './animacoes/TravesseiroToy3D';
+import {LimpoCtx} from './estetica';
 import {OleoToy3D} from './animacoes/OleoToy3D';
 import {PonteToy3D} from './animacoes/PonteToy3D';
 import {EjetorToy3D} from './animacoes/EjetorToy3D';
@@ -438,6 +439,7 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
     return v;
   };
   return (
+    <LimpoCtx.Provider value={!!plano.visual?.limpo}>
     <AbsoluteFill style={{backgroundColor: 'black'}}>
       <AbsoluteFill style={{transform: cam
         ? `translate(${t.x + cam.x}px, ${t.y + cam.y}px) scale(${cam.s * (t.x ? 1.03 : 1)}) rotate(${cam.r}deg)`
@@ -589,5 +591,6 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
       <Audio src={staticFile(plano.duck_assado ? 'ambiente_d.m4a' : 'ambiente.m4a')} volume={(f) => Q(M(plano,'som_original') * vacuo(f) * DC(plano, f))} />
       <Audio src={staticFile('audio.m4a')} volume={M(plano,'voz')} />
     </AbsoluteFill>
+    </LimpoCtx.Provider>
   );
 };

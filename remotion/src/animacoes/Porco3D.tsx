@@ -1,4 +1,5 @@
-import React, {useMemo} from 'react';
+import React, {useContext, useMemo} from 'react';
+import {LimpoCtx} from '../estetica';
 import * as THREE from 'three';
 import {interpolate, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
@@ -31,16 +32,19 @@ const Prop: React.FC<{m: THREE.Group | null; alvo: number; pos: [number, number,
 };
 
 // acabamento de cinema: vinheta + grão + leve tom quente
-export const Cinema: React.FC = () => (
+export const Cinema: React.FC = () => {
+  const limpo = useContext(LimpoCtx);                                // exagero limpo: sem borda escura
+  return (
   <div style={{position: 'absolute', inset: 0, pointerEvents: 'none'}}>
-    <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.38) 100%)'}} />
+    {!limpo && <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.38) 100%)'}} />}
     <div style={{position: 'absolute', inset: 0, background: 'rgba(255,170,90,0.05)', mixBlendMode: 'overlay'}} />
     <svg width="100%" height="100%" style={{position: 'absolute', inset: 0, opacity: 0.07, mixBlendMode: 'overlay'}}>
       <filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" /></filter>
       <rect width="100%" height="100%" filter="url(#g)" />
     </svg>
   </div>
-);
+  );
+};
 
 export const Porco3D: React.FC<{fase: string; dur: number; eventos: Record<string, number>}> = ({fase, dur, eventos}) => {
   const f = useCurrentFrame();

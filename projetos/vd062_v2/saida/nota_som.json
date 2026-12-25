@@ -1,0 +1,37 @@
+{
+ "arquivo": "remotion/out/vd062_v2.mp4",
+ "nota": 10.0,
+ "liberado": true,
+ "itens": [
+  {
+   "item": "volume geral",
+   "valor": "-14.2 LUFS (alvo −14)",
+   "ok": true,
+   "obrigatorio": true
+  },
+  {
+   "item": "pico",
+   "valor": "-1.2 dBTP (até −0,5; ideal −1)",
+   "ok": true,
+   "obrigatorio": true
+  },
+  {
+   "item": "música no celular",
+   "valor": "-13 dB contra a voz (bom: -16 a -9)",
+   "ok": true,
+   "obrigatorio": true
+  },
+  {
+   "item": "mixagem aprovada pelo dono",
+   "valor": "som_v2 ligado",
+   "ok": true,
+   "obrigatorio": true
+  },
+  {
+   "item": "palavras entendidas no celular",
+   "valor": "93% (só a voz: 93%)",
+   "ok": true,
+   "obrigatorio": true
+  }
+ ]
+}
