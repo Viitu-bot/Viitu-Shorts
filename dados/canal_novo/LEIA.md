@@ -1,0 +1,42 @@
+# Canal novo — plano (25/12/2026). ESPERANDO O "PODE" DO DONO
+
+Pedido do dono (25/12): "não quero seguir a mesma formula errada… modelar um outro canal ainda no nicho de curiosidades… pesquisa técnica
+e profunda pra entrar em uma massa de gente… a gente pega 3 canais de exemplo depois de definir o nicho… sem ficar fazendo varios teates".
+Substitui a sugestão do canal em espanhol (`dados/segundo_canal_2026-12-25.md`). Nada é criado, agendado ou publicado sem o "pode".
+
+- **Página do dono:** `estrategia.html` (gerada por `gera.py` a partir de `molde.html` + `temas.json` + `roteiro_piloto.txt`).
+- **Nicho:** bicho de casa/quintal explicado em 3D pela ESCALADA (solução boba → problema → "então você…" → apelido → próximo problema), 2:20–2:50.
+- **Nome proposto:** Bichos da Vó (`@bichosdavo`, livre em 25/12). Turma fixa: vó, Juninho, caramelo, gambá. Uma casa só.
+- **Modelos:** say3D `UC6eaaIeN_X1i39vRQDlMu_g` · Anima HTML `UCxjprVj7SrQI7uHPi9gVKzw` · Desmontando o Mundo `UCoy58MTz5TS66V5VGk0pTew`.
+- **Primeiro passo depois do "pode":** piloto fora do ar (tema 1). 3D abaixo do nível dos modelos = não abre o canal.
+
+## Evidências (YouTube Data API, 25/12/2026; "mediana" = vídeo do meio da lista)
+| Medida | Resultado |
+|---|---|
+| Duração (1.578 vídeos, 33 canais do formato) | ≤ 60 s 14–19 mil · 61–110 s 20–27 mil · 111–140 s 80 mil · 141–165 s 250 mil · 166–180 s 339 mil |
+| Mesmo canal, longo (> 110 s) × curto | longo ganha em 8 de 8 |
+| Anima HTML, virada em 07/12 | 8,8 mil (35) → 2,65 mi (16, até 22/12); bicho 3,04 mi (11) × outros assuntos 311 mil (5) |
+| Bernardo Andréia, virada em ~03/12 | 102 mil → 1,11 mi |
+| Tema dentro do formato (× o normal do canal) | conflito de família 2,02 · bicho 1,98 · quintal 1,87 · obra/como funciona 0,90 · "você inventou" 0,84 |
+| Mesmo tema, execução diferente | coelho 9,1 mi (say3D) × 0,7 mi (japensou) · poleiro 3,7 × 0,5 mi |
+| Título nos longos de bicho (116) | cena 1,2 mi (n=4) · "por que" 762 mil (6) · "não é" 553 mil (24) · "como" 472 mil (22) · "NUNCA" 178 mil (33) |
+| 23 canais com 5+ longos | 100 mil até o 5º vídeo: 18 · 1 mi até o 10º: 15 · mediana ≥ 100 mil: 13 · < 30 mil: 6 |
+| Semana de publicação, % ≥ 100 mil | 39% (20/10) · 22–33% (nov) · 30–37% (início de dez) · 42% (15/12); canais ativos 11 → 30 |
+
+Limites: canais achados por busca (quem fracassou aparece menos); amostras pequenas por bicho e por título; assunto lido pelo título.
+
+## Oficial do YouTube (lido em 25/12)
+- Vídeo fraco não pune o canal; formato novo não confunde o sistema; pesa o MESMO espectador parar de assistir: support.google.com/youtube/answer/16559651
+- Bicho/animação não vira "para crianças" sozinho: answer/9528076 · efeitos de marcar infantil: answer/9527654
+- Short > 1 min com reclamação de Content ID é bloqueado → só música nossa: answer/15424877
+
+## Capacidade (medido)
+- Render: 0,39 s por quadro em 1080×1920 (cena simples) → ~30 min para 150 s. Voz: ~2.300–2.500 letras por vídeo; plano da ElevenLabs 30.671/mês.
+- Viitu 1/dia + canal novo 2/semana ≈ 30 mil (no limite). Viitu 2/dia + 2/semana ≈ 39 mil (não cabe; plano seguinte US$ 22/mês, 121 mil).
+
+## Decisão com número (cada vídeo julgado depois de 7 dias)
+- Vídeo 5 sem nenhum ≥ 100 mil → parar e refazer os 5 primeiros segundos; não mudar de assunto.
+- Vídeo 10: mediana ≥ 100 mil → 3/semana · 30–100 mil → 2/semana, mexer só no começo/título · < 30 mil sem estouro → pausar.
+
+## Pendente no roteiro-piloto
+Falta fonte para: vão do telhado, cheiro/pano usado, "virar castigo" se empurrar, "bicho de grupo". Conferir antes da voz; sem fonte, sai.

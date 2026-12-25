@@ -1,3 +1,5 @@
+> **SUPERADO em 25/12:** o dono pediu outro caminho. Plano atual: `dados/canal_novo/LEIA.md`.
+
 # Segundo canal? (pergunta do dono, 25/12/2026) — PROPOSTA, nada decidido
 
 **Pergunta:** "tô muito adiantado… abrir um outro canal… que eu consiga conciliar com esse mesmo plano do Claude."
