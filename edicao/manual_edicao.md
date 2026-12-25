@@ -138,3 +138,10 @@ calculado quadro a quadro a partir da voz (ducking por sidechain), com ataque r�
 (~8 quadros). Alvo: fundo ≥ 10 dB abaixo da voz durante a fala. Além disso, a música, o foley e o ambiente perdem
 −4 dB em 3 kHz (e −1,5 dB em 1,2 kHz): é a faixa da inteligibilidade, então a voz atravessa o fundo sem precisar
 abaixá-lo tanto. Medido no vd008: quadros com a voz disputando espaço caíram de 307 para 27 (de 669).
+
+## Conferir antes da vez de gravar (25/12, vd070 e vd065)
+- **Folha de cenas adiantada:** rodar `python3 -m viitu.decupagem <p>` assim que as cenas ficam prontas, não só na hora da prévia. Ela mostra o corte vertical de verdade e já passa o ouvido nos sons (no vd065 e no vd066 barrou 7 sons antes de travar a fila).
+- **Clipe deitado cortado em pé:** olhar se a AÇÃO ficou dentro do quadro (no vd070, "desliga o fogo" mostrava só o braço; o botão tinha ficado de fora). Se o clipe mostra a ação ao contrário (ligando em vez de desligando), usar o trecho de trás para frente.
+- **Mudou só uma cena depois do render das partes?** Pranchas do vídeo pronto: `python3 -m viitu.partes <p> --do-final` (segundos, em vez de regravar tudo).
+- **Fato sobre pessoa ferida ou não** só entra no kit com notícia que diga isso; sem fonte, escrever "não achei".
+- **Capa:** sempre tirada do vídeo novo; capa de versão antiga tem a borda escura.
