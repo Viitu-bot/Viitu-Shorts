@@ -32,27 +32,26 @@
  "excecao_dono": {
   "teste_formatos": "F3 história de pessoa 20–25 s (dono 15/12)"
  },
- "creditos_descricao": "Cogumelo de Nagasaki (1945): U.S. Navy / National Archives. Casas e plateia: Operation Cue, teste nuclear nos EUA em 1955 (Federal Civil Defense Administration). Hiroshima em 1946: USSBS / National Archives. Avião: \"Inside the Enola Gay\", National Archives. Tudo domínio público. Raio (Pexels): Evgenij Mikhailov. Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: Wikipedia e Japan Times (Tsutomu Yamaguchi).",
+ "creditos_descricao": "Nuvem de Nagasaki (1945): foto da U.S. Army Air Forces / Library of Congress, colorida e animada na edição. Casas e plateia: Operation Cue, teste nuclear nos EUA em 1955 (Federal Civil Defense Administration). Hiroshima em 1946: USSBS / National Archives. Avião: \"Inside the Enola Gay\", National Archives. Tudo domínio público. Raio (Pexels): Evgenij Mikhailov. Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: Wikipedia e Japan Times (Tsutomu Yamaguchi).",
  "cenas": [
   {
    "em": "Esse",
-   "clipe": "nagasaki_burst_limpo.mp4",
-   "inicio": 36.5,
+   "clipe": "nagasaki_foto_1945.mp4",
+   "inicio": 0.0,
    "alvo": [
-    0.42,
-    0.4
+    0.5,
+    0.45
    ],
    "zoom": [
-    1.2,
-    1.45
+    1.0,
+    1.22
    ],
-   "layout": "inteiro",
    "_parte": "GANCHO",
    "_sensacao": "susto",
    "_nota": 9,
    "_choque": "contraste",
-   "_funcao": "REAL (gancho): o cogumelo de Nagasaki, filmado em 1945",
-   "_enquadramento": "AÇÃO: o cogumelo (centro = a nuvem)",
+   "_funcao": "REAL (gancho): a foto oficial da nuvem de Nagasaki, 9/8/1945, colorida e animada na edição",
+   "_enquadramento": "AÇÃO: o cogumelo crescendo (centro = a nuvem), em tela cheia",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
@@ -63,7 +62,7 @@
      "dur": 1.4,
      "desc": "muffled explosion boom",
      "em": "Esse",
-     "no_clipe": 36.55
+     "no_clipe": 0.05
     }
    ]
   },

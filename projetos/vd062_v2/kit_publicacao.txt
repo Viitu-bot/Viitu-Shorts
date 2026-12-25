@@ -3,7 +3,7 @@ KIT DE PUBLICAÇÃO — vd062 (agendar: sábado 02/01/2027 às 06:00) · formato
 1. TÍTULO E DESCRIÇÃO CURTA
 Título: O homem que sobreviveu a duas bombas atômicas 😳
 Descrição: Tsutomu Yamaguchi estava em Hiroshima a trabalho em 6 de agosto de 1945. Queimado, voltou pra casa, em Nagasaki. Três dias depois, contava o que viu ao chefe quando a segunda bomba caiu. Ele sobreviveu, foi reconhecido oficialmente como sobrevivente das duas e viveu até os 93 anos.
-Imagens históricas (domínio público): cogumelo de Nagasaki (1945), U.S. Navy / National Archives · casas e plateia: teste nuclear Operation Cue, EUA, 1955 · Hiroshima em 1946 e avião: National Archives. São ilustrativas. Raio (Pexels): Evgenij Mikhailov. Animação 3D própria (boneco do canal). Modelo 3D: "Mini Chibi Kid" by joaobaltieri (CC BY). Música: mistério, ElevenLabs. Sons: ElevenLabs.
+Imagens históricas (domínio público): nuvem de Nagasaki (1945), foto oficial da U.S. Army Air Forces / Library of Congress, colorida e animada na edição · casas e plateia: teste nuclear Operation Cue, EUA, 1955 · Hiroshima em 1946 e avião: National Archives. São ilustrativas. Raio (Pexels): Evgenij Mikhailov. Animação 3D própria (boneco do canal). Modelo 3D: "Mini Chibi Kid" by joaobaltieri (CC BY). Música: mistério, ElevenLabs. Sons: ElevenLabs.
 Fontes: Wikipedia e Japan Times (Tsutomu Yamaguchi).
 #curiosidades #historia #japao #historiareal
 
@@ -23,7 +23,8 @@ Explicação: Tsutomu Yamaguchi morreu em 2010, aos 93 anos.
 capa.jpg (título: SOBREVIVEU | DUAS VEZES).
 
 5. AVISOS PARA O DONO
-- As imagens reais são filmes do governo dos EUA (domínio público) e um raio do Pexels; o resto é 3D nosso: sem risco de direitos.
+- A primeira cena é a foto oficial da nuvem de Nagasaki, de 1945; a cor e o movimento foram feitos na edição (a descrição avisa).
+- As outras imagens reais são filmes do governo dos EUA (domínio público) e um raio do Pexels; o resto é 3D nosso: sem risco de direitos.
 - A janela e a casa explodindo são de um teste nuclear de 1955, e a tela avisa isso. Quem pedala é uma pessoa em Hiroshima em 1946, não o homem da história.
 - Assunto é guerra: o vídeo não mostra ferido de verdade nem sangue, e não faz piada com a tragédia.
 - Título reserva: Como um homem escapou de duas bombas atômicas? 😳

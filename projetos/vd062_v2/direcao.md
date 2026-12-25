@@ -16,3 +16,6 @@ o clarão, a nuvem e a cara dele. Nada de piada com a tragédia; a graça é a S
 | viveu até os 93 | velhinho sorrindo | grisalho, óculos, suéter azul | cerejeira |
 | sorte rara, igual você | aponta pra quem assiste | velhinho | trevos e pétalas caindo |
 | se não é, se inscreve porque | de costas, vira pra câmera (emenda no gancho) | camisa branca + maleta | a rua antes de tudo |
+
+
+**Troca 25/12:** o filme de Nagasaki ficava pequeno e borrado na abertura; entrou a foto oficial em alta (Library of Congress), em tela cheia, colorida e com a nuvem crescendo.
