@@ -11,7 +11,7 @@
   },
   {
    "item": "pico",
-   "valor": "-1.2 dBTP (até −0,5; ideal −1)",
+   "valor": "-1.4 dBTP (até −0,5; ideal −1)",
    "ok": true,
    "obrigatorio": true
   },
@@ -29,7 +29,7 @@
   },
   {
    "item": "palavras entendidas no celular",
-   "valor": "93% (só a voz: 93%)",
+   "valor": "96% (só a voz: 93%)",
    "ok": true,
    "obrigatorio": true
   }
