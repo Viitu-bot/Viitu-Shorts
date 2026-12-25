@@ -238,6 +238,11 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
         extra_mus = float(json.loads((pasta / "som_ajuste.json").read_text(encoding="utf-8")).get("musica_extra_db", 0))
     except Exception:
         extra_mus = 0.0
+    if v2 and v2.get("musica_grave_db"):
+        # faixa quase só de grave (vd066_v2, 25/12: sumia no celular e, subida, passava por cima da voz): baixa só o grave (< 250 Hz)
+        from scipy.signal import butter, sosfiltfilt
+        grave = sosfiltfilt(butter(2, 250, "low", fs=SR, output="sos"), L["musica"]).astype(np.float32)
+        L["musica"] = L["musica"] - grave * (1 - 10 ** (v2["musica_grave_db"] / 20))
     mus = L["musica"][:n] * para(L["musica"][:n], (v2["musica_alvo_db"] + 1.5 + corr_musica) if v2 else MD["musica_fala"] + 6 + extra_mus, fala_m)   # o sidechain tira ~6 dB → trilha em musica_fala (−24) sob a voz
     # a música "respira": sobe nas pausas da voz (só com som_ajuste.json {"musica_pausa_extra_db": N}); rampa de 0,15 s para não dar clique
     try:

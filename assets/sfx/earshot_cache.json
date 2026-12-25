@@ -2884,5 +2884,13 @@
    "a can opening",
    "a metal scrape"
   ]
+ },
+ "gen_a_heavy_steel_prison_door_slamming_shut_with_an_ec.mp3|1797187325615817479|a heavy metal door slamming shut": {
+  "verdict": "strong",
+  "z": 3.5,
+  "parece": [
+   "a snare hit",
+   "a big drum hit"
+  ]
  }
 }

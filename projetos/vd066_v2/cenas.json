@@ -1,5 +1,5 @@
 {
- "_versao": "v2b 25/12: história de 1831 em 3D + filme real de 1940 (régua 'generico', dono 25/12) + legenda branca",
+ "_versao": "v2 25/12: exagero limpo + som da ponte + 5 cenas trocadas por imagem forte (dono 25/12: \"falta clipes fortes\"); voz e texto iguais",
  "formato": "motivo_oculto",
  "impacto_em": [
   "Mas tem"
@@ -32,7 +32,7 @@
  "excecao_dono": {
   "teste_formatos": "F4 explicação longa 45–60 s (dono 15/12)"
  },
- "creditos_descricao": "Queda real: ponte de Tacoma, 1940 (domínio público, Internet Archive SF121; cor feita na edição). Vídeos (Pexels): Md muntasir Mamun, Jozef Papp, Kampus Production, Neville Kershaw, Florian Delée, Kelly, Mike Bird, Ivan Chumak, Mikhail Nilov, MART PRODUCTION, Daniela Sánchez. Pixabay: Primrose, Whitechappel79. O balanço da ponte de Londres é simulado na edição. Animação 3D: Viitu. Música: mistério, ElevenLabs. Sons: ElevenLabs.",
+ "creditos_descricao": "Queda real: ponte de Tacoma, 1940 (domínio público, Internet Archive SF121; cor feita na edição). Vídeos (Pexels): Md muntasir Mamun, Jozef Papp, Neville Kershaw, Florian Delée, Kelly, Mikhail Nilov, Daniela Sánchez, Andrea Gambirasio, Maitri Wangsa, Denys Gromov, BLACK BIRD, Buatenior. Pixabay: Primrose, Whitechappel79. O balanço da ponte de Londres é simulado na edição. Animação 3D: Viitu. Música: mistério, ElevenLabs. Sons: ElevenLabs.",
  "cenas": [
   {
    "em": "Marchando juntos",
@@ -109,8 +109,8 @@
   },
   {
    "em": "Por isso",
-   "clipe": "pexels_9467039.mp4",
-   "inicio": 14.0,
+   "clipe": "pexels_9467039_claro.mp4",
+   "inicio": 0.2,
    "alvo": [
     0.5,
     0.5
@@ -126,16 +126,12 @@
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true,
-   "foco": [
-    0.35,
-    0.5
-   ]
+   "_sujeito": true
   },
   {
    "em": "quebrar o",
-   "clipe": "pexels_40431476.mp4",
-   "inicio": 1.0,
+   "clipe": "pexels_40431476_claro.mp4",
+   "inicio": 0.2,
    "alvo": [
     0.5,
     0.5
@@ -152,10 +148,6 @@
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
@@ -163,49 +155,47 @@
      "dur": 1.4,
      "desc": "metal bridge creaking",
      "em": "quebrar",
-     "no_clipe": 1.2
+     "no_clipe": 0.4
     }
    ]
   },
   {
    "em": "Cada um",
-   "clipe": "pexels_7884813.mp4",
-   "inicio": 3.0,
+   "clipe": "pexels_34400673.mp4",
+   "inicio": 0.6,
    "alvo": [
     0.5,
     0.5
    ],
    "zoom": [
-    1.14,
-    1.0
+    1.0,
+    1.14
    ],
    "_parte": "INÍCIO",
-   "_sensacao": "leveza",
-   "_funcao": "cada um andando do seu jeito na passarela",
-   "_enquadramento": "AÇÃO: os pés de gente diferente (centro = os pés)",
+   "_sensacao": "riso",
+   "_funcao": "REAL: pinguim andando torto e olhando pro céu, cada um do seu jeito (comparação engraçada com a tropa)",
+   "_enquadramento": "AÇÃO: os pinguins andando (centro = o pinguim)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
+   "_sujeito": false,
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
      "db": -13,
      "dur": 1.2,
-     "desc": "crowd chattering outdoors",
+     "desc": "footsteps",
      "em": "Cada",
-     "no_clipe": 3.2
+     "no_clipe": 0.8
     }
-   ]
+   ],
+   "_choque": "simbolo",
+   "_nota": 9
   },
   {
    "em": "parece bagunça",
-   "clipe": "pexels_38043791.mp4",
-   "inicio": 1.0,
+   "clipe": "pexels_39846721.mp4",
+   "inicio": 0.3,
    "alvo": [
     0.5,
     0.5
@@ -216,16 +206,12 @@
    ],
    "_parte": "INÍCIO",
    "_sensacao": "espanto",
-   "_funcao": "a bagunça de pernas na rua",
-   "_enquadramento": "AÇÃO: várias pernas cruzando (centro = as pernas)",
+   "_funcao": "REAL: o bando de patos desembestado na rua, a bagunça",
+   "_enquadramento": "AÇÃO: os patos correndo (centro = o bando)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
+   "_sujeito": false,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
@@ -233,9 +219,11 @@
      "dur": 1.2,
      "desc": "footsteps",
      "em": "bagunça",
-     "no_clipe": 1.3
+     "no_clipe": 0.6
     }
-   ]
+   ],
+   "_choque": "simbolo",
+   "_nota": 8
   },
   {
    "em": "Em 1831",
@@ -771,8 +759,8 @@
   },
   {
    "em": "Em 2000",
-   "clipe": "pexels_6099374.mp4",
-   "inicio": 2.0,
+   "clipe": "pexels_19829354.mp4",
+   "inicio": 0.2,
    "alvo": [
     0.5,
     0.5
@@ -783,21 +771,30 @@
    ],
    "_parte": "MEIO",
    "_sensacao": "espanto",
-   "_funcao": "Londres vista de cima, o rio Tâmisa",
-   "_enquadramento": "AÇÃO: a cidade e o rio (centro = o rio)",
+   "_funcao": "REAL: fogos vermelhos sobre a roda-gigante de Londres, a virada do milênio (ilustração)",
+   "_enquadramento": "AÇÃO: os fogos estourando (centro = a roda-gigante)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
+   "_sujeito": false,
+   "_choque": "simbolo",
+   "_nota": 9,
+   "suave_ok": "fogos à noite: fundo escuro por natureza; olhado quadro a quadro",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
+     "db": -12,
+     "dur": 1.2,
+     "desc": "muffled explosion boom",
+     "em": "2000",
+     "no_clipe": 0.7
+    }
    ]
   },
   {
    "em": "uma ponte",
-   "clipe": "pixabay_73236.mp4",
-   "inicio": 1.0,
+   "clipe": "pixabay_73236_claro.mp4",
+   "inicio": 0.2,
    "alvo": [
     0.5,
     0.5
@@ -813,11 +810,7 @@
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ]
+   "_sujeito": true
   },
   {
    "em": "Ela balançou",
@@ -920,8 +913,8 @@
   },
   {
    "em": "Fechou em",
-   "clipe": "pexels_37552281.mp4",
-   "inicio": 2.0,
+   "clipe": "pexels_28344034.mp4",
+   "inicio": 0.3,
    "alvo": [
     0.5,
     0.5
@@ -931,28 +924,25 @@
     1.18
    ],
    "_parte": "MEIO",
-   "_sensacao": "alívio",
-   "_funcao": "grades fechando a passagem",
-   "_enquadramento": "AÇÃO: as grades de obra (centro = as grades)",
+   "_sensacao": "impacto",
+   "_funcao": "REAL: a grade de ferro trancando a tela, passagem fechada",
+   "_enquadramento": "AÇÃO: a grade cobrindo tudo (centro = a grade)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
+   "_sujeito": false,
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_police_whistle_blowing_two_sharp_blasts.mp3",
-     "db": -12,
-     "dur": 0.9,
-     "desc": "police whistle blowing",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_steel_prison_door_slamming_shut_with_an_ec.mp3",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "a heavy metal door slamming shut",
      "em": "Fechou",
-     "no_clipe": 2.2
+     "no_clipe": 0.4
     }
    ],
-   "_choque": "simbolo"
+   "_choque": "simbolo",
+   "_nota": 8
   },
   {
    "em": "e só",
@@ -978,8 +968,8 @@
   },
   {
    "em": "Ter o",
-   "clipe": "pexels_8865474.mp4",
-   "inicio": 6.0,
+   "clipe": "pexels_18156316.mp4",
+   "inicio": 0.5,
    "alvo": [
     0.5,
     0.5
@@ -989,17 +979,15 @@
     1.16
    ],
    "_parte": "CTA",
-   "_sensacao": "identificação",
-   "_funcao": "duas pessoas andando cada uma no seu passo",
-   "_enquadramento": "AÇÃO: as pernas andando (centro = as pernas)",
+   "_sensacao": "riso",
+   "_funcao": "REAL: a pessoa toda de verde desfilando no próprio passo, no meio dos carros",
+   "_enquadramento": "AÇÃO: quem anda de verde (centro = a pessoa)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ]
+   "_sujeito": false,
+   "_choque": "contraste",
+   "_nota": 9
   },
   {
    "em": "igual você",
@@ -1087,7 +1075,9 @@
    "soldiers_marching@1,7,18,30",
    "suspension_bridge_creaking@9,19,23",
    "cable_snapping@2,13",
-   "water_jet@14"
+   "water_jet@14",
+   "explosao_abafada@21",
+   "steel_prison_door@26"
   ],
   "sfx_3d": [
    "marcha:b0",
@@ -1102,7 +1092,8 @@
    ],
    "repete": 3,
    "db": -11
-  }
+  },
+  "musica_grave_db": -10
  },
  "baloes": [
   {
