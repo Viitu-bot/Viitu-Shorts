@@ -337,6 +337,7 @@
  "baloes": [],
  "som_v2": {
   "musica_alvo_db": -11,
+  "musica_grave_db": -10,
   "whoosh_em": [
    "O truque",
    "No Brasil"

@@ -68,6 +68,7 @@
      "no_clipe": 7.4
     }
    ],
+   "legenda_y": 430,
    "_choque": "contraste"
   },
   {
@@ -137,19 +138,20 @@
     0.5
    ],
    "marca_erro": "x",
-   "marca_em": "salva"
+   "marca_em": "salva",
+   "legenda_y": 1200
   },
   {
    "em": "A manobra",
    "clipe": "virado.mp4",
    "inicio": 12.2,
    "alvo": [
-    0.5,
-    0.5
+    0.72,
+    0.32
    ],
    "zoom": [
     1.0,
-    1.14
+    1.13
    ],
    "_parte": "MEIO",
    "_sensacao": "vertigem",
@@ -199,7 +201,8 @@
      "em": "sete",
      "no_clipe": 26.7
     }
-   ]
+   ],
+   "legenda_y": 430
   },
   {
    "em": "Mas o",
@@ -303,7 +306,8 @@
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "legenda_y": 1000
   },
   {
    "em": "Se não",
@@ -325,7 +329,8 @@
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "_nota": "antes e depois: a cara normal emenda na vermelha do gancho"
+   "_nota": "antes e depois: a cara normal emenda na vermelha do gancho",
+   "legenda_y": 430
   }
  ],
  "visual_v2": true,
@@ -338,11 +343,12 @@
    "data": "VOO DO MUNDIAL",
    "titulo": "−7 G",
    "y": 1290,
-   "legenda_y": 1000
+   "legenda_y": 430
   }
  ],
  "som_v2": {
   "musica_alvo_db": -11,
+  "musica_grave_db": -10,
   "whoosh_em": [
    "Nem roupa",
    "É planador"

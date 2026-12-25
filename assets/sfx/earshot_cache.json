@@ -3002,5 +3002,21 @@
    "a rubber stretch",
    "a zipper"
   ]
+ },
+ "gen_old_wooden_floor_board_creaking_pried_up.mp3|1798219239101191291|creaking wood": {
+  "verdict": "strong",
+  "z": 3.8,
+  "parece": [
+   "a wood creak",
+   "a rubber stretch"
+  ]
+ },
+ "clique.mp3|1797046659470237553|click": {
+  "verdict": "plausible",
+  "z": 3.0,
+  "parece": [
+   "a can opening",
+   "a kalimba note"
+  ]
  }
 }

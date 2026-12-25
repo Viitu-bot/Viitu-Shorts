@@ -7,8 +7,8 @@
 6. 8.5-9.9s [MEIO] "uma só" — abelha.mp4 @43.6s — REAL: a mão com o clipe prendendo a rainha — sons: []
 7. 9.9-11.0s [MEIO] "Mas quem" — abelha.mp4 @46.52s — REAL: a rainha presa no clipe entrando na caixa nova — sons: ['clique.mp3 @46.62s']
 8. 11.0-13.8s [MEIO] "a bunda" — abelha.mp4 @48.05s — REAL: close das abelhas com o traseiro empinado, abanando as asas — sons: ['gen_close_honey_bee_swarm_buzzing_soft_low_hum.mp3 @48.15s']
-9. 13.8-15.4s [CTA] "No Brasil" — abelha.mp4 @24.4s — REAL: o cacho de abelhas pendurado na mão — sons: ['gen_close_honey_bee_swarm_buzzing_soft_low_hum.mp3 @24.5s']
-10. 15.4-17.5s [CTA] "Tem pavor" — abelha.mp4 @3.4s — REAL: a mão agarrando a tábua do piso, prestes a levantar — sons: ['gen_old_wooden_floor_board_creaking_pried_up.mp3 @4.3s']
+9. 13.8-16.2s [CTA] "No Brasil" — abelha.mp4 @24.4s — REAL: o cacho de abelhas pendurado na mão — sons: ['gen_close_honey_bee_swarm_buzzing_soft_low_hum.mp3 @24.5s']
+10. 16.2-17.5s [CTA] "Comenta aí," — abelha.mp4 @4.2s — REAL: a mão agarrando a tábua do piso, prestes a levantar — sons: ['gen_old_wooden_floor_board_creaking_pried_up.mp3 @4.4s']
 
 ## OUVIDO (earshot)
 ✅ cena 1: gen_old_wooden_floor_board_creaking_pried_up.mp3 — pedido "creaking wood" → strong (z 3.8)
