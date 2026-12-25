@@ -28,8 +28,8 @@
    "auto": true
   },
   "cenas3d": {
-   "nota": 2,
-   "porque": "0% das cenas em 3D",
+   "nota": 1,
+   "porque": "40% das cenas em 3D",
    "auto": true
   },
   "estetica": {
@@ -43,8 +43,8 @@
    "auto": true
   },
   "generico": {
-   "nota": 0,
-   "porque": "29 de 30 cenas são banco comum, sem contraste, contradição ou símbolo",
+   "nota": 1,
+   "porque": "8 de 30 cenas são banco comum, sem contraste, contradição ou símbolo",
    "auto": true
   }
  }
