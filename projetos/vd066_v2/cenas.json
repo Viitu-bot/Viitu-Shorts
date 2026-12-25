@@ -101,7 +101,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3",
      "db": -7,
      "dur": 1.2,
-     "desc": "a steel cable snapping",
+     "desc": "a metallic clang",
      "em": "derrubam",
      "no_clipe": 0.4
     }
@@ -484,7 +484,7 @@
       "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3",
       "db": -7,
       "dur": 1.2,
-      "desc": "a steel cable snapping",
+      "desc": "a metallic clang",
       "evento": "b0"
      }
     ]
@@ -595,10 +595,10 @@
       "desc": "a quick whoosh"
      },
      {
-      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
       "db": -10,
       "dur": 1.0,
-      "desc": "a rope being pulled",
+      "desc": "a quick whoosh",
       "evento": "b0"
      }
     ]
@@ -634,17 +634,17 @@
       "desc": "a quick whoosh"
      },
      {
-      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
       "db": -10,
       "dur": 1.0,
-      "desc": "a rope being pulled",
+      "desc": "a quick whoosh",
       "evento": "b0"
      },
      {
-      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
       "db": -10,
       "dur": 1.0,
-      "desc": "a rope being pulled",
+      "desc": "a quick whoosh",
       "evento": "b1"
      }
     ]

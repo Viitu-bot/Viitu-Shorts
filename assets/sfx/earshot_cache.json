@@ -2836,5 +2836,53 @@
    "a can opening",
    "a toggle switch click"
   ]
+ },
+ "gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3|1797646210136708500|a steel cable snapping": {
+  "verdict": "weak",
+  "z": 2.1,
+  "parece": [
+   "a triangle hit",
+   "a metallic clang"
+  ]
+ },
+ "gen_quick_footsteps_hopping_on_a_concrete_floor.mp3|1797187323070494501|footsteps": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "footsteps on wood",
+   "a punchy impact hit"
+  ]
+ },
+ "gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3|1797805391174574944|a metal bridge creaking": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "a metal scrape",
+   "a snare roll"
+  ]
+ },
+ "gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3|1797500163027728006|a rope being pulled": {
+  "verdict": "weak",
+  "z": 2.4,
+  "parece": [
+   "a rubber stretch",
+   "a zipper"
+  ]
+ },
+ "gen_massive_roaring_dam_spillway_water_rushing.mp3|1797046659474237554|water rushing": {
+  "verdict": "weak",
+  "z": 2.0,
+  "parece": [
+   "a waterfall",
+   "a digital glitch"
+  ]
+ },
+ "gen_a_heavy_iron_latch_locking_into_a_ratchet_with_a_loud_.mp3|1797646217066548048|metal latch": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "a can opening",
+   "a metal scrape"
+  ]
  }
 }

@@ -6,7 +6,7 @@
 5. 9.7-11.3s [INÍCIO] "O vapor" — 3D oleotoy3d — 3D: o vapor cresce mil vezes e joga óleo em chamas pra todo lado; ele arregala o olho — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_can_opening_with_a_loud_pressurized_pop_and_hiss.mp3']
 6. 11.3-13.3s [INÍCIO] "e vira lança-chamas" — tiktok_cbsnews_7711845374507 @6.05s — REAL: a coluna de fogo no teste dos bombeiros com peru congelado (gelo no óleo) — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @6.3s']
 7. 13.3-14.7s [MEIO] "Mas dá" — tiktok_cbsnews_7711845374507 @11.9s — REAL: a coluna de fogo perdendo força e apagando — sons: ['gen_fire_crackling_and_roaring_inside_a_room.mp3 @12.1s']
-8. 14.7-15.6s [MEIO] "Desliga" — pexels_5515634.mp4 @1.6s — a mão desligando o botão — sons: []
+8. 14.7-15.6s [MEIO] "Desliga" — pexels_5515634_desliga.mp4 @0.1s — a mão girando o botão até desligar (trecho ao contrário: no original ela liga) — sons: []
 9. 15.6-16.6s [MEIO] "e tampa" — tampa_descendo.mp4 @0.1s — a mão desce a tampa na panela — sons: ['gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3 @0.1s']
 10. 16.6-18.2s [MEIO] "que sem" — pexels_8674550.mp4 @0.3s — o apagador abafa a vela: sem ar o fogo morre — sons: []
 11. 18.2-19.7s [CTA] "Cabeça" — tiktok_wjhgtv_77117797349794 @2.75s — REAL: o bombeiro calmo com o fogo explodindo na frente dele: cabeça fria — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @2.9s']

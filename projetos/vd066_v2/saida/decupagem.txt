@@ -1,0 +1,72 @@
+# Decupagem vd066_v2 — formato motivo_oculto — música misterio/subida_1.mp3
+1. 0.0-1.1s [GANCHO] "Marchando juntos" — ponte_e_botas.mp4 @0.0s — REAL (gancho): em cima a pista da ponte de Tacoma torcendo (1940), embaixo as botas marchando juntas — sons: ['gen_soldiers_marching_in_step.mp3 @0.0s']
+2. 1.1-2.7s [GANCHO] "soldados derrubam" — tacoma_queda.mp4 @0.15s — REAL: ponte de verdade despencando no rio (Tacoma, 1940) — sons: ['gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3 @0.4s']
+3. 2.7-3.8s [INÍCIO] "Por isso" — pexels_9467039.mp4 @14.0s — soldados de época de costas, a tropa do comandante — sons: []
+4. 3.8-5.1s [INÍCIO] "quebrar o" — pexels_40431476.mp4 @1.0s — a travessia: ponte suspensa antiga — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @1.2s']
+5. 5.1-6.5s [INÍCIO] "Cada um" — pexels_7884813.mp4 @3.0s — cada um andando do seu jeito na passarela — sons: ['gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3 @3.2s']
+6. 6.5-7.5s [INÍCIO] "parece bagunça" — pexels_38043791.mp4 @1.0s — a bagunça de pernas na rua — sons: ['gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 @1.3s']
+7. 7.5-9.1s [INÍCIO] "Em 1831" — 3D pontetoy3d — 3D: os fuzileiros de casaca verde marchando na nossa direção — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3']
+8. 9.1-10.7s [INÍCIO] "setenta e" — 3D pontetoy3d — 3D: a fila sem fim de soldados na ponte; balão 74 SOLDADOS — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3']
+9. 10.7-12.7s [INÍCIO] "cruzaram marchando" — 3D pontetoy3d — 3D: a ponte suspensa inteira começando a ondular embaixo da tropa — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3']
+10. 12.7-13.9s [INÍCIO] "Quando ela" — 3D pontetoy3d — 3D: os soldados tentando se equilibrar com a pista pulando; balão EITA! — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3']
+11. 13.9-15.0s [INÍCIO] "eles acharam" — 3D pontetoy3d — 3D: em vez de correr, eles caem na risada — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3']
+12. 15.0-17.0s [INÍCIO] "Entraram no" — 3D pontetoy3d — 3D: a tropa pula junto com a onda, assobiando; notas sobem — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3']
+13. 17.0-18.9s [MEIO] "Um parafuso" — 3D pontetoy3d — 3D: o parafuso tremendo, rachando e pulando fora; balão CRAC! — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3']
+14. 18.9-20.2s [MEIO] "e a" — 3D pontetoy3d — 3D: a pista despenca e a tropa escorrega pro rio — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_water_jet_splashing_down_into_a_pool.mp3']
+15. 20.2-21.8s [MEIO] "O nome" — 3D pontetoy3d — 3D: a tropa toda boiando com cara de tacho; balão RESSONÂNCIA — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/water_splash_body.mp3']
+16. 21.8-23.4s [MEIO] "igual empurrar" — 3D pontetoy3d — 3D: ele empurra a criança no balanço — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg']
+17. 23.4-26.1s [MEIO] "Cada empurrãozinho" — 3D pontetoy3d — 3D: um empurrão na hora certa e o balanço sobe cada vez mais — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg']
+18. 26.1-29.4s [MEIO] "Setenta homens" — 3D pontetoy3d — 3D: a tropa pisa junto e cada bota empurra a ponte; setas vermelhas — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3']
+19. 29.4-30.5s [MEIO] "Mas tem" — tacoma_torce.mp4 @0.3s — REAL: a pista torcendo feito pano, sem ninguém em cima — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @0.6s']
+20. 30.5-31.9s [MEIO] "nem precisa" — tacoma_lado.mp4 @0.6s — REAL: a mesma ponte de lado, ondulando só com o vento — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @0.9s']
+21. 31.9-33.2s [MEIO] "Em 2000" — pexels_6099374.mp4 @2.0s — Londres vista de cima, o rio Tâmisa — sons: []
+22. 33.2-35.2s [MEIO] "uma ponte" — pixabay_73236.mp4 @1.0s — REAL: a Millennium Bridge, a ponte novinha — sons: []
+23. 35.2-36.0s [MEIO] "Ela balançou" — londres_balanca1.mp4 @0.0s — REAL (balanço simulado na edição): a ponte de Londres com gente andando — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @0.2s']
+24. 36.0-38.7s [MEIO] "e o" — pes_balanca.mp4 @0.2s — os pés acertando o passo na passarela que joga de lado — sons: ['gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 @0.5s']
+25. 38.7-41.1s [MEIO] "Quanto mais" — londres_balanca2.mp4 @0.2s — REAL (balanço simulado na edição): a ponte de Londres jogando mais forte — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @0.5s']
+26. 41.1-42.3s [MEIO] "Fechou em" — pexels_37552281.mp4 @2.0s — grades fechando a passagem — sons: ['gen_a_police_whistle_blowing_two_sharp_blasts.mp3 @2.2s']
+27. 42.3-44.1s [MEIO] "e só" — londres_reaberta.mp4 @0.1s — REAL: a ponte reaberta, firme, com o povo passando — sons: []
+28. 44.1-46.4s [CTA] "Ter o" — pexels_8865474.mp4 @6.0s — duas pessoas andando cada uma no seu passo — sons: []
+29. 46.4-48.8s [CTA] "igual você" — pexels_31704457.mp4 @0.2s — o povo atravessando a ponte, cada um do seu jeito — sons: ['gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3 @0.4s']
+30. 48.8-50.5s [FINAL] "e nunca" — pexels_41730553.mp4 @4.0s — loop: as botas marchando juntas de novo — sons: ['gen_soldiers_marching_in_step.mp3 @4.0s']
+
+## OUVIDO (earshot)
+✅ cena 1: gen_soldiers_marching_in_step.mp3 — pedido "soldiers marching" → strong (z 3.5)
+✅ cena 2: gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3 — pedido "a metallic clang" → strong (z 3.2)
+✅ cena 4: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "metal bridge creaking" → strong (z 3.8)
+⚠️ cena 5: gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3 — pedido "crowd chattering outdoors" → plausible (z 2.9); soa como: a crowd cheering, a man shouting
+✅ cena 6: gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 — pedido "footsteps" → strong (z 3.2)
+✅ cena 7: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 7: gen_soldiers_marching_in_step.mp3 — pedido "soldiers marching" → strong (z 3.5)
+✅ cena 8: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 8: gen_soldiers_marching_in_step.mp3 — pedido "soldiers marching" → strong (z 3.5)
+✅ cena 9: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 9: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "a metal bridge creaking" → strong (z 3.1)
+✅ cena 10: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 10: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "a metal bridge creaking" → strong (z 3.1)
+✅ cena 11: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 11: gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 — pedido "footsteps" → strong (z 3.2)
+✅ cena 12: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 12: gen_soldiers_marching_in_step.mp3 — pedido "soldiers marching" → strong (z 3.5)
+✅ cena 13: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 13: gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3 — pedido "a metallic clang" → strong (z 3.2)
+✅ cena 14: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 14: gen_water_jet_splashing_down_into_a_pool.mp3 — pedido "water splashing" → plausible (z 2.8); soa como: an object plunging into water, a squishy wet squelch
+✅ cena 15: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 15: water_splash_body.mp3 — pedido "water splash" → strong (z 4.0)
+✅ cena 16: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 16: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 17: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 17: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 17: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 18: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 18: gen_soldiers_marching_in_step.mp3 — pedido "soldiers marching" → strong (z 3.5)
+✅ cena 19: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "a metal bridge creaking" → strong (z 3.1)
+✅ cena 20: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "a metal bridge creaking" → strong (z 3.1)
+✅ cena 23: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "a metal bridge creaking" → strong (z 3.1)
+✅ cena 24: gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 — pedido "footsteps" → strong (z 3.2)
+✅ cena 25: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "a metal bridge creaking" → strong (z 3.1)
+✅ cena 26: gen_a_police_whistle_blowing_two_sharp_blasts.mp3 — pedido "police whistle blowing" → strong (z 4.0)
+⚠️ cena 29: gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3 — pedido "crowd chattering outdoors" → plausible (z 2.9); soa como: a crowd cheering, a man shouting
+✅ cena 30: gen_soldiers_marching_in_step.mp3 — pedido "soldiers marching" → strong (z 3.5)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

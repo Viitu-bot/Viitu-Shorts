@@ -85,7 +85,7 @@
    ],
    "_parte": "GANCHO",
    "_sensacao": "espanto",
-   "_funcao": "REAL: a bombeira simplesmente tampa a labareda com um balde",
+   "_funcao": "REAL: alguém da equipe simplesmente tampa a labareda com um balde",
    "_enquadramento": "AÇÃO: o balde descendo no fogo (centro = o balde)",
    "foley": "vento_calmo",
    "som_original": false,
@@ -412,10 +412,10 @@
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_massive_roaring_dam_spillway_water_rushing.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_water_jet_splashing_down_into_a_pool.mp3",
      "db": -12,
      "dur": 1.2,
-     "desc": "water rushing",
+     "desc": "water splashing",
      "em": "liga",
      "no_clipe": 33.0
     }
@@ -446,16 +446,6 @@
    "revisao": "manual",
    "_sujeito": true,
    "_nota": 9,
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_iron_latch_locking_into_a_ratchet_with_a_loud_.mp3",
-     "db": -14,
-     "dur": 0.8,
-     "desc": "metal latch",
-     "em": "botijão",
-     "no_clipe": 0.3
-    }
-   ],
    "_choque": "contraste",
    "trecho_conferido": "tela dividida feita por nós: dois trechos do mesmo vídeo oficial, sem corte interno",
    "legenda_y": 880

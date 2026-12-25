@@ -1,0 +1,34 @@
+# Decupagem vd065_v2 — formato erro_perigo — música misterio/misterio_123bpm.mp3
+1. 0.0-1.3s [GANCHO] "Botijão pegando" — tiktok_bakrich_botijao.mp4 @3.3s — REAL (gancho): labareda enorme saindo da boca do botijão — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @3.4s']
+2. 1.3-2.7s [GANCHO] "quase" — tiktok_bakrich_botijao.mp4 @8.3s — REAL: a bombeira simplesmente tampa a labareda com um balde — sons: []
+3. 2.7-6.7s [INÍCIO] "A chama" — 3D botijaotoy3d — 3D: a vizinha grita na cerca e o botijão sobe feito foguete na imaginação (ÁPICE VISÍVEL: sim) — sons: ['biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg']
+4. 6.7-9.7s [INÍCIO] "Lá dentro" — 3D botijaotoy3d — 3D: o botijão aberto, gás líquido e vapor, sem ar; fogo só do lado de fora — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3', 'biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3']
+5. 9.7-13.0s [INÍCIO] "E se" — 3D botijaotoy3d — 3D: o botijão esquenta, o plugue derrete e o gás sai — sons: ['biblioteca_sfx/03_foley_textura/gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3', 'biblioteca_sfx/03_foley_textura/gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3', 'biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3']
+6. 13.0-14.2s [MEIO] "Mas tem" — 3D botijaotoy3d — 3D: a cozinha enchendo de gás, quietinha — sons: ['biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3', 'biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3']
+7. 14.2-16.7s [MEIO] "quem explode" — tiktok_veja_india.mp4 @0.12s — REAL: o gás vazado explode na porta da casa e o botijão rola inteiro no chão — sons: ['explosao_abafada.mp3 @0.3s']
+8. 16.7-17.6s [MEIO] "Pegou fogo?" — tiktok_opovo_cozinha.mp4 @0.4s — REAL: botijão em chamas na cozinha de uma escola em Minas — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @0.4s']
+9. 17.6-18.4s [MEIO] "Sai de" — tiktok_opovo_cozinha.mp4 @3.6s — REAL: o homem se afasta da labareda que toma a cozinha — sons: ['gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 @3.8s']
+10. 18.4-19.7s [MEIO] "e liga" — dvids_872872.mp4 @32.8s — REAL: os bombeiros chegando com a mangueira — sons: ['gen_water_jet_splashing_down_into_a_pool.mp3 @33.0s']
+11. 19.7-22.3s [CTA] "Seu" — dentro_ou_fora.mp4 @0.0s — REAL: em cima o botijão trancado no armário, embaixo o botijão do lado de fora — sons: []
+12. 22.3-23.5s [FINAL] "Comenta" — tiktok_bakrich_botijao.mp4 @12.0s — loop: fogo apagado, a mão tranquila em cima do balde; emenda na labareda do começo — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
+✅ cena 3: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
+✅ cena 3: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 3: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
+✅ cena 3: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 4: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+⚠️ cena 4: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
+✅ cena 4: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
+✅ cena 5: gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3 — pedido "sizzling hiss" → strong (z 4.0)
+⚠️ cena 5: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
+✅ cena 5: gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3 — pedido "sizzling hiss" → strong (z 4.0)
+✅ cena 5: gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 — pedido "air hissing leaking" → strong (z 4.5)
+✅ cena 6: gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 — pedido "air hissing leaking" → strong (z 4.5)
+✅ cena 6: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+⚠️ cena 7: explosao_abafada.mp3 — pedido "muffled explosion boom" → plausible (z 2.7); soa como: an explosion, a deep cinematic boom
+✅ cena 8: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
+✅ cena 9: gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 — pedido "footsteps" → strong (z 3.2)
+⚠️ cena 10: gen_water_jet_splashing_down_into_a_pool.mp3 — pedido "water splashing" → plausible (z 2.8); soa como: an object plunging into water, a squishy wet squelch
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)
