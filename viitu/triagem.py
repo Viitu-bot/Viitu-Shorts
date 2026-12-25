@@ -43,9 +43,14 @@ def triar_clipe(arq: Path) -> dict:
     dur = n / fps
     marcas, ant = [], None
     t = 0.0
+    lido, img = -1, None                              # leitura corrida (25/12): pular para trás a cada quadro era 10x mais lento
     while t < dur - 0.05:
-        cap.set(cv2.CAP_PROP_POS_FRAMES, int(t * fps))
-        ok, img = cap.read()
+        ok = True
+        while ok and lido < int(t * fps):
+            ok = cap.grab()
+            lido += 1
+        if ok:
+            ok, img = cap.retrieve()
         if not ok:
             break
         motivo = _ruim(img)

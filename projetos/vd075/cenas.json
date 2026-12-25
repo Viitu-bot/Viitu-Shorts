@@ -1,0 +1,383 @@
+{
+ "formato": "motivo_oculto",
+ "impacto_em": [
+  "Mas em"
+ ],
+ "destaques": [
+  "aço",
+  "brasa",
+  "errar",
+  "cuspir",
+  "mole",
+  "chiclete",
+  "ponta",
+  "engole"
+ ],
+ "musica": "misterio/misterio_123bpm.mp3",
+ "cta": {
+  "em": "igual você",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "video_anterior": "vd074",
+ "sujeito": {
+  "nome": "quem puxa a fita de aço em brasa",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos virais crus do TikTok (créditos na descrição)",
+ "bruto_livre": [
+  "aco_a.mp4",
+  "aco_b.mp4",
+  "aco_c.mp4",
+  "aco_d.mp4"
+ ],
+ "sem_3d": "teste CENA REAL (dono 25/12, \"pode\"): 12–18 s só com imagem real, do começo ao fim",
+ "revisao_pt_ok": "revisor de português (Gemini) 25/12: 0 graves",
+ "creditos_descricao": "Imagens (TikTok): @steel.works02 e @saitgc7u9. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: norma europeia EN 1993-1-2 (resistência do aço quente).",
+ "excecao_dono": {
+  "teste_formatos": "cena real 12–18 s (dono 25/12, \"pode\")",
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; letra dos autores cortada; áudio original desligado; crédito na descrição"
+ },
+ "cenas": [
+  {
+   "em": "Tem gente",
+   "clipe": "aco_a.mp4",
+   "inicio": 2.7,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: a pessoa puxando a fita de aço em brasa, com fogo atrás (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a pessoa e a fita acesa (centro = a pinça e o aço)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "fire whoosh flames igniting",
+     "em": "aço",
+     "no_clipe": 2.8
+    }
+   ],
+   "_choque": "contraste"
+  },
+  {
+   "em": "em brasa",
+   "clipe": "aco_b.mp4",
+   "inicio": 3.1,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "perigo",
+   "_funcao": "REAL: a fita vermelha erguida na pinça bem na frente da pessoa",
+   "_enquadramento": "AÇÃO: a fita vermelha levantada (centro = a fita)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_steel_strip_dragged_scraping_on_concrete_floor.mp3",
+     "db": -11,
+     "dur": 1.1,
+     "desc": "metal scraping",
+     "em": "pinça.",
+     "no_clipe": 3.2
+    }
+   ],
+   "_choque": "contraste"
+  },
+  {
+   "em": "E não",
+   "clipe": "aco_a.mp4",
+   "inicio": 8.4,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: correndo com a ponta em brasa entre os rolos",
+   "_enquadramento": "AÇÃO: a pessoa guiando a ponta (centro = a ponta)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "a máquina",
+   "clipe": "aco_c.mp4",
+   "inicio": 9.0,
+   "alvo": [
+    0.55,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "sufoco",
+   "_funcao": "REAL: vista de cima: a fita não para de sair e empilha em brasa",
+   "_enquadramento": "AÇÃO: a cobra de aço empilhando (centro = a pilha acesa)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3",
+     "db": -11,
+     "dur": 1.4,
+     "desc": "sizzling hiss",
+     "em": "cuspir.",
+     "no_clipe": 10.2
+    }
+   ]
+  },
+  {
+   "em": "Esfriou,",
+   "clipe": "aco_d.mp4",
+   "inicio": 43.6,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "esforço",
+   "_funcao": "REAL: a fita já cinza e dura, a pessoa fazendo força na alavanca",
+   "_enquadramento": "AÇÃO: a força na barra (centro = a pessoa)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
+     "db": -9,
+     "dur": 1.0,
+     "desc": "metal clunk",
+     "em": "dobra",
+     "no_clipe": 43.7
+    }
+   ]
+  },
+  {
+   "em": "Mas em",
+   "clipe": "aco_b.mp4",
+   "inicio": 7.4,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "surpresa",
+   "_funcao": "REAL: a fita vermelha toda ondulada, mole",
+   "_enquadramento": "AÇÃO: a fita em curvas (centro = a fita)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_steel_strip_dragged_scraping_on_concrete_floor.mp3",
+     "db": -11,
+     "dur": 1.2,
+     "desc": "metal scraping",
+     "em": "brasa,",
+     "no_clipe": 7.5
+    }
+   ]
+  },
+  {
+   "em": "que nem",
+   "clipe": "aco_a.mp4",
+   "inicio": 49.6,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "fascínio",
+   "_funcao": "REAL: a montanha de fita em brasa, ondulada como massa",
+   "_enquadramento": "AÇÃO: a pilha vermelha (centro = a pilha)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "É só",
+   "clipe": "aco_a.mp4",
+   "inicio": 19.8,
+   "alvo": [
+    0.4,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "precisão",
+   "_funcao": "REAL: a ponta entrando no meio dos pinos",
+   "_enquadramento": "AÇÃO: a ponta nos pinos (centro = os pinos)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_iron_latch_locking_into_a_ratchet_with_a_loud_.mp3",
+     "db": -10,
+     "dur": 0.9,
+     "desc": "metal latch clank",
+     "em": "pinos,",
+     "no_clipe": 20.7
+    }
+   ]
+  },
+  {
+   "em": "e a máquina",
+   "clipe": "aco_a.mp4",
+   "inicio": 24.4,
+   "alvo": [
+    0.45,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "satisfação",
+   "_funcao": "REAL: a mesa gira e enrola a fita sozinha",
+   "_enquadramento": "AÇÃO: o rolo nascendo (centro = o rolo)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
+     "db": -10,
+     "dur": 1.1,
+     "desc": "metal clunk",
+     "em": "engole",
+     "no_clipe": 25.1
+    }
+   ],
+   "velocidade": 1.6
+  },
+  {
+   "em": "Sangue frio,",
+   "clipe": "aco_a.mp4",
+   "inicio": 52.9,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "CTA",
+   "_sensacao": "respeito",
+   "_funcao": "REAL: a pessoa enxugando a testa ao lado da montanha de brasa",
+   "_enquadramento": "AÇÃO: a mão na testa (centro = a pessoa)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Se não",
+   "clipe": "aco_b.mp4",
+   "inicio": 35.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "CTA",
+   "_sensacao": "hipnose",
+   "_funcao": "REAL: a fita que esfria virando dobras cinza e vermelhas",
+   "_enquadramento": "AÇÃO: as dobras se empilhando (centro = as dobras)",
+   "foley": "fabrica",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -11,
+     "dur": 1.2,
+     "desc": "fire whoosh flames igniting",
+     "em": "Se",
+     "no_clipe": 35.1
+    }
+   ]
+  }
+ ],
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [],
+ "som_v2": {
+  "musica_alvo_db": -11,
+  "whoosh_em": [
+   "Mas em",
+   "É só"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "flames_igniting",
+   "heavy_hydraulic",
+   "steel_strip"
+  ],
+  "sfx_3d": [],
+  "sfx_db": 3,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ }
+}

@@ -1,0 +1,359 @@
+{
+ "formato": "motivo_oculto",
+ "impacto_em": [
+  "Mas quem"
+ ],
+ "destaques": [
+  "piso",
+  "luva",
+  "dois",
+  "anos",
+  "punhado",
+  "rainha",
+  "bunda",
+  "brava"
+ ],
+ "musica": "misterio/subida_1.mp3",
+ "cta": {
+  "em": "Tem pavor",
+  "texto": "💬 COMENTA AÍ"
+ },
+ "cta_tipo": "pergunta",
+ "video_anterior": "vd061",
+ "sujeito": {
+  "nome": "a apicultora e a colmeia embaixo do piso",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos virais crus do TikTok (créditos na descrição)",
+ "bruto_livre": [
+  "abelha.mp4"
+ ],
+ "sem_3d": "teste CENA REAL (dono 25/12, \"pode\"): 12–18 s só com imagem real, do começo ao fim",
+ "revisao_pt_ok": "revisor de português (Gemini) 25/12: 0 graves",
+ "creditos_descricao": "Imagens (TikTok): Erika Thompson, @texasbeeworks. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: narração da própria apicultora; Embrapa Meio-Norte; estudos sobre a glândula de Nasonov.",
+ "excecao_dono": {
+  "teste_formatos": "cena real 12–18 s (dono 25/12, \"pode\")",
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; letra dos autores cortada; áudio original desligado; crédito na descrição"
+ },
+ "cenas": [
+  {
+   "em": "Essa",
+   "clipe": "abelha.mp4",
+   "inicio": 5.6,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: ela levanta a tábua e aparece a colmeia gigante (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a tábua subindo cheia de favo (centro = os favos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+     "db": -8,
+     "dur": 0.8,
+     "desc": "wooden knock",
+     "em": "abriu",
+     "no_clipe": 5.7
+    }
+   ],
+   "_choque": "contraste"
+  },
+  {
+   "em": "sem luva",
+   "clipe": "abelha.mp4",
+   "inicio": 15.6,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: a mão nua mexendo nos favos cheios de abelha",
+   "_enquadramento": "AÇÃO: a mão sem luva no meio das abelhas (centro = a mão)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_close_honey_bee_swarm_buzzing_soft_low_hum.mp3",
+     "db": -12,
+     "dur": 1.6,
+     "desc": "bees buzzing",
+     "em": "sem",
+     "no_clipe": 15.7
+    }
+   ],
+   "_choque": "contraste"
+  },
+  {
+   "em": "Tinha dois",
+   "clipe": "abelha.mp4",
+   "inicio": 13.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "nojo e fascínio",
+   "_funcao": "REAL: os favos enormes cobertos de abelha, de perto",
+   "_enquadramento": "AÇÃO: as camadas de favo cobertas de abelha (centro = os favos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_close_honey_bee_swarm_buzzing_soft_low_hum.mp3",
+     "db": -12,
+     "dur": 1.8,
+     "desc": "bees buzzing",
+     "em": "anos",
+     "no_clipe": 13.1
+    }
+   ],
+   "velocidade": 0.8
+  },
+  {
+   "em": "E ela",
+   "clipe": "abelha.mp4",
+   "inicio": 27.5,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "arrepio",
+   "_funcao": "REAL: a mão nua levantando um punhado de abelhas vivas",
+   "_enquadramento": "AÇÃO: a mão cheia de abelhas (centro = a mão)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
+     "db": -9,
+     "dur": 1.0,
+     "desc": "fabric rubbing",
+     "em": "punhado,",
+     "no_clipe": 28.1
+    }
+   ]
+  },
+  {
+   "em": "O truque",
+   "clipe": "abelha.mp4",
+   "inicio": 35.2,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "busca",
+   "_funcao": "REAL: milhares de abelhas correndo na madeira",
+   "_enquadramento": "AÇÃO: o mar de abelhas (centro = a madeira)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "uma só",
+   "clipe": "abelha.mp4",
+   "inicio": 43.6,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: a mão com o clipe prendendo a rainha",
+   "_enquadramento": "AÇÃO: o clipe transparente chegando na rainha (centro = o clipe)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Mas quem",
+   "clipe": "abelha.mp4",
+   "inicio": 46.52,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "REAL: a rainha presa no clipe entrando na caixa nova",
+   "_enquadramento": "AÇÃO: o clipe amarrado entrando na caixa (centro = o clipe)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+     "db": -11,
+     "dur": 0.6,
+     "desc": "wooden knock",
+     "em": "chama",
+     "no_clipe": 46.62
+    }
+   ]
+  },
+  {
+   "em": "a bunda",
+   "clipe": "abelha.mp4",
+   "inicio": 48.05,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "riso",
+   "_funcao": "REAL: close das abelhas com o traseiro empinado, abanando as asas",
+   "_enquadramento": "AÇÃO: as abelhas de bunda pra cima (centro = o traseiro delas)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_close_honey_bee_swarm_buzzing_soft_low_hum.mp3",
+     "db": -11,
+     "dur": 2.2,
+     "desc": "bees buzzing",
+     "em": "bunda:",
+     "no_clipe": 48.15
+    }
+   ]
+  },
+  {
+   "em": "No Brasil",
+   "clipe": "abelha.mp4",
+   "inicio": 24.4,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "CTA",
+   "_sensacao": "respeito",
+   "_funcao": "REAL: o cacho de abelhas pendurado na mão",
+   "_enquadramento": "AÇÃO: o cacho vivo na mão (centro = o cacho)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_close_honey_bee_swarm_buzzing_soft_low_hum.mp3",
+     "db": -12,
+     "dur": 1.3,
+     "desc": "bees buzzing",
+     "em": "Brasil",
+     "no_clipe": 24.5
+    }
+   ]
+  },
+  {
+   "em": "Tem pavor",
+   "clipe": "abelha.mp4",
+   "inicio": 3.4,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "CTA",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: a mão agarrando a tábua do piso, prestes a levantar",
+   "_enquadramento": "AÇÃO: a mão na tábua (centro = a mão)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+     "db": -11,
+     "dur": 0.6,
+     "desc": "wooden knock",
+     "em": "Comenta",
+     "no_clipe": 4.3
+    }
+   ],
+   "_nota": "emenda no gancho: a tábua vai levantar"
+  }
+ ],
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [],
+ "som_v2": {
+  "musica_alvo_db": -11,
+  "whoosh_em": [
+   "O truque",
+   "No Brasil"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "batida_seca_madeira",
+   "bee_swarm"
+  ],
+  "sfx_3d": [],
+  "sfx_db": 3,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ }
+}

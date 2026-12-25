@@ -1,0 +1,366 @@
+{
+ "formato": "motivo_oculto",
+ "impacto_em": [
+  "Mas o mais"
+ ],
+ "destaques": [
+  "vermelho",
+  "vergonha",
+  "caça",
+  "sangue",
+  "cabeça",
+  "motor",
+  "planador",
+  "campeão"
+ ],
+ "musica": "misterio/subida_1.mp3",
+ "cta": {
+  "em": "igual você",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "video_anterior": "vd076",
+ "sujeito": {
+  "nome": "o piloto Maciej Pospieszyński no planador",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos virais crus do TikTok (créditos na descrição)",
+ "bruto_livre": [
+  "rosto.mp4",
+  "virado.mp4",
+  "planador.mp4"
+ ],
+ "sem_3d": "teste CENA REAL (dono 25/12, \"pode\"): 12–18 s só com imagem real, do começo ao fim",
+ "revisao_pt_ok": "revisor de português (Gemini) 25/12: 0 graves",
+ "creditos_descricao": "Imagens (TikTok): Maciej Pospieszyński, @maciejpospieszynski13. Apoio (Pexels): Oğuzhan Kara. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: FAA (AC 91-61) e Federação Aeronáutica Internacional.",
+ "excecao_dono": {
+  "teste_formatos": "cena real 12–18 s (dono 25/12, \"pode\")",
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; letra dos autores cortada; áudio original desligado; crédito na descrição"
+ },
+ "cenas": [
+  {
+   "em": "Esse piloto",
+   "clipe": "rosto.mp4",
+   "inicio": 7.3,
+   "alvo": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: a cara dele ficando vermelha com o chão de cabeça pra baixo atrás (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: o rosto vermelho (centro = o rosto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -9,
+     "dur": 1.6,
+     "desc": "wind gust",
+     "em": "Esse",
+     "no_clipe": 7.4
+    }
+   ],
+   "_choque": "contraste"
+  },
+  {
+   "em": "e não",
+   "clipe": "virado.mp4",
+   "inicio": 16.0,
+   "alvo": [
+    0.6,
+    0.75
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "riso",
+   "_funcao": "REAL: ele de cabeça pra baixo, vermelho",
+   "_enquadramento": "AÇÃO: o rosto dele de ponta-cabeça (centro = o rosto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3",
+     "db": -11,
+     "dur": 0.9,
+     "desc": "wind rushing past",
+     "em": "e",
+     "no_clipe": 16.1
+    }
+   ],
+   "_choque": "contraste"
+  },
+  {
+   "em": "Nem roupa",
+   "clipe": "pexels_39498759.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "comparação",
+   "_funcao": "REAL: um piloto no caça de verdade, de uniforme",
+   "_enquadramento": "AÇÃO: o piloto em cima do caça (centro = o piloto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3",
+     "db": -12,
+     "dur": 1.4,
+     "desc": "jet flying overhead",
+     "em": "caça",
+     "no_clipe": 1.1
+    }
+   ],
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "marca_erro": "x",
+   "marca_em": "salva"
+  },
+  {
+   "em": "A manobra",
+   "clipe": "virado.mp4",
+   "inicio": 12.2,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: o planador girando até ele ficar de ponta-cabeça",
+   "_enquadramento": "AÇÃO: o giro (centro = o piloto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3",
+     "db": -10,
+     "dur": 1.4,
+     "desc": "wind rushing past",
+     "em": "manobra",
+     "no_clipe": 12.3
+    }
+   ]
+  },
+  {
+   "em": "com sete",
+   "clipe": "rosto.mp4",
+   "inicio": 26.6,
+   "alvo": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: a careta de força no aperto do G",
+   "_enquadramento": "AÇÃO: o rosto contraído (centro = o rosto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -10,
+     "dur": 1.4,
+     "desc": "wind gust",
+     "em": "sete",
+     "no_clipe": 26.7
+    }
+   ]
+  },
+  {
+   "em": "Mas o",
+   "clipe": "planador.mp4",
+   "inicio": 1.4,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "deslumbre",
+   "_funcao": "REAL: o planador na vertical por cima da ilha-palmeira de Dubai, sem hélice nem turbina",
+   "_enquadramento": "AÇÃO: o avião inteiro no quadro (centro = o planador)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -10,
+     "dur": 1.6,
+     "desc": "wind gust",
+     "em": "motor",
+     "no_clipe": 1.5
+    }
+   ]
+  },
+  {
+   "em": "É planador,",
+   "clipe": "planador.mp4",
+   "inicio": 7.0,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "leveza",
+   "_funcao": "REAL: o planador contra o céu, só com a fumaça de show",
+   "_enquadramento": "AÇÃO: o planador de cima (centro = o planador)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3",
+     "db": -12,
+     "dur": 0.8,
+     "desc": "wind rushing past",
+     "em": "planador,",
+     "no_clipe": 7.1
+    }
+   ]
+  },
+  {
+   "em": "com campeão",
+   "clipe": "virado.mp4",
+   "inicio": 2.6,
+   "alvo": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "respeito",
+   "_funcao": "REAL: o piloto calmo, olhando pro lado em plena curva",
+   "_enquadramento": "AÇÃO: o piloto na curva (centro = o rosto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Casca grossa,",
+   "clipe": "virado.mp4",
+   "inicio": 24.6,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "CTA",
+   "_sensacao": "simpatia",
+   "_funcao": "REAL: ele sorrindo depois da manobra",
+   "_enquadramento": "AÇÃO: o sorriso (centro = o rosto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Se não",
+   "clipe": "rosto.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.4,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "CTA",
+   "_sensacao": "calmaria",
+   "_funcao": "REAL: ele tranquilo e branco, antes de começar",
+   "_enquadramento": "AÇÃO: o rosto normal (centro = o rosto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": "antes e depois: a cara normal emenda na vermelha do gancho"
+  }
+ ],
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [
+  {
+   "tipo": "fato",
+   "em": "sete vezes",
+   "dur": 1.2,
+   "data": "VOO DO MUNDIAL",
+   "titulo": "−7 G",
+   "y": 1290,
+   "legenda_y": 1000
+  }
+ ],
+ "som_v2": {
+  "musica_alvo_db": -11,
+  "whoosh_em": [
+   "Nem roupa",
+   "É planador"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "strong_gust",
+   "wingsuit"
+  ],
+  "sfx_3d": [],
+  "sfx_db": 3,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ }
+}

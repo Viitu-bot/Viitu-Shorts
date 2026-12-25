@@ -1,0 +1,282 @@
+[
+ {
+  "palavra": "Isso",
+  "inicio": 0.0,
+  "fim": 0.256
+ },
+ {
+  "palavra": "é",
+  "inicio": 0.293,
+  "fim": 0.44
+ },
+ {
+  "palavra": "só",
+  "inicio": 0.476,
+  "fim": 0.586
+ },
+ {
+  "palavra": "alguém",
+  "inicio": 0.659,
+  "fim": 0.879
+ },
+ {
+  "palavra": "voltando",
+  "inicio": 0.962,
+  "fim": 1.291
+ },
+ {
+  "palavra": "do",
+  "inicio": 1.328,
+  "fim": 1.365
+ },
+ {
+  "palavra": "trabalho.",
+  "inicio": 1.438,
+  "fim": 1.951
+ },
+ {
+  "palavra": "A",
+  "inicio": 2.033,
+  "fim": 2.107
+ },
+ {
+  "palavra": "carona",
+  "inicio": 2.18,
+  "fim": 2.4
+ },
+ {
+  "palavra": "encosta,",
+  "inicio": 2.482,
+  "fim": 3.105
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 3.187,
+  "fim": 3.48
+ },
+ {
+  "palavra": "pisa",
+  "inicio": 3.554,
+  "fim": 3.774
+ },
+ {
+  "palavra": "no",
+  "inicio": 3.81,
+  "fim": 3.847
+ },
+ {
+  "palavra": "freio.",
+  "inicio": 3.92,
+  "fim": 4.323
+ },
+ {
+  "palavra": "Por",
+  "inicio": 4.406,
+  "fim": 4.479
+ },
+ {
+  "palavra": "que",
+  "inicio": 4.515,
+  "fim": 4.552
+ },
+ {
+  "palavra": "não",
+  "inicio": 4.625,
+  "fim": 4.772
+ },
+ {
+  "palavra": "param?",
+  "inicio": 4.854,
+  "fim": 5.147
+ },
+ {
+  "palavra": "Parado,",
+  "inicio": 5.23,
+  "fim": 5.816
+ },
+ {
+  "palavra": "navio",
+  "inicio": 5.889,
+  "fim": 6.256
+ },
+ {
+  "palavra": "não",
+  "inicio": 6.329,
+  "fim": 6.475
+ },
+ {
+  "palavra": "obedece",
+  "inicio": 6.549,
+  "fim": 6.988
+ },
+ {
+  "palavra": "ao",
+  "inicio": 7.025,
+  "fim": 7.062
+ },
+ {
+  "palavra": "leme.",
+  "inicio": 7.135,
+  "fim": 7.648
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 7.721,
+  "fim": 7.794
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.831,
+  "fim": 7.868
+ },
+ {
+  "palavra": "pior",
+  "inicio": 7.941,
+  "fim": 8.307
+ },
+ {
+  "palavra": "é",
+  "inicio": 8.381,
+  "fim": 8.454
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.49,
+  "fim": 8.527
+ },
+ {
+  "palavra": "último",
+  "inicio": 8.6,
+  "fim": 8.967
+ },
+ {
+  "palavra": "degrau:",
+  "inicio": 9.04,
+  "fim": 9.553
+ },
+ {
+  "palavra": "escorregou,",
+  "inicio": 9.626,
+  "fim": 10.359
+ },
+ {
+  "palavra": "fica",
+  "inicio": 10.396,
+  "fim": 10.579
+ },
+ {
+  "palavra": "prensado",
+  "inicio": 10.652,
+  "fim": 11.165
+ },
+ {
+  "palavra": "entre",
+  "inicio": 11.238,
+  "fim": 11.311
+ },
+ {
+  "palavra": "os",
+  "inicio": 11.385,
+  "fim": 11.458
+ },
+ {
+  "palavra": "dois.",
+  "inicio": 11.531,
+  "fim": 11.934
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 12.044,
+  "fim": 12.117
+ },
+ {
+  "palavra": "encara",
+  "inicio": 12.191,
+  "fim": 12.63
+ },
+ {
+  "palavra": "é",
+  "inicio": 12.704,
+  "fim": 12.74
+ },
+ {
+  "palavra": "o",
+  "inicio": 12.777,
+  "fim": 12.85
+ },
+ {
+  "palavra": "prático:",
+  "inicio": 12.923,
+  "fim": 13.51
+ },
+ {
+  "palavra": "já",
+  "inicio": 13.546,
+  "fim": 13.656
+ },
+ {
+  "palavra": "tirou",
+  "inicio": 13.729,
+  "fim": 13.949
+ },
+ {
+  "palavra": "o",
+  "inicio": 13.986,
+  "fim": 14.023
+ },
+ {
+  "palavra": "navio",
+  "inicio": 14.096,
+  "fim": 14.242
+ },
+ {
+  "palavra": "do",
+  "inicio": 14.316,
+  "fim": 14.389
+ },
+ {
+  "palavra": "porto.",
+  "inicio": 14.462,
+  "fim": 14.975
+ },
+ {
+  "palavra": "Reclama",
+  "inicio": 15.048,
+  "fim": 15.268
+ },
+ {
+  "palavra": "do",
+  "inicio": 15.341,
+  "fim": 15.415
+ },
+ {
+  "palavra": "ônibus?",
+  "inicio": 15.488,
+  "fim": 15.964
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 16.047,
+  "fim": 16.34
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 16.413,
+  "fim": 16.779
+ },
+ {
+  "palavra": "mas",
+  "inicio": 16.862,
+  "fim": 16.972
+ },
+ {
+  "palavra": "lembra",
+  "inicio": 17.045,
+  "fim": 17.265
+ },
+ {
+  "palavra": "que",
+  "inicio": 17.338,
+  "fim": 17.778
+ }
+]
