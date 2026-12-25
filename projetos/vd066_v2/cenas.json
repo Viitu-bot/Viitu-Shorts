@@ -1,5 +1,5 @@
 {
- "_versao": "v2 25/12: som da ponte + exagero limpo (dono 25/12); cenas, voz e texto iguais aos da v1",
+ "_versao": "v2b 25/12: história de 1831 em 3D + filme real de 1940 (régua 'generico', dono 25/12) + legenda branca",
  "formato": "motivo_oculto",
  "impacto_em": [
   "Mas tem"
@@ -27,13 +27,12 @@
   "nome": "a ponte balançando",
   "tipo": "coisa"
  },
- "sujeito_real_fonte": "Millennium Bridge real (Pexels/Pixabay); Broughton (1831) sem imagem, mostrada com pontes suspensas reais e soldados de época",
- "sem_3d": "a explicação é mostrada com pontes suspensas reais, a Millennium Bridge real, soldados de época e o balanço",
+ "sujeito_real_fonte": "Tacoma Narrows 1940 (filme de domínio público, archive.org SF121) + Millennium Bridge real; Broughton 1831 não tem imagem: soldados = personagem 3D do canal",
  "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
  "excecao_dono": {
   "teste_formatos": "F4 explicação longa 45–60 s (dono 15/12)"
  },
- "creditos_descricao": "Vídeos (Pexels): Mikhail Nilov, Md muntasir Mamun, Pixabay, Jozef Papp, Kampus Production, Kelly, AMA RED, George Sultan, SANTSCHi FILMS, Acres of Film, Merlin Lightpainting, Emir Taha Ergün, iddea photo, Gulied Maarso, Padzluddin Hamid, Sam Jae, Mike Bird, Neville Kershaw, Florian Delée, Ivan Chumak, MART PRODUCTION, Daniela Sánchez. Pixabay: sergo75-75, Primrose, Whitechappel79. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: Broughton Suspension Bridge (1831) e Millennium Bridge (2000).",
+ "creditos_descricao": "Queda real: ponte de Tacoma, 1940 (domínio público, Internet Archive SF121). Vídeos (Pexels): Md muntasir Mamun, Jozef Papp, Neville Kershaw, Florian Delée, Kelly, Mike Bird, Ivan Chumak, Mikhail Nilov, MART PRODUCTION, Daniela Sánchez. Pixabay: Primrose, Whitechappel79. O balanço da ponte de Londres é simulado na edição. Animação 3D: Viitu. Música: mistério, ElevenLabs. Sons: ElevenLabs.",
  "cenas": [
   {
    "em": "Marchando juntos",
@@ -73,29 +72,37 @@
   },
   {
    "em": "soldados derrubam",
-   "clipe": "pexels_854848.mp4",
-   "inicio": 4.0,
+   "clipe": "tacoma_queda.mp4",
+   "inicio": 0.15,
    "alvo": [
     0.5,
-    0.5
+    0.4
    ],
    "zoom": [
-    1.05,
-    1.22
+    1.0,
+    1.18
    ],
    "_parte": "GANCHO",
-   "_sensacao": "perigo",
-   "_funcao": "REAL: ponte suspensa de tábuas em cima do rio barrento",
-   "_enquadramento": "AÇÃO: a ponte sobre a água (centro = a ponte)",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: ponte de verdade despencando no rio (Tacoma, 1940)",
+   "_enquadramento": "AÇÃO: o pedaço da pista caindo (centro = a queda)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.42,
-    0.5
-   ],
-   "efeito": "tremer"
+   "_nota": 10,
+   "_choque": "contraste",
+   "suave_ok": "filme real de 1940 (domínio público), granulado de época; olhado quadro a quadro",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3",
+     "db": -7,
+     "dur": 1.2,
+     "desc": "a steel cable snapping",
+     "em": "derrubam",
+     "no_clipe": 0.4
+    }
+   ]
   },
   {
    "em": "Por isso",
@@ -159,36 +166,35 @@
   },
   {
    "em": "Cada um",
-   "clipe": "pexels_7884813.mp4",
-   "inicio": 3.0,
+   "clipe": "tacoma_homem.mp4",
+   "inicio": 0.1,
    "alvo": [
-    0.5,
-    0.5
+    0.45,
+    0.4
    ],
    "zoom": [
-    1.14,
-    1.0
+    1.0,
+    1.16
    ],
    "_parte": "INÍCIO",
-   "_sensacao": "leveza",
-   "_funcao": "cada um andando do seu jeito na passarela",
-   "_enquadramento": "AÇÃO: os pés de gente diferente (centro = os pés)",
+   "_sensacao": "riso",
+   "_funcao": "REAL: o homem cambaleando em cima da ponte que torce, todo fora do compasso",
+   "_enquadramento": "AÇÃO: ele tentando andar reto (centro = o homem)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
+   "_nota": 9,
+   "_choque": "contraste",
+   "suave_ok": "filme real de 1940 (domínio público), granulado de época; olhado quadro a quadro",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3",
-     "db": -13,
-     "dur": 1.2,
-     "desc": "crowd chattering outdoors",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+     "db": -9,
+     "dur": 1.5,
+     "desc": "a metal bridge creaking",
      "em": "Cada",
-     "no_clipe": 3.2
+     "no_clipe": 0.2
     }
    ]
   },
@@ -219,446 +225,476 @@
   },
   {
    "em": "Em 1831",
-   "clipe": "pexels_9467096.mp4",
-   "inicio": 0.0,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.14
-   ],
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "marcha",
+    "eventos": {
+     "b0": "1831"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "soldiers marching",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "INÍCIO",
    "_sensacao": "curiosidade",
-   "_funcao": "soldados de época em fila no campo",
-   "_enquadramento": "AÇÃO: a fila de soldados (centro = a fila)",
+   "_funcao": "3D: os fuzileiros de casaca verde marchando na nossa direção",
+   "_enquadramento": "AÇÃO: a tropa vindo de frente (centro = os dois primeiros)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.18,
-    0.5
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3",
-     "db": -11,
-     "dur": 1.2,
-     "desc": "footsteps on gravel",
-     "em": "Em",
-     "no_clipe": 0.2
-    }
-   ]
+   "_nota": 9,
+   "_choque": "contraste"
   },
   {
    "em": "setenta e",
-   "clipe": "pexels_9466137.mp4",
-   "inicio": 2.0,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.16
-   ],
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "tropa",
+    "eventos": {
+     "b0": "quatro"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "INÍCIO",
    "_sensacao": "espanto",
-   "_funcao": "a tropa marchando em fila",
-   "_enquadramento": "AÇÃO: os soldados marchando (centro = a tropa)",
+   "_funcao": "3D: a fila sem fim de soldados na ponte; balão 74 SOLDADOS",
+   "_enquadramento": "AÇÃO: a coluna marchando (centro = a fila)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ]
+   "_nota": 8,
+   "_choque": "contraste"
   },
   {
    "em": "cruzaram marchando",
-   "clipe": "pexels_16694045.mp4",
-   "inicio": 1.0,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.18
-   ],
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "cruza",
+    "eventos": {
+     "b0": "ponte"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+      "db": -9,
+      "dur": 1.5,
+      "desc": "a metal bridge creaking",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "INÍCIO",
    "_sensacao": "tensão",
-   "_funcao": "a ponte suspensa comprida que eles atravessaram",
-   "_enquadramento": "AÇÃO: a ponte até o fim (centro = a ponte)",
+   "_funcao": "3D: a ponte suspensa inteira começando a ondular embaixo da tropa",
+   "_enquadramento": "AÇÃO: a pista fazendo onda (centro = a ponte)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3",
-     "db": -9,
-     "dur": 1.8,
-     "desc": "soldiers marching",
-     "em": "cruzaram",
-     "no_clipe": 1.3
-    }
-   ]
+   "_nota": 9,
+   "_choque": "simbolo"
   },
   {
    "em": "Quando ela",
-   "clipe": "pexels_11877189.mp4",
-   "inicio": 2.0,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.1,
-    1.3
-   ],
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "vibra",
+    "eventos": {
+     "b0": "vibrar"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "INÍCIO",
-   "_sensacao": "perigo",
-   "_funcao": "a ponte com gente passando, balançando",
-   "_enquadramento": "AÇÃO: a ponte vista de cima (centro = a ponte)",
+   "_sensacao": "susto",
+   "_funcao": "3D: os soldados tentando se equilibrar com a pista pulando; balão EITA!",
+   "_enquadramento": "AÇÃO: eles bambeando (centro = os rostos)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.45,
-    0.5
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
-     "db": -10,
-     "dur": 1.4,
-     "desc": "metal bridge creaking",
-     "em": "Quando",
-     "no_clipe": 2.2
-    }
-   ],
-   "efeito": "tremer"
+   "_nota": 9,
+   "_choque": "contradicao"
   },
   {
    "em": "eles acharam",
-   "clipe": "pexels_9466206.mp4",
-   "inicio": 0.0,
-   "alvo": [
-    0.5,
-    0.4
-   ],
-   "zoom": [
-    1.1,
-    1.3
-   ],
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "graca",
+    "eventos": {
+     "b0": "graça"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "INÍCIO",
-   "_sensacao": "leveza",
-   "_funcao": "o soldado de boca aberta, rindo da zoeira",
-   "_enquadramento": "AÇÃO: o rosto do soldado (centro = o rosto)",
+   "_sensacao": "riso",
+   "_funcao": "3D: em vez de correr, eles caem na risada",
+   "_enquadramento": "AÇÃO: os dois rindo (centro = os rostos)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.3,
-    0.5
-   ]
+   "_nota": 9,
+   "_choque": "contradicao"
   },
   {
    "em": "Entraram no",
-   "clipe": "pixabay_43185.mp4",
-   "inicio": 4.0,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.18
-   ],
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "ritmo",
+    "eventos": {
+     "b0": "assoviando"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "soldiers marching",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "INÍCIO",
-   "_sensacao": "tensão",
-   "_funcao": "botas no mesmo ritmo, bem de perto",
-   "_enquadramento": "AÇÃO: as botas (centro = as botas)",
+   "_sensacao": "riso",
+   "_funcao": "3D: a tropa pula junto com a onda, assobiando; notas sobem",
+   "_enquadramento": "AÇÃO: o pulo sincronizado (centro = a tropa)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3",
-     "db": -11,
-     "dur": 1.2,
-     "desc": "footsteps on gravel",
-     "em": "Entraram",
-     "no_clipe": 4.2
-    }
-   ]
+   "_nota": 9,
+   "_choque": "contradicao"
   },
   {
    "em": "Um parafuso",
-   "clipe": "pexels_4216164.mp4",
-   "inicio": 2.0,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.05,
-    1.3
-   ],
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "pino",
+    "eventos": {
+     "b0": "aguentou"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3",
+      "db": -7,
+      "dur": 1.2,
+      "desc": "a steel cable snapping",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "MEIO",
-   "_sensacao": "aflição",
-   "_funcao": "ferro enferrujado com parafusos de ponte",
-   "_enquadramento": "AÇÃO: os parafusos (centro = os parafusos)",
+   "_sensacao": "tensão",
+   "_funcao": "3D: o parafuso tremendo, rachando e pulando fora; balão CRAC!",
+   "_enquadramento": "AÇÃO: o parafuso soltando (centro = o parafuso)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_steel_elevator_cable_snapping_with_a_sharp_metallic_.mp3",
-     "db": -8,
-     "dur": 1.2,
-     "desc": "a loud metallic clang",
-     "em": "Um",
-     "no_clipe": 2.8
-    }
-   ]
+   "_nota": 10,
+   "_choque": "simbolo"
   },
   {
    "em": "e a",
-   "clipe": "pexels_20602284.mp4",
-   "inicio": 3.0,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.14
-   ],
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "cai",
+    "eventos": {
+     "b0": "caiu"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_water_jet_splashing_down_into_a_pool.mp3",
+      "db": -7,
+      "dur": 1.4,
+      "desc": "water splashing",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "MEIO",
-   "_sensacao": "impacto",
-   "_funcao": "o baque na água: a ponte caiu no rio",
-   "_enquadramento": "AÇÃO: a água estourando (centro = o splash)",
+   "_sensacao": "susto",
+   "_funcao": "3D: a pista despenca e a tropa escorrega pro rio",
+   "_enquadramento": "AÇÃO: a queda na água (centro = os soldados caindo)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_water_slamming_into_ground_deep_rumble_and_c.mp3",
-     "db": -8,
-     "dur": 1.3,
-     "desc": "heavy water crash",
-     "em": "e",
-     "no_clipe": 3.0
-    }
-   ],
-   "efeito": "tremer"
+   "_nota": 10,
+   "_choque": "contraste"
   },
   {
    "em": "O nome",
-   "clipe": "pexels_11280495.mp4",
-   "inicio": 2.0,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.16
-   ],
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "nome",
+    "eventos": {
+     "b0": "ressonância"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "MEIO",
-   "_sensacao": "curiosidade",
-   "_funcao": "a vibração desenhando ondas (ressonância)",
-   "_enquadramento": "AÇÃO: as ondas pulsando (centro = o padrão)",
+   "_sensacao": "riso",
+   "_funcao": "3D: a tropa toda boiando com cara de tacho; balão RESSONÂNCIA",
+   "_enquadramento": "AÇÃO: as cabeças boiando (centro = o do meio)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ]
+   "_nota": 10,
+   "_choque": "contraste"
   },
   {
    "em": "igual empurrar",
-   "clipe": "pexels_35235329.mp4",
-   "inicio": 0.0,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.14
-   ],
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "balanco",
+    "eventos": {
+     "b0": "empurrar"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "MEIO",
-   "_sensacao": "alívio",
-   "_funcao": "empurrando a criança no balanço",
-   "_enquadramento": "AÇÃO: a mão empurrando o balanço (centro = o balanço)",
+   "_sensacao": "ternura",
+   "_funcao": "3D: ele empurra a criança no balanço",
+   "_enquadramento": "AÇÃO: o empurrão (centro = o balanço)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
-     "db": -11,
-     "dur": 1.2,
-     "desc": "rope pulled tight",
-     "em": "igual",
-     "no_clipe": 0.2
-    }
-   ]
+   "_nota": 8,
+   "_choque": "simbolo"
   },
   {
    "em": "Cada empurrãozinho",
-   "clipe": "pexels_27922767.mp4",
-   "inicio": 0.5,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.18
-   ],
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "alto",
+    "eventos": {
+     "b0": "hora",
+     "b1": "alto"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "MEIO",
-   "_sensacao": "espanto",
-   "_funcao": "o balanço indo cada vez mais alto",
-   "_enquadramento": "AÇÃO: o balanço em movimento (centro = o balanço)",
+   "_sensacao": "surpresa",
+   "_funcao": "3D: um empurrão na hora certa e o balanço sobe cada vez mais",
+   "_enquadramento": "AÇÃO: o balanço subindo (centro = a criança)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ]
+   "_nota": 9,
+   "_choque": "simbolo"
   },
   {
    "em": "Setenta homens",
-   "clipe": "pexels_7467343.mp4",
-   "inicio": 5.0,
+   "animacao": {
+    "nome": "pontetoy3d",
+    "fase": "empurra",
+    "eventos": {
+     "b0": "empurrões"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "soldiers marching",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "espanto",
+   "_funcao": "3D: a tropa pisa junto e cada bota empurra a ponte; setas vermelhas",
+   "_enquadramento": "AÇÃO: a ponte afundando a cada passo (centro = as setas)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "simbolo"
+  },
+  {
+   "em": "Mas tem",
+   "clipe": "tacoma_torce.mp4",
+   "inicio": 0.3,
    "alvo": [
     0.5,
-    0.5
+    0.45
    ],
    "zoom": [
     1.0,
     1.14
    ],
    "_parte": "MEIO",
-   "_sensacao": "impacto",
-   "_funcao": "uma tropa inteira pisando junto",
-   "_enquadramento": "AÇÃO: a formação marchando (centro = a tropa)",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: a pista torcendo feito pano, sem ninguém em cima",
+   "_enquadramento": "AÇÃO: a rua virando de lado (centro = a pista)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.55,
-    0.5
-   ],
+   "_nota": 10,
+   "_choque": "contradicao",
+   "suave_ok": "filme real de 1940 (domínio público), granulado de época; olhado quadro a quadro",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_soldiers_marching_in_step.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
      "db": -9,
-     "dur": 1.8,
-     "desc": "soldiers marching",
-     "em": "Setenta",
-     "no_clipe": 5.0
+     "dur": 1.5,
+     "desc": "a metal bridge creaking",
+     "em": "tem",
+     "no_clipe": 0.6
     }
    ]
   },
   {
-   "em": "são setenta",
-   "clipe": "pexels_39387906.mp4",
-   "inicio": 38.0,
+   "em": "nem precisa",
+   "clipe": "tacoma_lado.mp4",
+   "inicio": 0.6,
    "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.1,
-    1.3
-   ],
-   "_parte": "MEIO",
-   "_sensacao": "perigo",
-   "_funcao": "a ponte cheia de gente em cima do rio barrento",
-   "_enquadramento": "AÇÃO: a ponte e o rio (centro = a ponte)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
-     "db": -10,
-     "dur": 1.4,
-     "desc": "metal bridge creaking",
-     "em": "são",
-     "no_clipe": 38.2
-    }
-   ],
-   "efeito": "tremer"
-  },
-  {
-   "em": "Mas tem",
-   "clipe": "pexels_6138312.mp4",
-   "inicio": 1.0,
-   "alvo": [
-    0.5,
-    0.5
+    0.45,
+    0.7
    ],
    "zoom": [
     1.0,
     1.16
    ],
    "_parte": "MEIO",
-   "_sensacao": "curiosidade",
-   "_funcao": "gente comum andando numa ponte de pedestre em Londres",
-   "_enquadramento": "AÇÃO: as pessoas andando (centro = as pessoas)",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: a mesma ponte de lado, ondulando só com o vento",
+   "_enquadramento": "AÇÃO: a onda na pista (centro = a pista)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.25,
-    0.5
-   ]
+   "_nota": 9,
+   "_choque": "contradicao",
+   "suave_ok": "filme real de 1940 (domínio público), granulado de época; olhado quadro a quadro"
   },
   {
    "em": "Em 2000",
@@ -712,99 +748,81 @@
   },
   {
    "em": "Ela balançou",
-   "clipe": "pexels_5695140.mp4",
-   "inicio": 2.0,
+   "clipe": "londres_balanca1.mp4",
+   "inicio": 0.0,
    "alvo": [
     0.5,
-    0.5
-   ],
-   "zoom": [
-    1.1,
-    1.28
-   ],
-   "_parte": "MEIO",
-   "_sensacao": "perigo",
-   "_funcao": "REAL: a Millennium Bridge cheia de gente",
-   "_enquadramento": "AÇÃO: o povo na ponte (centro = a ponte)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
-     "db": -10,
-     "dur": 1.4,
-     "desc": "metal bridge creaking",
-     "em": "Ela",
-     "no_clipe": 2.2
-    }
-   ],
-   "efeito": "tremer"
-  },
-  {
-   "em": "e o",
-   "clipe": "pexels_5677454.mp4",
-   "inicio": 2.0,
-   "alvo": [
-    0.5,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.16
-   ],
-   "_parte": "MEIO",
-   "_sensacao": "aflição",
-   "_funcao": "os pés acertando o passo sem perceber",
-   "_enquadramento": "AÇÃO: os pés no tabuado (centro = os pés)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ],
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3",
-     "db": -11,
-     "dur": 1.2,
-     "desc": "footsteps on gravel",
-     "em": "e",
-     "no_clipe": 2.2
-    }
-   ]
-  },
-  {
-   "em": "Quanto mais",
-   "clipe": "pexels_37601950.mp4",
-   "inicio": 1.0,
-   "alvo": [
-    0.5,
-    0.5
+    0.6
    ],
    "zoom": [
     1.05,
-    1.25
+    1.18
    ],
    "_parte": "MEIO",
-   "_sensacao": "tensão",
-   "_funcao": "REAL: a grade da Millennium Bridge e o povo passando",
-   "_enquadramento": "AÇÃO: a ponte e as pessoas (centro = o povo)",
+   "_sensacao": "susto",
+   "_funcao": "REAL (balanço simulado na edição): a ponte de Londres com gente andando",
+   "_enquadramento": "AÇÃO: a ponte jogando de lado (centro = as pessoas)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.62,
-    0.5
+   "_nota": 8,
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+     "db": -9,
+     "dur": 1.5,
+     "desc": "a metal bridge creaking",
+     "em": "balançou",
+     "no_clipe": 0.2
+    }
    ]
+  },
+  {
+   "em": "e o",
+   "clipe": "pes_balanca.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.22
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "riso",
+   "_funcao": "os pés acertando o passo na passarela que joga de lado",
+   "_enquadramento": "AÇÃO: os pés tentando se firmar (centro = os pés)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 6
+  },
+  {
+   "em": "Quanto mais",
+   "clipe": "londres_balanca2.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL (balanço simulado na edição): a ponte de Londres jogando mais forte",
+   "_enquadramento": "AÇÃO: a ponte inteira inclinando (centro = o povo)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 8,
+   "_choque": "contraste"
   },
   {
    "em": "Fechou em",
@@ -839,32 +857,30 @@
      "em": "Fechou",
      "no_clipe": 2.2
     }
-   ]
+   ],
+   "_choque": "simbolo"
   },
   {
    "em": "e só",
-   "clipe": "pixabay_286086.mp4",
-   "inicio": 1.0,
+   "clipe": "londres_reaberta.mp4",
+   "inicio": 0.1,
    "alvo": [
     0.5,
-    0.5
+    0.7
    ],
    "zoom": [
     1.0,
     1.14
    ],
    "_parte": "MEIO",
-   "_sensacao": "leveza",
-   "_funcao": "REAL: a Millennium Bridge de volta, com gente",
-   "_enquadramento": "AÇÃO: a ponte com o povo (centro = a ponte)",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: a ponte reaberta, firme, com o povo passando",
+   "_enquadramento": "AÇÃO: o povo cruzando (centro = a passarela)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.5,
-    0.5
-   ]
+   "_nota": 6
   },
   {
    "em": "Ter o",
@@ -974,12 +990,16 @@
   ],
   "sfx_passa_baixa": 6500,
   "sfx_manter": [
-   "soldiers_marching@1,9,18,30",
-   "suspension_bridge_creaking@10,23",
-   "cable_snapping@13",
-   "heavy_water@14"
+   "soldiers_marching@1,7,18,30",
+   "suspension_bridge_creaking@9,19,23",
+   "cable_snapping@2,13",
+   "water_jet@14"
   ],
-  "sfx_3d": [],
+  "sfx_3d": [
+   "marcha:b0",
+   "pino:b0",
+   "cai:b0"
+  ],
   "sfx_db": 2,
   "transicao": {
    "sons": [
@@ -989,5 +1009,34 @@
    "repete": 3,
    "db": -11
   }
- }
+ },
+ "baloes": [
+  {
+   "tipo": "fato",
+   "em": "uma",
+   "dur": 1.35,
+   "data": "QUEDA REAL",
+   "titulo": "TACOMA, 1940",
+   "y": 1290,
+   "legenda_y": 620
+  },
+  {
+   "tipo": "fato",
+   "em": "precisa",
+   "dur": 1.35,
+   "data": "TACOMA, 1940",
+   "titulo": "SÓ O VENTO",
+   "y": 500,
+   "legenda_y": 1290
+  },
+  {
+   "tipo": "fato",
+   "em": "balançou",
+   "dur": 1.35,
+   "data": "BALANÇO SIMULADO",
+   "titulo": "LONDRES, 2000",
+   "y": 500,
+   "legenda_y": 1290
+  }
+ ]
 }

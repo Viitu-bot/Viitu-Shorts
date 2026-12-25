@@ -127,3 +127,12 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 - `TravesseiroToy3D.tsx`: comparação falada ("vira um forninho") desenhada ao pé da letra: a abertura do travesseiro ganha moldura de metal, a porta cai e o celular está na assadeira. Entende-se sem som.
 - Personagem deitado: altura 1.12 e cabeça acima do travesseiro; maior que isso o cabelo invade o forno. Máscara de dormir: raio maior que o rosto, senão some dentro dele. Quarto claro (céu azul, saia azul), nada de cinza.
 - O 3D precisa de 4 s seguidos em um bloco só (R2): começar junto com a frase do calor, não só na comparação.
+
+## Diário: vd070_v2 (óleo) e vd066_v2 (ponte dos soldados) — 25/12 (#55, nada genérico)
+- **`OleoToy3D.tsx`** (4 fases): panela de VIDRO mostra o que ninguém vê: a água afunda, ferve no fundo e o vapor estoura a panela. A gota precisa de `renderOrder` maior que o do óleo, senão some no amarelo.
+- **`PonteToy3D.tsx`** (12 fases, um bloco): história real sem imagem (1831) = personagem do canal fazendo o papel, com a roupa nova `fuzileiro` (60º de Fuzileiros: casaca VERDE, não vermelha; barretina preta).
+- **Tropa = 1 personagem copiado** (`cloneEsqueleto` + ossos próprios por cópia): 12 bonecos com o mesmo passo. Assim cada um pode ter pose diferente.
+- **Vídeo em pé pede câmera na ponta da ponte, olhando no sentido do comprimento.** De lado, a ponte vira um risco no meio da tela.
+- Céu: degradê azul claro + nuvens de bolinha (`toneMapped={false}`, senão a nuvem sai cinza). O céu de foto deixou a cena acinzentada, contra o exagero limpo.
+- Depois da explicação difícil, a cena de alívio: a tropa toda boiando com cara de tacho e a palavra RESSONÂNCIA em cima.
+

@@ -48,6 +48,7 @@ import {AviaoToy3D} from './animacoes/AviaoToy3D';
 import {CelaToy3D} from './animacoes/CelaToy3D';
 import {TravesseiroToy3D} from './animacoes/TravesseiroToy3D';
 import {OleoToy3D} from './animacoes/OleoToy3D';
+import {PonteToy3D} from './animacoes/PonteToy3D';
 import {EjetorToy3D} from './animacoes/EjetorToy3D';
 import {OnodaToy3D} from './animacoes/OnodaToy3D';
 import {YamaguchiToy3D} from './animacoes/YamaguchiToy3D';
@@ -492,6 +493,7 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
           {a.nome === 'celatoy3d' && <CelaToy3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'travesseirotoy3d' && <TravesseiroToy3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'oleotoy3d' && <OleoToy3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
+          {a.nome === 'pontetoy3d' && <PonteToy3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'friotoy3d' && <FrioToy3D fase={a.fase} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'tanque3d' && <Tanque3D fase={a.fase as FaseTanque} dur={a.f1 - a.f0} eventos={a.eventos} />}
           {a.nome === 'starship3d' && <Starship3D fase={a.fase as FaseStarship} dur={a.f1 - a.f0} eventos={a.eventos} />}
