@@ -77,10 +77,11 @@ def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float =
     x0, y0 = round(540 * zoom - 540), round(oy * zoom - oy)
     im = im.crop((x0, y0, x0 + 1080, y0 + 1920))
     im = Image.blend(im, im.filter(ImageFilter.UnsharpMask(3, 120)), 0.6)          # mais nítida na miniatura
-    topo = Image.new("L", (1, 1920))                                                # escurece o topo (título legível)
-    for yy in range(1920):
-        topo.putpixel((0, yy), int(150 * max(0, 1 - yy / 900)))
-    im = Image.composite(Image.new("RGB", im.size, (0, 0, 0)), im, topo.resize(im.size))
+    if cfg.get("estetica") != "exagero_limpo":      # exagero limpo (dono 25/12): imagem clara; o contorno preto já deixa o título legível
+        topo = Image.new("L", (1, 1920))                                                # escurece o topo (título legível)
+        for yy in range(1920):
+            topo.putpixel((0, yy), int(150 * max(0, 1 - yy / 900)))
+        im = Image.composite(Image.new("RGB", im.size, (0, 0, 0)), im, topo.resize(im.size))
     camada = Image.new("RGBA", im.size, (0, 0, 0, 0))
     seta = cfg["cenas"][cena].get("seta")
     if seta:

@@ -1,15 +1,15 @@
 {
  "voz_db": -15.1,
- "leito_db": -22.5,
+ "leito_db": -19.8,
  "efeitos_db": -32.1,
  "mp4": "remotion/out/vd058_v2.mp4",
  "medidas": {
   "musica_sob_voz_db": {
-   "valor": -8.5,
+   "valor": -5.8,
    "ok": true
   },
   "musica_respira_db": {
-   "valor": -0.5,
+   "valor": -0.6,
    "ok": true
   },
   "efeitos_acao_audiveis": {
