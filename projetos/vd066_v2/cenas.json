@@ -36,20 +36,20 @@
  "cenas": [
   {
    "em": "Marchando juntos",
-   "clipe": "pexels_41730553.mp4",
-   "inicio": 1.0,
+   "clipe": "ponte_e_botas.mp4",
+   "inicio": 0.0,
    "alvo": [
     0.5,
     0.5
    ],
    "zoom": [
-    1.1,
-    1.3
+    1.0,
+    1.13
    ],
    "_parte": "GANCHO",
    "_sensacao": "impacto",
-   "_funcao": "REAL (gancho): botas batendo juntas no chão",
-   "_enquadramento": "AÇÃO: as pernas marchando (centro = as botas)",
+   "_funcao": "REAL (gancho): em cima a pista da ponte de Tacoma torcendo (1940), embaixo as botas marchando juntas",
+   "_enquadramento": "AÇÃO: ponte torcendo em cima, botas batendo embaixo (centro = a divisa)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
@@ -65,10 +65,13 @@
      "dur": 1.8,
      "desc": "soldiers marching",
      "em": "Marchando",
-     "no_clipe": 1.0
+     "no_clipe": 0.0
     }
    ],
-   "_choque": "contraste"
+   "_choque": "contraste",
+   "legenda_y": 880,
+   "_nota": 9,
+   "trecho_conferido": "tela dividida feita por nós: dois vídeos, sem corte interno"
   },
   {
    "em": "soldados derrubam",
