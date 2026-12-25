@@ -190,3 +190,16 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Feito (conselho + "pode"):** lógica da onda no `/tema` e na BÍBLIA §0h (medir → cruzar → correr → dividir 1+1 →
   conferir), pergunta "é para todo mundo?" na Nota UAU, coluna "Onda" no placar. Fora: famoso, fofoca, notícia de um dia.
 
+
+## #53 — 25/12 (dono): "falta um viés pra você saber o que é ruim ou bom… que nunca esqueça… sempre a melhor qualidade mixada"
+- **Erro achado:** em 23/12 (#50) o estilo da ponte/ouro virou o padrão, mas só ficou escrito. O programa seguiu com a mixagem antiga e
+  os 7 curtos de janeiro (vd058, 062, 065, 066, 069, 070, 073) saíram sem `som_v2`. Causa: decisão aprovada sem virar trava.
+- **Feito:** régua viva (`viitu/regua.py`, `dados/regua.json` → `dados/regua.md`), ficha por vídeo com trava R24, mixagem aprovada com trava R25,
+  nota de som no arquivo pronto (`viitu/nota_som.py`, dentro da entrega), base do nicho (`viitu/nicho.py`), julgamento sempre na mesma ordem.
+- **Testado e descartado:** medir chiado do fundo (25/12, 26 vídeos): não separa os reclamados dos aprovados.
+- **Conselho 25/12 (`dados/conselho/2026-12-25_0607_*`): incompleto.** Só 2 dos 5 responderam (os dois: aprovar com ajuste) e o presidente falhou.
+- **Falta:** dono comparar a amostra (`projetos/vd073_v2`) e dizer se os 7 de janeiro são trocados.
+
+## #54 — 25/12 (dono): "o Abraham fala que o canal dele tem uma estética… exagero limpo… atribuir isso ao canal"
+- **Feito:** proposta em `edicao/estetica.md`, ligada por vídeo com `"estetica": "exagero_limpo"` (sem borda escura, cor de assinatura). Nada mudou nos outros vídeos.
+- **Falta:** o "pode" do dono depois da amostra; escolher a letra (amarela ou branca quicando).

@@ -29,8 +29,12 @@ ESTOURO = 20_000          # views em 2 dias que pedem continuação (conselho 24
 CHOQUES = {"contraste": "Contraste", "contradicao": "Contradição", "simbolo": "Símbolo"}
 
 
-def _da_conversa() -> list[dict]:
-    """Resultados do vidIQ guardados na conversa do Claude, do mais antigo para o mais novo."""
+NOSSO = "UCjqDLi6JgTjo0o05WrHQ3nA"
+
+
+def _da_conversa(todos: bool = False) -> list[dict]:
+    """Resultados do vidIQ guardados na conversa do Claude, do mais antigo para o mais novo. Só os do nosso canal
+    (25/12: as listas dos concorrentes estavam entrando no placar); todos=True é para o viitu.nicho."""
     achados = []
     logs = sorted(Path.home().glob(".claude/projects/*/*.jsonl"), key=lambda p: p.stat().st_mtime)
     for log in logs:
@@ -49,9 +53,11 @@ def _da_conversa() -> list[dict]:
                     texto = "".join(x.get("text", "") for x in texto or [] if isinstance(x, dict))
                 if texto.startswith('{"channelId"'):
                     try:
-                        achados.append(json.loads(texto))
+                        r = json.loads(texto)
                     except json.JSONDecodeError:
-                        pass
+                        continue
+                    if todos or r["channelId"] in (NOSSO, "MINE", None):
+                        achados.append(r)
     return achados
 
 
@@ -129,6 +135,19 @@ def atualizar(resultados: list[dict]) -> dict:
     return base
 
 
+def guardar_curvas(resultados: list[dict]) -> int:
+    """Curva de retenção de cada vídeo (100 pontos) em dados/curvas.json, para o viitu.regua julgar."""
+    arq = RAIZ / "dados" / "curvas.json"
+    curvas = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {}
+    for r in resultados:
+        cols = [c["name"] for c in r.get("columnHeaders", [])]
+        if r.get("retention") and "audienceWatchRatio" in cols:
+            k = cols.index("audienceWatchRatio")
+            curvas[r["retention"]["videoId"]] = [round(x[k], 3) for x in r["rows"]]
+    arq.write_text(json.dumps(curvas, separators=(",", ":"), sort_keys=True), encoding="utf-8")
+    return len(curvas)
+
+
 def _n(x) -> str:
     return "—" if x is None else f"{x:,}".replace(",", ".")
 
@@ -164,6 +183,7 @@ def main() -> None:
     if not res:
         sys.exit("placar: nenhum resultado do vidIQ encontrado (chame as 3 consultas do cabeçalho antes).")
     bloco = tabela(atualizar(res))
+    print(f"Curvas de retenção guardadas: {guardar_curvas(res)}")
     md = TABELA.read_text(encoding="utf-8")
     if INI in md:
         md = md[:md.index(INI)] + bloco + md[md.index(FIM) + len(FIM):]

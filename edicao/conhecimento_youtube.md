@@ -16,6 +16,23 @@ algo daqui no conselho, citar o grau. Atualizar quando sair mudança (data + fon
 - **No canal (dado do dono, BÍBLIA §0c):** os 4 vídeos > 20 mil views tinham < 16 s e > 105% de visualização → casa com
   "quantos escolheram assistir" + rever (loop).
 
+### Atualização de 25/12/2026 (estudo pedido pelo dono)
+- **OFICIAL:** o feed é personalizado e usa histórico, inscrições, curtidas, "não gostei", "não tenho interesse", "não
+  recomendar o canal" e **pesquisas de satisfação** ("entender satisfação, não só tempo assistido"). A página não cita "viu × passou" nem
+  compartilhamento como sinal, e diz que vídeo com IA pode ser recomendado igual. (support.google.com/youtube/answer/16089387)
+- **NÃO CONFIRMADO:** "70 a 90% têm que escolher assistir" e "poste na hora X". São de blog (Buffer, 04/09/2023, sem fonte nomeada).
+  "Quantos escolheram assistir" existe no Studio como medida; o YouTube não disse que é regra de entrega nem deu número.
+- **Mudança confirmada de 2026 na entrega de Shorts: uma só**, a de originalidade (01/10, §1b). Não achei mudança em dezembro.
+  (outlierkit.com/resources/youtube-algorithm-updates, atualizada em 03/11, e socialmediatoday.com 01/10)
+- **Parceria (YPP) a partir de 01/02/2027:** 8 mil horas em 365 dias ou 20 milhões de views de Shorts em 90 dias. (mesma lista, cita o blog do YouTube)
+- **No canal (72 vídeos, 25/12), comparando com vídeos da mesma época:** o que separa forte de fraco é o **% assistido** (105%+ rende
+  ~2,7x os de menos de 85%). Gente no tema e pouco 3D ajudam um pouco. **Duração quase não separa** quando se tira o efeito da época,
+  o que bate com a fala do YouTube de que a entrega leva a duração em conta. "Passou do começo" (engajadas ÷ views) não separa.
+- **No nicho (326 vídeos de 7 canais, `dados/nicho.json`):** gente no título em 49% dos 70 mais fortes e 13% dos 70 mais fracos;
+  família 1,8x o normal do canal; bicho 0,7x. O assunto foi lido pelo título, então é indício, não prova.
+- **Som (TERCEIROS):** o YouTube toca em torno de −14 LUFS e só abaixa o que passa disso; pico até −1 dBTP. (sweetwater.com,
+  en.wikipedia.org/wiki/Audio_normalization) Já é o nosso alvo; a nota de som confere no arquivo pronto.
+
 ## 1b. Conteúdo original no Shorts (out/2026) — vale para o nosso formato BRUTO+EDIÇÃO
 - **OFICIAL (TeamYouTube, post "Prioritizing original content on Shorts", ~1–2/10/2026):** o sistema de recomendação reduz o
   alcance de vídeo re-enviado de outro criador **sem acrescentar nada seu**; conta como valor acrescentado comentário

@@ -83,3 +83,12 @@ rótulo do tipo erra). Medição de referência feita com ela pode virar regra *
 3. Só então uma **H** vira **M** (com a amostra escrita aqui) ou sai do projeto.
 
 | Trilha / efeitos / voz (v3) | música −20 sob a voz (sobe nas pausas, abaixamento ratio 4); efeitos −10 a −5; voz "suave" | D | dono 24/11: "o áudio ficou ruim, a voz não foi mixada corretamente" → ouviu A/B/C no celular e escolheu B |
+
+## Régua e nota de som (25/12/2026)
+| Número | De onde veio |
+|---|---|
+| Assistido 105% bom / 85% ruim | 65 vídeos do canal (vidIQ/YouTube Analytics, 25/12), contra 10 vizinhos da mesma época: 15 de 20 × 0 de 14 passaram de 10 mil |
+| 8 vídeos de cada lado para virar DADO, 5 para INDÍCIO | escolha nossa, para um vídeo sozinho não virar regra; não é teste estatístico |
+| Música −16 a −9 dB contra a voz (só o que o celular toca) | medido nos 3 vídeos que o dono elogiou em 23/12 (−14 a −11) com folga de 2 dB; os reclamados estavam entre −21 e −29 |
+| Volume −14 LUFS e pico −1 dBTP | referência de terceiros para o YouTube (sweetwater.com; Wikipedia "Audio normalization") |
+| Palavras: no máximo 5 pontos abaixo da voz sozinha | escolha nossa; os aprovados ficaram a 0–2 pontos |

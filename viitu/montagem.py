@@ -23,6 +23,8 @@ palavras.json (tempos reais da voz) e os arquivos dos clipes. Com qualquer ❌ o
   R16 OLHAR      cena real sem "alvo" medido ou com câmera parada (zoom < 0,12) barra — dono 28/11.
   R17 3D         vídeo sem bloco 3D do mecanismo barra (exceção: "sem_3d" com o motivo do dono) — dono 28/11.
   R20 ROTEIRO    (vd026+) roteiro reprovado pelo verificador viitu/roteiro_lint.py (enchimento, resposta cedo, sem Mapa do espectador…) — dono 01/12.
+  R25 MIXAGEM    (vd063+) "som_v2" obrigatório: a mixagem da ponte, aprovada pelo dono em 23/12.
+  R24 RÉGUA      (vd063+) ficha do vídeo (viitu.regua) respondida até a etapa das cenas; nota 0 em critério-trava barra.
   R23 SUJEITO    (AVISO, não barra; dono 16/12 "não quero ficar barrando") (vd051+) tema específico (pessoa/coisa/lugar/evento): o cenas.json declara "sujeito" e o gancho + ≥ 40% das cenas mostram o
                  SUJEITO ("_sujeito": true); pessoa nunca é figurante de banco: só 3D do personagem do canal ou foto/clipe REAL dela
                  (commons_*) — dono 15/12, reclamação #42. Tema de mecanismo/geral: "sujeito": {"tipo": "generico"}.
@@ -610,6 +612,15 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
             erros.append(f"R11 VOZ LENTA: {rps:.2f} palavras/s; mínimo {RITMO_MIN} (dono: mediana 3,07). Rodar viitu.voz (ajusta sozinho).")
     except (OSError, KeyError, IndexError, ZeroDivisionError):
         pass
+    # R24 RÉGUA (dono 25/12: "algo maleável, preenchido durante o workflow, que nunca esqueça"): a ficha do vídeo respondida até a
+    # etapa das cenas. Quem para aqui é o Claude, que responde e segue; não é pergunta para o dono.
+    # R25 MIXAGEM APROVADA (25/12): em 23/12 o estilo da ponte virou o padrão, mas ninguém trocou o programa e 7 vídeos saíram com a antiga.
+    from viitu import regua
+    if regua.exige(projeto):
+        erros += [f"R24 RÉGUA: {x} → python3 -m viitu.regua responder {projeto} <critério> <0|1|2> \"por quê\"" for x in regua.pendencias(projeto)]
+        if not cfg.get("som_v2"):
+            erros.append("R25 MIXAGEM: falta \"som_v2\" no cenas.json (a mixagem que o dono aprovou). Copiar de projetos/vd060_v2/cenas.json "
+                         "e escolher sfx_manter e whoosh_em deste vídeo.")
     return erros, avisos
 
 

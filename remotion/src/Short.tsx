@@ -398,11 +398,15 @@ const FundoComEfeitos: React.FC<{plano: Plano}> = ({plano}) => {
 };
 
 // ---------- acabamento de imagem: cor unificada + vinheta + grão (clipes de fontes diferentes viram "um filme") ----------
-const Acabamento: React.FC = () => {
+// limpo = estética "exagero limpo" (25/12): sem borda escura e com a cor de assinatura (luz quente em cima, sombra azul embaixo)
+const Acabamento: React.FC<{limpo?: boolean}> = ({limpo}) => {
   const frame = useCurrentFrame();
   return (
     <>
-      <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 60% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.42) 100%)'}} />
+      {limpo
+        ? <AbsoluteFill style={{mixBlendMode: 'soft-light',
+            background: 'linear-gradient(180deg, rgba(255,190,70,0.30) 0%, rgba(255,220,150,0.10) 45%, rgba(30,80,190,0.24) 100%)'}} />
+        : <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 60% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.42) 100%)'}} />}
       <AbsoluteFill style={{opacity: 0.07, mixBlendMode: 'overlay'}}>
         <svg width={1080} height={1920}>
           <filter id="grao"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={frame % 12} /></filter>
@@ -491,7 +495,7 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
          </CorteCamera>
         </Sequence>
       ))}
-      <Acabamento />
+      <Acabamento limpo={!!plano.visual?.limpo} />
 
       {plano.marcas.map((m, k) => (
         <React.Fragment key={k}>

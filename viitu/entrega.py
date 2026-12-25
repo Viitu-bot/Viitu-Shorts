@@ -124,6 +124,15 @@ def entregar(projeto: str) -> bool:
         res["som_medido"] = not falhas
         print(("✅" if not falhas else "❌"), "4b. Som medido (música sob a voz, respira, efeitos, impacto, nada sobre a voz)"
               + (f" — falhou: {falhas}" if falhas else ""))
+        # 4c. NOTA DE SOM no arquivo que vai ao ar, ouvido como no celular (dono 25/12: "sempre a melhor qualidade mixada")
+        from viitu import nota_som
+        ns = nota_som.medir(projeto, mp4)
+        (pasta / "saida" / "nota_som.json").write_text(json.dumps(ns, ensure_ascii=False, indent=1), encoding="utf-8")
+        nota_som.mostrar(ns)
+        res["nota_som"] = ns["liberado"]
+        # 4d. RÉGUA: a ficha do vídeo completa, com o som
+        from viitu import regua
+        res["regua"] = regua.conferir(projeto, "som")
         ok, txt = _rodar("auditoria", ["viitu.auditoria", projeto, str(mp4)] + ([] if "--gemini" in sys.argv else ["--sem-gemini"]))
         aud = pasta / "saida" / "auditoria.md"
         graves = [l for l in aud.read_text(encoding="utf-8").splitlines() if "❌" in l] if aud.exists() else []

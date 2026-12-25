@@ -1,0 +1,466 @@
+{
+ "_versao": "amostra 25/12: mixagem da ponte (som_v2) + estética exagero limpo, para o dono comparar com o vd073",
+ "formato": "erro_perigo",
+ "impacto_em": [
+  "Mas tem"
+ ],
+ "destaques": [
+  "travesseiro",
+  "cozinhar",
+  "dorme",
+  "pano",
+  "forninho",
+  "fogo",
+  "mesa",
+  "cama"
+ ],
+ "musica": "misterio/subida_2.mp3",
+ "cta": {
+  "em": "na cama",
+  "texto": "💬 COMENTA AÍ"
+ },
+ "cta_tipo": "pergunta",
+ "video_anterior": "vd072_caravela",
+ "sujeito": {
+  "nome": "o celular que esquenta debaixo do travesseiro",
+  "tipo": "coisa"
+ },
+ "sujeito_real_fonte": "vídeo de Petty Officer 3rd Class Brianna Bonilla, U.S. Navy, DVIDS 992138 (domínio público)",
+ "bruto_livre": [
+  "dvids_992138_cor.mp4"
+ ],
+ "sem_3d": "a explicação é mostrada com o celular soltando fumaça de verdade (domínio público) e cenas reais de quarto",
+ "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
+ "creditos_descricao": "Celular em chamas: Petty Officer 3rd Class Brianna Bonilla, U.S. Navy / DVIDS 992138 (domínio público; a presença não significa apoio do DoD). Apoio (Pexels): Kampus Production, Ron Lach, Aghyad Najjar, SHVETS production, cottonbro studio, Miriam Alonso, ArtHouse Studio, KoolShooters. Música: \"8bit Dungeon Level\", Kevin MacLeod (CC BY). Sons: ElevenLabs. Fatos: Corpo de Bombeiros do Paraná.",
+ "cenas": [
+  {
+   "em": "Seu travesseiro",
+   "clipe": "dvids_992138_cor.mp4",
+   "inicio": 102.3,
+   "alvo": [
+    0.5,
+    0.64
+   ],
+   "zoom": [
+    1.2,
+    1.45
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "susto",
+   "_funcao": "REAL (gancho): o celular soltando fumaça de verdade",
+   "_enquadramento": "AÇÃO: o celular e a fumaça (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "fire whoosh flames igniting",
+     "em": "Seu",
+     "no_clipe": 102.5
+    }
+   ],
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "contraste",
+   "foco": [
+    0.42,
+    0.5
+   ]
+  },
+  {
+   "em": "E muita",
+   "clipe": "pexels_7489506.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.38,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "identificação",
+   "_funcao": "gente dormindo com o celular colado no rosto",
+   "_enquadramento": "AÇÃO: o rosto e o celular (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "com a",
+   "clipe": "pexels_10473647.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.45,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "o celular enfiado debaixo do travesseiro",
+   "_enquadramento": "AÇÃO: o vão do travesseiro (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
+     "db": -6,
+     "dur": 1.0,
+     "desc": "fabric rubbing",
+     "em": "com",
+     "no_clipe": 0.7
+    }
+   ],
+   "marca_erro": "x",
+   "marca_em": "cabeça",
+   "_sujeito": true
+  },
+  {
+   "em": "Carregando",
+   "clipe": "pexels_4820379.mp4",
+   "inicio": 1.2,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "o celular no carregador, esquentando",
+   "_enquadramento": "AÇÃO: o cabo ligado (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
+     "db": -8,
+     "dur": 0.8,
+     "desc": "a single keyboard key press",
+     "em": "Carregando",
+     "no_clipe": 1.5
+    }
+   ],
+   "suave_ok": "quarto à noite com pouca luz, foco suave",
+   "_sujeito": true
+  },
+  {
+   "em": "e o",
+   "clipe": "pexels_7986973.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "o cobertor em volta do celular",
+   "_enquadramento": "AÇÃO: o rosto e a tela debaixo do pano (centro = o rosto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
+     "db": -6,
+     "dur": 1.0,
+     "desc": "fabric rubbing",
+     "em": "e",
+     "no_clipe": 0.9
+    }
+   ],
+   "_sujeito": true
+  },
+  {
+   "em": "Vira um",
+   "clipe": "pexels_7986972.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "espanto",
+   "_funcao": "o forninho de pano: tudo fechado lá dentro",
+   "_enquadramento": "AÇÃO: a pessoa dentro do cobertor (centro = o rosto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
+     "db": -6,
+     "dur": 1.0,
+     "desc": "fabric rubbing",
+     "em": "Vira",
+     "no_clipe": 0.7
+    }
+   ]
+  },
+  {
+   "em": "Mas tem",
+   "clipe": "dvids_992138_cor.mp4",
+   "inicio": 105.0,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.15,
+    1.35
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "perigo",
+   "_funcao": "REAL: a fumaça estourando do celular",
+   "_enquadramento": "AÇÃO: a nuvem de fumaça (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3",
+     "db": -7,
+     "dur": 1.4,
+     "desc": "air hissing leaking",
+     "em": "Mas",
+     "no_clipe": 105.1
+    }
+   ],
+   "_sujeito": true,
+   "foco": [
+    0.36,
+    0.5
+   ]
+  },
+  {
+   "em": "bateria quente",
+   "clipe": "dvids_992138_cor.mp4",
+   "inicio": 108.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.25,
+    1.55
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: a bateria pegando fogo sozinha",
+   "_enquadramento": "AÇÃO: o celular derretendo na fumaça (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "fire whoosh flames igniting",
+     "em": "bateria",
+     "no_clipe": 108.2
+    }
+   ],
+   "_sujeito": true,
+   "foco": [
+    0.46,
+    0.5
+   ]
+  },
+  {
+   "em": "Os bombeiros",
+   "clipe": "dvids_992138_cor.mp4",
+   "inicio": 118.5,
+   "alvo": [
+    0.45,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: a mão do bombeiro com a luva",
+   "_enquadramento": "AÇÃO: a luva pegando o celular (centro = a mão)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "carrega em",
+   "clipe": "pexels_5083547.mp4",
+   "inicio": 6.0,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "o jeito certo: celular na mesa",
+   "_enquadramento": "AÇÃO: a mão colocando na mesa (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
+     "db": -8,
+     "dur": 0.8,
+     "desc": "a single keyboard key press",
+     "em": "carrega",
+     "no_clipe": 6.5
+    }
+   ],
+   "marca_erro": "certo",
+   "marca_em": "mesa",
+   "_sujeito": true,
+   "foco": [
+    0.22,
+    0.5
+   ]
+  },
+  {
+   "em": "longe da",
+   "clipe": "pexels_7593905.mp4",
+   "inicio": 7.5,
+   "alvo": [
+    0.55,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "o celular longe, no criado-mudo",
+   "_enquadramento": "AÇÃO: o criado-mudo com o celular (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "suave_ok": "quarto com foco suave no fundo",
+   "_sujeito": true
+  },
+  {
+   "em": "E o",
+   "clipe": "pexels_6961733.mp4",
+   "inicio": 4.0,
+   "alvo": [
+    0.62,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "_parte": "CTA",
+   "_sensacao": "identificação",
+   "_funcao": "quem assiste na cama, com o celular",
+   "_enquadramento": "AÇÃO: a pessoa e o celular (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "na cama",
+   "clipe": "pexels_8946457.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.42,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "_parte": "CTA",
+   "_sensacao": "alívio",
+   "_funcao": "o celular largado em cima da cama (a pergunta: cama ou mesa?)",
+   "_enquadramento": "AÇÃO: o celular no lençol (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Comenta",
+   "clipe": "dvids_992138_cor.mp4",
+   "inicio": 98.5,
+   "alvo": [
+    0.55,
+    0.55
+   ],
+   "zoom": [
+    1.2,
+    1.45
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "tensão",
+   "_funcao": "loop: o bombeiro cutuca o celular, e ele vai soltar fumaça",
+   "_enquadramento": "AÇÃO: a ferramenta no celular (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
+     "db": -8,
+     "dur": 0.8,
+     "desc": "a single keyboard key press",
+     "em": "Comenta",
+     "no_clipe": 98.8
+    }
+   ],
+   "_sujeito": true
+  }
+ ],
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "som_v2": {
+  "musica_alvo_db": -11,
+  "whoosh_em": [
+   "Mas tem",
+   "Os bombeiros"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "flames_igniting"
+  ],
+  "sfx_db": 3,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ }
+}

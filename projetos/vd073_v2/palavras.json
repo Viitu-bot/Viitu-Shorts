@@ -1,0 +1,342 @@
+[
+ {
+  "palavra": "Seu",
+  "inicio": 0.0,
+  "fim": 0.185
+ },
+ {
+  "palavra": "travesseiro",
+  "inicio": 0.223,
+  "fim": 0.89
+ },
+ {
+  "palavra": "pode",
+  "inicio": 0.927,
+  "fim": 1.113
+ },
+ {
+  "palavra": "cozinhar",
+  "inicio": 1.187,
+  "fim": 1.706
+ },
+ {
+  "palavra": "o",
+  "inicio": 1.744,
+  "fim": 1.781
+ },
+ {
+  "palavra": "seu",
+  "inicio": 1.818,
+  "fim": 1.929
+ },
+ {
+  "palavra": "celular.",
+  "inicio": 2.003,
+  "fim": 2.56
+ },
+ {
+  "palavra": "E",
+  "inicio": 2.643,
+  "fim": 2.717
+ },
+ {
+  "palavra": "muita",
+  "inicio": 2.792,
+  "fim": 3.088
+ },
+ {
+  "palavra": "gente",
+  "inicio": 3.162,
+  "fim": 3.385
+ },
+ {
+  "palavra": "dorme",
+  "inicio": 3.459,
+  "fim": 3.645
+ },
+ {
+  "palavra": "assim,",
+  "inicio": 3.682,
+  "fim": 4.127
+ },
+ {
+  "palavra": "com",
+  "inicio": 4.164,
+  "fim": 4.201
+ },
+ {
+  "palavra": "a",
+  "inicio": 4.238,
+  "fim": 4.275
+ },
+ {
+  "palavra": "cabeça",
+  "inicio": 4.312,
+  "fim": 4.646
+ },
+ {
+  "palavra": "em",
+  "inicio": 4.73,
+  "fim": 4.841
+ },
+ {
+  "palavra": "cima",
+  "inicio": 4.878,
+  "fim": 5.064
+ },
+ {
+  "palavra": "dele.",
+  "inicio": 5.138,
+  "fim": 5.546
+ },
+ {
+  "palavra": "Carregando,",
+  "inicio": 5.629,
+  "fim": 6.297
+ },
+ {
+  "palavra": "a",
+  "inicio": 6.334,
+  "fim": 6.371
+ },
+ {
+  "palavra": "bateria",
+  "inicio": 6.445,
+  "fim": 6.742
+ },
+ {
+  "palavra": "esquenta,",
+  "inicio": 6.816,
+  "fim": 7.41
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.447,
+  "fim": 7.484
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.558,
+  "fim": 7.633
+ },
+ {
+  "palavra": "pano",
+  "inicio": 7.744,
+  "fim": 7.929
+ },
+ {
+  "palavra": "segura",
+  "inicio": 8.004,
+  "fim": 8.3
+ },
+ {
+  "palavra": "todo",
+  "inicio": 8.384,
+  "fim": 8.606
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.631,
+  "fim": 8.656
+ },
+ {
+  "palavra": "calor.",
+  "inicio": 8.681,
+  "fim": 9.2
+ },
+ {
+  "palavra": "Vira",
+  "inicio": 9.237,
+  "fim": 9.348
+ },
+ {
+  "palavra": "um",
+  "inicio": 9.422,
+  "fim": 9.497
+ },
+ {
+  "palavra": "forninho",
+  "inicio": 9.534,
+  "fim": 9.942
+ },
+ {
+  "palavra": "de",
+  "inicio": 9.979,
+  "fim": 10.016
+ },
+ {
+  "palavra": "pano.",
+  "inicio": 10.099,
+  "fim": 10.545
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 10.628,
+  "fim": 10.814
+ },
+ {
+  "palavra": "tem",
+  "inicio": 10.888,
+  "fim": 11.036
+ },
+ {
+  "palavra": "um",
+  "inicio": 11.11,
+  "fim": 11.185
+ },
+ {
+  "palavra": "porém:",
+  "inicio": 11.259,
+  "fim": 11.704
+ },
+ {
+  "palavra": "bateria",
+  "inicio": 11.787,
+  "fim": 12.035
+ },
+ {
+  "palavra": "quente",
+  "inicio": 12.118,
+  "fim": 12.415
+ },
+ {
+  "palavra": "demais",
+  "inicio": 12.499,
+  "fim": 12.833
+ },
+ {
+  "palavra": "pega",
+  "inicio": 12.907,
+  "fim": 13.055
+ },
+ {
+  "palavra": "fogo",
+  "inicio": 13.139,
+  "fim": 13.361
+ },
+ {
+  "palavra": "sozinha.",
+  "inicio": 13.435,
+  "fim": 14.177
+ },
+ {
+  "palavra": "Os",
+  "inicio": 14.214,
+  "fim": 14.251
+ },
+ {
+  "palavra": "bombeiros",
+  "inicio": 14.326,
+  "fim": 14.771
+ },
+ {
+  "palavra": "pedem:",
+  "inicio": 14.854,
+  "fim": 15.262
+ },
+ {
+  "palavra": "carrega",
+  "inicio": 15.337,
+  "fim": 15.633
+ },
+ {
+  "palavra": "em",
+  "inicio": 15.745,
+  "fim": 15.856
+ },
+ {
+  "palavra": "cima",
+  "inicio": 15.893,
+  "fim": 16.078
+ },
+ {
+  "palavra": "da",
+  "inicio": 16.153,
+  "fim": 16.227
+ },
+ {
+  "palavra": "mesa,",
+  "inicio": 16.301,
+  "fim": 16.82
+ },
+ {
+  "palavra": "longe",
+  "inicio": 16.895,
+  "fim": 17.191
+ },
+ {
+  "palavra": "da",
+  "inicio": 17.228,
+  "fim": 17.266
+ },
+ {
+  "palavra": "cama.",
+  "inicio": 17.349,
+  "fim": 17.794
+ },
+ {
+  "palavra": "E",
+  "inicio": 17.831,
+  "fim": 17.868
+ },
+ {
+  "palavra": "o",
+  "inicio": 17.905,
+  "fim": 17.943
+ },
+ {
+  "palavra": "seu",
+  "inicio": 18.017,
+  "fim": 18.165
+ },
+ {
+  "palavra": "dorme",
+  "inicio": 18.239,
+  "fim": 18.462
+ },
+ {
+  "palavra": "onde,",
+  "inicio": 18.536,
+  "fim": 18.981
+ },
+ {
+  "palavra": "na",
+  "inicio": 19.018,
+  "fim": 19.055
+ },
+ {
+  "palavra": "cama",
+  "inicio": 19.139,
+  "fim": 19.51
+ },
+ {
+  "palavra": "ou",
+  "inicio": 19.584,
+  "fim": 19.658
+ },
+ {
+  "palavra": "na",
+  "inicio": 19.695,
+  "fim": 19.732
+ },
+ {
+  "palavra": "mesa?",
+  "inicio": 19.807,
+  "fim": 20.252
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 20.326,
+  "fim": 20.623
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 20.66,
+  "fim": 20.994
+ },
+ {
+  "palavra": "porque",
+  "inicio": 21.068,
+  "fim": 21.587
+ }
+]

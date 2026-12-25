@@ -151,6 +151,9 @@ def _lento(s: dict) -> str:
     return "" if v == 1.0 else f"setpts=PTS/{v},framerate=fps={FPS}:interp_start=0:interp_end=255,"
 
 
+SEM_BORDA = False      # estética "exagero_limpo" (25/12): o vídeo inteiro sem canto escuro; ligada pelo cenas.json
+
+
 def _filtro_cena(s: dict, entrada: str, eh_foto: bool, n_frames: int, primeira: bool) -> str:
     fx, fy = s.get("foco", [0.5, 0.5])
     sx, sy = s.get("alvo", [0.5, 0.5])        # ponto do sujeito dentro do recorte (para o zoom)
@@ -196,7 +199,7 @@ def _filtro_cena(s: dict, entrada: str, eh_foto: bool, n_frames: int, primeira: 
         f += f",trim=end_frame={n_frames},reverse"   # corta o trecho exato e toca ao contrário (clipe reaproveitado vira "continuação", não repetição)
     if s.get("_escura"):
         f += ",eq=gamma=1.35:brightness=0.04"   # cena escura demais: levanta as sombras sem estourar o fogo
-    vin = "" if s.get("sem_vinheta") else ",vignette=PI/5"   # filme antigo escuro: a vinheta vira canto preto redondo (vd018)
+    vin = "" if s.get("sem_vinheta") or SEM_BORDA else ",vignette=PI/5"   # filme antigo escuro: a vinheta vira canto preto redondo (vd018)
     f += f",eq=contrast=1.06:saturation=1.12,unsharp=5:5:0.5{vin},setsar=1,format=yuv420p"     # bordas escuras guiam o olhar
     if not primeira and not MODO_REMOTION:
         f += ",fade=t=in:st=0:d=0.12:color=white"   # flash nos cortes (no Remotion: glitch RGB)
@@ -937,7 +940,8 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
         "foley_mix": True,
         "kit": kit_plano,
         "visual": {**{k: v for k, v in espec()["visual"].items() if isinstance(v, (bool, int, float))},
-                   **({"v2": True} if cfg.get("visual_v2") else {})},   # estilo novo (dono 21/12): legenda branca quicando + câmera
+                   **({"v2": True} if cfg.get("visual_v2") else {}),     # estilo novo (dono 21/12): legenda branca quicando + câmera
+                   **({"limpo": True} if cfg.get("estetica") == "exagero_limpo" else {})},   # estética (25/12): sem borda escura, cor de assinatura
         # volume da trilha: sob a fala / nas pausas (cfg "mix" sobrescreve) — ver logica_editor.md
         # MIXAGEM POR REGRA: ganhos tirados de edicao/especificacao.json (dB relativos à voz; viitu/mix.py)
         "mix": {k: round(10 ** (v / 20), 4) for k, v in {**espec()["mix_db"], **cfg.get("mix_db", {})}.items()},
@@ -1024,6 +1028,8 @@ def editar(projeto: str) -> None:
         sys.exit(1)
     palavras = json.loads((pasta / "palavras.json").read_text(encoding="utf-8"))
     cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
+    global SEM_BORDA
+    SEM_BORDA = cfg.get("estetica") == "exagero_limpo"
     (pasta / "saida" / "cenas").mkdir(parents=True, exist_ok=True)
 
     # CORTE FINAL SECO (dono, 24/11: queda de retenção nos últimos 5 s do vd004): o vídeo termina no ÚLTIMO SOM da voz,

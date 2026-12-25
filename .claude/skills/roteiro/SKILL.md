@@ -3,6 +3,9 @@ name: roteiro
 description: Escreve o roteiro do Viitu Shorts (protocolo HISA) a partir do tema validado, com fatos verificados, gancho, virada e loop, já marcando onde entram animação, sons de função e impacto. Use quando o usuário digitar /roteiro ou pedir o texto/roteiro de um tema.
 ---
 
+> **RÉGUA (25/12):** ler `dados/regua.md`. Antes de mostrar o roteiro, responder na ficha `resposta_tarde` (em que segundo sai a resposta) e `rever` (o que faz
+> ver de novo). Exemplo do erro: o mergulhador deu a resposta entre 4 e 7 s de 24 e perdeu gente ali (113% → 91%).
+
 ## DONO 22/12 (#49) — MOSTRAR A CONSEQUÊNCIA
 Ler `edicao/manual_retencao.md`. No roteiro em corrente: problema → a imagem MOSTRA dar errado → volta a fita → conserto.
 Nunca pular do aviso direto para o conserto (§6).

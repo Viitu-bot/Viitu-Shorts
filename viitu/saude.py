@@ -124,6 +124,7 @@ def main() -> None:
     print("\nvidIQ: conferir com vidiq_balance (o Claude faz). São 150 créditos POR MÊS (renova dia 17).")
     print("Clipes não dependem dele: busca web (TikTok/X/Instagram) + yt-dlp.")
     print(f"\n{len(falhas)} serviço(s) com falha." if falhas else "\nTudo funcionando.")
+    print("\n📏 RÉGUA DO CANAL: ler dados/regua.md antes de tema, roteiro, cena ou de dizer que um vídeo é bom ou ruim.")
 
 
 if __name__ == "__main__":

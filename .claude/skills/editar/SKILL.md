@@ -3,6 +3,9 @@ name: editar
 description: Edita o Short do Viitu do roteiro aprovado até o mp4 final (voz, cenas, animação, sound design, Remotion) e passa por TODAS as verificações antes de entregar ao dono. Use quando o usuário digitar /editar, pedir para gerar/renderizar/refazer o vídeo.
 ---
 
+> **RÉGUA E SOM (25/12):** do vd063 em diante a montagem barra sem a ficha respondida (R24) e sem `som_v2` (R25, a mixagem da ponte). A entrega roda a NOTA DE SOM no
+> arquivo pronto (`python3 -m viitu.nota_som <p>`). O que o dono disser do som vai para a ficha: `python3 -m viitu.regua ouvido <p> <aprovou|reclamou> "…"`.
+
 # /editar: do roteiro aprovado ao mp4 conferido
 
 **AUTOMÁTICO (28/11):** depois do cenas.json pronto, `python3 -m viitu.pipeline previa <p>` roda triagem → montagem → decupagem+ouvido → editor → partes → som final → faixa preta e PARA no 1º ❌. O Claude olha as pranchas que ele lista; aprovado → `python3 -m viitu.pipeline final <p> "TÍTULO DA CAPA" [--cena N --t T]` (render → entrega → capa → cópia). Os passos abaixo explicam cada etapa.

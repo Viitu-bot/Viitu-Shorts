@@ -45,35 +45,35 @@ _Atualizado em 25/12/2026 por `python3 -m viitu.placar` (números do YouTube Stu
 | 20/11 | A torre que pegou a Starship no ar 🚀 (JXn3mU3Xdw0) | — | — | — | 21 s | — | — | 1.509 | 1.563 | 52% | 104% | 8 |
 | 19/11 | A peça do carro que você nunca viu 🚗 (NRGns0nXZ60) | — | — | — | 45 s | — | — | 1.500 | 1.809 | 53% | 54% | 1 |
 | 18/11 | Por que esses bombeiros colocam fogo na floresta? 🔥 (Pk1sJAvz-6E) | — | — | — | 46 s | — | — | 11.165 | 12.103 | 50% | 90% | 25 |
-| 17/11 | O inimigo do avião que ninguém consegue parar 🐦 (cyETTLzeUuU) | — | — | — | 46 s | — | — | — | — | — | — | — |
-| 16/11 | O olho da cabra faz algo que o seu não faz 🐐 (uewKcp_NthU) | — | — | — | 28 s | — | — | — | — | — | — | — |
-| 11/11 | Como receber o genro hoje 🤝 (XwqD9pTveKE) | — | — | — | 18 s | — | — | — | — | — | — | — |
-| 10/11 | O deserto que engole o oceano 🤯 (Km-zgINDMMU) | — | — | — | 23 s | — | — | — | — | — | — | — |
-| 09/11 | Como ele sobreviveu? 🦎 (H8m89qDcC4c) | — | — | — | 40 s | — | — | — | — | — | — | — |
-| 04/11 | Ele cansou dos clientes e treinou a mira 🎯 (1c9X3GiZqaU) | — | — | — | 22 s | — | — | — | — | — | — | — |
-| 03/11 | A confiança surreal desse cachorrinho 🐕 (3JjM7_qyVQ8) | — | — | — | 17 s | — | — | — | — | — | — | — |
-| 02/11 | Ele encarou o dilúvio por essa joia rara 📸 (vHgPTbqD0-k) | — | — | — | 20 s | — | — | — | — | — | — | — |
-| 01/11 | Ele engoliu com casca e tudo! 🥚 (P7kWMljzC70) | — | — | — | 19 s | — | — | — | — | — | — | — |
-| 31/10 | Por quanto você faria isso? 💸 (UCSlqs1Jcdk) | — | — | — | 20 s | — | — | — | — | — | — | — |
-| 30/10 | Você nunca mais vai comer igual 🍓 (AxX8ZG_F3xQ) | — | — | — | 21 s | — | — | — | — | — | — | — |
-| 29/10 | Ele fez fogo do nada! (Sem isqueiro) 🤯 (EpUCeoXAbOk) | — | — | — | 20 s | — | — | — | — | — | — | — |
-| 28/10 | Olha o tamanho desse monstro! 😱 (C_68MdWUREM) | — | — | — | 14 s | — | — | — | — | — | — | — |
-| 27/10 | Como sumir do mapa em 1 segundo 🕳️ (MtiKIIs44ME) | — | — | — | 10 s | — | — | — | — | — | — | — |
-| 26/10 | Piscou o olho, perdeu o dedo! 🥩 (TM7c2fcVFy0) | — | — | — | 13 s | — | — | — | — | — | — | — |
-| 25/10 | O funcionário mais tranquilo do mundo na hora do serviço ☕📦 (52_RUDzYYz4) | — | — | — | 14 s | — | — | — | — | — | — | — |
-| 24/10 | É daqui que sai o canudo do seu refrigerante 💀🥤 (csYFtSoW6YQ) | — | — | — | 28 s | — | — | — | — | — | — | — |
-| 23/10 | O que acontece quando você chega perto de um monstro de aço no mar 🌊😳 (OM8Au7ek5Rg) | — | — | — | 12 s | — | — | — | — | — | — | — |
-| 22/10 | O navio quase acertou o mergulhador em águas rasas 💀🚢 (hSXsayG1LHU) | — | — | — | 21 s | — | — | — | — | — | — | — |
-| 21/10 | A cara do tiozinho tentando entender esse truque 🤯🚪 (JUlKMouGzZA) | — | — | — | 18 s | — | — | — | — | — | — | — |
-| 20/10 | Eles apostaram corrida de bike no galpão e o ponteiro estourou 🤯🚲 (KwZu8NEtH20) | — | — | — | 19 s | — | — | — | — | — | — | — |
-| 19/10 | O Cristiano Ronaldo provou ser o maior líder dos bastidores 🐐❤️ (0lm0GKQ2bMQ) | — | — | — | 13 s | — | — | — | — | — | — | — |
-| 18/10 | Seu treino de abdômen NÃO É NADA perto disso! 😱 (lK40-q2-Xpc) | — | — | — | 19 s | — | — | — | — | — | — | — |
-| 17/10 | Ele SUBESTIMOU a garota e pagou muito caro! 😳 (WahESYsotU0) | — | — | — | 17 s | — | — | — | — | — | — | — |
-| 16/10 | ​O torcedor ENTREGOU o invasor de bandeja! 🫴👮‍♂️ (Tfu1SEB0Izw) | — | — | — | 14 s | — | — | — | — | — | — | — |
-| 15/10 | Esse ciclista QUASE atropelou duas pessoas... 😳 (qGcU6aPy4Ws) | — | — | — | 16 s | — | — | — | — | — | — | — |
-| 14/10 | A comemoração que deu um PREJUÍZO gigante! 😱 (XPPhjuZeg8U) | — | — | — | 11 s | — | — | — | — | — | — | — |
-| 13/10 | Esse piso molhado É UMA ARMADILHA! 😱 (F2Hh44f58Ik) | — | — | — | 16 s | — | — | — | — | — | — | — |
-| 12/10 | A barra giratória MAIS DIFÍCIL do parque! 😱 (Gizr2dbX7dI) | — | — | — | 22 s | — | — | — | — | — | — | — |
+| 17/11 | O inimigo do avião que ninguém consegue parar 🐦 (cyETTLzeUuU) | — | — | — | 46 s | — | — | — | 7.128 | 51% | 86% | 12 |
+| 16/11 | O olho da cabra faz algo que o seu não faz 🐐 (uewKcp_NthU) | — | — | — | 28 s | — | — | — | 7.515 | 57% | 84% | 12 |
+| 11/11 | Como receber o genro hoje 🤝 (XwqD9pTveKE) | — | — | — | 18 s | — | — | — | 27 | 44% | 87% | 0 |
+| 10/11 | O deserto que engole o oceano 🤯 (Km-zgINDMMU) | — | — | — | 23 s | — | — | — | 5.050 | 58% | 96% | 10 |
+| 09/11 | Como ele sobreviveu? 🦎 (H8m89qDcC4c) | — | — | — | 40 s | — | — | — | 5.698 | 63% | 86% | 30 |
+| 04/11 | Ele cansou dos clientes e treinou a mira 🎯 (1c9X3GiZqaU) | — | — | — | 22 s | — | — | — | 17.405 | 64% | 108% | 30 |
+| 03/11 | A confiança surreal desse cachorrinho 🐕 (3JjM7_qyVQ8) | — | — | — | 17 s | — | — | — | 6.608 | 59% | 101% | 28 |
+| 02/11 | Ele encarou o dilúvio por essa joia rara 📸 (vHgPTbqD0-k) | — | — | — | 20 s | — | — | — | 10.681 | 62% | 107% | 143 |
+| 01/11 | Ele engoliu com casca e tudo! 🥚 (P7kWMljzC70) | — | — | — | 19 s | — | — | — | 7.337 | 64% | 96% | 54 |
+| 31/10 | Por quanto você faria isso? 💸 (UCSlqs1Jcdk) | — | — | — | 20 s | — | — | — | 203 | 53% | 95% | 0 |
+| 30/10 | Você nunca mais vai comer igual 🍓 (AxX8ZG_F3xQ) | — | — | — | 21 s | — | — | — | 2.484 | 60% | 78% | 4 |
+| 29/10 | Ele fez fogo do nada! (Sem isqueiro) 🤯 (EpUCeoXAbOk) | — | — | — | 20 s | — | — | — | 14.972 | 57% | 108% | 30 |
+| 28/10 | Olha o tamanho desse monstro! 😱 (C_68MdWUREM) | — | — | — | 14 s | — | — | — | 1.533 | 59% | 185% | 2 |
+| 27/10 | Como sumir do mapa em 1 segundo 🕳️ (MtiKIIs44ME) | — | — | — | 10 s | — | — | — | 21.141 | 52% | 130% | 21 |
+| 26/10 | Piscou o olho, perdeu o dedo! 🥩 (TM7c2fcVFy0) | — | — | — | 13 s | — | — | — | 25.862 | 52% | 107% | 29 |
+| 25/10 | O funcionário mais tranquilo do mundo na hora do serviço ☕📦 (52_RUDzYYz4) | — | — | — | 14 s | — | — | — | 16.573 | 55% | 113% | 9 |
+| 24/10 | É daqui que sai o canudo do seu refrigerante 💀🥤 (csYFtSoW6YQ) | — | — | — | 28 s | — | — | — | 19.182 | 56% | 86% | 28 |
+| 23/10 | O que acontece quando você chega perto de um monstro de aço no mar 🌊😳 (OM8Au7ek5Rg) | — | — | — | 12 s | — | — | — | 12.245 | 52% | 118% | 17 |
+| 22/10 | O navio quase acertou o mergulhador em águas rasas 💀🚢 (hSXsayG1LHU) | — | — | — | 21 s | — | — | — | 4.380 | 41% | 92% | 4 |
+| 21/10 | A cara do tiozinho tentando entender esse truque 🤯🚪 (JUlKMouGzZA) | — | — | — | 18 s | — | — | — | 17.969 | 49% | 135% | 2 |
+| 20/10 | Eles apostaram corrida de bike no galpão e o ponteiro estourou 🤯🚲 (KwZu8NEtH20) | — | — | — | 19 s | — | — | — | 16.481 | 49% | 107% | 19 |
+| 19/10 | O Cristiano Ronaldo provou ser o maior líder dos bastidores 🐐❤️ (0lm0GKQ2bMQ) | — | — | — | 13 s | — | — | — | 26.437 | 51% | 121% | 67 |
+| 18/10 | Seu treino de abdômen NÃO É NADA perto disso! 😱 (lK40-q2-Xpc) | — | — | — | 19 s | — | — | — | 3.147 | 55% | 96% | 1 |
+| 17/10 | Ele SUBESTIMOU a garota e pagou muito caro! 😳 (WahESYsotU0) | — | — | — | 17 s | — | — | — | 6.003 | 44% | 138% | 9 |
+| 16/10 | ​O torcedor ENTREGOU o invasor de bandeja! 🫴👮‍♂️ (Tfu1SEB0Izw) | — | — | — | 14 s | — | — | — | 24.897 | 50% | 119% | 31 |
+| 15/10 | Esse ciclista QUASE atropelou duas pessoas... 😳 (qGcU6aPy4Ws) | — | — | — | 16 s | — | — | — | 65 | 31% | 98% | 1 |
+| 14/10 | A comemoração que deu um PREJUÍZO gigante! 😱 (XPPhjuZeg8U) | — | — | — | 11 s | — | — | — | 114 | 35% | 131% | 0 |
+| 13/10 | Esse piso molhado É UMA ARMADILHA! 😱 (F2Hh44f58Ik) | — | — | — | 16 s | — | — | — | 28.403 | 54% | 108% | 41 |
+| 12/10 | A barra giratória MAIS DIFÍCIL do parque! 😱 (Gizr2dbX7dI) | — | — | — | 22 s | — | — | — | 23.122 | 56% | 93% | 45 |
 
 \* Ficaram = views engajadas ÷ views. Não é o mesmo número que o "continuaram assistindo" do Studio.
 "—" = o relatório do YouTube ainda não tem o dado (atrasa 2 a 3 dias) ou o vídeo é de antes do registro.

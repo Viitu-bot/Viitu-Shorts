@@ -3,6 +3,8 @@ name: clipes
 description: Escolhe e baixa os VÍDEOS que representam cada frase do roteiro do Viitu Shorts, por função psicológica, analisando os clipes de verdade (nitidez, movimento, onde está o sujeito). Use quando o usuário digitar /clipes ou pedir cenas para o tema/roteiro.
 ---
 
+> **RÉGUA (25/12):** responder na ficha `imagem_prova` com a conta: quantas cenas mostram EXATAMENTE o que a voz diz, de quantas.
+
 # /clipes: escolher cenas como um editor
 
 ## DONO 22/12 (#49) — NOTA DE RETENÇÃO DE CADA CLIPE

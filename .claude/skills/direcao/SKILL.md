@@ -3,6 +3,8 @@ name: direcao
 description: Sala de Direção do Viitu Shorts — 3 diretores (Cena; Arte de personagens; Arte de cenário e cena) pensam cada cena ANTES de qualquer clipe ou 3D e entregam UM mapa de direção para o dono aprovar; depois da prévia, os mesmos 3 conferem a prancha. Use depois do /roteiro aprovado, antes de /clipes e /animacao, quando o dono digitar /direcao, ou reclamar de cena, personagem, cenário ou "falta diretor".
 ---
 
+> **RÉGUA (25/12):** responder na ficha `cena1` (a ação acontece sem som nem explicação?). Estética do canal: `edicao/estetica.md` (proposta "exagero limpo").
+
 # /direcao: os 3 diretores (dono 13/12)
 
 Fonte única dos princípios: `edicao/direcao_criativa.md` (ler inteiro). Decisão do dono: **3 diretores, 1 mapa** e

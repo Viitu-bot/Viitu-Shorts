@@ -25,9 +25,18 @@ Regra de ouro: 1 variável por vez, mínimo 3 vídeos por formato, tema "nota UA
 - F4: explicação longa 45–60 s ("Você construiu um…" / passo a passo), mesmo 3D.
 Rodízio: 4 formatos × 3 vídeos = 12 dias. Decisão ao fim: manter, trocar ou mesclar. Registrar em `dados/experimentos.md`.
 
+## 3b. A RÉGUA (25/12): como o projeto sabe o que é bom e ruim
+Pedido do dono: "falta um viés… algo maleável, preenchido durante o workflow, que nunca esqueça". O ciclo:
+1. **Tema → roteiro → cenas:** o Claude responde a ficha do vídeo (`python3 -m viitu.regua responder …`). Sem ela a montagem barra (R24).
+2. **Vídeo pronto:** nota de som no arquivo final (`viitu/nota_som.py`), dentro da entrega. Reprovou, não sai.
+3. **O dono ouviu:** o que ele disse entra na ficha (`regua ouvido`), aprovando ou reclamando.
+4. **3 dias no ar:** `viitu.placar` + `viitu.regua aprender` põem o resultado na ficha, sobem ou derrubam critérios e cobram a lição.
+5. **O próximo vídeo** já nasce com a régua nova. Folha para ler: `dados/regua.md`.
+Julgar qualquer vídeo: `python3 -m viitu.regua julgar <id>`, sempre na mesma ordem. Nicho: `python3 -m viitu.nicho`.
+
 ## 4. Rotinas recorrentes (agendadas aqui no projeto; usam os créditos do vidIQ)
-1. **Pulso semanal** (segunda 08:43 Brasília, ~30 créditos): top vídeos dos últimos 7 dias contra a mediana, inscritos/1.000 views, retenção dos vídeos de 3–9 dias, novidade do YouTube/Shorts (busca na web), atualizar `dados/experimentos.md`, listar 3 decisões (manter/parar/mudar). **Placar (dono 24/12):** chamar as 3 consultas do cabeçalho de `viitu/placar.py` (15 créditos) e rodar `python3 -m viitu.placar`; dizer ao dono quem está em "Pedem continuação" e propor o tema.
-2. **Revisão mensal no reset dos créditos** (dia 15, 13:17 Brasília, ~120 créditos): auditoria completa, concorrentes e estouros do nicho, títulos e capas (nota e A/B), horário, progresso da parceria (YPP), balanço do formato, orçamento do mês, `/conselho --faxina` se houver contradição.
+1. **Pulso semanal** (segunda 08:43 Brasília, ~30 créditos): top vídeos dos últimos 7 dias contra a mediana, inscritos/1.000 views, retenção dos vídeos de 3–9 dias, novidade do YouTube/Shorts (busca na web), atualizar `dados/experimentos.md`, listar 3 decisões (manter/parar/mudar). **Placar (dono 24/12):** chamar as 3 consultas do cabeçalho de `viitu/placar.py` (15 créditos) e rodar `python3 -m viitu.placar`; dizer ao dono quem está em "Pedem continuação" e propor o tema. **Régua (25/12):** logo depois, `python3 -m viitu.regua aprender`, escrever a lição de cada ficha que ele cobrar, julgar os vídeos de 3 a 9 dias com `regua julgar` (para o mais fraco e o mais forte, pedir a curva: elapsedVideoTimeRatio × audienceWatchRatio) e contar ao dono, em 3 linhas, o que a régua mudou.
+2. **Revisão mensal no reset dos créditos** (dia 15, 13:17 Brasília, ~120 créditos): auditoria completa, concorrentes e estouros do nicho, títulos e capas (nota e A/B), horário, progresso da parceria (YPP), balanço do formato, **base do nicho** (`vidiq_channel_videos` de 6 a 8 concorrentes, 5 créditos cada, e `python3 -m viitu.nicho`), apostas da régua que venceram, orçamento do mês, `/conselho --faxina` se houver contradição.
 3. **Alertas de data**: 25/01/2027 (YPP muda em 01/02: 8 mil horas ou 20 milhões de views) e 31/12 (virada para 2 vídeos/dia a partir de 01/01).
 Cada rotina termina avisando o dono em linguagem simples, com decisão pedida e próximo comando; mudança de regra só com o "sim" dele.
 

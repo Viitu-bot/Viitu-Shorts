@@ -3,6 +3,8 @@ name: publicar
 description: Prepara a publicação do Short pronto — título, descrição com créditos, horário, comentário fixado e pedidos de permissão — e registra o vídeo como feito. Use quando o vídeo for aprovado pelo dono, quando ele pedir título/descrição/horário, ou digitar /publicar.
 ---
 
+> **RÉGUA (25/12):** ao registrar, conferir se a ficha está completa (`python3 -m viitu.regua conferir <p> som`) e anotar a palavra do dono (`regua ouvido`).
+
 # /publicar
 
 ## REGRA DO DONO 05/12 — o /publicar NÃO entrega de novo

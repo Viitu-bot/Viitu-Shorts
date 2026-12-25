@@ -3,6 +3,9 @@ name: tema
 description: Pesquisa e recomenda 3 temas de vídeo para o Viitu Shorts com números reais da YouTube Data API, para o dia da semana pedido. Use quando o usuário digitar /tema, pedir "tema de hoje", "tema para sexta" etc.
 ---
 
+> **RÉGUA (25/12):** ler `dados/regua.md` antes. Tema escolhido → `python3 -m viitu.regua responder <p> gente <0|1|2> "por quê"`. No nicho, gente (e família) no
+> tema é o que mais aparece entre os fortes: entre dois temas com nota parecida, fica o que tem gente fazendo ou sofrendo a coisa.
+
 # /tema <dia>
 
 > **ANALISTA DE TEMA PRIMEIRO (dono 13/12, BÍBLIA §0h — "é um guindaste, porra"):** antes de prova gringa, busca BR e
