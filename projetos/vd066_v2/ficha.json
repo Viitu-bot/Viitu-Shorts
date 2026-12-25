@@ -46,6 +46,11 @@
    "nota": 2,
    "porque": "5 de 30 cenas são banco comum, sem contraste, contradição ou símbolo",
    "auto": true
+  },
+  "som": {
+   "nota": 2,
+   "porque": "nota de som 10.0",
+   "auto": true
   }
  }
 }
