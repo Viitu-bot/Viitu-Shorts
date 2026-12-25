@@ -2828,5 +2828,13 @@
    "an explosion",
    "a deep cinematic boom"
   ]
+ },
+ "gen_can_opening_with_a_loud_pressurized_pop_and_hiss.mp3|1797046659470237553|a can opening with a hiss": {
+  "verdict": "strong",
+  "z": 4.1,
+  "parece": [
+   "a can opening",
+   "a toggle switch click"
+  ]
  }
 }

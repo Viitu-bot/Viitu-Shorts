@@ -8,6 +8,8 @@ O render completo só acontece com todas as partes conferidas (a entrega cobra).
 
 Uso: python3 -m viitu.partes <projeto>            → todas as partes
      python3 -m viitu.partes <projeto> MEIO       → só a parte MEIO (depois de um ajuste)
+     python3 -m viitu.partes <projeto> --do-final → pranchas tiradas do VÍDEO PRONTO (depois do render), sem regravar nada:
+                                                    é o que o dono vai ver, então vale mais que o trecho em baixa resolução
 """
 from __future__ import annotations
 
@@ -104,5 +106,30 @@ def renderizar_partes(projeto: str, so: str | None = None) -> list[Path]:
     return feitas
 
 
+def pranchas_do_final(projeto: str) -> list[Path]:
+    """Mesmas pranchas, tiradas do vídeo pronto. Só aceita um vídeo gravado DEPOIS da última mudança do cenas.json."""
+    pasta, video = RAIZ / "projetos" / projeto, RAIZ / "remotion" / "out" / f"{projeto}.mp4"
+    cj = pasta / "cenas.json"
+    if not video.exists() or video.stat().st_mtime < cj.stat().st_mtime:
+        sys.exit("❌ o vídeo pronto é mais antigo que o cenas.json: gravar de novo antes")
+    dest = pasta / "saida" / "partes"
+    dest.mkdir(parents=True, exist_ok=True)
+    palavras = json.loads((pasta / "palavras.json").read_text(encoding="utf-8"))
+    plano = {"palavras": [{"texto": w["palavra"], "f0": round(w["inicio"] * FPS), "f1": round(w["fim"] * FPS)} for w in palavras
+                          if {"palavra", "inicio", "fim"} <= set(w)]}
+    feitas = []
+    for n, (nome, t0, t1, ks) in enumerate(_partes(pasta, json.loads(cj.read_text(encoding="utf-8"))["cenas"]), 1):
+        mp4 = dest / f"{n}_{nome}.mp4"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t0:.3f}", "-i", str(video), "-t", f"{t1 - t0:.3f}", "-vf", "scale=432:-2",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-r", str(FPS), str(mp4)], check=True)
+        _prancha(mp4, t0, plano, mp4.with_suffix(".jpg"))
+        feitas.append(mp4.with_suffix(".jpg"))
+        print(f"   prancha do vídeo pronto: {mp4.with_suffix('.jpg').relative_to(RAIZ)} (cenas {[k + 1 for k in ks]}) — OLHAR", flush=True)
+    return feitas
+
+
 if __name__ == "__main__":
+    if "--do-final" in sys.argv:
+        pranchas_do_final(sys.argv[1])
+        sys.exit(0)
     renderizar_partes(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)

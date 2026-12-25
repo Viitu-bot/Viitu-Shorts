@@ -1,0 +1,31 @@
+# Decupagem vd070_v2 — formato erro_perigo — música misterio/misterio_123bpm.mp3
+1. 0.0-2.6s [GANCHO] "Água nesse" — dvids_770021_bombeiros.mp4 @61.7s — REAL (gancho): a água bate no óleo e sobe a bola de fogo — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @61.8s']
+2. 2.6-5.8s [INÍCIO] "E todo" — 3D oleotoy3d — 3D: a panela pegando fogo e ele correndo desesperado pra encher o copo na pia — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_water_jet_splashing_down_into_a_pool.mp3']
+3. 5.8-8.2s [INÍCIO] "A água" — 3D oleotoy3d — 3D: panela de vidro: a água cai no óleo e vai pro fundo como pedra; balão AFUNDA — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/water_splash_body.mp3']
+4. 8.2-9.7s [INÍCIO] "e vira vapor" — 3D oleotoy3d — 3D: no fundo quente a água ferve e vira bolha — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3']
+5. 9.7-11.3s [INÍCIO] "O vapor" — 3D oleotoy3d — 3D: o vapor cresce mil vezes e joga óleo em chamas pra todo lado; ele arregala o olho — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_can_opening_with_a_loud_pressurized_pop_and_hiss.mp3']
+6. 11.3-13.3s [INÍCIO] "e vira lança-chamas" — tiktok_cbsnews_7711845374507 @6.05s — REAL: a coluna de fogo no teste dos bombeiros com peru congelado (gelo no óleo) — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @6.3s']
+7. 13.3-14.7s [MEIO] "Mas dá" — tiktok_cbsnews_7711845374507 @11.9s — REAL: a coluna de fogo perdendo força e apagando — sons: ['gen_fire_crackling_and_roaring_inside_a_room.mp3 @12.1s']
+8. 14.7-15.6s [MEIO] "Desliga" — pexels_5515634.mp4 @1.6s — a mão desligando o botão — sons: []
+9. 15.6-16.6s [MEIO] "e tampa" — tampa_descendo.mp4 @0.1s — a mão desce a tampa na panela — sons: ['gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3 @0.1s']
+10. 16.6-18.2s [MEIO] "que sem" — pexels_8674550.mp4 @0.3s — o apagador abafa a vela: sem ar o fogo morre — sons: []
+11. 18.2-19.7s [CTA] "Cabeça" — tiktok_wjhgtv_77117797349794 @2.75s — REAL: o bombeiro calmo com o fogo explodindo na frente dele: cabeça fria — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @2.9s']
+12. 19.7-21.0s [CTA] "igual" — tiktok_southbendfire_7710347 @8.6s — REAL: o bombeiro parado do lado da panela, o cara de cabeça fria — sons: []
+13. 21.0-23.2s [FINAL] "Se não" — dvids_770021_bombeiros.mp4 @59.0s — loop: a panela pegando fogo, o bombeiro vai jogar a água — sons: ['gen_fire_crackling_and_roaring_inside_a_room.mp3 @59.2s']
+
+## OUVIDO (earshot)
+✅ cena 1: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
+✅ cena 2: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 2: gen_water_jet_splashing_down_into_a_pool.mp3 — pedido "water splashing" → plausible (z 2.8); soa como: an object plunging into water, a squishy wet squelch
+✅ cena 3: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 3: water_splash_body.mp3 — pedido "water splash" → strong (z 4.0)
+✅ cena 4: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 4: gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3 — pedido "sizzling" → plausible (z 2.6); soa como: a spray can hissing, crisp hi-hats
+✅ cena 5: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 5: gen_can_opening_with_a_loud_pressurized_pop_and_hiss.mp3 — pedido "a can opening with a hiss" → strong (z 4.1)
+✅ cena 6: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "flames igniting" → strong (z 4.8)
+✅ cena 7: gen_fire_crackling_and_roaring_inside_a_room.mp3 — pedido "fire crackling" → strong (z 4.5)
+✅ cena 9: gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3 — pedido "metal pans clinking" → strong (z 4.8)
+✅ cena 11: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "flames igniting" → strong (z 4.8)
+✅ cena 13: gen_fire_crackling_and_roaring_inside_a_room.mp3 — pedido "fire crackling" → strong (z 4.5)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)
