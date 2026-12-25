@@ -105,7 +105,7 @@ export const CordaToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
   const s = (x: number) => Math.sin(x);
 
   if (fase === 'corte') {
-    ceu = 'linear-gradient(180deg,#44566f 0%,#a9bacd 100%)'; nevoa = '#8496ad'; nevasca = 1;
+    ceu = 'linear-gradient(180deg,#6c9ccb 0%,#dbe9f5 100%)'; nevoa = '#c3d6e8'; nevasca = 1;
     const x = e('b1', 24);
     flash = interpolate(f, [x, x + 2, x + 8], [0, 0.8, 0], cl);
     cam = [balanco * 3, 1.0, 2.6 - interpolate(f, [0, x], [0, 0.5], suave)]; alvo = [0, 0.95, 0];
@@ -134,7 +134,7 @@ export const CordaToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
     }
     baloes.push({txt: 'CRAC!', f0: b, s: [0.72, 0.18], cor: 'v', tam: 1.6});
   } else if (fase === 'gancho' || fase === 'descida' || fase === 'puxa' || fase === 'hora') {
-    ceu = 'linear-gradient(180deg,#4a5d78 0%,#b3c3d4 85%)'; nevoa = '#93a5bb'; nevasca = 1;
+    ceu = 'linear-gradient(180deg,#6c9ccb 0%,#dbe9f5 85%)'; nevoa = '#c3d6e8'; nevasca = 1;
     const desce = fase === 'descida' ? interpolate(f, [0, e('b1', Math.round(dur * 0.7))], [0.12, 1], suave) : 1;
     const escorrega = fase === 'puxa' ? interpolate(f, [0, e('b1', 30), dur], [0, 0.6, 0.85], suave) : 0;
     const x = fase === 'gancho' ? e('b1', 39) : e('b2', 60);
@@ -170,7 +170,7 @@ export const CordaToy3D: React.FC<{fase: string; dur: number; eventos: Record<st
       baloes.push({txt: 'CORTOU!', f0: x + 1, w: V(0, 1.5, 0), cor: 'v', tam: 1.65});
     }
   } else if (fase === 'fenda') {
-    ceu = 'linear-gradient(180deg,#0f2740 0%,#2f6f9c 100%)'; nevoa = '#1d4a70'; nevasca = 0.35;
+    ceu = 'linear-gradient(180deg,#2f86c4 0%,#8fcdf0 100%)'; nevoa = '#5fa9da'; nevasca = 0.35;
     const b = e('b1', 18);
     const cai = interpolate(f, [0, b], [0, 1], {...cl, easing: Easing.in(Easing.quad)});
     laranja.pos = [0.05, 3.6 * (1 - cai), 0]; laranja.ry = 0.15; laranja.rz = (1 - cai) * 2.4;

@@ -138,7 +138,7 @@ export const YamaguchiToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     baloes.push({txt: '2 BOMBAS!', f0: f2 + 4, w: V(0, 2.55, 0), cor: 'v', tam: 1.5});
   } else if (fase === 'raio') {
     const r1 = e('b1', 16), r2 = e('b2', 50), c = e('b3', 62);
-    ceu = 'linear-gradient(180deg,#2c3242 0%,#5d6578 60%,#8b93a3 100%)'; nevoa = '#6a7284'; sol = 0.8; amb = 0.9;
+    ceu = 'linear-gradient(180deg,#61789c 0%,#a9b9d0 60%,#dbe3ec 100%)'; nevoa = '#b4c1d3'; sol = 1.5; amb = 1.2;
     flash = Math.max(interpolate(f, [r1, r1 + 1, r1 + 7], [0, 0.55, 0], cl), interpolate(f, [r2, r2 + 1, r2 + 7], [0, 0.55, 0], cl));
     const s1 = salta(r1), s2 = salta(r2);
     pos = [0, s1 + s2, 0]; rot = f < r2 ? 0.15 : -0.15;
@@ -158,7 +158,7 @@ export const YamaguchiToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     cam = [0.5 + balanco * 5 - k * 0.4, 1.35, pos[2] + 5.4]; alvo = [0, 1.15, pos[2]];
     baloes.push({txt: 'HIROSHIMA', f0: h1, f1: cla - 2, w: V(0, 2.4, pos[2]), cor: 'a', tam: 1.3});
   } else if (fase === 'ferido') {
-    ceu = 'linear-gradient(180deg,#6d5a57 0%,#b08a72 55%,#d8b795 100%)'; nevoa = '#a8886f'; sol = 1.5;
+    ceu = 'linear-gradient(180deg,#d88f5c 0%,#f3bf8a 55%,#fbe3c4 100%)'; nevoa = '#f0cfa6'; sol = 1.9;
     const z = -1.6 + T * 0.75;
     pos = [0, 0, z]; rot = 0.05;
     pose = {...passo(5.2, 0.28), 'LeftArm': [-0.25, 0, 1.0], 'LeftForeArm': [0, 0.7, 0], 'RightArm': [-0.1, 0, -1.05], 'Head': [0.22, 0, 0], 'Spine': [0.1, 0, 0]};
@@ -172,7 +172,7 @@ export const YamaguchiToy3D: React.FC<{fase: string; dur: number; eventos: Recor
     pose = f < m ? {...baixos, 'Head': [-0.2, 0.35, 0]} : susto(ct);
     cam = [0.1 + balanco * 5, 1.4, 7.6 - k * 1.1]; alvo = [0.05, 1.3, 0];
   } else if (interno) {
-    ceu = '#3a2c20'; nevoa = '#3a2c20'; sol = 1.4; amb = 1.15;
+    ceu = '#c9a57e'; nevoa = '#c9a57e'; sol = 1.7; amb = 1.3;
     cPos = [-0.68, 0, -0.1]; cRot = 0.75;
     pos = [0.62, 0, 0.2]; rot = -0.75;
     if (fase === 'chefe') {

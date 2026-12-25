@@ -37,3 +37,6 @@ limpa**. O clima diz como o canal FALA; a estética diz como o canal APARECE.
 - Os 7 de janeiro que já estavam agendados com o estilo antigo foram refeitos: vd058, 062, 065, 066, 069, 070 e 073 (pastas `_v2`).
 - Legenda branca aprovada pelo dono em 25/12 e gravada na BÍBLIA §2.
 - Escolha feita pela IMAGEM (comparação lado a lado); o dono ainda não tinha ouvido a amostra. O que ele disser do som vai para a ficha.
+
+## Fundo 3D claro (25/12, na conferência do vd065/069/062)
+Céu e chão das cenas 3D: azul, branco ou tom quente CLARO, com o objeto contrastando. Marinho, marrom-escuro e cinza-chumbo saem (o vd065 tinha "dentro do botijão" em azul-marinho e "plugue derretendo" em vinho). Tensão vem da ação, da cor do objeto e do som, não do escuro. A capa também não escurece o topo (`viitu/capa.py`).
