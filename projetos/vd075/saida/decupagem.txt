@@ -1,7 +1,7 @@
 # Decupagem vd075 — formato motivo_oculto — música misterio/misterio_123bpm.mp3
 1. 0.0-1.4s [GANCHO] "Tem gente" — aco_a.mp4 @2.95s — REAL: a pessoa puxando a fita de aço em brasa, com fogo atrás (ÁPICE VISÍVEL: sim) — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @3.05s']
 2. 1.4-2.6s [GANCHO] "em brasa" — aco_b.mp4 @3.1s — REAL: a fita vermelha erguida na pinça bem na frente da pessoa — sons: ['gen_steel_strip_dragged_scraping_on_concrete_floor.mp3 @3.2s']
-3. 2.6-3.6s [INÍCIO] "E não" — aco_a.mp4 @8.4s — REAL: correndo com a ponta em brasa entre os rolos — sons: []
+3. 2.6-3.6s [INÍCIO] "E não" — aco_a.mp4 @12.1s — REAL: correndo com a ponta em brasa entre os rolos — sons: []
 4. 3.6-5.6s [INÍCIO] "a máquina" — aco_c.mp4 @9.0s — REAL: vista de cima: a fita não para de sair e empilha em brasa — sons: ['gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3 @10.2s']
 5. 5.6-7.6s [INÍCIO] "Esfriou," — aco_d.mp4 @43.6s — REAL: a fita já cinza e dura, a pessoa fazendo força na alavanca — sons: ['gen_a_single_loud_heavy_iron_clang.mp3 @43.7s']
 6. 7.6-9.1s [MEIO] "Mas em" — aco_b.mp4 @7.4s — REAL: a fita vermelha toda ondulada, mole — sons: ['gen_steel_strip_dragged_scraping_on_concrete_floor.mp3 @7.5s']

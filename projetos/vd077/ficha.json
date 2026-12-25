@@ -46,6 +46,11 @@
   "imagem_prova": {
    "nota": 2,
    "porque": "10 de 10 mostram o que a voz diz (o piloto de caça é de banco livre)"
+  },
+  "som": {
+   "nota": 0,
+   "porque": "nota de som 8.0",
+   "auto": true
   }
  }
 }

@@ -46,6 +46,11 @@
   "imagem_prova": {
    "nota": 2,
    "porque": "11 de 11 mostram o que a voz diz, inclusive a fita fria e dura"
+  },
+  "som": {
+   "nota": 2,
+   "porque": "nota de som 10.0",
+   "auto": true
   }
  }
 }

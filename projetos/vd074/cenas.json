@@ -66,6 +66,7 @@
      "no_clipe": 6.6
     }
    ],
+   "legenda_y": 650,
    "velocidade": 1.3,
    "_choque": "contraste"
   },
@@ -99,6 +100,7 @@
      "no_clipe": 15.7
     }
    ],
+   "legenda_y": 960,
    "_choque": "contraste"
   },
   {
@@ -297,7 +299,8 @@
      "em": "Brasil",
      "no_clipe": 24.5
     }
-   ]
+   ],
+   "legenda_y": 1080
   },
   {
    "em": "Comenta aí,",
@@ -329,6 +332,7 @@
      "no_clipe": 4.4
     }
    ],
+   "legenda_y": 1060,
    "_nota": "emenda no gancho: a tábua vai levantar"
   }
  ],
