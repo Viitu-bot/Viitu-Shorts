@@ -1,0 +1,16 @@
+---
+name: bichos
+description: Fluxo automático do canal novo (Bichos da Vó, massinha em 3D) — do radar de tema até o vídeo pronto para o dono assistir. Use quando o dono falar do canal novo, do caramelo, da vó, pedir tema/roteiro/vídeo desse canal ou digitar /bichos.
+---
+# /bichos — fluxo do canal novo
+Ler antes: `dados/canal_novo/LEIA.md` (plano) · `estetica.md` (visual) · `estudo_modelos.md` (de onde vem o tema). As regras de voz, som, direitos e "pode" do CLAUDE.md valem aqui. Nada vai para o YouTube sem o "pode".
+
+1. **Tema** — `python3 -m viitu.radar_bichos` (≈ 50 unidades da API). Ler os 12 primeiros e escolher por esta ordem: cabe na casa da vó → já provado lá fora (≥ 1 mi) → livre ou fraco aqui (abrir a busca e conferir, o radar só lê título) → dá uma piada impossível. Conferir o escolhido com `python3 -m viitu.provar <link> --papel validacao`. Não repetir bicho dos 2 últimos vídeos.
+2. **Fatos** — 3 a 5 páginas de associação veterinária (RSPCA, PDSA, ASPCA, Cornell, MSD, VCA, AAFP, universidades) ABERTAS e lidas; uma fonte por degrau. Degrau sem fonte sai.
+3. **Roteiro** — nosso, nunca tradução: não ler a legenda do vídeo de fora antes de escrever o primeiro rascunho. Escada de 6 a 8 degraus (solução → problema novo → "então…" → "esse é o [apelido]"), virada no fim, 2:20–2:50, ~2.300 letras. Depois comparar com o de fora: se a ordem dos degraus for a mesma, refazer.
+4. **Mapa de cenas** — por degrau: 1 cena do problema, 1 piada impossível, 1 reação, 1 letreiro. 1,8–2,5 s cada.
+5. **Voz** — `viitu.voz` só com o roteiro fechado (plano: ~30 mil letras/mês somando o Viitu). Os tempos das cenas saem do `palavras.json`.
+6. **Massinha** — `bash cinema3d/preparar.sh` (Blender, ~10 s, uma vez por sessão). Cada plano é uma função com `pose(t)` (modelo: `cinema3d/anim_teste.py`). Primeiro 2 imagens pequenas por plano e olhar todas; só depois o render inteiro, em segundo plano, um por vez.
+7. **Montagem** — `cinema3d/montar.py` (legenda, voz, música nossa, efeitos). Conferir: `viitu.ouvir` nos efeitos, folha de quadros, volume.
+8. **Entrega** — vídeo + título de cena + descrição com fontes e créditos + capa, mostrados ao dono. Esperar o "pode".
+9. **Depois de 7 dias no ar** — anotar o resultado e comparar com a nota que o radar deu; acertar os pesos do radar.

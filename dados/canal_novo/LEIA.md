@@ -1,4 +1,6 @@
-# Canal novo — plano (25/12/2026). ESPERANDO O "PODE" DO DONO
+# Canal novo — plano (25/12/2026)
+
+**Estado:** dono deu "pode" para o piloto do caramelo (25/12) e, em seguida, pediu primeiro o estudo a fundo, a NOSSA estética e o fluxo automático. Feito: `estudo_modelos.md` (de onde sai o tema) · `estetica.md` (Casa da Vó em massinha, código em `cinema3d/`) · radar `python3 -m viitu.radar_bichos` + `fontes_tema.json` · skill `/bichos` · trecho-teste `projetos/bv000_estetica`. **Falta:** dono dizer se gostou da cara → piloto inteiro, fora do ar. O canal só abre com novo "pode".
 
 Pedido do dono (25/12): "não quero seguir a mesma formula errada… modelar um outro canal ainda no nicho de curiosidades… pesquisa técnica
 e profunda pra entrar em uma massa de gente… a gente pega 3 canais de exemplo depois de definir o nicho… sem ficar fazendo varios teates".
@@ -38,5 +40,15 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 - Vídeo 5 sem nenhum ≥ 100 mil → parar e refazer os 5 primeiros segundos; não mudar de assunto.
 - Vídeo 10: mediana ≥ 100 mil → 3/semana · 30–100 mil → 2/semana, mexer só no começo/título · < 30 mil sem estouro → pausar.
 
-## Pendente no roteiro-piloto
-Falta fonte para: vão do telhado, cheiro/pano usado, "virar castigo" se empurrar, "bicho de grupo". Conferir antes da voz; sem fonte, sai.
+## Fatos do roteiro-piloto (páginas abertas e lidas em 25/12)
+| Degrau | Situação | Fonte |
+|---|---|---|
+| Casinha quente, sombra, ar passando | ✅ "more openings… helps heat escape"; sem abertura "can trap hot air and become even warmer than the temperature outside"; madeira mais fresca que plástico/metal | lovet.com/blog/dog-house-heat-safety · vetmed.tamu.edu/news/pet-talk/building-the-ideal-dog-house |
+| "vão embaixo do telhado" | ajustar: a fonte fala em abrir respiros/janelinhas, não em vão no telhado | idem |
+| Piso levantado do chão | ✅ | tamu (acima) · winnipeghumanesociety.ca |
+| Tamanho: entra, dá uma volta e deita | ✅ "just enough room for your dog to make a complete turn" | tamu · ottawahumane.ca |
+| Porta no canto, cama seca | ✅ | winnipeghumanesociety.ca · princegeorgescountymd.gov |
+| "pano molhado rouba o calor" | trocar por "deixa ele molhado e com frio"; **falta fonte aberta** (a de Albuquerque saiu do ar) | — |
+| Dorme pior longe do dono | ✅ com cuidado: "considerably less time in deep sleep… when their owner was absent" (9 cães, em laboratório) → dizer "um estudo pequeno viu", não "a ciência provou" | pmc.ncbi.nlm.nih.gov/articles/PMC12608857 |
+| Pano preferido dele dentro, petisco, nunca empurrar | ✅ (texto é de caixa de transporte, mesmo princípio) "put your dog's favorite blanket inside… Never force a dog into the crate" | bestfriends.org/node/547009 |
+| Quer ficar com a família (no lugar de "bicho de grupo") | ✅ "Dogs are social animals… need to have the company of their family members"; "sleeps indoors at night" | spca.org/?p=1206 |

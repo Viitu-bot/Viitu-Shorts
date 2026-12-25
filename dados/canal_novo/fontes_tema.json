@@ -1,0 +1,28 @@
+{
+ "_": "Lista de vigia do canal novo (dono 25/12: 'onde eles pesquisam o tema, que é o mais importante'). papel: fonte = canal de fora que os daqui acompanham; br = concorrente direto em português. Custo: 1 unidade por canal + 1 a cada 50 vídeos.",
+ "canais": [
+  {"nome": "bru3D", "id": "UCVclBQFQUi9L3l94bjZF00Q", "papel": "fonte"},
+  {"nome": "codebruh", "id": "UCakZfXo-I41ai4Bnl_LaCtw", "papel": "fonte"},
+  {"nome": "Furhitect", "id": "UCPiZa4d5VioSnao8nUDHhoA", "papel": "fonte"},
+  {"nome": "Grunt Tales", "id": "UCG7GDb9cl0H1WuWcwaobdTg", "papel": "fonte"},
+  {"nome": "Inkworks 3D", "id": "UCsMBU7_yrYS0smSTrLfZ81A", "papel": "fonte"},
+  {"nome": "PetPlan Home", "id": "UCpqH8nkiukPbMBdYH3-4W1A", "papel": "fonte"},
+  {"nome": "Narutamus", "id": "UCeKWkXPDTZ-u4hH-wcS8WsA", "papel": "fonte"},
+  {"nome": "Bluprint", "id": "UCDs1aPOtzJS8tl6Q6WVD0Rg", "papel": "fonte"},
+  {"nome": "Counterweight", "id": "UCy34YkTqOUcDi-Qt3W4SRIg", "papel": "fonte"},
+  {"nome": "SIMply Explain3D", "id": "UC_R4uWNyc72cDBVFuGmd5MQ", "papel": "fonte"},
+  {"nome": "Building Explained", "id": "UCMKjwRgxMklqt-ZLezF4y1Q", "papel": "fonte"},
+  {"nome": "PiceByPice", "id": "UCjncvJ8P7jdkoAbFQN222rA", "papel": "fonte"},
+  {"nome": "LowPolyPaws", "id": "UCMVv82qwrFF9Wy50rVvqlog", "papel": "fonte"},
+  {"nome": "ZawPolyShorts", "id": "UCpqsXxTpeLXk8vWnuuEfWuA", "papel": "fonte"},
+  {"nome": "AshKaDfilms", "id": "UCVST7ao4e6ySdfP276EAOyg", "papel": "fonte"},
+  {"nome": "say3D", "id": "UC6eaaIeN_X1i39vRQDlMu_g", "papel": "br"},
+  {"nome": "Anima HTML", "id": "UCxjprVj7SrQI7uHPi9gVKzw", "papel": "br"},
+  {"nome": "Desmontando o Mundo", "id": "UCoy58MTz5TS66V5VGk0pTew", "papel": "br"},
+  {"nome": "japensou", "paginas": 4, "id": "UCs_Wtn-14DZaIeVhL2wcFRw", "papel": "br"},
+  {"nome": "Pet Wise Brasil", "id": "UCGnMuYD3okySj8Q9IUevdlg", "papel": "br"},
+  {"nome": "Dino Desmonta", "id": "UCB8NAJplmNL-7JlVm1YCwHw", "papel": "br"},
+  {"nome": "O Bicho Tem Razão", "id": "UCYKiQS5laTTr3nISaGf6V_Q", "papel": "br"},
+  {"nome": "Bernardo Andréia", "id": "UCgyHfURgVpfPzn1n1jSVTRQ", "papel": "br"}
+ ]
+}

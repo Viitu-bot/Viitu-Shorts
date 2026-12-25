@@ -1,0 +1,9 @@
+{"planos": [["A", 3.7], ["B", 1.8], ["C", 2.1], ["D", 2.0]],
+ "musica": ["assets/musica/upbeat_brincalhao.mp3", -11],
+ "max_som": 2.2,
+ "sons": [["biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3", 0.12, -14],
+          ["biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3", 3.62, -14],
+          ["biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3", 5.42, -16],
+          ["biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3", 7.6, -15],
+          ["biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3", 7.5, -15],
+          ["biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3", 8.42, -13]]}
