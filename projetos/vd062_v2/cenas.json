@@ -1,574 +1,574 @@
 {
-  "_versao": "v2 25/12: som da ponte + exagero limpo + final com filme real forte (dono 25/12: \"falta clipes fortes\"); voz e texto iguais aos da v1",
-  "formato": "recorde_historia",
-  "impacto_em": [
-    "Só que"
-  ],
-  "destaques": [
-    "duas",
-    "bombas",
-    "raio",
-    "Hiroshima",
-    "clarão",
-    "queimado",
-    "Nagasaki",
-    "maluco",
-    "branca",
-    "noventa",
-    "sorte"
-  ],
-  "musica": "misterio/subida_2.mp3",
-  "cta": {
-    "em": "igual",
-    "texto": "🔔 SE INSCREVE"
-  },
-  "cta_tipo": "elogio",
-  "video_anterior": "vd057_rede_pesca",
-  "sujeito": {
-    "nome": "Tsutomu Yamaguchi",
-    "tipo": "pessoa"
-  },
-  "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
-  "excecao_dono": {
-    "teste_formatos": "F3 história de pessoa 20–25 s (dono 15/12)"
-  },
-  "creditos_descricao": "Cogumelo de Nagasaki (1945): U.S. Navy / National Archives. Casas e plateia: Operation Cue, teste nuclear nos EUA em 1955 (Federal Civil Defense Administration). Hiroshima em 1946: USSBS / National Archives. Avião: \"Inside the Enola Gay\", National Archives. Tudo domínio público. Raio (Pexels): Evgenij Mikhailov. Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: Wikipedia e Japan Times (Tsutomu Yamaguchi).",
-  "cenas": [
+ "_versao": "v2 25/12: som da ponte + exagero limpo + final com filme real forte (dono 25/12: \"falta clipes fortes\"); voz e texto iguais aos da v1",
+ "formato": "recorde_historia",
+ "impacto_em": [
+  "Só que"
+ ],
+ "destaques": [
+  "duas",
+  "bombas",
+  "raio",
+  "Hiroshima",
+  "clarão",
+  "queimado",
+  "Nagasaki",
+  "maluco",
+  "branca",
+  "noventa",
+  "sorte"
+ ],
+ "musica": "misterio/subida_2.mp3",
+ "cta": {
+  "em": "igual",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "video_anterior": "vd057_rede_pesca",
+ "sujeito": {
+  "nome": "Tsutomu Yamaguchi",
+  "tipo": "pessoa"
+ },
+ "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
+ "excecao_dono": {
+  "teste_formatos": "F3 história de pessoa 20–25 s (dono 15/12)"
+ },
+ "creditos_descricao": "Cogumelo de Nagasaki (1945): U.S. Navy / National Archives. Casas e plateia: Operation Cue, teste nuclear nos EUA em 1955 (Federal Civil Defense Administration). Hiroshima em 1946: USSBS / National Archives. Avião: \"Inside the Enola Gay\", National Archives. Tudo domínio público. Raio (Pexels): Evgenij Mikhailov. Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: Wikipedia e Japan Times (Tsutomu Yamaguchi).",
+ "cenas": [
+  {
+   "em": "Esse",
+   "clipe": "nagasaki_burst_limpo.mp4",
+   "inicio": 36.5,
+   "alvo": [
+    0.42,
+    0.4
+   ],
+   "zoom": [
+    1.2,
+    1.45
+   ],
+   "layout": "inteiro",
+   "_parte": "GANCHO",
+   "_sensacao": "susto",
+   "_nota": 9,
+   "_choque": "contraste",
+   "_funcao": "REAL (gancho): o cogumelo de Nagasaki, filmado em 1945",
+   "_enquadramento": "AÇÃO: o cogumelo (centro = a nuvem)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "sfx_cena": [
     {
-      "em": "Esse",
-      "clipe": "nagasaki_burst_limpo.mp4",
-      "inicio": 36.5,
-      "alvo": [
-        0.42,
-        0.4
-      ],
-      "zoom": [
-        1.2,
-        1.45
-      ],
-      "layout": "inteiro",
-      "_parte": "GANCHO",
-      "_sensacao": "susto",
-      "_nota": 9,
-      "_choque": "contraste",
-      "_funcao": "REAL (gancho): o cogumelo de Nagasaki, filmado em 1945",
-      "_enquadramento": "AÇÃO: o cogumelo (centro = a nuvem)",
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "sfx_cena": [
-        {
-          "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
-          "db": -9,
-          "dur": 1.4,
-          "desc": "muffled explosion boom",
-          "em": "Esse",
-          "no_clipe": 36.55
-        }
-      ]
-    },
-    {
-      "em": "duas",
-      "animacao": {
-        "nome": "yamaguchitoy3d",
-        "fase": "gancho",
-        "eventos": {
-          "b1": "bombas"
-        },
-        "sfx": [
-          {
-            "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-            "db": -9,
-            "dur": 0.7,
-            "desc": "a deep whoosh"
-          },
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
-            "db": -9,
-            "dur": 1.4,
-            "desc": "muffled explosion boom",
-            "evento": "b1"
-          }
-        ]
-      },
-      "clipe": "base_3d.mp4",
-      "inicio": 0,
-      "manter": true,
-      "_parte": "GANCHO",
-      "_sensacao": "espanto",
-      "_funcao": "3D: o Yamaguchi (personagem do canal) assustado entre duas nuvens de cogumelo; balão 2 BOMBAS!",
-      "_enquadramento": "AÇÃO: ele assustado e as nuvens (centro = ele)",
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": true,
-      "_choque": "contraste",
-      "_nota": 9
-    },
-    {
-      "em": "Raio",
-      "animacao": {
-        "nome": "yamaguchitoy3d",
-        "fase": "raio",
-        "eventos": {
-          "b1": "duas",
-          "b2": "caboclo",
-          "b3": "caiu."
-        },
-        "sfx": [
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/gen_deep_distant_thunder_rumble_rolling.mp3",
-            "db": -10,
-            "dur": 1.6,
-            "desc": "a deep cinematic boom"
-          },
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3",
-            "db": -9,
-            "dur": 1.2,
-            "desc": "lightning strike thunder crack",
-            "evento": "b1"
-          },
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3",
-            "db": -9,
-            "dur": 1.2,
-            "desc": "lightning strike thunder crack",
-            "evento": "b2"
-          },
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
-            "db": -11,
-            "dur": 0.7,
-            "desc": "a bright glass ting",
-            "evento": "b3"
-          }
-        ]
-      },
-      "clipe": "base_3d.mp4",
-      "inicio": 0,
-      "manter": true,
-      "_parte": "GANCHO",
-      "_sensacao": "incredulidade",
-      "_funcao": "3D: raio cai duas vezes do lado dele, ele pula; balão 2x!",
-      "_enquadramento": "AÇÃO: o raio caindo (centro = ele)",
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": true
-    },
-    {
-      "em": "Ele",
-      "animacao": {
-        "nome": "yamaguchitoy3d",
-        "fase": "hiroshima",
-        "eventos": {
-          "b1": "Hiroshima",
-          "b2": "clarão."
-        },
-        "sfx": [
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3",
-            "db": -11,
-            "dur": 1.3,
-            "desc": "footsteps on gravel"
-          },
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
-            "db": -11,
-            "dur": 0.7,
-            "desc": "a bright glass ting",
-            "evento": "b1"
-          },
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
-            "db": -9,
-            "dur": 1.4,
-            "desc": "muffled explosion boom",
-            "evento": "b2"
-          }
-        ]
-      },
-      "clipe": "base_3d.mp4",
-      "inicio": 0,
-      "manter": true,
-      "_parte": "INÍCIO",
-      "_sensacao": "tensão",
-      "_funcao": "3D: andando de maleta numa rua de Hiroshima; clarão branco no 'clarão'",
-      "_enquadramento": "AÇÃO: ele andando e o clarão (centro = ele)",
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": true
-    },
-    {
-      "em": "Todo",
-      "animacao": {
-        "nome": "yamaguchitoy3d",
-        "fase": "ferido",
-        "eventos": {
-          "b1": "casa."
-        },
-        "sfx": [
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3",
-            "db": -11,
-            "dur": 1.3,
-            "desc": "footsteps on gravel"
-          },
-          {
-            "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
-            "db": -9,
-            "dur": 0.6,
-            "desc": "a quick whoosh",
-            "evento": "b1"
-          }
-        ]
-      },
-      "clipe": "base_3d.mp4",
-      "inicio": 0,
-      "manter": true,
-      "_parte": "MEIO",
-      "_sensacao": "aflição",
-      "_funcao": "3D: com faixas, caminhando devagar pra casa; balão PRA CASA",
-      "_enquadramento": "AÇÃO: ele andando ferido (centro = ele)",
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": true
-    },
-    {
-      "em": "Só",
-      "animacao": {
-        "nome": "yamaguchitoy3d",
-        "fase": "nagasaki",
-        "eventos": {
-          "b1": "Nagasaki."
-        },
-        "sfx": [
-          {
-            "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
-            "db": -9,
-            "dur": 0.6,
-            "desc": "a quick whoosh"
-          },
-          {
-            "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
-            "db": -11,
-            "dur": 0.7,
-            "desc": "a bright glass ting",
-            "evento": "b1"
-          }
-        ]
-      },
-      "clipe": "base_3d.mp4",
-      "inicio": 0,
-      "manter": true,
-      "_parte": "MEIO",
-      "_sensacao": "surpresa",
-      "_funcao": "3D: chega em casa e a placa diz NAGASAKI; mãos no rosto",
-      "_enquadramento": "AÇÃO: ele e a placa (centro = a placa e ele)",
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": true
-    },
-    {
-      "em": "Três",
-      "animacao": {
-        "nome": "yamaguchitoy3d",
-        "fase": "chefe",
-        "eventos": {
-          "b1": "maluco,"
-        },
-        "sfx": [
-          {
-            "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-            "db": -9,
-            "dur": 0.7,
-            "desc": "a deep whoosh"
-          },
-          {
-            "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
-            "db": -9,
-            "dur": 0.6,
-            "desc": "a quick whoosh",
-            "evento": "b1"
-          }
-        ]
-      },
-      "clipe": "base_3d.mp4",
-      "inicio": 0,
-      "manter": true,
-      "_parte": "MEIO",
-      "_sensacao": "humor",
-      "_funcao": "3D: no escritório (9 de agosto) ele explica e o chefe aponta a cabeça: MALUCO!",
-      "_enquadramento": "AÇÃO: os dois discutindo (centro = os dois)",
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": true
-    },
-    {
-      "em": "quando a",
-      "clipe": "cue1955_janela.mp4",
-      "inicio": 0.35,
-      "alvo": [
-        0.5,
-        0.5
-      ],
-      "zoom": [
-        1.0,
-        1.14
-      ],
-      "_parte": "PAYOFF",
-      "_sensacao": "susto",
-      "_funcao": "REAL: a persiana da casa de teste fica branca e a onda entra (Operation Cue, 1955) — ÁPICE VISÍVEL: sim",
-      "_enquadramento": "AÇÃO: a janela (centro = a persiana)",
-      "_choque": "contraste",
-      "sfx_cena": [
-        {
-          "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
-          "db": -9,
-          "dur": 1.4,
-          "desc": "muffled explosion boom",
-          "em": "ficou",
-          "no_clipe": 0.95
-        }
-      ],
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": false,
-      "_nota": 9,
-      "suave_ok": "filme oficial de 1955 (352x480), limpo e ampliado; olhado quadro a quadro"
-    },
-    {
-      "em": "Sobreviveu",
-      "clipe": "cue1955_casa.mp4",
-      "inicio": 0.5,
-      "alvo": [
-        0.5,
-        0.5
-      ],
-      "zoom": [
-        1.0,
-        1.13
-      ],
-      "_parte": "PAYOFF",
-      "_sensacao": "espanto",
-      "_funcao": "REAL: a casa de teste perde o telhado e se desfaz (Operation Cue, 1955)",
-      "_enquadramento": "AÇÃO: a casa (centro = o telhado voando)",
-      "_choque": "contradicao",
-      "sfx_cena": [
-        {
-          "arquivo": "biblioteca_sfx/03_foley_textura/gen_deep_distant_thunder_rumble_rolling.mp3",
-          "db": -10,
-          "dur": 1.6,
-          "desc": "a deep cinematic boom",
-          "em": "Sobreviveu",
-          "no_clipe": 0.6
-        }
-      ],
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": false,
-      "_nota": 9,
-      "suave_ok": "filme oficial de 1955 (352x480), limpo e ampliado; olhado quadro a quadro"
-    },
-    {
-      "em": "e viveu",
-      "clipe": "hiroshima1946_ciclista.mp4",
-      "inicio": 0.45,
-      "alvo": [
-        0.5,
-        0.5
-      ],
-      "zoom": [
-        1.0,
-        1.14
-      ],
-      "_parte": "PAYOFF",
-      "_sensacao": "alívio",
-      "_funcao": "REAL: alguém atravessa de bicicleta a ponte de Hiroshima em ruínas, filme a cores de 1946",
-      "_enquadramento": "AÇÃO: a bicicleta (centro = quem pedala)",
-      "_choque": "simbolo",
-      "sfx_cena": [
-        {
-          "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-          "db": -9,
-          "dur": 0.7,
-          "desc": "a deep whoosh",
-          "em": "e",
-          "no_clipe": 0.45
-        }
-      ],
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": false,
-      "_nota": 9,
-      "suave_ok": "filme a cores de 1946; olhado quadro a quadro",
-      "contador": {
-        "ate": 93,
-        "em": "noventa",
-        "ate_palavra": "três.",
-        "sufixo": " ANOS"
-      },
-      "legenda_y": 600
-    },
-    {
-      "em": "Sorte",
-      "clipe": "pexels_27938230.mp4",
-      "inicio": 0.0,
-      "alvo": [
-        0.5,
-        0.5
-      ],
-      "zoom": [
-        1.0,
-        1.14
-      ],
-      "_parte": "CTA",
-      "_sensacao": "incredulidade",
-      "_funcao": "REAL: o raio rasga o céu e acerta a cidade (volta ao \"raio não cai duas vezes\")",
-      "_enquadramento": "AÇÃO: o raio (centro = o raio)",
-      "_choque": "contradicao",
-      "sfx_cena": [
-        {
-          "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3",
-          "db": -9,
-          "dur": 1.2,
-          "desc": "lightning strike thunder crack",
-          "em": "Sorte",
-          "no_clipe": 0.3
-        }
-      ],
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": false,
-      "_nota": 9,
-      "suave_ok": "raio no céu: fundo liso por natureza; olhado quadro a quadro"
-    },
-    {
-      "em": "igual você",
-      "clipe": "cue1955_plateia.mp4",
-      "inicio": 0.25,
-      "alvo": [
-        0.5,
-        0.5
-      ],
-      "zoom": [
-        1.0,
-        1.14
-      ],
-      "_parte": "CTA",
-      "_sensacao": "identificação",
-      "_funcao": "REAL: gente de óculos escuros olhando o clarão, iluminada pela bomba (Operation Cue, 1955)",
-      "_enquadramento": "AÇÃO: quem assiste de óculos (centro = a pessoa ajoelhada)",
-      "_choque": "simbolo",
-      "sfx_cena": [
-        {
-          "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
-          "db": -11,
-          "dur": 0.7,
-          "desc": "a bright glass ting",
-          "em": "você",
-          "no_clipe": 0.4
-        }
-      ],
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": false,
-      "_nota": 9,
-      "suave_ok": "filme oficial de 1955 (352x480), limpo e ampliado; olhado quadro a quadro"
-    },
-    {
-      "em": "Se não",
-      "clipe": "enolagay_aviao.mp4",
-      "inicio": 0.4,
-      "alvo": [
-        0.5,
-        0.5
-      ],
-      "zoom": [
-        1.0,
-        1.14
-      ],
-      "_parte": "FINAL",
-      "_sensacao": "suspense",
-      "_funcao": "REAL: o B-29 vira e vai embora (cor feita na edição); emenda no cogumelo do gancho",
-      "_enquadramento": "AÇÃO: o avião (centro = a asa e os motores)",
-      "_choque": "simbolo",
-      "sfx_cena": [
-        {
-          "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-          "db": -9,
-          "dur": 0.7,
-          "desc": "a deep whoosh",
-          "em": "Se",
-          "no_clipe": 0.45
-        }
-      ],
-      "foley": "vento_calmo",
-      "som_original": false,
-      "revisao": "manual",
-      "_sujeito": false,
-      "_nota": 9,
-      "suave_ok": "filme oficial de 1945; olhado quadro a quadro"
+     "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
+     "db": -9,
+     "dur": 1.4,
+     "desc": "muffled explosion boom",
+     "em": "Esse",
+     "no_clipe": 36.55
     }
-  ],
-  "visual_v2": true,
-  "estetica": "exagero_limpo",
-  "som_v2": {
-    "musica_alvo_db": -11,
-    "whoosh_em": [
-      "Ele estava",
-      "Só que",
-      "Sobreviveu de"
-    ],
-    "sfx_passa_baixa": 6500,
-    "sfx_manter": [
-      "explosao_abafada@1",
-      "explosao_abafada@15",
-      "thunder_rumble@16",
-      "thunder_crack@19"
-    ],
-    "sfx_3d": [
-      "raio:b2",
-      "hiroshima:b2"
-    ],
-    "sfx_db": 3,
-    "transicao": {
-      "sons": [
-        "pop_macio",
-        "clique_seco"
-      ],
-      "repete": 3,
-      "db": -11
-    }
+   ]
   },
-  "baloes": [
-    {
-      "tipo": "fato",
-      "em": "Sobreviveu",
-      "dur": 0.95,
-      "data": "TESTE NUCLEAR REAL",
-      "titulo": "EUA, 1955",
-      "y": 330,
-      "legenda_y": 1450
+  {
+   "em": "duas",
+   "animacao": {
+    "nome": "yamaguchitoy3d",
+    "fase": "gancho",
+    "eventos": {
+     "b1": "bombas"
     },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "muffled explosion boom",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "3D: o Yamaguchi (personagem do canal) assustado entre duas nuvens de cogumelo; balão 2 BOMBAS!",
+   "_enquadramento": "AÇÃO: ele assustado e as nuvens (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "contraste",
+   "_nota": 9
+  },
+  {
+   "em": "Raio",
+   "animacao": {
+    "nome": "yamaguchitoy3d",
+    "fase": "raio",
+    "eventos": {
+     "b1": "duas",
+     "b2": "caboclo",
+     "b3": "caiu."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_deep_distant_thunder_rumble_rolling.mp3",
+      "db": -10,
+      "dur": 1.6,
+      "desc": "a deep cinematic boom"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "lightning strike thunder crack",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3",
+      "db": -9,
+      "dur": 1.2,
+      "desc": "lightning strike thunder crack",
+      "evento": "b2"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -11,
+      "dur": 0.7,
+      "desc": "a bright glass ting",
+      "evento": "b3"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "GANCHO",
+   "_sensacao": "incredulidade",
+   "_funcao": "3D: raio cai duas vezes do lado dele, ele pula; balão 2x!",
+   "_enquadramento": "AÇÃO: o raio caindo (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Ele",
+   "animacao": {
+    "nome": "yamaguchitoy3d",
+    "fase": "hiroshima",
+    "eventos": {
+     "b1": "Hiroshima",
+     "b2": "clarão."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3",
+      "db": -11,
+      "dur": 1.3,
+      "desc": "footsteps on gravel"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -11,
+      "dur": 0.7,
+      "desc": "a bright glass ting",
+      "evento": "b1"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
+      "db": -9,
+      "dur": 1.4,
+      "desc": "muffled explosion boom",
+      "evento": "b2"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_funcao": "3D: andando de maleta numa rua de Hiroshima; clarão branco no 'clarão'",
+   "_enquadramento": "AÇÃO: ele andando e o clarão (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Todo",
+   "animacao": {
+    "nome": "yamaguchitoy3d",
+    "fase": "ferido",
+    "eventos": {
+     "b1": "casa."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3",
+      "db": -11,
+      "dur": 1.3,
+      "desc": "footsteps on gravel"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "aflição",
+   "_funcao": "3D: com faixas, caminhando devagar pra casa; balão PRA CASA",
+   "_enquadramento": "AÇÃO: ele andando ferido (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Só",
+   "animacao": {
+    "nome": "yamaguchitoy3d",
+    "fase": "nagasaki",
+    "eventos": {
+     "b1": "Nagasaki."
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+      "db": -11,
+      "dur": 0.7,
+      "desc": "a bright glass ting",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "surpresa",
+   "_funcao": "3D: chega em casa e a placa diz NAGASAKI; mãos no rosto",
+   "_enquadramento": "AÇÃO: ele e a placa (centro = a placa e ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Três",
+   "animacao": {
+    "nome": "yamaguchitoy3d",
+    "fase": "chefe",
+    "eventos": {
+     "b1": "maluco,"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+      "db": -9,
+      "dur": 0.7,
+      "desc": "a deep whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -9,
+      "dur": 0.6,
+      "desc": "a quick whoosh",
+      "evento": "b1"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "MEIO",
+   "_sensacao": "humor",
+   "_funcao": "3D: no escritório (9 de agosto) ele explica e o chefe aponta a cabeça: MALUCO!",
+   "_enquadramento": "AÇÃO: os dois discutindo (centro = os dois)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "quando a",
+   "clipe": "cue1955_janela.mp4",
+   "inicio": 0.35,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "PAYOFF",
+   "_sensacao": "susto",
+   "_funcao": "REAL: a persiana da casa de teste fica branca e a onda entra (Operation Cue, 1955) — ÁPICE VISÍVEL: sim",
+   "_enquadramento": "AÇÃO: a janela (centro = a persiana)",
+   "_choque": "contraste",
+   "sfx_cena": [
     {
-      "tipo": "fato",
-      "em": "e viveu",
-      "dur": 0.85,
-      "data": "IMAGEM REAL DE 1946",
-      "titulo": "HIROSHIMA",
-      "y": 400,
-      "legenda_y": 760
+     "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
+     "db": -9,
+     "dur": 1.4,
+     "desc": "muffled explosion boom",
+     "em": "ficou",
+     "no_clipe": 0.95
     }
-  ]
+   ],
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "_nota": 9,
+   "suave_ok": "filme oficial de 1955 (352x480), limpo e ampliado; olhado quadro a quadro"
+  },
+  {
+   "em": "Sobreviveu",
+   "clipe": "cue1955_casa.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "PAYOFF",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: a casa de teste perde o telhado e se desfaz (Operation Cue, 1955)",
+   "_enquadramento": "AÇÃO: a casa (centro = o telhado voando)",
+   "_choque": "contradicao",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_deep_distant_thunder_rumble_rolling.mp3",
+     "db": -10,
+     "dur": 1.6,
+     "desc": "a deep cinematic boom",
+     "em": "Sobreviveu",
+     "no_clipe": 0.6
+    }
+   ],
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "_nota": 9,
+   "suave_ok": "filme oficial de 1955 (352x480), limpo e ampliado; olhado quadro a quadro"
+  },
+  {
+   "em": "e viveu",
+   "clipe": "hiroshima1946_ciclista.mp4",
+   "inicio": 0.45,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "PAYOFF",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: alguém atravessa de bicicleta a ponte de Hiroshima em ruínas, filme a cores de 1946",
+   "_enquadramento": "AÇÃO: a bicicleta (centro = quem pedala)",
+   "_choque": "simbolo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+     "db": -9,
+     "dur": 0.7,
+     "desc": "a deep whoosh",
+     "em": "e",
+     "no_clipe": 0.45
+    }
+   ],
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "_nota": 9,
+   "suave_ok": "filme a cores de 1946; olhado quadro a quadro",
+   "contador": {
+    "ate": 93,
+    "em": "noventa",
+    "ate_palavra": "três.",
+    "sufixo": " ANOS"
+   },
+   "legenda_y": 600
+  },
+  {
+   "em": "Sorte",
+   "clipe": "pexels_27938230.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "CTA",
+   "_sensacao": "incredulidade",
+   "_funcao": "REAL: o raio rasga o céu e acerta a cidade (volta ao \"raio não cai duas vezes\")",
+   "_enquadramento": "AÇÃO: o raio (centro = o raio)",
+   "_choque": "contradicao",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "lightning strike thunder crack",
+     "em": "Sorte",
+     "no_clipe": 0.3
+    }
+   ],
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "_nota": 9,
+   "suave_ok": "raio no céu: fundo liso por natureza; olhado quadro a quadro"
+  },
+  {
+   "em": "igual você",
+   "clipe": "cue1955_plateia.mp4",
+   "inicio": 0.25,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "CTA",
+   "_sensacao": "identificação",
+   "_funcao": "REAL: gente de óculos escuros olhando o clarão, iluminada pela bomba (Operation Cue, 1955)",
+   "_enquadramento": "AÇÃO: quem assiste de óculos (centro = a pessoa ajoelhada)",
+   "_choque": "simbolo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
+     "db": -11,
+     "dur": 0.7,
+     "desc": "a bright glass ting",
+     "em": "você",
+     "no_clipe": 0.4
+    }
+   ],
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "_nota": 9,
+   "suave_ok": "filme oficial de 1955 (352x480), limpo e ampliado; olhado quadro a quadro"
+  },
+  {
+   "em": "Se não",
+   "clipe": "enolagay_aviao.mp4",
+   "inicio": 0.4,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "suspense",
+   "_funcao": "REAL: o B-29 vira e vai embora (cor feita na edição); emenda no cogumelo do gancho",
+   "_enquadramento": "AÇÃO: o avião (centro = a asa e os motores)",
+   "_choque": "simbolo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+     "db": -9,
+     "dur": 0.7,
+     "desc": "a deep whoosh",
+     "em": "Se",
+     "no_clipe": 0.45
+    }
+   ],
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "_nota": 9,
+   "suave_ok": "filme oficial de 1945; olhado quadro a quadro"
+  }
+ ],
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "som_v2": {
+  "musica_alvo_db": -11,
+  "whoosh_em": [
+   "Ele estava",
+   "Só que",
+   "Sobreviveu de"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "explosao_abafada@1",
+   "explosao_abafada@15",
+   "thunder_rumble@16",
+   "thunder_crack@19"
+  ],
+  "sfx_3d": [
+   "raio:b2",
+   "hiroshima:b2"
+  ],
+  "sfx_db": 3,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ },
+ "baloes": [
+  {
+   "tipo": "fato",
+   "em": "Sobreviveu",
+   "dur": 0.95,
+   "data": "TESTE NUCLEAR REAL",
+   "titulo": "EUA, 1955",
+   "y": 1560,
+   "legenda_y": 1230
+  },
+  {
+   "tipo": "fato",
+   "em": "e viveu",
+   "dur": 0.85,
+   "data": "IMAGEM REAL DE 1946",
+   "titulo": "HIROSHIMA",
+   "y": 400,
+   "legenda_y": 760
+  }
+ ]
 }
