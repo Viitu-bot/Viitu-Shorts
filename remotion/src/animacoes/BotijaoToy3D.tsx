@@ -143,14 +143,14 @@ export const BotijaoToy3D: React.FC<{fase: string; dur: number; eventos: Record<
     baloes.push({txt: 'SOCORRO!', f0: g, f1: v - 2, w: V(-0.55, 2.55, -1.2), cor: 'v', tam: 1.35});
     baloes.push({txt: 'VAI VOAR?!', f0: v - 4, w: V(0.2, 3.05, 0), cor: 'a', tam: 1.5});
   } else if (fase === 'dentro') {
-    ceu = 'linear-gradient(180deg,#1d2740 0%,#3b4a70 100%)'; nevoa = '#2b3655'; sol = 2.0;
+    ceu = 'linear-gradient(180deg,#2e86d6 0%,#8fcdf5 100%)'; nevoa = '#5fb0ea'; sol = 2.2;
     const a = e('b1', 30), o = e('b2', 76);
     const abre = interpolate(f, [o - 8, o + 14], [0, 1], suave);
     cam = [balanco * 4, 0.95 + abre * 0.35, 3.0 + abre * 1.2]; alvo = [0, 0.62 + abre * 0.4, 0];
     baloes.push({txt: 'SEM AR!', f0: a, f1: o - 4, w: V(0, 1.42, 0.2), cor: 'b', tam: 1.5});
     baloes.push({txt: 'FOGO SÓ FORA', f0: o, w: V(0, 2.1, 0), cor: 'a', tam: 1.25});
   } else if (fase === 'plugue') {
-    ceu = 'linear-gradient(180deg,#3a1d18 0%,#8a3d22 100%)'; nevoa = '#5a2a1c';
+    ceu = 'linear-gradient(180deg,#2e86d6 0%,#8fcdf5 100%)'; nevoa = '#5fb0ea';
     const p = e('b1', 36), d = e('b2', 46);
     const zoom = interpolate(f, [p - 14, p + 4], [0, 1], suave), sai = interpolate(f, [d + 10, d + 30], [0, 1], suave);
     cam = [0.1 + zoom * 0.35 - sai * 0.2 + balanco * 3, 1.15 + zoom * 0.25, 3.4 - zoom * 1.55 + sai * 1.2]; alvo = [zoom * 0.17 - sai * 0.05, 0.62 + zoom * 0.36, 0];
@@ -236,7 +236,7 @@ export const BotijaoToy3D: React.FC<{fase: string; dur: number; eventos: Record<
 
         {fase === 'dentro' && (
           <group>
-            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.001, 0]}><circleGeometry args={[1.4, 48]} /><meshStandardMaterial color="#4a5880" roughness={0.9} /></mesh>
+            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.001, 0]}><circleGeometry args={[1.4, 48]} /><meshStandardMaterial color="#e9f2f8" roughness={0.9} /></mesh>
             <Botijao corte T={T} />
             <Chama p={[0, 1.13, 0]} s={interpolate(f, [e('b2', 76) - 18, e('b2', 76) + 4], [0.28, 0.95], cl)} f={f} />
           </group>
@@ -248,7 +248,7 @@ export const BotijaoToy3D: React.FC<{fase: string; dur: number; eventos: Record<
           const derrete = interpolate(f, [d, d + 16], [0, 1], cl);
           return (
             <group>
-              <mesh rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[1.6, 48]} /><meshStandardMaterial color="#5a2a1c" roughness={1} /></mesh>
+              <mesh rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[1.6, 48]} /><meshStandardMaterial color="#f2c48d" roughness={1} /></mesh>
               <Botijao T={T} quente={quente * (1 - derrete * 0.45)} derretido={derrete} rotulo={rotulo} />
               {/* fogo embaixo esquentando */}
               {[-0.62, 0.62, -0.3].map((x, i) => <Chama key={i} p={[x, 0, i === 2 ? -0.55 : 0.15]} s={0.62} f={f} semente={`q${i}`} />)}

@@ -153,7 +153,8 @@
    "marca_pos": [
     740,
     860
-   ]
+   ],
+   "legenda_y": 1530
   },
   {
    "em": "Lá dentro",
@@ -249,7 +250,8 @@
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "legenda_y": 1560
   },
   {
    "em": "Mas tem",
@@ -509,7 +511,7 @@
   {
    "tipo": "fato",
    "em": "nunca",
-   "dur": 1.0,
+   "dur": 0.8,
    "data": "TREINO DE BOMBEIRO",
    "titulo": "NÃO IMITE",
    "y": 470,
