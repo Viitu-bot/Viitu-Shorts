@@ -1,0 +1,23 @@
+# Decupagem vd075 — formato motivo_oculto — música misterio/misterio_123bpm.mp3
+1. 0.0-1.4s [GANCHO] "Tem gente" — aco_a.mp4 @2.95s — REAL: a pessoa puxando a fita de aço em brasa, com fogo atrás (ÁPICE VISÍVEL: sim) — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @3.05s']
+2. 1.4-2.6s [GANCHO] "em brasa" — aco_b.mp4 @3.1s — REAL: a fita vermelha erguida na pinça bem na frente da pessoa — sons: ['gen_steel_strip_dragged_scraping_on_concrete_floor.mp3 @3.2s']
+3. 2.6-3.6s [INÍCIO] "E não" — aco_a.mp4 @8.4s — REAL: correndo com a ponta em brasa entre os rolos — sons: []
+4. 3.6-5.6s [INÍCIO] "a máquina" — aco_c.mp4 @9.0s — REAL: vista de cima: a fita não para de sair e empilha em brasa — sons: ['gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3 @10.2s']
+5. 5.6-7.6s [INÍCIO] "Esfriou," — aco_d.mp4 @43.6s — REAL: a fita já cinza e dura, a pessoa fazendo força na alavanca — sons: ['gen_a_single_loud_heavy_iron_clang.mp3 @43.7s']
+6. 7.6-9.1s [MEIO] "Mas em" — aco_b.mp4 @7.4s — REAL: a fita vermelha toda ondulada, mole — sons: ['gen_steel_strip_dragged_scraping_on_concrete_floor.mp3 @7.5s']
+7. 9.1-10.3s [MEIO] "que nem" — aco_d.mp4 @8.2s — REAL: a pessoa fisgando a fita em brasa que se dobra sozinha, mole como massa — sons: []
+8. 10.3-12.0s [MEIO] "É só" — aco_a.mp4 @19.8s — REAL: a ponta entrando no meio dos pinos — sons: ['gen_a_heavy_iron_latch_locking_into_a_ratchet_with_a_loud_.mp3 @20.7s']
+9. 12.0-13.4s [MEIO] "e a máquina" — aco_a.mp4 @24.4s — REAL: a mesa gira e enrola a fita sozinha — sons: ['gen_steel_strip_dragged_scraping_on_concrete_floor.mp3 @25.1s']
+10. 13.4-15.6s [CTA] "Sangue frio," — aco_a.mp4 @52.9s — REAL: a pessoa enxugando a testa ao lado da montanha de brasa — sons: []
+11. 15.6-17.8s [CTA] "Se não" — aco_b.mp4 @35.0s — REAL: a fita que esfria virando dobras cinza e vermelhas — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @35.1s']
+
+## OUVIDO (earshot)
+✅ cena 1: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
+✅ cena 2: gen_steel_strip_dragged_scraping_on_concrete_floor.mp3 — pedido "metal scraping" → strong (z 3.3)
+✅ cena 4: gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3 — pedido "sizzling hiss" → strong (z 4.0)
+✅ cena 5: gen_a_single_loud_heavy_iron_clang.mp3 — pedido "iron clang" → strong (z 4.4)
+✅ cena 6: gen_steel_strip_dragged_scraping_on_concrete_floor.mp3 — pedido "metal scraping" → strong (z 3.3)
+⚠️ cena 8: gen_a_heavy_iron_latch_locking_into_a_ratchet_with_a_loud_.mp3 — pedido "metal latch clank" → plausible (z 2.7); soa como: a can opening, a metal scrape
+✅ cena 9: gen_steel_strip_dragged_scraping_on_concrete_floor.mp3 — pedido "metal scraping" → strong (z 3.3)
+✅ cena 11: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

@@ -71,3 +71,10 @@ Nossa queda: fase A (dono editando clipes reais) 13,6 mil → fase 3D ~2,5 mil.
 - "Passou do começo" = visualizações engajadas ÷ views (proxy). Ficou igual: o que caiu foi o quanto assistem e revêem.
 - Views do feed de Shorts por dia: ~16,7 mil (20–29/10) · ~4,9 mil (04–12/12) · ~2,6 mil (13–19/12).
 - F2/F3/F4 ainda sem vídeo com 7 dias no ar (os do teste saem de 27/12 em diante). Sem conclusão de formato ainda.
+
+## Teste CENA REAL 12–18 s (dono 25/12: "pode")
+- **Pergunta:** vídeo curto, só com cena real de gente em ação, volta a prender como em outubro (108% assistido)?
+- **Vídeos:** vd074 piso de abelhas (28/12) · vd075 aço em brasa (29/12) · vd076 descer do navio (30/12) · vd077 piloto vermelho (31/12), sempre às 18h.
+- **O que é igual nos 4:** 17,5 a 17,8 s, 0% de 3D, brutos crus do TikTok com crédito, exagero limpo, som da ponte, legenda branca, CTA-ponte alternado e final que emenda.
+- **Conferir em 02/01/2027:** mediana dos 4 contra os 10 anteriores (2,1 mil) e o % assistido contra 85%. Com 4 vídeos é INDÍCIO no máximo, não DADO.
+- Dúvida aberta: o horário também muda (18h), então comparar com os outros vídeos das 18h antes de dar o mérito ao formato.

@@ -1,0 +1,21 @@
+# Decupagem vd076 — formato motivo_oculto — música misterio/subida_2.mp3
+1. 0.0-2.0s [GANCHO] "Isso é" — nav_a.mp4 @49.78s — REAL: pendurado na escada, com o mar batendo entre o navio e a lancha (ÁPICE VISÍVEL: sim) — sons: ['gen_big_ocean_wave_crashing_on_a_ship_bow.mp3 @49.88s']
+2. 2.0-3.2s [INÍCIO] "A carona" — nav_d.mp4 @3.5s — REAL: a lancha amarela encostando no navio em movimento — sons: []
+3. 3.2-4.4s [INÍCIO] "ninguém pisa" — nav_d.mp4 @41.2s — REAL: a lancha acelerando colada no casco gigante, com o rastro de espuma atrás — sons: ['gen_ship_bow_pushing_through_sea_water_rushing_water.mp3 @41.3s']
+4. 4.4-5.2s [MEIO] "Por que" — nav_a.mp4 @27.9s — REAL: a mão agarrando a corda, o mar lá embaixo — sons: ['gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 @28.0s']
+5. 5.2-7.7s [MEIO] "Parado," — nav_b.mp4 @2.0s — REAL: o casco gigante passando e a escada balançando — sons: ['gen_sea_wave_swell_deep_water_surge.mp3 @2.1s']
+6. 7.7-9.6s [MEIO] "Mas o" — nav_d.mp4 @33.6s — REAL: os últimos degraus, com a lancha logo embaixo — sons: ['gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 @33.7s']
+7. 9.6-12.0s [MEIO] "escorregou," — nav_a.mp4 @56.55s — REAL: o vão estreito entre o navio e a lancha, com água branca, e a lancha fechando — sons: ['gen_wave_crest_breaking_with_a_water_splash.mp3 @56.65s']
+8. 12.0-13.5s [MEIO] "Quem encara" — nav_b.mp4 @8.2s — REAL: a pessoa escalando o casco gigante pela corda — sons: []
+9. 13.5-15.0s [MEIO] "já tirou" — nav_c.mp4 @39.3s — REAL: a mão dando tchau pro navio enorme — sons: []
+10. 15.0-16.0s [CTA] "Reclama do" — nav_d.mp4 @50.1s — REAL: a cabine da lancha, com poltronas como as de um ônibus — sons: []
+11. 16.0-17.8s [CTA] "Comenta aí," — nav_c.mp4 @48.5s — REAL: a poltrona na janela com o mar passando, igual janela de ônibus — sons: ['gen_sea_wave_swell_deep_water_surge.mp3 @48.6s']
+
+## OUVIDO (earshot)
+⚠️ cena 1: gen_big_ocean_wave_crashing_on_a_ship_bow.mp3 — pedido "ocean wave crashing" → plausible (z 2.7); soa como: bubbles underwater, a waterfall
+✅ cena 3: gen_ship_bow_pushing_through_sea_water_rushing_water.mp3 — pedido "rushing water" → strong (z 4.4)
+✅ cena 4: gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 — pedido "rope stretching" → strong (z 3.2)
+✅ cena 5: gen_sea_wave_swell_deep_water_surge.mp3 — pedido "ocean waves" → strong (z 3.2)
+✅ cena 6: gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 — pedido "rope stretching" → strong (z 3.2)
+✅ cena 7: gen_wave_crest_breaking_with_a_water_splash.mp3 — pedido "water splashing" → strong (z 3.4)
+✅ cena 11: gen_sea_wave_swell_deep_water_surge.mp3 — pedido "ocean waves" → strong (z 3.2)

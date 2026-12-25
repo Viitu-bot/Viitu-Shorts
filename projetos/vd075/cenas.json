@@ -42,20 +42,20 @@
   {
    "em": "Tem gente",
    "clipe": "aco_a.mp4",
-   "inicio": 2.7,
+   "inicio": 2.95,
    "alvo": [
-    0.5,
-    0.5
+    0.7,
+    0.62
    ],
    "zoom": [
-    1.0,
-    1.14
+    1.25,
+    1.5
    ],
    "_parte": "GANCHO",
    "_sensacao": "espanto",
    "_funcao": "REAL: a pessoa puxando a fita de aço em brasa, com fogo atrás (ÁPICE VISÍVEL: sim)",
    "_enquadramento": "AÇÃO: a pessoa e a fita acesa (centro = a pinça e o aço)",
-   "foley": "fabrica",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
@@ -66,7 +66,7 @@
      "dur": 1.2,
      "desc": "fire whoosh flames igniting",
      "em": "aço",
-     "no_clipe": 2.8
+     "no_clipe": 3.05
     }
    ],
    "_choque": "contraste"
@@ -87,14 +87,14 @@
    "_sensacao": "perigo",
    "_funcao": "REAL: a fita vermelha erguida na pinça bem na frente da pessoa",
    "_enquadramento": "AÇÃO: a fita vermelha levantada (centro = a fita)",
-   "foley": "fabrica",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_steel_strip_dragged_scraping_on_concrete_floor.mp3",
-     "db": -11,
+     "db": -13,
      "dur": 1.1,
      "desc": "metal scraping",
      "em": "pinça.",
@@ -106,20 +106,20 @@
   {
    "em": "E não",
    "clipe": "aco_a.mp4",
-   "inicio": 8.4,
+   "inicio": 12.1,
    "alvo": [
     0.5,
-    0.5
+    0.7
    ],
    "zoom": [
-    1.0,
-    1.14
+    1.05,
+    1.25
    ],
    "_parte": "INÍCIO",
    "_sensacao": "tensão",
    "_funcao": "REAL: correndo com a ponta em brasa entre os rolos",
    "_enquadramento": "AÇÃO: a pessoa guiando a ponta (centro = a ponta)",
-   "foley": "fabrica",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true
@@ -140,7 +140,7 @@
    "_sensacao": "sufoco",
    "_funcao": "REAL: vista de cima: a fita não para de sair e empilha em brasa",
    "_enquadramento": "AÇÃO: a cobra de aço empilhando (centro = a pilha acesa)",
-   "foley": "fabrica",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
@@ -171,16 +171,16 @@
    "_sensacao": "esforço",
    "_funcao": "REAL: a fita já cinza e dura, a pessoa fazendo força na alavanca",
    "_enquadramento": "AÇÃO: a força na barra (centro = a pessoa)",
-   "foley": "fabrica",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
-     "db": -9,
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_single_loud_heavy_iron_clang.mp3",
+     "db": -12,
      "dur": 1.0,
-     "desc": "metal clunk",
+     "desc": "iron clang",
      "em": "dobra",
      "no_clipe": 43.7
     }
@@ -202,14 +202,14 @@
    "_sensacao": "surpresa",
    "_funcao": "REAL: a fita vermelha toda ondulada, mole",
    "_enquadramento": "AÇÃO: a fita em curvas (centro = a fita)",
-   "foley": "fabrica",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_steel_strip_dragged_scraping_on_concrete_floor.mp3",
-     "db": -11,
+     "db": -13,
      "dur": 1.2,
      "desc": "metal scraping",
      "em": "brasa,",
@@ -219,21 +219,21 @@
   },
   {
    "em": "que nem",
-   "clipe": "aco_a.mp4",
-   "inicio": 49.6,
+   "clipe": "aco_d.mp4",
+   "inicio": 8.2,
    "alvo": [
-    0.5,
-    0.5
+    0.36,
+    0.38
    ],
    "zoom": [
-    1.0,
-    1.14
+    1.45,
+    1.75
    ],
    "_parte": "MEIO",
    "_sensacao": "fascínio",
-   "_funcao": "REAL: a montanha de fita em brasa, ondulada como massa",
-   "_enquadramento": "AÇÃO: a pilha vermelha (centro = a pilha)",
-   "foley": "fabrica",
+   "_funcao": "REAL: a pessoa fisgando a fita em brasa que se dobra sozinha, mole como massa",
+   "_enquadramento": "AÇÃO: as dobras vermelhas (centro = as dobras)",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true
@@ -243,8 +243,8 @@
    "clipe": "aco_a.mp4",
    "inicio": 19.8,
    "alvo": [
-    0.4,
-    0.6
+    0.22,
+    0.66
    ],
    "zoom": [
     1.0,
@@ -254,7 +254,7 @@
    "_sensacao": "precisão",
    "_funcao": "REAL: a ponta entrando no meio dos pinos",
    "_enquadramento": "AÇÃO: a ponta nos pinos (centro = os pinos)",
-   "foley": "fabrica",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
@@ -274,8 +274,8 @@
    "clipe": "aco_a.mp4",
    "inicio": 24.4,
    "alvo": [
-    0.45,
-    0.62
+    0.15,
+    0.68
    ],
    "zoom": [
     1.0,
@@ -285,16 +285,16 @@
    "_sensacao": "satisfação",
    "_funcao": "REAL: a mesa gira e enrola a fita sozinha",
    "_enquadramento": "AÇÃO: o rolo nascendo (centro = o rolo)",
-   "foley": "fabrica",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3",
-     "db": -10,
-     "dur": 1.1,
-     "desc": "metal clunk",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_steel_strip_dragged_scraping_on_concrete_floor.mp3",
+     "db": -12,
+     "dur": 1.2,
+     "desc": "metal scraping",
      "em": "engole",
      "no_clipe": 25.1
     }
@@ -317,7 +317,7 @@
    "_sensacao": "respeito",
    "_funcao": "REAL: a pessoa enxugando a testa ao lado da montanha de brasa",
    "_enquadramento": "AÇÃO: a mão na testa (centro = a pessoa)",
-   "foley": "fabrica",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true
@@ -338,7 +338,7 @@
    "_sensacao": "hipnose",
    "_funcao": "REAL: a fita que esfria virando dobras cinza e vermelhas",
    "_enquadramento": "AÇÃO: as dobras se empilhando (centro = as dobras)",
-   "foley": "fabrica",
+   "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
@@ -366,7 +366,7 @@
   "sfx_passa_baixa": 6500,
   "sfx_manter": [
    "flames_igniting",
-   "heavy_hydraulic",
+   "iron_clang",
    "steel_strip"
   ],
   "sfx_3d": [],

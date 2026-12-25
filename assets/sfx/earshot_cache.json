@@ -2892,5 +2892,115 @@
    "a snare hit",
    "a big drum hit"
   ]
+ },
+ "batida_seca_madeira.mp3|1797046659458237553|wooden knock": {
+  "verdict": "no match",
+  "z": 1.3,
+  "parece": [
+   "a heavy thud",
+   "a soft thump"
+  ]
+ },
+ "gen_close_honey_bee_swarm_buzzing_soft_low_hum.mp3|1798219058026208368|bees buzzing": {
+  "verdict": "strong",
+  "z": 4.6,
+  "parece": [
+   "a bee flying by",
+   "insects buzzing"
+  ]
+ },
+ "gen_steel_strip_dragged_scraping_on_concrete_floor.mp3|1798219059083230328|metal scraping": {
+  "verdict": "strong",
+  "z": 3.3,
+  "parece": [
+   "a triangle hit",
+   "ice cubes in a glass"
+  ]
+ },
+ "gen_heavy_hydraulic_press_closing_deep_metal_clunk.mp3|1797046659474237554|metal clunk": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "a door slam",
+   "a latch clicking shut"
+  ]
+ },
+ "gen_a_heavy_iron_latch_locking_into_a_ratchet_with_a_loud_.mp3|1797646217066548048|metal latch clank": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "a can opening",
+   "a metal scrape"
+  ]
+ },
+ "describe|fabrica.mp3|1797046659450237552": {
+  "top": [
+   [
+    "a printer printing",
+    2.4
+   ],
+   [
+    "a kettle whistling",
+    2.2
+   ],
+   [
+    "an office ambience",
+    2.2
+   ]
+  ],
+  "audioset": [
+   [
+    "Hammer",
+    0.23
+   ],
+   [
+    "Vehicle",
+    0.11
+   ],
+   [
+    "Bus",
+    0.05
+   ]
+  ]
+ },
+ "gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3|1797805390030776815|wind gust": {
+  "verdict": "strong",
+  "z": 4.2,
+  "parece": [
+   "a gust of wind rushing past",
+   "a fast whoosh"
+  ]
+ },
+ "gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3|1797504576568332711|jet flying overhead": {
+  "verdict": "strong",
+  "z": 3.5,
+  "parece": [
+   "a fast whoosh",
+   "a downlifter falling sweep"
+  ]
+ },
+ "gen_a_single_loud_heavy_iron_clang.mp3|1797646412153130437|iron clang": {
+  "verdict": "strong",
+  "z": 4.4,
+  "parece": [
+   "a triangle hit",
+   "a glass ting"
+  ]
+ },
+ "gen_big_ocean_wave_crashing_on_a_ship_bow.mp3|1797046659470237553|ocean wave crashing": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "bubbles underwater",
+   "a waterfall"
+  ]
+ },
+ "gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3|1797500163027728006|rope stretching": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a rubber stretch",
+   "a zipper"
+  ]
  }
 }

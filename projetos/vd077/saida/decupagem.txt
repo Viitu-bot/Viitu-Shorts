@@ -1,0 +1,21 @@
+# Decupagem vd077 — formato motivo_oculto — música misterio/subida_1.mp3
+1. 0.0-1.8s [GANCHO] "Esse piloto" — rosto.mp4 @7.3s — REAL: a cara dele ficando vermelha com o chão de cabeça pra baixo atrás (ÁPICE VISÍVEL: sim) — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @7.4s']
+2. 1.8-2.9s [GANCHO] "e não" — virado.mp4 @16.0s — REAL: ele de cabeça pra baixo, vermelho — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @16.1s']
+3. 2.9-5.1s [INÍCIO] "Nem roupa" — pexels_39498759.mp4 @1.0s — REAL: um piloto no caça de verdade, de uniforme — sons: ['gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 @1.1s']
+4. 5.1-6.8s [MEIO] "A manobra" — virado.mp4 @12.2s — REAL: o planador girando até ele ficar de ponta-cabeça — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @12.3s']
+5. 6.8-8.6s [MEIO] "com sete" — rosto.mp4 @26.6s — REAL: a careta de força no aperto do G — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @26.7s']
+6. 8.6-11.1s [MEIO] "Mas o" — planador.mp4 @1.4s — REAL: o planador na vertical por cima da ilha-palmeira de Dubai, sem hélice nem turbina — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @1.5s']
+7. 11.1-11.9s [MEIO] "É planador," — planador.mp4 @7.0s — REAL: o planador contra o céu, só com a fumaça de show — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @7.1s']
+8. 11.9-13.5s [MEIO] "com campeão" — virado.mp4 @2.6s — REAL: o piloto calmo, olhando pro lado em plena curva — sons: []
+9. 13.5-15.6s [CTA] "Casca grossa," — virado.mp4 @24.6s — REAL: ele sorrindo depois da manobra — sons: []
+10. 15.6-17.5s [CTA] "Se não" — rosto.mp4 @0.0s — REAL: ele tranquilo e branco, antes de começar — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "wind gust" → strong (z 4.2)
+✅ cena 2: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "wind gust" → strong (z 4.2)
+✅ cena 3: gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 — pedido "jet flying overhead" → strong (z 3.5)
+✅ cena 4: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "wind gust" → strong (z 4.2)
+✅ cena 5: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "wind gust" → strong (z 4.2)
+✅ cena 6: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "wind gust" → strong (z 4.2)
+✅ cena 7: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "wind gust" → strong (z 4.2)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)
