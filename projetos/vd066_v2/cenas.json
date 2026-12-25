@@ -1098,17 +1098,17 @@
  "baloes": [
   {
    "tipo": "fato",
-   "em": "uma",
-   "dur": 1.35,
-   "data": "QUEDA REAL",
-   "titulo": "TACOMA, 1940",
-   "y": 1290,
-   "legenda_y": 620
+   "em": "derrubam",
+   "dur": 1.13,
+   "data": "QUEDA REAL · 1940",
+   "titulo": "TACOMA",
+   "y": 290,
+   "legenda_y": 1290
   },
   {
    "tipo": "fato",
    "em": "precisa",
-   "dur": 1.35,
+   "dur": 1.1,
    "data": "TACOMA, 1940",
    "titulo": "SÓ O VENTO",
    "y": 500,
@@ -1116,12 +1116,13 @@
   },
   {
    "tipo": "fato",
-   "em": "balançou",
-   "dur": 1.35,
-   "data": "BALANÇO SIMULADO",
-   "titulo": "LONDRES, 2000",
-   "y": 500,
-   "legenda_y": 1290
+   "em": "pedestre",
+   "dur": 1.3,
+   "atravessa": true,
+   "data": "LONDRES · BALANÇO",
+   "titulo": "SIMULADO",
+   "y": 330,
+   "legenda_y": 640
   }
  ]
 }

@@ -210,3 +210,10 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Feito:** 16 cenas novas: 7 vídeos virais crus do TikTok (cama queimada, celular na panela, bateria explodindo, celular fumegando) + 3D novo (`TravesseiroToy3D.tsx`, o travesseiro que vira forno). Cada cena leva `_choque` (contraste, contradição ou símbolo).
 - **Regra para não repetir:** clipe de banco com gente fazendo coisa comum não é cena, é enchimento. Na `/clipes`: a cena se entende em 1 s sem som E dá para contar para alguém? Se não, caçar outra ou fazer 3D.
 - **Legenda branca:** aprovada, gravada na BÍBLIA §2.
+
+## Achados da conferência — 25/12 (erros meus, vistos antes de ir ao ar; não são reclamação do dono)
+- **Placa de fato na cena errada (vd066_v2):** "Tacoma, 1940" sobrava em cima dos soldados da cena seguinte. Agora a placa termina no corte da cena; só atravessa com `"atravessa": true` (mesmo assunto).
+- **Placa no rodapé (vd062_v2):** o aviso "teste nuclear real" ficava embaixo do nome/título do YouTube. Agora `y` da placa vai até 1340; acima disso o editor para com erro.
+- **Capa com clipe de reserva do 3D (vd069_v2):** saiu uma panela. Agora `viitu.capa` pula cena 3D e avisa.
+- **Abertura em faixa borrada (vd062_v2):** foto antiga em alta, colorida e animada em tela cheia, vale mais que filme pequeno e borrado (avisar na descrição que a cor e o movimento são da edição).
+- **Música com grave demais no celular (vd066_v2):** `som_v2.musica_grave_db` (opcional) baixa só o grave da trilha.

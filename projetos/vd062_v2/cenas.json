@@ -557,8 +557,8 @@
    "dur": 0.95,
    "data": "TESTE NUCLEAR REAL",
    "titulo": "EUA, 1955",
-   "y": 1560,
-   "legenda_y": 1230
+   "y": 1230,
+   "legenda_y": 930
   },
   {
    "tipo": "fato",

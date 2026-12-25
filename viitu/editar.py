@@ -76,6 +76,19 @@ def _baloes(cfg: dict, palavras: list[dict], segs: list[dict], fundo, legendas: 
     for x in pedidos:
         f0 = round(palavras[achar_palavra(palavras, x["em"], 0)]["inicio"] * FPS)
         dur = int(x.get("dur", 3) * FPS)
+        # PLACA DE FATO vale só para a cena dela (vd066, 25/12: "Tacoma, 1940" sobrava em cima dos soldados da cena
+        # seguinte) e nunca fica no rodapé, onde o YouTube põe nome e título (vd062, 25/12: o aviso ficava escondido).
+        if x.get("tipo", "fato") == "fato":
+            cena = next((g for g in segs if g["f0"] <= f0 < g["f1"]), None)
+            if cena and f0 + dur > cena["f1"] and not x.get("atravessa"):
+                novo = cena["f1"] - f0
+                if novo < 18:
+                    raise SystemExit(f"PLACA '{x['titulo']}': só {novo} quadros até o corte. Começar numa palavra antes "
+                                     f"(ou \"atravessa\": true se a cena seguinte for do mesmo assunto).")
+                print(f"  placa '{x['titulo']}' termina no corte da cena ({dur} → {novo} quadros)")
+                dur = novo
+            if (x.get("y") or 0) > 1340:
+                raise SystemExit(f"PLACA '{x['titulo']}': y {x['y']} fica embaixo do nome/título do YouTube; usar até 1340.")
         quadros = [f0 + int(dur * k) for k in (0.1, 0.4, 0.7, 0.95)]
         alvos = [s.get("_alvo_y_out", s.get("alvo", [0.5, 0.5])[1] * H) for s in segs if s["f0"] < f0 + dur and s["f1"] > f0]
         nota = {}
