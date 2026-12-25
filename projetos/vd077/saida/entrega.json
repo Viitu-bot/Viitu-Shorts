@@ -7,7 +7,7 @@
  "revisar": true,
  "direitos": true,
  "som_medido": true,
- "nota_som": false,
- "regua": false,
+ "nota_som": true,
+ "regua": true,
  "auditoria": true
 }

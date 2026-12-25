@@ -1,4 +1,4 @@
-# Decupagem vd077 — formato motivo_oculto — música misterio/subida_1.mp3
+# Decupagem vd077 — formato motivo_oculto — música misterio/misterio_123bpm.mp3
 1. 0.0-1.8s [GANCHO] "Esse piloto" — rosto.mp4 @7.3s — REAL: a cara dele ficando vermelha com o chão de cabeça pra baixo atrás (ÁPICE VISÍVEL: sim) — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @7.4s']
 2. 1.8-2.9s [GANCHO] "e não" — virado.mp4 @16.0s — REAL: ele de cabeça pra baixo, vermelho — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @16.1s']
 3. 2.9-5.1s [INÍCIO] "Nem roupa" — pexels_39498759.mp4 @1.0s — REAL: um piloto no caça de verdade, de uniforme — sons: ['gen_a_fighter_jet_flying_fast_overhead_with_a_loud_roa.mp3 @1.1s']

@@ -3,7 +3,7 @@
 | status | elemento | origem |
 |---|---|---|
 | ✅ | Voz (narração) | ElevenLabs, plano Starter com licença comercial |
-| ✅ | Trilha: misterio/subida_1.mp3 | gerada no ElevenLabs Music (própria) |
+| ✅ | Trilha: misterio/misterio_123bpm.mp3 | gerada no ElevenLabs Music (própria) |
 | ✅ | Efeitos sonoros e foley | assets/sfx e assets/foley, gerados no ElevenLabs (próprios) |
 | ✅ | Sons profissionais (camadas de foley) | Sonniss GDC Game Audio Bundle: royalty-free, YouTube monetizado, sem crédito |
 | ✅ | Fonte da legenda | Anton, licença SIL Open Font License |

@@ -1,23 +1,23 @@
 {
  "arquivo": "remotion/out/vd077.mp4",
- "nota": 8.0,
- "liberado": false,
+ "nota": 10.0,
+ "liberado": true,
  "itens": [
   {
    "item": "volume geral",
-   "valor": "-14.3 LUFS (alvo −14)",
+   "valor": "-14.4 LUFS (alvo −14)",
    "ok": true,
    "obrigatorio": true
   },
   {
    "item": "pico",
-   "valor": "-1.2 dBTP (até −0,5; ideal −1)",
+   "valor": "-1.6 dBTP (até −0,5; ideal −1)",
    "ok": true,
    "obrigatorio": true
   },
   {
    "item": "música no celular",
-   "valor": "-14 dB contra a voz (bom: -16 a -9)",
+   "valor": "-15 dB contra a voz (bom: -16 a -9)",
    "ok": true,
    "obrigatorio": true
   },
@@ -29,8 +29,8 @@
   },
   {
    "item": "palavras entendidas no celular",
-   "valor": "87% (só a voz: 93%)",
-   "ok": false,
+   "valor": "91% (só a voz: 93%)",
+   "ok": true,
    "obrigatorio": true
   }
  ]
