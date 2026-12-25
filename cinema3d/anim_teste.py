@@ -75,7 +75,7 @@ def plano_E():
     g = casinha((0, -1.45, .02), 180, None, FONTE); tapete((.13, .52, .02), 8)
     car = caramelo((.13, .56, .05), vira=0, mira=(0, 0), cabeca=(4, 0, 0), palp=(.40, .30), sobr=(0, 10), boca='triste')
     v = vo((-.36, 1.02, .02), vira=6, mira=(.1, -.4), cabeca=(8, 0, 0), boca='torta')
-    gm = gamba((-.10, -1.22, .245), 180)
+    gm = gamba((-.10, -1.20, .305), 180); gm['raiz'].scale = (.80,) * 3
     for o in bpy.context.scene.objects:
         if o.name.startswith('fundo'): o.hide_render = True          # sem a parede de trás: a câmera fica ali
     area((-.30, -2.2, .95), (0, -1.1, .35), .5, 13, '#ffd2a0'); area((.42, -1.75, .30), (-.1, -1.2, .3), .25, 2.2, '#ff9f6a')
@@ -83,8 +83,9 @@ def plano_E():
 
     def pose(t):
         cam.data.lens = rampa(t, 0, 1.45, 33, 38)
-        gm['raiz'].location.x = rampa(t, .04, .34, -.52, -.12); gm['raiz'].location.z = .245 + .022 * abs(math.sin(t * 14)) * (t < .34)
+        gm['raiz'].location.x = rampa(t, .04, .34, -.58, -.13); gm['raiz'].location.z = .305 + .022 * abs(math.sin(t * 14)) * (t < .34)
         gm['cabeca'].rotation_euler = (R(rampa(t, .3, .5, 6, -6)), R(rampa(t, .80, .95, 0, 8)), R(rampa(t, .78, .95, 0, -128)))   # no fim ele olha para quem assiste
+        gm['rabo'].rotation_euler = (0, 0, R(9 * math.sin(t * 7)))
         for e in gm['olhos']: e.scale = (1, 1, max(.08, 1 - max(0, 1 - abs(t - 1.18) / .09)))
         car['cabeca'].rotation_euler = (R(4), R(rampa(t, .45, .65, 0, 13)), R(4 * math.sin(t * 3)))
         for e in car['olhos']: mirar(e, -.05, rampa(t, .2, .35, .2, -.15))
