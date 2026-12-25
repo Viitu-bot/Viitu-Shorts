@@ -122,3 +122,8 @@ Cada vez que o dono aprovar ou reclamar de um 3D, a lição entra no fim deste a
 - `MarchaToy3D.tsx`: engrenagens desenhadas em código (dentes reais, malha encaixada: fase do dente = π/N, ângulos opostos na razão Ns/Nb); fases primeira/forca/terceira/morreu. Retrato 9:16 pede engrenagens EMPILHADAS (pequena em cima, grande embaixo), não lado a lado.
 - Peso (caixa) pendurado por corda em um tambor no eixo da engrenagem grande mostra força × velocidade sem texto; na 3ª o peso quase não sobe e treme.
 - Personagem: origem no meio do corpo; em fase de engrenagem coloquei abaixo/ao lado da engrenagem (y≈-1.6 a -2.2, z=1.6) para não cortar na borda. Carro: modelo toy_car rotacionado -90° em Y para subir a ladeira (+x), pitch pelo grupo externo.
+
+### Diário — vd073_v2 (25/12) travesseiro que vira forno
+- `TravesseiroToy3D.tsx`: comparação falada ("vira um forninho") desenhada ao pé da letra: a abertura do travesseiro ganha moldura de metal, a porta cai e o celular está na assadeira. Entende-se sem som.
+- Personagem deitado: altura 1.12 e cabeça acima do travesseiro; maior que isso o cabelo invade o forno. Máscara de dormir: raio maior que o rosto, senão some dentro dele. Quarto claro (céu azul, saia azul), nada de cinza.
+- O 3D precisa de 4 s seguidos em um bloco só (R2): começar junto com a frase do calor, não só na comparação.

@@ -2812,5 +2812,21 @@
    "a plastic toy snapping together",
    "scissors cutting"
   ]
+ },
+ "gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3|1797046659474237554|sizzling": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a spray can hissing",
+   "crisp hi-hats"
+  ]
+ },
+ "explosao_abafada.mp3|1797046659470237553|explosion": {
+  "verdict": "strong",
+  "z": 5.3,
+  "parece": [
+   "an explosion",
+   "a deep cinematic boom"
+  ]
  }
 }

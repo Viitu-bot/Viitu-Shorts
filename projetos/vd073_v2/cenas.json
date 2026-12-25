@@ -1,5 +1,5 @@
 {
- "_versao": "amostra 25/12: mixagem da ponte (som_v2) + estética exagero limpo, para o dono comparar com o vd073",
+ "_versao": "v2b 25/12: cenas de alto impacto (dono: \"falta clipes fortes… muito genérico\") + legenda branca",
  "formato": "erro_perigo",
  "impacto_em": [
   "Mas tem"
@@ -22,311 +22,410 @@
  "cta_tipo": "pergunta",
  "video_anterior": "vd072_caravela",
  "sujeito": {
-  "nome": "o celular que esquenta debaixo do travesseiro",
+  "nome": "o celular que esquenta na cama",
   "tipo": "coisa"
  },
- "sujeito_real_fonte": "vídeo de Petty Officer 3rd Class Brianna Bonilla, U.S. Navy, DVIDS 992138 (domínio público)",
+ "sujeito_real_fonte": "vídeos virais crus do TikTok (créditos na descrição)",
  "bruto_livre": [
-  "dvids_992138_cor.mp4"
+  "tiktok_thedaily65_7635687104487361814.mp4",
+  "tiktok_dailymail_7400336471619751214.mp4",
+  "tiktok_ayoomikeyy_7698906302042492173.mp4",
+  "tiktok_anna.ullmann.on.ig_7717450962088103190.mp4",
+  "tiktok_blaze.rhcb_7696963413070630166.mp4",
+  "tiktok_melissa.starr_7691753150675471646.mp4",
+  "tiktok_nic0lemaxwell_7709052960633785622.mp4",
+  "tiktok_dailymail_explosao.mp4",
+  "tiktok_dailymail_olhando.mp4"
  ],
- "sem_3d": "a explicação é mostrada com o celular soltando fumaça de verdade (domínio público) e cenas reais de quarto",
  "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
- "creditos_descricao": "Celular em chamas: Petty Officer 3rd Class Brianna Bonilla, U.S. Navy / DVIDS 992138 (domínio público; a presença não significa apoio do DoD). Apoio (Pexels): Kampus Production, Ron Lach, Aghyad Najjar, SHVETS production, cottonbro studio, Miriam Alonso, ArtHouse Studio, KoolShooters. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: Corpo de Bombeiros do Paraná.",
+ "creditos_descricao": "Imagens (TikTok): cama e celular queimados, @thedaily65 · celular na panela, @anna.ullmann.on.ig · dormindo com o celular, @_ayoomikeyy · bola em brasa, @blaze.rhcb · bateria estufada, @nic0lemaxwell · celular fumegando, @melissa.starr · bateria no colchão, Corpo de Bombeiros de Tulsa (EUA) via @dailymail (era um carregador portátil mordido; ninguém se feriu e os cachorros estão bem). Apoio (Pexels): Aghyad Najjar, cottonbro studio. Animação 3D: Viitu. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: Corpo de Bombeiros do Paraná.",
  "cenas": [
   {
    "em": "Seu travesseiro",
-   "clipe": "dvids_992138_cor.mp4",
-   "inicio": 102.3,
+   "clipe": "tiktok_thedaily65_7635687104487361814.mp4",
+   "inicio": 0.0,
    "alvo": [
     0.5,
-    0.64
+    0.5
    ],
    "zoom": [
-    1.2,
-    1.45
+    1.0,
+    1.18
    ],
    "_parte": "GANCHO",
-   "_sensacao": "susto",
-   "_funcao": "REAL (gancho): o celular soltando fumaça de verdade",
-   "_enquadramento": "AÇÃO: o celular e a fumaça (centro = o celular)",
+   "_sensacao": "espanto",
+   "_funcao": "REAL (gancho): o celular torrado no meio da cama queimada (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a câmera chegando no celular e no buraco queimado (centro = o celular)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
-     "db": -9,
-     "dur": 1.2,
-     "desc": "fire whoosh flames igniting",
-     "em": "Seu",
-     "no_clipe": 102.5
-    }
-   ],
    "_sujeito": true,
    "_nota": 9,
    "_choque": "contraste",
-   "foco": [
-    0.42,
-    0.5
+   "trecho_conferido": "olhado quadro a quadro: um plano só, sem corte interno"
+  },
+  {
+   "em": "cozinhar",
+   "clipe": "tiktok_anna.ullmann.on.ig_7717450962088103190.mp4",
+   "inicio": 0.3,
+   "alvo": [
+    0.55,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "riso e pavor",
+   "_funcao": "REAL: o celular caindo dentro do caldo fervendo, literalmente cozinhando",
+   "_enquadramento": "AÇÃO: o celular mergulhando na panela e a cara dela (centro = a panela)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 10,
+   "_choque": "contradicao",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/water_splash_body.mp3",
+     "db": -8,
+     "dur": 1.0,
+     "desc": "water splash",
+     "em": "celular",
+     "no_clipe": 0.95
+    }
    ]
   },
   {
    "em": "E muita",
-   "clipe": "pexels_7489506.mp4",
-   "inicio": 1.0,
-   "alvo": [
-    0.38,
-    0.6
-   ],
-   "zoom": [
-    1.0,
-    1.14
-   ],
-   "_parte": "INÍCIO",
-   "_sensacao": "identificação",
-   "_funcao": "gente dormindo com o celular colado no rosto",
-   "_enquadramento": "AÇÃO: o rosto e o celular (centro = o celular)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "_sujeito": true
-  },
-  {
-   "em": "com a",
-   "clipe": "pexels_10473647.mp4",
-   "inicio": 0.5,
-   "alvo": [
-    0.45,
-    0.55
-   ],
-   "zoom": [
-    1.05,
-    1.2
-   ],
-   "_parte": "INÍCIO",
-   "_sensacao": "aflição",
-   "_funcao": "o celular enfiado debaixo do travesseiro",
-   "_enquadramento": "AÇÃO: o vão do travesseiro (centro = o celular)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
-     "db": -6,
-     "dur": 1.0,
-     "desc": "fabric rubbing",
-     "em": "com",
-     "no_clipe": 0.7
-    }
-   ],
-   "marca_erro": "x",
-   "marca_em": "cabeça",
-   "_sujeito": true
-  },
-  {
-   "em": "Carregando",
-   "clipe": "pexels_4820379.mp4",
-   "inicio": 1.2,
-   "alvo": [
-    0.5,
-    0.55
-   ],
-   "zoom": [
-    1.0,
-    1.14
-   ],
-   "_parte": "INÍCIO",
-   "_sensacao": "curiosidade",
-   "_funcao": "o celular no carregador, esquentando",
-   "_enquadramento": "AÇÃO: o cabo ligado (centro = o celular)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
-     "db": -8,
-     "dur": 0.8,
-     "desc": "a single keyboard key press",
-     "em": "Carregando",
-     "no_clipe": 1.5
-    }
-   ],
-   "suave_ok": "quarto à noite com pouca luz, foco suave",
-   "_sujeito": true
-  },
-  {
-   "em": "e o",
-   "clipe": "pexels_7986973.mp4",
-   "inicio": 0.5,
-   "alvo": [
-    0.45,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.14
-   ],
-   "_parte": "INÍCIO",
-   "_sensacao": "aflição",
-   "_funcao": "o cobertor em volta do celular",
-   "_enquadramento": "AÇÃO: o rosto e a tela debaixo do pano (centro = o rosto)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
-     "db": -6,
-     "dur": 1.0,
-     "desc": "fabric rubbing",
-     "em": "e",
-     "no_clipe": 0.9
-    }
-   ],
-   "_sujeito": true
-  },
-  {
-   "em": "Vira um",
-   "clipe": "pexels_7986972.mp4",
-   "inicio": 0.5,
-   "alvo": [
-    0.5,
-    0.55
-   ],
-   "zoom": [
-    1.0,
-    1.15
-   ],
-   "_parte": "INÍCIO",
-   "_sensacao": "espanto",
-   "_funcao": "o forninho de pano: tudo fechado lá dentro",
-   "_enquadramento": "AÇÃO: a pessoa dentro do cobertor (centro = o rosto)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
-     "db": -6,
-     "dur": 1.0,
-     "desc": "fabric rubbing",
-     "em": "Vira",
-     "no_clipe": 0.7
-    }
-   ]
-  },
-  {
-   "em": "Mas tem",
-   "clipe": "dvids_992138_cor.mp4",
-   "inicio": 105.0,
+   "clipe": "tiktok_ayoomikeyy_7698906302042492173.mp4",
+   "inicio": 0.0,
    "alvo": [
     0.5,
     0.45
    ],
    "zoom": [
-    1.15,
-    1.35
+    1.0,
+    1.13
    ],
-   "_parte": "MEIO",
-   "_sensacao": "perigo",
-   "_funcao": "REAL: a fumaça estourando do celular",
-   "_enquadramento": "AÇÃO: a nuvem de fumaça (centro = o celular)",
+   "_parte": "INÍCIO",
+   "_sensacao": "identificação",
+   "_funcao": "REAL: o cara apagado, com o celular colado na cara",
+   "_enquadramento": "AÇÃO: ele dormindo agarrado no celular (centro = o rosto e o celular)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 8,
+   "_choque": "simbolo",
+   "marca_erro": "x",
+   "marca_em": "assim"
+  },
+  {
+   "em": "com a",
+   "clipe": "tiktok_dailymail_7400336471619751214.mp4",
+   "inicio": 0.55,
+   "alvo": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "fofura com perigo",
+   "_funcao": "REAL: o cachorro deitado no colchão com a cabeça em cima de um power bank",
+   "_enquadramento": "AÇÃO: o cachorro branco mordendo a bateria (centro = a cabeça dele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_nota": 9,
+   "_choque": "contraste",
+   "trecho_conferido": "olhado quadro a quadro: câmera parada, sem corte interno",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3",
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
      "db": -7,
-     "dur": 1.4,
-     "desc": "air hissing leaking",
-     "em": "Mas",
-     "no_clipe": 105.1
+     "dur": 1.0,
+     "desc": "fabric rubbing",
+     "em": "com",
+     "no_clipe": 0.8
     }
-   ],
-   "_sujeito": true,
-   "foco": [
-    0.36,
-    0.5
    ]
   },
   {
-   "em": "bateria quente",
-   "clipe": "dvids_992138_cor.mp4",
-   "inicio": 108.0,
+   "em": "Carregando",
+   "clipe": "tiktok_blaze.rhcb_7696963413070630166.mp4",
+   "inicio": 0.55,
+   "alvo": [
+    0.45,
+    0.42
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: a bola em brasa pousa na tela do celular (símbolo do calor)",
+   "_enquadramento": "AÇÃO: a bola em brasa encostando no celular (centro = a bola)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3",
+     "db": -8,
+     "dur": 1.2,
+     "desc": "sizzling",
+     "em": "Carregando",
+     "no_clipe": 0.75
+    }
+   ]
+  },
+  {
+   "em": "a bateria",
+   "animacao": {
+    "nome": "travesseirotoy3d",
+    "fase": "abafa",
+    "eventos": {
+     "b0": "segura"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "sizzling",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D: por dentro do travesseiro: o celular em brasa e o calor batendo no pano e voltando; balão CALOR PRESO",
+   "_enquadramento": "AÇÃO: o calor preso (centro = o celular dentro do travesseiro)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "simbolo"
+  },
+  {
+   "em": "Vira um",
+   "animacao": {
+    "nome": "travesseirotoy3d",
+    "fase": "forno",
+    "eventos": {
+     "b0": "forninho"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+      "db": -7,
+      "dur": 1.1,
+      "desc": "flames igniting",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
+   "_parte": "INÍCIO",
+   "_sensacao": "riso",
+   "_funcao": "3D: o travesseiro vira forno de verdade, a porta abre com fogo e ele arregala o olho",
+   "_enquadramento": "AÇÃO: a porta do forno abrindo no travesseiro (centro = o celular na assadeira)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 10,
+   "_choque": "contradicao"
+  },
+  {
+   "em": "Mas tem",
+   "clipe": "tiktok_dailymail_explosao.mp4",
+   "inicio": 0.05,
    "alvo": [
     0.5,
     0.5
    ],
    "zoom": [
-    1.25,
-    1.55
+    1.0,
+    1.14
    ],
    "_parte": "MEIO",
-   "_sensacao": "espanto",
-   "_funcao": "REAL: a bateria pegando fogo sozinha",
-   "_enquadramento": "AÇÃO: o celular derretendo na fumaça (centro = o celular)",
+   "_sensacao": "susto",
+   "_funcao": "REAL: a bateria explode em cima do colchão",
+   "_enquadramento": "AÇÃO: as faíscas saindo da bateria (centro = a explosão)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
+   "_nota": 10,
+   "_choque": "contraste",
+   "trecho_conferido": "olhado quadro a quadro: câmera parada, o clarão é a bateria, não é corte",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
-     "db": -9,
-     "dur": 1.2,
-     "desc": "fire whoosh flames igniting",
-     "em": "bateria",
-     "no_clipe": 108.2
+     "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
+     "db": -6,
+     "dur": 1.4,
+     "desc": "explosion",
+     "em": "tem",
+     "no_clipe": 0.35
     }
    ],
+   "suave_ok": "olhado quadro a quadro: a fumaça e o clarão da bateria são lisos"
+  },
+  {
+   "em": "bateria quente",
+   "clipe": "tiktok_nic0lemaxwell_7709052960633785622.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.45,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "nojo e espanto",
+   "_funcao": "REAL: a bateria estufada abrindo o celular ao meio",
+   "_enquadramento": "AÇÃO: a bateria inchada saindo do celular (centro = a bateria)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
    "_sujeito": true,
-   "foco": [
-    0.46,
-    0.5
+   "_nota": 9,
+   "_choque": "contradicao",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
+     "db": -8,
+     "dur": 0.9,
+     "desc": "fabric rubbing",
+     "em": "bateria",
+     "no_clipe": 0.3
+    }
+   ],
+   "suave_ok": "olhado quadro a quadro: a bateria é um saco preto liso e o fundo é desfocado de propósito"
+  },
+  {
+   "em": "pega fogo",
+   "clipe": "tiktok_melissa.starr_7691753150675471646.mp4",
+   "inicio": 0.55,
+   "alvo": [
+    0.45,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "pavor",
+   "_funcao": "REAL: o celular fumegando sozinho no chão da academia",
+   "_enquadramento": "AÇÃO: a fumaça saindo do celular (centro = o celular)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "simbolo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3",
+     "db": -6,
+     "dur": 1.3,
+     "desc": "air hissing leaking",
+     "em": "pega",
+     "no_clipe": 0.7
+    }
    ]
   },
   {
    "em": "Os bombeiros",
-   "clipe": "dvids_992138_cor.mp4",
-   "inicio": 118.5,
+   "clipe": "tiktok_dailymail_olhando.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.4,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "riso nervoso",
+   "_funcao": "REAL: os dois cachorros parados olhando o colchão pegar fogo",
+   "_enquadramento": "AÇÃO: os cachorros encarando o fogo (centro = os cachorros)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_nota": 9,
+   "_choque": "contraste",
+   "trecho_conferido": "olhado quadro a quadro: a câmera anda, sem corte interno",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_fire_crackling_and_roaring_inside_a_room.mp3",
+     "db": -7,
+     "dur": 1.1,
+     "desc": "fire crackling",
+     "em": "Os",
+     "no_clipe": 0.3
+    }
+   ],
+   "suave_ok": "olhado quadro a quadro: sala com fumaça e clarão do fogo"
+  },
+  {
+   "em": "carrega em",
+   "clipe": "pexels_4820379.mp4",
+   "inicio": 1.35,
    "alvo": [
     0.45,
     0.55
    ],
-   "zoom": [
-    1.0,
-    1.15
-   ],
-   "_parte": "MEIO",
-   "_sensacao": "tensão",
-   "_funcao": "REAL: a mão do bombeiro com a luva",
-   "_enquadramento": "AÇÃO: a luva pegando o celular (centro = a mão)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "_sujeito": true
-  },
-  {
-   "em": "carrega em",
-   "clipe": "pexels_5083547.mp4",
-   "inicio": 6.0,
-   "alvo": [
-    0.5,
-    0.45
+   "foco": [
+    0.45,
+    0.5
    ],
    "zoom": [
     1.0,
-    1.15
+    1.14
    ],
    "_parte": "MEIO",
    "_sensacao": "alívio",
-   "_funcao": "o jeito certo: celular na mesa",
-   "_enquadramento": "AÇÃO: a mão colocando na mesa (centro = o celular)",
+   "_funcao": "REAL: a mão pluga o celular em cima da mesa de madeira, o jeito certo",
+   "_enquadramento": "AÇÃO: o cabo entrando no celular (centro = o conector)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 7,
+   "marca_erro": "certo",
+   "marca_em": "mesa",
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
@@ -334,111 +433,114 @@
      "dur": 0.8,
      "desc": "a single keyboard key press",
      "em": "carrega",
-     "no_clipe": 6.5
+     "no_clipe": 1.6
     }
    ],
-   "marca_erro": "certo",
-   "marca_em": "mesa",
-   "_sujeito": true,
-   "foco": [
-    0.22,
-    0.5
-   ]
+   "suave_ok": "olhado quadro a quadro: tampo de madeira e tela apagada são lisos"
   },
   {
    "em": "longe da",
-   "clipe": "pexels_7593905.mp4",
-   "inicio": 7.5,
+   "clipe": "tiktok_thedaily65_7635687104487361814.mp4",
+   "inicio": 5.75,
    "alvo": [
-    0.55,
-    0.62
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: o buraco no colchão, com o cabo do carregador do lado",
+   "_enquadramento": "AÇÃO: a câmera entrando no buraco queimado (centro = o buraco e o cabo)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "simbolo",
+   "trecho_conferido": "olhado quadro a quadro: sem corte interno"
+  },
+  {
+   "em": "E o",
+   "clipe": "tiktok_ayoomikeyy_7698906302042492173.mp4",
+   "inicio": 2.5,
+   "alvo": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "_parte": "CTA",
+   "_sensacao": "riso",
+   "_funcao": "REAL: ele acorda no susto e olha pro celular",
+   "_enquadramento": "AÇÃO: o olho arregalado e o celular (centro = o rosto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 8
+  },
+  {
+   "em": "na cama",
+   "clipe": "cama_ou_mesa.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "CTA",
+   "_sensacao": "escolha",
+   "_funcao": "REAL: em cima o colchão pegando fogo, embaixo o celular quieto na mesa",
+   "_enquadramento": "AÇÃO: fogo em cima, calma embaixo (centro = a divisa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "contraste",
+   "trecho_conferido": "tela dividida feita por nós: dois vídeos, sem corte interno",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_fire_crackling_and_roaring_inside_a_room.mp3",
+     "db": -7,
+     "dur": 1.2,
+     "desc": "fire crackling",
+     "em": "na",
+     "no_clipe": 0.3
+    }
+   ]
+  },
+  {
+   "em": "Comenta",
+   "clipe": "tiktok_thedaily65_7635687104487361814.mp4",
+   "inicio": 8.75,
+   "alvo": [
+    0.5,
+    0.45
    ],
    "zoom": [
     1.0,
     1.14
    ],
-   "_parte": "MEIO",
-   "_sensacao": "curiosidade",
-   "_funcao": "o celular longe, no criado-mudo",
-   "_enquadramento": "AÇÃO: o criado-mudo com o celular (centro = o celular)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "suave_ok": "quarto com foco suave no fundo",
-   "_sujeito": true
-  },
-  {
-   "em": "E o",
-   "clipe": "pexels_6961733.mp4",
-   "inicio": 4.0,
-   "alvo": [
-    0.62,
-    0.55
-   ],
-   "zoom": [
-    1.0,
-    1.15
-   ],
-   "_parte": "CTA",
-   "_sensacao": "identificação",
-   "_funcao": "quem assiste na cama, com o celular",
-   "_enquadramento": "AÇÃO: a pessoa e o celular (centro = o celular)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "_sujeito": true
-  },
-  {
-   "em": "na cama",
-   "clipe": "pexels_8946457.mp4",
-   "inicio": 0.0,
-   "alvo": [
-    0.42,
-    0.55
-   ],
-   "zoom": [
-    1.0,
-    1.16
-   ],
-   "_parte": "CTA",
-   "_sensacao": "alívio",
-   "_funcao": "o celular largado em cima da cama (a pergunta: cama ou mesa?)",
-   "_enquadramento": "AÇÃO: o celular no lençol (centro = o celular)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "_sujeito": true
-  },
-  {
-   "em": "Comenta",
-   "clipe": "dvids_992138_cor.mp4",
-   "inicio": 98.5,
-   "alvo": [
-    0.55,
-    0.55
-   ],
-   "zoom": [
-    1.2,
-    1.45
-   ],
    "_parte": "FINAL",
    "_sensacao": "tensão",
-   "_funcao": "loop: o bombeiro cutuca o celular, e ele vai soltar fumaça",
-   "_enquadramento": "AÇÃO: a ferramenta no celular (centro = o celular)",
+   "_funcao": "REAL (loop): a mão mostrando o celular derretido; emenda na cama queimada do gancho",
+   "_enquadramento": "AÇÃO: a mão levantando o celular torrado (centro = o celular)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3",
-     "db": -8,
-     "dur": 0.8,
-     "desc": "a single keyboard key press",
-     "em": "Comenta",
-     "no_clipe": 98.8
-    }
-   ],
-   "_sujeito": true
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "contraste",
+   "trecho_conferido": "olhado quadro a quadro: sem corte interno"
   }
  ],
  "visual_v2": true,
@@ -451,9 +553,14 @@
   ],
   "sfx_passa_baixa": 6500,
   "sfx_manter": [
-   "flames_igniting"
+   "water_splash_body",
+   "heated_metal_press",
+   "slow_soft_air_leaking"
   ],
-  "sfx_db": 3,
+  "sfx_3d": [
+   "forno:b0"
+  ],
+  "sfx_db": 2,
   "transicao": {
    "sons": [
     "pop_macio",
@@ -462,5 +569,19 @@
    "repete": 3,
    "db": -11
   }
+ },
+ "baloes": [
+  {
+   "tipo": "fato",
+   "em": "com a cabeça",
+   "dur": 1.35,
+   "data": "MORDENDO UM",
+   "titulo": "POWER BANK",
+   "y": 500,
+   "legenda_y": 1290
+  }
+ ],
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: vários brutos virais crus do TikTok, transformados; letra dos autores cortada ou apagada; áudio original desligado; crédito na descrição"
  }
 }

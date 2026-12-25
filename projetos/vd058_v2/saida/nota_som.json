@@ -1,0 +1,37 @@
+{
+ "arquivo": "remotion/out/vd058_v2.mp4",
+ "nota": 8.0,
+ "liberado": false,
+ "itens": [
+  {
+   "item": "volume geral",
+   "valor": "-14.4 LUFS (alvo −14)",
+   "ok": true,
+   "obrigatorio": true
+  },
+  {
+   "item": "pico",
+   "valor": "-1.1 dBTP (até −0,5; ideal −1)",
+   "ok": true,
+   "obrigatorio": true
+  },
+  {
+   "item": "música no celular",
+   "valor": "-17 dB contra a voz (bom: -16 a -9)",
+   "ok": false,
+   "obrigatorio": true
+  },
+  {
+   "item": "mixagem aprovada pelo dono",
+   "valor": "som_v2 ligado",
+   "ok": true,
+   "obrigatorio": true
+  },
+  {
+   "item": "palavras entendidas no celular",
+   "valor": "88% (só a voz: 91%)",
+   "ok": true,
+   "obrigatorio": true
+  }
+ ]
+}

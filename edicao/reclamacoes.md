@@ -204,3 +204,9 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Feito:** proposta em `edicao/estetica.md`, ligada por vídeo com `"estetica": "exagero_limpo"` (sem borda escura, cor de assinatura). Nada mudou nos outros vídeos.
 - **Aprovado (dono, 25/12):** "Prefiro o exagero limpo, pode trocar o som dos 7" e "os 7 com exagero limpo também né". Virou trava R25 e os 7 foram refeitos.
 - **Achado no caminho:** a mixagem da ponte só conhecia efeito de cena real; em cena 3D ficava muda. Corrigido (`som_v2.sfx_3d`).
+
+## #55 — 25/12 (dono, amostra vd073_v2): "falta clipes fortes de alto impacto visual e que sigam as características do Abraham… parece um vídeo muito genérico… mas eu quero sim que deixe a legenda branca"
+- **Causa:** troquei som e acabamento e mantive os clipes de banco (gente dormindo). A ficha deu nota 2 para a cena 1 e a prova sem perguntar se a cena ERA forte, só se mostrava o que a voz diz.
+- **Feito:** 16 cenas novas: 7 vídeos virais crus do TikTok (cama queimada, celular na panela, bateria explodindo, celular fumegando) + 3D novo (`TravesseiroToy3D.tsx`, o travesseiro que vira forno). Cada cena leva `_choque` (contraste, contradição ou símbolo).
+- **Regra para não repetir:** clipe de banco com gente fazendo coisa comum não é cena, é enchimento. Na `/clipes`: a cena se entende em 1 s sem som E dá para contar para alguém? Se não, caçar outra ou fazer 3D.
+- **Legenda branca:** aprovada, gravada na BÍBLIA §2.

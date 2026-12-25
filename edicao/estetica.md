@@ -35,5 +35,5 @@ limpa**. O clima diz como o canal FALA; a estética diz como o canal APARECE.
 ## Onde vale
 - **Obrigatória do vd063 em diante** (trava R25: `som_v2` + `visual_v2` + `"estetica": "exagero_limpo"`).
 - Os 7 de janeiro que já estavam agendados com o estilo antigo foram refeitos: vd058, 062, 065, 066, 069, 070 e 073 (pastas `_v2`).
-- A BÍBLIA §2 ainda diz "legenda amarelo ouro": só muda com o "pode" escrito do dono para aquela linha.
+- Legenda branca aprovada pelo dono em 25/12 e gravada na BÍBLIA §2.
 - Escolha feita pela IMAGEM (comparação lado a lado); o dono ainda não tinha ouvido a amostra. O que ele disser do som vai para a ficha.

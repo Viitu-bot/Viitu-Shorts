@@ -41,6 +41,11 @@
    "nota": 2,
    "porque": "frase de boteco: sim · quem recebe: sim",
    "auto": true
+  },
+  "generico": {
+   "nota": 2,
+   "porque": "1 de 12 cenas são banco comum, sem contraste, contradição ou símbolo",
+   "auto": true
   }
  }
 }

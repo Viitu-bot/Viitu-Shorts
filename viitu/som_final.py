@@ -195,7 +195,7 @@ def _camada_dos_estalos(plano: dict, v2: dict, n: int, spf: float, ganho) -> np.
     return x
 
 
-def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa: bool = False) -> dict:
+def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa: bool = False, corr_musica: float = 0.0) -> dict:
     """limpo=True: a RECEITA DOS CANAIS ANALISADOS (logica_editor.md) — trilha constante + whoosh nos cortes + riser/boom
     na virada + ding; sem efeito de ação por cena e sem ambiência (os efeitos escolhidos por CLAP "não encaixavam")."""
     pasta = RAIZ / "projetos" / projeto
@@ -238,7 +238,7 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
         extra_mus = float(json.loads((pasta / "som_ajuste.json").read_text(encoding="utf-8")).get("musica_extra_db", 0))
     except Exception:
         extra_mus = 0.0
-    mus = L["musica"][:n] * para(L["musica"][:n], (v2["musica_alvo_db"] + 1.5) if v2 else MD["musica_fala"] + 6 + extra_mus, fala_m)   # o sidechain tira ~6 dB → trilha em musica_fala (−24) sob a voz
+    mus = L["musica"][:n] * para(L["musica"][:n], (v2["musica_alvo_db"] + 1.5 + corr_musica) if v2 else MD["musica_fala"] + 6 + extra_mus, fala_m)   # o sidechain tira ~6 dB → trilha em musica_fala (−24) sob a voz
     # a música "respira": sobe nas pausas da voz (só com som_ajuste.json {"musica_pausa_extra_db": N}); rampa de 0,15 s para não dar clique
     try:
         ex_p = float(json.loads((pasta / "som_ajuste.json").read_text(encoding="utf-8")).get("musica_pausa_extra_db", 0))
@@ -335,6 +335,16 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
                     "-i", str(st / "efeitos.wav"), "-i", str(st / "ding.wav"), "-i", str(st / "ambiencia.wav"), "-filter_complex", grafo, "-map", "[out]", "-c:a", "pcm_s16le",
                     str(mix), "-map", "[v2]", str(st / "voz_m.wav"), "-map", "[l2]", str(st / "leito_m.wav"),
                     "-map", "[f2]", str(st / "efeitos_m.wav"), "-map", "[am]", str(st / "ambiencia_m.wav")], check=True)
+    # MÚSICA NO CELULAR (25/12, vd058_v2 barrado depois do render com −17 dB): o mesmo nível geral some no celular quando a faixa é
+    # quase só grave. Mede já aqui, na faixa que o celular toca, e regula UMA vez para o nível da ponte aprovada (−14).
+    if v2 and not corr_musica:
+        from viitu.nota_som import musica_no_celular
+        no_cel = musica_no_celular(st)
+        if no_cel is not None and no_cel < -15:
+            corr = round(min(-14 - no_cel, 5), 1)
+            print(f"Música no celular em {no_cel:.0f} dB → regulada +{corr} dB (nível da ponte)")
+            mx.SR = sr_antigo
+            return montar(projeto, limpo, saida, previa, corr)
     medidas = medir(projeto, plano)
     if previa:
         # PRÉVIA ANTES DO RENDER (dono 26/11: "todo o vídeo deve ser revisado antes de renderizado"): o som final inteiro

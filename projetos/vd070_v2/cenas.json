@@ -1,5 +1,5 @@
 {
- "_versao": "v2 25/12: som da ponte + exagero limpo (dono 25/12); cenas, voz e texto iguais aos da v1",
+ "_versao": "v2b 25/12: cenas fortes (régua \"generico\", dono 25/12) + 3D do óleo + legenda branca",
  "formato": "erro_perigo",
  "impacto_em": [
   "Mas dá"
@@ -29,11 +29,13 @@
  },
  "sujeito_real_fonte": "demonstração de bombeiros, vídeo de Pierre Courtejoie, U.S. DoD (domínio público), DVIDS 770021",
  "bruto_livre": [
-  "dvids_770021_bombeiros.mp4"
+  "dvids_770021_bombeiros.mp4",
+  "tiktok_cbsnews_7711845374507453710.mp4",
+  "tiktok_wjhgtv_7711779734979464479.mp4",
+  "tiktok_southbendfire_7710347132577778974.mp4"
  ],
- "sem_3d": "a explicação é mostrada com a demonstração real dos bombeiros (domínio público) e cenas de cozinha",
  "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
- "creditos_descricao": "Demonstração de incêndio: Pierre Courtejoie / U.S. Department of Defense (domínio público, DVIDS 770021; a presença não significa apoio do DoD). Apoio (Pexels): cottonbro studio, ShotPot, Ivan S, Kuiyibo Campos, RDNE Stock project. Apoio (Pixabay): muhammedguv, Martin_Grabo, Coverr-Free-Footage, Life-Of-Vids, Engin_Akyurt. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: NFPA e Cambridge Fire Department. Não carregue a panela; se não apagar, saia e ligue 193.",
+ "creditos_descricao": "Demonstração de incêndio: Pierre Courtejoie / U.S. Department of Defense (domínio público, DVIDS 770021; a presença não significa apoio do DoD). Testes com peru congelado (TikTok): Pickaway County Park District via @cbsnews, Bay County Fire Rescue via @wjhgtv, @southbendfire. Apoio (Pexels): RDNE Stock project, Ivan S, Kuiyibo Campos. Animação 3D: Viitu. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: NFPA e Cambridge Fire Department. Não carregue a panela; se não apagar, saia e ligue 193.",
  "cenas": [
   {
    "em": "Água nesse",
@@ -74,202 +76,225 @@
   },
   {
    "em": "E todo",
-   "clipe": "pixabay_143162.mp4",
-   "inicio": 0.5,
-   "alvo": [
-    0.55,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.14
-   ],
+   "animacao": {
+    "nome": "oleotoy3d",
+    "fase": "corre",
+    "eventos": {
+     "b0": "enche"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_water_jet_splashing_down_into_a_pool.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "water splashing",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "INÍCIO",
-   "_sensacao": "identificação",
-   "_funcao": "a pessoa indo pra pia (o reflexo de todo mundo)",
-   "_enquadramento": "AÇÃO: a pessoa na pia (centro = a pessoa)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual"
-  },
-  {
-   "em": "enche um",
-   "clipe": "pixabay_109879.mp4",
-   "inicio": 4.9,
-   "alvo": [
-    0.35,
-    0.6
-   ],
-   "zoom": [
-    1.05,
-    1.2
-   ],
-   "_parte": "INÍCIO",
-   "_sensacao": "curiosidade",
-   "_funcao": "o copo enchendo na torneira (o jeito errado)",
-   "_enquadramento": "AÇÃO: o copo enchendo (centro = o copo)",
+   "_sensacao": "riso",
+   "_funcao": "3D: a panela pegando fogo e ele correndo desesperado pra encher o copo na pia",
+   "_enquadramento": "AÇÃO: a corrida com o fogo atrás (centro = ele)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/water_drip.mp3",
-     "db": -10,
-     "dur": 1.0,
-     "desc": "pouring water",
-     "em": "enche",
-     "no_clipe": 5.0
-    }
-   ],
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "contraste",
    "marca_erro": "x",
    "marca_em": "copo"
   },
   {
    "em": "A água",
-   "clipe": "pexels_6822617.mp4",
-   "inicio": 10.2,
-   "alvo": [
-    0.5,
-    0.45
-   ],
-   "zoom": [
-    1.22,
-    1.36
-   ],
+   "animacao": {
+    "nome": "oleotoy3d",
+    "fase": "afunda",
+    "eventos": {
+     "b0": "afunda"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/water_splash_body.mp3",
+      "db": -8,
+      "dur": 1.0,
+      "desc": "water splash",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "INÍCIO",
-   "_sensacao": "aflição",
-   "_funcao": "o óleo na panela, o líquido caindo",
-   "_enquadramento": "AÇÃO: o fio caindo no óleo (centro = a panela)",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D: panela de vidro: a água cai no óleo e vai pro fundo como pedra; balão AFUNDA",
+   "_enquadramento": "AÇÃO: a gota azul descendo no óleo (centro = a gota)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
-     "db": -11,
-     "dur": 1.5,
-     "desc": "frying pan sizzling",
-     "em": "A",
-     "no_clipe": 10.4
-    }
-   ],
-   "_sujeito": true
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "simbolo"
   },
   {
-   "em": "afunda",
-   "clipe": "pixabay_7271.mp4",
-   "inicio": 1.0,
-   "alvo": [
-    0.45,
-    0.5
-   ],
-   "zoom": [
-    1.0,
-    1.18
-   ],
+   "em": "e vira vapor",
+   "animacao": {
+    "nome": "oleotoy3d",
+    "fase": "vapor",
+    "eventos": {
+     "b0": "vapor"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3",
+      "db": -8,
+      "dur": 1.0,
+      "desc": "sizzling",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "INÍCIO",
-   "_sensacao": "perigo",
-   "_funcao": "óleo fervendo com força (o que a água vira lá embaixo)",
-   "_enquadramento": "AÇÃO: as bolhas estourando (centro = o óleo)",
+   "_sensacao": "aflição",
+   "_funcao": "3D: no fundo quente a água ferve e vira bolha",
+   "_enquadramento": "AÇÃO: as bolhas nascendo no fundo (centro = o fundo da panela)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
-     "db": -11,
-     "dur": 1.5,
-     "desc": "frying pan sizzling",
-     "em": "afunda",
-     "no_clipe": 1.3
-    }
-   ],
-   "_sujeito": true
+   "_sujeito": true,
+   "_nota": 8,
+   "_choque": "simbolo"
   },
   {
    "em": "O vapor",
-   "clipe": "pixabay_267.mp4",
-   "inicio": 8.0,
-   "alvo": [
-    0.45,
-    0.3
-   ],
-   "zoom": [
-    1.36,
-    1.5
-   ],
+   "animacao": {
+    "nome": "oleotoy3d",
+    "fase": "estufa",
+    "eventos": {
+     "b0": "mil"
+    },
+    "sfx": [
+     {
+      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
+      "db": -10,
+      "dur": 0.6,
+      "desc": "a quick whoosh"
+     },
+     {
+      "arquivo": "biblioteca_sfx/03_foley_textura/gen_can_opening_with_a_loud_pressurized_pop_and_hiss.mp3",
+      "db": -9,
+      "dur": 1.0,
+      "desc": "a can opening with a hiss",
+      "evento": "b0"
+     }
+    ]
+   },
+   "clipe": "base_3d.mp4",
+   "inicio": 0,
+   "manter": true,
    "_parte": "INÍCIO",
-   "_sensacao": "espanto",
-   "_funcao": "o vapor estufando da panela",
-   "_enquadramento": "AÇÃO: a nuvem de vapor subindo (centro = o vapor)",
+   "_sensacao": "susto",
+   "_funcao": "3D: o vapor cresce mil vezes e joga óleo em chamas pra todo lado; ele arregala o olho",
+   "_enquadramento": "AÇÃO: a nuvem estourando a panela (centro = a nuvem)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 10,
+   "_choque": "contradicao"
+  },
+  {
+   "em": "e vira lança-chamas",
+   "clipe": "tiktok_cbsnews_7711845374507453710.mp4",
+   "inicio": 6.05,
+   "alvo": [
+    0.62,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.16
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: a coluna de fogo no teste dos bombeiros com peru congelado (gelo no óleo)",
+   "_enquadramento": "AÇÃO: o lança-chamas (centro = o fogo)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 10,
+   "_choque": "contraste",
+   "suave_ok": "olhado quadro a quadro: clarão do fogo, noite",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
-     "db": -11,
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -7,
      "dur": 1.5,
-     "desc": "frying pan sizzling",
-     "em": "O",
-     "no_clipe": 8.5
+     "desc": "flames igniting",
+     "em": "lança-chamas",
+     "no_clipe": 6.3
     }
    ]
   },
   {
-   "em": "e vira",
-   "clipe": "dvids_770021_bombeiros.mp4",
-   "inicio": 40.0,
+   "em": "Mas dá",
+   "clipe": "tiktok_cbsnews_7711845374507453710.mp4",
+   "inicio": 11.9,
    "alvo": [
-    0.62,
+    0.6,
     0.45
    ],
    "zoom": [
     1.0,
     1.14
    ],
-   "_parte": "INÍCIO",
-   "_sensacao": "susto",
-   "_funcao": "REAL: o lança-chamas de cozinha, outro teste dos bombeiros",
-   "_enquadramento": "AÇÃO: a labareda gigante (centro = o fogo)",
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: a coluna de fogo perdendo força e apagando",
+   "_enquadramento": "AÇÃO: o fogo morrendo (centro = o fogo)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "contraste",
+   "suave_ok": "olhado quadro a quadro: fogo no escuro",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
-     "db": -7,
-     "dur": 1.5,
-     "desc": "fire whoosh flames igniting",
-     "em": "e",
-     "no_clipe": 40.1
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_fire_crackling_and_roaring_inside_a_room.mp3",
+     "db": -10,
+     "dur": 1.3,
+     "desc": "fire crackling",
+     "em": "dá",
+     "no_clipe": 12.1
     }
-   ],
-   "_sujeito": true,
-   "foco": [
-    0.675,
-    0.5
    ]
-  },
-  {
-   "em": "Mas dá",
-   "clipe": "pexels_7653023.mp4",
-   "inicio": 1.0,
-   "alvo": [
-    0.45,
-    0.55
-   ],
-   "zoom": [
-    1.0,
-    1.12
-   ],
-   "_parte": "MEIO",
-   "_sensacao": "alívio",
-   "_funcao": "cozinha calma: existe saída",
-   "_enquadramento": "AÇÃO: a pessoa tranquila no fogão (centro = a pessoa)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual"
   },
   {
    "em": "Desliga",
@@ -289,12 +314,13 @@
    "_enquadramento": "AÇÃO: a mão girando o botão (centro = a mão)",
    "foley": "vento_calmo",
    "som_original": false,
-   "revisao": "manual"
+   "revisao": "manual",
+   "_nota": 7
   },
   {
    "em": "e tampa",
-   "clipe": "tampa_recortada.mp4",
-   "inicio": 0.0,
+   "clipe": "tampa_descendo.mp4",
+   "inicio": 0.1,
    "alvo": [
     0.5,
     0.45
@@ -305,7 +331,7 @@
    ],
    "_parte": "MEIO",
    "_sensacao": "alívio",
-   "_funcao": "a mão com a tampa na panela",
+   "_funcao": "a mão desce a tampa na panela",
    "_enquadramento": "AÇÃO: a tampa e a mão (centro = a tampa)",
    "foley": "vento_calmo",
    "som_original": false,
@@ -322,7 +348,8 @@
    ],
    "marca_erro": "certo",
    "marca_em": "tampa",
-   "_sujeito": true
+   "_sujeito": true,
+   "_nota": 7
   },
   {
    "em": "que sem",
@@ -338,61 +365,69 @@
    ],
    "_parte": "MEIO",
    "_sensacao": "espanto",
-   "_funcao": "a chama abafada some na hora (sem ar o fogo morre)",
+   "_funcao": "o apagador abafa a vela: sem ar o fogo morre",
    "_enquadramento": "AÇÃO: o abafador cobrindo a chama (centro = a chama)",
    "foley": "vento_calmo",
    "som_original": false,
-   "revisao": "manual"
+   "revisao": "manual",
+   "_nota": 8,
+   "_choque": "simbolo"
   },
   {
    "em": "Cabeça",
-   "clipe": "tampada_recortada.mp4",
-   "inicio": 1.0,
+   "clipe": "tiktok_wjhgtv_7711779734979464479.mp4",
+   "inicio": 2.75,
    "alvo": [
-    0.5,
-    0.5
+    0.45,
+    0.3
+   ],
+   "zoom": [
+    1.05,
+    1.22
+   ],
+   "_parte": "CTA",
+   "_sensacao": "riso",
+   "_funcao": "REAL: o bombeiro calmo com o fogo explodindo na frente dele: cabeça fria",
+   "_enquadramento": "AÇÃO: o fogo subindo e ele parado (centro = o fogo)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 10,
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -8,
+     "dur": 1.3,
+     "desc": "flames igniting",
+     "em": "Cabeça",
+     "no_clipe": 2.9
+    }
+   ]
+  },
+  {
+   "em": "igual",
+   "clipe": "tiktok_southbendfire_7710347132577778974.mp4",
+   "inicio": 8.6,
+   "alvo": [
+    0.4,
+    0.45
    ],
    "zoom": [
     1.05,
     1.2
    ],
    "_parte": "CTA",
-   "_sensacao": "alívio",
-   "_funcao": "panela tampada, tudo sob controle",
-   "_enquadramento": "AÇÃO: a tampa suada (centro = a tampa)",
+   "_sensacao": "simpatia",
+   "_funcao": "REAL: o bombeiro parado do lado da panela, o cara de cabeça fria",
+   "_enquadramento": "AÇÃO: o bombeiro de braço cruzado (centro = o bombeiro)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
-     "db": -11,
-     "dur": 1.5,
-     "desc": "frying pan sizzling",
-     "em": "Cabeça",
-     "no_clipe": 1.2
-    }
-   ]
-  },
-  {
-   "em": "igual",
-   "clipe": "pixabay_38538.mp4",
-   "inicio": 6.0,
-   "alvo": [
-    0.5,
-    0.55
-   ],
-   "zoom": [
-    1.0,
-    1.14
-   ],
-   "_parte": "CTA",
-   "_sensacao": "identificação",
-   "_funcao": "REAL (prova na tela): a panela coberta com o vapor preso",
-   "_enquadramento": "AÇÃO: a panela coberta (centro = a panela)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual"
+   "_sujeito": true,
+   "_nota": 7,
+   "_choque": "contraste"
   },
   {
    "em": "Se não",
@@ -427,7 +462,9 @@
    "foco": [
     0.354,
     0.5
-   ]
+   ],
+   "_nota": 8,
+   "_choque": "contraste"
   }
  ],
  "visual_v2": true,
@@ -435,16 +472,20 @@
  "som_v2": {
   "musica_alvo_db": -11,
   "whoosh_em": [
-   "A água",
+   "A água é",
    "Mas dá",
    "Cabeça fria"
   ],
   "sfx_passa_baixa": 6500,
   "sfx_manter": [
-   "flames_igniting@1,7",
-   "metal_pans@10"
+   "flames_igniting@1,6,11",
+   "water_splash_body",
+   "metal_pans"
   ],
-  "sfx_3d": [],
+  "sfx_3d": [
+   "afunda:b0",
+   "estufa:b0"
+  ],
   "sfx_db": 1,
   "transicao": {
    "sons": [
@@ -454,5 +495,19 @@
    "repete": 3,
    "db": -11
   }
+ },
+ "baloes": [
+  {
+   "tipo": "fato",
+   "em": "lança-chamas",
+   "dur": 1.5,
+   "data": "PERU CONGELADO",
+   "titulo": "GELO NO ÓLEO",
+   "y": 1290,
+   "legenda_y": 620
+  }
+ ],
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: vários brutos virais crus do TikTok, transformados; letra cortada; áudio original desligado; crédito na descrição"
  }
 }

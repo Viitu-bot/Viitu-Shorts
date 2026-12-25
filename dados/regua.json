@@ -115,6 +115,15 @@
    "medido": null
   },
   {
+   "id": "generico",
+   "etapa": "cenas",
+   "pergunta": "As cenas são fortes, e não banco de imagem comum? (banco sem contraste, contradição ou símbolo: até 25% = bom, mais da metade = barra)",
+   "certeza": "APOSTA",
+   "base": "Dono 25/12 sobre o celular na cama (13 de 14 cenas de banco): \"parece um vídeo muito genérico\". A ponte, que ele aprovou, tem 40%. Falta provar com views.",
+   "trava": true,
+   "medido": null
+  },
+  {
    "id": "cenas3d",
    "etapa": "cenas",
    "pergunta": "No máximo 30% das cenas em 3D? (máquina grande pode mais)",

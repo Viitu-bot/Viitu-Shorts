@@ -3,16 +3,16 @@
  "aberta_em": "2026-12-25",
  "respostas": {
   "gente": {
-   "nota": 1,
-   "porque": "bombeiro no teste e mãos na cozinha; não é história de pessoa"
+   "nota": 2,
+   "porque": "ele corre desesperado com o copo e toma o susto; bombeiros calmos na frente do fogo"
   },
   "resposta_tarde": {
    "nota": 1,
    "porque": "o motivo sai aos 6 s de 23, no limite; a solução vem aos 13 s"
   },
   "rever": {
-   "nota": 1,
-   "porque": "a bola de fogo volta no fim"
+   "nota": 2,
+   "porque": "a gota afundando e a nuvem estourando a panela passam rápido, e a bola de fogo volta no fim"
   },
   "cena1": {
    "nota": 2,
@@ -20,7 +20,7 @@
   },
   "imagem_prova": {
    "nota": 2,
-   "porque": "13 de 14 cenas mostram o que a voz diz"
+   "porque": "13 de 13 cenas mostram o que a voz diz; a explicação virou 3D com panela de vidro"
   },
   "duracao": {
    "nota": 1,
@@ -28,8 +28,8 @@
    "auto": true
   },
   "cenas3d": {
-   "nota": 2,
-   "porque": "0% das cenas em 3D",
+   "nota": 1,
+   "porque": "31% das cenas em 3D",
    "auto": true
   },
   "estetica": {
@@ -40,6 +40,11 @@
   "mandar": {
    "nota": 2,
    "porque": "frase de boteco: sim · quem recebe: sim",
+   "auto": true
+  },
+  "generico": {
+   "nota": 2,
+   "porque": "1 de 13 cenas são banco comum, sem contraste, contradição ou símbolo",
    "auto": true
   }
  }

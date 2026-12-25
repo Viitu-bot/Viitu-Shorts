@@ -29,7 +29,7 @@
   },
   "cenas3d": {
    "nota": 2,
-   "porque": "0% das cenas em 3D",
+   "porque": "12% das cenas em 3D",
    "auto": true
   },
   "estetica": {
@@ -46,6 +46,18 @@
    "nota": 2,
    "porque": "nota de som 10.0",
    "auto": true
+  },
+  "generico": {
+   "nota": 2,
+   "porque": "1 de 16 cenas são banco comum, sem contraste, contradição ou símbolo",
+   "auto": true
   }
- }
+ },
+ "ouvido_do_dono": [
+  {
+   "em": "2026-12-25",
+   "veredito": "reclamou",
+   "disse": "falta clipes fortes de alto impacto visual… parece um vídeo muito genérico, mas quero sim a legenda branca"
+  }
+ ]
 }

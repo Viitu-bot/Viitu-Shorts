@@ -131,6 +131,11 @@ def automatico(p: str) -> dict:
     if cenas:
         t = round(100 * sum(1 for c in cenas if c.get("animacao")) / len(cenas))
         r["cenas3d"] = (2 if t <= 30 else 1 if t <= 50 else 0, f"{t}% das cenas em 3D")
+        # CENA GENÉRICA (dono 25/12, #55): clipe de banco que não traz contraste, contradição nem símbolo ("_choque") é enchimento
+        banco = [c for c in cenas if str(c.get("clipe", "")).startswith(("pexels_", "pixabay_")) and not c.get("animacao")]
+        g = sum(1 for c in banco if not c.get("_choque"))
+        q = 100 * g / len(cenas)
+        r["generico"] = (2 if q <= 25 else 1 if q <= 50 else 0, f"{g} de {len(cenas)} cenas são banco comum, sem contraste, contradição ou símbolo")
         r["estetica"] = (2, "exagero limpo ligado") if cfg.get("estetica") == "exagero_limpo" else (0, "visual antigo, com borda escura")
     rot = pasta / "roteiro.md"
     if rot.exists():

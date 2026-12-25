@@ -4,6 +4,10 @@ description: Escolhe e baixa os VÍDEOS que representam cada frase do roteiro do
 ---
 
 > **RÉGUA (25/12):** responder na ficha `imagem_prova` com a conta: quantas cenas mostram EXATAMENTE o que a voz diz, de quantas.
+> **NADA GENÉRICO (dono 25/12, #55 — a régua barra em `generico`):** clipe de banco com gente fazendo coisa comum (dormindo, mexendo no celular, andando) é enchimento.
+> Cada cena leva `_choque`: `contraste` (fofo + perigo, calmo + desastre), `contradicao` (o celular cozinhando na panela) ou `simbolo` (a bola em brasa no lugar do calor).
+> Teste: entende em 1 s sem som E dá vontade de contar para alguém? Se não: caçar flagrante real (TikTok viral cru, `viitu.cacar`) ou fazer 3D da comparação falada.
+> Só marcar `_choque` quando for verdade: a marca é o que libera o clipe.
 
 # /clipes: escolher cenas como um editor
 

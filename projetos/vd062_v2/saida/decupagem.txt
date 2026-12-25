@@ -1,0 +1,40 @@
+# Decupagem vd062_v2 — formato recorde_historia — música misterio/subida_2.mp3
+1. 0.0-1.0s [GANCHO] "Esse" — nagasaki_burst_limpo.mp4 @36.5s — REAL (gancho): o cogumelo de Nagasaki, filmado em 1945 — sons: ['explosao_abafada.mp3 @36.55s']
+2. 1.0-2.6s [GANCHO] "duas" — 3D yamaguchitoy3d — 3D: o Yamaguchi (personagem do canal) assustado entre duas nuvens de cogumelo; balão 2 BOMBAS! — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/explosao_abafada.mp3']
+3. 2.6-5.3s [GANCHO] "Raio" — 3D yamaguchitoy3d — 3D: raio cai duas vezes do lado dele, ele pula; balão 2x! — sons: ['biblioteca_sfx/03_foley_textura/gen_deep_distant_thunder_rumble_rolling.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_sharp_close_lightning_strike_thunder_crack.mp3', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3']
+4. 5.3-8.0s [INÍCIO] "Ele" — 3D yamaguchitoy3d — 3D: andando de maleta numa rua de Hiroshima; clarão branco no 'clarão' — sons: ['biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3', 'biblioteca_sfx/03_foley_textura/explosao_abafada.mp3']
+5. 8.0-9.9s [MEIO] "Todo" — 3D yamaguchitoy3d — 3D: com faixas, caminhando devagar pra casa; balão PRA CASA — sons: ['biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg']
+6. 9.9-11.8s [MEIO] "Só" — 3D yamaguchitoy3d — 3D: chega em casa e a placa diz NAGASAKI; mãos no rosto — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3']
+7. 11.8-14.4s [MEIO] "Três" — 3D yamaguchitoy3d — 3D: no escritório (9 de agosto) ele explica e o chefe aponta a cabeça: MALUCO! — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg']
+8. 14.4-16.0s [PAYOFF] "quando a" — 3D yamaguchitoy3d — 3D: a janela fica branca, os dois viram (ÁPICE VISÍVEL: sim) — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_deep_distant_thunder_rumble_rolling.mp3']
+9. 16.0-19.0s [PAYOFF] "Sobreviveu" — 3D yamaguchitoy3d — 3D: velhinho de 93 anos sorrindo sob a cerejeira; contador até 93 — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3']
+10. 19.0-21.8s [CTA] "Sorte" — 3D yamaguchitoy3d — 3D: o velhinho aponta pra quem assiste, trevos caindo; SORTE! → VOCÊ! — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3']
+11. 21.8-23.8s [FINAL] "Se não" — 3D yamaguchitoy3d — 3D: antes de tudo — de costas na rua, ele se vira pra câmera (emenda no gancho) — sons: ['biblioteca_sfx/03_foley_textura/gen_footsteps_walking_on_gravel_between_railway_tracks.mp3', 'biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3']
+
+## OUVIDO (earshot)
+⚠️ cena 1: explosao_abafada.mp3 — pedido "muffled explosion boom" → plausible (z 2.7); soa como: an explosion, a deep cinematic boom
+✅ cena 2: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+⚠️ cena 2: explosao_abafada.mp3 — pedido "muffled explosion boom" → plausible (z 2.7); soa como: an explosion, a deep cinematic boom
+✅ cena 3: gen_deep_distant_thunder_rumble_rolling.mp3 — pedido "a deep cinematic boom" → strong (z 3.1)
+✅ cena 3: gen_a_sharp_close_lightning_strike_thunder_crack.mp3 — pedido "lightning strike thunder crack" → strong (z 4.4)
+✅ cena 3: gen_a_sharp_close_lightning_strike_thunder_crack.mp3 — pedido "lightning strike thunder crack" → strong (z 4.4)
+⚠️ cena 3: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
+✅ cena 4: gen_footsteps_walking_on_gravel_between_railway_tracks.mp3 — pedido "footsteps on gravel" → strong (z 4.9)
+⚠️ cena 4: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
+⚠️ cena 4: explosao_abafada.mp3 — pedido "muffled explosion boom" → plausible (z 2.7); soa como: an explosion, a deep cinematic boom
+✅ cena 5: gen_footsteps_walking_on_gravel_between_railway_tracks.mp3 — pedido "footsteps on gravel" → strong (z 4.9)
+✅ cena 5: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 6: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 6: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
+✅ cena 7: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 7: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 8: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 8: gen_deep_distant_thunder_rumble_rolling.mp3 — pedido "a deep cinematic boom" → strong (z 3.1)
+✅ cena 9: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+⚠️ cena 9: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
+✅ cena 10: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ cena 10: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 10: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
+✅ cena 11: gen_footsteps_walking_on_gravel_between_railway_tracks.mp3 — pedido "footsteps on gravel" → strong (z 4.9)
+✅ cena 11: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

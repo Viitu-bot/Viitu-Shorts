@@ -1,27 +1,33 @@
 # Decupagem vd073_v2 — formato erro_perigo — música misterio/subida_2.mp3
-1. 0.0-2.6s [GANCHO] "Seu travesseiro" — dvids_992138_cor.mp4 @102.3s — REAL (gancho): o celular soltando fumaça de verdade — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @102.5s']
-2. 2.6-4.2s [INÍCIO] "E muita" — pexels_7489506.mp4 @1.0s — gente dormindo com o celular colado no rosto — sons: []
-3. 4.2-5.6s [INÍCIO] "com a" — pexels_10473647.mp4 @0.5s — o celular enfiado debaixo do travesseiro — sons: ['gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 @0.7s']
-4. 5.6-7.4s [INÍCIO] "Carregando" — pexels_4820379.mp4 @1.2s — o celular no carregador, esquentando — sons: ['gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 @1.5s']
-5. 7.4-9.2s [INÍCIO] "e o" — pexels_7986973.mp4 @0.5s — o cobertor em volta do celular — sons: ['gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 @0.9s']
-6. 9.2-10.6s [INÍCIO] "Vira um" — pexels_7986972.mp4 @0.5s — o forninho de pano: tudo fechado lá dentro — sons: ['gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 @0.7s']
-7. 10.6-11.8s [MEIO] "Mas tem" — dvids_992138_cor.mp4 @105.0s — REAL: a fumaça estourando do celular — sons: ['gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 @105.1s']
-8. 11.8-14.2s [MEIO] "bateria quente" — dvids_992138_cor.mp4 @108.0s — REAL: a bateria pegando fogo sozinha — sons: ['gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 @108.2s']
-9. 14.2-15.3s [MEIO] "Os bombeiros" — dvids_992138_cor.mp4 @118.5s — REAL: a mão do bombeiro com a luva — sons: []
-10. 15.3-16.9s [MEIO] "carrega em" — pexels_5083547.mp4 @6.0s — o jeito certo: celular na mesa — sons: ['gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 @6.5s']
-11. 16.9-17.8s [MEIO] "longe da" — pexels_7593905.mp4 @7.5s — o celular longe, no criado-mudo — sons: []
-12. 17.8-19.0s [CTA] "E o" — pexels_6961733.mp4 @4.0s — quem assiste na cama, com o celular — sons: []
-13. 19.0-20.3s [CTA] "na cama" — pexels_8946457.mp4 @0.0s — o celular largado em cima da cama (a pergunta: cama ou mesa?) — sons: []
-14. 20.3-21.6s [FINAL] "Comenta" — dvids_992138_cor.mp4 @98.5s — loop: o bombeiro cutuca o celular, e ele vai soltar fumaça — sons: ['gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 @98.8s']
+1. 0.0-1.2s [GANCHO] "Seu travesseiro" — tiktok_thedaily65_7635687104 @0.0s — REAL (gancho): o celular torrado no meio da cama queimada (ÁPICE VISÍVEL: sim) — sons: []
+2. 1.2-2.6s [GANCHO] "cozinhar" — tiktok_anna.ullmann.on.ig_77 @0.3s — REAL: o celular caindo dentro do caldo fervendo, literalmente cozinhando — sons: ['water_splash_body.mp3 @0.95s']
+3. 2.6-4.2s [INÍCIO] "E muita" — tiktok_ayoomikeyy_7698906302 @0.0s — REAL: o cara apagado, com o celular colado na cara — sons: []
+4. 4.2-5.6s [INÍCIO] "com a" — tiktok_dailymail_74003364716 @0.55s — REAL: o cachorro deitado no colchão com a cabeça em cima de um power bank — sons: ['gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 @0.8s']
+5. 5.6-6.3s [INÍCIO] "Carregando" — tiktok_blaze.rhcb_7696963413 @0.55s — REAL: a bola em brasa pousa na tela do celular (símbolo do calor) — sons: ['gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3 @0.75s']
+6. 6.3-9.2s [INÍCIO] "a bateria" — 3D travesseirotoy3d — 3D: por dentro do travesseiro: o celular em brasa e o calor batendo no pano e voltando; balão CALOR PRESO — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3']
+7. 9.2-10.6s [INÍCIO] "Vira um" — 3D travesseirotoy3d — 3D: o travesseiro vira forno de verdade, a porta abre com fogo e ele arregala o olho — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3']
+8. 10.6-11.8s [MEIO] "Mas tem" — tiktok_dailymail_explosao.mp @0.05s — REAL: a bateria explode em cima do colchão — sons: ['explosao_abafada.mp3 @0.35s']
+9. 11.8-12.9s [MEIO] "bateria quente" — tiktok_nic0lemaxwell_7709052 @0.0s — REAL: a bateria estufada abrindo o celular ao meio — sons: ['gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 @0.3s']
+10. 12.9-14.2s [MEIO] "pega fogo" — tiktok_melissa.starr_7691753 @0.55s — REAL: o celular fumegando sozinho no chão da academia — sons: ['gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 @0.7s']
+11. 14.2-15.3s [MEIO] "Os bombeiros" — tiktok_dailymail_olhando.mp4 @0.0s — REAL: os dois cachorros parados olhando o colchão pegar fogo — sons: ['gen_fire_crackling_and_roaring_inside_a_room.mp3 @0.3s']
+12. 15.3-16.9s [MEIO] "carrega em" — pexels_4820379.mp4 @1.35s — REAL: a mão pluga o celular em cima da mesa de madeira, o jeito certo — sons: ['gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 @1.6s']
+13. 16.9-17.8s [MEIO] "longe da" — tiktok_thedaily65_7635687104 @5.75s — REAL: o buraco no colchão, com o cabo do carregador do lado — sons: []
+14. 17.8-19.0s [CTA] "E o" — tiktok_ayoomikeyy_7698906302 @2.5s — REAL: ele acorda no susto e olha pro celular — sons: []
+15. 19.0-20.3s [CTA] "na cama" — cama_ou_mesa.mp4 @0.0s — REAL: em cima o colchão pegando fogo, embaixo o celular quieto na mesa — sons: ['gen_fire_crackling_and_roaring_inside_a_room.mp3 @0.3s']
+16. 20.3-21.6s [FINAL] "Comenta" — tiktok_thedaily65_7635687104 @8.75s — REAL (loop): a mão mostrando o celular derretido; emenda na cama queimada do gancho — sons: []
 
 ## OUVIDO (earshot)
-✅ cena 1: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
-⚠️ cena 3: gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 — pedido "fabric rubbing" → plausible (z 3.0); soa como: scissors cutting, a small animal running through grass
-⚠️ cena 4: gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 — pedido "a single keyboard key press" → plausible (z 3.0); soa como: a single mechanical keyboard key press, a spacebar press
-⚠️ cena 5: gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 — pedido "fabric rubbing" → plausible (z 3.0); soa como: scissors cutting, a small animal running through grass
-⚠️ cena 6: gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 — pedido "fabric rubbing" → plausible (z 3.0); soa como: scissors cutting, a small animal running through grass
-✅ cena 7: gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 — pedido "air hissing leaking" → strong (z 4.5)
-✅ cena 8: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "fire whoosh flames igniting" → strong (z 5.8)
-⚠️ cena 10: gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 — pedido "a single keyboard key press" → plausible (z 3.0); soa como: a single mechanical keyboard key press, a spacebar press
-⚠️ cena 14: gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 — pedido "a single keyboard key press" → plausible (z 3.0); soa como: a single mechanical keyboard key press, a spacebar press
+✅ cena 2: water_splash_body.mp3 — pedido "water splash" → strong (z 4.0)
+⚠️ cena 4: gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 — pedido "fabric rubbing" → plausible (z 3.0); soa como: scissors cutting, a small animal running through grass
+⚠️ cena 5: gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3 — pedido "sizzling" → plausible (z 2.6); soa como: a spray can hissing, crisp hi-hats
+✅ cena 6: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+⚠️ cena 6: gen_heated_metal_press_sizzling_soft_hiss_of_hot_rubbe.mp3 — pedido "sizzling" → plausible (z 2.6); soa como: a spray can hissing, crisp hi-hats
+✅ cena 7: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
+✅ cena 7: gen_flames_igniting_with_a_sudden_fire_whoosh.mp3 — pedido "flames igniting" → strong (z 4.8)
+✅ cena 8: explosao_abafada.mp3 — pedido "explosion" → strong (z 5.3)
+⚠️ cena 9: gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3 — pedido "fabric rubbing" → plausible (z 3.0); soa como: scissors cutting, a small animal running through grass
+✅ cena 10: gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3 — pedido "air hissing leaking" → strong (z 4.5)
+✅ cena 11: gen_fire_crackling_and_roaring_inside_a_room.mp3 — pedido "fire crackling" → strong (z 4.5)
+⚠️ cena 12: gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 — pedido "a single keyboard key press" → plausible (z 3.0); soa como: a single mechanical keyboard key press, a spacebar press
+✅ cena 15: gen_fire_crackling_and_roaring_inside_a_room.mp3 — pedido "fire crackling" → strong (z 4.5)
 ✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)
