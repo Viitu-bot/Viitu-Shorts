@@ -6,10 +6,10 @@
 5. 10.9-13.8s [MEIO] "Mas puxar" — 3D cordatoy3d — 3D: o de preto escorrega para a beirada — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3']
 6. 13.8-15.4s [PAYOFF] "Depois" — 3D cordatoy3d — 3D: o relógio girando e o contador de minutos — sons: ['biblioteca_sfx/03_foley_textura/tick.mp3', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3']
 7. 15.4-16.2s [PAYOFF] "ele cortou" — 3D cordatoy3d — 3D: close da lâmina e a corda arrebentando — sons: ['biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg', 'biblioteca_sfx/03_foley_textura/gen_an_axe_chopping_through_a_thick_rope.mp3']
-8. 16.2-17.5s [PAYOFF] "O outro" — 3D cordatoy3d — 3D: cai no fundo da fenda de gelo — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3']
-9. 17.5-19.8s [PAYOFF] "e se" — 3D cordatoy3d — 3D: se arrasta até a barraca, DIA 1, 2, 3 — sons: ['biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3']
-10. 19.8-21.2s [PAYOFF] "E defendeu" — 3D cordatoy3d — 3D: os dois juntos, tapinha no ombro: FEZ CERTO! — sons: ['biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3']
-11. 21.2-22.9s [CTA] "Você cortava" — 3D cordatoy3d — 3D: corda na mão olhando pra câmera: CORTA? SEGURA? — sons: ['biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3', 'biblioteca_sfx/03_foley_textura/gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3', 'biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3']
+8. 16.2-17.5s [PAYOFF] "O outro" — tiktok_miroslav_fenda.mp4 @0.0s — REAL: em primeira pessoa, escorrega da beira pra dentro da fenda de gelo e a neve estoura na cara — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @0.95s']
+9. 17.5-19.8s [PAYOFF] "e se" — pexels_40978371.mp4 @0.2s — REAL: caído na neve, a mão com luva vem até a câmera — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @0.3s']
+10. 19.8-21.2s [PAYOFF] "E defendeu" — pexels_32142742.mp4 @0.3s — REAL: dois alpinistas na neve, presos na mesma corda — sons: ['whoosh_grave.mp3 @0.3s']
+11. 21.2-22.9s [CTA] "Você cortava" — tiktok_miroslav_corda.mp4 @0.0s — REAL: de dentro da fenda, a corda vermelha esticada até o céu — sons: ['gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 @0.1s']
 12. 22.9-23.8s [FINAL] "lembrando" — pexels_29904835.mp4 @25.0s — loop: escaladores pequenos num paredão dos Andes, emenda no gancho — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @25.1s']
 
 ## OUVIDO (earshot)
@@ -29,14 +29,9 @@
 ⚠️ cena 6: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
 ✅ cena 7: cc0_whoosh_fs-683101-quick-woosh.ogg — pedido "a quick whoosh" → strong (z 3.2)
 ⚠️ cena 7: gen_an_axe_chopping_through_a_thick_rope.mp3 — pedido "an axe chopping a rope" → plausible (z 2.6); soa como: a small object dropping on a table, a punchy impact hit
-✅ cena 8: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
 ⚠️ cena 8: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
 ✅ cena 9: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "a strong gust of wind" → strong (z 5.1)
-⚠️ cena 9: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
 ✅ cena 10: whoosh_grave.mp3 — pedido "a deep whoosh" → strong (z 3.6)
-⚠️ cena 10: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
 ⚠️ cena 11: gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 — pedido "a thick rope pulled tight" → plausible (z 2.7); soa como: a rubber stretch, a zipper
-✅ cena 11: gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3 — pedido "scissors cutting" → strong (z 3.2)
-⚠️ cena 11: gen_single_crystal_glass_ting_bright_and_clear.mp3 — pedido "a bright glass ting" → plausible (z 2.7); soa como: a triangle hit, a glass ting
 ✅ cena 12: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "a strong gust of wind" → strong (z 5.1)
 ✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

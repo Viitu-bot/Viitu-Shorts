@@ -11,8 +11,8 @@
    "porque": "a segunda cidade só aparece aos 11 s de 24"
   },
   "rever": {
-   "nota": 1,
-   "porque": "a janela ficando branca é o detalhe que pede para ver de novo"
+   "nota": 2,
+   "porque": "a janela explodindo e a casa se desfazendo pedem para ver de novo"
   },
   "cena1": {
    "nota": 1,
@@ -20,7 +20,7 @@
   },
   "imagem_prova": {
    "nota": 2,
-   "porque": "11 de 11 cenas mostram o que a voz diz"
+   "porque": "as 13 cenas mostram o que a voz diz; a janela fica branca de verdade"
   },
   "duracao": {
    "nota": 1,
@@ -28,8 +28,8 @@
    "auto": true
   },
   "cenas3d": {
-   "nota": 0,
-   "porque": "91% das cenas em 3D",
+   "nota": 1,
+   "porque": "46% das cenas em 3D",
    "auto": true
   },
   "estetica": {
@@ -44,7 +44,7 @@
   },
   "generico": {
    "nota": 2,
-   "porque": "0 de 11 cenas são banco comum, sem contraste, contradição ou símbolo",
+   "porque": "0 de 13 cenas são banco comum, sem contraste, contradição ou símbolo",
    "auto": true
   },
   "som": {

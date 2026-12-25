@@ -20,7 +20,7 @@
   },
   "imagem_prova": {
    "nota": 2,
-   "porque": "11 de 12 cenas mostram o que a voz diz"
+   "porque": "as 12 cenas mostram o que a voz diz; o fim é imagem real"
   },
   "duracao": {
    "nota": 1,
@@ -29,7 +29,7 @@
   },
   "cenas3d": {
    "nota": 0,
-   "porque": "92% das cenas em 3D",
+   "porque": "58% das cenas em 3D",
    "auto": true
   },
   "estetica": {
