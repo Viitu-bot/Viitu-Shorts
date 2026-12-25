@@ -3,24 +3,24 @@
  "aberta_em": "2026-12-25",
  "respostas": {
   "gente": {
-   "nota": 1,
-   "porque": "vizinha gritando em 3D e bombeiros; não é história de pessoa"
+   "nota": 2,
+   "porque": "bombeira tampando o fogo, entregador escapando da explosão e o homem na cozinha da escola"
   },
   "resposta_tarde": {
    "nota": 1,
    "porque": "o motivo sai aos 7 s de 23, no limite, e o 'mas tem um porém' vem aos 13 s"
   },
   "rever": {
-   "nota": 1,
-   "porque": "a cozinha explodindo é a virada"
+   "nota": 2,
+   "porque": "o balde apagando a labareda e o botijão inteiro depois da explosão passam rápido; o fim (balde) emenda na labareda"
   },
   "cena1": {
    "nota": 2,
-   "porque": "jato de fogo de verdade no primeiro quadro"
+   "porque": "labareda enorme saindo da boca de um botijão de verdade, no primeiro quadro; entende sem som"
   },
   "imagem_prova": {
    "nota": 2,
-   "porque": "9 de 10 cenas mostram o que a voz diz"
+   "porque": "12 de 12: botijão em chamas, balde, gás explodindo com o botijão inteiro no chão, cozinha pegando fogo, dentro e fora de casa"
   },
   "duracao": {
    "nota": 1,
@@ -29,7 +29,7 @@
   },
   "cenas3d": {
    "nota": 1,
-   "porque": "50% das cenas em 3D",
+   "porque": "33% das cenas em 3D",
    "auto": true
   },
   "estetica": {
@@ -44,7 +44,7 @@
   },
   "generico": {
    "nota": 2,
-   "porque": "2 de 10 cenas são banco comum, sem contraste, contradição ou símbolo",
+   "porque": "0 de 12 cenas são banco comum, sem contraste, contradição ou símbolo",
    "auto": true
   }
  }

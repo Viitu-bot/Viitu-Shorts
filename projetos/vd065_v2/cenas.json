@@ -1,5 +1,5 @@
 {
- "_versao": "v2 25/12: som da ponte + exagero limpo (dono 25/12); cenas, voz e texto iguais aos da v1",
+ "_versao": "v3 25/12: cenas reais de botijão (dono: \"falta clipes fortes de alto impacto visual\"); voz e texto iguais",
  "formato": "erro_perigo",
  "impacto_em": [
   "Mas tem"
@@ -27,32 +27,37 @@
   "nome": "o botijão de gás",
   "tipo": "coisa"
  },
- "sujeito_real_fonte": "fogo de propano real: Senior Airman Ethan Sherwood, U.S. Air Force, DVIDS 872872 (domínio público)",
+ "sujeito_real_fonte": "botijão em chamas em treino de bombeiros (@bakrich.monger), cozinha de escola em Minas (@opovoonline), entrega na Índia (@revista_veja), dentro × fora (@corpodebombeiros_rj)",
  "bruto_livre": [
-  "dvids_872872.mp4"
+  "dvids_872872.mp4",
+  "tiktok_bakrich_botijao.mp4",
+  "tiktok_opovo_cozinha.mp4",
+  "tiktok_veja_india.mp4"
  ],
  "revisao_pt_ok": "revisor de português (Gemini) 24/12: 0 graves",
- "creditos_descricao": "Fogo de gás real: Senior Airman Ethan Sherwood, 17th Training Wing, U.S. Air Force / DVIDS 872872 (domínio público; a presença não significa apoio do DoD). Apoio (Pexels): MART PRODUCTION, Okan DEMİRCAN. Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: Sindigás e Corpo de Bombeiros de MG.",
+ "creditos_descricao": "Imagens (TikTok): botijão em chamas no treino, @bakrich.monger · cozinha de escola em Carmo do Rio Claro (MG), @opovoonline / PortalOndaSul · entrega na Índia, câmera de segurança via @revista_veja · botijão dentro e fora de casa, Corpo de Bombeiros RJ, @corpodebombeiros_rj. Bombeiros com mangueira: Senior Airman Ethan Sherwood, U.S. Air Force / DVIDS 872872 (domínio público; a presença não significa apoio do DoD). Animação 3D própria (boneco do canal). Modelo 3D (CC BY): \"Mini Chibi Kid\" by joaobaltieri. Música: mistério, ElevenLabs. Sons: ElevenLabs. Fatos: Sindigás e Corpo de Bombeiros de MG.",
  "cenas": [
   {
    "em": "Botijão pegando",
-   "clipe": "dvids_872872.mp4",
-   "inicio": 20.3,
+   "clipe": "tiktok_bakrich_botijao.mp4",
+   "inicio": 3.3,
    "alvo": [
     0.5,
-    0.42
+    0.55
    ],
    "zoom": [
-    1.2,
-    1.45
+    1.0,
+    1.16
    ],
    "_parte": "GANCHO",
    "_sensacao": "susto",
-   "_funcao": "REAL (gancho): fogo de gás rugindo num treino de bombeiros",
-   "_enquadramento": "AÇÃO: a labareda (centro = o fogo)",
+   "_funcao": "REAL (gancho): labareda enorme saindo da boca do botijão",
+   "_enquadramento": "AÇÃO: a labareda e o botijão (centro = o botijão)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
@@ -60,51 +65,36 @@
      "dur": 1.2,
      "desc": "fire whoosh flames igniting",
      "em": "Botijão",
-     "no_clipe": 20.5
+     "no_clipe": 3.4
     }
    ],
-   "foco": [
-    0.09,
-    0.5
-   ],
-   "_nota": 9,
-   "_choque": "contraste"
+   "_choque": "contraste",
+   "suave_ok": "vídeo cru de celular ou câmera de segurança; olhado quadro a quadro"
   },
   {
    "em": "quase",
-   "animacao": {
-    "nome": "botijaotoy3d",
-    "fase": "gancho",
-    "eventos": {
-     "b1": "nunca"
-    },
-    "sfx": [
-     {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-      "db": -9,
-      "dur": 0.7,
-      "desc": "a deep whoosh"
-     },
-     {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
-      "db": -9,
-      "dur": 0.6,
-      "desc": "a quick whoosh",
-      "evento": "b1"
-     }
-    ]
-   },
-   "clipe": "base_3d.mp4",
-   "inicio": 0,
-   "manter": true,
+   "clipe": "tiktok_bakrich_botijao.mp4",
+   "inicio": 8.3,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
    "_parte": "GANCHO",
    "_sensacao": "espanto",
-   "_funcao": "3D: o botijão cuspindo fogo e o cara pulando pra trás; balão NÃO EXPLODE!",
-   "_enquadramento": "AÇÃO: o botijão em chamas (centro = o botijão)",
+   "_funcao": "REAL: a bombeira simplesmente tampa a labareda com um balde",
+   "_enquadramento": "AÇÃO: o balde descendo no fogo (centro = o balde)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "contradicao",
+   "suave_ok": "vídeo cru de celular ou câmera de segurança; olhado quadro a quadro",
+   "legenda_y": 1500
   },
   {
    "em": "A chama",
@@ -267,9 +257,7 @@
     "nome": "botijaotoy3d",
     "fase": "cozinha",
     "eventos": {
-     "c2": "quem",
-     "b1": "explode",
-     "b2": "cozinha"
+     "c2": "porém:"
     },
     "sfx": [
      {
@@ -284,20 +272,6 @@
       "dur": 0.7,
       "desc": "a deep whoosh",
       "evento": "c2"
-     },
-     {
-      "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
-      "db": -9,
-      "dur": 1.4,
-      "desc": "muffled explosion boom",
-      "evento": "b1"
-     },
-     {
-      "arquivo": "biblioteca_sfx/02_transicoes_sutis/cc0_whoosh_fs-683101-quick-woosh.ogg",
-      "db": -9,
-      "dur": 0.6,
-      "desc": "a quick whoosh",
-      "evento": "b2"
      }
     ]
    },
@@ -305,17 +279,120 @@
    "inicio": 0,
    "manter": true,
    "_parte": "MEIO",
-   "_sensacao": "perigo",
-   "_funcao": "3D: a cozinha enche de gás e é ELA que explode",
+   "_sensacao": "curiosidade",
+   "_funcao": "3D: a cozinha enchendo de gás, quietinha",
    "_enquadramento": "AÇÃO: a cozinha cheia de gás (centro = a cozinha)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "acao_continua": "a nuvem de gás enche a cozinha e estoura"
+   "acao_continua": "a nuvem de gás enche a cozinha"
   },
   {
-   "em": "Pegou",
+   "em": "quem explode",
+   "clipe": "tiktok_veja_india.mp4",
+   "inicio": 0.12,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "perigo",
+   "_funcao": "REAL: o gás vazado explode na porta da casa e o botijão rola inteiro no chão",
+   "_enquadramento": "AÇÃO: o clarão e o botijão vermelho (centro = o botijão)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
+     "db": -7,
+     "dur": 1.4,
+     "desc": "muffled explosion boom",
+     "em": "explode",
+     "no_clipe": 0.3
+    }
+   ],
+   "_choque": "contradicao",
+   "suave_ok": "vídeo cru de celular ou câmera de segurança; olhado quadro a quadro",
+   "legenda_y": 1290
+  },
+  {
+   "em": "Pegou fogo?",
+   "clipe": "tiktok_opovo_cozinha.mp4",
+   "inicio": 0.4,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: botijão em chamas na cozinha de uma escola em Minas",
+   "_enquadramento": "AÇÃO: a labareda na cozinha (centro = o fogo)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "fire whoosh flames igniting",
+     "em": "Pegou",
+     "no_clipe": 0.4
+    }
+   ],
+   "_choque": "contraste",
+   "suave_ok": "vídeo cru de celular ou câmera de segurança; olhado quadro a quadro"
+  },
+  {
+   "em": "Sai de",
+   "clipe": "tiktok_opovo_cozinha.mp4",
+   "inicio": 3.6,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "medo",
+   "_funcao": "REAL: o homem se afasta da labareda que toma a cozinha",
+   "_enquadramento": "AÇÃO: o homem fugindo do fogo (centro = o homem)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
+     "db": -10,
+     "dur": 1.0,
+     "desc": "footsteps",
+     "em": "perto",
+     "no_clipe": 3.8
+    }
+   ],
+   "_choque": "contraste",
+   "suave_ok": "vídeo cru de celular ou câmera de segurança; olhado quadro a quadro"
+  },
+  {
+   "em": "e liga",
    "clipe": "dvids_872872.mp4",
    "inicio": 32.8,
    "alvo": [
@@ -327,20 +404,20 @@
     1.22
    ],
    "_parte": "MEIO",
-   "_sensacao": "tensão",
-   "_funcao": "REAL: os bombeiros avançando com a mangueira",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: os bombeiros chegando com a mangueira",
    "_enquadramento": "AÇÃO: os bombeiros e o fogo (centro = a água no fogo)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
-     "db": -9,
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_massive_roaring_dam_spillway_water_rushing.mp3",
+     "db": -12,
      "dur": 1.2,
-     "desc": "fire whoosh flames igniting",
-     "em": "Pegou",
-     "no_clipe": 32.9
+     "desc": "water rushing",
+     "em": "liga",
+     "no_clipe": 33.0
     }
    ],
    "foco": [
@@ -349,99 +426,63 @@
    ]
   },
   {
-   "em": "Sai de",
-   "clipe": "pexels_7698463.mp4",
-   "inicio": 1.4,
+   "em": "Seu",
+   "clipe": "dentro_ou_fora.mp4",
+   "inicio": 0.0,
    "alvo": [
     0.5,
-    0.52
+    0.5
    ],
    "zoom": [
     1.0,
-    1.15
-   ],
-   "_parte": "MEIO",
-   "_sensacao": "urgência",
-   "_funcao": "a mão discando de noite",
-   "_enquadramento": "AÇÃO: o dedo na tela (centro = o celular)",
-   "foley": "vento_calmo",
-   "som_original": false,
-   "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
-     "db": -11,
-     "dur": 0.7,
-     "desc": "a bright glass ting",
-     "em": "Sai",
-     "no_clipe": 1.9
-    }
-   ],
-   "suave_ok": "noite, só a tela acesa"
-  },
-  {
-   "em": "Seu",
-   "clipe": "pexels_39584330.mp4",
-   "inicio": 1.2,
-   "alvo": [
-    0.45,
-    0.6
-   ],
-   "zoom": [
-    1.0,
-    1.16
+    1.13
    ],
    "_parte": "CTA",
-   "_sensacao": "identificação",
-   "_funcao": "o fogão de casa acendendo (o botijão fica onde?)",
-   "_enquadramento": "AÇÃO: a chama azul (centro = o fogão)",
+   "_sensacao": "escolha",
+   "_funcao": "REAL: em cima o botijão trancado no armário, embaixo o botijão do lado de fora",
+   "_enquadramento": "AÇÃO: os dois botijões (centro = a divisa)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
+   "_sujeito": true,
+   "_nota": 9,
    "sfx_cena": [
     {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
-     "db": -9,
-     "dur": 1.2,
-     "desc": "fire whoosh flames igniting",
-     "em": "Seu",
-     "no_clipe": 1.5
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_iron_latch_locking_into_a_ratchet_with_a_loud_.mp3",
+     "db": -14,
+     "dur": 0.8,
+     "desc": "metal latch",
+     "em": "botijão",
+     "no_clipe": 0.3
     }
-   ]
+   ],
+   "_choque": "contraste",
+   "trecho_conferido": "tela dividida feita por nós: dois trechos do mesmo vídeo oficial, sem corte interno",
+   "legenda_y": 880
   },
   {
    "em": "Comenta",
-   "clipe": "dvids_872872.mp4",
-   "inicio": 35.6,
+   "clipe": "tiktok_bakrich_botijao.mp4",
+   "inicio": 12.0,
    "alvo": [
     0.5,
-    0.45
+    0.5
    ],
    "zoom": [
-    1.1,
-    1.3
+    1.0,
+    1.14
    ],
    "_parte": "FINAL",
-   "_sensacao": "tensão",
-   "_funcao": "loop: o fogo ainda rugindo, emenda no gancho",
-   "_enquadramento": "AÇÃO: o fogo e o bombeiro (centro = o fogo)",
+   "_sensacao": "riso",
+   "_funcao": "loop: fogo apagado, a mão tranquila em cima do balde; emenda na labareda do começo",
+   "_enquadramento": "AÇÃO: a mão no balde (centro = o balde)",
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "sfx_cena": [
-    {
-     "arquivo": "biblioteca_sfx/03_foley_textura/gen_flames_igniting_with_a_sudden_fire_whoosh.mp3",
-     "db": -9,
-     "dur": 1.2,
-     "desc": "fire whoosh flames igniting",
-     "em": "Comenta",
-     "no_clipe": 35.8
-    }
-   ],
-   "foco": [
-    0.6,
-    0.5
-   ]
+   "_sujeito": true,
+   "_nota": 9,
+   "_choque": "contradicao",
+   "suave_ok": "vídeo cru de celular ou câmera de segurança; olhado quadro a quadro"
   }
  ],
  "visual_v2": true,
@@ -455,11 +496,11 @@
   ],
   "sfx_passa_baixa": 6500,
   "sfx_manter": [
-   "flames_igniting@1,7"
+   "flames_igniting@1,8",
+   "explosao_abafada@7"
   ],
   "sfx_3d": [
-   "plugue:b3",
-   "cozinha:b1"
+   "plugue:b3"
   ],
   "sfx_db": 3,
   "transicao": {
@@ -470,5 +511,28 @@
    "repete": 3,
    "db": -11
   }
- }
+ },
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: vários brutos virais crus do TikTok, transformados; letra dos autores cortada ou apagada; áudio original desligado; crédito na descrição"
+ },
+ "baloes": [
+  {
+   "tipo": "fato",
+   "em": "nunca",
+   "dur": 1.0,
+   "data": "TREINO DE BOMBEIRO",
+   "titulo": "NÃO IMITE",
+   "y": 470,
+   "legenda_y": 1500
+  },
+  {
+   "tipo": "fato",
+   "em": "cheia",
+   "dur": 1.0,
+   "data": "EXPLODIU O GÁS",
+   "titulo": "BOTIJÃO INTEIRO",
+   "y": 500,
+   "legenda_y": 1290
+  }
+ ]
 }

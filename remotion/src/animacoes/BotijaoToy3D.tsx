@@ -158,12 +158,12 @@ export const BotijaoToy3D: React.FC<{fase: string; dur: number; eventos: Record<
     baloes.push({txt: 'SOLTA O GÁS', f0: e('b3', 80), s: [0.5, 0.2], cor: 'g', tam: 1.3});
   } else if (fase === 'cozinha') {
     ceu = '#4a3a2a'; nevoa = '#4a3a2a'; sol = 1.6; amb = 1.2;
-    const x = e('b1', 36);
+    const x = e('b1', 90);
     flash = interpolate(f, [x, x + 2, x + 16], [0, 0.95, 0], cl);
     const treme = f > x && f < x + 16 ? Math.sin(f * 3.1) * 0.05 * (1 - (f - x) / 16) : 0;
     cam = [balanco * 4 + treme, 1.55 + treme, 6.3 - k * 0.8]; alvo = [0, 1.05, 0];
     if (f < e('c2', 0)) { cam = [0.55 + balanco * 4, 1.45, 3.6 - f * 0.01]; alvo = [0.3, 0.95, 0]; }   // o gás saindo, de perto
-    baloes.push({txt: 'É A COZINHA!', f0: e('b2', 50), w: V(0, 2.55, 0), cor: 'v', tam: 1.45});
+    baloes.push({txt: 'É A COZINHA!', f0: e('b2', 120), w: V(0, 2.55, 0), cor: 'v', tam: 1.45});
   }
 
   if (eu) posar(eu, pose);
@@ -262,7 +262,7 @@ export const BotijaoToy3D: React.FC<{fase: string; dur: number; eventos: Record<
         })()}
 
         {fase === 'cozinha' && (() => {
-          const x = e('b1', 36);
+          const x = e('b1', 90);
           const enche = interpolate(f, [0, x], [0.25, 1], cl);
           const boom = interpolate(f, [x, x + 12], [0, 1], {...cl, easing: Easing.out(Easing.cubic)});
           return (

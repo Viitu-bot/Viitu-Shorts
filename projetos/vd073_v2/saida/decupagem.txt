@@ -13,7 +13,7 @@
 12. 15.3-16.9s [MEIO] "carrega em" — pexels_4820379.mp4 @1.35s — REAL: a mão pluga o celular em cima da mesa de madeira, o jeito certo — sons: ['gen_cockpit_switches_and_buttons_clicking_with_soft_el.mp3 @1.6s']
 13. 16.9-17.8s [MEIO] "longe da" — tiktok_thedaily65_7635687104 @5.75s — REAL: o buraco no colchão, com o cabo do carregador do lado — sons: []
 14. 17.8-19.0s [CTA] "E o" — tiktok_ayoomikeyy_7698906302 @2.5s — REAL: ele acorda no susto e olha pro celular — sons: []
-15. 19.0-20.3s [CTA] "na cama" — cama_ou_mesa.mp4 @0.0s — REAL: em cima o colchão pegando fogo, embaixo o celular quieto na mesa — sons: ['gen_fire_crackling_and_roaring_inside_a_room.mp3 @0.3s']
+15. 19.0-20.3s [CTA] "na cama" — cama_ou_mesa.mp4 @0.0s — REAL: em cima a cama queimada de verdade, embaixo o celular carregando quieto na mesa — sons: ['gen_fire_crackling_and_roaring_inside_a_room.mp3 @0.3s']
 16. 20.3-21.6s [FINAL] "Comenta" — tiktok_thedaily65_7635687104 @8.75s — REAL (loop): a mão mostrando o celular derretido; emenda na cama queimada do gancho — sons: []
 
 ## OUVIDO (earshot)
