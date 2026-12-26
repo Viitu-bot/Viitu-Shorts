@@ -1,5 +1,6 @@
 """Filma uma cena do piloto. Só refaz o pedaço da imagem que mudou (o resto é o quadro anterior, como em massinha de verdade).
-python filmar.py <modulo> <pasta> <cena> <larg> <alt> <amostras> [quadros "0,5,9"]   (com quadros = imagem inteira, para prévia)"""
+python filmar.py <modulo> <pasta> <cena> <larg> <alt> <amostras> [quadros "0,5,9"]   (com quadros = imagem inteira, para prévia)
+INTEIRO=1 refaz a imagem toda em cada quadro (sem emenda, mais lento)."""
 import sys, os, time, importlib, warnings; warnings.filterwarnings('ignore'); sys.path.insert(0, __file__.rsplit('/', 1)[0])
 from massinha import *
 from anim_teste import rapido, FPS
@@ -73,7 +74,7 @@ def main():
         bpy.context.view_layer.update(); at = estado(s)
         if so is None and os.path.exists(arq(q)): ant = at; continue
         t = time.time(); s.cycles.seed = q; R = 'tudo'
-        if so is None and ant is not None and ant[1] == at[1]:
+        if so is None and ant is not None and ant[1] == at[1] and not os.environ.get('INTEIRO') and cena not in getattr(mod, 'INTEIRAS', ()):      # INTEIRAS = cenas em que a sombra grande muda e o pedaço deixaria emenda
             R = []
             for n, v in at[0].items():
                 a = ant[0].get(n)
