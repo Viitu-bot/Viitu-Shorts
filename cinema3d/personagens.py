@@ -102,7 +102,7 @@ def caramelo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=(.35, .3
         pesc = (0, -.10, .20)
         rb = rolinho('rabo', [(0, 0, 0), (.12, .12, -.04), (.30, .12, -.04), (.42, .02, -.03), (.46, -.08, -.01)], .048, P, z, raios=[1.1, 1.05, .95, .75, .12], loc=(0, .60, .10))
     col = rolinho('coleira', [(math.cos(a) * .142, math.sin(a) * .135, 0) for a in [i * math.pi / 6 for i in range(12)]], .022, massa('#D8343B', brilho=.5), z, fechado=True, loc=(0, pesc[1] + .012, pesc[2] - .05), rot=(14, 0, 0))
-    k_ = .78 if pose == 'deitado' else 1; mx_, my_, mz_ = 0, pesc[1] - .167, pesc[2] - (.147 if pose != 'deitado' else .128)          # medalha de biscoito com gotas
+    k_ = .78 if pose == 'deitado' else 1; mx_, my_, mz_ = 0, pesc[1] - (.167 if pose != 'empe' else .134), pesc[2] - {'sentado': .147, 'empe': .128}.get(pose, .128)          # medalha de biscoito com gotas
     prato('medalha', (mx_, my_, mz_), .058 * k_, .022, massa('#E3A85A', digital=0), z, rot=(80, 0, 0), chanfro=.008)
     for a, c in ((-.022, .016), (.020, .022), (.004, -.024), (.030, -.012), (-.028, -.014)): bola('gotach', (mx_ + a * k_, my_ - .014 + c * .17, mz_ + c * k_), (.009 * k_, .007, .009 * k_), massa('#5A2E18', digital=0), z)
     h = vazio('cabeca', (pesc[0], pesc[1], pesc[2] + .16), z, cabeca); T = dict(raiz=z, cabeca=h, olhos=[], palp=[], sobr=[], orelhas=[], bocas={})
@@ -170,7 +170,7 @@ def relogio(pai, p, q):
 
 
 def vo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose='cintura', boca='reta', sol=False):
-    """Vó (caricatura carinhosa, feita a partir da avó do dono, 26/12). Assinatura: conjuntinho verde-limão de manga bufante + raiz branca no cabelo escuro cacheado.
+    """Vó (desenho escolhido pelo dono, 26/12). Assinatura: conjuntinho verde-limão de manga bufante + raiz branca no cabelo escuro cacheado.
     Apoio: óculos vinho retangular, unha e relógio vermelhos, pano de prato no ombro. sol=True = óculos escuro vermelho (só na hora da sentença)."""
     PELE, VE, VE2, CAB, N = massa(PELE_VO, sss=.2), massa(LIMA), massa(LIMA2), massa('#33221E', brilho=.5), massa(ESC, digital=0, brilho=.5)
     AR, OU, UN, AREIA = massa(VINHO, digital=0, brilho=.75), liso(OURO, .25, .7), massa('#D8202E', digital=0, brilho=.8), massa('#EAD3B6', digital=0)

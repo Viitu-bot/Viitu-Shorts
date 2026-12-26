@@ -11,10 +11,10 @@
 
 Mais duas travas nossas: **os olhos sempre aparecem** (a reação é o que o público mais elogia) e **a marca tem que ser entendida no celular** (se precisa explicar, sai).
 
-## Decisões (dono 26/12: "neto, 1, voz 1" + fotos da avó e do gato)
+## Decisões (dono 26/12: "neto, 1, voz 1")
 | Quem | Marca principal (uma só) | Apoio | Os 3 pilares |
 |---|---|---|---|
-| **Vó** (feita a partir da avó do dono) | conjuntinho verde-limão de manga bufante + raiz branca no cabelo escuro cacheado | óculos vinho retangular, unha e relógio vermelhos, cordão, pano de prato no ombro. **Arma secreta:** óculos escuro vermelho, só na hora da sentença (`vo(sol=True)`) | atrai: verde contra a parede azul, óculos vermelho · fica: raiz branca + sentença de óculos · espalha: "é a minha avó" |
+| **Vó** | conjuntinho verde-limão de manga bufante + raiz branca no cabelo escuro cacheado | óculos vinho retangular, unha e relógio vermelhos, cordão, pano de prato no ombro. **Arma secreta:** óculos escuro vermelho, só na hora da sentença (`vo(sol=True)`) | atrai: verde contra a parede azul, óculos vermelho · fica: raiz branca + sentença de óculos · espalha: "é igual à minha vó" |
 | **Biscoito** (cachorro) | uma orelha em pé, outra dobrada, cara séria | medalha de biscoito, placa BISCOITO na casinha. Nada na boca (opção 1 do dono; o dente parecia baba) | "cachorro caramelo" é 100/100 na busca: CARAMELO fica no título |
 | **Juninho, o neto** (opção B) | cabelo descolorido + óculos espelhado na testa | corrente, camisa rosa 100%, celular na mão | o que "viu num vídeo" e faz errado |
 | **Gato do dono** (falta o nome) | focinho preto, de quem enfiou a cara no café | máscara marrom com risco branco, pinta preta na pata esquerda, orelhão pontudo, olho meio fechado de quem julga, pote roxo de orelhinha | estreia num vídeo de gato, não no do Biscoito |
