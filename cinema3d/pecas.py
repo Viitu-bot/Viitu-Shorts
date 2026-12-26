@@ -114,7 +114,7 @@ def corte(loc=(0, 0, 0), L=1.45, H=.78, P=.8, hexa='#F47C6C', rot=0, dentro='#FF
         Z = massa(PAL['zinco'], digital=.5, brilho=.72, sss=0); an = math.degrees(math.atan2(L * .30, L / 2)); c = math.hypot(L * .30, L / 2)
         for s in (-1, 1): tijolo('zinc', (s * L * .27, 0, .10 + H + L * .155), (c + .16, P + .16, .045), Z, .016, (0, s * an, 0), g, torto=.008)
         rolinho('cum', [(0, -P / 2 - .1, .13 + H + L * .30), (0, 0, .135 + H + L * .30), (0, P / 2 + .1, .13 + H + L * .30)], .04, Z, g)
-    q = bpy.data.lights.new('dentro', 'AREA'); q.size = .7; q.energy = 24; q.color = (1, .82, .6); o = bpy.data.objects.new('dentro', q); bpy.context.scene.collection.objects.link(o); o.parent = g; o.location = (0, -P * 1.3, H * .75); o.rotation_euler = (R(84), 0, 0)
+    q = bpy.data.lights.new('dentro', 'AREA'); q.size = .7; q.energy = 14; q.color = (1, .82, .6); o = bpy.data.objects.new('dentro', q); bpy.context.scene.collection.objects.link(o); o.parent = g; o.location = (0, -P * 1.3, H * .75); o.rotation_euler = (R(84), 0, 0)
     return g
 
 

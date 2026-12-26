@@ -1,6 +1,7 @@
 """Junta as imagens do Blender com legenda, voz, música e efeitos (python do sistema, não o do Blender).
 python3 cinema3d/montar.py <pasta_dos_quadros> <projeto> <plano.json> <saida.mp4>
-plano.json: {"planos":[["A",3.7],...], "sons":[[arquivo, segundo, dB],...], "musica":[arquivo, dB]}"""
+plano.json: {"planos":[["A",3.7],...], "sons":[[arquivo, segundo, dB],...], "musica":[arquivo, dB]}
+Opcionais: "musica":[[arquivo, começo, fim, de_onde, dB, entra, sai],...] (trechos) · "zoom":{"cena":[1,1.05]} · "tremor":[[segundo, px]] · "flash":[segundo]"""
 import json, subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
@@ -37,10 +38,14 @@ def main():
     lista = [f for p, d in plano["planos"] for f in [pasta / f"{p}_{q:03d}.png" for q in range(round(d * DES))]]
     dur = len(lista) / DES
     ent, filt, mix = ["-i", str(proj / "voz.mp3")], ["[1:a]aresample=48000,highpass=f=75,equalizer=f=3200:t=q:w=1.2:g=2,loudnorm=I=-15:TP=-1.5:LRA=7,apad,asplit=3[voz][chave][vs]"], ["[voz]"]
-    m, db = plano["musica"]; ent += ["-stream_loop", "-1", "-i", str(RAIZ / m)]
-    filt.append(f"[2:a]aresample=48000,loudnorm=I=-16,volume={db}dB[mus0];[mus0][chave]sidechaincompress=threshold=0.10:ratio=2:attack=20:release=300,asplit=2[mus][ms]"); mix.append("[mus]")
+    mus = plano["musica"] if isinstance(plano["musica"][0], list) else [[plano["musica"][0], 0, dur, 0, plano["musica"][1], 0, 0]]
+    for k, (m, a, b, off, db, fi, fo) in enumerate(mus):
+        ent += ["-stream_loop", "-1", "-i", str(RAIZ / m)]
+        filt.append(f"[{2 + k}:a]aresample=48000,loudnorm=I=-16:LRA=7:TP=-2,aresample=48000,aformat=channel_layouts=stereo,atrim={off}:{off + b - a},asetpts=PTS-STARTPTS,afade=t=in:d={max(fi, .01)},afade=t=out:st={max(0, b - a - max(fo, .02))}:d={max(fo, .02)},volume={db}dB,adelay={int(a * 1000)}:all=1[m{k}]")
+    filt.append("".join(f"[m{k}]" for k in range(len(mus))) + f"amix=inputs={len(mus)}:normalize=0:duration=longest,apad[mus0]")
+    filt.append(f"[mus0][chave]sidechaincompress=threshold=0.10:ratio=2:attack=20:release=300,asplit=2[mus][ms]"); mix.append("[mus]")
     for k, (arq, t, db) in enumerate(plano["sons"]):
-        ent += ["-i", str(RAIZ / arq)]; n = 3 + k; mix.append(f"[s{k}]")
+        ent += ["-i", str(RAIZ / arq)]; n = 2 + len(mus) + k; mix.append(f"[s{k}]")
         filt.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{plano.get('max_som', 2.2)},afade=t=out:st={plano.get('max_som', 2.2) - .4}:d=0.4,volume={db}dB,adelay={int(t * 1000)}:all=1[s{k}]")
     filt.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{dur},afade=t=out:st={dur - .15}:d=0.15[a]")
     # o som sai primeiro; o volume final é um ganho único (sem "bombear") com limitador no pico
@@ -54,9 +59,17 @@ def main():
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav, "-af", f"volume={ganho:.2f}dB,alimiter=limit=0.84:level=false:attack=3:release=60",
            "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-t", str(dur), "-movflags", "+faststart", saida]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    ult = None
+    zs = [z for p, d in plano["planos"] for n in [round(d * DES)] for a, b in [plano.get("zoom", {}).get(p, plano.get("zoom_padrao", [1, 1]))] for z in [a + (b - a) * q / max(1, n - 1) for q in range(n)]]
     for i, f in enumerate(lista):
-        base = Image.open(f).convert("RGB").resize((W, H), Image.LANCZOS)
+        base = Image.open(f).convert("RGB"); w, h = base.size; z = zs[i]; dx = dy = 0
+        for a, px in plano.get("tremor", []):      # tremida curta na batida
+            q = i - round(a * DES)
+            if 0 <= q < 4: k = px * (1 - q / 4) * (1 if q % 2 == 0 else -1) / W; dx += k * .6; dy += k; z = max(z, 1 + 2.2 * px / W)
+        cx, cy = .5 + dx, .46 + dy; hw = .5 / z; cx = min(1 - hw, max(hw, cx)); cy = min(1 - hw, max(hw, cy))
+        base = base.resize((W, H), Image.LANCZOS, box=((cx - hw) * w, (cy - hw) * h, (cx + hw) * w, (cy + hw) * h))
+        for a in plano.get("flash", []):
+            q = i - round(a * DES)
+            if 0 <= q < 3: base = Image.blend(base, Image.new("RGB", (W, H), "white"), (.85, .45, .15)[q])
         for k in range(FPS // DES):
             t = i / DES + k / FPS; q = base
             for im, a, b in leg:

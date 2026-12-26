@@ -72,7 +72,7 @@ def main():
                     if st and not st[1]:
                         c = caixa(s, o, st[0], sold)
                         if c is None: R = 'tudo'; break
-                        mg = .03 + 14 / W; c = [max(0, c[0] - mg), max(0, c[1] - mg * W / H), min(1, c[2] + mg), min(1, c[3] + mg * W / H)]
+                        mg = (.14 if o.active_material and o.active_material.name.startswith('em') else .03) + 14 / W; c = [max(0, c[0] - mg), max(0, c[1] - mg * W / H), min(1, c[2] + mg), min(1, c[3] + mg * W / H)]
                         if c[2] > c[0] and c[3] > c[1]: R.append(c)
                 if R == 'tudo': break
             if R != 'tudo':
