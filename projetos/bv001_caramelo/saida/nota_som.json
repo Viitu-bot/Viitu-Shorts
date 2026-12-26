@@ -1,5 +1,5 @@
 {
- "arquivo": "/tmp/claude-0/s/679921025614/scratchpad/bl/som2_ar.wav",
+ "arquivo": "/tmp/claude-0/s/679921025614/scratchpad/bl/piloto_novo.mp4",
  "nota": 8.0,
  "liberado": true,
  "itens": [
@@ -11,7 +11,7 @@
   },
   {
    "item": "pico",
-   "valor": "-1.5 dBTP (até −0,5; ideal −1)",
+   "valor": "-1.4 dBTP (até −0,5; ideal −1)",
    "ok": true,
    "obrigatorio": true
   },
@@ -29,7 +29,7 @@
   },
   {
    "item": "palavras entendidas no celular",
-   "valor": "97% (só a voz: 95%)",
+   "valor": "96% (só a voz: 95%)",
    "ok": true,
    "obrigatorio": true
   }
