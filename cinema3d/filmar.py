@@ -39,6 +39,13 @@ def caixa(s, o, mat, sold):
 
 def juntar(R, mx=3):
     ar = lambda r: (r[2] - r[0]) * (r[3] - r[1]); un = lambda a, b: [min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3])]
+    if len(R) > 12:      # personagem com centenas de peças: junta por vizinhança antes (a conta exata abaixo cresce ao cubo)
+        P = []
+        for r in sorted(R, key=ar, reverse=True):
+            k = min(range(len(P)), key=lambda i: ar(un(P[i], r)) - ar(P[i]), default=None)
+            if k is not None and (len(P) >= 12 or ar(un(P[k], r)) - ar(P[k]) - ar(r) < .01): P[k] = un(P[k], r)
+            else: P.append(r)
+        R = P
     while len(R) > 1:
         custo, i, j = min((ar(un(a, b)) - ar(a) - ar(b), i, j) for i, a in enumerate(R) for j, b in enumerate(R) if i < j)
         if custo > .02 and len(R) <= mx: break
