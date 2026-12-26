@@ -7,7 +7,7 @@ from filmar import *
 
 def main():
     mod, pasta, antes, cena = importlib.import_module(sys.argv[1]), sys.argv[2], sys.argv[3], sys.argv[4]; W, H, N = map(int, sys.argv[5:8]); quem = sys.argv[8]; x0, x1, y0, y1, z0, z1 = map(float, sys.argv[9].split(',')); os.makedirs(antes, exist_ok=True)
-    nq = round(mod.duracao(cena) * FPS); pose = mod.montar(cena); rapido(); s = bpy.context.scene; s.cycles.use_adaptive_sampling = False; s.render.use_crop_to_border = True; s.cycles.seed = 7; ant = None; imv = None; n = 0
+    nq = round(mod.duracao(cena) * FPS); pose = mod.montar(cena); rapido(); s = bpy.context.scene; s.cycles.use_adaptive_sampling = False; s.render.use_crop_to_border = True; s.cycles.seed = 7; s.render.resolution_x, s.render.resolution_y, s.render.resolution_percentage = W, H, 100; ant = None; imv = None; n = 0
     R0 = [o for o in s.objects if o.type == 'EMPTY' and o.name.split('.')[0] == quem]; print(cena, quem, len(R0), flush=True)
     for q in range(nq):
         f, a, ok = f'{pasta}/{cena}_{q:03d}.png', f'{antes}/{cena}_{q:03d}.png', f'{antes}/{cena}_{q:03d}.ok'
