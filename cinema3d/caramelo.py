@@ -507,12 +507,15 @@ def c45():
 def c46(): return entra_roda_deita(True, .28, 1.0, 1.72, 1.85)
 
 
+ESPIA = 1.08      # cena 47 sem letreiro FIM (dono 26/12: "fim" faz a pessoa passar o dedo): no escuro ele abre um olho só
+
+
 def c47():
     r = cozinha(True, (-.12, 1.32), None); em = [m for m in bpy.data.materials if m.name.startswith('em')]; q = next(m for m in em if abs(m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value - .85) < .001); g = corte((.10, .72, .02), .9, .5, .7); g.hide_render = True
     for o in list(g.children_recursive): o.hide_render = True; o['nunca'] = 1
-    gc = casa((.42, .70, .02), -8); dg = na_porta(gc, .78, -.46, palp=(.97, .97), boca='feliz', cabeca=(-4, 0, 0)); L = apelido('FIM', 1.02, -.75, .70, -.10); v = r['vo']; C = Cam((0, (-.10, -5.2, 1.5), (-.10, 0, 1.14), 62, (0, 1.6, 1.3))); fio = rolinho('cordao', [(.16, 1.80, 1.72), (.16, 1.80, 1.55), (.16, 1.80, 1.40)], .008, massa('#FFF6E4', digital=0)); bola('cordb', (.16, 1.80, 1.38), .022, massa('#D8343B', digital=0))
+    gc = casa((.42, .70, .02), -8); dg = na_porta(gc, .78, -.46, palp=(.97, .97), boca='feliz', cabeca=(-4, 0, 0)); v = r['vo']; C = Cam((0, (-.10, -5.2, 1.5), (-.10, 0, 1.14), 62, (0, 1.6, 1.3)), (ESPIA, (.22, -2.55, .74), (.40, .20, .46), 78, (.40, .1, .5))); fio = rolinho('cordao', [(.16, 1.80, 1.72), (.16, 1.80, 1.55), (.16, 1.80, 1.40)], .008, massa('#FFF6E4', digital=0)); bola('cordb', (.16, 1.80, 1.38), .022, massa('#D8343B', digital=0))
     def pose(t):
-        C(t); on = t < .80; q.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = .85 if on else .02; r['luzj'].energy = 14 if on else .25; cab(v, 14 - vai(t, .3, .5, 0, 10), 0, vai(t, .3, .6, 6, 24)); rosto(v, vai(t, .3, .5, 0, .8), vai(t, .3, .5, -.5, .2), pisca(t, (.66,), .42)); fio.location.z = -.05 * SEN(M.pi * min(1, max(0, (t - .66) / .28))); cair(L, t, 1.18, .07, 1.2)
+        C(t); on = t < .80; q.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = .85 if on else .02; r['luzj'].energy = 14 if on else .25; cab(v, 14 - vai(t, .3, .5, 0, 10), 0, vai(t, .3, .6, 6, 24)); rosto(v, vai(t, .3, .5, 0, .8), vai(t, .3, .5, -.5, .2), pisca(t, (.66,), .42)); fio.location.z = -.05 * SEN(M.pi * min(1, max(0, (t - .66) / .28))); rosto(dg, vai(t, 1.50, 1.60, -.7, .5), 0, (.97, vai(t, ESPIA + .14, ESPIA + .24, .97, .30)))
     return pose
 
 
