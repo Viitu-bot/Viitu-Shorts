@@ -54,7 +54,7 @@ Marca aqui quem tem um igual em casa.
 ```
 **Comentário fixado (as três redes)**
 ```
-O seu dorme onde: na casinha, no tapete ou na sua cama? 👀
+O seu dorme onde: casinha, tapete ou na SUA cama? 👀
 ```
 
 ## Marcar na hora de postar
