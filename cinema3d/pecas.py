@@ -172,21 +172,6 @@ def patinha(o, x, zz, e, giro, pai):
             q = frente(o, *[(p + a * cx * e + b * cz * e)[i] for i in (0, 2)]); q = q if q[0] is not None else (p + a * cx * e + b * cz * e, n); k = bola('patinha', tuple(q[0] + q[1] * d), ((rx + f) * e, (rz + f) * e, .006), m, pai, seg=20); M = Matrix((a, b, q[1])).transposed(); k.rotation_euler = M.to_euler()
 
 
-def no_pescoco(objs, Z, n=96, folga=.009):
-    """Volta de corrente no pescoço: guia em U estreito na frente e rente à nuca atrás, encostada na superfície mais próxima (pele, gola ou camisa)."""
-    from mathutils.bvhtree import BVHTree
-    bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get(); vs, fs = [], []
-    for o in objs:
-        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg)); b = len(vs); vs += [v.co.copy() for v in me.vertices]; fs += [[b + i for i in p.vertices] for p in me.polygons]; bpy.data.meshes.remove(me)
-    T = BVHTree.FromPolygons(vs, fs); r = []
-    for i in range(n):
-        a = math.tau * i / n; c, s = math.cos(a), math.sin(a)
-        g = Vector((.080 * s * (1 + .18 * c), -.03 - .19 * c, Z(1.118) - .178 * c ** 1.15)) if c > 0 else Vector((.080 * s, -.03 - .115 * c, Z(1.118) - .012 * c)); q, nn, *_ = T.find_nearest(g); d = (g - q); r.append((q, d.normalized() if d.length > .004 and d.dot(nn) > 0 else nn))
-    r = [(p + nn * folga, nn) for p, nn in r]
-    for _ in range(4): r = [((r[i - 1][0] + r[i][0] * 2 + r[(i + 1) % n][0]) / 4, (r[i - 1][1] + r[i][1] * 2 + r[(i + 1) % n][1]).normalized()) for i in range(n)]
-    return r
-
-
 def nuvem_pano(o, alvo, az, e, giro, pai):
     """Nuvem vermelha gordinha de contorno branco, moldada na curva da roupa. alvo = ponto no eixo do corpo; az = lado (0 = frente, 90 = esquerda dele)."""
     from mathutils.bvhtree import BVHTree
@@ -237,7 +222,7 @@ def gente(tipo, loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None,
         tijolo('pochete', (0, -.150, Z(.655)), (.20, .075, .105), massa('#D8343B', brilho=.6), .032, (0, 0, 0), z); rolinho('ziper', [(-.075, -.190, Z(.675)), (0, -.194, Z(.678)), (.075, -.190, Z(.675))], .006, OU, z)
     pes = bolha('pescoco', [((0, 0, Z(1.02)), (0, -.01, Z(1.16)), .085 if G else .058, .075 if G else .052)], PELE, .01, 5, z)
     if NE:          # corrente: nasce na nuca, contorna o pescoço, passa por cima da gola e cai em U no peito
-        V = no_pescoco([tro, pes, gol], Z); elos(V, .0285, OU, z, (.0205, .0125), .0050); p, n = V[0]; bola('ping', tuple(p + n * .008 - Vector((0, 0, .036))), (.027, .013, .031), OU, z)
+        V = no_pescoco([tro, pes, gol], Z(1.118)); elos(V, .0285, OU, z, (.0205, .0125), .0050); p, n = V[0]; bola('ping', tuple(p + n * .008 - Vector((0, 0, .036))), (.027, .013, .031), OU, z)
     for s in (1, -1):
         px = .135 if G else .10; q = PN[s] = vazio('perna', (s * px, 0, perna), z); r = .050 if G else .036
         rolinho('canela', [(0, 0, .05), (s * .008, -.012, -perna * .38), (0, 0, .05 - perna)], r, PELE, q); bolha('joelho', [((s * .004, -.02, -perna * .34), (r + .008, r + .006, r + .006))], PELE, .008, 4, q)

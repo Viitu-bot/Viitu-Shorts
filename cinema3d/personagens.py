@@ -190,6 +190,22 @@ def volta(objs, P0, k, n=72, folga=.010):
     return [(p + nn * folga, nn) for p, nn in r]
 
 
+def no_pescoco(objs, zn, rx=.080, y0=-.03, fr=.19, tras=.115, cai=.178, n=96, folga=.009):
+    """Volta de cordão no pescoço: U estreito na frente e rente à nuca atrás, encostada na superfície mais próxima (pele, gola ou roupa).
+    objs = objeto ou (objeto, deslocamento); zn = altura na lateral do pescoço; rx = meia largura; y0 = centro; fr/tras = quanto avança e recua; cai = quanto desce no peito."""
+    from mathutils.bvhtree import BVHTree
+    bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get(); vs, fs = [], []
+    for o in objs:
+        o, d0 = o if isinstance(o, tuple) else (o, (0, 0, 0)); me = bpy.data.meshes.new_from_object(o.evaluated_get(dg)); b = len(vs); vs += [v.co + Vector(d0) for v in me.vertices]; fs += [[b + i for i in p.vertices] for p in me.polygons]; bpy.data.meshes.remove(me)
+    T = BVHTree.FromPolygons(vs, fs); r = []
+    for i in range(n):
+        a = math.tau * i / n; c, s = math.cos(a), math.sin(a)
+        g = Vector((rx * s * (1 + .18 * c), y0 - fr * c, zn - cai * c ** 1.15)) if c > 0 else Vector((rx * s, y0 - tras * c, zn - .012 * c)); q, nn, *_ = T.find_nearest(g); d = (g - q); r.append((q, d.normalized() if d.length > .004 and d.dot(nn) > 0 else nn))
+    r = [(p + nn * folga, nn) for p, nn in r]
+    for _ in range(4): r = [((r[i - 1][0] + r[i][0] * 2 + r[(i + 1) % n][0]) / 4, (r[i - 1][1] + r[i][1] * 2 + r[(i + 1) % n][1]).normalized()) for i in range(n)]
+    return r
+
+
 def elos(pts, passo, mat, pai, tam=(.019, .0115), fio=.0044):
     """Corrente de elos de verdade ao longo da volta."""
     P = [p for p, _ in pts]; L = [(P[(i + 1) % len(P)] - P[i]).length for i in range(len(P))]; N_ = 2 * round(sum(L) / passo / 2); alvo, ac, i = 0, 0, 0
@@ -243,7 +259,7 @@ def vo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose='cintura', boc
     for zz in (.665, .64): fita('lis', [(-.175, -.2625, zz + .008), (-.175, -.2635, zz - .008)], .152, .016, massa('#D8343B', digital=0), z)
     h = vazio('cabeca', (0, -.02, 1.10), z, cabeca); T = dict(raiz=z, cabeca=h, olhos=[], palp=[], bracos=BR, pernas=PN)
     pes = bolha('pescoco', [((0, .01, -.14), (0, .015, -.24), .095, .10)], PELE, .012, 5, h)
-    V = volta([(ves, (0, 0, 0)), (pes, (0, -.02, 1.10))], (0, .0, .945), .98, folga=.005); rolinho('cordao', [tuple(p) for p, _ in V[::3]], .0072, OU, z, fechado=True)      # cordão com medalha, dando a volta no pescoço
+    V = no_pescoco([ves, (pes, (0, -.02, 1.10))], .945, rx=.115, y0=-.01, fr=.20, tras=.12, cai=.185, folga=.0055); rolinho('cordao', [tuple(p) for p, _ in V[::3]], .0072, OU, z, fechado=True)      # cordão com medalha, dando a volta no pescoço
     p, n = frente(ves, 0, V[0][0].z - .030); prato('medalhao', tuple(p + n * .006), .032, .012, OU, z, rot=(90 - math.degrees(math.asin(max(-1, min(1, n.z)))), 0, 0), chanfro=.003)
     bolha('rosto', [((0, 0, .005), (.205, .2, .220)), ((.092, -.05, -.080), (.118, .122, .100)), ((-.092, -.05, -.080), (.118, .122, .100)), ((0, -.06, -.145), (.090, .09, .062))], PELE, .011, 10, h, mao=.006)
     for s in (1, -1):
