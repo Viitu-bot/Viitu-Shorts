@@ -270,7 +270,11 @@
   ],
   [
    "69",
-   3.0
+   2.25
+  ],
+  [
+   "70",
+   0.75
   ]
  ],
  "max_som": 2.2,
@@ -926,9 +930,9 @@
    -18.3
   ],
   [
-   "biblioteca_sfx/01_gancho_impacto/riser.mp3",
-   150.91,
-   -16.6
+   "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
+   150.994,
+   -15.7
   ]
  ],
  "musica": [
@@ -972,10 +976,10 @@
    "assets/musica/upbeat_brincalhao.mp3",
    141.0,
    152.08,
-   0,
+   18.919999999999987,
    1.5,
    0.05,
-   0.02
+   0.0
   ]
  ],
  "zoom_padrao": [
@@ -983,6 +987,10 @@
   1.045
  ],
  "zoom": {
+  "70": [
+   1,
+   1
+  ],
   "01": [
    1,
    1.09

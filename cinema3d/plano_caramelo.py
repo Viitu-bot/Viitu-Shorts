@@ -25,7 +25,7 @@ S = [('01', .17, PESO, -11), ('02', 0, WR, -17), ('03', .42, SW, -20), ('04', .1
      ('46', 0, PASSO, -24), ('46', 1.88, BAQUE, -17), ('47', .80, T + 'clique_seco.mp3', -9), ('47', 1.25, POP, -15), ('47', 1.42, POP, -17), ('48', .55, VIDRO, -19), ('49', 0, WG, -18), ('50', .45, SW, -21), ('51', 0, WG, -19), ('52', 1.15, WR, -19), ('52', 1.95, W2, -19), ('52', 2.6, WR, -19), ('52', 2.8, F + 'gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3', -21),
      ('53', 1.3, BAQUE, -14), ('54', 0, WR, -17), ('54', .2, PASSO, -22), ('55', .43, PESO, -11), ('56', 0, PASSO, -21), ('56', .42, WR, -16), ('56', 2.86, POP, -14), ('58', 1.42, '01_gancho_impacto/hit_enfase.mp3', -16), ('58', 2.47, BAQUE, -14), ('58', 3.2, BAQUE, -14), ('59', .05, W2, -17), ('60', 1.88, F + 'gen_a_vintage_camera_shutter_click.mp3', -14),
      ('61a', 0, WG, -18), ('61b', .75, DING, -18), ('62', .3, RANGE, -21), ('62', 2.12, F + 'gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3', -17), ('62', 2.48, POP, -17), ('62', 2.66, POP, -19), ('64', .05, SINOS, -20), ('66', 0, WG, -19), ('67a', 0, FRIO, -23), *[('67b', x, FOGOS, -15) for x in (.05, .42, .80, 1.25, 1.6)],
-     ('68', 0, WG, -19), ('69', .95, WR, -19), ('69', 2.95, '01_gancho_impacto/riser.mp3', -17)]
+     ('68', 0, WG, -19), ('69', .95, WR, -19), ('70', .12, WG, -17)]
 med = {}
 def mede(a):
     if a not in med:
@@ -35,9 +35,9 @@ def mede(a):
 sons = []
 for c, t, a, db in S:
     pk, au = mede(a); longo = a.startswith('05_') or any(k in a for k in ('footsteps', 'dragged', 'frying', 'creaking', 'ripple', 'felt', 'gust', 'acelera', 'leaking')); at = INI[c] + t - (0 if longo else au); sons.append(['biblioteca_sfx/' + a, round(max(0, at), 3), round(float(db - pk), 1)])
-M = 'assets/musica/'
+M = 'assets/musica/'; FIM_ = 152.08      # a música recomeça igual aos 30,0 s dela: terminando ali, o fim emenda no começo sem tropeço
 P = dict(planos=[[c, (q[i + 1] - q[i]) / 12] for i, (c, _) in enumerate(C)], max_som=2.2, sons=sons,
-         musica=[[M + 'upbeat_brincalhao.mp3', 0, 97.5, 0, 1.5, 0, .02], [M + 'descoberta_leve.mp3', 98.7, 114.05, 2, .5, .5, .4], [M + 'upbeat_brincalhao.mp3', 114.0, 127.5, 0, 1.5, .02, .5], [M + 'emocional_piano.mp3', 127.2, 141.1, 1, 1, .5, .4], [M + 'upbeat_brincalhao.mp3', 141.0, 152.08, 0, 1.5, .05, .02]],
-         zoom_padrao=[1.0, 1.045], zoom={'01': [1, 1.09], '02': [1, 1.07], '03': [1, 1.08], '19': [1, 1.02], '30': [1, 1.02], '53': [1, 1.07], '65': [1, 1.09], '50': [1, 1.08], '15': [1, 1.08], '48': [1, 1.06], '05': [1, 1.10], '44': [1, 1]},
+         musica=[[M + 'upbeat_brincalhao.mp3', 0, 97.5, 0, 1.5, 0, .02], [M + 'descoberta_leve.mp3', 98.7, 114.05, 2, .5, .5, .4], [M + 'upbeat_brincalhao.mp3', 114.0, 127.5, 0, 1.5, .02, .5], [M + 'emocional_piano.mp3', 127.2, 141.1, 1, 1, .5, .4], [M + 'upbeat_brincalhao.mp3', 141.0, FIM_, 30.0 - (FIM_ - 141.0), 1.5, .05, .0]],
+         zoom_padrao=[1.0, 1.045], zoom={'70': [1, 1], '01': [1, 1.09], '02': [1, 1.07], '03': [1, 1.08], '19': [1, 1.02], '30': [1, 1.02], '53': [1, 1.07], '65': [1, 1.09], '50': [1, 1.08], '15': [1, 1.08], '48': [1, 1.06], '05': [1, 1.10], '44': [1, 1]},
          tremor=[[INI[c] + t, a] for c, t, a in (('01', .17, 14), ('09', .32, 8), ('17', .77, 12), ('19', .55, 8), ('19', 1.42, 8), ('19', 2.76, 14), ('42b', .5, 9), ('55', .43, 14), ('58', 1.42, 6), ('67b', .05, 5), ('67b', .8, 5), ('67b', 1.25, 9))], flash=[INI['60'] + 1.88])
 (RAIZ / 'projetos/bv001_caramelo/plano.json').write_text(json.dumps(P, ensure_ascii=False, indent=1)); print(len(P['planos']), 'cenas', len(sons), 'sons', sum(d for _, d in P['planos']))

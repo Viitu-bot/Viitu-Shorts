@@ -220,3 +220,8 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Transição em cima da fala (vd077, 25/12, achado por nós):** o whoosh caía junto de "nem" e "com" e o celular entendia 87% das palavras (só a voz: 93%). `whoosh_em` vai nas trocas em que a voz faz pausa. A nota de som agora roda também na PRÉVIA (`pipeline`, etapa 6b), antes do render.
 - **Legenda em cima do rosto (vd074 e vd077, 25/12, achado por nós):** clipe com rosto no terço de cima pede `legenda_y` na cena (430 acima da cabeça, ou 960–1200 abaixo). Conferir na prancha das partes.
 - **Capa com título em cima do rosto (vd074, 25/12):** `viitu.capa … --y 1400` põe o título embaixo.
+
+## Canal novo, piloto do caramelo — 26/12 (dono: "no demais eu gostei bastante do vídeo")
+- **Fim não emendava no começo** ("o frame final não é exatamente o mesmo do inicial… não tem um ligamento fluido"): terminava na cozinha e começava no quintal, de outro ângulo. Conferência que faltou: colocar o ÚLTIMO e o PRIMEIRO quadro lado a lado antes de entregar. Regra em `dados/canal_novo/personagens.md` (Emenda).
+- **Detalhe que ninguém entende** (dente torto que parecia baba): marca de personagem tem que ser lida no celular em 1 s; se precisa explicar, sai.
+- **Personagem genérico** (Juninho): todo personagem passa pelos 3 pilares (atrai, fica, espalha) antes de ir para a cena.
