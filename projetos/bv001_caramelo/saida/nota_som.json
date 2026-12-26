@@ -1,23 +1,23 @@
 {
- "arquivo": "/tmp/claude-0/s/679921025614/scratchpad/bl/som.wav",
- "nota": 6.0,
- "liberado": false,
+ "arquivo": "/tmp/claude-0/s/679921025614/scratchpad/bl/som_ar.wav",
+ "nota": 8.0,
+ "liberado": true,
  "itens": [
   {
    "item": "volume geral",
-   "valor": "-13.7 LUFS (alvo −14)",
+   "valor": "-14.0 LUFS (alvo −14)",
    "ok": true,
    "obrigatorio": true
   },
   {
    "item": "pico",
-   "valor": "0.0 dBTP (até −0,5; ideal −1)",
-   "ok": false,
+   "valor": "-1.5 dBTP (até −0,5; ideal −1)",
+   "ok": true,
    "obrigatorio": true
   },
   {
    "item": "música no celular",
-   "valor": "-16 dB contra a voz (bom: -16 a -9)",
+   "valor": "-14 dB contra a voz (bom: -16 a -9)",
    "ok": true,
    "obrigatorio": false
   },
@@ -29,7 +29,7 @@
   },
   {
    "item": "palavras entendidas no celular",
-   "valor": "95% (só a voz: 95%)",
+   "valor": "94% (só a voz: 95%)",
    "ok": true,
    "obrigatorio": true
   }

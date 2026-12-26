@@ -38,7 +38,9 @@ def na_porta(g, e=.78, y=-.46, **k):
     """Caramelo deitado dentro da casinha, com a cara para fora da porta."""
     c = caramelo((k.pop('x', 0), y, .10), pose='deitado', **k); c['raiz'].parent = g; c['raiz'].scale = (e,) * 3; filho(c, 'rabo').hide_render = True; return c
 def zzz(loc, n=3, tam=.16):
-    return [letras('Z', loc, tam * (1 + i * .25), massa('#FFFFFF', digital=0), FONTE, (84, 0, 0), .014) for i in range(n)]
+    L = [letras('Z', loc, tam * (1 + i * .25), massa('#FFFFFF', digital=0), FONTE, (84, 0, 0), .014) for i in range(n)]
+    for o in L: o.visible_shadow = False      # sem isto a sombra do Z vira mancha na cara
+    return L
 def sobe_z(L, t, loc, v=.55, alt=.75):
     for i, o in enumerate(L): u = (t * v + i / len(L)) % 1; o.location = (loc[0] + .10 * SEN(u * 6) + .22 * u, loc[1], loc[2] + alt * u); s = max(.001, min(1, 3.2 * SEN(u * M.pi))); o.scale = (s,) * 3; o.rotation_euler = (R(84), R(14 * SEN(u * 9)), 0)
 
