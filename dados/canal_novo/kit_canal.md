@@ -61,3 +61,21 @@ O seu dorme onde: casinha, tapete ou na SUA cama? 👀
 - YouTube: "não é conteúdo para crianças" · conteúdo alterado = **Não** (animação claramente irreal não precisa: answer/14328491)
 - TikTok: ligar "conteúdo gerado por IA" por segurança (a voz é de IA; a página oficial pede rótulo para áudio realista feito por IA)
 - Subir sempre o arquivo original em cada rede, nunca o baixado de outra (vem com marca-d'água)
+
+## Ajustes das contas (uma vez só, 26/12)
+**Facebook (Página, não perfil)**
+- Categoria: digitar "criador" e escolher **Criador(a) de conteúdo digital**. Nada de "Pet shop", "Serviço para animais" ou "Veterinário" (vira cara de loja). O nome exato na lista não deu para conferir sem login.
+- @ da Página: a ajuda oficial diz que se escolhe pelo computador (no celular: navegador em "versão para computador").
+- Verificação em duas etapas · ligar os perfis do TikTok e do YouTube na Página.
+
+**YouTube**
+- Confirmar o telefone: libera miniatura personalizada, comentário fixado e link clicável (answer/9890437).
+- studio.youtube.com → Configurações → Canal → Configurações avançadas → "não é conteúdo para crianças" (answer/9527654).
+- Configurações → Canal → Informações básicas: país Brasil + palavras-chave.
+- Em cada vídeo: categoria **Animais**, idioma português (Brasil).
+
+**TikTok**
+- Conta **pessoal**, não comercial · conta pública · comentários abertos · verificação em duas etapas.
+- Em cada vídeo: ligar "conteúdo gerado por IA".
+
+**Depois das três prontas:** ligar YouTube, TikTok e Página ao vidIQ para agendar daqui.
