@@ -53,6 +53,10 @@ def main():
     if so is None and all(os.path.exists(arq(q)) for q in range(nq)): return print(cena, 'pronta')
     t0 = time.time(); pose = mod.montar(cena); rapido(); s = bpy.context.scene; s.cycles.use_adaptive_sampling = False; s.render.use_crop_to_border = True
     sold = next((o.matrix_world.to_3x3() @ Vector((0, 0, -1)) for o in s.objects if o.name.startswith('sol') and o.type == 'LIGHT'), Vector((0, 0, -1)))
+    dentro = next((o for o in s.objects if o.type == 'LIGHT' and o.name.startswith('dentro')), None); perto = any(o.type == 'LIGHT' and o.name.startswith(('luzporta', 'luzjan', 'quente', 'abajur')) for o in s.objects)
+    def comodo():      # luz de dentro da casinha cortada: a sombra anda na parede do fundo, então refaz o cômodo todo
+        q = [world_to_camera_view(s, s.camera, o.matrix_world @ Vector(c)) for o in dentro.parent.children_recursive if o.type in ('MESH', 'CURVE') for c in o.bound_box]
+        return [max(0, min(v.x for v in q) - .02), max(0, min(v.y for v in q) - .06), min(1, max(v.x for v in q) + .02), min(1, max(v.y for v in q) + .02)]
     print(cena, 'montagem', round(time.time() - t0, 1), flush=True); ant = None; cont = [0, 0, 0]
     for q in (so if so is not None else range(nq)):
         q = min(q, nq - 1); pose(q / FPS); acertar_brilhos()
@@ -72,10 +76,11 @@ def main():
                     if st and not st[1]:
                         c = caixa(s, o, st[0], sold)
                         if c is None: R = 'tudo'; break
-                        mg = (.14 if o.active_material and o.active_material.name.startswith('em') else .03) + 14 / W; c = [max(0, c[0] - mg), max(0, c[1] - mg * W / H), min(1, c[2] + mg), min(1, c[3] + mg * W / H)]
+                        mg = (.14 if o.active_material and o.active_material.name.startswith('em') else .09 if perto else .03) + 14 / W; c = [max(0, c[0] - mg), max(0, c[1] - mg * W / H), min(1, c[2] + mg), min(1, c[3] + mg * W / H)]
                         if c[2] > c[0] and c[3] > c[1]: R.append(c)
                 if R == 'tudo': break
             if R != 'tudo':
+                if R and dentro: k = comodo(); R = [r for r in R if not (r[0] >= k[0] and r[1] >= k[1] and r[2] <= k[2] and r[3] <= k[3])] + [k]
                 R = juntar(R)
                 if sum((r[2] - r[0]) * (r[3] - r[1]) for r in R) > .72: R = 'tudo'
         if R == 'tudo':
