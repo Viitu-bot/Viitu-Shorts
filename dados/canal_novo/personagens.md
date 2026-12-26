@@ -53,4 +53,4 @@ Todas leram a frase certa (conferido por transcrição). A nota é do Gemini, se
 ## Estampa de roupa (dono 26/12, sobre a camisa laranja com o kanji: "parece um disco reto na barriga e o desenho no original não fica ali")
 - Estampa segue a **curva do corpo** e dá a volta (frente, lados, costas e manga). Nunca um disco chapado colado na barriga.
 - Referência de anime ou filme: olhar **onde** o desenho fica no original antes de colocar. A forma é nossa, modelada do zero; não copiar logo, nome nem personagem.
-- Colar e cordão dão a volta no pescoço (`volta()` e `elos()` em `personagens.py`), nunca terminam no peito.
+- Colar e cordão dão a volta no pescoço (`volta()` na vó, `no_pescoco()` + `elos()` no Juninho): saem da nuca, passam por cima da gola e caem no peito. Nunca abrem no ombro nem terminam no peito (dono reclamou 2 vezes).
