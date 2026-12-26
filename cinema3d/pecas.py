@@ -155,11 +155,19 @@ def mansao(loc=(0, .5, 0)):
 
 
 # ---------- gente e bicho ----------
+def cacho(base, centro, comp, volta, giros, fio, mat, pai, fase=0, lado=0.0, solta=.35):
+    """Um cachinho em mola: nasce no couro cabeludo e cai pela curva da cabeça."""
+    b = Vector(base); n = (b - Vector(centro)).normalized(); d = Vector((n.x, n.y, 0)) * max(0, n.z) + Vector((0, 0, -1)); d = (d - n * d.dot(n)).normalized(); l = n.cross(d); d = (d + l * lado).normalized(); l = n.cross(d); N_ = max(8, int(giros * 8)); pts = []
+    for j in range(N_ + 1):
+        u = j / N_; a = fase + giros * math.tau * u; w = volta * (1 - .30 * u); q = b + n * (.006 + solta * comp * math.sin(math.pi * min(1, u * .95)) * .5) + d * comp * u - Vector((0, 0, .25 * comp * u * u)) + (n * math.cos(a) + l * math.sin(a)) * w; pts.append(tuple(q))
+    return rolinho('cacho', pts, fio, mat, pai, raios=[.8] + [1.05] * (N_ - 2) + [.8, .25])
+
+
 def gente(tipo, loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None, boca='feliz', palp=.18):
     """genro = barrigudo de bigodão, camisa CHEFE curta · neto = marrento de cabelo descolorido · tio = magrelo de mullet, 'deixa comigo'.
     Mesma interface do juninho(): o escolhido entra no lugar dele sem mexer nas cenas."""
     G, NE, TI = tipo == 'genro', tipo == 'neto', tipo == 'tio'; N = massa(ESC, digital=0, brilho=.5); pose = pose or {}
-    PELE = massa({'genro': '#D9966B', 'neto': '#D89B72', 'tio': '#E0A47C'}[tipo], sss=.2); BRA, OU = massa('#FFF6E4', digital=0), liso('#E9B93A', .25, .7)
+    PELE = massa({'genro': '#D9966B', 'neto': '#DDA27C', 'tio': '#E0A47C'}[tipo], sss=.2); BRA, OU = massa('#FFF6E4', digital=0), liso('#E9B93A', .25, .7)
     dz = {'genro': -.04, 'neto': .0, 'tio': .20}[tipo]; ox = {'genro': .235, 'neto': .185, 'tio': .175}[tipo]; perna = .40 + dz
     z = vazio(tipo, loc, rot=(0, 0, vira)); PN, BR = {}, {}; Z = lambda v: v + dz
     if G:
@@ -199,28 +207,37 @@ def gente(tipo, loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None,
         rolinho('braco', rel, ra, PELE, omb, raios=[1.15] + [1] * (len(rel) - 2) + [.9]); m = rel[-1]
         bolha('mao', [(m, (.052, .048, .054)), *[((m[0], m[1] - .02, m[2] + d), (m[0] - s * .012, m[1] - .075, m[2] + d * 1.3), .017, .014) for d in (-.026, 0, .026)], ((m[0] - s * .02, m[1], m[2] + .02), (m[0] - s * .05, m[1] - .03, m[2] + .06), .017, .014)], PELE, .006, 4, omb)
     h = vazio('cabeca', (0, -.015, Z(1.30)), z, cabeca); T = dict(raiz=z, cabeca=h, olhos=[], palp=[], sobr=[], bracos=BR, pernas=PN)
-    w = {'genro': 1.22, 'neto': 1.0, 'tio': .90}[tipo]; al = 1.16 if TI else 1.0
-    bolha('rosto', [((0, 0, .03), (.155 * w, .155, .17 * al)), ((0, -.035, -.10), (.112 * w, .108, .095)), ((0, -.055, -.155 * al), (.065 * w, .065, .045)), *([((s * .12, -.05, -.085), (.075, .08, .07)) for s in (1, -1)] if G else [])], PELE, .010, 9, h, mao=.005)
+    w = {'genro': 1.22, 'neto': 1.08, 'tio': .90}[tipo]; al = 1.16 if TI else 1.0
+    bolha('rosto', [((0, 0, .03), (.155 * w, .155, .17 * al)), ((0, -.035, -.10), (.112 * w, .108, .095)), ((0, -.055, -.155 * al), (.065 * w, .065, .045)), *([((s * .12, -.05, -.085), (.075, .08, .07)) for s in (1, -1)] if G else [((s * .088, -.052, -.062), (.082, .092, .078)) for s in (1, -1)] if NE else [])], PELE, .010, 9, h, mao=.005)
     ex, ez, er = (.066 if G else .058), .045, .045
     for s in (1, -1):
         bolha('orelhao', [((s * .175 * w, .01, .0), (.028, .05, .066)), ((s * .20 * w, -.005, .01), (.017, .04, .052))], PELE, .008, 5, h)
-        T['olhos'].append(olho('oj%d' % s, (s * ex, -.137, ez), er, h, mira, iris='#3B2418', pupila=.55)); T['palp'].append(palpebra('pj%d' % s, (s * ex, -.137, ez), (er, er * .93, er * 1.12), PELE, h, palp, s * (8 if not NE else -10))); PARES.append((T['olhos'][-1], T['palp'][-1]))
+        T['olhos'].append(olho('oj%d' % s, (s * ex, -.137, ez), er, h, mira, iris='#3B2418', pupila=.55)); T['palp'].append(palpebra('pj%d' % s, (s * ex, -.137, ez), (er, er * .93, er * 1.12), PELE, h, palp, s * 8)); PARES.append((T['olhos'][-1], T['palp'][-1]))
         cs = {'genro': N, 'neto': N, 'tio': massa('#7B4322')}[tipo]
-        T['sobr'].append(rolinho('sobrj', [(s * .022, -.172, .108 if not NE else .100), (s * .064, -.172, .130), (s * .112, -.142, .110 if not NE else .124)], .020 if G else .0125, cs, h, raios=[.8, 1.2, .6]))
-    bolha('narizj', [((0, -.165, -.02), (0, -.215, -.035), .030 if G else .022, .046 if G else .029)], PELE, .006, 5, h)
+        T['sobr'].append(rolinho('sobrj', [(s * .022, -.172, .108 if not NE else .114), (s * .064, -.172, .130 if not NE else .124), (s * .112, -.142, .110 if not NE else .108)], .020 if G else .0125 if not NE else .0155, cs, h, raios=[.8, 1.2, .6]))
+    bolha('narizj', [((0, -.165, -.02), (0, -.215, -.035), .030 if G else .022, .046 if G else .029)] + ([((s * .024, -.196, -.046), (.021, .021, .018)) for s in (1, -1)] if NE else []), PELE, .006, 5, h)
     BZ = {'feliz': [(-.066, -.152, -.108), (-.03, -.176, -.136), (.03, -.176, -.136), (.066, -.152, -.108)], 'triste': [(-.05, -.156, -.146), (-.02, -.174, -.124), (.02, -.174, -.124), (.05, -.156, -.146)], 'reta': [(-.045, -.162, -.126), (0, -.178, -.128), (.045, -.162, -.126)]}
     if NE: BZ['feliz'] = [(-.040, -.166, -.128), (.0, -.176, -.132), (.040, -.166, -.118), (.066, -.150, -.098)]      # sorriso de um lado só
     T['bocas'] = {}
-    for k, v in BZ.items(): T['bocas'][k] = rolinho('bocaj', v, .009, massa('#7A2E28', digital=0), h); T['bocas'][k].hide_render = k != boca
+    for k, v in BZ.items(): T['bocas'][k] = rolinho('bocaj', v, .009 if not NE else .0125, massa('#7A2E28' if not NE else '#B4584F', digital=0, brilho=.5), h, raios=[.6] + [1.1] * (len(v) - 2) + [.6] if NE else None); T['bocas'][k].hide_render = k != boca
     if G:      # careca em cima, cabelo dos lados, bigodão, lápis
         bolha('cabelo', [((s * .165, .045, .005), (.050, .095, .080)) for s in (1, -1)] + [((0, .125, .01), (.165, .055, .095))], N, .010, 6, h, mao=.006)
         bolha('bigodao', [((0, -.205, -.078), (s * .075, -.180, -.098), .032, .022) for s in (1, -1)] + [((s * .075, -.180, -.098), (s * .112, -.150, -.080), .021, .010) for s in (1, -1)], N, .007, 4, h, mao=.004)
         rolinho('lapis', [(.225, -.10, .055), (.230, .02, .062), (.232, .12, .07)], .011, massa('#E8506A', digital=0), h)
         for a, b in ((-.05, .195), (.0, .205), (.05, .195)): rolinho('fio', [(a, .02, b - .02), (a * 1.2 + .02, .0, b + .035), (a * 1.4 + .07, -.02, b + .03)], .0055, N, h)
-    elif NE:      # descolorido, óculos espelhado na testa, risco na sobrancelha
-        LO = massa('#F6E08A'); bolha('cabelo', [((0, .025, .115), (.168, .165, .095)), ((0, .10, .02), (.150, .075, .10))], LO, .010, 6, h, mao=.010)
-        for s in (1, -1): bolha('lente', [((s * .060, -.142, .172), (.060, .020, .034))], liso('#3FA7F0', .05, .55, 1), .006, 5, h, rot=(0, 0, 0)); rolinho('aro', [(s * .010, -.160, .172), (s * .06, -.158, .208), (s * .122, -.118, .180), (s * .06, -.158, .136)], .009, N, h, fechado=True); rolinho('haste', [(s * .12, -.115, .172), (s * .172, -.03, .150), (s * .176, .04, .12)], .008, N, h)
-        bola('brinco', (.186, -.02, -.055), .016, liso('#EAF4FF', .1, .3, 1), h); rolinho('risco', [(.086, -.182, .112), (.082, -.184, .140)], .0065, PELE, h)
+    elif NE:      # cachos loiros descoloridos com a raiz escura aparecendo, caindo na testa; argola de prata
+        RA = massa('#3A251C', digital=0, brilho=.4); LO = [massa(c, digital=0, brilho=.55) for c in ('#F2C25A', '#DDA03A', '#F8DC92')]; rd = random.Random(5); c0 = (0, .03, .06)
+        bolha('raizj', [((0, .058, .128), (.182, .146, .134)), ((0, .095, -.02), (.160, .092, .115))] + [((s * .160, -.004, .050), (s * .163, -.010, -.025), .030, .013) for s in (1, -1)], RA, .010, 6, h, mao=.006)
+        k = 0
+        for z_, n_, e_ in ((.318, 3, 0), (.302, 9, .3), (.274, 15, .1), (.240, 19, .4), (.204, 22, .0), (.168, 22, .5), (.134, 18, .2)):
+            r_ = math.sqrt(max(0, 1 - ((z_ - .125) / .200) ** 2))
+            for i in range(n_):
+                a = math.tau * (i + e_) / n_ + rd.uniform(-.09, .09); x, y = math.sin(a) * .200 * r_, .030 - math.cos(a) * .180 * r_; k += 1
+                if z_ < .215 and y < -.070 and abs(x) < .150: continue          # a testa fica por conta das mechas soltas
+                cacho((x, y, z_), c0, rd.uniform(.058, .078) * (1 if z_ > .15 else .72), rd.uniform(.019, .025), rd.uniform(1.9, 2.6), rd.uniform(.0095, .0118), LO[(k * 7 + i) % 3 if rd.random() < .75 else 0], h, rd.uniform(0, 6.28), rd.uniform(-.5, .5))
+        for x, z_, co, gi, la in ((-.150, .200, .085, 2.0, -.2), (-.118, .222, .088, 1.9, .3), (-.086, .214, .066, 1.7, -.3), (-.052, .230, .094, 2.0, .3), (-.020, .222, .066, 1.6, -.4), (.014, .232, .080, 1.9, .5), (.048, .222, .068, 1.7, -.2), (.080, .230, .098, 2.1, .2), (.114, .216, .070, 1.8, -.3), (.148, .200, .090, 2.0, .3)):          # franja de cachos
+            k += 1; cacho((x, -.112 + 2.4 * x * x, z_ + .004), (0, .05, .10), co * 1.08, .022, gi, .0112, LO[k % 3], h, rd.uniform(0, 6.28), la, .15)
+        rolinho('argolaj', [(.214 + .006 * math.cos(a), -.030 + .027 * math.cos(a), -.072 + .031 * math.sin(a)) for a in [i * math.tau / 10 for i in range(10)]], .0085, liso('#DDE3EA', .15, .9), h, fechado=True)
     else:      # mullet, costeleta, bigodinho e dente de ouro
         MU = massa('#7B4322'); bolha('mullet', [((0, .02, .150), (.150, .155, .080)), ((0, -.105, .195), (.105, .060, .048)), ((0, .115, .04), (0, .155, -.20), .125, .085), ((.06, .15, -.20), (.10, .16, -.27), .06, .03), ((-.06, .15, -.20), (-.10, .16, -.27), .06, .03), *[((s * .145, -.03, .06), (s * .140, -.045, -.05), .030, .020) for s in (1, -1)]], MU, .010, 6, h, mao=.010)
         rolinho('bigodinho', [(-.062, -.168, -.088), (-.022, -.192, -.076), (0, -.196, -.082), (.022, -.192, -.076), (.062, -.168, -.088)], .010, MU, h, raios=[.4, 1.1, .8, 1.1, .4])
@@ -233,7 +250,7 @@ def martelo(pai, loc, rot=(0, 0, 0)):
 
 
 def juninho(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None, boca='feliz', palp=.18):
-    """O neto escolhido pelo dono (26/12, opção B): cabelo descolorido, óculos espelhado na testa, corrente, camisa rosa 100%."""
+    """O neto escolhido pelo dono (26/12): cachos loiros descoloridos com a raiz escura, sobrancelha grossa, argola de prata, camisa rosa 100%."""
     return gente('neto', loc, vira, mira, cabeca, pose, boca, palp)
 
 

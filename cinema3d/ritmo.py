@@ -15,7 +15,14 @@ def _pontos():
     L.append((A[-1]['fim'], B[-1]['fim'])); r = [L[0]]
     for p in L[1:]:
         if p[0] > r[-1][0] + .04 and p[1] > r[-1][1] + .04: r.append(p)
-    return r
+    return _alisa(r, .07)
+
+
+def _alisa(r, tol):
+    """Só os pontos que fazem falta (desvio até `tol` s): o movimento não fica acelerando e freando a cada palavra."""
+    if len(r) < 3: return r
+    (a, b), (c, d) = r[0], r[-1]; e, k = max((abs(b + (x - a) * (d - b) / (c - a) - y), i) for i, (x, y) in enumerate(r[1:-1], 1))
+    return [r[0], r[-1]] if e <= tol else _alisa(r[:k + 1], tol)[:-1] + _alisa(r[k:], tol)
 
 
 PT = _pontos()

@@ -3,11 +3,11 @@
  "planos": [
   [
    "01",
-   2.0833333333333335
+   2.25
   ],
   [
    "02",
-   1.3333333333333333
+   1.25
   ],
   [
    "03",
@@ -15,23 +15,23 @@
   ],
   [
    "04",
-   1.75
+   1.5833333333333333
   ],
   [
    "05",
-   1.25
+   1.0833333333333333
   ],
   [
    "06",
-   2.0
-  ],
-  [
-   "07",
    2.3333333333333335
   ],
   [
+   "07",
+   2.25
+  ],
+  [
    "08",
-   2.6666666666666665
+   2.5833333333333335
   ],
   [
    "09",
@@ -43,15 +43,15 @@
   ],
   [
    "11",
-   2.8333333333333335
+   2.6666666666666665
   ],
   [
    "13",
-   2.1666666666666665
+   2.0
   ],
   [
    "14",
-   1.75
+   1.9166666666666667
   ],
   [
    "15",
@@ -67,15 +67,15 @@
   ],
   [
    "19",
-   3.5
+   4.083333333333333
   ],
   [
    "21",
-   3.3333333333333335
+   2.9166666666666665
   ],
   [
    "22",
-   2.25
+   2.4166666666666665
   ],
   [
    "23",
@@ -83,23 +83,23 @@
   ],
   [
    "24",
-   3.0
+   2.75
   ],
   [
    "25",
-   1.6666666666666667
+   1.4166666666666667
   ],
   [
    "26",
-   2.3333333333333335
+   2.5833333333333335
   ],
   [
    "27",
-   1.9166666666666667
+   2.0
   ],
   [
    "28",
-   1.5833333333333333
+   1.75
   ],
   [
    "29",
@@ -111,7 +111,7 @@
   ],
   [
    "31",
-   1.5
+   1.5833333333333333
   ],
   [
    "32a",
@@ -119,7 +119,7 @@
   ],
   [
    "32b",
-   1.4166666666666667
+   1.5833333333333333
   ],
   [
    "33",
@@ -131,11 +131,11 @@
   ],
   [
    "35",
-   2.0
+   2.0833333333333335
   ],
   [
    "36",
-   2.5
+   2.4166666666666665
   ],
   [
    "38",
@@ -143,7 +143,7 @@
   ],
   [
    "39",
-   2.4166666666666665
+   2.3333333333333335
   ],
   [
    "40",
@@ -151,15 +151,15 @@
   ],
   [
    "41",
-   2.25
+   2.1666666666666665
   ],
   [
    "42a",
-   1.6666666666666667
+   1.5
   ],
   [
    "42b",
-   1.75
+   1.9166666666666667
   ],
   [
    "43a",
@@ -167,7 +167,7 @@
   ],
   [
    "43b",
-   2.3333333333333335
+   2.4166666666666665
   ],
   [
    "44",
@@ -179,27 +179,27 @@
   ],
   [
    "46",
-   2.5833333333333335
+   2.5
   ],
   [
    "47",
-   2.0
+   2.25
   ],
   [
    "48",
-   2.3333333333333335
+   2.75
   ],
   [
    "49",
-   3.0833333333333335
+   3.1666666666666665
   ],
   [
    "50",
-   1.75
+   1.8333333333333333
   ],
   [
    "51",
-   2.0
+   2.0833333333333335
   ],
   [
    "52",
@@ -207,23 +207,23 @@
   ],
   [
    "53",
-   2.4166666666666665
-  ],
-  [
-   "54",
    2.3333333333333335
   ],
   [
-   "55",
+   "54",
    2.25
   ],
   [
+   "55",
+   2.5
+  ],
+  [
    "56",
-   4.0
+   4.333333333333333
   ],
   [
    "58",
-   3.75
+   3.6666666666666665
   ],
   [
    "59",
@@ -231,7 +231,7 @@
   ],
   [
    "60",
-   2.4166666666666665
+   2.5
   ],
   [
    "61a",
@@ -239,7 +239,7 @@
   ],
   [
    "61b",
-   3.1666666666666665
+   3.25
   ],
   [
    "62",
@@ -247,11 +247,11 @@
   ],
   [
    "64",
-   1.5
+   1.6666666666666667
   ],
   [
    "65",
-   1.6666666666666667
+   1.75
   ],
   [
    "66",
@@ -263,11 +263,11 @@
   ],
   [
    "67b",
-   2.25
+   2.1666666666666665
   ],
   [
    "68",
-   1.6666666666666667
+   1.75
   ],
   [
    "69",
@@ -282,657 +282,657 @@
  "sons": [
   [
    "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
-   0.15,
+   0.172,
    -5.3
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   1.81,
+   1.943,
    -16.3
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
-   3.67,
+   3.861,
    -22.0
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
-   5.2,
+   5.236,
    -25.1
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/clique_seco.mp3",
-   7.12,
+   7.061,
    -12.5
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-   7.59,
+   7.382,
    -16.7
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
-   9.95,
+   10.049,
    -21.0
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   12.16,
+   12.119,
    -16.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
-   12.55,
+   12.51,
    -9.9
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   13.21,
+   13.179,
    -13.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   13.38,
+   13.372,
    -15.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   15.37,
+   15.253,
    -7.4
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_meat_sizzling_in_a_frying_pan.mp3",
-   15.45,
+   15.321,
    -14.9
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_plastic_stools_and_small_tables_being_dragged_quickly_o.mp3",
-   16.7,
+   16.588,
    -23.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   19.04,
+   18.901,
    -8.4
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3",
-   19.45,
+   19.309,
    -11.5
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_slow_soft_air_leaking_hiss_from_a_small_hole.mp3",
-   19.9,
+   19.68,
    4.9
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   21.16,
+   20.937,
    -17.3
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   22.0,
+   21.608,
    -13.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   22.18,
+   21.777,
    -15.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_tiny_golden_bells_ringing_magical_shimmer.mp3",
-   22.42,
+   22.002,
    -10.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
-   23.64,
+   23.282,
    -5.1
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   24.06,
+   23.804,
    -17.3
   ],
   [
    "biblioteca_sfx/05_ambiencia/vento_gelado.mp3",
-   25.35,
+   25.083,
    -16.6
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/woosh2.mp3",
-   27.41,
+   27.163,
    -18.4
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
-   27.85,
+   27.616,
    -19.6
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3",
-   29.8,
+   29.555,
    -10.5
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
-   30.4,
+   30.165,
    -6.3
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   31.68,
+   31.406,
    -13.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   31.88,
+   31.576,
    -15.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   32.71,
+   32.422,
    -17.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
-   33.53,
+   34.037,
    -8.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   34.0,
+   34.429,
    -8.4
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
-   34.4,
+   34.749,
    -8.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   34.82,
+   35.206,
    -8.4
   ],
   [
    "biblioteca_sfx/01_gancho_impacto/hit_enfase.mp3",
-   35.74,
+   36.222,
    -14.0
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-   36.04,
+   36.38,
    -16.7
   ],
   [
    "biblioteca_sfx/05_ambiencia/vento_gelado.mp3",
-   39.8,
+   39.768,
    -17.6
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
-   39.89,
+   39.857,
    -7.1
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
-   42.1,
+   42.136,
    -19.0
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
-   43.25,
+   43.316,
    -25.1
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   44.95,
+   44.731,
    -11.4
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_two_tone_bright_chime_ding_dong_clean_and_crisp.mp3",
-   46.25,
+   46.049,
    -12.6
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   46.76,
+   46.501,
    -14.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   46.96,
+   46.679,
    -16.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
-   48.4,
+   48.214,
    -20.8
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
-   48.51,
+   48.4,
    -18.0
   ],
   [
    "biblioteca_sfx/05_ambiencia/chuva.mp3",
-   50.5,
+   50.294,
    -14.8
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
-   52.6,
+   52.546,
    -19.6
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   53.18,
+   53.187,
    -10.4
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-   53.24,
+   53.302,
    -16.7
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   56.91,
+   56.888,
    -17.3
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   57.38,
+   57.307,
    -13.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   57.63,
+   57.575,
    -15.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/gota_agua.mp3",
-   58.22,
+   58.32,
    -7.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/water_drip.mp3",
-   59.34,
+   59.536,
    -1.1
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
-   60.26,
+   60.446,
    -13.5
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
-   60.96,
+   61.034,
    -14.5
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_calm_sea_water_settling_gentle_quiet_ripple.mp3",
-   61.8,
+   61.991,
    -5.7
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
-   62.95,
+   63.304,
    -20.0
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_felt_fabric_rubbed_and_pressed_onto_a_rubber_ball_.mp3",
-   63.6,
+   63.987,
    -3.5
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   65.41,
+   65.688,
    -17.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   66.9,
+   67.11,
    -8.4
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
-   67.65,
+   68.004,
    -14.0
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   68.2,
+   68.407,
    -14.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   68.43,
+   68.622,
    -16.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
-   69.62,
+   70.0,
    -25.1
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/woosh2.mp3",
-   71.21,
+   71.604,
    -18.4
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
-   73.23,
+   73.47,
    -17.0
   ],
   [
    "biblioteca_sfx/03_foley_textura/macaneta_abre.mp3",
-   74.04,
+   74.329,
    2.3
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   74.58,
+   74.797,
    -13.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
-   76.45,
+   76.645,
    -20.0
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   78.68,
+   79.052,
    -11.4
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   79.94,
+   80.078,
    -14.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   80.18,
+   80.292,
    -16.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_plastic_stools_and_small_tables_being_dragged_quickly_o.mp3",
-   81.9,
+   82.004,
    -24.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_plastic_stools_and_small_tables_being_dragged_quickly_o.mp3",
-   82.8,
+   82.918,
    -26.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_heavy_steel_prison_door_slamming_shut_with_an_ec.mp3",
-   83.8,
+   83.963,
    -15.9
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
-   85.1,
+   85.224,
    -19.0
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   85.76,
+   85.941,
    -14.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
-   86.0,
+   86.205,
    -24.1
   ],
   [
    "biblioteca_sfx/03_foley_textura/carro_acelera.mp3",
-   88.35,
+   88.681,
    -21.8
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   88.88,
+   89.173,
    -13.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   89.08,
+   89.36,
    -15.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-   89.54,
+   89.758,
    -17.7
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
-   91.02,
+   91.312,
    -13.0
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
-   91.72,
+   92.004,
    -13.0
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
-   92.34,
+   92.617,
    -13.0
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
-   93.06,
+   93.318,
    -13.0
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
-   94.1,
+   94.33,
    -26.1
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   95.98,
+   96.056,
    -11.4
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/clique_seco.mp3",
-   97.49,
+   97.733,
    -2.5
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   97.93,
+   98.09,
    -12.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   98.1,
+   98.277,
    -14.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_single_crystal_glass_ting_bright_and_clear.mp3",
-   99.24,
+   99.831,
    -6.1
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-   100.54,
+   101.369,
    -16.7
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
-   104.4,
+   105.322,
    -23.0
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-   105.34,
+   106.403,
    -17.7
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   108.66,
+   109.699,
    -18.3
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/woosh2.mp3",
-   109.61,
+   110.625,
    -19.4
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   110.11,
+   111.113,
    -18.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3",
-   110.18,
+   111.238,
    -18.4
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   112.9,
+   113.917,
    -8.4
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   113.71,
+   114.683,
    -16.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
-   114.2,
+   115.165,
    -24.1
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
-   116.76,
+   117.702,
    -5.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
-   118.6,
+   119.741,
    -23.1
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   118.73,
+   120.093,
    -15.3
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   121.44,
+   122.692,
    -11.2
   ],
   [
    "biblioteca_sfx/01_gancho_impacto/hit_enfase.mp3",
-   124.0,
+   125.421,
    -19.0
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   125.07,
+   126.419,
    -8.4
   ],
   [
    "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
-   125.8,
+   127.104,
    -8.4
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/woosh2.mp3",
-   126.26,
+   127.677,
    -17.4
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_vintage_camera_shutter_click.mp3",
-   129.37,
+   130.774,
    -7.8
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-   129.44,
+   130.977,
    -16.7
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_a_short_crisp_metallic_ding_like_tapping_a_glass_w.mp3",
-   132.05,
+   133.569,
    -14.0
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
-   134.8,
+   136.306,
    -21.6
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_metal_pans_and_spoons_clinking_in_a_busy_restauran.mp3",
-   136.2,
+   137.742,
    -14.4
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   136.96,
+   138.465,
    -14.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/pop_macio.mp3",
-   137.14,
+   138.626,
    -16.2
   ],
   [
    "biblioteca_sfx/03_foley_textura/gen_tiny_golden_bells_ringing_magical_shimmer.mp3",
-   137.82,
+   139.407,
    -9.2
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-   140.54,
+   142.353,
    -17.7
   ],
   [
    "biblioteca_sfx/05_ambiencia/vento_gelado.mp3",
-   143.5,
+   145.371,
    -17.6
   ],
   [
    "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
-   145.19,
+   146.961,
    -18.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
-   145.56,
+   147.38,
    -18.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
-   145.94,
+   147.727,
    -18.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
-   146.39,
+   148.138,
    -18.3
   ],
   [
    "biblioteca_sfx/03_foley_textura/explosao_abafada.mp3",
-   146.74,
+   148.458,
    -18.3
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-   146.94,
+   148.681,
    -17.7
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_rapido.mp3",
-   149.76,
+   151.565,
    -18.3
   ],
   [
    "biblioteca_sfx/02_transicoes_sutis/whoosh_grave.mp3",
-   150.994,
+   152.841,
    -15.7
   ]
  ],
@@ -940,7 +940,7 @@
   [
    "assets/musica/upbeat_brincalhao.mp3",
    0,
-   97.5,
+   97.7425073313783,
    0,
    1.5,
    0,
@@ -948,8 +948,8 @@
   ],
   [
    "assets/musica/descoberta_leve.mp3",
-   98.7,
-   114.05,
+   99.08955729794934,
+   115.02062426900585,
    2,
    0.5,
    0.5,
@@ -957,8 +957,8 @@
   ],
   [
    "assets/musica/upbeat_brincalhao.mp3",
-   114.0,
-   127.5,
+   114.97263450292398,
+   128.94924183877416,
    0,
    1.5,
    0.02,
@@ -966,8 +966,8 @@
   ],
   [
    "assets/musica/emocional_piano.mp3",
-   127.19999999999999,
-   141.1,
+   128.64884210526316,
+   142.97211111111108,
    1,
    1,
    0.5,
@@ -975,9 +975,9 @@
   ],
   [
    "assets/musica/upbeat_brincalhao.mp3",
-   141.0,
-   152.08,
-   17.044999999999987,
+   142.81316603773584,
+   153.90700000000004,
+   17.0311660377358,
    1.5,
    0.05,
    0.0
@@ -1043,55 +1043,55 @@
  },
  "tremor": [
   [
-   0.17,
+   0.19213381555153708,
    14
   ],
   [
-   15.370000000000001,
+   15.253433487756453,
    8
   ],
   [
-   30.419999999999998,
+   30.185089398734174,
    12
   ],
   [
-   33.55,
+   34.056518987341775,
    8
   ],
   [
-   34.42,
+   34.76927986348123,
    8
   ],
   [
-   35.76,
+   36.241517241379306,
    14
   ],
   [
-   83.8,
+   83.96278715120052,
    9
   ],
   [
-   116.78,
+   117.72165822784811,
    14
   ],
   [
-   124.02,
+   125.44140085498191,
    6
   ],
   [
-   145.25,
+   147.02109756097562,
    5
   ],
   [
-   146.0,
+   147.78707751396647,
    5
   ],
   [
-   146.45,
+   148.1984252793296,
    9
   ]
  ],
  "flash": [
-  129.38
+  130.7835947467167
  ]
 }
