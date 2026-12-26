@@ -16,7 +16,7 @@ Mais duas travas nossas: **os olhos sempre aparecem** (a reação é o que o pú
 |---|---|---|---|
 | **Vó** | conjuntinho verde-limão de manga bufante + raiz branca no cabelo escuro cacheado | óculos vinho retangular, unha e relógio vermelhos, cordão, pano de prato no ombro. **Arma secreta:** óculos escuro vermelho, só na hora da sentença (`vo(sol=True)`) | atrai: verde contra a parede azul, óculos vermelho · fica: raiz branca + sentença de óculos · espalha: "é igual à minha vó" |
 | **Biscoito** (cachorro) | uma orelha em pé, outra dobrada, cara séria | medalha de biscoito, placa BISCOITO na casinha. Nada na boca (opção 1 do dono; o dente parecia baba) | "cachorro caramelo" é 100/100 na busca: CARAMELO fica no título |
-| **Juninho, o neto** (opção B, rosto e cabelo escolhidos pelo dono em 26/12) | cachos loiros descoloridos, bem definidos, com a raiz e as laterais escuras | sobrancelha grossa, olhar sossegado de lado, argola de prata, corrente de elos, camisa com referência de anime (dono 26/12: "tira o 100%"), celular na mão. Sem óculos na testa: escondia o cabelo, que é a marca | o que "viu num vídeo" e faz errado |
+| **Juninho, o neto** (opção B, rosto e cabelo escolhidos pelo dono em 26/12) | cachos loiros descoloridos, bem definidos, com a raiz e as laterais escuras | sobrancelha grossa, olhar sossegado de lado, argola de prata, corrente de elos, camisa preta com nuvens vermelhas de contorno branco, lembrando a Akatsuki (dono 26/12; `CAMISA=nuvem`), celular na mão. Sem óculos na testa: escondia o cabelo, que é a marca | o que "viu num vídeo" e faz errado |
 | **Petisco, o gato** | focinho preto, de quem enfiou a cara no café | máscara marrom com risco branco, pinta preta na pata esquerda, orelhão pontudo, olho meio fechado de quem julga, pote roxo de orelhinha | estreia num vídeo de gato, não no do Biscoito |
 | **Gambá** | mora na casinha dos outros | barriga de pera, rabo rosa | piada fixa |
 | **Voz** | voz 1 (Lax, homem debochado), `python3 -m viitu.voz <p> --voz tS45q0QcrDHqHoaWdCDR` | sai do Otto | canal separado do Viitu |
@@ -49,3 +49,8 @@ Todas leram a frase certa (conferido por transcrição). A nota é do Gemini, se
 ## Voz nova: o que conferir sempre (26/12)
 - **Transcrever a narração inteira antes de desenhar.** A Lax falou "tatete" no lugar de "tapete" na frase da chamada; só apareceu na conferência palavra por palavra. Conserto: regravar só a frase (com a frase de antes e a de depois no pedido, para o tom sair igual) e encaixar nos silêncios.
 - Trocar a voz não refaz cena: `cinema3d/ritmo.py` estica ou aperta o relógio das cenas, dos sons e da câmera pelas palavras (`palavras_v1.json` = voz em que as cenas foram animadas).
+
+## Estampa de roupa (dono 26/12, sobre a camisa laranja com o kanji: "parece um disco reto na barriga e o desenho no original não fica ali")
+- Estampa segue a **curva do corpo** e dá a volta (frente, lados, costas e manga). Nunca um disco chapado colado na barriga.
+- Referência de anime ou filme: olhar **onde** o desenho fica no original antes de colocar. A forma é nossa, modelada do zero; não copiar logo, nome nem personagem.
+- Colar e cordão dão a volta no pescoço (`volta()` e `elos()` em `personagens.py`), nunca terminam no peito.

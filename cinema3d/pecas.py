@@ -1,7 +1,7 @@
 """Peças do piloto do caramelo: Juninho, pinguim, casa em corte, mansão, cozinha, portão, chuva, folhas, objetos das piadas."""
 from quintal import *
 FONTE = __file__.rsplit('/', 1)[0] + '/fontes/LilitaOne.ttf'; FONTE_JP = __file__.rsplit('/', 1)[0] + '/fontes/DelaGothicOne-neto.ttf'
-import os; from mathutils import Matrix; CAMISA = os.environ.get('CAMISA', 'goku')          # goku | pata | rosa
+import os; from mathutils import Matrix; CAMISA = os.environ.get('CAMISA', 'nuvem')          # nuvem (a do dono) | goku | pata | rosa
 SOL_DIR = Vector((0, 0, -1))
 
 
@@ -172,6 +172,17 @@ def patinha(o, x, zz, e, giro, pai):
             q = frente(o, *[(p + a * cx * e + b * cz * e)[i] for i in (0, 2)]); q = q if q[0] is not None else (p + a * cx * e + b * cz * e, n); k = bola('patinha', tuple(q[0] + q[1] * d), ((rx + f) * e, (rz + f) * e, .006), m, pai, seg=20); M = Matrix((a, b, q[1])).transposed(); k.rotation_euler = M.to_euler()
 
 
+def nuvem_pano(o, alvo, az, e, giro, pai):
+    """Nuvem vermelha gordinha de contorno branco, moldada na curva da roupa. alvo = ponto no eixo do corpo; az = lado (0 = frente, 90 = esquerda dele)."""
+    from mathutils.bvhtree import BVHTree
+    T = BVHTree.FromPolygons([v.co for v in o.data.vertices], [list(p.vertices) for p in o.data.polygons]); A = Vector(alvo); d = Vector((math.sin(R(az)), -math.cos(R(az)), 0)); p, n, *_ = T.ray_cast(A + d, -d)
+    lx = Vector((0, 0, 1)).cross(n).normalized(); lz = n.cross(lx); g = R(giro); a, b = lx * math.cos(g) + lz * math.sin(g), lz * math.cos(g) - lx * math.sin(g); VM, BR_ = massa('#DB1F2B', digital=0), massa('#FFF6E4', digital=0)
+    for cx, cz, rx, rz in ((-.040, .001, .023, .019), (-.012, .016, .027, .025), (.021, .010, .024, .021), (.046, -.003, .019, .015), (.002, -.011, .050, .014), (-.066, -.010, .019, .0085), (.070, -.013, .017, .0065)):
+        for m, f, h_ in ((BR_, .0062, .0008), (VM, 0, .0045)):
+            c = p + (a * cx + b * cz) * e; q = T.ray_cast(c + n * .3, -n); q = (q[0], q[1]) if q[0] is not None else (c, n); k = bola('nuvemp', tuple(q[0] + q[1] * h_), (rx * e + f, rz * e + f, .0062), m, pai, seg=20)
+            bx = (a - q[1] * a.dot(q[1])).normalized(); k.rotation_euler = Matrix((bx, q[1].cross(bx), q[1])).transposed().to_euler()
+
+
 def gente(tipo, loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None, boca='feliz', palp=.18):
     """genro = barrigudo de bigodão, camisa CHEFE curta · neto = marrento de cabelo descolorido · tio = magrelo de mullet, 'deixa comigo'.
     Mesma interface do juninho(): o escolhido entra no lugar dele sem mexer nas cenas."""
@@ -187,7 +198,7 @@ def gente(tipo, loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None,
         bolha('bermuda', [((0, 0, Z(.62)), (.225, .185, .09)), ((.115, 0, Z(.56)), (.135, 0, .36), .115, .12), ((-.115, 0, Z(.56)), (-.135, 0, .36), .115, .12)], massa('#2D5FA8'), .013, 7, z)
         tijolo('trena', (.215, -.175, Z(.625)), (.10, .06, .10), massa('#F4B92E', digital=0, brilho=.7), .02, (0, 0, 28), z, torto=0); prato('trenab', (.231, -.204, Z(.625)), .028, .01, N, z, rot=(90, 0, 28))
     elif NE:
-        CA = massa({'goku': '#F0701F', 'pata': '#26232E', 'rosa': '#F2668B'}[CAMISA]); GO = massa({'goku': '#24356E', 'pata': '#C9242F', 'rosa': '#FFF6E4'}[CAMISA], digital=0)
+        CA = massa({'goku': '#F0701F', 'pata': '#26232E', 'nuvem': '#211E28', 'rosa': '#F2668B'}[CAMISA]); GO = massa({'goku': '#24356E', 'pata': '#C9242F', 'nuvem': '#C9242F', 'rosa': '#FFF6E4'}[CAMISA], digital=0)
         tro = bolha('tronco', [((0, 0, Z(.80)), (0, 0, Z(.98)), .170, .160), ((0, 0, Z(1.02)), (.195, .115, .08)), ((0, 0, Z(.72)), (.215, .175, .10))], CA, .013, 8, z, mao=.01)
         prato('barra', (0, 0, Z(.625)), .205, .10, CA, z, r2=.198, chanfro=.03); bolha('quadril', [((0, 0, Z(.56)), (.165, .13, .09))], massa('#3E3A5E'), .012, 5, z)
         bolha('bermuda', [((.085, 0, Z(.54)), (.115, 0, .30), .095, .118), ((-.085, 0, Z(.54)), (-.115, 0, .30), .095, .118)], massa('#3E3A5E'), .013, 7, z)
@@ -196,6 +207,8 @@ def gente(tipo, loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None,
         if CAMISA == 'pata':          # patinha de cachorro vermelha de contorno branco espalhada, no lugar da nuvem famosa
             for x, h_, e, g_ in ((-.030, .775, 1.45, 12), (.118, .860, .80, -18), (-.118, .925, .66, 20), (.130, .705, .72, 26), (-.150, .690, .62, -16)):
                 patinha(tro, x, Z(h_), e, g_, z)
+        elif CAMISA == 'nuvem':          # escolhida pelo dono (26/12): preta com nuvens vermelhas em volta do corpo todo
+            for az, h_, e, g_ in ((-14, .775, 1.50, 4), (40, .880, .95, -6), (72, .735, 1.20, 5), (-72, .865, 1.10, -5), (130, .880, .95, 4), (180, .760, 1.45, -4), (-132, .875, .90, 6)): nuvem_pano(tro, (0, 0, Z(h_)), az, e, g_, z)
         else:          # 孫 = "neto" em japonês, no círculo da camisa de luta
             p, n = frente(tro, 0, Z(.790)); rx = 90 - math.degrees(math.asin(max(-1, min(1, n.z)))); prato('circulo', tuple(p + n * .002), .118, .020, BRA, z, rot=(rx, 0, 0), chanfro=.006)
             q = p + n * .012; k_ = letras('孫', tuple(q + Vector((0, 0, -.004))), .228, massa('#1C1A24', digital=0), FONTE_JP, (rx, 0, 0), .003, z); k_.data.offset = -.0030
@@ -218,7 +231,8 @@ def gente(tipo, loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None,
         tijolo('sola', (0, -.06, .012 - perna), (.122, .25, .022), massa({'genro': '#2D7FC1', 'neto': '#FFF6E4', 'tio': '#7A4A2A'}[tipo], digital=0), .01, pai=q, torto=0, cortes=2)
         rolinho('tira', [(-.056, -.03, .025 - perna), (-.028, -.09, .090 - perna), (0, -.150, .068 - perna), (.028, -.09, .090 - perna), (.056, -.03, .025 - perna)], .010, massa({'genro': '#F4B92E', 'neto': '#12A5A0', 'tio': '#7A4A2A'}[tipo], digital=0), q)
         o0 = (s * ox, 0, Z(1.02)); pts = pose.get(s, [(s * (ox + .10), -.01, Z(.84)), (s * (ox + .10), -.05, Z(.68)), (s * (ox + .08), -.10, Z(.56))]); omb = BR[s] = vazio('ombro', o0, z); rel = [(0, 0, 0)] + [(a - o0[0], b - o0[1], c - o0[2]) for a, b, c in pts]
-        ra = .052 if G else .037; bolha('manga', [((0, 0, .01), (rel[1][0] * .55, rel[1][1] * .55, rel[1][2] * .55), .088 if G else .072, .086 if G else .070)], CA, .011, 6, omb)
+        ra = .052 if G else .037; mg_ = bolha('manga', [((0, 0, .01), (rel[1][0] * .55, rel[1][1] * .55, rel[1][2] * .55), .088 if G else .072, .086 if G else .070)], CA, .011, 6, omb)
+        if NE and CAMISA == 'nuvem': nuvem_pano(mg_, tuple(Vector(rel[1]) * .30), s * 62, .80, s * 6, omb)
         if NE: v_ = Vector(rel[1]).normalized(); c_ = Vector(rel[1]) * .55 + v_ * .058; e1 = v_.orthogonal().normalized(); e2 = v_.cross(e1); rolinho('punhoj', [tuple(c_ + (e1 * math.cos(q) + e2 * math.sin(q)) * .050) for q in [i * math.tau / 12 for i in range(12)]], .013, GO, omb, fechado=True)
         rolinho('braco', rel, ra, PELE, omb, raios=[1.15] + [1] * (len(rel) - 2) + [.9]); m = rel[-1]
         bolha('mao', [(m, (.052, .048, .054)), *[((m[0], m[1] - .02, m[2] + d), (m[0] - s * .012, m[1] - .075, m[2] + d * 1.3), .017, .014) for d in (-.026, 0, .026)], ((m[0] - s * .02, m[1], m[2] + .02), (m[0] - s * .05, m[1] - .03, m[2] + .06), .017, .014)], PELE, .006, 4, omb)
