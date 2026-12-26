@@ -8,7 +8,7 @@ Substitui a sugestão do canal em espanhol (`dados/segundo_canal_2026-12-25.md`)
 
 - **Página do dono:** `estrategia.html` (gerada por `gera.py` a partir de `molde.html` + `temas.json` + `roteiro_piloto.txt`).
 - **Nicho:** bicho de casa/quintal explicado em 3D pela ESCALADA (solução boba → problema → "então você…" → apelido → próximo problema), 2:20–2:50.
-- **Nome proposto:** Bichos da Vó (`@bichosdavo`, livre em 25/12). Turma fixa: vó, Juninho, caramelo, gambá. Uma casa só.
+- **Nome proposto:** Bichos da Vó (`@bichosdavo`, livre em 25/12). Turma fixa (dono 26/12, `personagens.md`): vó, Biscoito (o caramelo), Juninho (o neto), o gato do dono, gambá. Uma casa só.
 - **Modelos:** say3D `UC6eaaIeN_X1i39vRQDlMu_g` · Anima HTML `UCxjprVj7SrQI7uHPi9gVKzw` · Desmontando o Mundo `UCoy58MTz5TS66V5VGk0pTew`.
 - **Primeiro passo depois do "pode":** piloto fora do ar (tema 1). 3D abaixo do nível dos modelos = não abre o canal.
 

@@ -5,7 +5,9 @@ from pathlib import Path
 import numpy as np
 RAIZ = Path(__file__).resolve().parent.parent; B = RAIZ / 'biblioteca_sfx'
 src = (RAIZ / 'cinema3d/caramelo.py').read_text(); src = src[src.index('CENAS = ['):]
-C = [(a, float(b)) for a, b in re.findall(r"\('(\w+)', ([\d.]+), \w+\)", src)]; FIM = float(re.search(r'FIM = ([\d.]+)', src)[1]); INI = dict(C)
+C = [(a, float(b)) for a, b in re.findall(r"\('(\w+)', ([\d.]+), \w+\)", src)]; FIM = float(re.search(r'FIM = ([\d.]+)', src)[1]); 
+sys.path.insert(0, str(RAIZ / 'cinema3d')); from ritmo import novo
+INI = dict(C); N = lambda c, t: novo(INI[c] + t); C = [(c, novo(t)) for c, t in C]; FIM = novo(FIM)
 q = [round(t * 12) for _, t in C] + [round(FIM * 12)]
 T, F = '02_transicoes_sutis/', '03_foley_textura/'
 PESO, LAJE, BAQUE = F + 'gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3', F + 'gen_a_heavy_concrete_slab_landing_on_the_floor_with_a_.mp3', F + 'baque_capim.mp3'
@@ -34,10 +36,10 @@ def mede(a):
     return med[a]
 sons = []
 for c, t, a, db in S:
-    pk, au = mede(a); longo = a.startswith('05_') or any(k in a for k in ('footsteps', 'dragged', 'frying', 'creaking', 'ripple', 'felt', 'gust', 'acelera', 'leaking')); at = INI[c] + t - (0 if longo else au); sons.append(['biblioteca_sfx/' + a, round(max(0, at), 3), round(float(db - pk), 1)])
-M = 'assets/musica/'; FIM_ = 152.08      # termina num compasso (28,125 s da faixa) em que ela ainda soa: o tempo forte seguinte é o começo do vídeo
+    pk, au = mede(a); longo = a.startswith('05_') or any(k in a for k in ('footsteps', 'dragged', 'frying', 'creaking', 'ripple', 'felt', 'gust', 'acelera', 'leaking')); at = N(c, t) - (0 if longo else au); sons.append(['biblioteca_sfx/' + a, round(max(0, at), 3), round(float(db - pk), 1)])
+M = 'assets/musica/'; FIM_ = FIM      # termina num compasso (28,125 s da faixa) em que ela ainda soa: o tempo forte seguinte é o começo do vídeo
 P = dict(fade_fim=.03, planos=[[c, (q[i + 1] - q[i]) / 12] for i, (c, _) in enumerate(C)], max_som=2.2, sons=sons,
-         musica=[[M + 'upbeat_brincalhao.mp3', 0, 97.5, 0, 1.5, 0, .02], [M + 'descoberta_leve.mp3', 98.7, 114.05, 2, .5, .5, .4], [M + 'upbeat_brincalhao.mp3', 114.0, 127.5, 0, 1.5, .02, .5], [M + 'emocional_piano.mp3', 127.2, 141.1, 1, 1, .5, .4], [M + 'upbeat_brincalhao.mp3', 141.0, FIM_, 28.125 - (FIM_ - 141.0), 1.5, .05, .0]],
+         musica=[[M + 'upbeat_brincalhao.mp3', 0, novo(97.5), 0, 1.5, 0, .02], [M + 'descoberta_leve.mp3', novo(98.7), novo(114.05), 2, .5, .5, .4], [M + 'upbeat_brincalhao.mp3', novo(114.0), novo(127.5), 0, 1.5, .02, .5], [M + 'emocional_piano.mp3', novo(127.2), novo(141.1), 1, 1, .5, .4], [M + 'upbeat_brincalhao.mp3', novo(141.0), FIM_, 28.125 - (FIM_ - novo(141.0)), 1.5, .05, .0]],
          zoom_padrao=[1.0, 1.045], zoom={'70': [1, 1], '01': [1, 1.09], '02': [1, 1.07], '03': [1, 1.08], '19': [1, 1.02], '30': [1, 1.02], '53': [1, 1.07], '65': [1, 1.09], '50': [1, 1.08], '15': [1, 1.08], '48': [1, 1.06], '05': [1, 1.10], '44': [1, 1]},
-         tremor=[[INI[c] + t, a] for c, t, a in (('01', .17, 14), ('09', .32, 8), ('17', .77, 12), ('19', .55, 8), ('19', 1.42, 8), ('19', 2.76, 14), ('42b', .5, 9), ('55', .43, 14), ('58', 1.42, 6), ('67b', .05, 5), ('67b', .8, 5), ('67b', 1.25, 9))], flash=[INI['60'] + 1.88])
+         tremor=[[N(c, t), a] for c, t, a in (('01', .17, 14), ('09', .32, 8), ('17', .77, 12), ('19', .55, 8), ('19', 1.42, 8), ('19', 2.76, 14), ('42b', .5, 9), ('55', .43, 14), ('58', 1.42, 6), ('67b', .05, 5), ('67b', .8, 5), ('67b', 1.25, 9))], flash=[N('60', 1.88)])
 (RAIZ / 'projetos/bv001_caramelo/plano.json').write_text(json.dumps(P, ensure_ascii=False, indent=1)); print(len(P['planos']), 'cenas', len(sons), 'sons', sum(d for _, d in P['planos']))

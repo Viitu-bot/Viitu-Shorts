@@ -35,7 +35,7 @@ def rapido():
 def plano_A():
     """0,0–2,25 s · Se você dá uma casinha pro seu cachorro..."""
     base(); cobogo(-.62, 1.47, 1.62, 3, 2); nuvem(-.6, 3.6, 3.55, 1.1); nuvem(.95, 4.2, 3.25, .8); varal(-1.7, 1.7, 1.02, 2.12)
-    cs = casinha((.60, .72, .02), -14, 'CARAMELO', FONTE, olhos=True); tapete((-.20, -.46, .02), 8)
+    cs = casinha((.60, .72, .02), -14, 'BISCOITO', FONTE, olhos=True); tapete((-.20, -.46, .02), 8)
     car = caramelo((-.17, -.40, .05), vira=14, mira=(.75, .12), cabeca=(4, 0, 18), palp=(.52, .40), sobr=(0, 10), boca='triste')
     v = vo((-.70, .66, .02), vira=22, mira=(.55, -.45), cabeca=(6, 0, 6), boca='torta')
     lata((1.12, .12, .02), 'espada', '#4FB0E5')
@@ -97,7 +97,7 @@ def plano_E():
 
 def plano_B():
     """3,7–5,5 s · Só que ele nem chega perto."""
-    base(); varal(-1.7, 1.7, 1.02, 2.12); tapete((-.05, -.42, .02), 8); casinha((.72, .95, .02), -14, 'CARAMELO', FONTE)
+    base(); varal(-1.7, 1.7, 1.02, 2.12); tapete((-.05, -.42, .02), 8); casinha((.72, .95, .02), -14, 'BISCOITO', FONTE)
     car = caramelo((-.05, -.36, .05), vira=6, mira=(-.05, 0), cabeca=(0, 0, 0), palp=(.4, .4), boca='reta')
     cam = camera((-.25, -3.4, 1.25), (0, -.4, .80), 84, (0, -.65, .85), 2.2)
 
@@ -121,7 +121,7 @@ def forno(g, loc=(0, -.12, .35)):
 
 def plano_C():
     """5,5–7,6 s · Aí você põe a mão lá dentro..."""
-    base(); g = casinha((.10, .55, .02), -10, 'CARAMELO', FONTE, olhos=True); oz = [o for o in bpy.context.scene.objects if o.name.startswith('oz')]; e0 = {o.name: tuple(o.scale) for o in oz}; d = forno(g, (0, -.05, .35)); lata((-.98, .45, .02), 'mj', '#F2668B')
+    base(); g = casinha((.10, .55, .02), -10, 'BISCOITO', FONTE, olhos=True); oz = [o for o in bpy.context.scene.objects if o.name.startswith('oz')]; e0 = {o.name: tuple(o.scale) for o in oz}; d = forno(g, (0, -.05, .35)); lata((-.98, .45, .02), 'mj', '#F2668B')
     m = braco_vo((.55, -1.6, .55), (0, 0, 14)); fum = [fumaca((0, 0, 0)) for _ in range(2)]
     cam = camera((-.35, -4.3, .95), (.10, .1, .52), 112, (.05, .05, .42), 2.4)
 
@@ -142,7 +142,7 @@ def plano_C():
 def plano_D():
     """7,6–9,6 s · ...e parece um forno."""
     base(); lata((-1.0, .85, .02), 'mj', '#F2668B')
-    g = casinha((.24, .30, .02), -38, 'CARAMELO', FONTE); d = forno(g)
+    g = casinha((.24, .30, .02), -38, 'BISCOITO', FONTE); d = forno(g)
     ovos = [ovo(g, (.30, -.24, 1.02), (0, 36, 10), 1.3), ovo(g, (.34, .17, 1.0), (0, 36, 60), 1.15)]; zs = (1.02, 1.0)
     fum = [fumaca((x, y, z)) for x, y, z in ((.42, -.10, 1.15), (.74, .10, 1.1))]
     car = caramelo((-.50, -.62, .02), vira=34, mira=(.6, .3), cabeca=(-6, 0, 10), palp=(.1, .1), boca='feliz'); li = lingua(car['cabeca'])

@@ -126,7 +126,7 @@ def casa_porta_corre(loc, rot=0, e=1.0):
     me = bpy.data.meshes.new('vao'); bm.to_mesh(me); bm.free(); from massinha import _obj
     o = _obj('vao', me, esc_, d); o.location = (0, -.4575, .10)
     arco = [(-.215, 0, .10), (-.215, 0, .42)] + [(math.cos(a) * .215, 0, .43 + math.sin(a) * .215) for a in [math.pi - math.pi * k / 8 for k in range(9)]] + [(.215, 0, .42), (.215, 0, .10)]
-    rolinho('arco', arco, .026, massa(PAL['friso']), d, loc=(0, -.465, 0)); tijolo('placa', (0, -.475, .815), (.60, .03, .15), massa('#FFF6E4'), .02, (0, 2, 0), g); letras('CARAMELO', (0, -.50, .812), .115, massa('#D8343B', digital=0), FONTE, (90, 2, 0), .012, g)
+    rolinho('arco', arco, .026, massa(PAL['friso']), d, loc=(0, -.465, 0)); tijolo('placa', (0, -.475, .815), (.60, .03, .15), massa('#FFF6E4'), .02, (0, 2, 0), g); letras('BISCOITO', (0, -.50, .812), .115, massa('#D8343B', digital=0), FONTE, (90, 2, 0), .012, g)
     for o in bpy.context.scene.objects:
         if o.name.split('.')[0] == 'arco' and o.parent is g: o.hide_render = True; o['nunca'] = 1
         if o.name.split('.')[0] in ('corte',) and o.parent is g: o.hide_render = True
@@ -155,38 +155,86 @@ def mansao(loc=(0, .5, 0)):
 
 
 # ---------- gente e bicho ----------
-def juninho(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None, boca='feliz', palp=.18):
-    """Juninho, o neto. Assinatura: magrelo, boné amarelo para trás, orelhão, bigodinho ralo, regata verde, bermuda azul."""
-    PELE, CA, BE, N = massa('#D89B72', sss=.2), massa('#7CC75B'), massa('#2D5FA8'), massa(ESC, digital=0, brilho=.5); pose = pose or {}
-    z = vazio('juninho', loc, rot=(0, 0, vira)); PN, BR = {}, {}
-    bolha('tronco', [((0, 0, .74), (0, 0, .98), .140, .165), ((0, -.03, .80), (.158, .138, .13)), ((0, 0, 1.02), (.19, .11, .08))], CA, .013, 8, z, mao=.01)
-    bolha('bermuda', [((0, 0, .60), (.165, .13, .09)), ((.085, 0, .56), (.105, 0, .36), .092, .105), ((-.085, 0, .56), (-.105, 0, .36), .092, .105)], BE, .013, 7, z)
-    rolinho('cos', [(M_ * .162, N_ * .130, .665) for M_, N_ in [(math.cos(k * math.tau / 12), math.sin(k * math.tau / 12)) for k in range(12)]], .020, massa('#FFF6E4', digital=0), z, fechado=True)
-    letras('JR', (0, -.178, .90), .16, massa('#FFF6E4', digital=0), FONTE, (86, 0, 0), .008, z)
-    bolha('pescoco', [((0, 0, 1.02), (0, -.01, 1.16), .062, .055)], PELE, .01, 5, z)
+def gente(tipo, loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None, boca='feliz', palp=.18):
+    """genro = barrigudo de bigodão, camisa CHEFE curta · neto = marrento de cabelo descolorido · tio = magrelo de mullet, 'deixa comigo'.
+    Mesma interface do juninho(): o escolhido entra no lugar dele sem mexer nas cenas."""
+    G, NE, TI = tipo == 'genro', tipo == 'neto', tipo == 'tio'; N = massa(ESC, digital=0, brilho=.5); pose = pose or {}
+    PELE = massa({'genro': '#D9966B', 'neto': '#D89B72', 'tio': '#E0A47C'}[tipo], sss=.2); BRA, OU = massa('#FFF6E4', digital=0), liso('#E9B93A', .25, .7)
+    dz = {'genro': -.04, 'neto': .0, 'tio': .20}[tipo]; ox = {'genro': .235, 'neto': .185, 'tio': .175}[tipo]; perna = .40 + dz
+    z = vazio(tipo, loc, rot=(0, 0, vira)); PN, BR = {}, {}; Z = lambda v: v + dz
+    if G:
+        CA = massa('#7CC75B')
+        bolha('pancinha', [((0, -.09, Z(.75)), (.245, .235, .17))], PELE, .013, 9, z, mao=.006); bola('umbigo', (0, -.322, Z(.715)), (.017, .008, .02), massa('#8E4F33', digital=0), z)
+        bolha('tronco', [((0, 0, Z(.90)), (0, 0, Z(1.0)), .205, .20), ((0, -.095, Z(.875)), (.262, .245, .135)), ((0, 0, Z(1.05)), (.245, .135, .085))], CA, .013, 9, z, mao=.01)
+        letras('CHEFE', (0, -.352, Z(.875)), .125, BRA, FONTE, (88, 0, 0), .010, z)
+        bolha('bermuda', [((0, 0, Z(.62)), (.225, .185, .09)), ((.115, 0, Z(.56)), (.135, 0, .36), .115, .12), ((-.115, 0, Z(.56)), (-.135, 0, .36), .115, .12)], massa('#2D5FA8'), .013, 7, z)
+        tijolo('trena', (.215, -.175, Z(.625)), (.10, .06, .10), massa('#F4B92E', digital=0, brilho=.7), .02, (0, 0, 28), z, torto=0); prato('trenab', (.231, -.204, Z(.625)), .028, .01, N, z, rot=(90, 0, 28))
+    elif NE:
+        CA = massa('#F2668B')
+        bolha('tronco', [((0, 0, Z(.80)), (0, 0, Z(.98)), .170, .160), ((0, 0, Z(1.02)), (.195, .115, .08)), ((0, 0, Z(.72)), (.215, .175, .10))], CA, .013, 8, z, mao=.01)
+        prato('barra', (0, 0, Z(.625)), .205, .10, CA, z, r2=.198, chanfro=.03); bolha('quadril', [((0, 0, Z(.56)), (.165, .13, .09))], massa('#3E3A5E'), .012, 5, z)
+        letras('100%', (0, -.200, Z(.765)), .13, BRA, FONTE, (87, 0, 0), .008, z)
+        bolha('bermuda', [((.085, 0, Z(.54)), (.115, 0, .30), .095, .118), ((-.085, 0, Z(.54)), (-.115, 0, .30), .095, .118)], massa('#3E3A5E'), .013, 7, z)
+        rolinho('corrente', [(math.cos(a) * .125, -.045 + math.sin(a) * .135, Z(1.045) - .075 * max(0, -math.sin(a))) for a in [i * math.tau / 14 for i in range(14)]], .019, OU, z, fechado=True); bola('ping', (0, -.198, Z(.945)), (.032, .014, .036), OU, z)
+    else:
+        CA = massa('#FF8A3D')
+        bolha('regata', [((0, 0, Z(.70)), (0, 0, Z(1.0)), .120, .140)], BRA, .012, 7, z, mao=.006)
+        for s in (1, -1):
+            bolha('camisa', [((s * .10, .015, Z(.68)), (s * .115, .02, Z(1.0)), .085, .095), ((s * .14, 0, Z(1.04)), (.07, .09, .06)), ((0, .07, Z(.70)), (0, .07, Z(1.0)), .09, .10)], CA, .012, 7, z, mao=.008)
+            for x, y, h_ in ((.128, -.082, .955), (.112, -.080, .83), (.150, -.066, .735)): bola('flor', (s * x, y, Z(h_)), (.030, .012, .030), massa('#FFE27A' if h_ != .80 else '#12A5A0', digital=0), z, rot=(0, 0, s * 38))
+        bolha('bermuda', [((0, 0, Z(.60)), (.145, .115, .075)), ((.075, 0, Z(.56)), (.085, 0, Z(.43)), .080, .088), ((-.075, 0, Z(.56)), (-.085, 0, Z(.43)), .080, .088)], massa('#12A5A0'), .012, 7, z)
+        rolinho('cinto', [(math.cos(a) * .150, math.sin(a) * .128, Z(.665)) for a in [i * math.tau / 12 for i in range(12)]], .014, N, z, fechado=True)
+        tijolo('pochete', (0, -.150, Z(.655)), (.20, .075, .105), massa('#D8343B', brilho=.6), .032, (0, 0, 0), z); rolinho('ziper', [(-.075, -.190, Z(.675)), (0, -.194, Z(.678)), (.075, -.190, Z(.675))], .006, OU, z)
+    bolha('pescoco', [((0, 0, Z(1.02)), (0, -.01, Z(1.16)), .085 if G else .058, .075 if G else .052)], PELE, .01, 5, z)
     for s in (1, -1):
-        q = PN[s] = vazio('pernaj', (s * .10, 0, .40), z)
-        rolinho('canela', [(0, 0, .02), (s * .008, -.012, -.15), (0, 0, -.35)], .040, PELE, q); bolha('joelho', [((s * .004, -.02, -.13), (.046, .045, .045))], PELE, .008, 4, q)
-        bolha('pej', [((0, -.06, -.355), (.05, .105, .033))], PELE, .009, 5, q); tijolo('sola', (0, -.06, -.388), (.115, .24, .022), massa('#F4B92E', digital=0), .01, pai=q, torto=0, cortes=2)
-        rolinho('tira', [(-.05, -.03, -.375), (-.025, -.09, -.318), (0, -.145, -.335), (.025, -.09, -.318), (.05, -.03, -.375)], .009, massa('#D8343B', digital=0), q)
-        o0 = (s * .185, 0, 1.0); pts = pose.get(s, [(s * .27, -.01, .82), (s * .28, -.05, .66), (s * .27, -.10, .54)]); omb = BR[s] = vazio('ombro', o0, z); rel = [(0, 0, 0)] + [(a - o0[0], b - o0[1], c - o0[2]) for a, b, c in pts]
-        rolinho('braco', rel, .040, PELE, omb, raios=[1.15] + [1] * (len(rel) - 2) + [.9]); m = rel[-1]
-        bolha('mao', [(m, (.048, .045, .05)), *[((m[0], m[1] - .02, m[2] + d), (m[0] - s * .012, m[1] - .075, m[2] + d * 1.3), .016, .013) for d in (-.026, 0, .026)], ((m[0] - s * .02, m[1], m[2] + .02), (m[0] - s * .05, m[1] - .03, m[2] + .055), .016, .013)], PELE, .006, 4, omb)
-    h = vazio('cabeca', (0, -.015, 1.30), z, cabeca); T = dict(raiz=z, cabeca=h, olhos=[], palp=[], bracos=BR, pernas=PN)
-    bolha('rosto', [((0, 0, .03), (.155, .155, .17)), ((0, -.035, -.10), (.105, .105, .095)), ((0, -.055, -.155), (.065, .065, .045))], PELE, .010, 9, h, mao=.005)
+        px = .135 if G else .10; q = PN[s] = vazio('perna', (s * px, 0, perna), z); r = .050 if G else .036
+        rolinho('canela', [(0, 0, .05), (s * .008, -.012, -perna * .38), (0, 0, .05 - perna)], r, PELE, q); bolha('joelho', [((s * .004, -.02, -perna * .34), (r + .008, r + .006, r + .006))], PELE, .008, 4, q)
+        if G:      # meia branca puxada + chinelo
+            bolha('meia', [((0, 0, .06 - perna), (0, 0, .22 - perna), .058, .060), ((0, -.06, .045 - perna), (.056, .108, .036))], BRA, .009, 5, q); rolinho('listra', [(math.cos(a) * .061, math.sin(a) * .061, .205 - perna) for a in [i * math.tau / 10 for i in range(10)]], .010, massa('#D8343B', digital=0), q, fechado=True)
+        else: bolha('pe', [((0, -.06, .045 - perna), (.05, .105, .033))], PELE, .009, 5, q)
+        tijolo('sola', (0, -.06, .012 - perna), (.122, .25, .022), massa({'genro': '#2D7FC1', 'neto': '#FFF6E4', 'tio': '#7A4A2A'}[tipo], digital=0), .01, pai=q, torto=0, cortes=2)
+        rolinho('tira', [(-.056, -.03, .025 - perna), (-.028, -.09, .090 - perna), (0, -.150, .068 - perna), (.028, -.09, .090 - perna), (.056, -.03, .025 - perna)], .010, massa({'genro': '#F4B92E', 'neto': '#12A5A0', 'tio': '#7A4A2A'}[tipo], digital=0), q)
+        o0 = (s * ox, 0, Z(1.02)); pts = pose.get(s, [(s * (ox + .10), -.01, Z(.84)), (s * (ox + .10), -.05, Z(.68)), (s * (ox + .08), -.10, Z(.56))]); omb = BR[s] = vazio('ombro', o0, z); rel = [(0, 0, 0)] + [(a - o0[0], b - o0[1], c - o0[2]) for a, b, c in pts]
+        ra = .052 if G else .037; bolha('manga', [((0, 0, .01), (rel[1][0] * .55, rel[1][1] * .55, rel[1][2] * .55), .088 if G else .072, .086 if G else .070)], CA, .011, 6, omb)
+        rolinho('braco', rel, ra, PELE, omb, raios=[1.15] + [1] * (len(rel) - 2) + [.9]); m = rel[-1]
+        bolha('mao', [(m, (.052, .048, .054)), *[((m[0], m[1] - .02, m[2] + d), (m[0] - s * .012, m[1] - .075, m[2] + d * 1.3), .017, .014) for d in (-.026, 0, .026)], ((m[0] - s * .02, m[1], m[2] + .02), (m[0] - s * .05, m[1] - .03, m[2] + .06), .017, .014)], PELE, .006, 4, omb)
+    h = vazio('cabeca', (0, -.015, Z(1.30)), z, cabeca); T = dict(raiz=z, cabeca=h, olhos=[], palp=[], sobr=[], bracos=BR, pernas=PN)
+    w = {'genro': 1.22, 'neto': 1.0, 'tio': .90}[tipo]; al = 1.16 if TI else 1.0
+    bolha('rosto', [((0, 0, .03), (.155 * w, .155, .17 * al)), ((0, -.035, -.10), (.112 * w, .108, .095)), ((0, -.055, -.155 * al), (.065 * w, .065, .045)), *([((s * .12, -.05, -.085), (.075, .08, .07)) for s in (1, -1)] if G else [])], PELE, .010, 9, h, mao=.005)
+    ex, ez, er = (.066 if G else .058), .045, .045
     for s in (1, -1):
-        bolha('orelhao', [((s * .175, .01, .0), (.030, .055, .075)), ((s * .205, -.005, .01), (.018, .045, .06))], PELE, .008, 5, h)
-        T['olhos'].append(olho('oj%d' % s, (s * .060, -.135, .045), .043, h, mira, iris='#3B2418', pupila=.55)); T['palp'].append(palpebra('pj%d' % s, (s * .060, -.135, .045), (.043, .040, .048), PELE, h, palp, s * 8)); PARES.append((T['olhos'][-1], T['palp'][-1]))
-        T.setdefault('sobr', []).append(rolinho('sobrj', [(s * .025, -.168, .112), (s * .062, -.168, .128), (s * .105, -.142, .112)], .0115, N, h, raios=[.8, 1.2, .6]))
-        for k in range(3): rolinho('big', [(s * (.012 + k * .017), -.178 + k * .004, -.062), (s * (.020 + k * .019), -.186 + k * .004, -.086)], .0055, N, h)
-    bolha('narizj', [((0, -.165, -.02), (0, -.215, -.035), .024, .032)], PELE, .006, 5, h)
-    BZ = {'feliz': [(-.062, -.150, -.105), (-.03, -.172, -.130), (.03, -.172, -.130), (.062, -.150, -.105)], 'triste': [(-.05, -.152, -.140), (-.02, -.170, -.118), (.02, -.170, -.118), (.05, -.152, -.140)], 'reta': [(-.045, -.158, -.12), (0, -.175, -.122), (.045, -.158, -.12)]}
+        bolha('orelhao', [((s * .175 * w, .01, .0), (.028, .05, .066)), ((s * .20 * w, -.005, .01), (.017, .04, .052))], PELE, .008, 5, h)
+        T['olhos'].append(olho('oj%d' % s, (s * ex, -.137, ez), er, h, mira, iris='#3B2418', pupila=.55)); T['palp'].append(palpebra('pj%d' % s, (s * ex, -.137, ez), (er, er * .93, er * 1.12), PELE, h, palp, s * (8 if not NE else -10))); PARES.append((T['olhos'][-1], T['palp'][-1]))
+        cs = {'genro': N, 'neto': N, 'tio': massa('#7B4322')}[tipo]
+        T['sobr'].append(rolinho('sobrj', [(s * .022, -.172, .108 if not NE else .100), (s * .064, -.172, .130), (s * .112, -.142, .110 if not NE else .124)], .020 if G else .0125, cs, h, raios=[.8, 1.2, .6]))
+    bolha('narizj', [((0, -.165, -.02), (0, -.215, -.035), .030 if G else .022, .046 if G else .029)], PELE, .006, 5, h)
+    BZ = {'feliz': [(-.066, -.152, -.108), (-.03, -.176, -.136), (.03, -.176, -.136), (.066, -.152, -.108)], 'triste': [(-.05, -.156, -.146), (-.02, -.174, -.124), (.02, -.174, -.124), (.05, -.156, -.146)], 'reta': [(-.045, -.162, -.126), (0, -.178, -.128), (.045, -.162, -.126)]}
+    if NE: BZ['feliz'] = [(-.040, -.166, -.128), (.0, -.176, -.132), (.040, -.166, -.118), (.066, -.150, -.098)]      # sorriso de um lado só
     T['bocas'] = {}
-    for k, v in BZ.items(): T['bocas'][k] = rolinho('bocaj', v, .0085, massa('#7A2E28', digital=0), h); T['bocas'][k].hide_render = k != boca
-    AM = massa('#F4B92E'); bolha('bone', [((0, .015, .095), (.172, .172, .125))], AM, .010, 6, h); bolha('aba', [((0, .20, .085), (.115, .125, .022))], AM, .009, 4, h, rot=(-8, 0, 0)); bola('botao', (0, .015, .222), .018, AM, h)
-    bolha('topete', [((.03, -.145, .150), (-.05, -.175, .155), .030, .020), ((.05, -.14, .145), (.09, -.165, .135), .022, .012)], N, .007, 4, h)
-    rolinho('lapis', [(.185, -.09, .055), (.19, .02, .062), (.195, .12, .07)], .010, massa('#E8506A', digital=0), h)
+    for k, v in BZ.items(): T['bocas'][k] = rolinho('bocaj', v, .009, massa('#7A2E28', digital=0), h); T['bocas'][k].hide_render = k != boca
+    if G:      # careca em cima, cabelo dos lados, bigodão, lápis
+        bolha('cabelo', [((s * .165, .045, .005), (.050, .095, .080)) for s in (1, -1)] + [((0, .125, .01), (.165, .055, .095))], N, .010, 6, h, mao=.006)
+        bolha('bigodao', [((0, -.205, -.078), (s * .075, -.180, -.098), .032, .022) for s in (1, -1)] + [((s * .075, -.180, -.098), (s * .112, -.150, -.080), .021, .010) for s in (1, -1)], N, .007, 4, h, mao=.004)
+        rolinho('lapis', [(.225, -.10, .055), (.230, .02, .062), (.232, .12, .07)], .011, massa('#E8506A', digital=0), h)
+        for a, b in ((-.05, .195), (.0, .205), (.05, .195)): rolinho('fio', [(a, .02, b - .02), (a * 1.2 + .02, .0, b + .035), (a * 1.4 + .07, -.02, b + .03)], .0055, N, h)
+    elif NE:      # descolorido, óculos espelhado na testa, risco na sobrancelha
+        LO = massa('#F6E08A'); bolha('cabelo', [((0, .025, .115), (.168, .165, .095)), ((0, .10, .02), (.150, .075, .10))], LO, .010, 6, h, mao=.010)
+        for s in (1, -1): bolha('lente', [((s * .060, -.142, .172), (.060, .020, .034))], liso('#3FA7F0', .05, .55, 1), .006, 5, h, rot=(0, 0, 0)); rolinho('aro', [(s * .010, -.160, .172), (s * .06, -.158, .208), (s * .122, -.118, .180), (s * .06, -.158, .136)], .009, N, h, fechado=True); rolinho('haste', [(s * .12, -.115, .172), (s * .172, -.03, .150), (s * .176, .04, .12)], .008, N, h)
+        bola('brinco', (.186, -.02, -.055), .016, liso('#EAF4FF', .1, .3, 1), h); rolinho('risco', [(.086, -.182, .112), (.082, -.184, .140)], .0065, PELE, h)
+    else:      # mullet, costeleta, bigodinho e dente de ouro
+        MU = massa('#7B4322'); bolha('mullet', [((0, .02, .150), (.150, .155, .080)), ((0, -.105, .195), (.105, .060, .048)), ((0, .115, .04), (0, .155, -.20), .125, .085), ((.06, .15, -.20), (.10, .16, -.27), .06, .03), ((-.06, .15, -.20), (-.10, .16, -.27), .06, .03), *[((s * .145, -.03, .06), (s * .140, -.045, -.05), .030, .020) for s in (1, -1)]], MU, .010, 6, h, mao=.010)
+        rolinho('bigodinho', [(-.062, -.168, -.088), (-.022, -.192, -.076), (0, -.196, -.082), (.022, -.192, -.076), (.062, -.168, -.088)], .010, MU, h, raios=[.4, 1.1, .8, 1.1, .4])
+        bolha('dentes', [((-.030, -.168, -.118), (.030, -.168, -.118), .017, .017)], massa('#FFFDF2', digital=0, brilho=.6), .005, 3, h, mao=0); tijolo('ouro', (.020, -.188, -.118), (.020, .010, .026), OU, .004, (0, 0, 8), h, torto=0, cortes=0)
     return T
+
+
+def martelo(pai, loc, rot=(0, 0, 0)):
+    g = vazio('martelo', loc, pai, rot); rolinho('cabo', [(0, 0, -.10), (0, 0, .12), (0, 0, .24)], .017, massa('#C98544', digital=0), g); tijolo('ferro', (0, 0, .25), (.17, .065, .065), massa('#8A93A6', digital=0, brilho=.7), .014, (0, 0, 0), g, torto=0); return g
+
+
+def juninho(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose=None, boca='feliz', palp=.18):
+    """O neto escolhido pelo dono (26/12, opção B): cabelo descolorido, óculos espelhado na testa, corrente, camisa rosa 100%."""
+    return gente('neto', loc, vira, mira, cabeca, pose, boca, palp)
 
 
 def pinguim(loc=(0, 0, 0), vira=0, e=1.0):

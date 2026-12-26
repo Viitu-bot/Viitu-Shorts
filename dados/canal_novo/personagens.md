@@ -11,15 +11,17 @@
 
 Mais duas travas nossas: **os olhos sempre aparecem** (a reação é o que o público mais elogia) e **a marca tem que ser entendida no celular** (se precisa explicar, sai).
 
-## Decisões
-| Quem | Pedido do dono | Avaliação | Estado |
+## Decisões (dono 26/12: "neto, 1, voz 1" + fotos da avó e do gato)
+| Quem | Marca principal (uma só) | Apoio | Os 3 pilares |
 |---|---|---|---|
-| Cachorro | chamar Biscoito; não entendeu se é dente ou baba | ✅ nome bom. ⚠️ "cachorro caramelo" é 100/100 na busca do YouTube (`viitu.buscas_yt`, 26/12): **CARAMELO continua no título**, Biscoito é o nome na placa e na fala. ❌ o dente saiu: mesmo maior e mais branco continuou parecendo baba no teste | esperando o dono: sem nada × língua de fora |
-| Vó | igual à avó dele, por foto, "adaptando pro máximo" | ✅ traço de gente de verdade foge do clichê bobe + óculos de gatinho. Cuidado: ela tem que parecer vó em 1 segundo; exagerar só 2 ou 3 traços; ela saber e topar | esperando foto |
-| Gato | ser o gato dele, por foto | ✅ gato é dos temas mais fortes do estudo (8,0 e 5,2 mi). Entra como dono do próprio vídeo, não espremido no do cachorro | esperando foto |
-| Juninho | nome e tipo genéricos; quer bem caricato | ✅ trocar. Proposta: vira o GENRO da vó (sogra × genro é briga que todo mundo conhece; briga de família rendeu 2× no estudo) | esperando escolha |
-| Voz | sair do Otto | ✅ dois canais com a mesma voz viram "o mesmo canal". Não usar voz batida (Keren, Will, Amandoca: mais de 1 bilhão de letras/ano) | esperando escolha |
-| Fim → começo | o último quadro não emenda no primeiro | ✅ erro nosso. O último pedaço (0,75 s) agora é o quintal do começo com a casinha já caindo; o último quadro é o instante antes do primeiro. O conselho vetou "repetir a imagem do começo", mas a #41 era de clipe LONGO e parado; aqui é menos de 1 s e em movimento | feito em `cinema3d` (cena 70) |
+| **Vó** (feita a partir da avó do dono) | conjuntinho verde-limão de manga bufante + raiz branca no cabelo escuro cacheado | óculos vinho retangular, unha e relógio vermelhos, cordão, pano de prato no ombro. **Arma secreta:** óculos escuro vermelho, só na hora da sentença (`vo(sol=True)`) | atrai: verde contra a parede azul, óculos vermelho · fica: raiz branca + sentença de óculos · espalha: "é a minha avó" |
+| **Biscoito** (cachorro) | uma orelha em pé, outra dobrada, cara séria | medalha de biscoito, placa BISCOITO na casinha. Nada na boca (opção 1 do dono; o dente parecia baba) | "cachorro caramelo" é 100/100 na busca: CARAMELO fica no título |
+| **Juninho, o neto** (opção B) | cabelo descolorido + óculos espelhado na testa | corrente, camisa rosa 100%, celular na mão | o que "viu num vídeo" e faz errado |
+| **Gato do dono** (falta o nome) | focinho preto, de quem enfiou a cara no café | máscara marrom com risco branco, pinta preta na pata esquerda, orelhão pontudo, olho meio fechado de quem julga, pote roxo de orelhinha | estreia num vídeo de gato, não no do Biscoito |
+| **Gambá** | mora na casinha dos outros | barriga de pera, rabo rosa | piada fixa |
+| **Voz** | voz 1 (Lax, homem debochado) | sai do Otto | canal separado do Viitu |
+
+Código: `vo()`, `gato()`, `potinho()`, `caramelo()` em `cinema3d/personagens.py`; `gente('neto')` em `cinema3d/pecas.py`.
 
 ## Foto de gente da família
 - A foto serve só para olhar os traços. Não vai para o GitHub, nem para o vídeo, nem para serviço de fora.

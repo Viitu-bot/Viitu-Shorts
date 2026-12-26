@@ -32,7 +32,7 @@ def sobe_po(P, t, a, e=1.4, z=.08, d=.5):
     for i, (o, x, y) in enumerate(P): u = min(1, max(0, (t - a) / d)); o.location = (x + (-.22 if i % 2 == 0 else .22) * u, y - .12 * u, z + .10 * u); o.scale = (max(.001, SEN(u * M.pi)) * e,) * 3
 def anda_vo(T, t, v=11, a=24):
     for s, q in T['pernas'].items(): q.rotation_euler[0] = R(a * SEN(t * v + (0 if s == 1 else M.pi)))
-def casa(loc, rot=0, nome='CARAMELO', **k): return casinha(loc, rot, nome, FONTE, **k)
+def casa(loc, rot=0, nome='BISCOITO', **k): return casinha(loc, rot, nome, FONTE, **k)
 FRENTE = {1: [(.27, -.16, .72), (.24, -.36, .66), (.17, -.50, .62)], -1: [(-.27, -.16, .72), (-.24, -.36, .66), (-.17, -.50, .62)]}
 def na_porta(g, e=.78, y=-.46, **k):
     """Caramelo deitado dentro da casinha, com a cara para fora da porta."""
@@ -146,7 +146,7 @@ def c15():
 
 
 def c16():
-    quintal(); G = vazio('forca', (0, 0, .02)); v = vo((-.10, .20, 0), 0, (0, .5), (-12, 0, 0), 'alto', 'feliz'); g = casa((-.10, .20, 1.54), 0, 'CARAMELO'); v['raiz'].parent = G; g.parent = G; gm = gamba((0, -.36, .30), 0, .1); gm['raiz'].parent = g; gm['raiz'].scale = (.8,) * 3
+    quintal(); G = vazio('forca', (0, 0, .02)); v = vo((-.10, .20, 0), 0, (0, .5), (-12, 0, 0), 'alto', 'feliz'); g = casa((-.10, .20, 1.54), 0, 'BISCOITO'); v['raiz'].parent = G; g.parent = G; gm = gamba((0, -.36, .30), 0, .1); gm['raiz'].parent = g; gm['raiz'].scale = (.8,) * 3
     d = caramelo((.62, -.45, .02), vira=-26, mira=(-.4, .8), cabeca=(-20, 0, 0), palp=(.02, .02), boca='triste'); P = poeira(((-.35, .1), (.2, .1))); C = Cam((0, (0, -7.6, 1.75), (0, 0, 1.22), 60, (0, 0, 1)))
     def pose(t):
         C(t); k = cai(t, .22, .55); a = .60 + .40 * k; G.scale = (1 + .22 * (1 - a), 1 + .22 * (1 - a), a); sobe_po(P, t, .2); treme = 1.2 * SEN(t * 46) * (t > .9); g.rotation_euler[1] = R(treme); G.location.x = .006 * SEN(t * 46) * (t > .9)
@@ -563,12 +563,13 @@ def c52():
 def c53():
     r = cozinha(True, (-.62, 1.50), .62, False); v = vo((0, -.10, .02), 0, (.6, -.2), (4, 0, 14), boca='reta'); C = Cam((0, (.0, -3.6, 1.18), (.0, 0, 1.06), 72, (0, -.3, 1.1)), (1.30, (.0, -2.5, 1.16), (.0, 0, 1.10), 76, (0, -.3, 1.1))); q = bpy.data.lights.new('rosto', 'AREA'); q.size = .7; q.energy = 12; q.color = (1, .84, .62); o = bpy.data.objects.new('rosto', q); bpy.context.scene.collection.objects.link(o); o.location = (1.1, -1.5, 1.6); olhar(o, (0, -.2, 1.05))
     def pose(t):
+        for l in v['sol']: l.hide_render = t < 1.30          # a sentença: óculos escuro vermelho no corte
         C(t); cab(v, vai(t, 1.3, 1.31, 4, 0) + vai(t, 1.95, 2.1, 0, 7), 0, vai(t, .7, .95, 16, -12) + (vai(t, 1.3, 1.31, 0, 12))); rosto(v, vai(t, .7, .85, .7, -.6) if t < 1.3 else 0, vai(t, 0, .1, -.2, -.1) if t < 1.3 else 0, pisca(t, (.72,), .42) if t < 1.3 else pisca(t, (2.02,), vai(t, 1.5, 1.7, .42, .56), .14))
     return pose
 
 
 def c54():
-    quintal(True); G = vazio('desfile', (0, .0, .02)); v = vo((0, 0, 0), 62, (0, .1), (2, 0, 0), 'alto', 'feliz'); g = casa((0, 0, 1.54), 0); v['raiz'].parent = G; g.parent = G; gm = gamba((0, -.36, .30), 0, .1); gm['raiz'].parent = g; gm['raiz'].scale = (.8,) * 3; d = caramelo((-1, -.05, .02), 90, pose='empe', palp=(.1, .1), boca='feliz'); d['raiz'].scale = (.9,) * 3; p = pinguim((-2, -.2, .02), 90, .95)
+    quintal(True); G = vazio('desfile', (0, .0, .02)); v = vo((0, 0, 0), 62, (0, .1), (2, 0, 0), 'alto', 'feliz', sol=True); g = casa((0, 0, 1.54), 0); v['raiz'].parent = G; g.parent = G; gm = gamba((0, -.36, .30), 0, .1); gm['raiz'].parent = g; gm['raiz'].scale = (.8,) * 3; d = caramelo((-1, -.05, .02), 90, pose='empe', palp=(.1, .1), boca='feliz'); d['raiz'].scale = (.9,) * 3; p = pinguim((-2, -.2, .02), 90, .95)
     C = Cam((0, (0, -7.6, 1.7), (0, 0, 1.18), 60, (0, 0, 1)))
     def pose(t):
         C(t); x = -.86 + .72 * t; f = t * 12; G.location = (x, 0, .02 + .025 * abs(SEN(f))); G.rotation_euler = (0, R(2.2 * SEN(f)), 0); anda_vo(v, t, 12, 26); d['raiz'].location = (x - .98, -.10, .02 + .012 * abs(SEN(f * 1.2))); andar(d, f * 1.2, 26); rabo(d, t, 16, 18); p['raiz'].location = (x - 1.80, -.22, .02 + .02 * abs(SEN(f))); p['raiz'].rotation_euler = (0, R(9 * SEN(f)), R(90)); cab(gm, 0, 0, vai(t, .9, 1.1, 20, -20) + 8 * SEN(t * 8)); cab(d, -6, 0, 0); rosto(d, .2, .3, .1)
@@ -724,7 +725,7 @@ def c69():
 
 def c70():
     """"porque..." = o mesmo quadro da cena 01, só que ANTES dela: a casinha ainda vem caindo do céu. O quadro seguinte ao último deste plano é o primeiro do vídeo."""
-    pose, _ = plano_A(); return lambda t: pose(t - duracao('70'))
+    pose, _ = plano_A(); return lambda t: pose(t - DUR0_70)
 
 
 CENAS = [('01', 0.0, plano_A), ('02', 2.10, plano_E), ('03', 3.40, plano_B), ('04', 5.10, c04), ('05', 6.85, c05), ('06', 8.05, c06), ('07', 10.05, plano_C), ('08', 12.45, plano_D), ('09', 15.05, c09), ('10', 16.6, c10), ('11', 18.6, c11),
@@ -733,6 +734,9 @@ CENAS = [('01', 0.0, plano_A), ('02', 2.10, plano_E), ('03', 3.40, plano_B), ('0
          ('48', 98.7, c48), ('49', 101.0, c49), ('50', 104.1, c50), ('51', 105.8, c51), ('52', 107.8, c52), ('53', 111.6, c53), ('54', 114.0, c54), ('55', 116.35, c55), ('56', 118.6, c56), ('58', 122.6, c58), ('59', 126.35, c59), ('60', 127.5, c60), ('61a', 129.9, c61a), ('61b', 131.3, c61b),
          ('62', 134.5, c62), ('64', 137.8, c64), ('65', 139.3, c65), ('66', 141.0, c66), ('67a', 143.5, c67a), ('67b', 145.2, c67b), ('68', 147.4, c68), ('69', 149.1, c69), ('70', 151.334, c70)]
 FIM = 152.08
+from ritmo import novo, velho
+INI0 = {c: round(t * FPS) / FPS for c, t, _ in CENAS}; DUR0_70 = round(FIM * FPS) / FPS - INI0['70']      # relógio da voz em que a cena foi animada
+CENAS = [(c, novo(t), f) for c, t, f in CENAS]; FIM = novo(FIM)
 
 
 def quadro_ini(i): return round(CENAS[i][1] * FPS) if i < len(CENAS) else round(FIM * FPS)
@@ -741,7 +745,8 @@ FIXA = {'01': (78, None, None), '70': (78, None, None), '02': (34.5, None, None)
 
 
 def montar(c):
-    r = next(x[2] for x in CENAS if x[0] == c)(); pose = r[0] if isinstance(r, tuple) else r
+    k = next(i for i, x in enumerate(CENAS) if x[0] == c); r = CENAS[k][2](); pose_ = r[0] if isinstance(r, tuple) else r; t0 = quadro_ini(k) / FPS
+    pose = lambda t: pose_(max(0, velho(t0 + t) - INI0[c]))
     if c not in FIXA: return pose
     lente, loc, alvo = FIXA[c]
     def parada(t):

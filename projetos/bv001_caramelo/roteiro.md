@@ -20,3 +20,12 @@ Marca aí quem tem um caramelo morando no tapete. E em noite de muito frio, ou d
 
 ## Mapa de cenas
 Ver `plano.json` (tempo de cada plano) e `cinema3d/caramelo.py` (cada plano é uma função).
+
+
+## ✏️ Texto novo proposto em 26/12 (esperando o "pode" do dono; só então vira voz)
+Só 4 frases mudam (nome Biscoito e apresentação do neto); o resto fica igual ao texto que o dono assistiu e gostou.
+- "a casinha vazia, e ele no tapete" → "a casinha vazia, e o **Biscoito** no tapete, do lado de fora."
+- "Aí o Juninho capricha" → "Aí o Juninho, **o neto**, capricha e constrói uma mansão. Erro."
+- "Meia-noite, ele tá no tapete de novo." → "Meia-noite, **e o Biscoito** tá no tapete de novo."
+- "Ele entra na hora. E o gambá…" → "**O Biscoito** entra na hora. E o gambá, que já morava lá dentro, foi junto."
+Voz escolhida pelo dono em 26/12: voz 1 (Lax).

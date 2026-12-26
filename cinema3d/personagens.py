@@ -70,7 +70,7 @@ def emissao(hexa, f):
 
 
 def caramelo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=(.35, .35), sobr=(0, 0), orelha=(1, 0), boca='reta', pose='sentado', rabo=0):
-    """Vira-lata caramelo. Assinatura: uma orelha em pé e a outra dobrada, focinho creme, meia branca, dente torto."""
+    """Vira-lata caramelo. O BISCOITO. Assinatura: uma orelha em pé e a outra dobrada + medalha de biscoito; focinho creme, meia branca, cara séria (sem nada na boca, dono 26/12)."""
     P, C, K, N = massa(CAR), massa(CREME), massa(CARE), massa(ESC, digital=0, brilho=.6)
     z = vazio('caramelo', loc, rot=(0, 0, vira))
     if pose == 'sentado':
@@ -102,7 +102,9 @@ def caramelo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=(.35, .3
         pesc = (0, -.10, .20)
         rb = rolinho('rabo', [(0, 0, 0), (.12, .12, -.04), (.30, .12, -.04), (.42, .02, -.03), (.46, -.08, -.01)], .048, P, z, raios=[1.1, 1.05, .95, .75, .12], loc=(0, .60, .10))
     col = rolinho('coleira', [(math.cos(a) * .142, math.sin(a) * .135, 0) for a in [i * math.pi / 6 for i in range(12)]], .022, massa('#D8343B', brilho=.5), z, fechado=True, loc=(0, pesc[1] + .012, pesc[2] - .05), rot=(14, 0, 0))
-    prato('medalha', (0, pesc[1] - .155, pesc[2] - .125), .034, .014, liso('#E9B93A', .25, .7), z, rot=(80, 0, 0), chanfro=.004)
+    k_ = .78 if pose == 'deitado' else 1; mx_, my_, mz_ = 0, pesc[1] - .167, pesc[2] - (.147 if pose != 'deitado' else .128)          # medalha de biscoito com gotas
+    prato('medalha', (mx_, my_, mz_), .058 * k_, .022, massa('#E3A85A', digital=0), z, rot=(80, 0, 0), chanfro=.008)
+    for a, c in ((-.022, .016), (.020, .022), (.004, -.024), (.030, -.012), (-.028, -.014)): bola('gotach', (mx_ + a * k_, my_ - .014 + c * .17, mz_ + c * k_), (.009 * k_, .007, .009 * k_), massa('#5A2E18', digital=0), z)
     h = vazio('cabeca', (pesc[0], pesc[1], pesc[2] + .16), z, cabeca); T = dict(raiz=z, cabeca=h, olhos=[], palp=[], sobr=[], orelhas=[], bocas={})
     bolha('cranio', [((0, .02, .05), (.215, .195, .19)), ((.1, -.03, -.035), (.115, .125, .11)), ((-.1, -.03, -.035), (.115, .125, .11))], P, .011, 10, h, mao=.007)
     bolha('focinho', [((0, -.185, -.055), (.112, .125, .083)), ((.052, -.215, -.078), (.066, .088, .062)), ((-.052, -.215, -.078), (.066, .088, .062)), ((0, -.06, .10), (0, -.17, .0), .036, .05)], C, .008, 7, h, mao=.005)
@@ -113,7 +115,6 @@ def caramelo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=(.35, .3
           'feliz': ((-.105, -.215, -.07), (-.055, -.28, -.125), (0, -.303, -.094), (.055, -.28, -.125), (.105, -.215, -.07))}
     for nb, bz in BZ.items():
         T['bocas'][nb] = rolinho('boca', bz, .0075, N, h); T['bocas'][nb].hide_render = nb != boca
-    tijolo('dente', (.045, -.288, -.125), (.022, .014, .032), massa('#FFFDF2', digital=0, brilho=.6), .006, (10, 8, 0), h, cortes=0)
     for i, s in enumerate((-1, 1)):  # -1 = esquerda da tela
         ex = (s * .088, -.148, .075)
         T['olhos'].append(olho('olho%d' % i, ex, .064, h, mira))
@@ -134,31 +135,62 @@ def caramelo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=(.35, .3
     return T
 
 
-def vo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose='cintura', boca='reta'):
-    """Vó. Assinatura: bobes coloridos no cabelo, óculos de gatinho turquesa, vestido florido, pano de prato no ombro, chinelo."""
-    PELE, VE, CAB, N = massa('#CF9068', sss=.2), massa('#6A5ACD'), massa('#DAD3E6'), massa(ESC, digital=0, brilho=.5)
+def mancha(nome, o, f, mat, pai, esp=.007, folga=.0015):
+    """Placa fina de massinha de outra cor colada por cima de `o`, só onde f(ponto) > 0; a borda acompanha a linha f = 0."""
+    bm = bmesh.new(); bm.from_mesh(o.data); val = {v: f(v.co) for v in bm.verts}
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if val[v] <= 0 and all(val[e.other_vert(v)] <= 0 for e in v.link_edges)], context='VERTS')
+    bm.normal_update(); nn = {v: v.normal.copy() for v in bm.verts}; h_ = .002
+    for v in bm.verts:
+        if f(v.co) > 0: continue
+        for _ in range(4):
+            a = f(v.co); g = Vector([(f(v.co + d) - f(v.co - d)) / (2 * h_) for d in (Vector((h_, 0, 0)), Vector((0, h_, 0)), Vector((0, 0, h_)))]); g -= nn[v] * g.dot(nn[v])
+            if g.length_squared < 1e-6: break
+            p = g * (-a / g.length_squared); v.co += p if p.length < .012 else p.normalized() * .012
+    for _ in range(4):          # alisa a borda
+        nv = {}
+        for v in bm.verts:
+            vz = [e.other_vert(v).co for e in v.link_edges if e.is_boundary]
+            if len(vz) == 2: nv[v] = v.co * .5 + (vz[0] + vz[1]) * .25
+        for v, c in nv.items(): v.co = c
+    for v in bm.verts: v.co += nn[v] * folga
+    me = bpy.data.meshes.new(nome); bm.to_mesh(me); bm.free(); me.materials.clear(); p_ = _obj_(nome, me, mat, pai)
+    p_.location = o.location; p_.rotation_euler = o.rotation_euler; me.polygons.foreach_set('use_smooth', [True] * len(me.polygons))
+    s = p_.modifiers.new('s', 'SOLIDIFY'); s.thickness = esp; s.offset = 1; b = p_.modifiers.new('b', 'BEVEL'); b.width = esp * .5; b.segments = 3; b.limit_method = 'ANGLE'
+    return p_
+
+
+PELE_VO, LIMA, LIMA2, VINHO, OURO = '#E3AB88', '#A6D42A', '#86B31C', '#A81C34', '#E9B93A'
+
+
+def relogio(pai, p, q):
+    """Relógio de pulseira vermelha: anel em volta do braço em p, virado na direção de q."""
+    g = vazio('relogio', p, pai); g.rotation_euler = (Vector(q) - Vector(p)).to_track_quat('Z', 'Y').to_euler()
+    rolinho('puls', [(math.cos(a) * .056, math.sin(a) * .056, 0) for a in [k * math.tau / 10 for k in range(10)]], .013, massa('#D8202E', digital=0, brilho=.6), g, fechado=True)
+    prato('mostr', (0, .064, 0), .024, .014, liso(OURO, .25, .7), g, rot=(90, 0, 0), chanfro=.004); return g
+
+
+def vo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose='cintura', boca='reta', sol=False):
+    """Vó (caricatura carinhosa, feita a partir da avó do dono, 26/12). Assinatura: conjuntinho verde-limão de manga bufante + raiz branca no cabelo escuro cacheado.
+    Apoio: óculos vinho retangular, unha e relógio vermelhos, pano de prato no ombro. sol=True = óculos escuro vermelho (só na hora da sentença)."""
+    PELE, VE, VE2, CAB, N = massa(PELE_VO, sss=.2), massa(LIMA), massa(LIMA2), massa('#33221E', brilho=.5), massa(ESC, digital=0, brilho=.5)
+    AR, OU, UN, AREIA = massa(VINHO, digital=0, brilho=.75), liso(OURO, .25, .7), massa('#D8202E', digital=0, brilho=.8), massa('#EAD3B6', digital=0)
     z = vazio('vo', loc, rot=(0, 0, vira))
-    ve = bolha('vestido', [((0, 0, .34), (.30, .25, .12)), ((0, 0, .34), (0, 0, .62), .27, .235), ((0, -.03, .62), (.25, .23, .2)), ((0, 0, .82), (.215, .165, .12))], VE, .016, 10, z, mao=.012)
-    # florzinhas coladas na superfície
-    from mathutils.bvhtree import BVHTree
-    bm = bmesh.new(); bm.from_mesh(ve.data); arv = BVHTree.FromBMesh(bm); bm.free()
-    rd = random.Random(4); feitas = []
-    for _ in range(900):
-        a, h_ = rd.uniform(-math.pi, math.pi), rd.uniform(.28, .84)
-        p, nn, _, _ = arv.ray_cast(Vector((math.cos(a) * 1, math.sin(a) * 1, h_)), Vector((-math.cos(a), -math.sin(a), 0)))
-        if not p or any((p - q).length < .092 for q in feitas): continue
-        feitas.append(p); f = vazio('flor', p, z); f.rotation_euler = nn.to_track_quat('Z', 'Y').to_euler(); f.scale = (rd.uniform(.85, 1.15),) * 3
-        c1 = massa(rd.choice(['#FFF6E4', '#FFF6E4', '#F7A8B8']), digital=0)
-        for k in range(5): bola('pet', (math.cos(k * 1.2566) * .017, math.sin(k * 1.2566) * .017, 0), (.0125, .0125, .006), c1, f, seg=12)
-        bola('mio', (0, 0, .003), (.009, .009, .007), massa('#F4B92E', digital=0), f, seg=12)
+    bolha('shorts', [((0, 0, .50), (.240, .200, .11)), ((.122, -.005, .47), (.136, -.005, .345), .128, .124), ((-.122, -.005, .47), (-.136, -.005, .345), .128, .124)], VE2, .013, 5, z, mao=.008)
+    bolha('vestido', [((0, 0, .505), (.284, .268, .095)), ((0, 0, .560), (0, 0, .68), .268, .240), ((0, -.02, .68), (.240, .210, .17)), ((0, 0, .83), (.212, .162, .11))], VE, .014, 8, z, mao=.010)
+    rolinho('barra', [(math.cos(a) * .283, math.sin(a) * .268, .470 + .010 * math.sin(a * 5)) for a in [k * math.tau / 24 for k in range(24)]], .017, VE, z, fechado=True)
     BR, PN = {}, {}
     for s in (1, -1):
+        rolinho('punho', [(s * .136 + math.cos(a) * .122, -.005 + math.sin(a) * .122, .245) for a in [k * math.tau / 12 for k in range(12)]], .012, VE2, z, fechado=True)
         zp = PN[s] = vazio('pernadavo', (0, 0, 0), z)
-        rolinho('pernav', [(s * .11, 0, .34), (s * .115, 0, .2), (s * .12, -.01, .05)], .052, PELE, zp)
-        bolha('pe', [((s * .125, -.06, .05), (.055, .1, .036))], PELE, .009, 6, zp)
-        tijolo('sola', (s * .125, -.06, .014), (.125, .235, .024), massa('#2D7FC1', digital=0), .011, (0, 0, 0), zp, torto=0, cortes=2)
-        rolinho('tira', [(s * .125 - .055, -.03, .03), (s * .125 - .03, -.09, .088), (s * .125, -.145, .07), (s * .125 + .03, -.09, .088), (s * .125 + .055, -.03, .03)], .0095, massa('#F4B92E', digital=0), zp)
-        bolha('manga', [((s * .185, 0, .825), (s * .255, 0, .765), .098, .088)], VE, .012, 7, z)
+        rolinho('pernav', [(s * .125, 0, .34), (s * .128, 0, .2), (s * .125, -.005, .07)], .056, PELE, zp, raios=[1.15, 1.08, .92])
+        bolha('pe', [((s * .125, -.055, .068), (.054, .105, .034))], PELE, .009, 6, zp)
+        for k in range(4): bola('unhape', (s * (.092 + k * .022), -.152 + abs(k - 1) * .006, .082), (.0085, .010, .006), UN, zp, seg=12)
+        tijolo('sola', (s * .125, -.055, .022), (.130, .250, .044), AREIA, .014, (0, 0, 0), zp, torto=0, cortes=2)
+        fita('tira', [(s * .125, -.128, .096), (s * .125, -.105, .112), (s * .125, -.080, .114)], .118, .012, AREIA, zp)
+        rolinho('tornoz', [(s * .125 + math.cos(a) * .060, .012 + math.sin(a) * .060, .122) for a in [k * math.tau / 10 for k in range(10)]], .012, AREIA, zp, fechado=True)
+        for k in (-1, 0, 1): bola('fivela', (s * .125 + k * .026, -.112, .117), (.012, .010, .008), OU, zp, seg=14)
+        mg = [((s * .232, 0, .795), (.108, .118, .092)), ((s * .272, -.002, .735), (.082, .098, .040))] + [((s * (.170 + .03 * abs(math.sin(a))), math.cos(a) * .05, .872), (s * (.262 + .055 * abs(math.sin(a))), math.cos(a) * .108, .765), .018, .024) for a in [k * math.pi / 6 for k in range(7)]]
+        bolha('manga', mg, VE, .0105, 4, z, mao=.006)
         if pose == 'cintura':
             pts = [(s * .25, 0, .77), (s * .40, .02, .66), (s * .40, -.06, .54), (s * .265, -.14, .53)]
         elif isinstance(pose, dict) and s in pose: pts = [(s * .25, 0, .77), *pose[s]]
@@ -167,52 +199,95 @@ def vo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose='cintura', boc
             pts = [(s * .25, 0, .77), (s * .34, -.02, .62), (s * .34, -.06, .46), (s * .33, -.10, .36)]
         omb = BR[s] = vazio('ombro', pts[0], z); pts = [(a - pts[0][0], b - pts[0][1], c - pts[0][2]) for a, b, c in pts]
         rolinho('braco', pts, .05, PELE, omb, raios=[1.1] + [1] * (len(pts) - 3) + [.9, .85])
-        mx = pts[-1]
+        mx = pts[-1]; q = tuple(Vector(mx).lerp(Vector(pts[-2]), .30))
+        if s == 1: relogio(omb, tuple(Vector(mx).lerp(Vector(pts[-2]), .36 if pose != 'cintura' else .40)), pts[-2])
         bolha('mao', [(mx, (.056, .05, .05)), ((mx[0] - s * .03, mx[1] - .03, mx[2] + .012), (mx[0] - s * .075, mx[1] - .05, mx[2] + .01), .021, .018), ((mx[0] - s * .03, mx[1] - .035, mx[2] - .022), (mx[0] - s * .075, mx[1] - .055, mx[2] - .022), .021, .018)], PELE, .007, 5, omb)
+        for dy, dz in ((-.058, .012), (-.063, -.020)): bola('unha', (mx[0] - s * .086, mx[1] + dy, mx[2] + dz), (.014, .012, .011), UN, omb, seg=14)
     for zp in PN.values():          # a perna gira no quadril
         zp.location = (0, 0, .34)
         for c in zp.children: c.location.z -= .34
-    # gola de crochê
-    for k in range(18):
-        a = k * math.tau / 18; bola('gola', (math.cos(a) * .128, math.sin(a) * .115 - .01, .908 - .022 * (1 - math.sin(a))), (.027, .027, .013), massa('#FFF6E4', digital=0), z, seg=14)
+    # cordão com medalha
+    rolinho('cordao', [(math.sin(a) * .132, .02 - math.cos(a) * (.262 if math.cos(a) > 0 else .10), .900 - .115 * max(0, math.cos(a)) ** 1.5) for a in [k * math.tau / 16 for k in range(16)]], .0068, OU, z, fechado=True); prato('medalhao', (0, -.250, .760), .030, .010, OU, z, rot=(76, 0, 0), chanfro=.003)
     # pano de prato no ombro
-    rolinho  # (peças retas): faixa que cai na frente e atrás
-    pano = [(-.17, .13, .74), (-.17, .09, .90), (-.17, -.02, .945), (-.17, -.13, .88), (-.175, -.215, .74), (-.175, -.245, .62)]
-    fita('pano', pano, .15, .014, massa('#FDF7EA'), z)
-    for zz in (.665, .64): fita('lis', [(-.175, -.2465, zz + .008), (-.175, -.2475, zz - .008)], .152, .016, massa('#D8343B', digital=0), z)
+    fita('pano', [(-.17, .15, .74), (-.17, .10, .905), (-.17, -.02, .955), (-.17, -.145, .885), (-.175, -.230, .74), (-.175, -.262, .62)], .15, .014, massa('#FDF7EA'), z)
+    for zz in (.665, .64): fita('lis', [(-.175, -.2625, zz + .008), (-.175, -.2635, zz - .008)], .152, .016, massa('#D8343B', digital=0), z)
     h = vazio('cabeca', (0, -.02, 1.10), z, cabeca); T = dict(raiz=z, cabeca=h, olhos=[], palp=[], bracos=BR, pernas=PN)
-    bolha('rosto', [((0, 0, 0), (.215, .2, .215)), ((.095, -.05, -.075), (.115, .12, .1)), ((-.095, -.05, -.075), (.115, .12, .1)), ((0, -.06, -.14), (.085, .09, .06))], PELE, .011, 10, h, mao=.006)
+    bolha('pescoco', [((0, .01, -.14), (0, .015, -.24), .095, .10)], PELE, .012, 5, h)
+    bolha('rosto', [((0, 0, .005), (.205, .2, .220)), ((.092, -.05, -.080), (.118, .122, .100)), ((-.092, -.05, -.080), (.118, .122, .100)), ((0, -.06, -.145), (.090, .09, .062))], PELE, .011, 10, h, mao=.006)
     for s in (1, -1):
-        bola('bochecha', (s * .125, -.158, -.075), (.047, .022, .038), massa('#E8806F', digital=0), h, rot=(12, 0, s * 32))
-        bolha('orelha', [((s * .215, .01, -.02), (.028, .045, .055))], PELE, .008, 5, h)
-        bola('brinco', (s * .235, -.02, -.085), .02, liso('#F6E7B0', .2, .2, 1), h)
+        bola('bochecha', (s * .128, -.158, -.080), (.044, .018, .034), massa('#EE9A86', digital=0, mancha=0, calombo=0), h, rot=(12, 0, s * 32))
         T['olhos'].append(olho('ov%d' % s, (s * .078, -.168, .022), .046, h, mira, iris='#3B2418', pupila=.6))
-        T['palp'].append(palpebra('pv%d' % s, (s * .078, -.168, .022), (.046, .043, .052), PELE, h, .42, s * -6)); PARES.append((T['olhos'][-1], T['palp'][-1]))
-        # óculos de gatinho
-        pts = [(-.066, 0, .022), (-.05, 0, -.045), (0, 0, -.062), (.052, 0, -.045), (.074, 0, .012), (.098, 0, .066), (.045, 0, .056), (-.03, 0, .05)]
-        rolinho('aro', [(s * x, y, q) for x, y, q in pts], .0125, massa('#12A5A0', digital=0, brilho=.7), h, fechado=True, loc=(s * .083, -.232, .02), rot=(4, 0, s * 12))
-        rolinho('haste', [(s * .165, -.20, .06), (s * .215, -.10, .05), (s * .225, .02, .03)], .009, massa('#12A5A0', digital=0, brilho=.7), h)
-        rolinho('sobrv', [(s * .035, -.203, .108), (s * .08, -.202, .128), (s * .13, -.17, .118)], .0145, CAB, h, raios=[.8, 1.1, .6])
-    rolinho('ponte', [(-.025, -.236, .03), (0, -.243, .04), (.025, -.236, .03)], .0105, massa('#12A5A0', digital=0, brilho=.7), h)
-    bolha('narizv', [((0, -.235, -.045), (.043, .046, .038)), ((0, -.205, .0), (.024, .03, .05))], PELE, .007, 6, h)
-    bv = {'reta': [(-.06, -.222, -.128), (-.02, -.238, -.12), (.02, -.238, -.12), (.06, -.222, -.128)], 'feliz': [(-.075, -.205, -.105), (-.035, -.232, -.135), (.035, -.232, -.135), (.075, -.205, -.105)],
+        T['palp'].append(palpebra('pv%d' % s, (s * .078, -.168, .022), (.046, .043, .052), PELE, h, .36, s * 4)); PARES.append((T['olhos'][-1], T['palp'][-1]))
+        # óculos retangular vinho
+        pts = [(s * x, 0, q) for x, q in ((-.062, .046), (.0, .050), (.070, .054), (.082, .040), (.076, -.020), (.058, -.046), (.0, -.050), (-.050, -.044), (-.066, -.020), (-.070, .030))]
+        rolinho('aro', pts, .0125, AR, h, fechado=True, loc=(s * .086, -.234, .020), rot=(4, 0, s * 12))
+        lente = tijolo('lentesol', (s * .090, -.232, .022), (.150, .010, .100), liso('#E3122A', .06, .1, 1), .004, (4, 0, s * 12), h, torto=0, cortes=0); lente.hide_render = not sol; T.setdefault('sol', []).append(lente)
+        rolinho('haste', [(s * .168, -.205, .058), (s * .210, -.10, .052), (s * .222, .02, .03)], .009, AR, h)
+        rolinho('sobrv', [(s * .030, -.200, .100), (s * .078, -.200, .122), (s * .135, -.168, .104)], .0098, massa('#4A3029', digital=0), h, raios=[1.1, 1.1, .5])
+        rolinho('argola', [(s * .214 + math.cos(a) * .006 * s, -.070 + math.cos(a) * .020, -.100 + math.sin(a) * .024) for a in [k * math.tau / 10 for k in range(10)]], .0068, OU, h, fechado=True)
+    rolinho('ponte', [(-.022, -.238, .036), (0, -.246, .044), (.022, -.238, .036)], .0105, AR, h)
+    bolha('narizv', [((0, -.235, -.045), (.041, .046, .036)), ((0, -.205, .0), (.022, .03, .05))], PELE, .007, 6, h)
+    bv = {'reta': [(-.06, -.222, -.128), (-.02, -.238, -.12), (.02, -.238, -.12), (.06, -.222, -.128)], 'feliz': [(-.085, -.200, -.098), (-.040, -.234, -.136), (.040, -.234, -.136), (.085, -.200, -.098)],
           'torta': [(-.06, -.222, -.135), (-.02, -.238, -.125), (.03, -.236, -.115), (.075, -.21, -.1)]}[boca]
-    rolinho('bocav', bv, .0095, massa('#9C3B34', digital=0), h)
-    # cabelo + bobes
-    bolha('cabelo', [((0, .045, .055), (.232, .205, .2)), ((0, .09, -.02), (.225, .16, .18))], CAB, .012, 8, h, mao=.01)
-    cores = ['#F2668B', '#7CC75B', '#F4B92E', '#4FB0E5']
-    i = 0
-    for fil, (yy, zz, xs) in enumerate([(-.135, .195, (-.13, 0, .13)), (-.02, .265, (-.145, 0, .145)), (.11, .245, (-.13, 0, .13))]):
-        for x in xs:
-            cz = zz - abs(x) * .55; b = vazio('bobe', (x, yy, cz), h, (0, x * 200, 0))
-            prato('tubo', (0, 0, 0), .046, .125, massa(cores[i % 4], digital=0, brilho=.55), b, rot=(0, 90, 0), chanfro=.01, seg=24)
-            for q in (-.036, -.012, .012, .036):
-                rolinho('mecha', [(q, math.cos(a) * .052, math.sin(a) * .052) for a in [k * math.tau / 8 for k in range(8)]], .0135, CAB, b, fechado=True)
-            i += 1
+    rolinho('bocav', bv, .0115, massa('#B8344A', digital=0, brilho=.6), h, raios=[.7, 1.1, 1.1, .7])
+    # cabelo escuro mecha por mecha: puxado para trás, ondulado até o queixo, ponta virada; as da frente nascem brancas
+    cb = [((0, .050, .055), (.214, .188, .188)), ((0, .115, -.080), (.205, .110, .150))] + [((s * .205, .045, .080), (s * .222, .045, -.130), .055, .050) for s in (1, -1)]
+    rolinho('risca', [(0, -.120, .196), (0, -.060, .236), (0, .02, .246), (0, .10, .225)], .022, massa('#D9D0CB', digital=0), h)
+    bolha('cabelo', cb, CAB, .012, 7, h, mao=.010); CB2, BRC = massa('#4A332C', brilho=.5), massa('#D9D0CB', digital=0); rd = random.Random(8)
     for s in (1, -1):
-        b = vazio('bobe', (s * .215, .0, .05), h, (0, 90, 0)); prato('tubo', (0, 0, 0), .043, .12, massa(cores[(i + s) % 4], digital=0, brilho=.55), b, rot=(0, 90, 0), chanfro=.01, seg=24)
-        for q in (-.034, -.011, .011, .034): rolinho('mecha', [(q, math.cos(a) * .049, math.sin(a) * .049) for a in [k * math.tau / 8 for k in range(8)]], .013, CAB, b, fechado=True)
+        for k in range(7):
+            y = -.112 + k * .043; topo = .238 - .30 * max(0, abs(y - .02) - .03) - .012 * (k == 0); w = rd.uniform(-.008, .008); fim = -.158 + .020 * (k % 3) + w; ab = .014 * (k % 2)
+            base = [(.012, topo), (.080, topo + .006), (.158 + w, topo - .050), (.222 + ab, .098), (.254 + ab, .030), (.262 + ab, -.030), (.262 + ab, -.085), (.268 + ab, fim + .012), (.292 + ab, fim - .018), (.326 + ab, fim - .008), (.334 + ab, fim + .024), (.312 + ab, fim + .036), (.300 + ab, fim + .016)]
+            pts = [(s * (x + (.017 * math.sin(k * 1.9 + j * 1.75) if 2 < j < 9 else 0)), y + min(j, 4) * .004 + (.016 * math.cos(k * 1.9 + j * 1.75) if 2 < j < 9 else 0), zz) for j, (x, zz) in enumerate(base)]
+            m_ = CAB if k % 2 == 0 else CB2; rolinho('mecha', pts, .034, m_, h, raios=[.75, .95, 1.05, 1.1, 1.1, 1.05, 1.05, 1, .92, .80, .66, .50, .15])
+            if k < 4:          # mecha branca fina, deitada em cima da escura, que vai afinando
+                rr = [.030, .029, .023, .014, .003]; RE = (.75, .95, 1.05, 1.1, 1.1); fio = []
+                for j in range(5 - (k > 1)): q_ = Vector(pts[j]); nn = (q_ - Vector((0, .04, .05))).normalized(); fio.append(tuple(q_ + nn * (.034 * RE[j] - rr[j] * .55)))
+                rolinho('raiz', fio, .030, BRC, h, raios=[x / .030 for x in rr[:len(fio) - 1]] + [.08])
+            if k in (1, 3, 5): rolinho('cachinho', [(s * (.205 + .022 * math.cos(q * 1.3)), y + .030 * math.sin(q * 1.3), .02 - q * .021) for q in range(10)], .020, m_, h, raios=[.6, 1, 1.05, 1.05, 1, 1, .95, .85, .6, .2])
     return T
+
+
+def gato(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=.42, rabo=0):
+    """O gato do dono (fotos de 26/12). Assinatura: focinho preto, de quem enfiou a cara no café. Apoio: máscara marrom com risco branco, pinta na pata, orelhão pontudo."""
+    MA, PR, BR_, RS = massa('#6B4A3C'), massa('#2A1B18', brilho=.5), massa('#FBF3E6'), massa('#EDA99E', digital=0); z = vazio('gato', loc, rot=(0, 0, vira))
+    cp = bolha('gtcorpo', [((0, .11, .150), (.150, .165, .145)), ((0, .06, .19), (0, -.015, .37), .128, .088), *[((s * .105, .05, .105), (.075, .125, .100)) for s in (1, -1)]], MA, .011, 8, z, mao=.008)
+    mancha('peito', cp, lambda p: min(-.030 - p.y - abs(p.x) * .45 + (p.z - .2) * .16, .5), BR_, z, .008)
+    for s in (1, -1):
+        pt = bolha('gtperna', [((s * .056, -.070, .285), (s * .062, -.112, .055), .044, .036), ((s * .064, -.140, .034), (.044, .060, .033))], BR_, .009, 6, z)
+        if s == 1: mancha('pinta', pt, lambda p: 1 - math.sqrt(((p.x - .085) / .042) ** 2 + ((p.y + .125) / .060) ** 2 + ((p.z - .150) / .040) ** 2), massa('#3A2A26', digital=0), z, .006)
+        bolha('gttras', [((s * .135, -.045, .036), (.046, .085, .036))], BR_, .009, 6, z)
+        for d in (-.016, .016): rolinho('dedo', [(s * .064 + d, -.196, .026), (s * .064 + d, -.193, .044), (s * .064 + d, -.180, .058)], .0045, MA, z)
+    rb = rolinho('gtrabo', [(0, 0, 0), (.10, .10, -.012), (.21, .06, -.010), (.27, -.06, -.004), (.26, -.18, .004 + rabo * .06), (.20, -.25, .016 + rabo * .12), (.17, -.262, .020 + rabo * .14)], .036, PR, z, raios=[1.1, 1.05, 1, .98, .95, .85, .1], loc=(.02, .23, .045))
+    h = vazio('cabeca', (0, -.035, .475), z, cabeca); T = dict(raiz=z, cabeca=h, olhos=[], palp=[], orelhas=[], rabo=rb)
+    cr = bolha('gtcranio', [((0, 0, .02), (.158, .130, .122)), *[((s * .072, -.040, -.035), (.080, .078, .064)) for s in (1, -1)], *[((s * .030, -.112, -.036), (.042, .038, .031)) for s in (1, -1)], ((0, -.100, -.064), (.034, .032, .022))], BR_, .0085, 7, h, mao=.005)
+    def masc(p):
+        fr = min(1, max(0, -p.y * 14)); risco = (.007 + .030 * min(1, max(0, (.075 - p.z) / .095))) * fr * min(1, max(0, (.150 - p.z) * 30))
+        return min(p.z + .030 + abs(p.x) * .10 + (0 if p.y < 0 else p.y * .5), abs(p.x) - risco + (0 if fr else 1))
+    mancha('mascara', cr, masc, MA, h, .007)
+    mancha('focinhopreto', cr, lambda p: min(1 - math.sqrt((p.x / (.046 + .30 * max(0, -.010 - p.z))) ** 2 + ((p.z + .028) / .046) ** 2), (-.075 - p.y) * 20), PR, h, .010)
+    bolha('gtnariz', [((0, -.158, -.012), (.022, .014, .014)), ((0, -.158, -.022), (.011, .012, .012))], liso('#120B0A', .14, coat=1), .004, 4, h, mao=0)
+    for s in (1, -1): rolinho('gtboca', [(0, -.166, -.040), (s * .014, -.163, -.058), (s * .036, -.148, -.060)], .0042, massa('#8A6A60', digital=0), h)
+    for s in (1, -1):
+        for k, (dz, dx) in enumerate(((.012, 0), (-.004, .012), (-.020, 0))): rolinho('bigodeg', [(s * .062, -.130, -.038 + dz * .6), (s * (.135 + dx), -.150, -.036 + dz * 2), (s * (.205 + dx), -.135, -.050 + dz * 3.2)], .0030, liso('#FFFFFF', .3), h, raios=[1, .8, .3])
+        g = vazio('orelha', (s * .092, .020, .098), h, (6, s * 15, s * -8)); g.scale = (1, .55, 1)
+        bolha('o', [((0, 0, -.02), (s * .010, 0, .165), .066, .010), ((s * -.012, 0, .02), (.060, .040, .060))], PR, .008, 5, g, mao=.004); bolha('od', [((0, -.045, .012), (s * .008, -.024, .118), .042, .009)], RS, .007, 4, g, mao=0)
+        rolinho('tufo', [(s * .008, 0, .155), (s * .011, 0, .180), (s * .016, .002, .198)], .009, PR, g, raios=[1.2, .7, .15]); T['orelhas'].append(g)
+        for k in range(3): rolinho('pelo', [(s * -.030, -.040, .0 + k * .012), (s * (-.020 + k * .008), -.070, .032 + k * .014), (s * (-.006 + k * .01), -.068, .058 + k * .012)], .0048, BR_, g, raios=[1, .8, .2])
+        ex = (s * .064, -.104, .026); e = olho('og%d' % s, ex, .043, h, mira, iris='#CDBF5A', pupila=.74); next(c for c in e.children if '_q' in c.name).scale = (.0095, .008, .027); T['olhos'].append(e)
+        T['palp'].append(palpebra('pg%d' % s, ex, (.043, .040, .048), MA, h, palp, s * -9)); PARES.append((e, T['palp'][-1]))
+    return T
+
+
+def potinho(loc, hexa='#B24BC4', racao=True, vira=0):
+    """Pote de ração com orelha de gato (o do gato do dono)."""
+    g = vazio('potinho', loc, rot=(0, 0, vira)); m = massa(hexa, digital=0, brilho=.65)
+    prato('pbase', (0, 0, .045), .150, .090, m, g, r2=.125, chanfro=.016); rolinho('pborda', [(math.cos(a) * .112, math.sin(a) * .112, .090) for a in [k * math.tau / 14 for k in range(14)]], .015, m, g, fechado=True); prato('pfundo', (0, 0, .090), .102, .006, massa('#7E2F8E', digital=0), g, chanfro=.001)
+    for s in (1, -1): bolha('porelha', [((s * .078, -.100, .060), (s * .092, -.112, .122), .036, .010)], m, .008, 4, g, mao=0)
+    if racao:
+        rd = random.Random(3)
+        for _ in range(7): bola('graoz', (rd.uniform(-.24, .24), rd.uniform(-.24, -.17), .010), .013, massa('#A8703C', digital=0), g, seg=12)
+    return g
 
 
 def fita(nome, pts, larg, esp, mat, pai=None, loc=(0, 0, 0), rot=(0, 0, 0)):
@@ -251,12 +326,14 @@ def gota(pai, c, r=.022):
 
 
 def braco_vo(loc=(0, 0, 0), rot=(0, 0, 0)):
-    """Braço da vó entrando em cena (mão aberta apontando para -> +Y local). Devolve o vazio e a palma (para corar)."""
-    g = vazio('braco', loc, rot=rot); PELE = massa('#CF9068', sss=.2)
+    """Braço da vó entrando em cena (mão aberta apontando para -> +Y local): unha e relógio vermelhos, manga verde-limão. Devolve o vazio."""
+    g = vazio('braco', loc, rot=rot); PELE, UN = massa(PELE_VO, sss=.2), massa('#D8202E', digital=0, brilho=.8); D = [((x, .05, 0), (x * 1.25, .165 - abs(x + .008) * .5, -.004)) for x in (-.052, -.018, .018, .052)]
     bolha('antebraco', [((0, -1.3, 0), (0, -.12, 0), .085, .058)], PELE, .012, 8, g)
-    bolha('mao', [((0, 0, 0), (.075, .085, .038)), *[((x, .05, 0), (x * 1.25, .165 - abs(x + .008) * .5, -.004), .023, .019) for x in (-.052, -.018, .018, .052)], ((-.06, -.02, 0), (-.125, .055, .0), .025, .02)], PELE, .008, 4, g)
-    bolha('mangab', [((0, -1.25, 0), (0, -.86, 0), .15, .118)], massa('#6A5ACD'), .014, 7, g)
-    rolinho('pulseira', [(math.cos(a) * .066, -.17, math.sin(a) * .066) for a in [k * math.tau / 10 for k in range(10)]], .013, massa('#F4B92E', digital=0), g, fechado=True)
+    bolha('mao', [((0, 0, 0), (.075, .085, .038)), *[(a, b, .023, .019) for a, b in D], ((-.06, -.02, 0), (-.125, .055, .0), .025, .02)], PELE, .008, 4, g)
+    for _, b in D: bola('unha', (b[0], b[1] + .008, b[2] + .011), (.0125, .015, .010), UN, g, seg=14)
+    bola('unha', (-.132, .062, .012), (.013, .015, .010), UN, g, seg=14)
+    bolha('mangab', [((0, -1.25, 0), (0, -.90, 0), .17, .150), ((0, -.88, 0), (.135, .05, .135))], massa(LIMA), .014, 6, g)
+    rolinho('pulseira', [(math.cos(a) * .068, -.17, math.sin(a) * .068) for a in [k * math.tau / 10 for k in range(10)]], .015, massa('#D8202E', digital=0, brilho=.6), g, fechado=True); prato('mostr', (0, -.17, .080), .030, .014, liso(OURO, .25, .7), g, chanfro=.004)
     return g
 
 
