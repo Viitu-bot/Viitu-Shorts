@@ -42,4 +42,4 @@ Todas leram a frase certa (conferido por transcrição). A nota é do Gemini, se
 
 ## Emenda (vale para todo vídeo do canal)
 - Último plano = o mesmo cenário e câmera do primeiro, no instante ANTES dele, em movimento, por menos de 1 s (`c70` em `cinema3d/caramelo.py`: a função do primeiro plano rodando com tempo negativo).
-- A música também emenda: `upbeat_brincalhao` recomeça igual aos 30,0 s dela; o último trecho termina ali.
+- A música também emenda: o último trecho da `upbeat_brincalhao` termina num compasso em que ela ainda soa (28,125 s da faixa), sem o sumiço de volume do fim (`fade_fim`).

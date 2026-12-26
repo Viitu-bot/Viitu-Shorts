@@ -47,7 +47,7 @@ def main():
     for k, (arq, t, db) in enumerate(plano["sons"]):
         ent += ["-i", str(RAIZ / arq)]; n = 2 + len(mus) + k; mix.append(f"[s{k}]")
         filt.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{plano.get('max_som', 2.2)},afade=t=out:st={plano.get('max_som', 2.2) - .4}:d=0.4,volume={db}dB,adelay={int(t * 1000)}:all=1[s{k}]")
-    filt.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{dur},afade=t=out:st={dur - .15}:d=0.15[a]")
+    filt.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{dur},afade=t=out:st={dur - plano.get('fade_fim', .15)}:d={plano.get('fade_fim', .15)}[a]")
     # o som sai primeiro; o volume final é um ganho único (sem "bombear") com limitador no pico
     st = proj / "saida" / "stems"; st.mkdir(parents=True, exist_ok=True)
     wav = str(Path(saida).with_suffix(".wav")); ent = ["-f", "lavfi", "-i", "anullsrc", *ent]
