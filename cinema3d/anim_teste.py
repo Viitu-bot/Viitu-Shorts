@@ -49,7 +49,7 @@ def plano_A():
     def pose(t):
         cam.data.lens = rampa(t, 0, 2.25, 74, 86)
         q = min(1, t / .17); k = cai(t, .17, .5)                      # a casinha despenca do céu e amassa no chão
-        cs.location.z = .02 + .95 * (1 - q * q); a_ = 0 if t < .17 else 1 - k
+        tau = max(0, .17 - t); cs.location.z = .02 + 6.1 * tau - 3 * tau * tau; a_ = 0 if t < .17 else 1 - k      # queda livre; com t < 0 ela ainda está lá em cima (emenda do fim com o começo)
         cs.scale = (1 + .10 * a_, 1 + .10 * a_, 1 - .22 * a_ if t >= .17 else 1.06)
         car['raiz'].location.z = .05 + .10 * math.sin(math.pi * min(1, max(0, (t - .2) / .3)))
         for n, (o, (x, y)) in enumerate(zip(po, ((.0, .25), (1.12, .2), (.25, .12), (.9, .08)))):
