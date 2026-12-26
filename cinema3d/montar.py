@@ -54,9 +54,11 @@ def main():
     subprocess.run(["ffmpeg", "-v", "error", "-y", *ent, "-filter_complex", ";".join(filt), "-map", "[a]", "-t", str(dur), "-ar", "48000", wav,
                     "-map", "[vs]", "-t", str(dur), str(st / "voz_m.wav"), "-map", "[ms]", "-t", str(dur), str(st / "leito_m.wav")], check=True)   # camadas para o viitu.nota_som
     m = subprocess.run(["ffmpeg", "-hide_banner", "-i", wav, "-af", "loudnorm=print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
-    if "--so-som" in sys.argv: return
     ganho = -14 - float(json.loads(m[m.rindex("{"):m.rindex("}") + 1])["input_i"])
-    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav, "-af", f"volume={ganho:.2f}dB,alimiter=limit=0.84:level=false:attack=3:release=60",
+    fim = wav.replace(".wav", "_ar.wav")      # é este que vai ao ar (e o que o viitu.nota_som mede)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-af", f"volume={ganho:.2f}dB,aresample=192000,alimiter=limit=0.84:level=false:attack=3:release=60,aresample=48000", fim], check=True)
+    if "--so-som" in sys.argv: return
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", fim,
            "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-t", str(dur), "-movflags", "+faststart", saida]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     zs = [z for p, d in plano["planos"] for n in [round(d * DES)] for a, b in [plano.get("zoom", {}).get(p, plano.get("zoom_padrao", [1, 1]))] for z in [a + (b - a) * q / max(1, n - 1) for q in range(n)]]
