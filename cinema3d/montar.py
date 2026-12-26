@@ -16,7 +16,7 @@ def legendas(palavras):
     while i < len(palavras):
         g = [palavras[i]]
         while i + 1 < len(palavras) and len(g) < 3 and len(" ".join(x["palavra"] for x in g)) <= 3 and g[-1]["palavra"][-1] not in ".,!?…": i += 1; g.append(palavras[i])
-        out.append([" ".join(x["palavra"] for x in g).strip(".,…!? ").upper(), g[0]["inicio"], g[-1]["fim"]]); i += 1
+        out.append([" ".join(x["palavra"] for x in g).strip(".,…!?: ").upper(), g[0]["inicio"], g[-1]["fim"]]); i += 1
     for a, b in zip(out, out[1:]): a[2] = b[1]
     out[-1][2] += .3
     return out
