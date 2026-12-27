@@ -59,3 +59,8 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 - **YouTube:** o plano atual do vidIQ não aceita um segundo canal. NÃO desligar o Viitu Shorts para abrir vaga. O dono posta pelo aplicativo com o arquivo original e os textos do kit.
 - **TikTok:** o link de ligação do vidIQ dá erro `client_key` (3 tentativas em 26 e 27/12): defeito do lado do vidIQ. O dono posta pelo celular, com "conteúdo gerado por IA" ligado.
 - **Sem CapCut e sem 2K:** o vídeo é desenhado em 1080 × 1920; aumentar depois não cria detalhe e passa por mais uma compressão. Postar o arquivo original.
+
+### Ordem de estreia (o dono lembrou em 27/12: o do Biscoito vem primeiro)
+1. `bv001_caramelo` (apresenta a vó, o Juninho e o Biscoito): sai primeiro. Rascunho do Facebook pronto, espera o "pode".
+2. `bv002_gato_agua` (estreia do Petisco): dois dias depois, 29/12 às 11h. Rascunho do Facebook pronto, espera o "pode".
+3. `bv003_lagartixa`: em produção.
