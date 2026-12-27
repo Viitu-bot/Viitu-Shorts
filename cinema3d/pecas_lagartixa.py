@@ -55,7 +55,7 @@ def _cabeca(z, loc, mira, cabeca, palp, boca, chapeu):
 def fala(T, qual):
     """Troca a boca (inclui a aberta, que é um conjunto)."""
     for k, o in T['bocas'].items():
-        if k == 'aberta': [setattr(q, 'hide_render', k != qual) for q in o.children]
+        if k == 'aberta': [setattr(q, 'hide_render', k != qual) for q in [o, *o.children]]
         else: o.hide_render = k != qual
 
 
@@ -199,7 +199,7 @@ def vizinha(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=.10, celu
     for s in (1, -1):
         ex = (s * .062, -.140, .035); T['olhos'].append(olho('oz_v%d' % s, ex, .046, h, mira, iris='#3B6A3A', pupila=.55)); T['palp'].append(palpebra('pz%d' % s, ex, (.046, .043, .052), massa('#7FC6D9', digital=0), h, palp, s * -6)); PARES.append((T['olhos'][-1], T['palp'][-1]))
         rolinho('vzsob', [(s * .026, -.172, .110), (s * .066, -.168, .140), (s * .112, -.140, .112)], .0085, CB, h); bola('vzbri', (s * .170, -.02, -.075), .026, ouro(), h)
-    T['bocas']['reta'] = rolinho('vzboca', [(-.052, -.160, -.100), (0, -.180, -.090), (.052, -.160, -.100)], .013, massa('#D8202E', digital=0, brilho=.8), h); T['bocas']['aberta'] = bolha('vzaberta', [((0, -.150, -.108), (.046, .030, .040))], massa('#A01424', digital=0, brilho=.7), .006, 4, h, mao=0); T['bocas']['aberta'].hide_render = True
+    T['bocas']['reta'] = rolinho('vzboca', [(-.052, -.160, -.100), (0, -.180, -.090), (.052, -.160, -.100)], .013, massa('#D8202E', digital=0, brilho=.8), h); T['bocas']['aberta'] = bolha('vzaberta', [((0, -.146, -.104), (.050, .026, .040))], massa('#8A1220', digital=0, brilho=.7), .006, 4, h, mao=0); T['bocas']['aberta'].hide_render = True
     return T
 
 

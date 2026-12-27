@@ -300,9 +300,9 @@ def c20():
 
 @cena('21', 28.46)
 def c21():
-    rua_noite(); muro(.62); v = vizinha((0, .55, .42), 0, (0, 0), palp=0); mg = vazio('megaf', (-.02, .02, 1.02)); C = Cam((0, (0, -3.0, 1.36), (0, .5, 1.24), 64, (0, .3, 1.3))); R3 = [[rolinho('onda', [(CO(R(a)) * r, 0, SI(R(a)) * r) for a in range(-34, 35, 17)], .015, massa('#FFFFFF', digital=0), loc=(s * .14, .20, 1.16), rot=(0, 0 if s > 0 else 180, 0)) for r in (.20, .30, .40)] for s in (1, -1)]
+    rua_noite(); muro(.62); v = vizinha((0, 1.02, .78), 0, (0, 0), palp=0); mg = vazio('megaf', (-.02, .02, 1.02)); C = Cam((0, (0, -3.0, 1.62), (0, .9, 1.50), 82, (0, .8, 1.6))); R3 = [[rolinho('onda', [(CO(R(a)) * r, 0, SI(R(a)) * r) for a in range(-34, 35, 17)], .015, massa('#FFFFFF', digital=0), loc=(s * .14, .62, 1.52), rot=(0, 0 if s > 0 else 180, 0)) for r in (.20, .30, .40)] for s in (1, -1)]
     def pose(t):
-        C(t); b = abs(SEN(t * 16)); cab(v, -4 + 8 * b, 4 * SEN(t * 8), 5 * SEN(t * 5)); fala(v, 'aberta' if b > .35 else 'reta'); v['bracos'][-1].rotation_euler = (R(10 * SEN(t * 16)), 0, R(-8)); rosto(v, 0, 0, pisca(t, (.75,), 0)); v['raiz'].location.y = .55 - .20 * vai(t, .75, .90, 0, 1)
+        C(t); b = abs(SEN(t * 16)); cab(v, -4 + 8 * b, 4 * SEN(t * 8), 5 * SEN(t * 5)); fala(v, 'aberta' if b > .35 else 'reta'); v['bracos'][-1].rotation_euler = (R(10 * SEN(t * 16)), 0, R(-8)); rosto(v, 0, 0, pisca(t, (.75,), 0)); v['raiz'].location.y = 1.02 - .10 * vai(t, .75, .90, 0, 1); v['raiz'].rotation_euler.x = R(vai(t, .75, .90, 0, 7))
         for Rr in R3:
             for i, o in enumerate(Rr): o.hide_render = (int(t * 12) + 3 - i) % 4 == 0 or b < .2
     return pose
