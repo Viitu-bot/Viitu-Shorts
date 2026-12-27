@@ -32,8 +32,8 @@ def quepe(pai, loc=(0, .012, .086), rot=(-8, 0, 0), e=1.0):
 def dedos(pai, c, dir_, e=1.0, lado=1, m=None):
     """Pata de lagartixa: palma e cinco dedos de ponta redonda."""
     g = vazio('pata', c, pai, dir_, e); m = m or pele(); P = [((0, 0, 0), (.026, .028, .012))]
-    for a in (-78, -38, 0, 38, 78): x, y = SI(R(a)), -CO(R(a)); P += [((x * .012, y * .012, 0), (x * .054, y * .058, 0), .0095, .0085), ((x * .066, y * .070, 0), (.0215, .0215, .0090))]
-    bolha('mao', P, m, .0058, 4, g, mao=0); return g
+    for a in (-78, -38, 0, 38, 78): x, y = SI(R(a)), -CO(R(a)); P += [((x * .012, y * .012, 0), (x * .062, y * .066, 0), .0095, .0080), ((x * .076, y * .080, 0), (.0175, .0175, .0085))]   # ponta menor e mais longe: grudada na vizinha, vira buraco na mão
+    bolha('mao', P, m, .0050, 4, g, mao=0); return g
 
 
 def _cabeca(z, loc, mira, cabeca, palp, boca, chapeu):
