@@ -1029,7 +1029,7 @@ def c84():
 
 @cena('85', 130.66)
 def c85():
-    sala((-.62, 2.32), (.60, .9, 2.42)); T = lag_mini((0, -.10, .02), 0, 2.1, rabo=False, palp=.16, maos={1: [(.130, -.060, .330), (.100, -.130, .330)], -1: [(-.130, -.060, .330), (-.100, -.130, .330)]}); cr = crache(None, (0, -.62, .84), 1.45); FT = vazio('foto', (0, -.030, .020), cr, esc=.60); T3 = _mini_rosto(FT); it = letras('?', (0, -.040, .040), .25, massa('#D8343B', digital=0), FONTE, (90, 0, 0), .010, cr); C = Cam((0, (0, -4.4, 1.20), (0, 0, 1.06), 66, (0, -.6, 1.0)), (1.15, (0, -3.2, 1.05), (0, 0, .92), 74, (0, -.62, .9)))
+    sala((-.62, 2.32), (.60, .9, 2.42)); T = lag_mini((0, -.10, .02), 0, 2.1, rabo=False, palp=.16, maos={1: [(.130, -.060, .330), (.100, -.130, .330)], -1: [(-.130, -.060, .330), (-.100, -.130, .330)]}); cr = crache(None, (0, -.62, .84), 1.45); FT = vazio('foto', (0, -.030, .020), cr, esc=.60); T3 = _mini_rosto(FT); it = letras('?', (0, -.040, .040), .25, massa('#D8343B', digital=0), FONTE, (90, 0, 0), .010, cr); C = Cam((0, (0, -4.4, 1.14), (0, 0, .82), 66, (0, -.6, 1.0)), (1.15, (0, -3.2, .98), (0, 0, .62), 60, (0, -.62, .9)))   # crachá inteiro acima da legenda
     NM = [o for o in cr.children_recursive if o.type == 'FONT' or 'letra' in o.name.lower()]
     def pose(t):
         C(t); k = cai(t, .05, .35); cr.location.z = .84 - 1.2 * (1 - k); cr.rotation_euler = (R(-4), R(3 * SEN(t * 5)), 0); s = cai(t, 1.30, .3) * (1 + .08 * SEN(t * 10)); it.scale = (max(.001, s),) * 3; esconde(FT, t > 1.28); encara(T, 0, 0, 0); rosto(T, 0, -.4 if t < .8 else 0, pisca(t, (.8, 1.7), .16))
