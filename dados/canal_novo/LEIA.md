@@ -1,6 +1,7 @@
 # Canal novo — plano (25/12/2026)
 
 **Estado (26/12):** piloto pronto e aprovado pelo dono (voz, música e animação "perfeitas"), já sem o "fim" no meio: `projetos/bv001_caramelo/biscoito_piloto.mp4`. Kit das contas em `kit_canal.md` + `arte/`. O dono vai montar YouTube, TikTok e Facebook. **Falta:** contas criadas e ligadas ao vidIQ, segundo vídeo (`/bichos`) e o "pode" para postar.
+**2º vídeo (27/12):** `projetos/bv002_gato_agua` (o Petisco e a pia). Cenas em `cinema3d/gato_agua.py` + peças em `pecas_agua.py`, sons e música em `plano_gato.py`. Só entra no ar com o "pode". Nada de cruz vermelha na tela (símbolo protegido): veterinário = placa com patinha.
 
 Pedido do dono (25/12): "não quero seguir a mesma formula errada… modelar um outro canal ainda no nicho de curiosidades… pesquisa técnica
 e profunda pra entrar em uma massa de gente… a gente pega 3 canais de exemplo depois de definir o nicho… sem ficar fazendo varios teates".
