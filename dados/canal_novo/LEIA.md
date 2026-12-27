@@ -53,3 +53,9 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 | Dorme pior longe do dono | ✅ com cuidado: "considerably less time in deep sleep… when their owner was absent" (9 cães, em laboratório) → dizer "um estudo pequeno viu", não "a ciência provou" | pmc.ncbi.nlm.nih.gov/articles/PMC12608857 |
 | Pano preferido dele dentro, petisco, nunca empurrar | ✅ (texto é de caixa de transporte, mesmo princípio) "put your dog's favorite blanket inside… Never force a dog into the crate" | bestfriends.org/node/547009 |
 | Quer ficar com a família (no lugar de "bicho de grupo") | ✅ "Dogs are social animals… need to have the company of their family members"; "sleeps indoors at night" | spca.org/?p=1206 |
+
+## Como cada rede é postada (27/12/2026)
+- **Facebook:** ligado ao vidIQ; o Claude sobe o vídeo, mostra o texto e posta com o "pode". A página aparece como "bixos da vó" (o dono arruma o nome; não dá para mudar daqui).
+- **YouTube:** o plano atual do vidIQ não aceita um segundo canal. NÃO desligar o Viitu Shorts para abrir vaga. O dono posta pelo aplicativo com o arquivo original e os textos do kit.
+- **TikTok:** o link de ligação do vidIQ dá erro `client_key` (3 tentativas em 26 e 27/12): defeito do lado do vidIQ. O dono posta pelo celular, com "conteúdo gerado por IA" ligado.
+- **Sem CapCut e sem 2K:** o vídeo é desenhado em 1080 × 1920; aumentar depois não cria detalhe e passa por mais uma compressão. Postar o arquivo original.
