@@ -43,7 +43,7 @@ def _cabeca(z, loc, mira, cabeca, palp, boca, chapeu):
     for x, y, r in ((0, .062, .020), (-.050, .040, .013), (.052, .036, .014), (.018, .020, .010)): mancha('lgpinta', cr, lambda p, x=x, y=y, r=r: (1 - math.hypot(p.x - x, p.y - y) / r) if p.z > 0 else -1, massa(FAIXA, digital=0), h, .004)
     for s in (1, -1):
         ex = (s * .080, -.066, .062); e = olho('ol%d' % s, ex, .062, h, mira, iris='#F2B01E', pupila=.80); next(c for c in e.children if '_q' in c.name).scale = (.0225, .019, .042); T['olhos'].append(e)
-        T['palp'].append(palpebra('pl%d' % s, ex, (.062, .058, .069), PL, h, palp, s * 8)); PARES.append((e, T['palp'][-1]))
+        T['palp'].append(palpebra('pl%d' % s, ex, (.063, .066, .069), PL, h, palp, s * 8)); PARES.append((e, T['palp'][-1]))
         bola('lgventa', (s * .024, -.176, -.010), (.0055, .004, .0045), massa('#6B2E26', digital=0), h, seg=10); bola('lgboch', (s * .094, -.112, -.030), (.022, .012, .015), massa('#F2776A', digital=0, mancha=0, calombo=0), h, rot=(0, 0, s * 38))
     BZ = {'feliz': [(-.108, -.092, -.014), (-.066, -.158, -.038), (0, -.184, -.042), (.066, -.158, -.038), (.108, -.092, -.014)], 'reta': [(-.100, -.106, -.036), (-.060, -.160, -.034), (0, -.182, -.032), (.060, -.160, -.034), (.100, -.106, -.036)], 'triste': [(-.096, -.110, -.050), (-.056, -.160, -.036), (0, -.182, -.030), (.056, -.160, -.036), (.096, -.110, -.050)]}
     for k, v in BZ.items(): T['bocas'][k] = rolinho('bocal', v, .0068, massa('#8A3B30', digital=0, brilho=.5), h); T['bocas'][k].hide_render = k != boca

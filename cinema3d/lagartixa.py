@@ -928,7 +928,7 @@ def costas(T, giro=150): T['raiz'].rotation_euler = (0, 0, R(giro))
 
 @cena('75', 115.06)
 def c75():
-    sala((-.60, 2.32)); T = lag_mini((0, .0, .02), 152, 2.2, rabo=False, palp=.10, maos={1: [(.130, -.040, .330), (.120, -.130, .370)], -1: [(-.130, .02, .320), (-.120, .06, .240)]}); st = [rolinho('interro', [(0, 0, 0), (0, 0, .10)], .018, massa('#FFD25A', digital=0), loc=(0, 0, 0), raios=[.4, 1]) for _ in range(5)]; C = Cam((0, (0, -4.2, 1.15), (0, 0, .82), 66, (0, 0, .8)))
+    sala((-.60, 2.32)); T = lag_mini((0, .0, .02), 152, 2.2, rabo=False, palp=.10, maos={1: [(.130, -.040, .330), (.120, -.130, .370)], -1: [(-.130, .02, .320), (-.120, .06, .240)]}); T['toco'].scale = (1.12, 1.12, 1.12); [rolinho('curativo', [(-.036 * CO(R(g)), .092, .087 - .036 * SI(R(g))), (0, .106, .087), (.036 * CO(R(g)), .092, .087 + .036 * SI(R(g)))], .0125, massa('#FFF4DC', digital=0), T['raiz']) for g in (45, -45)]; st = [rolinho('interro', [(0, 0, 0), (0, 0, .10)], .018, massa('#FFD25A', digital=0), loc=(0, 0, 0), raios=[.4, 1]) for _ in range(5)]; C = Cam((0, (0, -4.2, 1.15), (0, 0, .82), 66, (0, 0, .8)))
     def pose(t):
         C(t); T['raiz'].rotation_euler = (0, 0, R(158 + 8 * SEN(t * 14))); T['cabeca'].rotation_euler = (R(16), 0, R(-94)); rosto(T, -.8, -.6, 0); fala(T, 'aberta' if t > .25 else 'reta'); bpy.context.view_layer.update(); w = T['raiz'].matrix_world @ Vector((0, .085, .085))
         for i, o in enumerate(st): a = -165 + 32 * i; o.location = (w.x + SI(R(a)) * .19, w.y - .10, w.z + CO(R(a)) * .19); o.rotation_euler = (0, R(a), 0); o.scale = (1, 1, .7 + .5 * abs(SEN(t * 12)))
