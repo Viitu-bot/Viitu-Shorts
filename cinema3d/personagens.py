@@ -296,18 +296,28 @@ def vo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose='cintura', boc
     return T
 
 
-def gato(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=.42, rabo=0):
+def gato(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=.42, rabo=0, pose='sentado'):
     """Petisco, o gato. Assinatura: focinho preto, de quem enfiou a cara no café. Apoio: máscara marrom com risco branco, pinta na pata, orelhão pontudo."""
     MA, PR, BR_, RS = massa('#6B4A3C'), massa('#2A1B18', brilho=.5), massa('#FBF3E6'), massa('#EDA99E', digital=0); z = vazio('gato', loc, rot=(0, 0, vira))
-    cp = bolha('gtcorpo', [((0, .11, .150), (.150, .165, .145)), ((0, .06, .19), (0, -.015, .37), .128, .088), *[((s * .105, .05, .105), (.075, .125, .100)) for s in (1, -1)]], MA, .011, 8, z, mao=.008)
-    mancha('peito', cp, lambda p: min(-.030 - p.y - abs(p.x) * .45 + (p.z - .2) * .16, .5), BR_, z, .008)
-    for s in (1, -1):
-        pt = bolha('gtperna', [((s * .056, -.070, .285), (s * .062, -.112, .055), .044, .036), ((s * .064, -.140, .034), (.044, .060, .033))], BR_, .009, 6, z)
-        if s == 1: mancha('pinta', pt, lambda p: 1 - math.sqrt(((p.x - .085) / .042) ** 2 + ((p.y + .125) / .060) ** 2 + ((p.z - .150) / .040) ** 2), massa('#3A2A26', digital=0), z, .006)
-        bolha('gttras', [((s * .135, -.045, .036), (.046, .085, .036))], BR_, .009, 6, z)
-        for d in (-.016, .016): rolinho('dedo', [(s * .064 + d, -.196, .026), (s * .064 + d, -.193, .044), (s * .064 + d, -.180, .058)], .0045, MA, z)
-    rb = rolinho('gtrabo', [(0, 0, 0), (.10, .10, -.012), (.21, .06, -.010), (.27, -.06, -.004), (.26, -.18, .004 + rabo * .06), (.20, -.25, .016 + rabo * .12), (.17, -.262, .020 + rabo * .14)], .036, PR, z, raios=[1.1, 1.05, 1, .98, .95, .85, .1], loc=(.02, .23, .045))
-    h = vazio('cabeca', (0, -.035, .475), z, cabeca); T = dict(raiz=z, cabeca=h, olhos=[], palp=[], orelhas=[], rabo=rb)
+    PE = {}; pc = (0, -.035, .475)
+    if pose == 'sentado':
+        cp = bolha('gtcorpo', [((0, .11, .150), (.150, .165, .145)), ((0, .06, .19), (0, -.015, .37), .128, .088), *[((s * .105, .05, .105), (.075, .125, .100)) for s in (1, -1)]], MA, .011, 8, z, mao=.008)
+        mancha('peito', cp, lambda p: min(-.030 - p.y - abs(p.x) * .45 + (p.z - .2) * .16, .5), BR_, z, .008)
+        for s in (1, -1):
+            pt = bolha('gtperna', [((s * .056, -.070, .285), (s * .062, -.112, .055), .044, .036), ((s * .064, -.140, .034), (.044, .060, .033))], BR_, .009, 6, z)
+            if s == 1: mancha('pinta', pt, lambda p: 1 - math.sqrt(((p.x - .085) / .042) ** 2 + ((p.y + .125) / .060) ** 2 + ((p.z - .150) / .040) ** 2), massa('#3A2A26', digital=0), z, .006)
+            bolha('gttras', [((s * .135, -.045, .036), (.046, .085, .036))], BR_, .009, 6, z)
+            for d in (-.016, .016): rolinho('dedo', [(s * .064 + d, -.196, .026), (s * .064 + d, -.193, .044), (s * .064 + d, -.180, .058)], .0045, MA, z)
+        rb = rolinho('gtrabo', [(0, 0, 0), (.10, .10, -.012), (.21, .06, -.010), (.27, -.06, -.004), (.26, -.18, .004 + rabo * .06), (.20, -.25, .016 + rabo * .12), (.17, -.262, .020 + rabo * .14)], .036, PR, z, raios=[1.1, 1.05, 1, .98, .95, .85, .1], loc=(.02, .23, .045))
+    else:          # em pé, para andar: barriga e pernas brancas, rabo em gancho
+        cp = bolha('gtcorpo', [((0, .27, .285), (.118, .150, .122)), ((0, .26, .29), (0, -.06, .30), .110, .104), ((0, -.08, .31), (.106, .11, .114)), ((0, -.10, .34), (0, -.17, .41), .084, .074)], MA, .011, 8, z, mao=.008)
+        mancha('peito', cp, lambda p: min(max(.232 - p.z, -.150 - p.y - abs(p.x) * .45 + (.42 - p.z) * .10), .5), BR_, z, .008)
+        for s in (1, -1):
+            for y, k in ((-.10, 'f'), (.33, 't')):
+                q = PE[(s, k)] = vazio('quadril', (s * .064, y, .235), z); pt = bolha('gtperna', [((0, 0, .015), (0, -.006 if k == 'f' else .014, -.170), .047 if k == 'f' else .055, .035), ((0, -.026, -.200), (.041, .058, .032))], BR_, .009, 6, q)
+                if s == 1 and k == 'f': mancha('pinta', pt, lambda p: 1 - math.sqrt(((p.x - .022) / .036) ** 2 + ((p.y + .016) / .050) ** 2 + ((p.z + .070) / .036) ** 2), massa('#3A2A26', digital=0), q, .006)
+        rb = rolinho('gtrabo', [(0, 0, 0), (0, .09, .05), (.01, .13, .20), (.02, .11, .34), (.05, .05, .42), (.08, 0, .40)], .034, PR, z, raios=[1.15, 1.08, 1, .95, .88, .1], loc=(0, .37, .34)); pc = (0, -.215, .500)
+    h = vazio('cabeca', pc, z, cabeca); T = dict(raiz=z, cabeca=h, olhos=[], palp=[], orelhas=[], rabo=rb)
     cr = bolha('gtcranio', [((0, 0, .02), (.158, .130, .122)), *[((s * .072, -.040, -.035), (.080, .078, .064)) for s in (1, -1)], *[((s * .030, -.112, -.036), (.042, .038, .031)) for s in (1, -1)], ((0, -.100, -.064), (.034, .032, .022))], BR_, .0085, 7, h, mao=.005)
     def masc(p):
         fr = min(1, max(0, -p.y * 14)); risco = (.007 + .030 * min(1, max(0, (.075 - p.z) / .095))) * fr * min(1, max(0, (.150 - p.z) * 30))
@@ -324,6 +334,7 @@ def gato(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=.42, rabo=0)
         for k in range(3): rolinho('pelo', [(s * -.030, -.040, .0 + k * .012), (s * (-.020 + k * .008), -.070, .032 + k * .014), (s * (-.006 + k * .01), -.068, .058 + k * .012)], .0048, BR_, g, raios=[1, .8, .2])
         ex = (s * .064, -.104, .026); e = olho('og%d' % s, ex, .043, h, mira, iris='#CDBF5A', pupila=.74); next(c for c in e.children if '_q' in c.name).scale = (.0095, .008, .027); T['olhos'].append(e)
         T['palp'].append(palpebra('pg%d' % s, ex, (.043, .040, .048), MA, h, palp, s * -9)); PARES.append((e, T['palp'][-1]))
+    T['pernas'] = PE; T['corpo'] = cp
     return T
 
 
