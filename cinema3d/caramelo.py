@@ -10,7 +10,7 @@ class Cam:
     """Câmera com cortes dentro da mesma cena: [(segundo, onde fica, para onde olha, lente, foco)]. Parada entre os cortes (rende e é stop-motion)."""
     def __init__(s, *c, f=2.8): s.c = c; a = c[0]; s.o = camera(a[1], a[2], a[3], a[4], f)
     def __call__(s, t):
-        a = [c for c in s.c if c[0] <= t + 1e-6][-1]; s.o.location = a[1]; olhar(s.o, a[2]); s.o.data.lens = a[3]; s.o.data.dof.focus_distance = (Vector(a[4]) - Vector(a[1])).length
+        a = ([c for c in s.c if c[0] <= t + 1e-6] or s.c[:1])[-1]; s.o.location = a[1]; olhar(s.o, a[2]); s.o.data.lens = a[3]; s.o.data.dof.focus_distance = (Vector(a[4]) - Vector(a[1])).length
 
 
 def cab(T, x=0, y=0, z=0): T['cabeca'].rotation_euler = (R(x), R(y), R(z))
