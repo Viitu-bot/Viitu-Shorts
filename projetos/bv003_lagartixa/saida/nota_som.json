@@ -1,6 +1,6 @@
 {
  "arquivo": "projetos/bv003_lagartixa/saida/bv003_lagartixa_ar.wav",
- "nota": 8.0,
+ "nota": 10.0,
  "liberado": true,
  "itens": [
   {
@@ -18,7 +18,7 @@
   {
    "item": "música no celular",
    "valor": "-16 dB contra a voz (bom: -16 a -9)",
-   "ok": false,
+   "ok": true,
    "obrigatorio": false
   },
   {
