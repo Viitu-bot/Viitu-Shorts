@@ -61,6 +61,6 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 - **Sem CapCut e sem 2K:** o vídeo é desenhado em 1080 × 1920; aumentar depois não cria detalhe e passa por mais uma compressão. Postar o arquivo original.
 
 ### Ordem de estreia (o dono lembrou em 27/12: o do Biscoito vem primeiro)
-1. `bv001_caramelo` (apresenta a vó, o Juninho e o Biscoito): sai primeiro. Rascunho do Facebook pronto, espera o "pode".
-2. `bv002_gato_agua` (estreia do Petisco): dois dias depois, 29/12 às 11h. Rascunho do Facebook pronto, espera o "pode".
+1. `bv001_caramelo` (apresenta a vó, o Juninho e o Biscoito): **no ar em 27/12**. YouTube CNYWrAe8ixA às 13h22 (o dono ia programar e postou na hora; ficou) · Facebook reel 1798969591170829 · TikTok: à mão, falta confirmar. Medir em 03/01.
+2. `bv002_gato_agua` (estreia do Petisco): terça 29/12 às 11h. Facebook já agendado; YouTube e TikTok à mão.
 3. `bv003_lagartixa`: em produção.
