@@ -11,7 +11,7 @@ Recibo da janta. Pesquisadores olharam o estômago de lagartixas aqui no Brasil:
 O Juninho nem quis saber. Copo em cima, papel embaixo, e rua. Essa é a demissão.
 Naquela noite, a casa ficou sem vigia. E desceu da parede uma aranha-marrom.
 Aí a vó, que não falou nada até agora, abre a porta pra lagartixa. Em laboratório, doze encararam essa aranha, e as doze comeram. Elas correm e mordem longe das presas, porque uma picada pode matar. Esse é o adicional de periculosidade.
-Curitiba já teve mais de dois mil e quinhentos acidentes com essa aranha num ano só. E um pesquisador de lá apontou um motivo: falta lagartixa. É frio demais pra ela. Tem cidade precisando do bicho que você quer expulsar.
+Curitiba já teve mais de dois mil e quinhentos acidentes por ano com essa aranha. E um pesquisador de lá apontou um motivo: falta lagartixa. É frio demais pra ela. Tem cidade precisando do bicho que você quer expulsar.
 Então a vó acende a luz da varanda. A luz chama o inseto, o inseto chama a lagartixa, e ela trabalha do lado de fora. Esse é o escritório.
 Só que o Petisco, o gato, também faz o turno da noite. E gato que come lagartixa pode pegar um verme no fígado. Então, de noite, ele fica pra dentro. Essa é a troca de setor.
 E o rabo? Nasceu outro, sem osso, só cartilagem. Era ali que ela guardava gordura, pra quando faltasse comida. O Juninho derrubou a poupança dela. Esse é o fundo de garantia.
@@ -41,5 +41,6 @@ Leitura: "como ela gruda no teto" sozinho não puxa aqui (melhor em 2 anos: 31 m
 | Curitiba: mais de 2,5 mil acidentes por ano (2007); falta de lagartixa como explicação, por causa do clima; "não matem as lagartixas em casa" | Agência FAPESP, "Fim da picada", 28/03/2007 (hipótese do pesquisador, não prova: por isso "apontou um motivo") |
 | caça perto da luz | Animal Diversity Web (Universidade de Michigan) |
 | gato que come lagartixa pode pegar verme no fígado | Manual Merck de Veterinária · CAPC ("lizard poisoning fluke", cita gecos) |
+**Busca no YouTube (27/12):** "lagartixa na parede" é a 1ª sugestão; depois "porque a lagartixa solta o rabo". O título usa LAGARTIXA + parede.
 **Ficou de fora:** escorpião (o manual do Ministério da Saúde fala em "lagartos", não em lagartixa); "come mosquito da dengue" (sem estudo que meça); origem africana (não ajuda a história).
 **Na descrição:** lagartixa ajuda, mas não substitui limpeza nem o cuidado com a aranha-marrom; picada = médico.
