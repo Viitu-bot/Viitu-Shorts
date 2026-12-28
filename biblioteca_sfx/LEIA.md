@@ -50,3 +50,5 @@ ouvido e NÃO usar: "whoosh suave" gerado (soou como pancada), "plateia espantad
 ## Estilo novo em teste (dono 22/12, `som_v2` no cenas.json)
 `02_transicoes_sutis/pop_macio.mp3` (pop grave, ouvido: "bubble pop" 467 Hz) e `clique_seco.mp3` (ouvido: "soft click"):
 nas trocas de imagem, pop 3x e clique 3x, alternando. Gerados na ElevenLabs.
+
+**Bichos da Vó — galinheiro (28/12):** `galinha_cacarejo_curto` e `galinhas_conversando` (Faunethic, aldeia nas Filipinas), `pintinho_piando` (Mechanical Wave, Farm Animals) e `martelo_prego` (Soundopolis) são gravações reais do pacote Sonniss GDC (livre de royalties); `bicada_madeira` é a batida seca de madeira em dois toques. As versões geradas foram apagadas: não passaram no ouvido.
