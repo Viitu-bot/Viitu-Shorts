@@ -62,8 +62,8 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 
 ### Ordem de estreia (o dono lembrou em 27/12: o do Biscoito vem primeiro)
 1. `bv001_caramelo` (apresenta a vó, o Juninho e o Biscoito): **no ar em 27/12**. YouTube CNYWrAe8ixA às 13h22 (o dono ia programar e postou na hora; ficou) · Facebook reel 1798969591170829 · TikTok: à mão, falta confirmar. Medir em 03/01.
-2. `bv002_gato_agua` (estreia do Petisco): terça 29/12 às 11h. Facebook já agendado; YouTube e TikTok à mão.
-3. `bv003_lagartixa` (estreia da Jurema): pronto em 27/12 (136 s, som 10/10), espera o "pode" do dono. Data proposta: quinta 31/12 às 11h. Rascunho do Facebook no vidIQ: postId 8cac262c-2a92-4778-af2f-742e15914774 (rev 9b98b365), não publicado. A mão dela tinha buracos entre os dedos; consertado em `cinema3d/pecas_lagartixa.py` (`dedos`), refeito em 38 cenas. Lição: olhar mão e pé em tamanho cheio ANTES de desenhar tudo.
+2. `bv002_gato_agua` (estreia do Petisco): terça 29/12 às 11h. Facebook já agendado; YouTube programado pelo dono (disse "programei" em 27/12); TikTok à mão.
+3. `bv003_lagartixa` (estreia da Jurema): pronto em 27/12 (136 s, som 10/10). Dono mandou programar em 27/12 à noite: quinta 31/12 às 11h. Rascunho do Facebook no vidIQ: postId 8cac262c-2a92-4778-af2f-742e15914774 agendado para 31/12 11h. YouTube e TikTok à mão. A mão dela tinha buracos entre os dedos; consertado em `cinema3d/pecas_lagartixa.py` (`dedos`), refeito em 38 cenas. Lição: olhar mão e pé em tamanho cheio ANTES de desenhar tudo.
 
 ## Estreia: primeiras 9 horas (dono 27/12 à noite, medido 28/12 01:11 UTC)
 - Biscoito: YouTube 0 a 1 view (API), TikTok e Facebook "190 e poucas" (dono). Público, processado, abre como Short: nada bloqueado que a API mostre.
@@ -73,3 +73,4 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 - Não apagar nem repostar. Decidir na terça 29/12 à noite, com o gato no ar: se os dois ficarem em ~0, o problema é do canal, não do vídeo.
 - Comparação: no Viitu, o 3º e o 4º vídeo têm 115 e 65 views e o 5º tem 24.897.
 - Página do Facebook fica "bixos da vó" (com X): o Facebook recusou a troca e o dono decidiu deixar (27/12).
+- Ritmo combinado (27/12): dia sim, dia não, 11h. Próximo depois da lagartixa: sábado 02/01. Voz ElevenLabs: sobram 16,6 mil letras até 14/01 (≈ 7 vídeos deste canal, dividindo com o Viitu).
