@@ -69,7 +69,7 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 - Biscoito: YouTube 0 a 1 view (API), TikTok e Facebook "190 e poucas" (dono). Público, processado, abre como Short: nada bloqueado que a API mostre.
 - **Falha oficial do YouTube** com Shorts em 0 views, reconhecida em 21/12/2026 e marcada como corrigida, com relatos até 25/12: https://support.google.com/youtube/thread/482113939 . Não dá para saber se é o nosso caso ou só canal novo.
 - **Idioma errado:** título e áudio estão como pt-PT; os canais modelo usam pt ou pt-BR. O dono troca no Studio (o vidIQ não troca idioma). No Viitu vários de dezembro estão com áudio en-US (o de 121 mil também estava, então não é prova de estrago).
-- **Título fora do padrão do nicho (erro nosso):** 42 dos 48 vídeos de say3D, O Bicho Tem Razão e Pet Wise Brasil começam com "NUNCA". Os nossos três não. PROPOSTO ao dono, espera o ok: "NUNCA deixe a casinha do seu CACHORRO no sol 🐶" · "NUNCA brigue com o GATO que bebe água na pia 🐱" · "NUNCA mate a LAGARTIXA da sua parede 🦎". É aposta: vídeos com NUNCA também ficam em 5 mil.
+- **Título fora do padrão do nicho (erro nosso):** 42 dos 48 vídeos de say3D, O Bicho Tem Razão e Pet Wise Brasil começam com "NUNCA". Os nossos três não. O dono trocou o do Biscoito em 27/12 à noite; kits do gato e da lagartixa já com o novo: "NUNCA deixe a casinha do seu CACHORRO no sol 🐶" · "NUNCA brigue com o GATO que bebe água na pia 🐱" · "NUNCA mate a LAGARTIXA da sua parede 🦎". É aposta: vídeos com NUNCA também ficam em 5 mil.
 - Não apagar nem repostar. Decidir na terça 29/12 à noite, com o gato no ar: se os dois ficarem em ~0, o problema é do canal, não do vídeo.
 - Comparação: no Viitu, o 3º e o 4º vídeo têm 115 e 65 views e o 5º tem 24.897.
-
+- Página do Facebook fica "bixos da vó" (com X): o Facebook recusou a troca e o dono decidiu deixar (27/12).
