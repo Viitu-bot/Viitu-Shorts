@@ -181,7 +181,7 @@ def c16():
 
 @cena('17', 31.30)
 def c17():
-    dia(None, cor_='#CFEAF2'); tr = torneira_g((0, .55, 1.70), 1.5); G = [gota_cloro((x, -.10, 0), .95 if i else 1.45, txt=i == 0) for i, x in enumerate((0, -.52, .52))]; f = faxineira((0, -.75, .02), 1.75, 0, boca='triste', palp=0, mira=(0, .9)); gc = guarda_chuva(f['tronco'], (.0, .0, .22), .62) if False else None; C = Cam((0, (0, -4.9, 1.45), (0, 0, 1.22), 60, (0, -.4, 1.0)), (1.45, (0, -3.9, .75), (0, 0, .62), 62, (0, -.7, .5)))
+    dia(None, cor_='#CFEAF2'); tr = torneira_g((0, .55, 1.70), 1.5); G = [gota_cloro((x, -.10, 0), .95 if i else 1.45, txt=i == 0) for i, x in enumerate((0, -.52, .52))]; f = faxineira((0, -.75, .02), 1.75, 0, boca='triste', palp=0, mira=(0, .9)); C = Cam((0, (0, -4.9, 1.45), (0, 0, 1.22), 60, (0, -.4, 1.0)), (1.45, (0, -3.9, .75), (0, 0, .62), 62, (0, -.7, .5)))
     def pose(t):
         C(t); b = t > 1.45; k = cai(t, .10, .5)
         for i, q in enumerate(G):
@@ -198,3 +198,392 @@ def c18():
     M_ = [mala(-.24, -.85, '#F28A1C'), mala(.52, -.72, '#7A5BD0', 1.3), mala(.50, -.74, '#E8506A', .9)]; M_[2].location.z = .35; ge = vazio('sofa', (-.72, -.05, .02)); tijolo('sfa', (0, 0, .14), (.50, .26, .16), massa('#12A5A0'), .05, pai=ge); tijolo('sfb', (0, .10, .28), (.50, .10, .26), massa('#12A5A0'), .05, pai=ge); C = Cam((0, (0, -5.0, 1.30), (0, 0, 1.08), 62, (0, -.6, .8)))
     def pose(t): C(t); cair(L, t, .42, .032); [(f['tronco'].__setattr__('rotation_euler', (0, R(5 * SEN(t * 4 + i)), 0)), rosto(f, .3, -.2 if t < .7 else 0, pisca(t, (.7 + .2 * i,), .30))) for i, f in enumerate(F)]; [surge(m, t, .02 + .08 * i, .22, (1, 1.3, .9)[i]) for i, m in enumerate(M_)]; aceno_f(F[0], t, 14, 16, -1, 60)
     return pose
+
+
+# ---------- 35,7 a 56,1 s: a faxina da vó ----------
+@cena('19', 35.66)
+def c19():
+    dia((-.62, 2.34)); mesinha(.56, 2.3, .8, .10); A = aquario((.30, .10, .56), 1.20, .56, .74, pedras=False, plantas=False); T = betta((.30, .10, .80), 0, e=.80, cor_='doente', palp=.5, boca='triste'); fecha_cauda(T, .7); J = juninho((-.72, -.42, .02), 58, (.3, .2), (-6, 0, 0), {s: [(s * .30, -.20, .96), (s * .22, -.40, 1.00), (s * .12, -.50, 1.04)] for s in (1, -1)}, 'triste', .06); ES = esponja((0, -.60, 1.06), 1.0, (0, 0, 0), J['raiz']); v = vo((.34, -.50, .02), -34, (-.4, .2), (0, 0, 0), {1: [(.36, -.02, .66), (.38, -.10, .54), (.27, -.16, .53)], -1: [(-.34, -.22, .84), (-.34, -.42, .98), (-.32, -.50, 1.12)]}, 'reta'); C = Cam((0, (0, -5.0, 1.40), (0, 0, 1.08), 60, (0, -.5, 1.0)))
+    def pose(t): C(t); k = cai(t, .20, .24); J['raiz'].location.x = -1.05 + .38 * vai(t, 0, .22, 0, 1) - .10 * k; v['bracos'][-1].rotation_euler = (R(20 - 20 * k), 0, 0); cab(v, 0, 0, 9 * SEN(t * 13) * (t > .5)); rosto(v, -.5, .1, .40); cab(J, -6 + 14 * vai(t, .5, .8, 0, 1), 0, 0); rosto(J, .3, .3 - .9 * vai(t, .5, .8, 0, 1), .06); rosto(T, -.4, .2, .5)
+    return pose
+
+
+@cena('20', 37.43)
+def c20():
+    """Um quarto só: o aquário vira 4 fatias e a de cima sai."""
+    dia(None); mesinha(.50, 2.3, .8, 0); A = aquario((0, 0, .50), 1.40, .56, 1.24, .02, pedras=False, plantas=False, brilho=False); Q = [tijolo('fat', (0, .02, .50 + .15 + .292 * k), (1.32, .44, .280), massa(('#3FA9DC', '#58BEE0', '#74CDE9', '#F4B92E')[k], digital=.15, brilho=.7), .03, torto=0, cortes=0) for k in range(4)]; N_ = [letras('1/4', (0, -.24, .50 + .15 + .292 * k), .20, massa('#FFFFFF', digital=0), FONTE, (90, 0, 0), .012) for k in range(4)]; mg = rolinho('mang', [(.30, 0, 1.66), (.36, -.1, 1.92), (.74, -.2, 1.90), (.92, -.3, 1.30), (.94, -.3, .60)], .040, massa('#7CC75B', digital=0, brilho=.7)); C = Cam((0, (0, -4.9, 1.45), (0, 0, 1.16), 62, (0, -.2, 1.1)))
+    def pose(t):
+        C(t); k = vai(t, .55, 1.15, 0, 1); q, n = Q[3], N_[3]; q.location = (1.5 * k, .02 - .5 * k, 1.526 + .16 * SEN(M.pi * k)); q.rotation_euler = (0, R(18 * k), 0); n.location = (1.5 * k, -.24 - .5 * k, 1.526 + .16 * SEN(M.pi * k)); n.rotation_euler = (R(90), R(18 * k), 0)
+        for i in range(4): s = cai(t, .02 + .09 * i, .22); Q[i].scale = (1, 1, max(.02, s)); esconde(Q[i], s <= 0); surge(N_[i], t, .08 + .09 * i, .2)
+        esconde(mg, True)
+    return pose
+
+
+@cena('21', 38.97)
+def c21():
+    W = fundo_do_mar(pedras=True); cg = conta_gotas((.02, -.35, 1.78), 1.7, (0, 14, 0)); gt = [bola('rem', (0, 0, 0), (.055, .055, .070), massa('#3F7BE8', digital=0, brilho=.95), seg=18) for _ in range(3)]; G = [gota_cloro((x, -.30, z), 1.35, txt=True) for x, z in ((-.45, .62), (.48, .72))]; P_ = [estrela((x, -.45, z), .001, '#FFFFFF', 9) for x, z in ((-.45, .62), (.48, .72))]; C = Cam((0, (0, -4.8, 1.30), (0, 0, 1.14), 62, (0, -.4, 1.0)))
+    def pose(t):
+        C(t); mar(W, t); cg.location.z = 1.78 - .06 * max(0, SEN(t * 9))
+        for i, g in enumerate(gt): u = max(0, t - .10 - .32 * i); g.location = (.02 + (-.45, .45, 0)[i] * min(1, u * 2), -.38, 1.72 - 2.6 * u * u - .5 * u); esconde(g, u <= 0 or g.location.z < .80)
+        for i, (q, p) in enumerate(zip(G, P_)): a = .66 + .34 * i; k = vai(t, a, a + .14, 0, 1); q.scale = (max(.001, 1.35 * (1 - k)),) * 3; _some(q, k >= 1); q.rotation_euler = (0, R(6 * SEN(t * 10 + i) + 24 * SEN(t * 60) * (a - .15 < t < a)), 0); z = max(0, 1 - abs(t - a - .10) / .14); p.scale = (.34 * z + .001,) * 3; esconde(p, z <= .05)
+    return pose
+
+
+@cena('22', 40.80)
+def c22():
+    dia((-.62, 2.36)); mesinha(.50, 2.2, .9, -.35); B = balde((0, -.42, .50), 1.15); v = vo((0, .26, .02), 0, (0, -.6), (14, 0, 0), {s: [(s * .34, -.18, .84), (s * .28, -.42, 1.02), (s * .19, -.62, 1.10)] for s in (1, -1)}, 'feliz'); ES = esponja((0, -.40, 1.12), 1.05, n=20); GT = [bola('gt', (0, 0, 0), (.018, .018, .028), agua_m(), seg=12) for _ in range(6)]; f = [faxineira((x, -.52, 1.24), .62, 0, lenco=c, palp=.98) for x, c in ((-.10, '#E0243C'), (.10, '#2D7FC1'))]; C = Cam((0, (0, -4.6, 1.55), (0, 0, 1.12), 60, (0, -.5, 1.1)))
+    def pose(t):
+        C(t); k = max(0, SEN(t * 6.5)); ES.scale = (1.05 * (1 - .22 * k), 1.05, 1.05 * (1 + .14 * k)); [v['bracos'][s].__setattr__('rotation_euler', (0, 0, R(s * 4 * k))) for s in (1, -1)]; [(setattr(g, 'location', (-.16 + .064 * i, -.44, .98 - .42 * ((t * 2.4 + i * .37) % 1) ** 2)), esconde(g, t < .3)) for i, g in enumerate(GT)]
+        for i, q in enumerate(f): q['raiz'].location = ((-.10, .10)[i] * (1 - .25 * k), -.50, 1.215 + .03 * k); q['tronco'].rotation_euler = (0, R(7 * SEN(t * 6.5 + i)), 0)
+        cab(v, 14, 0, 4 * SEN(t * 3)); rosto(v, 0, -.7, pisca(t, (.9,), .36))
+    return pose
+
+
+@cena('23', 42.72)
+def c23():
+    """Dentro do balde: as faxineiras de férias na boia."""
+    dia(None); B = balde((0, .10, .02), 3.0, agua=True); ES = esponja((.02, .30, 1.10), 1.5, (24, 0, -8)); BO = [vazio('boia', (x, y, 1.02)) for x, y in ((-.38, -.28), (.36, -.32))]; F = []
+    for b, c, c2 in zip(BO, ('#E0243C', '#F28A1C'), ('#F2668B', '#12A5A0')): rolinho('boi', [(CO(a) * .185, SI(a) * .185, .03) for a in [k * M.tau / 20 for k in range(20)]], .070, massa(c2, digital=0, brilho=.7), b, fechado=True); f = faxineira((0, 0, -.06), 1.35, 0, pai=b, lenco=c); oculos_sol(f['tronco'], -.098, .042, .62); F.append(f)
+    pl = placa('AQUÁRIO', (0, -.68, .52), .17, .80, .26); C = Cam((0, (0, -4.8, 1.95), (0, 0, .98), 62, (0, -.4, 1.0)))
+    def pose(t): C(t); [(setattr(b.location, 'z', 1.02 + .025 * SEN(t * 5 + i * 2)), setattr(b, 'rotation_euler', (R(5 * SEN(t * 4 + i)), R(6 * SEN(t * 3.4 + i)), R(10 * SEN(t * 2 + i))))) for i, b in enumerate(BO)]; aceno_f(F[0], t, 12, 24, -1, 80); aceno_f(F[1], t, 14, 20, 1, 84); ES.location.z = 1.10 + .02 * SEN(t * 4)
+    return pose
+
+
+@cena('24', 44.80)
+def c24():
+    dia(None); L = apelido('FAXINA|DA VÓ', 2.04, -.30, .30); v = vo((-.16, .05, .02), 6, (0, 0), (0, 0, 0), {1: CINT[1], -1: [(-.36, -.10, .90), (-.44, -.18, 1.12), (-.42, -.22, 1.32)]}, 'feliz'); ES = esponja((-.42, -.26, 1.46), .80, (0, 0, 0), v['raiz']); B = balde((.46, -.45, .02), 1.25); f = faxineira((.46, -.45, .40), 1.15, -10, lenco='#2D7FC1'); BR_ = [brilhinho((x, -.6, z), .1) for x, z in ((.40, 1.30), (-.66, 1.05), (.74, .86))]; C = Cam((0, (0, -4.9, 1.40), (0, 0, 1.14), 62, (0, -.2, 1.0)))
+    def pose(t): C(t); cair(L, t, .46, .030); cab(v, -3, 6 * SEN(t * 7), 0); rosto(v, 0, 0, pisca(t, (.9,), .36)); v['bracos'][-1].rotation_euler = (0, R(6 * SEN(t * 9)), 0); aceno_f(f, t, 18, 24, -1, 82); cintila(BR_, t, 1.6, .13)
+    return pose
+
+
+@cena('25', 46.53)
+def c25():
+    W = fundo_do_mar(); g, Jn, Q = predio_esp((.16, .30, .02), 3, 4, 1.02, acesas=((1, 2),), quem={(1, 2): dict(lenco='#E0243C', boca='triste', palp=.3)}); pl = placa('TEM VAGA', (.16, -.02, 1.60), .135, .74, .22, '#3FB56B', '#FFFFFF'); f = faxineira((-1.0, -.55, .02), 1.6, 40, lenco='#F28A1C'); ml = vazio('mala', (.16, -.12, .02), f['raiz'], esc=.62); tijolo('mlc', (0, 0, .13), (.34, .14, .25), massa('#7A5BD0', digital=.4), .03, pai=ml); rolinho('mla', [(-.06, 0, .26), (-.05, 0, .31), (.05, 0, .31), (.06, 0, .26)], .014, massa('#4A2A1A', digital=0), ml); C = Cam((0, (0, -5.0, 1.30), (0, 0, 1.00), 62, (0, -.5, .8)))
+    def pose(t): C(t); mar(W, t); f['raiz'].location = (-1.05 + .34 * t, -.55, .02 + .05 * abs(SEN(t * 7))); f['tronco'].rotation_euler = (0, R(6 * SEN(t * 7)), 0); rosto(f, .5, .4, pisca(t, (.8,), 0)); surge(pl, t, .16, .26); aceno_f(Q[1, 2], t, 10, 20, 1, 60)
+    return pose
+
+
+@cena('26', 48.40)
+def c26():
+    """A folhinha vira semana por semana e as janelas acendem."""
+    W = fundo_do_mar(); cs = ('#E0243C', '#2D7FC1', '#F28A1C', '#7A5BD0'); ks = [(1, 1), (0, 3), (2, 2), (2, 0), (0, 1), (1, 3), (0, 0), (2, 3), (1, 0), (0, 2), (2, 1), (1, 2)]; g, Jn, Q = predio_esp((-.34, .25, .02), 3, 4, .96, acesas=(), quem={k: dict(lenco=cs[i % 4]) for i, k in enumerate(ks)}, porta=True); ca = vazio('cal', (.62, -.45, 1.10)); tijolo('clb', (0, .02, 0), (.62, .04, .74), massa('#FFFFFF', digital=0), .02, pai=ca, torto=0, cortes=0); tijolo('clt', (0, 0, .30), (.62, .05, .17), massa('#E0243C', digital=0), .02, pai=ca, torto=0, cortes=0); letras('SEMANA', (0, -.03, .30), .125, massa('#FFFFFF', digital=0), FONTE, (90, 0, 0), .008, ca); N_ = [letras(str(k + 1), (0, -.01, -.07), .52, massa('#2B2733', digital=0), FONTE, (90, 0, 0), .012, ca) for k in range(6)]; C = Cam((0, (0, -5.0, 1.35), (0, 0, 1.02), 60, (0, -.3, 1.0)))
+    def pose(t):
+        C(t); mar(W, t); w = min(5, int(max(0, t - .12) / .34)); u = (max(0, t - .12) / .34) % 1 if w < 5 else 1; [esconde(n, i != w) for i, n in enumerate(N_)]; ca.scale = (1 + .10 * max(0, 1 - u * 4) * (w > 0),) * 3
+        for i, k in enumerate(ks): a = .12 + .34 * (i // 2) + .10 * (i % 2); on = t >= a; janela_on(Jn, k, on); f = Q[k]; _some(f['tronco'], not on); f['tronco'].location.z = .15 - .20 * (1 - cai(t, a, .24)); on and aceno_f(f, t + i, 16, 24, 1, 60); [setattr(f['bocas'][b], 'hide_render', b != 'feliz' or not on) for b in f['bocas']]
+    return pose
+
+
+@cena('27', 51.13)
+def c27():
+    """Dia sim, dia não: a vó de jaleco, o tubo e o quadradinho do dia."""
+    dia((-.66, 2.36)); mesinha(.56, 2.3, .8, -.20); v = vo((.02, .40, .02), 0, (0, .1), (4, 0, 0), {1: [(.36, -.10, .92), (.36, -.24, 1.12), (.27, -.30, 1.26)], -1: [(-.34, -.18, .78), (-.34, -.34, .76), (-.24, -.44, .74)]}, 'reta'); tb, lq = tubo((.21, -.36, 1.20), 1.25, (0, -8, 0), v['raiz'], '#6FBF4A'); A = aquario((-.55, -.20, .56), .80, .50, .58, semente=6); T = betta((-.52, -.20, .82), 14, e=.55, cor_='doente', palp=.4); D = [vazio('dia', (-.20 + .215 * k, -.55, .74), esc=1) for k in range(5)]; [(tijolo('dqa', (0, 0, 0), (.19, .04, .24), massa('#FFFFFF' if k % 2 == 0 else '#B9C4CF', digital=0), .02, pai=d, torto=0, cortes=0), letras('S T Q Q S'.split()[k], (0, -.024, .068), .080, massa('#2B2733', digital=0), FONTE, (90, 0, 0), .004, d)) for k, d in enumerate(D)]; [setattr(d, 'location', (.10 + .2 * k, -.62, .70)) for k, d in enumerate(D)]; CK = [certo((.10 + .2 * k, -.66, .665), .36) for k in (0, 2, 4)]; NA = [rolinho('nao', [(.10 + .2 * k - .045, -.66, .665), (.10 + .2 * k + .045, -.66, .665)], .013, massa('#6B7784', digital=0)) for k in (1, 3)]; [setattr(q.location, 'x', q.location.x - .30) for q in (*D, *CK, *NA)]; C = Cam((0, (0, -4.7, 1.45), (0, 0, 1.08), 60, (0, -.4, 1.0)))
+    def pose(t):
+        C(t); a = (.90, 1.30, 1.80, 2.15, 2.55); [surge(q, t, a[i * 2], .22, .36) for i, q in enumerate(CK)]; [esconde(q, t < a[i * 2 + 1]) for i, q in enumerate(NA)]; s = SEN(t * 16) * (t < .8); v['bracos'][1].rotation_euler = (0, R(8 * s), 0); cab(v, 0, 6 * (t > .8) * SEN(t * 3), 0); rosto(v, .5, .3, pisca(t, (1.5, 2.4), .36)); nada(T, t, 5, 5, .01); lq.data.materials[0] = massa('#6FBF4A' if t < 1.7 else '#F4D23C', digital=0, brilho=.8)
+    return pose
+
+
+@cena('28', 54.14)
+def c28():
+    W = fundo_do_mar(); L = apelido('PERÍODO DE|EXPERIÊNCIA', 2.04, -.30, .255); F = faxineira((0, -.30, .02), 3.6, 0, lenco='#7A5BD0', boca='triste', palp=0, vassoura_=True); q = vazio('crac', (.0, -.096, -.030), F['tronco'], esc=.30); tijolo('crc', (0, 0, 0), (.42, .02, .26), massa('#FFFFFF', digital=0), .02, pai=q, torto=0, cortes=0); letras('NOVATA', (0, -.014, 0), .105, massa('#E0243C', digital=0), FONTE, (90, 0, 0), .006, q); sr = [bola('suor', (0, 0, 0), (.012, .010, .018), agua_m(), F['tronco'], seg=12) for _ in range(2)]; C = Cam((0, (0, -4.9, 1.30), (0, 0, 1.12), 62, (0, -.5, .8)))
+    def pose(t): C(t); mar(W, t); cair(L, t, .46, .020); F['tronco'].location.x = .005 * SEN(t * 55); rosto(F, .7 * SEN(t * 5), .2, pisca(t, (.6, 1.4), 0)); [(setattr(o, 'location', ((-.085, .088)[i], -.055, .085 - .11 * ((t * 1.1 + i * .5) % 1)))) for i, o in enumerate(sr)]; F['bracos'][1].rotation_euler = (0, 0, R(8 * SEN(t * 24))); boca(F, 'triste' if t < 1.3 else 'feliz')
+    return pose
+
+
+# ---------- 56,1 a 67,3 s: ração demais ----------
+@cena('29', 56.12)
+def c29():
+    """O Juninho com olhão de dó, grudado no vidro."""
+    dia(None); J = juninho((0, .85, -1.78), 0, (0, -.3), (6, 0, 0), {s: [(s * .34, -.14, 1.02), (s * .34, -.24, 1.18), (s * .28, -.26, 1.30)] for s in (1, -1)}, 'triste', .02); J['raiz'].scale = (2.05,) * 3; A = aquario((0, 0, -.02), 1.76, .60, 2.05, .93, fundo=False, brilho=True); T = betta((-.42, -.08, .56), 40, e=1.05, cor_='doente', palp=.40, boca='triste'); LG = [gota(J['cabeca'], (0, 0, 0), .020) for s in (1, -1)]; C = Cam((0, (0, -5.0, 1.22), (0, 0, 1.03), 66, (0, -.2, .8)))
+    def pose(t): C(t); nada(T, t, 4, 5, .01); rosto(T, .6, .7, pisca(t, (1.0,), .40)); rosto(J, -.25, -.5, .02); cab(J, 6, 10 * vai(t, .3, .7, 0, 1), 0); [setattr(o, 'location', Vector(((1, -1)[i] * .085, -.170, .02 - .10 * vai(t, .5, 1.6, 0, 1)))) for i, o in enumerate(LG)]
+    return pose
+
+
+@cena('30', 57.80)
+def c30():
+    W = fundo_do_mar(plantas=True); T = betta((0, -.25, .92), 0, e=1.75, palp=.06, boca='o', cor_='doente'); fecha_cauda(T, .3); rd = random.Random(4); R_ = [(racao((0, 0, 0), .042), rd.uniform(-.95, .95), rd.uniform(-.85, .2), rd.uniform(0, 1.0), rd.uniform(.02, .16)) for _ in range(64)]; pt = pote_racao((.30, -.5, 2.45), 2.0, (0, 150, 0)); C = Cam((0, (0, -4.8, 1.30), (0, 0, 1.10), 62, (0, -.4, 1.0)))
+    def pose(t):
+        C(t); mar(W, t); pt.location.z = 2.36 + .06 * SEN(t * 26); nada(T, t, 9, 8); mao_b(T, 1, 0, -100, 20); mao_b(T, -1, 0, 100, -20); cab(T, 0, 7 * SEN(t * 16), 0); rosto(T, .3 * SEN(t * 9), .8, .06)
+        for o, x, y, f, z0 in R_: u = t * 1.35 - f * .95; z_ = 2.3 - 2.1 * u - .5 * max(0, u) ** 2; mm = z0 + .30 * max(0, 1 - abs(x) / .9) * (y < 0) * min(1, t); o.location = (x + .05 * SEN(t * 5 + f * 9) * (z_ > mm), y, max(mm, z_)); esconde(o, u < 0)
+    return pose
+
+
+@cena('31', 59.30)
+def c31():
+    """A sobra no fundo fica verde, cria mosquinha e solta o veneno."""
+    W = fundo_do_mar(bolhas_=False); rd = random.Random(7); R_ = [racao((rd.gauss(0, .30), -.45 + rd.uniform(-.25, .25), 0), .075, hexa='#C8642E') for _ in range(34)]; [setattr(o.location, 'z', .05 + max(0, .46 - abs(o.location.x) * .75) * rd.uniform(.2, 1)) for o in R_]; V_ = [bola('mofo', o.location + Vector((0, -.012, .012)), (.077, .077, .066), massa(('#7FA83B', '#5E8A35', '#9BB84E')[i % 3], digital=.4, brilho=.2), seg=14) for i, o in enumerate(R_)]; P_ = [pum((0, 0, 0), 1, forte=.85, semente=i + 1, cara=True) for i in range(5)]; T = betta((.62, .30, 1.30), -34, e=1.15, cor_='doente', palp=.10, boca='triste'); C = Cam((0, (0, -4.7, 1.15), (0, 0, .86), 60, (0, -.5, .6)))
+    def pose(t):
+        C(t); mar(W, t); nada(T, t, 9, 7, .02); T['raiz'].location.x = .62 + .10 * vai(t, 1.4, 2.2, 0, 1); rosto(T, -.6, -.7, pisca(t, (1.2,), .10)); [esconde(o, t < .30 + .024 * i) for i, o in enumerate(V_)]
+        for i, g in enumerate(P_): u = t - 1.35 - .24 * i; k = min(1, max(0, u * 2)); g.location = ((-.45, .12, -.12, .34, -.30)[i], -.62, .42 + .62 * max(0, u)); g.scale = (max(.001, (1.9, 1.5, 2.2, 1.4, 1.6)[i] * k),) * 3; _some(g, u <= 0)
+    return pose
+
+
+@cena('32', 62.12)
+def c32():
+    """Uma vez por dia: guardanapo, talher e um sininho."""
+    W = fundo_do_mar(); mesinha(.46, 1.5, .5, -.45); tijolo('toal', (0, -.45, .475), (1.2, .54, .03), massa('#D8343B', digital=.3), .012, torto=0, cortes=0); T = betta((0, -.02, .98), 0, e=1.72, palp=.20, boca='feliz', cor_='doente'); gd = guardanapo(T['cabeca'], (0, -.150, -.095), 1.0); prato('prt', (0, -.50, .515), .19, .03, massa('#FFFFFF', digital=0, brilho=.8), r2=.22, chanfro=.008); cl = bolha('cloche', [((0, 0, .03), (.19, .19, .15))], inox(), .012, 4, None, mao=0); bola('clb', (0, 0, .19), .028, ouro(), cl); r = racao((0, -.50, .565), .045); br = raios_luz(-.42, .60, 9, .5); N_ = letras('1x', (.52, -.45, 1.52), .42, massa(AMA, digital=0), FONTE, (86, 0, 0), .03); C = Cam((0, (0, -4.7, 1.25), (0, 0, 1.00), 62, (0, -.5, .9)))
+    def pose(t): C(t); mar(W, t); nada(T, t, 6, 7, .012); k = vai(t, .35, .62, 0, 1); cl.location = (0 + .50 * k, -.50, .52 + .55 * k); cl.rotation_euler = (0, R(50 * k), 0); gira_raios(br, t, 0, -.40, .60, .62, k * .9); rosto(T, 0, -.7 if t < 1.2 else .1, pisca(t, (.3,), .10)); sobr_b(T, (1 * k, 1 * k), (0, 0)); surge(N_, t, .70, .24); mao_b(T, 1, 0, -20 - 10 * SEN(t * 12), 0)
+    return pose
+
+
+@cena('33', 63.84)
+def c33():
+    W = fundo_do_mar(); T = betta((-.28, -.15, .92), 18, e=1.70, palp=.20, boca='o', cor_='doente'); rl, PH, PM, FQ = relogio_parede((.60, -.35, 1.62), .62); [esconde(o) for o in FQ]; R_ = [racao((0, 0, 0), .046) for _ in range(4)]; N_ = letras('2 MIN', (.54, -.55, 1.02), .27, massa('#E0243C', digital=0), FONTE, (86, 0, 0), .02); C = Cam((0, (0, -4.8, 1.30), (0, 0, 1.10), 62, (0, -.4, 1.0)))
+    def pose(t):
+        C(t); mar(W, t); nada(T, t, 9, 7); surge(N_, t, .62, .24); b = 0
+        for i, o in enumerate(R_): u = min(1, max(0, (t - .08 - .32 * i) / .36)); o.location = (.55 - .74 * u, -.62, 1.02 + .30 * (1 - u) * (1, -.4, .6, -.8)[i] - .04); esconde(o, u >= 1 or t < .08 + .32 * i - .3); b = b or .7 < u < 1
+        boca(T, 'o' if b else 'feliz'); cab(T, 0, 0, 10 * b); rosto(T, .5, .1, .20)
+        PM.rotation_euler = (0, R(360 * t / 1.6), 0)
+    return pose
+
+
+@cena('34', 65.58)
+def c34():
+    dia(None); L = apelido('PRATO FEITO', 2.00, -.30, .245); mesinha(.60, 2.2, .9, -.2, '#C98544'); g = vazio('pf', (0, -.42, .62)); prato('pfa', (0, 0, .02), .34, .04, massa('#FFFFFF', digital=0, brilho=.8), g, r2=.40, chanfro=.012); r = racao((0, -.02, .085), .060, g); fl = vazio('bandr', (0, 0, .13), g); rolinho('bdp', [(0, 0, 0), (0, 0, .24)], .008, massa('#C98544', digital=0), fl); tijolo('bdb', (.075, 0, .19), (.15, .008, .095), massa('#3FB56B', digital=0), .004, pai=fl, torto=0, cortes=0); ga = vazio('garf', (-.56, 0, .02), g); rolinho('gfc', [(0, -.20, 0), (0, .05, 0)], .015, inox(), ga); [rolinho('gfd', [(s * .028, .05, 0), (s * .030, .18, 0)], .009, inox(), ga) for s in (-1, 0, 1)]; fa = rolinho('faca', [(.56, -.20, .02), (.56, .0, .02), (.57, .18, .02)], .018, inox(), g, raios=[.8, 1, 1.4]); T = betta((0, .38, 1.10), 0, e=1.32, palp=.15, boca='reta', cor_='doente', mira=(0, -.9)); C = Cam((0, (0, -4.6, 1.75), (0, 0, 1.18), 60, (0, -.3, .9)))
+    def pose(t): C(t); cair(L, t, .30, .026); nada(T, t, 5, 6, .01); rosto(T, 0, -.9 if t < 1.0 else 0, .15 if t < 1.0 else (.10)); sobr_b(T, (0, 1.2 * (t > 1.0)), (0, 0)); k = cai(t, .10, .3); r.location.z = .085 + .8 * (1 - k); surge(fl, t, .42, .24)
+    return pose
+
+
+# ---------- 67,3 a 81 s: o outro macho, a suíte ----------
+@cena('35', 67.26)
+def c35():
+    """Solidão? O Galã no banquinho, chuva de bolha e violino."""
+    W = fundo_do_mar(cor_='#6FA9D8', bolhas_=True); T = betta((-.20, -.20, .92), 16, e=1.65, palp=.52, boca='triste', cor_='doente'); fecha_cauda(T, .6); BL = vazio('bal', (.52, -.30, 1.62)); bola('blp', (0, .02, 0), (.40, .05, .34), massa('#FFFFFF', digital=0, brilho=.6), BL); [bola('blq', (-.28 - .10 * i, 0, -.34 - .10 * i), (.06 - .02 * i, .03, .05 - .016 * i), massa('#FFFFFF', digital=0, brilho=.6), BL, seg=14) for i in range(2)]; T2 = betta((0, -.10, -.02), -12, e=.62, palp=.2, boca='feliz', pai=BL); C = Cam((0, (0, -4.9, 1.28), (0, 0, 1.12), 62, (0, -.3, 1.0)))
+    def pose(t): C(t); mar(W, t); nada(T, t, 3, 4, .01); rosto(T, .6, .8, .52); cab(T, -8, 8, 0); surge(BL, t, .55, .3); nada(T2, t, 6, 8, .01)
+    return pose
+
+
+@cena('36', 68.89)
+def c36():
+    dia((-.62, 2.34)); J = juninho((-.34, .20, .02), 12, (.3, .1), (-4, 0, 0), {1: [(.34, -.12, 1.08), (.38, -.28, 1.24), (.34, -.36, 1.40)], -1: CINT[-1]}, 'feliz', .10); s_ = saquinho((.42, -.42, 1.00), 1.0); T = betta((0, 0, -.06), -14, e=.70, cor_='rival', palp=.42, boca='triste', pai=s_); C = Cam((0, (0, -4.8, 1.45), (0, 0, 1.14), 60, (0, -.3, 1.1)))
+    def pose(t): C(t); k = cai(t, .05, .30); s_.location = (.42 + .6 * (1 - k), -.42, 1.02 + .02 * SEN(t * 6)); s_.rotation_euler = (0, R(7 * SEN(t * 6)), 0); nada(T, t, 8, 6, .01); rosto(T, -.3, 0, pisca(t, (.8,), .42)); sobr_b(T, (-.4, -.4), (20, -20)); cab(J, -4, 6 * SEN(t * 9), 0); rosto(J, .5, -.2, .10)
+    return pose
+
+
+@cena('37', 70.18)
+def c37():
+    """Cara a cara, os dois abertos."""
+    W = fundo_do_mar(plantas=False); A_ = betta((-.50, -.25, 1.02), 62, e=1.55, palp=.36, boca='triste'); B_ = betta((.50, -.25, 1.02), -62, e=1.55, cor_='rival', palp=.36, boca='triste'); E_ = estrela((0, -.75, 1.10), .001, '#FFD23C', 9); C = Cam((0, (0, -4.7, 1.20), (0, 0, 1.05), 62, (0, -.4, 1.0)))
+    def pose(t): C(t); mar(W, t); k = cai(t, .06, .22); [(nada(q, t, 22, 6, 0), sobr_b(q, (-.6, -.6), (22, -22)), setattr(q['raiz'].location, 'x', s * (.92 - .42 * k)), rosto(q, .0, 0, .36)) for q, s in ((A_, -1), (B_, 1))]; A_['cabeca'].rotation_euler = (0, 0, R(6 * SEN(t * 40))); surge(E_, t, .10, .2, .20)
+    return pose
+
+
+@cena('38', 70.94)
+def c38():
+    """Boxe com o próprio reflexo."""
+    W = fundo_do_mar(plantas=True); g = vazio('esp', (.42, .10, .10), None, (0, 0, -34)); tijolo('emo', (0, .05, .98), (1.10, .06, 1.90), massa('#A9623F'), .05, pai=g); tijolo('evi', (0, .015, .98), (.94, .02, 1.72), massa('#CDEFF8', digital=0, brilho=.9), .01, pai=g, torto=0, cortes=0); T = betta((-.42, -.55, 1.05), 40, e=1.42, palp=.36, boca='triste'); R2 = betta((.40, -.06, 1.05), -30, e=1.05, palp=.36, boca='triste'); LV = []
+    for q in (T, R2):
+        for s in (1, -1): l = bolha('luv', [((s * .16, -.10, -.05), .075), ((s * .16, -.10, -.05), (s * .10, -.03, -.02), .050, .045)], massa('#E0243C' if q is T else '#D8606F', digital=.1, brilho=.8), .010, 4, q['tronco'], mao=0); LV.append((l, q, s))
+    E_ = estrela((.06, -.72, 1.12), .001, '#FFD23C', 9); C = Cam((0, (0, -4.8, 1.25), (0, 0, 1.05), 62, (0, -.4, 1.0)))
+    def pose(t):
+        C(t); mar(W, t); [(nada(q, t, 16, 5, 0), sobr_b(q, (-.6, -.6), (22, -22))) for q in (T, R2)]
+        for l, q, s in LV: p = max(0, SEN(t * 15 + (0 if s == 1 else M.pi))); l.location = (-s * .10 * p, -.20 * p, .03 * p)
+        k = max(0, SEN(t * 15)); T['raiz'].location.x = -.42 + .04 * k; E_.scale = (.20 * k + .001,) * 3; esconde(E_, k < .5); rosto(T, 0, 0, pisca(t, (1.6,), .36)); rosto(R2, 0, 0, pisca(t, (1.6,), .36))
+    return pose
+
+
+@cena('39', 73.03)
+def c39():
+    """O outro volta de táxi: o saquinho no carrinho de feira."""
+    quintal(False, roupa=False); g = vazio('car', (0, -.20, .02)); [rolinho('crn', p, .018, inox(), g) for p in ([(-.40, -.22, .30), (.40, -.22, .30), (.40, .22, .30), (-.40, .22, .30), (-.40, -.22, .30)], [(-.44, -.24, .70), (.44, -.24, .70), (.44, .24, .70), (-.44, .24, .70), (-.44, -.24, .70)], [(.42, 0, .30), (.52, 0, 1.0), (.74, 0, 1.06)])]; [rolinho('crn', [(x, y, .30), (x * 1.08, y * 1.08, .70)], .010, inox(), g) for x in (-.40, -.2, 0, .2, .40) for y in (-.22, .22)]; RD = [prato('rod', (x, -.24, .13), .12, .05, massa('#2B2733', digital=0), g, rot=(90, 0, 0), chanfro=.02) for x in (-.28, .28)]; [prato('rdc', (0, 0, .03), .05, .02, massa('#F4B92E', digital=0), r) for r in RD]; s_ = saquinho((-.02, 0, .78), 1.02, g); T = betta((0, 0, -.04), -34, e=.70, cor_='rival', palp=.40, boca='triste', pai=s_); po = poeira([(.6, -.3), (.8, -.2)]); pl = placa('DEVOLUÇÃO', (0, -.27, .50), .115, .66, .17, pai=g); C = Cam((0, (0, -5.0, 1.30), (0, 0, .98), 60, (0, -.3, .9)))
+    def pose(t): C(t); g.location = (.34 - .62 * t, -.20, .02 + .03 * abs(SEN(t * 17))); g.rotation_euler = (0, R(2.5 * SEN(t * 17)), 0); [setattr(r, 'rotation_euler', (R(90), R(-t * 500), 0)) for r in RD]; s_.rotation_euler = (0, R(8 * SEN(t * 13)), 0); nada(T, t, 8, 5, 0); rosto(T, .6, -.1, pisca(t, (.8,), .40)); sobr_b(T, (-.3, -.3), (16, -16)); [setattr(q[0], 'location', Vector((g.location.x + .62 + .25 * ((t * 2 + i * .5) % 1), -.35, .10 + .10 * ((t * 2 + i * .5) % 1)))) or setattr(q[0], 'scale', (1.2 * SEN(M.pi * ((t * 2 + i * .5) % 1)) + .001,) * 3) for i, q in enumerate(po)]
+    return pose
+
+
+@cena('40', 74.56)
+def c40():
+    """A cortina abre: vinte litros."""
+    dia(None); tijolo('pal', (0, .2, .20), (2.3, 1.1, .36), massa('#A9623F'), .04); A = aquario((0, .10, .38), 1.60, .64, 1.06, semente=8); T = betta((0, .02, .94), 0, e=1.15, palp=.24, boca='feliz'); oculos_sol(T['cabeca'], -.158, .052, 1.18); L = letreiro('20 LITROS', (0, -.42, 1.76), .26, FONTE, (84, 0, 0))[1]; CT = []
+    for s in (1, -1): q = vazio('cort', (s * .02, -.55, 0)); [bolha('ctp', [((s * (.10 + .17 * k), -.02 * (k % 2), 2.4), (s * (.10 + .17 * k), -.02 * (k % 2), .02), .105, .115)], massa(('#D8243B', '#B81C32')[k % 2], digital=.3), .025, 4, q, mao=0) for k in range(6)]; CT.append((q, s))
+    C = Cam((0, (0, -5.0, 1.40), (0, 0, 1.10), 62, (0, -.1, 1.0)))
+    def pose(t): C(t); k = vai(t, .30, 1.05, 0, 1); [(setattr(q.location, 'x', s * (.02 + 1.10 * k)), setattr(q, 'scale', (1 - .45 * k, 1, 1))) for q, s in CT]; cair(L, t, 1.05, .030); nada(T, t, 5, 9, .016); balanca(A['algas'][0][1], t); balanca(A['algas'][1][1], t + 1); cab(T, 0, 7 * SEN(t * 4), 0); sobr_b(T, (0, .8 * (t > 1.6)), (0, 0))
+    return pose
+
+
+@cena('41', 77.20)
+def c41():
+    """Água morna: ofurô, 25 graus."""
+    W = fundo_do_mar(); T = betta((0, -.30, .92), 0, e=1.80, palp=.98, boca='feliz'); to = bolha('tch', [((0, .02, .17), (.150, .135, .050)), ((0, .02, .21), (.10, .10, .05))], massa('#FFFFFF', digital=.5, brilho=.1), .011, 6, T['cabeca'], mao=.010); esconde(T['topete']); pp = [prato('pep', (s * .076, -.170, .052), .058, .014, massa('#7CC75B', digital=0), T['cabeca'], rot=(90, 0, 0), chanfro=.005) for s in (1, -1)]; tm = vazio('trm', (.70, -.35, .60)); rolinho('tma', [(0, 0, 0), (0, 0, 1.05)], .060, massa('#FFFFFF', digital=0, brilho=.9), tm); bola('tmb', (0, 0, -.02), .105, massa('#E0242C', digital=0, brilho=.9), tm); ba = rolinho('tmr', [(0, -.045, 0), (0, -.045, .70)], .030, massa('#E0242C', digital=0, brilho=.8), tm); N_ = letras('25°', (.60, -.45, 1.90), .30, massa('#E0243C', digital=0), FONTE, (86, 0, 0), .02); C = Cam((0, (0, -4.8, 1.30), (0, 0, 1.12), 62, (0, -.4, 1.0)))
+    def pose(t): C(t); mar(W, t); nada(T, t, 3, 5, .014); ba.scale = (1, 1, .3 + .7 * vai(t, 0, .45, 0, 1)); surge(N_, t, .16, .22); cab(T, 0, 6 * SEN(t * 3), 0)
+    return pose
+
+
+@cena('42', 78.02)
+def c42():
+    """O pulo e a tampada: toc."""
+    dia((-.62, 2.36)); mesinha(.40, 2.2, .8, 0); A = aquario((0, 0, .40), 1.36, .60, .84, semente=9); T = betta((0, 0, .80), 0, e=.96, palp=.10, boca='o'); tp = tampa_aq(A['raiz'], 1.36, .60, .90); E_ = estrela((.02, -.36, 1.34), .001, '#FFD23C', 9); ES = [estrela((0, 0, 0), .070, '#FFD23C', 5) for _ in range(4)]; C = Cam((0, (0, -4.9, 1.55), (0, 0, 1.12), 60, (0, -.1, 1.0)))
+    def pose(t):
+        C(t); nada(T, t, 12, 7, 0); q = max(0, SEN(M.pi * min(1, max(0, (t - .10) / .50)))); z = .74 + .95 * q; b = t > .66; u = min(1, max(0, (t - .82) / .13)); w = min(1, max(0, (t - .95) / .4))
+        T['raiz'].location.z = z if not b else .74 + .36 * u - .34 * w; tp.location.z = .90 + 1.3 * (1 - vai(t, .52, .72, 0, 1)); tp.location.z += .05 * max(0, 1 - abs(t - .95) / .10); T['raiz'].scale = (.96, .96, .96 * (1 - .28 * max(0, 1 - abs(t - .95) / .12))); k = max(0, 1 - abs(t - .97) / .16); E_.scale = (.30 * k + .001,) * 3; esconde(E_, k < .1)
+        rosto(T, 0, .8 if t < .95 else 0, .10 if t < .95 else .40); boca(T, 'feliz' if t < .92 else 'triste'); [(setattr(e, 'location', (CO(t * 6 + i * 1.57) * .26, -.40 + SEN(t * 6 + i * 1.57) * .12, T['raiz'].location.z + .30)), esconde(e, t < 1.05)) for i, e in enumerate(ES)]
+    return pose
+
+
+@cena('43', 79.55)
+def c43():
+    dia(None); L = apelido('A SUÍTE', 2.04, -.30, .34); g = vazio('cama', (0, .30, .02)); tijolo('cmc', (0, .42, .62), (1.62, .12, 1.10), massa('#7A3E2A', digital=.4), .06, pai=g); tijolo('cmb', (0, -.12, .20), (1.62, 1.0, .34), massa('#7A3E2A', digital=.4), .05, pai=g); bolha('cmm', [((-.62, -.14, .46), (.62, -.14, .46), .18, .18), ((-.60, -.44, .40), (.60, -.44, .40), .16, .16)], massa('#E0243C', digital=.3), .022, 8, g, mao=.012); [bolha('trv', [((s * .40 - .14, .20, .72), (s * .40 + .14, .20, .72), .13, .13)], massa('#FFF6E4', digital=.3), .016, 6, g, mao=.01) for s in (1, -1)]; T = betta((0, -.22, .92), 0, e=1.30, palp=.40, boca='feliz'); RB = massa('#FFFFFF', digital=.5, brilho=.1); bolha('roup', [((0, .04, -.07), (.172, .19, .115))], RB, .012, 6, T['tronco'], mao=.008); [rolinho('rpg', [(s * .10, -.12, .02), (s * .03, -.17, -.07), (0, -.16, -.13)], .026, massa('#F2668B', digital=.3), T['tronco']) for s in (1, -1)]; tz = vazio('taca', (.34, -.52, .92)); prato('tzb', (0, 0, -.12), .055, .015, vidro('#FFFFFF', .4, .7), tz); rolinho('tzh', [(0, 0, -.12), (0, 0, 0)], .010, vidro('#FFFFFF', .5, .7), tz); bolha('tzc', [((0, 0, .06), (.065, .065, .070))], massa('#7CD0EA', digital=0, brilho=.95), .008, 4, tz, mao=0); C = Cam((0, (0, -5.0, 1.45), (0, 0, 1.16), 62, (0, -.2, 1.0)))
+    def pose(t): C(t); cair(L, t, .52, .030); nada(T, t, 4, 6, .010); mao_b(T, 1, 0, -26, -20); tz.location.z = .96 + .03 * SEN(t * 5); rosto(T, 0, 0, pisca(t, (.9,), .40)); sobr_b(T, (0, 1.0), (0, 0)); cab(T, 0, 5 * SEN(t * 4), 0)
+    return pose
+
+
+# ---------- 81 a 95,3 s: voltou, e a espuma ----------
+@cena('44', 81.02)
+def c44():
+    W = fundo_do_mar(); T = betta((-.12, -.20, .96), 20, e=1.75, palp=.10, boca='o'); r = [racao((0, 0, 0), .050) for _ in range(3)]; C = Cam((0, (0, -4.8, 1.28), (0, 0, 1.08), 62, (0, -.4, 1.0)))
+    def pose(t):
+        C(t); mar(W, t); nada(T, t, 10, 9); m = False
+        for i, o in enumerate(r): u = min(1, max(0, (t - .42 - .30 * i) / .28)); o.location = (.80 - .84 * u + .02 * SEN(t * 6 + i), -.78, 1.36 - .30 * u - .10 * i * (1 - u)); esconde(o, u >= 1); m = m or .45 < u < 1
+        boca(T, 'o' if m else 'feliz'); T['raiz'].location.x = -.12 + .10 * m; rosto(T, .6, .3, pisca(t, (1.45,), .10)); sobr_b(T, (.6, .6), (0, 0))
+    return pose
+
+
+@cena('45', 82.60)
+def c45():
+    """A cor volta de baixo para cima: o doente vira o Galã."""
+    W = fundo_do_mar(); A_ = betta((0, -.20, 1.00), 0, e=2.0, cor_='doente', palp=.30, boca='reta'); B_ = betta((0, -.20, 1.00), 0, e=2.0, palp=.16, boca='feliz'); an = rolinho('anel', [(CO(a) * .62, SEN(a) * .40 - .2, 0) for a in [k * M.tau / 32 for k in range(32)]], .030, emissao('#FFF2A8', 1.2), fechado=True); BR_ = [brilhinho((x, -.75, z), .1) for x, z in ((-.62, 1.55), (.60, 1.35), (-.52, .62), (.55, .66))]; C = Cam((0, (0, -4.8, 1.28), (0, 0, 1.08), 62, (0, -.4, 1.0)))
+    def pose(t): C(t); mar(W, t); b = t >= .34; [nada(q, t, 7, 8) for q in (A_, B_)]; esconde(A_['raiz'], b); esconde(B_['raiz'], not b); an.location.z = .45 + 1.5 * min(1, t / .55); esconde(an, t > .56); k = cai(t, .34, .3); B_['raiz'].scale = (2.0 * (.9 + .1 * k),) * 3; cintila(BR_, t + .2, 2.2, .18 * b + .001); rosto(B_, 0, 0, .16)
+    return pose
+
+
+@cena('46', 83.53)
+def c46():
+    """Passarela: holofote e flashes."""
+    W = fundo_do_mar(cor_='#3B2C8C', pedras=False, plantas=False, bolhas_=False); tijolo('pass', (0, -.8, .03), (1.0, 3.6, .08), massa('#F2668B', digital=.2, brilho=.7), .02, torto=0, cortes=0); [bola('lmp', (s * .56, -2.2 + .42 * k, .09), .045, emissao('#FFE27A', 1.3), seg=14) for s in (1, -1) for k in range(8)]; T = betta((0, -.25, 1.02), 0, e=2.05, palp=.34, boca='feliz'); fl = area((0, -3.2, 1.6), (0, 0, 1), 1.4, 0, '#ffffff'); ES = [brilhinho((x, -.2, z), .1) for x, z in ((-.80, 1.75), (.82, 1.60), (-.74, .72), (.80, .58), (.40, 2.05))]; C = Cam((0, (0, -4.9, 1.25), (0, 0, 1.08), 62, (0, -.4, 1.0)))
+    def pose(t): C(t); nada(T, t, 5, 10, .02); fl.data.energy = 130 * max(max(0, 1 - abs(t - a) * 12) for a in (.18, .55, .90)); cintila(ES, t, 2.6, .20); cab(T, 0, 9 * SEN(t * 4.5), 0); rosto(T, 0, 0, (.98 if .55 < t < .80 else .30, .30)); sobr_b(T, (0, 1.4), (0, 0)); T['topete'].rotation_euler = (0, R(7 * SEN(t * 9)), 0); mao_b(T, 1, 0, -40, 0)
+    return pose
+
+
+def _tanque_vivo(z=.50, L=1.50, H=1.00, e=1.0, esp=None, y=0):
+    A = aquario((0, y, z), L, .62, H, semente=8); E_, B = espuma((-L * .20, y - .06, z + H * .845), .34, .20, .11, 52); return A, E_, B
+
+
+@cena('47', 84.76)
+def c47():
+    dia((0, 2.16)); mesinha(.40, 2.3, .9, 0); A, E_, B = _tanque_vivo(.40, 1.56, 1.06); E_.location.x = 0; E_.scale = (1.55, 1.2, 1.5); T = betta((.32, 0, .82), -26, e=.95, palp=.30, boca='reta'); so_ = vazio('sol', (0, 1.42, 2.1)); bola('sold', (0, 0, 0), (.15, .03, .15), emissao('#FFD23C', 1.0), so_); [tijolo('solr', (SEN(a) * .22, 0, CO(a) * .22), (.03, .02, .09), emissao('#FFB52E', 1.0), .008, (0, math.degrees(a), 0), so_, torto=0, cortes=0) for a in [k * M.tau / 10 for k in range(10)]]; itr = letras('?!', (.10, -.50, 1.86), .44, massa('#E0242C', digital=0), FONTE, (86, 0, 0), .03); C = Cam((0, (0, -5.0, 1.55), (0, 0, 1.22), 60, (0, -.1, 1.1)), (1.72, (0, -3.3, 1.95), (0, 0, 1.36), 56, (0, -.2, 1.3)))
+    def pose(t): C(t); so_.location.z = 1.86 + .42 * vai(t, 0, 1.0, 0, 1); so_.rotation_euler = (0, t * 1.5, 0); n = min(1, .15 + max(0, t - .1) / 2.3); [esconde(o, i / len(B) > n) for i, o in enumerate(B)]; nada(T, t, 5, 8, .01); rosto(T, -.6 if t < 2.4 else .7, .6 if t < 2.4 else 0, pisca(t, (1.2, 2.6), .30)); balanca(A['algas'][0][1], t); balanca(A['algas'][1][1], t + 1); surge(itr, t, 2.35, .24)
+    return pose
+
+
+@cena('48', 88.15)
+def c48():
+    """Os três suspeitos na mureta e a vó de lanterna."""
+    dia(None, cor_='#CFD8E8'); [tijolo('lin', (0, 1.485, z), (4.4, .01, .018), massa('#7C8797', digital=0), .003, torto=0, cortes=0) for z in (1.0, 1.25, 1.5, 1.75, 2.0)]; J = juninho((-.58, .30, .02), 6, (.2, 0), (0, 0, 0), {s: [(s * .32, -.18, .88), (s * .26, -.36, .94), (s * .16, -.46, 1.00)] for s in (1, -1)}, 'triste', .04); B_ = caramelo((.04, .10, .02), 0, palp=(.40, .40)); G_ = gato((.62, .20, .02), -8, palp=.40); [placa(n, c, .125, .36, .17, '#2B2733', '#FFFFFF') for n, c in (('01', (-.58, -.30, .76)), ('02', (.04, -.52, .40)), ('03', (.62, -.42, .40)))]; fl = area((0, -3.2, 1.6), (0, 0, 1), 1.4, 0, '#ffffff'); C = Cam((0, (0, -5.0, 1.30), (0, 0, 1.02), 58, (0, 0, .9)))
+    def pose(t): C(t); fl.data.energy = 130 * max(max(0, 1 - abs(t - a) * 12) for a in (.24, 1.06)); rosto(J, .8 * SEN(t * 7), 0, .04); rosto(B_, -.7 if t > .7 else 0, 0, pisca(t, (.6,), .40)); rosto(G_, -.8 if t > .9 else 0, 0, pisca(t, (1.2,), .40)); cab(B_, 0, 0, -20 * (t > .7)); cab(J, 0, 5 * SEN(t * 10), 0)
+    return pose
+
+
+@cena('49', 89.83)
+def c49():
+    W = fundo_do_mar(plantas=True); T = betta((0, -.25, 1.00), 0, e=2.2, palp=.30, boca='reta'); hl = rolinho('aur', [(CO(a) * .13, SI(a) * .095, 0) for a in [k * M.tau / 20 for k in range(20)]], .014, emissao('#FFD84A', 1.1), T['cabeca'], fechado=True, loc=(0, 0, .34), rot=(-12, 0, 0)); C = Cam((0, (0, -4.6, 1.25), (0, 0, 1.08), 62, (0, -.5, 1.0)))
+    def pose(t): C(t); mar(W, t); nada(T, t, 5, 7, .01); k = cai(t, .05, .24); [mao_b(T, s, 0, -s * 62 * k, 0) for s in (1, -1)]; sobr_b(T, (1.3 * k, 1.3 * k), (-8 * k, 8 * k)); rosto(T, .7 if t < .4 else -.7, .3, .30); cab(T, 0, 9 * k, 0); hl.location.z = .34 + .3 * (1 - k)
+    return pose
+
+
+@cena('50', 90.56)
+def c50():
+    dia((-.62, 2.34)); mesinha(.50, .9, .8, .10); [setattr(o.location, 'x', o.location.x + .58) for o in bpy.data.objects if o.name.startswith('mes')]; A = aquario((.60, .10, .50), .84, .56, .84, semente=8); E_, B = espuma((.52, .02, 1.215), .24, .16, .09, 34); T = betta((.62, .10, .88), -30, e=.62, palp=.10, boca='o'); J = juninho((-.9, -.40, .02), 58, (.3, 0), (4, 0, 0), {1: [(.30, -.24, .98), (.26, -.46, 1.10), (.16, -.60, 1.20)], -1: [(-.34, .06, .92), (-.38, .16, .80), (-.34, .10, .68)]}, 'feliz', .08); ES = esponja((.10, -.66, 1.28), .95, (0, 0, 20), J['raiz']); po = poeira([(-.8, -.3), (-.6, -.4)]); C = Cam((0, (0, -5.0, 1.35), (0, 0, 1.06), 60, (0, -.3, 1.0)))
+    def pose(t): C(t); x = -1.10 + .42 * t; J['raiz'].location = (x, -.42, .02 + .06 * abs(SEN(t * 20))); andar_j(J, t, 1, 20, 40); ES.rotation_euler = (0, R(14 * SEN(t * 20)), R(20)); nada(T, t, 14, 8, .01); rosto(T, -.8, 0, .06); [mao_b(T, s, 0, -s * (60 + 30 * SEN(t * 24)), 0) for s in (1, -1)]; [(setattr(q[0], 'location', Vector((x - .28 - .3 * ((t * 2 + i * .5) % 1), -.45, .08 + .12 * ((t * 2 + i * .5) % 1)))), setattr(q[0], 'scale', (1.3 * SEN(M.pi * ((t * 2 + i * .5) % 1)) + .001,) * 3)) for i, q in enumerate(po)]
+    return pose
+
+
+def andar_j(J, t, on=1, v=15, a=24): [setattr(q, 'rotation_euler', (R(a * SEN(t * v + (0 if s == 1 else M.pi)) * on), 0, 0)) for s, q in J['pernas'].items()]
+
+
+@cena('51', 92.33)
+def c51():
+    """A vó cresce na tela e grita; a esponja voa da mão dele."""
+    dia(None); br = raios_luz(1.2, 1.15, 16, 2.0, '#FFB3A0'); v = vo((0, -.10, -1.10), 0, (0, 0), (0, 0, 0), {s: [(s * .38, -.14, .92), (s * .44, -.32, 1.06), (s * .40, -.44, 1.20)] for s in (1, -1)}, 'torta'); v['raiz'].scale = (1.72,) * 3; bc = bolha('grito', [((0, -.150, -.105), (.050, .030, .055))], massa('#5A1420', digital=0), .006, 4, v['cabeca'], mao=0); ES = esponja((.6, -1.0, .6), 1.1); L = apelido('NÃO ENCOSTA!', 2.02, -.62, .215); C = Cam((0, (0, -4.9, 1.30), (0, 0, 1.15), 62, (0, -.5, 1.1)))
+    def pose(t): C(t); k = cai(t, .10, .32); v['raiz'].location.z = -1.10 - .9 * (1 - k); gira_raios(br, t, 0, 1.2, 1.15, 2.0, k, .8); g = t > .72; s = SEN(t * 42) * g; cab(v, -4 + 2 * s, 3 * s, 0); rosto(v, 0, -.1, .10 if g else .36); bc.scale = (1, 1, 1 + .25 * s) if g else (.001,) * 3; esconde(bc, not g); [esconde(o, g) for o in v['bocas'].values()] if 'bocas' in v and g else None; u = max(0, t - .74); ES.location = (.46 + .55 * u, -1.0, .55 + 2.2 * u - 2.6 * u * u); ES.rotation_euler = (u * 7, u * 9, 0); cair(L, t, .76, .018, .5); [v['bracos'][s_].__setattr__('rotation_euler', (0, R(s_ * 5 * s), 0)) for s_ in (1, -1)]
+    return pose
+
+
+@cena('52', 94.28)
+def c52():
+    """O ninho de perto, com luz de presépio."""
+    W = fundo_do_mar(plantas=False, pedras=False); br = raios_luz(1.3, 1.1, 14, 1.9, '#FFF2B0'); E_, B = espuma((0, -.30, .82), .62, .34, .34, 90, e=1.15); T = betta((0, .10, .50), 0, e=1.25, palp=.20, boca='feliz', mira=(0, .8)); C = Cam((0, (0, -4.6, 1.45), (0, 0, 1.00), 62, (0, -.4, .9)))
+    def pose(t): C(t); mar(W, t); gira_raios(br, t, 0, 1.3, 1.1, 1.9, cai(t, .02, .3), .5); E_.location.z = .84 + .02 * SEN(t * 4); nada(T, t, 5, 8, .01); rosto(T, 0, .8, pisca(t, (.6,), .20))
+    return pose
+
+
+@cena('53', 95.33)
+def c53():
+    W = fundo_do_mar(); T = betta((-.30, -.25, .78), 22, e=1.70, palp=.24, boca='o'); E_, B = espuma((.34, -.30, 1.86), .52, .30, .14, 60); lamina('sup', (0, -.2, 1.86), (3.4, 1.6, .012), vidro('#E8FAFF', .22, .80)); BL = [bola('nb', (0, 0, 0), .060, massa('#FFFFFF', digital=0, brilho=.9), seg=18) for _ in range(5)]; C = Cam((0, (0, -4.8, 1.32), (0, 0, 1.16), 62, (0, -.4, 1.1)))
+    def pose(t):
+        C(t); mar(W, t); nada(T, t, 6, 8, .012); n = .25 + .75 * min(1, t / 1.8); [esconde(o, i / len(B) > n) for i, o in enumerate(B)]; p = max(0, SEN(t * 13)); cab(T, -16, 0, 8); T['bocas']['o'].scale = (1 + .5 * p,) * 3
+        for i, o in enumerate(BL): u = t * 1.9 - .72 * i + .4; o.location = (-.06 + .40 * min(1, max(0, u)), -.66 + .2 * min(1, max(0, u)), .74 + 1.08 * min(1, max(0, u))); o.scale = (max(.001, min(1, .3 + u)),) * 3; esconde(o, not 0 < u < 1)
+        rosto(T, .4, .9, .24)
+    return pose
+
+
+@cena('54', 97.22)
+def c54():
+    """Berçário: berço feito de bolha, com móbile de peixinho."""
+    W = fundo_do_mar(cor_='#FAD0DC'); g = vazio('berco', (0, -.20, .30)); MD = massa('#FFFFFF', digital=.2); [tijolo('bec', (x, 0, .32), (.08, .52, .74), MD, .02, pai=g) for x in (-.62, .62)]; [rolinho('beg', [(x, -.24, .10), (x, -.24, .58)], .020, MD, g) for x in [-.5 + .125 * k for k in range(9)]]; [rolinho('beh', [(-.62, -.24, z), (.62, -.24, z)], .030, MD, g) for z in (.10, .60)]; E_, B = espuma((0, 0, .36), .52, .22, .28, 80, g); [rolinho('bep', [(x, -.24, -.28), (x, -.24, .0)], .035, MD, g) for x in (-.62, .62)]; mb = vazio('mob', (0, -.20, 2.05)); rolinho('mbc', [(0, 0, .5), (0, 0, 0)], .010, massa('#C98544', digital=0), mb); [rolinho('mbv', p, .014, massa('#C98544', digital=0), mb) for p in ([(-.44, 0, 0), (.44, 0, 0)], [(0, -.30, 0), (0, .30, 0)])]; MP = []
+    for k, (x, y, c) in enumerate(((-.44, 0, 'gala'), (.44, 0, 'rival'), (0, -.30, 'doente'))): q = vazio('mbp', (x, y, 0), mb); rolinho('mbf', [(0, 0, 0), (0, 0, -.22)], .006, massa('#FFFFFF', digital=0), q); bolha('mpx', [((0, 0, -.28), (.085, .05, .06)), ((.07, 0, -.28), (.14, 0, -.25), .02, .045), ((.07, 0, -.28), (.14, 0, -.32), .02, .04)], massa(('#2C56D8', '#F4A91E', '#E8506A')[k], digital=0, brilho=.7), .009, 4, q, mao=0); bola('mpo', (-.045, -.045, -.265), .014, massa('#120A08', digital=0, brilho=.9), q, seg=12); MP.append(q)
+    T = betta((-.56, -.62, .62), 30, e=.85, palp=.24, boca='feliz'); C = Cam((0, (0, -4.9, 1.45), (0, 0, 1.14), 60, (0, -.4, .9)))
+    def pose(t): C(t); mar(W, t); mb.rotation_euler = (0, 0, t * 1.3); [setattr(q, 'rotation_euler', (0, R(8 * SEN(t * 5 + i)), -t * 1.3)) for i, q in enumerate(MP)]; nada(T, t, 5, 8, .012); rosto(T, .5, .5, pisca(t, (.7,), .24)); g.rotation_euler = (0, R(2 * SEN(t * 4)), 0)
+    return pose
+
+
+@cena('55', 98.44)
+def c55():
+    """Porta-retrato vazio no ninho."""
+    W = fundo_do_mar(); g = vazio('ret', (.40, -.30, 1.05), None, (0, 0, -8)); tijolo('rtm', (0, .03, 0), (.74, .06, .92), massa('#F4B92E', digital=.3, brilho=.6), .04, pai=g); tijolo('rti', (0, -.004, 0), (.58, .02, .76), massa('#CDEFF8', digital=0), .01, pai=g, torto=0, cortes=0); sl = vazio('sil', (0, -.03, 0), g); o = bolha('slb', [((0, 0, 0), (.150, .02, .135)), *[((SI(R(a)) * .10, 0, CO(R(a)) * .10), (SI(R(a)) * .27, 0, CO(R(a)) * .29), .035, .050) for a in (-120, -80, -40, 0, 40, 80, 120)]], massa('#5A8FB0', digital=0), .012, 4, sl, mao=0); itr = letras('?', (0, -.055, -.01), .26, massa('#FFFFFF', digital=0), FONTE, (90, 0, 0), .01, g); co = [coracao((0, 0, 0), .001) for _ in range(2)]; T = betta((-.44, -.20, .96), 24, e=1.35, palp=.42, boca='reta'); C = Cam((0, (0, -4.8, 1.30), (0, 0, 1.06), 62, (0, -.3, 1.0)))
+    def pose(t): C(t); mar(W, t); nada(T, t, 4, 7, .012); rosto(T, .8 if t < .9 else 0, 0, pisca(t, (.85,), .42)); sobr_b(T, (.9 * (t > .9), .9 * (t > .9)), (0, 0)); itr.scale = (1 + .10 * SEN(t * 8),) * 3; cab(T, 0, 6 * (t > .9), 0)
+    return pose
+
+
+@cena('56', 99.95)
+def c56():
+    W = fundo_do_mar(cor_='#FAD0DC'); L = apelido('SOLTEIRO|PREPARADO', 2.04, -.30, .285); T = betta((-.05, -.20, .90), 0, e=1.72, palp=.26, boca='feliz'); pn = [rolinho('can', [(s * .115, -.10, .06), (s * .085, -.185, -.02), (s * .050, -.205, -.09)], .020, massa('#F4B92E', digital=0), T['tronco']) for s in (1, -1)]; bolha('cab', [((0, -.205, -.110), (.085, .040, .060))], massa('#F4B92E', digital=.2), .009, 5, T['tronco'], mao=0); bb = bolha('bbh', [((0, -.225, -.055), (.050, .040, .042))], massa('#FFFFFF', digital=0, brilho=.9), .008, 4, T['tronco'], mao=0); mm = vazio('mam', (.56, -.45, .70), None, (0, 16, 0), 1.2); prato('mmc', (0, 0, .12), .085, .24, massa('#FFFFFF', digital=0, brilho=.8), mm, chanfro=.02); prato('mmt', (0, 0, .26), .090, .05, massa('#2D7FC1', digital=0), mm, chanfro=.012); bolha('mmb', [((0, 0, .29), (0, 0, .36), .045, .022)], massa('#F2B98A', digital=0), .008, 3, mm, mao=0); [tijolo('mmr', (.04, -.083, .06 + .05 * k), (.05, .01, .008), massa('#2D7FC1', digital=0), .002, pai=mm, torto=0, cortes=0) for k in range(3)]; bs = vazio('bols', (-.66, -.40, .02), esc=1.1); tijolo('bsc', (0, 0, .19), (.44, .22, .34), massa('#12A5A0', digital=.4), .05, pai=bs); rolinho('bsa', [(-.13, 0, .34), (-.10, 0, .50), (.10, 0, .50), (.13, 0, .34)], .022, massa('#0C7A76', digital=0), bs); coracao((0, -.125, .19), .10).parent = bs; C = Cam((0, (0, -4.9, 1.35), (0, 0, 1.12), 62, (0, -.4, .9)))
+    def pose(t): C(t); mar(W, t); cair(L, t, .42, .022); nada(T, t, 5, 9, .012); mm.location.z = .70 + .03 * SEN(t * 5); mao_b(T, 1, 0, -14, -20); cab(T, 0, 5 * SEN(t * 5), 0); rosto(T, 0, 0, (.26, .26) if not 1.2 < t < 1.42 else (.98, .26)); sobr_b(T, (0, 1.2 * (t > 1.2)), (0, 0))
+    return pose
+
+
+# ---------- 101,9 s ao fim ----------
+@cena('57', 101.93)
+def c57():
+    """Casa brilhando: vazia, fria, e o Galã no meio."""
+    W = fundo_do_mar(limpo=True, bolhas_=False); T = betta((0, .10, .42), 0, e=1.05, cor_='doente', palp=.52, boca='triste'); fecha_cauda(T, .8); BR_ = [brilhinho((x, -.9, z), .1) for x, z in ((-.70, 1.75), (.62, 1.95), (.74, 1.05), (-.60, .85), (.10, 1.55), (-.24, 2.12))]; xx = xis((0, -.75, 1.22), 1.5); C = Cam((0, (0, -5.0, 1.35), (0, 0, 1.12), 58, (0, 0, .8)))
+    def pose(t): C(t); cintila(BR_, t, 2.0, .20); fraco(T, t); rosto(T, 0, .5 if t < .8 else 0, .52); surge(xx, t, 1.02, .22, 1.5)
+    return pose
+
+
+@cena('58', 103.62)
+def c58():
+    """Casa viva: planta, castelo, caramujo, faxineiras e o ninho."""
+    W = fundo_do_mar(cast=True); T = betta((.16, -.20, 1.05), -10, e=1.50, palp=.14, boca='feliz'); F = [faxineira((x, y, .02), 1.10, v, lenco=c) for x, y, v, c in ((-.70, -.60, 20, '#E0243C'), (.72, -.55, -20, '#2D7FC1'), (-.28, -.85, 8, '#F28A1C'))]; E_, B = espuma((-.10, -.10, 2.02), .60, .30, .13, 60); cr = caramujo((.34, -.95, .02), .9); C = Cam((0, (0, -5.0, 1.30), (0, 0, 1.06), 60, (0, -.4, .9)))
+    def pose(t): C(t); mar(W, t); nada(T, t, 5, 10, .02); T['raiz'].location.x = .16 + .08 * SEN(t * 3); rosto(T, 0, .2, pisca(t, (.6,), .14)); [(aceno_f(f, t + i * .4, 15, 24, 1 if i != 1 else -1, 74), setattr(f['raiz'].location, 'z', .02 + .06 * max(0, SEN(t * 9 + i * 2)))) for i, f in enumerate(F)]; cr.location.x = .34 + .05 * t
+    return pose
+
+
+def caramujo(loc, e=1.0):
+    g = vazio('crm', loc, esc=e); bolha('cmc', [((-.14, 0, .035), (.13, 0, .035), .045, .038), ((-.13, 0, .05), (-.16, 0, .15), .034, .030)], massa('#E9C08A', digital=.2), .009, 5, g, mao=0); rolinho('cmr', [(.03 + CO(a) * (.022 + .0125 * a), -.01, .155 + SI(a) * (.022 + .0125 * a)) for a in [k * .42 for k in range(20)]], .042, massa('#C8543A', digital=.2, brilho=.6), g); [(rolinho('cma', [(-.16 + s * .012, s * .02, .16), (-.18 + s * .02, s * .03, .23)], .008, massa('#E9C08A', digital=0), g), bola('cmo', (-.18 + s * .02, s * .03 - .004, .24), .018, liso('#1A1010', .1), g, seg=12)) for s in (1, -1)]; return g
+
+
+@cena('59', 104.87)
+def c59():
+    """Quem cuida: a vó e o Juninho atrás do aquário; depois o Galã faz um coração de bolha."""
+    dia((-.62, 2.36)); mesinha(.44, 2.3, .8, -.05); A, E_, B = _tanque_vivo(.44, 1.30, .72, y=-.10); T = betta((.18, -.10, .78), 0, e=.70, palp=.14, boca='feliz'); v = vo((-.36, .60, .24), 6, (.2, -.5), (8, 0, 0), {s: [(s * .34, -.16, .80), (s * .28, -.34, .86), (s * .16, -.42, .92)] for s in (1, -1)}, 'feliz'); J = juninho((.40, .62, .02), -8, (-.2, -.5), (8, 0, 0), {s: [(s * .34, -.14, .98), (s * .34, -.30, 1.08), (s * .28, -.36, 1.14)] for s in (1, -1)}, 'feliz', .16); HE = [bola('hb', (0, 0, 0), .045, massa('#FFFFFF' if i % 2 else '#FFC2CE', digital=0, brilho=.9), seg=14) for i in range(18)]; C = Cam((0, (0, -5.0, 1.50), (0, 0, 1.14), 60, (0, -.1, 1.0)), (1.62, (.16, -3.1, 1.10), (.16, 0, .98), 62, (.16, -.4, .9)))
+    def pose(t):
+        C(t); nada(T, t, 6, 9, .01); b = t > 1.62; rosto(T, 0, .1, pisca(t, (.8, 2.4), .14)); cab(v, 8, 5 * SEN(t * 4), 0); cab(J, 8, -5 * SEN(t * 4), 0); rosto(v, .2 * (not b), -.5 * (not b), pisca(t, (1.0,), .36)); rosto(J, -.2 * (not b), -.5 * (not b), .16)
+        for i, o in enumerate(HE): a = i / 18 * M.tau; hx, hz = 16 * SEN(a) ** 3 / 17, (13 * CO(a) - 5 * CO(2 * a) - 2 * CO(3 * a) - CO(4 * a)) / 17; q = cai(t, 1.75 + .035 * i, .22); o.location = (.18 + .30 * hx, -.48, 1.16 + .27 * hz + .01 * SEN(t * 5)); o.scale = (max(.001, q),) * 3; esconde(o, q <= 0)
+    return pose
+
+
+@cena('60', 108.26)
+def c60():
+    W = fundo_do_mar(); T = betta((0, -.10, .84), 0, e=1.60, palp=.12, boca='feliz'); b = botao_insc((0, -.42, 1.72), 1.0); cu = [bolhinha((0, 0, 0), .05) for _ in range(5)]; C = Cam((0, (0, -4.9, 1.30), (0, 0, 1.12), 62, (0, -.3, 1.0))); bb = b[0] if isinstance(b, (tuple, list)) else b
+    def pose(t): C(t); mar(W, t); nada(T, t, 6, 9, .014); k = cai(t, .10, .3); a = max(0, 1 - abs(t - .82) / .12); bb.location.z = 1.72 + .5 * (1 - k); bb.scale = (max(.001, k * (1 - .10 * a)),) * 3; [mao_b(T, s, 0, -s * (96 + 6 * SEN(t * 14)), 0) for s in (1, -1)]; rosto(T, 0, .8 if t < .9 else 0, .12); [(setattr(o, 'location', ((-.5 + .25 * i), -.60, 1.45 + .8 * max(0, t - .82) * (1 + .3 * (i % 2)))), esconde(o, t < .82)) for i, o in enumerate(cu)]
+    return pose
+
+
+@cena('61', 109.62)
+def c61():
+    """A esponja brilhando como tesouro na prateleira; a mão do Juninho entra."""
+    dia(None); br = raios_luz(1.30, 1.10, 14, 1.9, '#FFE27A'); prato('ped', (0, -.20, .40), .34, .78, massa('#FFF6E4', digital=.3), r2=.28, chanfro=.03); ES = esponja((0, -.24, .96), 1.7, n=22); J = juninho((-.86, .20, .02), 34, (.6, -.2), (0, 0, 0), {1: [(.30, -.20, 1.04), (.30, -.40, 1.10), (.26, -.56, 1.12)], -1: CINT[-1]}, 'feliz', .14); BR_ = [brilhinho((x, -.6, z), .1) for x, z in ((.34, 1.22), (-.30, .78), (.42, .82))]; C = Cam((0, (0, -4.8, 1.40), (0, 0, 1.12), 62, (0, -.3, 1.0)))
+    def pose(t): C(t); gira_raios(br, t, 0, 1.30, 1.10, 1.9, cai(t, .02, .3), .6); k = vai(t, .30, .85, 0, 1); J['raiz'].location.x = -1.25 + .55 * k; cab(J, 0, 0, 4 * SEN(t * 6)); rosto(J, .5, -.3 if t < 1.05 else 0, .14 if t < 1.05 else (.05)); u = vai(t, 1.0, 1.25, 0, 1); ES.location = (0 - .22 * u, -.24 - .10 * u, .96 + .34 * u); ES.rotation_euler = (0, R(-14 * u + 4 * SEN(t * 8)), 0); cintila(BR_, t, 2.0, .14)
+    return pose
+
+
+@cena('62', 111.30)
+def c62(): return _lava(FIM - 111.30)
