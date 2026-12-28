@@ -192,7 +192,7 @@ def _chapeu_malandro(pai, k=1.0):
 def lingua(T, t, v=3.0): u = (t * v) % 1; s = SI(math.pi * min(1, u / .4)) if u < .4 else 0; T['lingua'].scale = (1, max(.02, s), 1); [setattr(o, 'hide_render', s < .05) for o in T['lingua'].children]
 def calombo(T, u, e=1.0):
     """O ovo passando por dentro: bola maior que o corpo, na mesma cor. Cria na primeira vez."""
-    if 'cal' not in T: T['cal'] = vazio('calv', (0, 0, 0), T['raiz']); bola('cbcal', (0, 0, 0), (T['r'] * 1.55, T['r'] * 1.55, T['r'] * 1.40), massa('#A9D04B', digital=.4, brilho=.55), T['cal'])
+    if 'cal' not in T: T['cal'] = vazio('calv', (0, 0, 0), T['raiz']); bola('cbcal', (0, 0, 0), (T['r'] * 1.55, T['r'] * 1.55, T['r'] * 1.40), massa('#9BC53D', digital=.1, brilho=.6), T['cal']); [rolinho('cbsela', [(dx + .0, SI(a) * -T['r'] * 1.55 * c, CO(a) * T['r'] * 1.40 * c) for a in [R(w) for w in (-50, -20, 10, 40, 70)]], T['r'] * .20, massa('#3E6B35', digital=.4, brilho=.5), T['cal'], raios=[.3, .9, 1.15, .9, .3]) for dx, c in ((-T['r'] * .75, .87), (T['r'] * .75, .87))]
     T['cal'].location = T['curva'](u); T['cal'].scale = (max(.001, e),) * 3
 
 
@@ -243,8 +243,12 @@ def cesta(loc=(0, 0, 0), e=1.0, pai=None, n=7, alca=True, hexa='#C98544'):
 
 
 def concha(loc=(0, 0, 0), e=1.0, rot=(0, 0, 0), pai=None):
-    """Concha de ostra: casca ondulada cinza-pérola com o miolo claro."""
-    g = vazio('concha', loc, pai, rot, e); bolha('coa', [((0, 0, 0), (.14, .11, .026)), ((.05, .03, .006), (.10, .08, .030)), ((-.06, -.02, .004), (.09, .08, .028))], massa('#9AA3B5', digital=.8, escala=2, mancha=.12), .009, 3, g, mao=.018); bola('cob', (0, -.005, .024), (.105, .080, .014), massa('#F4EEF8', digital=0, brilho=.95), g); return g
+    """Ostra aberta: tampa em leque em pé atrás (o lado de dentro, claro, virado para a câmera), metade de baixo deitada e a pérola no meio."""
+    g = vazio('concha', loc, pai, rot, e); A = [math.radians(d) for d in (-66, -44, -22, 0, 22, 44, 66)]; CZ, CL = massa('#8E84B8', digital=.5, mancha=.08), massa('#F7EFFB', digital=0, brilho=.95)
+    for n, giro, z_ in (('cot', (-16, 0, 0), .012), ('cob', (84, 0, 0), .020)):
+        h = vazio(n, (0, .06, z_), g, giro); bolha(n, [((0, 0, 0), (SI(a) * .150, 0, CO(a) * .160), .020, .036) for a in A], CZ, .006, 5, h, mao=.004); bola(n + 'd', (0, -.026 if n == 'cot' else .026, .088), (.112, .010, .082), CL, h)
+        [rolinho(n + 'r', [(SI(a) * .02, -.037 if n == 'cot' else .037, .02), (SI(a) * .105, -.036 if n == 'cot' else .036, .02 + CO(a) * .125)], .0035, massa('#D9CBE6', digital=0), h) for a in A[1:6]]
+    bola('perola', (0, -.055, .075), .036, massa('#FFFFFF', digital=0, brilho=1), g); return g
 
 
 def farelo(loc=(0, 0, 0), e=1.0, pai=None, n=34, cores=('#F4EEF8', '#C9D0DC', '#FFFFFF')):
