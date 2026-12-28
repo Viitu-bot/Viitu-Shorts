@@ -16,3 +16,24 @@ O Alicate não tinha roído nada desde cedo. E coelho que passa oito horas sem c
 Saiu todo mundo de pantufa. E deu tempo.
 Dois dias depois, de madrugada, um estalo no escuro. E o Juninho nunca ficou tão feliz de perder um carregador.
 Quem perde o carregador e ainda dá risada é gente boa, igual você. Então se inscreve, porque aqui em casa...
+
+## Tema: por que este (28/12, YouTube Data API)
+| Vídeo | Canal | Views | Leitura |
+|---|---|---|---|
+| Never Move the Hay Away From Your Rabbit's Toilet T-q07Yca2kY | Kibo Animates | 10.592.014 | coelho em 3D está puxando agora (19/12) |
+| If Your Rabbit Chews Everything, Do This vuiFBdiHlnc | PetPlan Home | 1.567.777 | o mesmo problema, 263x o normal do canal |
+Aqui: say3D já fez "coelho come no banheiro" (9,1 mi). "Coelho que rói tudo" em 3D não apareceu na busca em português. Busca BR: "coelho" 100/100, "coelho dente" 86/100.
+**Comparado com o de fora (legenda lida só depois do rascunho):** lá é espaço → piso → banheiro → par → feno como resposta final. O nosso é grade → dente → capim → fio → caixa → par → o dia em que ele para de roer. Ordem e virada diferentes.
+
+## Fatos e fontes (páginas abertas e lidas em 28/12)
+| Trecho | Fonte |
+|---|---|
+| dente cresce a vida toda; ~1 cm por mês; dois dentinhos atrás dos dentões | VCA Hospitals, "Dental Disease in Rabbits" · Manual MSD de Veterinária |
+| morder a grade = ansioso, estressado, frustrado ou entediado | RSPCA, "Rabbit behaviour" |
+| pão na lista do que evitar; dieta com 85% de feno e capim, que gasta o dente | RSPCA, "Rabbit diet" · Rabbit Welfare Association |
+| fio é "cipó" que ele não resiste; passar o fio dentro de tubo | House Rabbit Society (rabbit.org), "Bunny-proofing" |
+| fibra de tapete pode entupir; caixa de papelão com feno vira toca | House Rabbit Society, "Chewing" |
+| precisa de outro coelho; os dois castrados | RSPCA, "Rabbit company" |
+| gestação de 31 a 33 dias, ninhada grande | Manual MSD de Veterinária, "Management of Rabbits" |
+| mais de 8 horas sem comer = veterinário; intestino parado é emergência | PetMD, "GI Stasis in Rabbits" · PDSA |
+**Ficou de fora:** "fio parece raiz que tapa o túnel" (só um vendedor de capa de fio diz isso); "pão duro gasta o dente é mito" (a fonte só diz para evitar pão).
