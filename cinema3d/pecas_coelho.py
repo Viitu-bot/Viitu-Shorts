@@ -218,7 +218,7 @@ def estrela(loc=(0, 0, 0), e=1.0, hexa='#FFD23C', pontas=7, pai=None):
 
 def dentinho(loc=(0, 0, 0), l=.44, h=.80, e=1.0, cara=False, oculos=False, pai=None):
     """Dente-personagem: placa de marfim arredondada; com cara quando é segurança. Devolve dict(raiz, olhos, palp)."""
-    g = vazio('dentao', loc, pai, esc=e); IV = massa('#FFFBEA', digital=.12, brilho=.75); bolha('dtc', [*[((x_ * l, 0, h * z_), (l * r_, .11, h * .20)) for z_, r_ in ((.19, .31), (.36, .30), (.53, .29), (.70, .28), (.82, .27)) for x_ in (-.20, .20)], ((0, 0, h * .5), (l * .34, .12, h * .47))], IV, .014, 9, g, mao=.004); T = dict(raiz=g, olhos=[], palp=[])
+    g = vazio('dentao', loc, pai, esc=e); IV = massa('#FFFBEA', digital=.12, brilho=.75); bolha('dtc', [*[((x_ * l, 0, h * z_), (l * r_, .11, h * .25)) for z_, r_ in ((.24, .31), (.37, .305), (.50, .30), (.63, .29), (.76, .28)) for x_ in (-.20, .20)], ((0, 0, h * .5), (l * .34, .12, h * .47))], IV, .014, 9, g, mao=.004); T = dict(raiz=g, olhos=[], palp=[])
     if cara:
         for s in (1, -1): ol = olho('ol%d' % s, (s * l * .21, -.115, h * .66), .052, g, (0, 0), iris='#2F6FB3', pupila=.62); pp = palpebra('pd%d' % s, (s * l * .21, -.115, h * .66), (.052, .048, .058), IV, g, .20, 0); T['olhos'].append(ol); T['palp'].append(pp); PARES.append((ol, pp))
         rolinho('dtb', [(-.05, -.128, h * .43), (0, -.134, h * .42), (.05, -.128, h * .43)], .009, massa('#A8615C', digital=0), g)

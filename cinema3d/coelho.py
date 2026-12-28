@@ -213,13 +213,13 @@ def c19():
     G_, P_ = boca_dentro(); C = Cam((0, (0, -5.5, 1.15), (0, 0, 1.12), 62, (0, .2, 1.1)))
     def pose(t):
         C(t); q = vai(t, .55, .95, 0, 1); [setattr(g['raiz'], 'location', (s * .262, -.02, .74)) for g, s in zip(G_, (1, -1))]; [setattr(g['raiz'], 'rotation_euler', (0, 0, R(s * 0))) for g, s in zip(G_, (1, -1))]
-        for i, (p, s) in enumerate(zip(P_, (1, -1))): k = cai(t, .90 + .22 * i, .34); w = pulo(t, 1.85 + .1 * i, .4, 1); p['raiz'].location = (s * (.28 + .42 * k - .10 * w), .40 - .34 * k, .62); p['raiz'].rotation_euler = (0, R(s * (18 * k - 10 * w)), 0); rosto(p, vai(t, 1.4, 1.5, -s * .5, 0), 0, pisca(t, (1.45, 2.1), .10))
+        for i, (p, s) in enumerate(zip(P_, (1, -1))): k = cai(t, .90 + .22 * i, .34); w = pulo(t, 1.85 + .1 * i, .4, 1); p['raiz'].location = (s * (.28 + .30 * k - .06 * w), .40 - .34 * k, .62); p['raiz'].rotation_euler = (0, R(s * (18 * k - 10 * w)), 0); rosto(p, vai(t, 1.4, 1.5, -s * .5, 0), 0, pisca(t, (1.45, 2.1), .10))
     return pose
 
 
 @cena('20', 33.79)
 def c20():
-    G_, P_ = boca_dentro(True); L = apelido('OS|SEGURANÇAS', 2.10, -.75, .172, 0, 84); PO = [prato('pbase', (s * .80, -.72, .09), .09, .05, ouro(), chanfro=.012) for s in (1, -1)]; [rolinho('pmast', [(s * .80, -.72, .08), (s * .80, -.72, .50)], .022, ouro()) for s in (1, -1)]; [bola('pbol', (s * .80, -.72, .54), .044, ouro()) for s in (1, -1)]; rolinho('pcorda', [(-.80, -.72, .48), (-.40, -.80, .30), (0, -.82, .25), (.40, -.80, .30), (.80, -.72, .48)], .030, massa('#D8202E', digital=.2)); C = Cam((0, (0, -5.7, 1.30), (0, 0, 1.22), 62, (0, -.1, 1.1)))
+    G_, P_ = boca_dentro(True); L = apelido('OS|SEGURANÇAS', 2.06, -.75, .205, 0, 84); PO = [prato('pbase', (s * .80, -.72, .09), .09, .05, ouro(), chanfro=.012) for s in (1, -1)]; [rolinho('pmast', [(s * .80, -.72, .08), (s * .80, -.72, .50)], .022, ouro()) for s in (1, -1)]; [bola('pbol', (s * .80, -.72, .54), .044, ouro()) for s in (1, -1)]; rolinho('pcorda', [(-.80, -.72, .48), (-.40, -.80, .30), (0, -.82, .25), (.40, -.80, .30), (.80, -.72, .48)], .030, massa('#D8202E', digital=.2)); C = Cam((0, (0, -5.7, 1.30), (0, 0, 1.22), 62, (0, -.1, 1.1)))
     for g in G_: g['raiz'].location.z = .70; g['raiz'].scale = (.95, 1, .80)
     def pose(t):
         C(t); cair(L, t, .64, .025)
@@ -265,7 +265,7 @@ def c24():
         C(t)
         for i, o in enumerate(F): k = cai(t, .10 + .17 * i, .34); z0 = (0, 0, 0, .22, .22, .42)[i]; o.location.z = z0 + 2.6 * (1 - k); o.scale = (1.05, 1.05, .55 + .5 * min(1, k)); esconde(o, t < .10 + .17 * i)
         h = .62 * vai(t, .2, 1.2, 0, 1); v['raiz'].location.z = .02 + .72 * h; J['raiz'].location.z = .02 - .0 * h; cab(v, 6, 0, 6 * SEN(t * 7)); rosto(v, .3, -.6, pisca(t, (1.0,), .30)); [setattr(q, 'rotation_euler', (R(-14 * abs(SEN(t * 9))), 0, 0)) for q in v['bracos'].values()]; rosto(J, .3, vai(t, .3, .5, 1, -.4), 0); rosto(T, -.4, .7, 0); T['raiz'].location.z = .02 + .10 * abs(SEN(t * 9)); orelha(T, 0, 6 * SEN(t * 9))
-        for i, c in enumerate(CH): u = (t * .8 + i * .117) % 1; c.location = (-.9 + .225 * i, -.6 + .1 * (i % 3), 2.7 - 2.7 * u); c.rotation_euler = (t * 4 + i, t * 3 + 2 * i, 0)
+        for i, c in enumerate(CH): u = (t * .8 + i * .117) % 1; c.location = (-.9 + .225 * i, -.6 + .1 * (i % 3) if i not in (3, 4, 5) else 1.25, 2.7 - 2.7 * u); c.rotation_euler = (t * 4 + i, t * 3 + 2 * i, 0)
     return pose
 
 
