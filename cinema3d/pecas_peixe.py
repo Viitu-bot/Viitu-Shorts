@@ -6,11 +6,11 @@ AGUAF, AGUAE = '#8FDDF2', '#58BEE0'
 CORES_G = dict(gala=(AZ, AZC, VERM, ROSAF), doente=('#93A5C0', '#C3CFDF', '#B99AA2', '#D9C3C8'), rival=('#2B2733', '#6A6478', '#F4A91E', '#FFD970'))
 
 
-def vidro(hexa='#E4F8FF', k=.03, passa=.94):
+def vidro(hexa='#E4F8FF', k=.03, passa=.94, branco=False):
     """Vidro/água de massinha: deixa ver atrás, pinta de leve e não faz chuvisco (só passa a luz e soma um tom)."""
-    n_ = 'vidro_%s_%s_%s' % (hexa, k, passa); m = bpy.data.materials.get(n_)
+    n_ = 'vidro_%s_%s_%s_%d' % (hexa, k, passa, branco); m = bpy.data.materials.get(n_)
     if m: return m
-    m = bpy.data.materials.new(n_); m.use_nodes = True; n = m.node_tree.nodes; n.clear(); c = cor(hexa); t = n.new('ShaderNodeBsdfTransparent'); t.inputs[0].default_value = (c[0] * passa, c[1] * passa, c[2] * passa, 1); e = n.new('ShaderNodeEmission'); e.inputs[0].default_value = c; e.inputs[1].default_value = k
+    m = bpy.data.materials.new(n_); m.use_nodes = True; n = m.node_tree.nodes; n.clear(); c = cor(hexa); t = n.new('ShaderNodeBsdfTransparent'); t.inputs[0].default_value = (passa, passa, passa, 1) if branco else (c[0] * passa, c[1] * passa, c[2] * passa, 1); e = n.new('ShaderNodeEmission'); e.inputs[0].default_value = c; e.inputs[1].default_value = k
     a = n.new('ShaderNodeAddShader'); s = n.new('ShaderNodeOutputMaterial'); l = m.node_tree.links; l.new(t.outputs[0], a.inputs[0]); l.new(e.outputs[0], a.inputs[1]); l.new(a.outputs[0], s.inputs[0]); return m
 def lamina(nome, loc, tam, mat, pai=None, rot=(0, 0, 0)):
     """Placa fina que não faz sombra (vidro, água)."""
@@ -80,7 +80,7 @@ def moldura(g, L, P, H, hexa, tampa_=False, r=.026):
 def aquario(loc=(0, 0, 0), L=1.30, P=.66, H=.86, nivel=.84, hexa='#2C6FB8', pedras=True, plantas=True, fundo=True, pai=None, e=1.0, brilho=True, turva=0, semente=2, vira=0):
     """Aquário de vidro na mesa. Devolve dict com o grupo, a água e as algas. fundo=False deixa ver quem está atrás."""
     g = vazio('aq', loc, pai, (0, 0, vira), e); A = dict(raiz=g, L=L, P=P, H=H, algas=[]); moldura(g, L, P, H, hexa); tijolo('aqf', (0, 0, .012), (L - .02, P - .02, .03), massa('#D9F2F8' if not pedras else '#E9D5B0', digital=0), .006, pai=g, torto=0, cortes=0)
-    A['agua'] = lamina('aqa', (0, P / 2 - .01, H * nivel / 2), (L - .03, .006, H * nivel), vidro(AGUAF if fundo else '#E6F8FD', .20 if fundo else .07, .62 if fundo else .97), g); A['topo'] = lamina('aqt', (0, 0, H * nivel), (L - .03, P - .02, .010), vidro('#D8F6FF', .16, .80), g); A['linha'] = rolinho('aql', [(-L / 2 + .02, -P / 2 + .005, H * nivel), (L / 2 - .02, -P / 2 + .005, H * nivel)], .0075, massa('#FFFFFF', digital=0, brilho=.8), g); A['frente'] = lamina('aqv', (0, -P / 2, H * nivel / 2), (L - .03, .004, H * nivel), vidro('#EEFAFE', .035, .98), g)
+    A['agua'] = lamina('aqa', (0, P / 2 - .01, H * nivel / 2), (L - .03, .006, H * nivel), vidro(AGUAF if fundo else '#F2FBFE', .40 if fundo else .03, .55 if fundo else .99), g); A['topo'] = lamina('aqt', (0, 0, H * nivel), (L - .03, P - .02, .010), vidro('#D8F6FF', .16, .80), g); A['linha'] = rolinho('aql', [(-L / 2 + .02, -P / 2 + .005, H * nivel), (L / 2 - .02, -P / 2 + .005, H * nivel)], .0075, massa('#FFFFFF', digital=0, brilho=.8), g); A['frente'] = lamina('aqv', (0, -P / 2, H * nivel / 2), (L - .03, .004, H * nivel), vidro('#EEFAFE', .035, .98), g)
     if turva: A['frente'].data.materials[0] = vidro('#CFE3A8', .10 * turva, 1 - .25 * turva)
     if pedras: pedrinhas(-L / 2 + .06, L / 2 - .06, -P / 2 + .05, P / 2 - .06, .035, int(62 * L), .034, g, semente=semente)
     if plantas: A['algas'] = [alga((-L * .36, P * .12, .03), H * .62, 5, g, semente=3), alga((L * .38, P * .20, .03), H * .48, 4, g, semente=5)]
@@ -152,7 +152,7 @@ def janela_on(J, k, on=True): J[k][1].hide_render, J[k][2].hide_render = not on,
 # ---------- amônia, cloro, ração, remédio ----------
 def pum(loc=(0, 0, 0), e=1.0, pai=None, forte=.5, hexa='#A873E8', semente=1, cara=False):
     """Nuvem roxa de amônia: meio transparente (é invisível de verdade; aqui aparece só para a gente entender)."""
-    g = vazio('pum', loc, pai, esc=e); rd = random.Random(semente); m = vidro(hexa, .24 * forte, 1 - .42 * forte)
+    g = vazio('pum', loc, pai, esc=e); rd = random.Random(semente); m = vidro(hexa, .10 * forte, 1 - .12 * forte, True)
     for k in range(6): a = k * 1.047; r = rd.uniform(.055, .085); o = bola('pmb', (CO(a) * .085, rd.uniform(-.02, .02), SI(a) * .060), r, m, g, seg=20); o.visible_shadow = False
     if cara:
         for s in (1, -1): bola('pmo', (s * .040, -.105, .020), (.020, .010, .026), massa('#3A1F66', digital=0, brilho=.8), g, seg=14); rolinho('pms', [(s * .018, -.110, .052), (s * .062, -.104, .066)], .007, massa('#3A1F66', digital=0), g)
