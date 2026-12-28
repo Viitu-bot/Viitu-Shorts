@@ -51,7 +51,7 @@ def toldo(loc=(0, 0, 0), larg=1.3, e=1.0, nome='BOTECO'):
     return g
 def copo(loc=(0, 0, 0), e=1.0, liquido='#F3FBFF', pai=None, canudo=True, flor=False):
     """Copinho de suco: vidro, líquido, canudo listrado."""
-    g = vazio('copo', loc, pai, esc=e); prato('cpl', (0, 0, .13), .098, .22, massa(liquido, digital=0, brilho=.95, mancha=0), g, r2=.118, chanfro=.012); v = prato('cpv', (0, 0, .165), .118, .33, vidro('#E6F7FF', .06, .93), g, r2=.146, chanfro=.012); v.visible_shadow = False
+    g = vazio('copo', loc, pai, esc=e); prato('cpl', (0, 0, .13), .098, .22, massa(liquido, digital=0, brilho=.95, mancha=0), g, r2=.118, chanfro=.012); v = prato('cpv', (0, 0, .165), .118, .33, vidro('#E6F7FF', .06, .93), g, r2=.146, chanfro=.012); v.visible_shadow = False; rolinho('cpb', [(.144 * CO(k * M.tau / 20), .144 * SEN(k * M.tau / 20), .328) for k in range(20)], .007, vidro('#FFFFFF', .55, .95), g, fechado=True)
     if canudo: rolinho('cpc', [(.02, 0, .10), (.07, 0, .38), (.16, -.01, .42)], .016, massa('#E0243C', digital=0), g)
     if flor: flor_plast((-.13, -.05, .33), .95, g, '#F2668B', miolo='#F4B92E')
     return g
@@ -147,18 +147,18 @@ def c08():
 @cena('09', 13.15)
 def c09():
     """Mel faz mal: ele tonto, cor de enjoo, bico grudado."""
-    mato(); T = beija((0, -.25, 1.05), 0, e=1.95, palp=(.30, .62)); fm = rolinho('melb', [(0, -.40, -.075), (.01, -.42, -.20), (-.01, -.42, -.34)], .022, massa('#F7B32B', digital=0, brilho=.95), T['cabeca'], raios=[1.4, .7, 1.1]); go = bola('melg', (-.01, -.42, -.36), (.036, .036, .046), massa('#F7B32B', digital=0, brilho=.95), T['cabeca'], seg=16); E_ = [estrela((0, 0, 0), .10, '#FFD23C', 5) for _ in range(4)]; bc = [bola('verd', (s * .135, -.055, .000), (.030, .020, .022), massa('#8FBF3F', digital=0), T['cabeca'], seg=14) for s in (1, -1)]; X = xis((.46, -.75, .62), .52); C = Cam((0, (0, -4.8, 1.35), (0, 0, 1.18), 62, (0, -.4, 1.1)))
+    mato(); T = beija((0, -.25, 1.05), 0, e=1.95, palp=(.30, .62)); fm = rolinho('melb', [(0, 0, 0), (.01, -.01, -.13), (-.01, -.01, -.27)], .020, massa('#F7B32B', digital=0, brilho=.95), T['bico']['baixo'], raios=[1.4, .7, 1.1], loc=(0, -.330, -.045)); mel2 = bolha('melt', [((0, -.16, -.006), (0, -.35, -.040), .026, .022)], massa('#F7B32B', digital=0, brilho=.95), .007, 4, T['bico']['cima'], mao=0); go = bola('melg', (-.01, -.34, -.33), (.032, .032, .042), massa('#F7B32B', digital=0, brilho=.95), T['bico']['baixo'], seg=16); E_ = [estrela((0, 0, 0), .10, '#FFD23C', 5) for _ in range(4)]; bc = [bola('verd', (s * .135, -.055, .000), (.030, .020, .022), massa('#8FBF3F', digital=0), T['cabeca'], seg=14) for s in (1, -1)]; X = xis((.40, -.75, .60), .46); C = Cam((0, (0, -4.8, 1.35), (0, 0, 1.18), 62, (0, -.4, 1.1)))
     def pose(t):
-        C(t); voando(T, t, .05 * SEN(t * 4), -.25, 1.05, .04); T['raiz'].rotation_euler = (0, R(14 * SEN(t * 4.5)), 0); cab(T, 6 * SEN(t * 7), 9 * SEN(t * 5), 0); a = t * 9; rosto(T, .7 * CO(a), .7 * SEN(a), (.30, .62)); s = 1 + .25 * SEN(t * 8); fm.scale = (1, 1, s); go.location.z = -.02 - .34 * s; sobr_j(T, (.3, .3), (-22, 22))
+        C(t); voando(T, t, .05 * SEN(t * 4), -.25, 1.05, .04); T['raiz'].rotation_euler = (0, R(14 * SEN(t * 4.5)), 0); cab(T, 6 * SEN(t * 7), 9 * SEN(t * 5), 0); a = t * 9; rosto(T, .7 * CO(a), .7 * SEN(a), (.30, .62)); s = 1 + .25 * SEN(t * 8); fm.scale = (1, 1, s); go.location.z = -.045 - .28 * s; sobr_j(T, (.3, .3), (-22, 22))
         for i, o in enumerate(E_): b = t * 4 + i * M.tau / 4; o.location = (.42 * CO(b) + T['raiz'].location.x, -.30 + .30 * SEN(b), 1.78 + .03 * SEN(b * 2))
-        surge(X, t, .62, .24, .52)
+        surge(X, t, .62, .24, .46)
     return pose
 
 
 @cena('10', 15.07)
 def c10():
     dia(None); L = apelido('DRINQUE|BATIZADO', 2.10, -.30, .290); mesona(-.30, .62, 2.0); c = copo((0, -.36, .64), 2.10, '#F2A31C', flor=True); gc = guarda_chuva(None, (.20, -.40, 1.46), .55, '#7A5BD0'); gc.rotation_euler = (0, R(16), 0); m = vidro_mel((-.58, -.28, .64), 1.0); T = beija((.62, .05, 1.10), -34, e=1.0, palp=.46); ab = [bola('blh', (0, 0, 0), .03, massa('#FFD87A', digital=0, brilho=.9), seg=12) for _ in range(5)]; C = Cam((0, (0, -4.9, 1.45), (0, 0, 1.22), 62, (0, -.3, 1.1)))
-    def pose(t): C(t); cair(L, t, .42, .030); voando(T, t, .62, .05, 1.16); rosto(T, -.7, -.3, .46); cab(T, 0, 0, -14); sobr_j(T, (-.3, -.3), (14, -14)); gc.rotation_euler = (0, R(16 + 5 * SEN(t * 5)), 0); [(setattr(o, 'location', (-.14 + .07 * i, -.58, .74 + .42 * ((t * .8 + i * .23) % 1)))) for i, o in enumerate(ab)]
+    def pose(t): C(t); cair(L, t, .42, .030); voando(T, t, .54, .05, 1.16); rosto(T, -.7, -.3, .46); cab(T, 0, 0, -14); sobr_j(T, (-.3, -.3), (14, -14)); gc.rotation_euler = (0, R(16 + 5 * SEN(t * 5)), 0); [(setattr(o, 'location', (-.14 + .07 * i, -.58, .74 + .42 * ((t * .8 + i * .23) % 1)))) for i, o in enumerate(ab)]
     return pose
 
 
@@ -166,9 +166,9 @@ def c10():
 @cena('11', 16.73)
 def c11():
     """Cientista maluco: óculos, frasquinho vermelho, o líquido tinge."""
-    dia((-.62, 2.34)); mesona(-.28, .62, 2.0); J = juninho((-.26, .22, .02), 16, (.4, -.2), (6, 0, 0), {1: [(.34, -.16, 1.00), (.42, -.34, 1.20), (.46, -.42, 1.42)], -1: SEG[-1]}, 'feliz', .06); oc = [(rolinho('ocr', [(s * .062 + CO(a) * .062, -.215, .045 + SI(a) * .062) for a in [k * M.tau / 16 for k in range(16)]], .014, massa('#2B2733', digital=0), J['cabeca'], fechado=True)) for s in (1, -1)]; B = bebedouro((.34, -.36, .72), 1.18, fio=0, nivel=.8); nivel_b(B, .8, massa('#FBE3E6', digital=0, brilho=.95, mancha=0)); F = frasquinho((.40, -.34, 1.78), 1.10, rot=(0, 160, 0)); g = [bola('gt', (0, 0, 0), (.030, .030, .044), massa('#E0162C', digital=0, brilho=.95), seg=14) for _ in range(3)]; cs = [massa(h, digital=0, brilho=.95, mancha=0) for h in ('#FBE3E6', '#F7A3AC', '#EF5A6A', '#E0162C')]; po = [bola('pum', (0, 0, 0), .06, vidro('#FF8E9A', .5, .9), seg=14) for _ in range(4)]; C = Cam((0, (0, -4.8, 1.45), (0, 0, 1.18), 60, (0, -.2, 1.1)))
+    dia((-.62, 2.34)); mesona(-.28, .62, 2.0); J = juninho((-.26, .22, .02), 16, (.4, -.2), (6, 0, 0), {1: [(.36, -.14, 1.10), (.50, -.28, 1.38), (.62, -.36, 1.66)], -1: SEG[-1]}, 'feliz', .06); oc = [(rolinho('ocr', [(s * .062 + CO(a) * .062, -.215, .045 + SI(a) * .062) for a in [k * M.tau / 16 for k in range(16)]], .014, massa('#2B2733', digital=0), J['cabeca'], fechado=True)) for s in (1, -1)]; B = bebedouro((.34, -.36, .72), 1.18, fio=0, nivel=.8); nivel_b(B, .8, massa('#FBE3E6', digital=0, brilho=.95, mancha=0)); B['tampa'].hide_render = True; F = frasquinho((.37, -.40, 1.76), 1.10, rot=(0, 172, 0)); g = [bola('gt', (0, 0, 0), (.030, .030, .044), massa('#E0162C', digital=0, brilho=.95), seg=14) for _ in range(3)]; cs = [massa(h, digital=0, brilho=.95, mancha=0) for h in ('#FBE3E6', '#F7A3AC', '#EF5A6A', '#E0162C')]; po = [bola('pum', (0, 0, 0), .06, vidro('#FF8E9A', .5, .9), seg=14) for _ in range(4)]; C = Cam((0, (0, -4.8, 1.45), (0, 0, 1.18), 60, (0, -.2, 1.1)))
     def pose(t):
-        C(t); F.location.z = 1.78 + .03 * SEN(t * 14)
+        C(t); F.location.z = 1.76 + .03 * SEN(t * 14)
         for i, o in enumerate(g): u = (t * 1.6 + i / 3) % 1; o.location = (.36, -.36, 1.45 - .12 * u - .20 * u * u); o.scale = (.030, .030, .044) if u < .9 else (.001,) * 3
         nivel_b(B, .8, cs[min(3, int(max(0, t - .25) / .36))]); k = vai(t, 1.3, 1.6, 0, 1); cab(J, 6 - 10 * k, 5 * SEN(t * 9), 0); rosto(J, .4, -.2 + .5 * k, .06)
         for i, o in enumerate(po): u = max(0, t - 1.15 - .1 * i) * 1.4; o.location = (.34 + .12 * SEN(i * 2 + u * 3), -.45, 1.45 + .7 * u); s = .09 * min(1, u * 4) * max(0, 1 - u); o.scale = (max(.001, s),) * 3
@@ -255,7 +255,7 @@ def c19():
 @cena('20', 33.82)
 def c20():
     """Estraga em dois dias: o líquido turva, sai cheiro, o freguês tampa o nariz."""
-    mato(); B = bebedouro((-.26, -.20, .62), 1.35, fio=0); ds = [massa(h, digital=.1, brilho=.6, mancha=.1) for h in ('#F3FBFF', '#E6E8C0', '#C3CC86', '#94A552')]; T = beija((.52, -.25, 1.10), -40, e=1.20, palp=.20); P_ = [pum((0, 0, 0), 1, forte=.8, semente=i + 1, cara=i == 1) for i in range(3)]; mf = [bola('mof', (-.26 + x, -.41, z), .030, massa('#6E8A3A', digital=0), seg=12) for x, z in ((-.06, .98), (.05, 1.12), (.02, .86), (-.10, 1.16), (.10, .98))]; pl = placa('2 DIAS', (.42, -.45, 1.86), .17, .72, .27, '#FFF6E4', '#E0243C'); C = Cam((0, (0, -4.9, 1.40), (0, 0, 1.18), 60, (0, -.3, 1.1)))
+    mato(); B = bebedouro((-.26, -.20, .62), 1.35, fio=0); ds = [massa(h, digital=.1, brilho=.6, mancha=.1) for h in ('#F3FBFF', '#E6E8C0', '#C3CC86', '#94A552')]; T = beija((.52, -.25, 1.10), -40, e=1.20, palp=.20); P_ = [pum((0, 0, 0), 1, forte=.8, semente=i + 1, cara=i == 1) for i in range(3)]; mf = [bola('mof', (-.26 + x, -.41, z), .030, massa('#6E8A3A', digital=0), seg=12) for x, z in ((-.06, .98), (.05, 1.12), (.02, .86), (-.10, 1.16), (.10, .98))]; pl = placa('2 DIAS', (.27, -.45, 1.86), .16, .66, .27, '#FFF6E4', '#E0243C'); C = Cam((0, (0, -4.9, 1.40), (0, 0, 1.18), 60, (0, -.3, 1.1)))
     def pose(t):
         C(t); nivel_b(B, .82, ds[min(3, int(max(0, t - .15) / .25))]); [setattr(o, 'hide_render', t < .60 + .07 * i) for i, o in enumerate(mf)]; surge(pl, t, .52, .24); k = vai(t, .9, 1.1, 0, 1); voando(T, t, .52 + .08 * k, -.25, 1.04, .02); rosto(T, -.7, 0, .20 + .3 * k); cab(T, 0, 0, 18 * k); sobr_j(T, (.2, .2), (-18 * k, 18 * k)); k > .5 and mao_j(T, -1, -60, -30, 96)
         for i, g in enumerate(P_): u = max(0, t - .75 - .22 * i); g.location = ((-.44, -.10, -.30)[i], -.50, 1.05 + .55 * u); q = min(1, u * 3); g.scale = (max(.001, 1.5 * q),) * 3; _some(g, u <= 0)
