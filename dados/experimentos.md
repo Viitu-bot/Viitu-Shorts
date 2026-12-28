@@ -72,6 +72,26 @@ Nossa queda: fase A (dono editando clipes reais) 13,6 mil → fase 3D ~2,5 mil.
 - Views do feed de Shorts por dia: ~16,7 mil (20–29/10) · ~4,9 mil (04–12/12) · ~2,6 mil (13–19/12).
 - F2/F3/F4 ainda sem vídeo com 7 dias no ar (os do teste saem de 27/12 em diante). Sem conclusão de formato ainda.
 
+## Pulso 28/12 (rotina semanal; Analytics fechado até 25/12 + contador público de 28/12 14:10 UTC)
+| Semana | views/dia | inscritos ganhos | inscritos perdidos | saldo |
+|---|---|---|---|---|
+| 12–18/12 | 3,3 mil | 25 | 14 | +11 |
+| 19–25/12 | 3,3 mil | 40 | 10 | +30 |
+
+| Formato | Vídeos medidos | Views (mediana, contador) | % assistido | Inscritos/1.000 | Leitura |
+|---|---|---|---|---|---|
+| F1 controle (vd043–vd050) | 8 (7 com % assistido) | 1,5 mil (116 a 8,1 mil) | 87% | 1,4 | é o piso |
+| F4 explicação longa (vd054 elevador, 54 s) | 1 | 1,9 mil | **95% de 54 s** | **4,2** | melhor em inscrito e em tempo; falta repetir |
+| F5 processo (vd059 ouro, 68 s) | 1, com 3 dias | 1,4 mil | 51% (≈ 35 s) | 3,4 | cedo |
+| F6 top 3 (vd060 pontes, 76 s) | 1, com 4 dias | 2,2 mil | 62% (≈ 47 s) | 1,4 | cedo |
+| F7 achado (vd061 trem, 74 s) | 1, com 2 dias | 1,7 mil | sem dado | sem dado | cedo |
+- **Mais forte da semana:** vd045 soro do cavalo, 8,1 mil (3,7x o normal), 93% assistido, 152% no primeiro segundo. **Mais fracos:** vd048 trégua de Natal, 116 views (só 33% passaram do começo), e vd047 micro-ondas, 1,2 mil.
+- **Queda medida (vd045 × vd046):** o soro cai 21 pontos já no primeiro segundo e meio; o submarino perde do 4º ao 7º segundo e no corte final. A curva mostra ONDE a pessoa sai, não o motivo.
+- **YouTube:** nenhuma mudança oficial do Shorts em dezembro. Continua valendo a de 01/10 (canal que PRINCIPALMENTE reenvia vídeo dos outros perde alcance; só narrar o que aparece não conta como original): ver `edicao/conhecimento_youtube.md` §1b.
+- **Decisões propostas ao dono:** MANTER o teste CENA REAL (hoje, 18h, até 31/12) e o exagero limpo · PARAR máquina parada sem gente em risco (guindaste 1,5 mil, trem na curva 1,4 mil) · MUDAR nada antes de ver o Ejetor (F4, 29/12): se repetir perto de 4 inscritos por mil, a semana de 08/01 ganha 2 explicações longas.
+- **1ª rodada fechada em datas:** F2 = vd056, vd055, vd058 · F3 = vd051, vd053, vd062 · F4 = vd054, vd052, vd066.
+- **Semana 28/12–03/01:** cheia, menos vd063 (02/01 18h) e vd064 (03/01 06h), que esperam o "pode" do roteiro. Falta o /tema de 08/01 em diante.
+
 ## Teste CENA REAL 12–18 s (dono 25/12: "pode")
 - **Pergunta:** vídeo curto, só com cena real de gente em ação, volta a prender como em outubro (108% assistido)?
 - **Vídeos:** vd074 piso de abelhas (28/12) · vd075 aço em brasa (29/12) · vd076 descer do navio (30/12) · vd077 piloto vermelho (31/12), sempre às 18h.

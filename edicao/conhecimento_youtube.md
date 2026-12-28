@@ -22,7 +22,7 @@ algo daqui no conselho, citar o grau. Atualizar quando sair mudança (data + fon
   compartilhamento como sinal, e diz que vídeo com IA pode ser recomendado igual. (support.google.com/youtube/answer/16089387)
 - **NÃO CONFIRMADO:** "70 a 90% têm que escolher assistir" e "poste na hora X". São de blog (Buffer, 04/09/2023, sem fonte nomeada).
   "Quantos escolheram assistir" existe no Studio como medida; o YouTube não disse que é regra de entrega nem deu número.
-- **Mudança confirmada de 2026 na entrega de Shorts: uma só**, a de originalidade (01/10, §1b). Não achei mudança em dezembro.
+- **Mudança confirmada de 2026 na entrega de Shorts: uma só**, a de originalidade (01/10, §1b). Não achei mudança em dezembro (busca refeita em 28/12: nada novo).
   (outlierkit.com/resources/youtube-algorithm-updates, atualizada em 03/11, e socialmediatoday.com 01/10)
 - **Parceria (YPP) a partir de 01/02/2027:** 8 mil horas em 365 dias ou 20 milhões de views de Shorts em 90 dias. (mesma lista, cita o blog do YouTube)
 - **No canal (72 vídeos, 25/12), comparando com vídeos da mesma época:** o que separa forte de fraco é o **% assistido** (105%+ rende

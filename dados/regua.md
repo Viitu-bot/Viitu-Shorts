@@ -1,6 +1,6 @@
 # Régua do canal: o que é bom e o que é ruim AQUI
 
-_Arquivo vivo, gerado por `python3 -m viitu.regua` a partir de `dados/regua.json`. Atualizado em 2026-12-25 com 65 vídeos do canal. Não editar à mão._
+_Arquivo vivo, gerado por `python3 -m viitu.regua` a partir de `dados/regua.json`. Atualizado em 2026-12-28 com 70 vídeos do canal. Não editar à mão._
 
 ## Como julgar um vídeo no ar (sempre nesta ordem)
 1. **Idade:** menos de 3 dias, não julgar. (Aqui 92% das views saem nos 2 primeiros dias, mas o número do YouTube atrasa.)
@@ -11,7 +11,7 @@ _Arquivo vivo, gerado por `python3 -m viitu.regua` a partir de `dados/regua.json
 6. **Só então a causa.** Dizer o que é medido e o que é palpite. Um vídeo sozinho não prova regra: precisa de 8.
 
 ## As faixas
-- **Assistido:** 105% ou mais = bom (15 de 20 passaram de 10.000 views) · menos de 85% = ruim (0 de 14 passaram de 10.000 views)
+- **Assistido:** 105% ou mais = bom (15 de 20 passaram de 10.000 views) · menos de 85% = ruim (0 de 17 passaram de 10.000 views)
 - **Views:** 10.000 ou mais = forte · 20.000 em 2 dias = fazer continuação
 - **Primeiro segundo da curva:** 160% ou mais nos fortes
 - **Inscritos por mil views:** 3 ou mais = bom
@@ -19,19 +19,19 @@ _Arquivo vivo, gerado por `python3 -m viitu.regua` a partir de `dados/regua.json
 ## Os critérios de cada etapa
 
 ### Tema
-- **Tem uma pessoa (ou família) fazendo ou sofrendo a coisa?** (INDÍCIO) — Nos concorrentes, gente aparece no título de 49% dos 70 mais fortes e só 13% dos 70 mais fracos (4 de 6 canais). Medido agora: 1.39x contra vídeos da mesma época (20 com, 45 sem).
+- **Tem uma pessoa (ou família) fazendo ou sofrendo a coisa?** (INDÍCIO) — Nos concorrentes, gente aparece no título de 49% dos 70 mais fortes e só 13% dos 70 mais fracos (4 de 6 canais). Medido agora: 1.21x contra vídeos da mesma época (21 com, 49 sem).
 - **Está escrito o que a pessoa repete no bar e para quem ela manda o vídeo?** (APOSTA) — Estudo ABRAhub: o motor é o compartilhamento. O mergulhador teve 0 compartilhamentos em 3.298 views.
 
 ### Roteiro
 - **A resposta do gancho demora (depois de 25% do vídeo) e cada frase abre outra dúvida?** (INDÍCIO, trava) — No mergulhador a resposta saiu entre 4 e 7 s de 24, e foi ali a maior queda do meio (113% → 91%).
 - **O que faz a pessoa ver DE NOVO? (detalhe que passa rápido, truque, final que emenda)** (INDÍCIO) — É o que leva o assistido acima de 105%, a faixa que separa forte de fraco.
-- **Tem até 19 segundos?** (APOSTA) — Views típicas: 18,9 mil até 15 s, 12,7 mil de 16 a 19 s, 2,5 mil de 20 a 22 s. Parte disso é a época, por isso não é DADO. Medido agora: 1.16x contra vídeos da mesma época (23 com, 42 sem).
+- **Tem até 19 segundos?** (APOSTA) — Views típicas: 18,9 mil até 15 s, 12,7 mil de 16 a 19 s, 2,5 mil de 20 a 22 s. Parte disso é a época, por isso não é DADO. Medido agora: 1.11x contra vídeos da mesma época (23 com, 47 sem).
 
 ### Cenas
 - **A cena 1 mostra a ação estranha ACONTECENDO, sem precisar de som nem explicação?** (INDÍCIO, trava) — Primeiro segundo: cadeira 185%, dedo 179%, piso molhado 175% × mergulhador 133%, SEAL 127%.
 - **Cada cena mostra exatamente o que a voz diz? (escrever quantas de quantas)** (INDÍCIO) — O vídeo de 186 mil do Mattos: 9 clipes, os 9 do assunto. É o que mais separa os nossos fortes de outubro dos de dezembro (olhado quadro a quadro).
 - **As cenas são fortes, e não banco de imagem comum? (banco sem contraste, contradição ou símbolo: até 25% = bom, mais da metade = barra)** (APOSTA, trava) — Dono 25/12 sobre o celular na cama (13 de 14 cenas de banco): "parece um vídeo muito genérico". A ponte, que ele aprovou, tem 40%. Falta provar com views.
-- **No máximo 30% das cenas em 3D? (máquina grande pode mais)** (INDÍCIO) — Até 30%: 5,7 mil views típicas; acima: 2,0 mil. Exceção: Stuka, 83% em 3D e 121 mil. Medido agora: 1.23x contra vídeos da mesma época (11 com, 10 sem).
+- **No máximo 30% das cenas em 3D? (máquina grande pode mais)** (INDÍCIO) — Até 30%: 5,7 mil views típicas; acima: 2,0 mil. Exceção: Stuka, 83% em 3D e 121 mil. Medido agora: 1.25x contra vídeos da mesma época (14 com, 12 sem).
 - **Está na estética do canal (exagero limpo)?** (APOSTA) — Aprovada pelo dono em 25/12. As bordas dos vídeos de dezembro tinham um terço do brilho de outubro (45 × 131). Falta provar que segura mais gente.
 
 ### Som
