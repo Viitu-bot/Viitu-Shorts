@@ -9,7 +9,7 @@ Então a vó foi ver a cela. Era do tamanho de uma caixa de sapato. De noite ele
 Só que a nova tinha três andares. Hamster enxerga mal, e despenca. Então virou casa térrea.
 Aí o Juninho botou uma rodinha. Pequena, ele corre de coluna torta. Pro hamster sírio é trinta centímetros, com o chão fechado. Essa é a academia.
 Só que a academia abre às três da manhã. Ele dorme de dia, e na natureza corre até oito quilômetros numa noite. Então a gaiola saiu do quarto do Juninho. O Juninho agradeceu.
-Com dó, o menino fez uma caminha de algodão. Tira! Enrola na perninha, e se ele engolir, entope. Papel higiênico sem cheiro, picado, resolve. Essa é a cama de hotel.
+Com dó, o menino fez uma caminha de algodão. Tira! Enrola na perninha, e se ele engolir, entope. Papel higiênico sem cheiro, picado, já resolve. Essa é a cama de hotel.
 Então trouxeram um amigo. Em dois minutos, virou luta livre. Hamster gosta de morar sozinho. Não é solidão. É sossego.
 Casa grande, academia, cama de hotel. E de manhã... vazia.
 A vó seguiu a trilha de sementes até o vaso da samambaia. Só dava pra ver o bumbum dele. Ele tava cavando.
