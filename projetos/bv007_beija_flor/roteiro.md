@@ -44,3 +44,6 @@ O maior em português desde 2025 na busca "bebedouro beija-flor água com açúc
 | no Brasil também: 3 espécies, entre elas o beija-flor-tesoura, entraram em torpor de noite | Bech e colegas, 1997, The Condor 99:780 (autores da UNESP) |
 | "nunca achar que está morto"; "o que a gente não quer é que enterrem"; achado no chão: caixa coberta, lugar morno e quieto, longe de bicho, e ligar para o resgate | Alison Moran (Rocky Point Bird Observatory) e Wildlife Rescue BC, na CBC |
 **Ficou de fora:** "água com açúcar mata beija-flor" (estudo da UC Davis, 2019, achou micróbio no bebedouro mas pouco risco; o que as fontes pedem é limpeza).
+
+## Comparado com o de fora (28/12, depois do nosso rascunho pronto)
+R6NAg2yjaBQ monta o bebedouro em degraus: garrafa → prato → tampa com furinho (abelha) → flores vermelhas → poleiro → copinho contra formiga → sombrinha → boca larga e receita. O nosso: mel → corante → receita → troca e lavagem → formiga → vigia → gato e janela → mosquito → a noite em que ele "desligou". Ordem, história, piadas e virada são outras; em comum só o copinho da formiga e a receita, que são recomendação de associação. ✅

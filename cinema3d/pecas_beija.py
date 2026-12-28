@@ -10,7 +10,7 @@ CORES_B = {'verde': ('#19B07F', '#FFF6E4', '#F0327A', '#2F8FD0', '#8FD4F2', '#F2
 
 
 # ---------- os beija-flores ----------
-def beija(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=.22, cor_='verde', e=1.0, pai=None, gravata=True, pes=False, leve=False):
+def beija(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=.22, cor_='verde', e=1.0, pai=None, gravata=True, pes=False, leve=False, lado=None):
     """Beija-flor de cabeção, bico comprido para -Y. As asas são as mãos (T['asas']). bate_b() faz voar; pousa_b() fecha tudo."""
     c0, c1, c2, c3, c4, c5 = CORES_B[cor_]; vx = .013 if leve else .0105; P_, V_, G_, A_, R_, B_ = massa(c0, digital=.4, brilho=.75), massa(c1, digital=.4, brilho=.4), massa(c2, digital=.2, brilho=.85), massa(c3, digital=.3, brilho=.65), massa(c4, digital=0, brilho=.7), massa(c5, digital=0, brilho=.8)
     z = vazio('beija', loc, pai, (0, 0, vira), e); c = vazio('bjtronco', (0, 0, 0), z); AS = {}
@@ -19,13 +19,13 @@ def beija(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), palp=.22, cor_='
     if cor_ == 'vigia': CA = [petala(RB, L, .046, A_, R_, 180 - a, (0, .006 * i, 0), .30) for i, (a, L) in enumerate(((-24, .62), (24, .62), (-10, .36), (10, .36)))]
     else: CA = [petala(RB, L, .046, A_, R_, 180 - a, (0, .006 * abs(i - 2), 0), .30) for i, (a, L) in enumerate(((-38, .24), (-19, .28), (0, .30), (19, .28), (38, .24)))]
     for s in (1, -1): g = AS[s] = vazio('asa', (s * .100, .035, .030), c); [petala(g, L, w, A_ if i % 2 == 0 else P_, R_, s * a, (0, .010 * i, 0), .26) for i, (a, L, w) in enumerate(((72, .40, .058), (92, .35, .054), (114, .28, .050)))]
-    BR = [bola('bjbor', (s * .30, .06, .06), (.235, .012, .150), vidro(c4, .10, .86), c, rot=(0, s * -12, 0), seg=24) for s in (1, -1)]; [(setattr(o, 'visible_shadow', False), setattr(o, 'hide_render', True)) for o in BR]
+    BR = [bola('bjbor', (s * .30, .06, .06), (.235, .012, .150), vidro(c4, .10, .91), c, rot=(0, s * -12, 0), seg=24) for s in (1, -1)]; [(setattr(o, 'visible_shadow', False), setattr(o, 'hide_render', True)) for o in BR]
     PE = []
     if pes: PE = [rolinho('bjpe', [(s * .045, -.01, -.185), (s * .048, -.04, -.235), (s * .050, -.085, -.225)], .012, massa('#5A4A46', digital=0), c, raios=[1, 1, .7]) for s in (1, -1)]
     h = vazio('cabeca', (0, -.030, .110), c, cabeca); T = dict(raiz=z, tronco=c, cabeca=h, olhos=[], palp=[], asas=AS, cauda=CA, rabo=RB, borrao=BR, sobr=[], pes=PE, bocas={}, corpo=cp)
-    bolha('bjcab', [((0, .010, .055), (.152, .140, .140)), *[((s * .066, -.052, .010), (.070, .066, .060)) for s in (1, -1)]], P_, vx, 8, h, mao=.004); bolha('bjpapo', [((0, -.062, -.062), (.086, .060, .056)), ((0, -.030, -.100), (.070, .058, .040))], G_, .0095, 5, h, mao=0)
-    bi = vazio('bico', (0, -.128, -.002), h); T['bico'] = {}
-    for nome, dz, r in (('cima', .008, .0215), ('baixo', -.010, .0165)): q = vazio('bjb_' + nome, (0, 0, dz), bi); rolinho('bjbc', [(0, .020, 0), (0, -.09, -.008), (0, -.19, -.034), (0, -.270, -.070)], r, B_, q, raios=[1.35, 1, .75, .42]); T['bico'][nome] = q
+    bolha('bjcab', [((0, .010, .055), (.152, .140, .140)), *[((s * .066, -.052, .010), (.070, .066, .060)) for s in (1, -1)]], P_, vx, 8, h, mao=.004); [bola('bjpapo', (x, -.112 + .50 * x * x + .10 * (k * .030), -.066 - .024 * k), (.0225, .012, .020), G_, h, rot=(-14, 0, 0), seg=14) for k, xs in enumerate(((-.075, -.0375, 0, .0375, .075), (-.056, -.019, .019, .056), (-.0375, 0, .0375))) for x in xs]
+    lado = (30 * (1 if vira >= 0 else -1) if abs(vira) < 25 else 0) if lado is None else lado; bi = vazio('bico', (0, -.128, -.002), h, (0, 0, lado)); T['bico'] = {}
+    for nome, dz, r in (('cima', .008, .0215), ('baixo', -.010, .0165)): q = vazio('bjb_' + nome, (0, 0, dz), bi); rolinho('bjbc', [(0, .020, 0), (0, -.11, .000), (0, -.24, -.016), (0, -.360, -.046)], r, B_, q, raios=[1.35, .95, .68, .36]); T['bico'][nome] = q
     for s in (1, -1):
         ex = (s * .076, -.100, .070); ol = olho('oj%d' % s, ex, .066, h, mira, iris='#4A2A1A' if cor_ != 'vigia' else '#8A1E1E', pupila=.68); T['olhos'].append(ol); T['palp'].append(palpebra('pj%d' % s, ex, (.067, .062, .074), P_, h, palp[(1 - s) // 2] if isinstance(palp, (tuple, list)) else palp, s * 5)); PARES.append((ol, T['palp'][-1]))
         q = vazio('sobr', (s * .078, -.150, .160), h); rolinho('sjp', [(-.040, .008, -.004 * s), (0, -.006, .010), (.040, .008, .004 * s)], .0135, massa('#0E5C46' if cor_ == 'verde' else '#5C6B70' if cor_ == 'frio' else '#101848' if cor_ == 'vigia' else '#3A2A66', digital=0), q, raios=[.7, 1.1, .7]); T['sobr'].append(q)
@@ -56,12 +56,30 @@ def gelado(T, n=7, semente=3):
 def flor_plast(loc, e=1.0, pai=None, hexa='#F4B92E', rot=(0, 0, 0), miolo='#E0243C'):
     """Florzinha de plástico do bebedouro (5 pétalas), de frente para -Y."""
     g = vazio('flp', loc, pai, rot, e); m = massa(hexa, digital=0, brilho=.8); [bola('flpp', (CO(a) * .052, 0, SI(a) * .052), (.040, .014, .040), m, g, seg=16) for a in [math.pi / 2 + k * math.tau / 5 for k in range(5)]]; bola('flpm', (0, -.012, 0), (.026, .016, .026), massa(miolo, digital=0, brilho=.8), g, seg=16); return g
+def _perfil(z):
+    """Raio da garrafa em cada altura: gargalo embaixo, ombro, corpo reto e fundo redondo em cima."""
+    if z < .17: u = max(0, (z - .085) / .085); return .060 + .078 * (u * u * (3 - 2 * u))
+    if z < .49: return .138
+    u = min(1, (z - .49) / .085); return .052 + .086 * math.sqrt(max(0, 1 - u * u))
+def _torno(nome, mat, pai, z0, z1, k=1.0, an=26, seg=36):
+    """Peça redonda girada no torno, seguindo o perfil da garrafa."""
+    V, Fc = _aneis(z0, z1, k, an, seg), []
+    for i in range(an - 1): Fc += [(i * seg + q, i * seg + (q + 1) % seg, (i + 1) * seg + (q + 1) % seg, (i + 1) * seg + q) for q in range(seg)]
+    Fc += [tuple(range(seg))[::-1], tuple((an - 1) * seg + q for q in range(seg))]; me = bpy.data.meshes.new(nome); me.from_pydata(V, [], Fc); me.update(); o = bpy.data.objects.new(nome, me); bpy.context.scene.collection.objects.link(o); o.parent = pai; me.materials.append(mat)
+    for f in me.polygons: f.use_smooth = len(f.vertices) == 4
+    return o
+def _aneis(z0, z1, k, an, seg): return [(_perfil(z) * k * CO(q * math.tau / seg), _perfil(z) * k * SI(q * math.tau / seg), z) for z in [z0 + (z1 - z0) * i / (an - 1) for i in range(an)] for q in range(seg)]
+def nivel_b(B, k, mat=None):
+    """Nível do líquido de 0 a 1 (e a cor). O tamanhinho muda junto para o filme saber que a garrafa mudou."""
+    q = B['liq']; V = _aneis(.088, .100 + .455 * max(.01, min(1, k)), .90, 26, 36); q.data.vertices.foreach_set('co', [c for v in V for c in v]); q.data.update()
+    if mat is not None and q.data.materials[0] is not mat: q.data.materials[0] = mat; B['troca'] = B.get('troca', 0) + 1
+    q.scale = (1, 1, 1 + .012 * k + .0006 * (B.get('troca', 0) % 9))
 def bebedouro(loc=(0, 0, 0), e=1.0, pai=None, liquido='#F3FBFF', base='#E0243C', nivel=.86, fio=1.2, flores=3, rotulo=None):
-    """Bebedouro de garrafa: vidro de cabeça para baixo, base vermelha com flor de plástico. (0,0,0) = meio da base. B['liq'] = líquido."""
+    """Bebedouro de garrafa: vidro de cabeça para baixo, base vermelha com flor de plástico. (0,0,0) = meio da base. nivel_b(B, k) enche."""
     g = vazio('beb', loc, pai, esc=e); M_ = massa(base, digital=.1, brilho=.8); D = dict(raiz=g, flores=[])
     prato('bba', (0, 0, -.045), .175, .085, M_, g, r2=.215, chanfro=.02); prato('bbb', (0, 0, .050), .085, .080, M_, g, chanfro=.015)
-    D['liq'] = bola('bbl', (0, 0, .09 + .21 * nivel), (.118, .118, .215 * nivel), massa(liquido, digital=0, brilho=.95, mancha=0), g, seg=28); v = bola('bbv', (0, 0, .315), (.150, .150, .265), vidro('#E6F7FF', .05, .93), g, seg=32); v.visible_shadow = False
-    lamina('bbr', (-.070, -.146, .36), (.022, .004, .22), vidro('#FFFFFF', .42, 1), g, (0, 10, 0)); prato('bbt', (0, 0, .590), .060, .050, M_, g, chanfro=.012)
+    D['liq'] = _torno('bbl', massa(liquido, digital=0, brilho=.95, mancha=0), g, .088, .5); v = _torno('bbv', vidro('#E6F7FF', .05, .93), g, .085, .575); v.visible_shadow = False; nivel_b(D, nivel)
+    lamina('bbr', (-.070, -.146, .36), (.018, .004, .20), vidro('#FFFFFF', .42, 1), g, (0, 0, 0)); D['tampa'] = prato('bbt', (0, 0, .590), .060, .050, M_, g, chanfro=.012)
     if fio: rolinho('bbf', [(0, 0, .61), (0, 0, .61 + fio)], .008, massa('#6B7784', digital=0), g)
     for i in range(flores): a = (i - (flores - 1) / 2) * 46; D['flores'].append(flor_plast((.200 * SI(R(a)), -.200 * CO(R(a)), -.030), .92, g, rot=(0, 0, a)))
     if rotulo: q = tijolo('bbq', (0, -.150, .31), (.20, .012, .115), massa('#FFF6E4', digital=0), .012, pai=g, torto=0, cortes=0); letras(rotulo, (0, -.160, .31), .062, massa('#E0243C', digital=0), FONTE, (90, 0, 0), .004, g)
