@@ -64,3 +64,12 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 1. `bv001_caramelo` (apresenta a vó, o Juninho e o Biscoito): **no ar em 27/12**. YouTube CNYWrAe8ixA às 13h22 (o dono ia programar e postou na hora; ficou) · Facebook reel 1798969591170829 · TikTok: à mão, falta confirmar. Medir em 03/01.
 2. `bv002_gato_agua` (estreia do Petisco): terça 29/12 às 11h. Facebook já agendado; YouTube e TikTok à mão.
 3. `bv003_lagartixa` (estreia da Jurema): pronto em 27/12 (136 s, som 10/10), espera o "pode" do dono. Data proposta: quinta 31/12 às 11h. Rascunho do Facebook no vidIQ: postId 8cac262c-2a92-4778-af2f-742e15914774 (rev 9b98b365), não publicado. A mão dela tinha buracos entre os dedos; consertado em `cinema3d/pecas_lagartixa.py` (`dedos`), refeito em 38 cenas. Lição: olhar mão e pé em tamanho cheio ANTES de desenhar tudo.
+
+## Estreia: primeiras 9 horas (dono 27/12 à noite, medido 28/12 01:11 UTC)
+- Biscoito: YouTube 0 a 1 view (API), TikTok e Facebook "190 e poucas" (dono). Público, processado, abre como Short: nada bloqueado que a API mostre.
+- **Falha oficial do YouTube** com Shorts em 0 views, reconhecida em 21/12/2026 e marcada como corrigida, com relatos até 25/12: https://support.google.com/youtube/thread/482113939 . Não dá para saber se é o nosso caso ou só canal novo.
+- **Idioma errado:** título e áudio estão como pt-PT; os canais modelo usam pt ou pt-BR. O dono troca no Studio (o vidIQ não troca idioma). No Viitu vários de dezembro estão com áudio en-US (o de 121 mil também estava, então não é prova de estrago).
+- **Título fora do padrão do nicho (erro nosso):** 42 dos 48 vídeos de say3D, O Bicho Tem Razão e Pet Wise Brasil começam com "NUNCA". Os nossos três não. PROPOSTO ao dono, espera o ok: "NUNCA deixe a casinha do seu CACHORRO no sol 🐶" · "NUNCA brigue com o GATO que bebe água na pia 🐱" · "NUNCA mate a LAGARTIXA da sua parede 🦎". É aposta: vídeos com NUNCA também ficam em 5 mil.
+- Não apagar nem repostar. Decidir na terça 29/12 à noite, com o gato no ar: se os dois ficarem em ~0, o problema é do canal, não do vídeo.
+- Comparação: no Viitu, o 3º e o 4º vídeo têm 115 e 65 views e o 5º tem 24.897.
+
