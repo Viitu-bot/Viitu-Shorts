@@ -21,7 +21,9 @@ Pedido: "montar a nossa própria estética. Essa é a parte mais importante, mon
 
 **Cores:** parede `#FFE3A3` · barrado `#1F8FA3` · casinha `#F47C6C` · caramelo `#E2913A` · vestido `#6A5ACD` · óculos `#12A5A0` · creme `#FFF6E4` · escuro `#3A231C` (nunca preto puro).
 
-**Proibido:** contorno preto fino igual ao dos modelos · modelo pronto sem virar massinha · casa genérica · "NUNCA" no título · copiar roteiro de fora · cena sem um bicho ou a vó por mais de 4 s.
+**Proibido:** contorno preto fino igual ao dos modelos · modelo pronto sem virar massinha · casa genérica · copiar roteiro de fora · cena sem um bicho ou a vó por mais de 4 s.
 
 **Medido em 25/12:** ~12 s por quadro em 720×1280 (depois ampliado para 1080×1920) → vídeo de 2:20 (1.680 desenhos) em 5 a 6 horas de render, sozinho. Dá para baixar renderizando só a parte que mexe quando a câmera está parada (não medido).
 **Risco dito ao dono:** massinha feita por IA sem história é comum em canais indianos (4 a 8 mi). A nossa tem que ganhar pela turma e pela explicação.
+
+**Título (dono 27/12):** segue o padrão do nicho, "NUNCA [ação] o [BICHO] que [problema]" + 1 emoji. 42 dos 48 vídeos de say3D, O Bicho Tem Razão e Pet Wise Brasil começam assim. O "nunca" tem que ser verdade no vídeo: a cena mostra o erro e o que fazer no lugar.

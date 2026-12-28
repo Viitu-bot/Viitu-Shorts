@@ -13,5 +13,5 @@ Ler antes: `dados/canal_novo/LEIA.md` (plano) · `estetica.md` (visual) · `estu
 5. **Voz** — Lax, a voz deste canal (`python3 -m viitu.voz <p> --voz tS45q0QcrDHqHoaWdCDR`), só com o roteiro fechado; depois transcrever tudo e comparar com o texto ANTES de desenhar (26/12: ela falou "tatete") (plano: ~30 mil letras/mês somando o Viitu). Os tempos das cenas saem do `palavras.json`.
 6. **Massinha** — `bash cinema3d/preparar.sh` (Blender, ~10 s, uma vez por sessão). Cada plano é uma função com `pose(t)` (modelo: `cinema3d/anim_teste.py`). Modelo mais novo e mais fácil de copiar: `cinema3d/gato_agua.py` (`@cena('nome', começo)`), com `pecas_agua.py` e `plano_gato.py`. Primeiro 2 imagens pequenas por plano e olhar todas; só depois o render inteiro, em segundo plano, um por vez.
 7. **Montagem** — `cinema3d/montar.py` (legenda, voz, música nossa, efeitos). Conferir: `viitu.ouvir` nos efeitos, folha de quadros, volume.
-8. **Entrega** — vídeo + título de cena + descrição com fontes e créditos + capa, mostrados ao dono. Esperar o "pode".
+8. **Entrega** — vídeo + título no padrão do nicho ("NUNCA [ação] o [BICHO] que [problema]" + 1 emoji, dono 27/12) + descrição com fontes e créditos + capa, mostrados ao dono. Esperar o "pode".
 9. **Depois de 7 dias no ar** — anotar o resultado e comparar com a nota que o radar deu; acertar os pesos do radar.
