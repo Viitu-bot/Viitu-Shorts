@@ -7,6 +7,8 @@ from gato_agua import telefone, raios_luz, gira_raios, tique, pinga, _solzao, la
 from coelho import so, lascas, voa, treme, pilha, relogio_parede, pantufa, cadeira, estrela, caneca, paozinho
 from galinha import placa, _parede_fila, mesona, elmo
 from caramelo import guarda_chuva, coracao
+from personagens import lingua
+from gato_agua import linguinha
 
 CENAS, FIM, INTEIRAS = [], 125.0, ()
 def cena(n, t): return lambda f: (CENAS.append((n, t, f)), f)[1]
@@ -336,7 +338,7 @@ def c28():
 @cena('29', 49.06)
 def c29():
     """O fosso do castelo: o copinho é a muralha, água em volta, a formiga na boia."""
-    mato(); L = apelido('FOSSO DO|CASTELO', 2.16, -.30, .270); prato('foss', (0, -.35, .05), 1.02, .08, massa('#3FA9DC', digital=.2, brilho=.95), r2=1.04, chanfro=.01); prato('ilha', (0, -.10, .10), .52, .10, massa('#7CC75B', digital=.5), chanfro=.03); castelo((0, .05, .14), 1.50); B = bebedouro((0, -.42, .30), .46, fio=0, flores=3); bo = vazio('boia', (-.52, -.98, .12)); rolinho('boi', [(CO(a) * .13, SI(a) * .13, .03) for a in [k * M.tau / 20 for k in range(20)]], .045, massa('#F2668B', digital=0, brilho=.8), bo, fechado=True); f = formiga((.02, 0, .0), 0, .95, bo, mochila='#E0243C', palp=.04, bone='#F4B92E'); F2 = [formiga((x, -1.22, .10), -20, .95, mochila=h, palp=.04) for x, h in ((.52, '#2D7FC1'), (.84, '#F28A1C'))]; w = placa('PROIBIDO|FORMIGA', (.56, -.62, .52), .085, .50, .26, '#FFF6E4', '#E0243C'); rolinho('plp', [(.56, -.60, .40), (.56, -.60, .05)], .018, massa('#8A5A3C', digital=0)); C = Cam((0, (0, -4.9, 1.50), (0, 0, 1.08), 62, (0, -.6, .7)))
+    mato(); L = apelido('FOSSO DO|CASTELO', 2.16, -.30, .270); prato('foss', (0, -.35, .05), 1.02, .08, massa('#3FA9DC', digital=.2, brilho=.95), r2=1.04, chanfro=.01); prato('ilha', (0, -.10, .10), .52, .10, massa('#7CC75B', digital=.5), chanfro=.03); castelo((0, .05, .14), 1.50); B = bebedouro((0, -.42, .30), .46, fio=0, flores=3); bo = vazio('boia', (-.52, -.98, .12)); rolinho('boi', [(CO(a) * .13, SI(a) * .13, .03) for a in [k * M.tau / 20 for k in range(20)]], .045, massa('#F2668B', digital=0, brilho=.8), bo, fechado=True); f = formiga((.02, 0, .0), 0, .95, bo, mochila='#E0243C', palp=.04, bone='#F4B92E'); F2 = [formiga((x, -1.22, .10), -20, .95, mochila=h, palp=.04) for x, h in ((.52, '#2D7FC1'), (.84, '#F28A1C'))]; w = placa('PROIBIDO|FORMIGA', (.47, -.62, .60), .082, .50, .26, '#FFF6E4', '#E0243C'); rolinho('plp', [(.47, -.60, .48), (.47, -.60, .05)], .018, massa('#8A5A3C', digital=0)); C = Cam((0, (0, -4.9, 1.50), (0, 0, 1.08), 62, (0, -.6, .7)))
     def pose(t): C(t); cair(L, t, .60, .026); bo.location = (-.55 + .05 * SEN(t * 3), -.98, .12 + .018 * SEN(t * 6)); bo.rotation_euler = (R(4 * SEN(t * 5)), R(5 * SEN(t * 4)), 0); rosto(f, .5, .4, pisca(t, (.9,), .04)); [(rosto(q, -.4, .5, .04), setattr(q['tronco'].location, 'z', pulo(t, .7 + .2 * i, .26, .07))) for i, q in enumerate(F2)]
     return pose
 
@@ -401,7 +403,7 @@ def c35():
 @cena('36', 61.33)
 def c36():
     """O Petisco sobe do rodapé da tela, olho grudado lá em cima."""
-    fora(); g = gato((0, -.35, -.9), 0, (0, .8), (-12, 0, 0), palp=.10); g['raiz'].scale = (2.25,) * 3; T = [beija((0, 0, 0), 30, e=.62, cor_=c, palp=.12, leve=True) for c in ('verde', 'azul')]; ln = lingua(g['cabeca']); mr = tijolo('mure', (0, -.95, .16), (3.4, .30, .62), massa('#F2B66B', digital=.5), .03); C = Cam((0, (0, -4.7, 1.40), (0, 0, 1.16), 60, (0, -.5, 1.1)))
+    fora(); g = gato((0, -.35, -.9), 0, (0, .8), (-12, 0, 0), palp=.10); g['raiz'].scale = (2.25,) * 3; T = [beija((0, 0, 0), 30, e=.62, cor_=c, palp=.12, leve=True) for c in ('verde', 'azul')]; ln = linguinha(g); mr = tijolo('mure', (0, -.95, .16), (3.4, .30, .62), massa('#F2B66B', digital=.5), .03); C = Cam((0, (0, -4.7, 1.40), (0, 0, 1.16), 60, (0, -.5, 1.1)))
     def pose(t):
         C(t); k = cai(t, .10, .5); g['raiz'].location.z = -1.30 + .78 * k; [voando(q, t, (-.35, .40)[i] + .20 * SEN(t * 3 + i * 2), -.2, (2.12, 1.96)[i], .03, i) for i, q in enumerate(T)]; x = SEN(t * 3); cab(g, -10, 0, -14 * x); rosto(g, .55 * x, .75, pisca(t, (1.5,), .08)); orelhas_g(g, .1); ln.hide_render = not 1.05 < t < 1.75; ln.scale = (1, 1, 1 + .2 * SEN(t * 18))
     return pose

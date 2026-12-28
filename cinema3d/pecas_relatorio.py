@@ -114,3 +114,60 @@ def bebe(loc=(0, 0, 0), vira=0, e=1.0):
     h = T['cabeca'] = vazio('cabeca', (0, -.015, .46), z); bolha('bbr', [((0, 0, .01), (.185, .170, .165)), ((.075, -.05, -.055), (.085, .085, .068)), ((-.075, -.05, -.055), (.085, .085, .068))], P, .010, 8, h, mao=.004)
     for s in (1, -1): x = (s * .068, -.140, .020); T['olhos'].append(olho('ob%d' % s, x, .040, h, (0, 0), iris='#3B2418', pupila=.66)); T['palp'].append(palpebra('pb%d' % s, x, (.040, .037, .045), P, h, .10, s * 4)); PARES.append((T['olhos'][-1], T['palp'][-1])); bola('bbx', (s * .122, -.120, -.050), (.032, .016, .024), massa('#EE8A7E', digital=0), h, rot=(0, 0, s * 30)); bola('bbe', (s * .182, .01, .0), (.026, .030, .040), P, h, seg=14)
     bola('bbn', (0, -.172, -.022), (.018, .016, .014), P, h, seg=14); rolinho('bbk', [(0, -.02, .165), (.03, -.05, .215), (.0, -.08, .225), (-.02, -.06, .200)], .014, massa('#4A332C', digital=0), h, raios=[1.2, 1, .8, .3]); T['chupeta'] = chupeta((0, -.195, -.075), .62, (0, 0, 0), h); return T
+
+
+# ---------- jeitos do gato ----------
+def pinta_gato(T, c1='#F0A04B', c2='#C9702A'):
+    """Outro gato: troca o marrom e o preto do Petisco por outra cor."""
+    a, b = massa('#6B4A3C'), massa('#2A1B18', brilho=.5); q = {a.name: massa(c1), b.name: massa(c2, brilho=.5), massa('#3A2A26', digital=0).name: massa(c2, digital=0)}
+    for o in T['raiz'].children_recursive:
+        if o.type in ('MESH', 'CURVE'):
+            for i, m in enumerate(o.data.materials):
+                if m and m.name in q: o.data.materials[i] = q[m.name]
+    for p in T['palp']: p.data.materials.clear(); p.data.materials.append(massa(c1, digital=0, escala=.12, mancha=.02, calombo=0))
+    return T
+def bocao_g(T):
+    """Boca aberta do gato (escala 0 = fechada)."""
+    g = vazio('bocao', (0, -.140, -.062), T['cabeca']); bola('bcf', (0, 0, -.020), (.040, .026, .040), massa('#7A1F2B', digital=0), g, seg=20); bola('bcl', (0, -.018, -.040), (.024, .014, .018), massa('#F0788A', digital=0, brilho=.6), g, seg=16)
+    for s in (1, -1): prato('bcd', (s * .020, -.022, .006), .0045, .020, massa('#FFFFFF', digital=0), g, r2=.0005, rot=(180, 0, 0), chanfro=0, seg=10)
+    return g
+def bracinho(T, s, meio, fim, r=.036):
+    """Bracinho branco levantado do gato sentado. Devolve o ombro (gira)."""
+    o = vazio('bracog', (s * .085, -.060, .290), T['raiz']); d = lambda p: (p[0] - s * .085, p[1] + .060, p[2] - .290); m = massa('#FBF3E6'); rolinho('bga', [(0, 0, 0), d(meio), d(fim)], r, m, o, raios=[1.2, 1.05, .95]); f = d(fim); bolha('bgm', [((f[0], f[1], f[2]), (.050, .046, .046))], m, .008, 5, o, mao=0); [rolinho('bgd', [(f[0] + k, f[1] - .046, f[2] + .020), (f[0] + k, f[1] - .050, f[2])], .0045, massa('#6B4A3C', digital=0), o) for k in (-.016, .016)]; return o
+def barrigudo(x, y, z, e=1.0, lado=1):
+    """Petisco de barriga para cima, cabeça à esquerda (lado=1) virada para quem assiste."""
+    T = gato((x, y, z), 0, pose='empe'); r = T['raiz']; r.rotation_euler = Matrix(((0, lado, 0), (1, 0, 0), (0, 0, -1))).to_euler() if lado == 1 else Matrix(((0, -1, 0), (-1, 0, 0), (0, 0, -1))).to_euler(); r.scale = (e,) * 3; r.location = (x, y, z + .425 * e)
+    h = T['cabeca']; h.parent = None; h.location = (x - lado * .36 * e, y - .03, z + .150 * e); h.rotation_euler = (math.radians(4), math.radians(-62 * lado), 0); h.scale = (e,) * 3; T['lado'] = lado; return T
+def patas_ar(T, t, v=6, a=12): andar(T, t * v, a); T['rabo'].rotation_euler = (0, 0, math.radians(10 * SE(t * 4)))
+
+
+# ---------- móveis e cenário ----------
+def quadro_det(loc=(0, 1.40, 2.02), e=1.0):
+    """Quadro de investigação do Petisco: a vó no centro, pistas em volta, barbante vermelho."""
+    g = vazio('quadet', loc, esc=e); tijolo('qda', (0, .02, 0), (1.92, .05, 1.16), massa('#8A5A3C'), .03, pai=g); tijolo('qdc', (0, -.01, 0), (1.80, .04, 1.04), massa('#D9A566', digital=.8), .01, pai=g, torto=0); P = []
+    def papel(x, z, w, h, giro, faz):
+        q = vazio('pap', (x, -.045, z), g, (0, giro, 0)); tijolo('pap', (0, 0, 0), (w, .012, h), massa('#FFFBEF', digital=0), .004, pai=q, torto=0, cortes=0); faz(q); bola('pin', (0, -.022, h / 2 - .035), (.022, .018, .022), massa('#E0243C', digital=0, brilho=.8), q, seg=14); P.append((x, z + h / 2 - .035)); return q
+    papel(0, .06, .46, .62, -2, lambda q: r_gata(q, -.02, .02, .50)); papel(-.64, .24, .40, .38, 6, lambda q: r_gatinho(q, -.04, -.04, .62)); papel(.64, .26, .40, .38, -7, lambda q: pata_tinta((0, -.012, -.02), 1.35, '#7A5BD0', q)); papel(-.62, -.26, .40, .38, -5, lambda q: letras('?', (0, -.010, -.03), .30, massa('#2D5FA8', digital=0), FONTE, (90, 0, 0), .010, q)); papel(.62, -.24, .40, .38, 5, lambda q: r_casa(q, 0, -.03, .32))
+    [rolinho('fiov', [(P[0][0], -.075, P[0][1]), ((P[0][0] + p[0]) / 2, -.075, (P[0][1] + p[1]) / 2 - .02), (p[0], -.075, p[1])], .0075, massa('#E0243C', digital=0), g) for p in P[1:]]; return g
+def luminaria(loc=(0, 0, 0), e=1.0, vira=0, acesa=True, forca_=10):
+    g = vazio('lumi', loc, rot=(0, 0, vira), esc=e); m = massa('#12A5A0', digital=0, brilho=.7); prato('lma', (0, 0, .02), .10, .04, m, g, chanfro=.012); rolinho('lmb', [(0, 0, .03), (-.10, 0, .24), (.02, 0, .44)], .014, inox(), g); q = vazio('lmc', (.05, 0, .46), g, (0, -38, 0)); prato('lmd', (0, 0, -.03), .115, .15, m, q, r2=.045, chanfro=.010); bola('lme', (0, 0, -.095), .052, emissao('#FFE7A0', 2.0 if acesa else .5), q, seg=16); return g
+def banheira(loc=(0, 0, 0), e=1.0):
+    g = vazio('banheira', loc, esc=e); m = massa('#FFFFFF', digital=.2, brilho=.8); bolha('bhc', [((-.36, 0, .34), (.36, 0, .34), .29, .29), ((-.36, 0, .24), (.36, 0, .24), .24, .24)], m, .020, 6, g, mao=.004); rolinho('bhb', [(.40 * (1 if CO(a) > 0 else -1) + .30 * CO(a), .30 * SE(a), .56) for a in [k * math.tau / 28 + .01 for k in range(28)]], .042, m, g, fechado=True); [bola('bhp', (x, y, .045), (.06, .06, .055), ouro(), g, seg=16) for x in (-.42, .42) for y in (-.14, .14)]; return g
+def espumao(loc=(0, 0, 0), e=1.0, semente=3, larg=.62, alt=.16):
+    g = vazio('espu', loc, esc=e); rd = random.Random(semente); m = massa('#FFFFFF', digital=.1, sss=.3, brilho=.5); bolha('epm', [((rd.uniform(-larg, larg), rd.uniform(-.18, .10), rd.uniform(0, alt)), rd.uniform(.09, .15)) for _ in range(30)], m, .022, 4, g, mao=0); [bola('epb', (rd.uniform(-larg, larg), -.26, rd.uniform(.02, alt + .10)), rd.uniform(.025, .05), vidro('#CFEFFF', .30, .9), g, seg=16) for _ in range(9)]; return g
+def geladeira_abre(loc=(0, 0, 0), e=1.0):
+    """Geladeira rosa que abre. Devolve (vazio, porta)."""
+    g = vazio('gelad', loc, esc=e); M_, B_ = massa('#F6A9BC', digital=.3, brilho=.7), massa('#FFFFFF', digital=0, brilho=.7)
+    for x, z, w, h in ((-.335, .78, .05, 1.50), (.335, .78, .05, 1.50), (0, 1.52, .72, .06), (0, .05, .72, .08)): tijolo('gla', (x, 0, z), (w, .56, h), M_, .02, pai=g, torto=0)
+    tijolo('glf', (0, .25, .78), (.66, .05, 1.46), emissao('#FFF3C4', .85), .004, pai=g, torto=0, cortes=0); [tijolo('glp', (0, .02, z), (.64, .46, .022), massa('#DDF3FA', digital=0, brilho=.8), .004, pai=g, torto=0, cortes=0) for z in (.42, .78, 1.12)]
+    sache((-.16, -.05, 1.14), .85, pai=g); sache((.14, -.02, 1.14), .85, pai=g); bolha('glq', [((-.14, 0, .85), (.13, .11, .06)), ((-.10, 0, .88), (.09, .10, .06))], massa('#F9C92E'), .010, 4, g); prato('gll', (.16, 0, .90), .070, .22, massa('#FFFFFF', digital=0), g, chanfro=.012); prato('glt', (.16, 0, 1.025), .040, .035, massa('#2D7FC1', digital=0), g); bolha('glx', [((-.14, -.02, .50), (.10, -.02, .50), .065, .045), ((.14, -.02, .50), (.22, -.02, .50), .015, .055)], massa('#5B9BD5', brilho=.8), .009, 5, g); bola('gly', (-.12, -.080, .515), .014, massa(TINTA, digital=0), g, seg=10); [bola('glo', (x, 0, .16), (.085, .085, .085), massa(c), g) for x, c in ((-.18, '#E0243C'), (.0, '#7CC75B'), (.18, '#F28C28'))]
+    P = vazio('glporta', (-.36, -.28, .78), g); tijolo('gld', (.36, -.035, 0), (.72, .07, 1.54), M_, .035, pai=P, torto=0); tijolo('glh', (.64, -.085, .10), (.035, .04, .34), inox(), .012, pai=P, cortes=0); [bola('ima', (x, -.075, z), (.034, .016, .034), massa(c, digital=0), P, seg=12) for x, z, c in ((.20, .50, '#F4B92E'), (.32, .38, '#7CC75B'), (.18, -.10, '#2D7FC1'))]; return g, P
+def presente(loc=(0, 0, 0), e=1.0, pai=None):
+    """Caixa de presente aberta com laço na tampa. Devolve (vazio, tampa)."""
+    g = vazio('presente', loc, pai, esc=e); m, f = massa('#5B9BD5'), massa('#F4B92E', digital=0, brilho=.7)
+    for x, y, w, p in ((0, -.20, .50, .03), (0, .20, .50, .03), (-.235, 0, .03, .42), (.235, 0, .03, .42)): tijolo('prc', (x, y, .15), (w, p, .30), m, .010, pai=g, torto=0)
+    tijolo('prf', (0, 0, .02), (.48, .40, .03), m, .006, pai=g, torto=0); tijolo('prx', (0, -.222, .15), (.08, .012, .30), f, .004, pai=g, torto=0, cortes=0); T_ = vazio('prtampa', (0, 0, .33), g); tijolo('prt', (0, 0, .02), (.56, .48, .07), m, .016, pai=T_, torto=0); tijolo('prs', (0, 0, .058), (.08, .485, .012), f, .004, pai=T_, torto=0, cortes=0); [bolha('prl', [((s * .02, 0, .08), (s * .13, 0, .14), .022, .055)], f, .008, 3, T_, mao=0) for s in (1, -1)]; bola('prn', (0, 0, .09), .036, f, T_, seg=14); return g, T_
+def moldura_foto(loc, e=1.0, hexa='#F4B92E', fundo_='#BFE6F2', nome=None):
+    g = vazio('moldf', loc, esc=e); tijolo('mfa', (0, .01, 0), (.62, .05, .74), massa(hexa, brilho=.6), .035, pai=g); tijolo('mfb', (0, -.022, 0), (.48, .02, .60), massa(fundo_, digital=.2), .008, pai=g, torto=0)
+    if nome: placa(nome, (0, -.045, -.42), .085, .40, .13, '#FFF6E4', '#8A1E1E', pai=g)
+    return g
