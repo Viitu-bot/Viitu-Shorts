@@ -1,5 +1,7 @@
-# Revisão de português — vd072_caravela_morta — 28/12 14:16
+# Revisão de português — vd072_caravela_morta — 28/12 14:24
 
-(sem resposta: todos os modelos falharam)
+[respondido por gemini-3-flash-preview, reserva]
+OK
 
-GRAVES: ? (sem resposta utilizável do revisor)
+GRAVES: 0
+
