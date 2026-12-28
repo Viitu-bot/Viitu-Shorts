@@ -64,6 +64,12 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 1. `bv001_caramelo` (apresenta a vó, o Juninho e o Biscoito): **no ar em 27/12**. YouTube CNYWrAe8ixA às 13h22 (o dono ia programar e postou na hora; ficou) · Facebook reel 1798969591170829 · TikTok: à mão, falta confirmar. Medir em 03/01.
 2. `bv002_gato_agua` (estreia do Petisco): terça 29/12 às 11h. Facebook já agendado; YouTube programado pelo dono (disse "programei" em 27/12); TikTok à mão.
 3. `bv003_lagartixa` (estreia da Jurema): pronto em 27/12 (136 s, som 10/10). Dono mandou programar em 27/12 à noite: quinta 31/12 às 11h. Rascunho do Facebook no vidIQ: postId 8cac262c-2a92-4778-af2f-742e15914774 agendado para 31/12 11h. YouTube e TikTok à mão. A mão dela tinha buracos entre os dedos; consertado em `cinema3d/pecas_lagartixa.py` (`dedos`), refeito em 38 cenas. Lição: olhar mão e pé em tamanho cheio ANTES de desenhar tudo.
+4. `bv004_coelho` (o coelho que rói tudo): pronto e entregue em 28/12 (120,7 s, som 10/10). Espera o "pode" para sábado 02/01 às 11h.
+5. `bv005_galinha` (a galinha que come ovo): segunda 04/01. Desenhando na noite de 28/12.
+6. `bv006_peixe` (o aquário limpo demais): quarta 06/01. Cenas conferidas, na fila do desenho.
+7. `bv007_beija_flor` (o beija-flor que amanheceu duro): sexta 08/01. Cenas conferidas, na fila do desenho.
+8. `bv008_gato_relatorio` (o caderninho do Petisco): domingo 10/01. Cenas em conferência.
+9. `bv009_hamster` (o hamster que fugiu de novo, estreia do Farofa): terça 12/01. Cenas em conferência.
 
 ## Estreia: primeiras 9 horas (dono 27/12 à noite, medido 28/12 01:11 UTC)
 - Biscoito: YouTube 0 a 1 view (API), TikTok e Facebook "190 e poucas" (dono). Público, processado, abre como Short: nada bloqueado que a API mostre.
