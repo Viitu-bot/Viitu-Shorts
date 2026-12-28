@@ -5,9 +5,9 @@ Sujeito: o caça pousando no porta-aviões (filme da Marinha dos EUA, domínio p
 ## ✅ TEXTO FINAL PARA A VOZ
 Pra parar no navio, esse caça pisa fundo.
 Chega a duzentos e quarenta, com cem metros pra parar.
-Um cabo de aço agarra ele pelo rabo.
-Ele acelera porque o gancho pode errar o cabo.
-Só que perder o cabo é voar de novo ou cair no mar.
+Quem freia é um cabo de aço, que pega ele pelo rabo.
+Ele acelera no toque, porque o gancho pode errar.
+Só que errou o cabo, é voar de novo ou cair no mar.
 Motor no talo é o plano B.
 E você, confiava no cabo ou no motor? Comenta aí, porque
 
@@ -24,13 +24,13 @@ E você, confiava no cabo ou no motor? Comenta aí, porque
 
 ## Partes
 [GANCHO] Pra parar no navio, esse caça pisa fundo.
-[INÍCIO] Chega a duzentos e quarenta, com cem metros pra parar. Um cabo de aço agarra ele pelo rabo.
-[MEIO] Ele acelera porque o gancho pode errar o cabo. Só que perder o cabo é voar de novo ou cair no mar. Motor no talo é o plano B.
+[INÍCIO] Chega a duzentos e quarenta, com cem metros pra parar. Quem freia é um cabo de aço, que pega ele pelo rabo.
+[MEIO] Ele acelera no toque, porque o gancho pode errar. Só que errou o cabo, é voar de novo ou cair no mar. Motor no talo é o plano B.
 [CTA] E você, confiava no cabo ou no motor? Comenta aí, porque  (cta_tipo "pergunta")
 [FINAL] (loop → «…porque pra parar no navio, esse caça pisa fundo.»)
 
 ## Marcações
-- Frase de boteco: "Um cabo de aço agarra ele pelo rabo."
+- Frase de boteco: "Quem freia é um cabo de aço, que pega ele pelo rabo."
 - Quem recebe: o amigo que freia em cima da hora e diz que estava no controle.
 - impacto_em: "Só que" · destaques: navio, fundo, duzentos, cabo, rabo, acelera, errar, mar, talo
 
