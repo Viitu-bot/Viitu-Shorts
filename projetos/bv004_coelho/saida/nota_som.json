@@ -1,6 +1,6 @@
 {
  "arquivo": "projetos/bv004_coelho/saida/bv004_coelho_ar.wav",
- "nota": 8.0,
+ "nota": 10.0,
  "liberado": true,
  "itens": [
   {
@@ -17,8 +17,8 @@
   },
   {
    "item": "música no celular",
-   "valor": "-18 dB contra a voz (bom: -16 a -9)",
-   "ok": false,
+   "valor": "-15 dB contra a voz (bom: -16 a -9)",
+   "ok": true,
    "obrigatorio": false
   },
   {

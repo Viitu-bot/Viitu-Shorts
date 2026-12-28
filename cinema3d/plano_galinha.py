@@ -44,7 +44,7 @@ sons = []
 for c, t, a, db in S: pk, au = mede(a); at = N(c, t) - (0 if any(k in a for k in LONGO) else au); sons.append(['biblioteca_sfx/' + a, round(max(0, at), 3), round(float(db - pk), 1)])
 M = 'assets/musica/'; up = M + 'upbeat_brincalhao.mp3'; SUMIU, SALVO = INI['41'], INI['47']      # a música brincalhona some quando some o ovo da madrugada, o mistério fica até a cara da cobra e ela volta com o Biscoito
 P = dict(fade_fim=.03, planos=[[c, (q[i + 1] - q[i]) / 12] for i, (c, _) in enumerate(C)], max_som=2.2, sons=sons,
-         musica=[[up, 0, SUMIU + .1, 0, 4.0, 0, .15], [M + 'misterio_sombrio.mp3', SUMIU + .3, SALVO + .05, 1, 1.0, .4, .15], [up, SALVO, FIM, 28.125 - (FIM - SALVO) % 28.125, 4.0, .05, .0]],
+         musica=[[up, 0, SUMIU + .1, 0, 5.0, 0, .15], [M + 'misterio_sombrio.mp3', SUMIU + .3, SALVO + .05, 1, 2.0, .4, .15], [up, SALVO, FIM, 28.125 - (FIM - SALVO) % 28.125, 5.0, .05, .0]],
          zoom_padrao=[1.0, 1.045], zoom={'55': [1, 1], '01': [1, 1.07], **{k: [1, 1.02] for k in ('06', '12', '18', '24', '30', '35', '38', '51')}, '11': [1, 1.09], '36': [1, 1.10], '44': [1, 1.08], '46': [1, 1.09], '53': [1, 1.10]},
          tremor=[[N(c, t), a] for c, t, a in (('14', .64, 6), ('23', .70, 4), ('23', 1.16, 5), ('28', .42, 5), ('28', .90, 5), ('28', 1.38, 5), ('30', .24, 5), ('32', 1.70, 7), ('40', 1.12, 4), ('46', .02, 11), ('51', .24, 6))], flash=[])
 if __name__ == '__main__': (RAIZ / 'projetos/bv005_galinha/plano.json').write_text(json.dumps(P, ensure_ascii=False, indent=1)); print(len(P['planos']), 'cenas', len(sons), 'sons', sum(d for _, d in P['planos']), 'imagens', sum(round(d * 12) for _, d in P['planos']))

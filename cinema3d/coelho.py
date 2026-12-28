@@ -477,8 +477,8 @@ def c44():
 # ---------- 86 a 107 s: a virada (o perigo era ele quieto) ----------
 def _itens(k0, tempos):
     dia(None); I = []
-    g = vazio('it0', (0, .10, 1.62)); carregador((-.30, 0, .02), (0, 0, 90), 1.35, g); cabo([(-.30, 0, -.10), (-.10, -.02, -.20), (.10, 0, .10), (.34, 0, -.08), (.50, 0, .06)], .028, g); I.append(g); g = vazio('it1', (0, .10, 1.06), rot=(62, 0, 0)); tp = tapete((0, 0, 0)); tp.parent = g; I.append(g); g = vazio('it2', (0, .15, .06)); cd, _ = cadeira((0, 0, 0), (0, 0, -20), e=.72); cd.parent = g; T = coelho((0, -.02, .36), -10, e=.86, palp=1, pai=g); I.append(g)
-    TQ = [tique((.62, -.25, z_), .95) for z_ in (1.62, 1.10, .50)]; C = Cam((0, (0, -5.0, 1.30), (0, 0, 1.06), 62, (0, 0, 1.0)))
+    g = vazio('it0', (0, .10, 1.98)); carregador((-.30, 0, .02), (0, 0, 90), 1.35, g); cabo([(-.30, 0, -.10), (-.10, -.02, -.20), (.10, 0, .10), (.34, 0, -.08), (.50, 0, .06)], .028, g); I.append(g); g = vazio('it1', (0, .30, 1.50), rot=(62, 0, 0)); tp = tapete((0, 0, 0)); tp.parent = g; tp.scale = tuple(.74 * k for k in tp.scale); I.append(g); g = vazio('it2', (0, -.20, .06)); cd, _ = cadeira((0, 0, 0), (0, 0, -20), e=.72); cd.parent = g; T = coelho((0, -.02, .36), -10, e=.86, palp=1, pai=g); I.append(g)
+    TQ = [tique((.62, -.25, z_), .95) for z_ in (1.98, 1.50, .56)]; C = Cam((0, (0, -5.0, 1.30), (0, 0, 1.06), 62, (0, 0, 1.0)))
     def pose(t):
         C(t); cab(T, 0, 8 * SEN(t * 5), 0); rosto(T, 0, 0, .97); orelha(T, 0, 5 * SEN(t * 5))
         for i, (g, q) in enumerate(zip(I, TQ)): a = (-.08, .90, 1.80)[i]; esconde(g, t < a); s = 1 if t > a + .3 else max(.001, cai(t, a, .26)); a = tempos[i] - .10; g.scale = (s,) * 3; pinga(q, t, a, .95)
@@ -505,7 +505,7 @@ def c48():
 
 @cena('49', 91.74)
 def c49():
-    dia(None); tg = vazio('tgf', (0, -.05, .02)); prato('tgb', (0, 0, .16), .50, .30, massa('#E8506A', digital=.2, brilho=.6), tg, r2=.60, chanfro=.03); f = feno((0, 0, .26), .56, .52, 70, 1.0, tg); letras('ALICATE', (0, -.575, .17), .17, massa('#FFFFFF', digital=0), FONTE, (100, 0, 0), .010, tg); ms = mariposa((.2, -.3, 1.2), .8); C = Cam((0, (0, -3.9, 1.05), (0, 0, .56), 62, (0, -.4, .5)))
+    dia(None); tg = vazio('tgf', (0, -.05, .02)); prato('tgb', (0, 0, .16), .50, .30, massa('#E8506A', digital=.2, brilho=.6), tg, r2=.60, chanfro=.03); f = feno((0, 0, .26), .56, .52, 70, 1.0, tg); letras('ALICATE', (0, -.575, .17), .17, massa('#FFFFFF', digital=0), FONTE, (100, 0, 0), .010, tg); ms = mariposa((.2, -.3, 1.2), .8); C = Cam((0, (0, -3.9, .95), (0, 0, .30), 62, (0, -.4, .5)))
     def pose(t): C(t); ms['raiz'].location = (.34 * SEN(t * 5), -.35, 1.16 + .08 * SEN(t * 9)); ms['raiz'].rotation_euler = (R(60), 0, R(20 * SEN(t * 5))); bate(ms, t)
     return pose
 
