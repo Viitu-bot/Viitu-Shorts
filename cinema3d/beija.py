@@ -511,7 +511,7 @@ def c47():
 @cena('48', 81.44)
 def c48():
     """Noite gelada: gorro, bafo, tremedeira no galho."""
-    mato(True); galho((0, -.20, .70), 2.0, semente=6); e = 1.85; T = beija(pouso(0, -.22, .70, e), 0, e=e, palp=.24, pes=True); pousa_b(T, .8); gr = gorro(T['cabeca'], 1.20); gr.location = (0, .02, .105); Bf = bafo(4); N_ = particulas(18, [massa('#FFFFFF', digital=0)], .014, ((-1, 1), (-1.2, .3), (0, 1)), 7); tm = placa('5°', (.52, -.45, 1.90), .20, .44, .30, '#DDEFFF', '#2D7FC1'); area((.4, -3.0, 1.9), (0, .2, 1.1), 1.5, 26, '#ffcf9e'); C = Cam((0, (0, -4.8, 1.42), (0, 0, 1.24), 62, (0, -.4, 1.2)))
+    mato(True); galho((0, -.20, .70), 2.0, semente=6); e = 1.85; T = beija(pouso(0, -.22, .70, e), 0, e=e, palp=.24, pes=True); pousa_b(T, .8); gr = gorro(T['cabeca'], 1.20); gr.location = (0, .02, .105); Bf = bafo(4); N_ = particulas(18, [massa('#FFFFFF', digital=0)], .014, ((-1, 1), (-1.2, .3), (0, 1)), 7); tm = placa('5°', (-.46, -.45, 1.96), .20, .44, .30, '#DDEFFF', '#2D7FC1'); area((.4, -3.0, 1.9), (0, .2, 1.1), 1.5, 26, '#ffcf9e'); C = Cam((0, (0, -4.8, 1.42), (0, 0, 1.24), 62, (0, -.4, 1.2)))
     def pose(t): C(t); T['raiz'].location.x = .008 * SEN(t * 70); mao_j(T, -1, -58, -18, 80); mao_j(T, 1, -58, 18, -80); cab(T, 4, 3 * SEN(t * 40), 0); rosto(T, .3 * SEN(t * 2), .1, pisca(t, (.6, 1.3), .24) + .2 * vai(t, .9, 1.6, 0, 1)); sobr_j(T, (.3, .3), (-18, 18)); sai_bafo(Bf, t + 3, .16, -.85, 1.52, .8, .38); surge(tm, t, .18, .24); [setattr(o, 'location', (x + .06 * SEN(t * 3 + f * 9), y, 2.6 - ((t * .35 + z) % 1) * 2.7)) for o, x, y, z, f in N_]
     return pose
 
@@ -527,8 +527,8 @@ def c49():
 @cena('50', 85.16)
 def c50():
     """Duro (bate no galho e nem treme), frio (gelo), olho fechado (de pertinho)."""
-    mato(frio=True); galho((0, -.25, .60), 2.0, semente=2); e = 2.0; T = beija(pouso(0, -.25, .60, e), 0, cor_='frio', e=e, palp=1.0, pes=True); gelado(T, 11); pousa_b(T); Bf = bafo(3); BR_ = [brilhinho((x, -.8, z), .1) for x, z in ((.34, 1.72), (-.36, 1.44))]; C = Cam((0, (0, -4.8, 1.40), (0, 0, 1.18), 62, (0, -.4, 1.2)), (.62, (0, -3.6, 1.40), (0, 0, 1.32), 62, (0, -.6, 1.4)), (1.16, (.10, -2.7, 1.52), (.10, 0, 1.45), 62, (0, -.6, 1.5)))
-    def pose(t): C(t); T['tronco'].rotation_euler = (0, R(8 * SEN(t * 26) * M.exp(-t * 7)), 0); sai_bafo(Bf, t + 5, .10, -.95, 1.30); cintila(BR_, t, 1.6, .12)
+    mato(frio=True); galho((0, -.25, .60), 2.0, semente=2); e = 2.0; T = beija(pouso(0, -.25, .60, e), 0, cor_='frio', e=e, palp=1.0, pes=True); gelado(T, 11); pousa_b(T); BR_ = [brilhinho((x, -.8, z), .1) for x, z in ((.34, 1.72), (-.36, 1.44))]; C = Cam((0, (0, -4.8, 1.40), (0, 0, 1.18), 62, (0, -.4, 1.2)), (.62, (0, -3.6, 1.40), (0, 0, 1.32), 62, (0, -.6, 1.4)), (1.16, (.10, -2.7, 1.52), (.10, 0, 1.45), 62, (0, -.6, 1.5)))
+    def pose(t): C(t); T['tronco'].rotation_euler = (0, R(8 * SEN(t * 26) * M.exp(-t * 7)), 0); cintila(BR_, t, 1.6, .12)
     return pose
 
 
@@ -639,7 +639,7 @@ def c62():
 @cena('63', 108.64)
 def c63():
     """Até meia hora: o relógio corre, ele no meio do caminho."""
-    mato(frio=True); T = beija((-.30, -.22, .96), 8, e=1.60, palp=.62, pes=True); galho((-.2, -.20, .50), 1.8, semente=2); pousa_b(T, .7); rl, PH, PM, FQ = relogio_parede((.40, -.40, 1.66), .62); [esconde(o) for o in FQ]; N_ = letras('30 MIN', (.36, -.55, 1.14), .195, massa('#E0243C', digital=0), FONTE, (86, 0, 0), .02); C = Cam((0, (0, -4.8, 1.42), (0, 0, 1.18), 62, (0, -.4, 1.1)))
+    mato(frio=True); T = beija((-.30, -.22, .96), 8, e=1.60, palp=.62, pes=True); galho((-.2, -.20, .50), 1.8, semente=2); pousa_b(T, .7); rl, PH, PM, FQ = relogio_parede((.35, -.40, 1.66), .62); [esconde(o) for o in FQ]; N_ = letras('30 MIN', (.31, -.55, 1.14), .195, massa('#E0243C', digital=0), FONTE, (86, 0, 0), .02); C = Cam((0, (0, -4.8, 1.42), (0, 0, 1.18), 62, (0, -.4, 1.1)))
     def pose(t): C(t); PM.rotation_euler = (0, R(180 * vai(t, .05, 1.1, 0, 1)), 0); surge(N_, t, .62, .24); T['raiz'].location.x = -.30 + .008 * SEN(t * 70); rosto(T, 0, .3, .62 - .16 * vai(t, .2, 1.2, 0, 1)); T['tronco'].rotation_euler = (0, R(2 * SEN(t * 64)), 0)
     return pose
 
@@ -666,7 +666,7 @@ def seta_b(loc, e=1.0, rot=0):
 @cena('66', 113.70)
 def c66():
     """Lugar morno e quieto: a caixinha de cobertor e a vó pedindo silêncio."""
-    dia((.62, 2.34)); mesona(-.30, .56, 2.0); X = caixinha((.34, -.38, .58), 1.25, furos=True, tampa_=True); mt = bolha('mant', [((.34, -.20, .72), (.46, .26, .12)), ((.34, -.34, .86), (.40, .22, .06))], massa('#F28A1C', digital=.5), .018, 5, None, mao=.012); v = vo((-.36, .20, .02), 14, (0, 0), (0, 0, 0), {1: [(.32, -.18, .98), (.22, -.34, 1.10), (.05, -.36, 1.26)], -1: CINT[-1]}, 'reta'); L = letras('PSIU...', (-.30, -.45, 1.94), .230, massa('#FFFFFF', digital=0), FONTE, (86, 0, 0), .025); Z = zzz((0, 0, 0), 2, .12); C = Cam((0, (0, -4.8, 1.45), (0, 0, 1.16), 60, (0, -.2, 1.0)))
+    dia((.62, 2.34)); mesona(-.30, .56, 2.0); X = caixinha((.34, -.38, .58), 1.25, furos=True, tampa_=True); mt = bolha('mant', [((.34, -.20, .72), (.46, .26, .12)), ((.34, -.34, .86), (.40, .22, .06))], massa('#F28A1C', digital=.5), .018, 5, None, mao=.012); v = vo((-.36, .20, .02), 14, (0, 0), (0, 0, 0), {1: [(.36, -.16, .70), (.27, -.32, .80), (.10, -.35, .90)], -1: CINT[-1]}, 'reta'); rolinho('dedo', [(.055, -.365, .915), (.030, -.350, .970), (.028, -.335, 1.030)], .017, massa(PELE_VO, sss=.2), v['raiz'], raios=[1.1, 1, .9]); L = letras('PSIU...', (-.30, -.45, 1.94), .230, massa('#E0243C', digital=0), FONTE, (86, 0, 0), .025); Z = zzz((0, 0, 0), 2, .12); C = Cam((0, (0, -4.8, 1.45), (0, 0, 1.16), 60, (0, -.2, 1.0)))
     def pose(t): C(t); surge(L, t, .30, .24); cab(v, 0, 5 * SEN(t * 5), 0); rosto(v, 0, 0, pisca(t, (.8,), .30)); sobe_z(Z, t, (.40, -.5, 1.00), .6, .4)
     return pose
 

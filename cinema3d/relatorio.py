@@ -536,8 +536,8 @@ def c50():
 @cena('51', 83.60)
 def c51():
     """A vó ri de sacudir."""
-    dia((-.62, 2.36)); v = vo((0, .05, .02), 0, (0, .2), (-10, 0, 0), CINT, 'feliz'); v['raiz'].scale = (1.25,) * 3; bcv = bola('bcv', (0, -.230, -.128), (.062, .030, .040), massa('#7A1F2B', digital=0), v['cabeca'], seg=22); [setattr(o, 'hide_render', True) for o in v['cabeca'].children if o.name.startswith('bocav')]; C = Cam((0, (0, -4.7, 1.45), (0, 0, 1.20), 60, (0, -.1, 1.2)))
-    def pose(t): C(t); f = SEN(t * 26); v['raiz'].location.z = .02 + .02 * abs(f); cab(v, -12 + 3 * f, 0, 5 * SEN(t * 9)); rosto(v, 0, 0, .90); bcv.scale = (.062, .030, .036 + .010 * f)
+    dia((-.62, 2.36)); v = vo((0, .05, .02), 0, (0, .2), (-10, 0, 0), CINT, 'aberta'); v['raiz'].scale = (1.25,) * 3; C = Cam((0, (0, -4.7, 1.45), (0, 0, 1.20), 60, (0, -.1, 1.2)))
+    def pose(t): C(t); f = SEN(t * 26); v['raiz'].location.z = .02 + .02 * abs(f); cab(v, -12 + 3 * f, 0, 5 * SEN(t * 9)); rosto(v, 0, 0, .90)
     return pose
 
 

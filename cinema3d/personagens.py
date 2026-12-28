@@ -276,8 +276,9 @@ def vo(loc=(0, 0, 0), vira=0, mira=(0, 0), cabeca=(0, 0, 0), pose='cintura', boc
     rolinho('ponte', [(-.022, -.238, .036), (0, -.246, .044), (.022, -.238, .036)], .0105, AR, h)
     bolha('narizv', [((0, -.235, -.045), (.041, .046, .036)), ((0, -.205, .0), (.022, .03, .05))], PELE, .007, 6, h)
     bv = {'reta': [(-.06, -.222, -.128), (-.02, -.238, -.12), (.02, -.238, -.12), (.06, -.222, -.128)], 'feliz': [(-.085, -.200, -.098), (-.040, -.234, -.136), (.040, -.234, -.136), (.085, -.200, -.098)],
-          'torta': [(-.06, -.222, -.135), (-.02, -.238, -.125), (.03, -.236, -.115), (.075, -.21, -.1)]}[boca]
-    rolinho('bocav', bv, .0115, massa('#B8344A', digital=0, brilho=.6), h, raios=[.7, 1.1, 1.1, .7])
+          'torta': [(-.06, -.222, -.135), (-.02, -.238, -.125), (.03, -.236, -.115), (.075, -.21, -.1)], 'aberta': [(math.cos(k) * .054, -.232 + .012 * abs(math.cos(k)), -.134 + math.sin(k) * .040) for k in [j * math.tau / 14 for j in range(14)]]}[boca]
+    if boca == 'aberta': bola('bocaa', (0, -.222, -.134), (.050, .026, .037), massa('#5A1420', digital=0), h, seg=22); bola('bocal', (0, -.236, -.154), (.030, .014, .014), massa('#EE6E80', digital=0, brilho=.6), h, seg=16); rolinho('bocav', bv, .0105, massa('#B8344A', digital=0, brilho=.6), h, fechado=True)
+    else: rolinho('bocav', bv, .0115, massa('#B8344A', digital=0, brilho=.6), h, raios=[.7, 1.1, 1.1, .7])
     # cabelo escuro mecha por mecha: puxado para trás, ondulado até o queixo, ponta virada; as da frente nascem brancas
     cb = [((0, .050, .055), (.214, .188, .188)), ((0, .115, -.080), (.205, .110, .150))] + [((s * .205, .045, .080), (s * .222, .045, -.130), .055, .050) for s in (1, -1)]
     rolinho('risca', [(0, -.120, .196), (0, -.060, .236), (0, .02, .246), (0, .10, .225)], .022, massa('#D9D0CB', digital=0), h)
