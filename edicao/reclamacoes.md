@@ -225,3 +225,11 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Fim não emendava no começo** ("o frame final não é exatamente o mesmo do inicial… não tem um ligamento fluido"): terminava na cozinha e começava no quintal, de outro ângulo. Conferência que faltou: colocar o ÚLTIMO e o PRIMEIRO quadro lado a lado antes de entregar. Regra em `dados/canal_novo/personagens.md` (Emenda).
 - **Detalhe que ninguém entende** (dente torto que parecia baba): marca de personagem tem que ser lida no celular em 1 s; se precisa explicar, sai.
 - **Personagem genérico** (Juninho): todo personagem passa pelos 3 pilares (atrai, fica, espalha) antes de ir para a cena.
+
+## #56 — 29/12 (dono, teste do desenho 3D): "quando aparece escrito cachorro sushi… ele ficaria na parte onde não daria para ler… por conta da descrição, nome do canal"
+- **No mais:** gostou da arte, da animação e dos sons.
+- **Causa:** o letreiro 3D nasceu no pé da tela (abaixo de 1400 de 1920). A trava da área livre só existia para as placas do Viitu, não para letra dentro da cena 3D.
+- **Feito:** letreiro em cima do cachorro, hashi vindo do lado para não cruzar as letras; o gravador (`dados/modelagem/teste_desenho/`) mede cada quadro e PARA se alguma letra sair da área livre (altura 110 a 1340; à direita, abaixo de 960, até 930).
+- **Erro meu:** letra no pé da tela já tinha aparecido em 25/12 (placa do vd062) e a trava só valia para os vídeos do Viitu; no teste do desenho não passei a lista de reclamações. Dono: "toda reclamação que eu fiz não é para acontecer".
+- **Trava nova:** `viitu/area_livre.py` olha o ARQUIVO PRONTO, de qualquer projeto ou teste, e barra. Está na prévia, na entrega e na regra 5 do CLAUDE.md. Na estreia achou o botão "SE INSCREVE/COMENTA" encostado na faixa do nome do canal: subiu.
+- **Regra para não repetir:** toda letra que faz parte da cena (letreiro 3D, placa, quadrinho) se confere com a tela do YouTube simulada por cima antes de mostrar.

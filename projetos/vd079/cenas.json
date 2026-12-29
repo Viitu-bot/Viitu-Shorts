@@ -1,0 +1,495 @@
+{
+ "formato": "cena_real",
+ "fonte_viral": {
+  "link": "https://www.tiktok.com/@mr.demo.nyc/video/7703203994696535327",
+  "views": 3800000
+ },
+ "impacto_em": [
+  "Mas subir"
+ ],
+ "destaques": [
+  "telhado",
+  "escavadeira",
+  "toneladas",
+  "vigas",
+  "patinar",
+  "braço",
+  "engancha",
+  "puxa",
+  "rolante"
+ ],
+ "musica": "jogo_antigo/animado_humor/polka_pixel_kevin_macleod.mp3",
+ "cta": {
+  "em": "Comenta",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "video_anterior": "vd078",
+ "sujeito": {
+  "nome": "o operador de demolição Mr. Demo (@mr.demo.nyc)",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos virais crus do TikTok do próprio autor (crédito na descrição)",
+ "bruto_livre": [
+  "tel_ext.mp4",
+  "tel_lado.mp4",
+  "tel_pov.mp4",
+  "tel_fim.mp4",
+  "conv_pov.mp4",
+  "conv_ext.mp4",
+  "rol_pov.mp4",
+  "rol_ext.mp4"
+ ],
+ "sem_3d": "formato cena_real (repaginada, dono 29/12): só imagem real",
+ "revisao_pt_ok": "revisor de português (Gemini) 29/12: 0 graves",
+ "creditos_descricao": "Imagens (TikTok): @mr.demo.nyc. Música: Pixel Peeker Polka – faster, Kevin MacLeod (incompetech.com, CC BY 4.0). Sons: ElevenLabs. Fatos: ficha técnica e manual da Takeuchi (TB216, TB014/TB016).",
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"
+ },
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [],
+ "som_v2": {
+  "musica_alvo_db": -11,
+  "whoosh_em": [
+   "Mas subir",
+   "Por quanto"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [],
+  "sfx_3d": [],
+  "sfx_db": 2,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ },
+ "cenas": [
+  {
+   "em": "Esse maluco",
+   "clipe": "tel_ext.mp4",
+   "inicio": 5.45,
+   "alvo": [
+    0.4,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: a escavadeira inclinada em cima das vigas, no alto do prédio (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a máquina e o operador (centro = a máquina)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "perigo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+     "db": -9,
+     "dur": 1.4,
+     "desc": "metal bridge creaking",
+     "em": "sobe",
+     "no_clipe": 6.1
+    }
+   ]
+  },
+  {
+   "em": "dirigindo",
+   "clipe": "tel_lado.mp4",
+   "inicio": 4.5,
+   "alvo": [
+    0.25,
+    0.5
+   ],
+   "zoom": [
+    1.35,
+    1.48
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "absurdo",
+   "_funcao": "REAL: de óculos escuros, dirigindo com a máquina empinada",
+   "_enquadramento": "AÇÃO: o operador e a cabine (centro = o operador)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/hidraulico_grande.mp3",
+     "db": -14,
+     "dur": 1.2,
+     "desc": "a big hydraulic piston pushing",
+     "em": "escavadeira.",
+     "no_clipe": 5.1
+    }
+   ]
+  },
+  {
+   "em": "São quase",
+   "clipe": "tel_lado.mp4",
+   "inicio": 15.3,
+   "alvo": [
+    0.42,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "respeito",
+   "_funcao": "REAL: a máquina inteira, com o braço esticado pro telhado",
+   "_enquadramento": "AÇÃO: a máquina inteira (centro = a esteira na viga)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "em cima",
+   "clipe": "conv_pov.mp4",
+   "inicio": 11.6,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: do banco do operador, só as duas vigas e o buraco",
+   "_enquadramento": "AÇÃO: as duas vigas (centro = o vão entre elas)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "perigo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+     "db": -11,
+     "dur": 1.3,
+     "desc": "metal bridge creaking",
+     "em": "duas",
+     "no_clipe": 12.1
+    }
+   ]
+  },
+  {
+   "em": "Se a",
+   "clipe": "tel_lado.mp4",
+   "inicio": 6.4,
+   "alvo": [
+    0.3,
+    0.6
+   ],
+   "zoom": [
+    1.75,
+    1.88
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: de perto, a esteira rodando em cima da viga",
+   "_enquadramento": "CLOSE: a esteira na viga (centro = a esteira)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "seta": [
+    560,
+    1090,
+    60
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_metal_brake_shoes_grinding_hard_against_a_steel_rail_w.mp3",
+     "db": -12,
+     "dur": 1.0,
+     "desc": "metal grinding screech",
+     "em": "patinar,",
+     "no_clipe": 6.9
+    }
+   ]
+  },
+  {
+   "em": "é ladeira",
+   "clipe": "conv_ext.mp4",
+   "inicio": 10.2,
+   "alvo": [
+    0.42,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "medo",
+   "_funcao": "REAL: a mesma máquina pendurada numa rampa de vigas, com o buraco embaixo",
+   "_enquadramento": "AÇÃO: a máquina na ladeira (centro = a máquina)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "perigo"
+  },
+  {
+   "em": "O truque",
+   "clipe": "tel_lado.mp4",
+   "inicio": 12.5,
+   "alvo": [
+    0.5,
+    0.28
+   ],
+   "zoom": [
+    1.3,
+    1.43
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "REAL: o braço da máquina esticado por cima da beirada",
+   "_enquadramento": "AÇÃO: o braço (centro = o braço)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/hidraulico_grande.mp3",
+     "db": -10,
+     "dur": 1.3,
+     "desc": "a big hydraulic piston pushing",
+     "em": "braço:",
+     "no_clipe": 13.0
+    }
+   ]
+  },
+  {
+   "em": "ele passa",
+   "clipe": "tel_lado.mp4",
+   "inicio": 7.9,
+   "alvo": [
+    0.6,
+    0.3
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "descoberta",
+   "_funcao": "REAL: a ponta do braço passando da beirada do telhado",
+   "_enquadramento": "AÇÃO: a ponta do braço (centro = a beirada)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "engancha",
+   "clipe": "tel_lado.mp4",
+   "inicio": 9.5,
+   "alvo": [
+    0.72,
+    0.32
+   ],
+   "zoom": [
+    1.45,
+    1.58
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "descoberta",
+   "_funcao": "REAL: a ponta dobra por cima do cano e segura no telhado",
+   "_enquadramento": "CLOSE: a ponta do braço enganchada, na ação (centro = a ponta)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "seta": [
+    820,
+    560,
+    70
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/trava_metal_solta.mp3",
+     "db": -8,
+     "dur": 0.7,
+     "desc": "a heavy metal clunk",
+     "em": "engancha",
+     "no_clipe": 9.9
+    }
+   ]
+  },
+  {
+   "em": "e puxa",
+   "clipe": "tel_fim.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.35,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: a máquina sobe puxada pelo próprio braço",
+   "_enquadramento": "AÇÃO: a máquina subindo (centro = a cabine)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/hidraulico_grande.mp3",
+     "db": -11,
+     "dur": 1.1,
+     "desc": "a big hydraulic piston pushing",
+     "em": "puxa",
+     "no_clipe": 0.3
+    }
+   ]
+  },
+  {
+   "em": "Mas subir",
+   "clipe": "tel_fim.mp4",
+   "inicio": 5.2,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: do banco, chegando no telhado",
+   "_enquadramento": "AÇÃO: o braço apoiado no telhado (centro = o telhado)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Teve dia",
+   "clipe": "rol_pov.mp4",
+   "inicio": 3.6,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: de dentro da cabine, olhando pra baixo",
+   "_enquadramento": "AÇÃO: a cabine apontada pro buraco (centro = o braço)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "perigo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "metal bridge creaking",
+     "em": "desceu",
+     "no_clipe": 4.3
+    }
+   ]
+  },
+  {
+   "em": "escada rolante.",
+   "clipe": "rol_ext.mp4",
+   "inicio": 9.2,
+   "alvo": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.75,
+    1.95
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "absurdo",
+   "_funcao": "REAL: a escavadeira descendo a escada rolante (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a máquina na escada rolante (centro = a máquina)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "contradição",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/trava_metal_solta.mp3",
+     "db": -6,
+     "dur": 0.8,
+     "desc": "a heavy metal clunk",
+     "em": "rolante.",
+     "no_clipe": 9.7
+    }
+   ]
+  },
+  {
+   "em": "Por quanto",
+   "clipe": "tel_pov.mp4",
+   "inicio": 2.4,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "CTA",
+   "_sensacao": "identificação",
+   "_funcao": "REAL: no lugar do operador, com os pés pendurados",
+   "_enquadramento": "AÇÃO: as pernas e as alavancas (centro = as alavancas)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "perigo"
+  },
+  {
+   "em": "Comenta",
+   "clipe": "tel_ext.mp4",
+   "inicio": 7.35,
+   "alvo": [
+    0.45,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: a câmera abre e mostra a altura; emenda no gancho",
+   "_enquadramento": "AÇÃO: a máquina lá no alto do prédio (centro = a máquina)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  }
+ ]
+}

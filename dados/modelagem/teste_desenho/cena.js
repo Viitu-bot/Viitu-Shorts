@@ -104,11 +104,11 @@ const sushi = grupo(); { const a = tubo(sushi, .25, .25, .62, '#fffdf6', 0, 0, 0
   for (let k = -4; k <= 4; k++) { const g = new THREE.BoxGeometry(.27, .024, .012, 14, 1, 1); g.rotateZ(.35); g.translate(0, k * .088, .054); const l = new THREE.Mesh(dobra(g), cor('#ffd6bd')); l.userData.macio = true; l.position.copy(sal.position); sushi.add(l); }
   const alga = tubo(sushi, .36, .36, .16, '#2f5d46', 0, .02, .05, 40, {aberto: true, m: {side: THREE.DoubleSide}}); alga.scale.set(.775, 1, .85); alga.userData.macio = true; }
 const taboa = grupo(casa); caixa(taboa, 1.5, .09, .82, '#d9a566', 0, .2, 0, .02); [-1, 1].forEach(s => caixa(taboa, .12, .16, .7, '#c08a4c', s * .5, .09, 0, .01)); { const g = new THREE.Mesh(new THREE.SphereGeometry(.09, 16, 12), cor('#9ccf6a')); g.scale.set(1.2, .7, 1); g.position.set(-.6, .28, .22); g.castShadow = true; taboa.add(g); [0, 1, 2, 3].forEach(k => { const f = new THREE.Mesh(new THREE.SphereGeometry(.09, 16, 10), cor('#ffb3b3')); f.scale.set(1, .16, .8); f.position.set(-.62 + k * .045, .27 + k * .012, -.2 + k * .02); f.rotation.z = .5; f.castShadow = true; taboa.add(f); }); }
-const hashi = grupo(); const [H1, H2] = [1, -1].map(k => { const g = grupo(hashi), c = grupo(g); c.rotation.z = -.42; c.rotation.x = k * .05; tubo(c, .042, .022, 2.8, '#d9483b', 0, 1.4, 0, 20); tubo(c, .0275, .0235, .3, '#fff3df', 0, .15, 0, 20); tubo(c, .046, .044, .1, '#ffc928', 0, 2.0, 0, 20); return g; });
+const TOMBO = 1.08, hashi = grupo(); const [H1, H2] = [1, -1].map(k => { const g = grupo(hashi), c = grupo(g); c.rotation.z = TOMBO; c.rotation.x = k * .05; tubo(c, .042, .022, 2.8, '#d9483b', 0, 1.4, 0, 20); tubo(c, .0275, .0235, .3, '#fff3df', 0, .15, 0, 20); tubo(c, .046, .044, .1, '#ffc928', 0, 2.0, 0, 20); return g; });
 // ---------- letreiro ----------
 const fonte = new FontLoader().parse(await new TTFLoader().loadAsync('/fontes/LilitaOne.ttf'));
 function letreiro(txt, tam) { const g = grupo(), ge = new TextGeometry(txt, {font: fonte, size: tam, depth: tam * .42, curveSegments: 6, bevelEnabled: true, bevelSize: tam * .03, bevelThickness: tam * .03, bevelSegments: 2}); ge.center(); const m = new THREE.Mesh(ge, [cor('#ffc928'), cor('#e08a12')]); m.castShadow = true; g.add(m); return g; }
-const L1 = letreiro('CACHORRO', .15), L2 = letreiro('SUSHI', .225);
+const L1 = letreiro('CACHORRO', .185), L2 = letreiro('SUSHI', .27);
 // ---------- quadrinho: por que ele guarda tanta água ----------
 const painel = document.createElement('canvas'); painel.width = 900; painel.height = 760; const pc = painel.getContext('2d'), pt = new THREE.CanvasTexture(painel); pt.colorSpace = THREE.SRGBColorSpace;
 const placa = new THREE.Mesh(new THREE.PlaneGeometry(1, 760 / 900), new THREE.MeshBasicMaterial({map: pt, transparent: true, depthTest: false, depthWrite: false, toneMapped: false})); placa.renderOrder = 9; placa.userData.semTraco = true; placa.frustumCulled = false;
@@ -146,17 +146,23 @@ window.quadro = t => {
     const tr = f * .007; olhar(.75 - .2 * t / C1 + tr * Math.sin(t * 61), 1.65 + tr * Math.sin(t * 47), 4.45 - .35 * suave(t, 0, C1), -.02, .62, 0, 34);
   } else if (B) {                                            // 2. POR QUE TANTA ÁGUA: ele senta na enchente e o quadrinho explica
     const u = t - C1; pose('sitting', 3 + u * .8); cao.position.set(.0, .03, .35); cao.rotation.y = .12; cao.updateMatrixWorld(true); torcer('head', new THREE.Vector3(0, 0, 1), .16 * Math.sin(u * 1.7));
-    olhar(.2, 1.25 + .02 * u, 4.5 - .16 * u, .0, .98, 0, 34); pintarPainel(clamp((u - .35) / 2)); const e = .9 * pula(u, .25); placa.scale.setScalar(Math.max(e, .001)); placa.visible = u > .25;
-    placa.position.set(.03, 1.6, 1.0); placa.quaternion.copy(cam.quaternion); placa.rotateZ(.03 * Math.sin(u * 2) - .02);
+    olhar(.2, 1.25 + .02 * u, 4.5 - .16 * u, .0, .98, 0, 34); pintarPainel(clamp((u - .35) / 2)); const e = .84 * pula(u, .25); placa.scale.setScalar(Math.max(e, .001)); placa.visible = u > .25;
+    placa.position.set(.03, 1.5, 1.0); placa.quaternion.copy(cam.quaternion); placa.rotateZ(.03 * Math.sin(u * 2) - .02);
   } else {                                                   // 3. CACHORRO-SUSHI: a toalha enrola, o letreiro sobe e o hashi leva
-    const u = t - C2, ent = pula(u, .0, .45), sobe = suave(u, 2.6, 3.7) * .34; pose('standing', 2 + u * .8); cao.position.set(-.02, .275 + sobe, .2); cao.rotation.y = PI / 2 - .3; taboa.position.set(0, 0, .2); taboa.rotation.y = -.12;
+    const u = t - C2, ent = pula(u, .0, .45), sobe = suave(u, 2.6, 3.7) * .15; pose('standing', 2 + u * .8); cao.position.set(-.02, .275 + sobe, .2); cao.rotation.y = PI / 2 - .3; taboa.position.set(0, 0, .2); taboa.rotation.y = -.12;
     cao.updateMatrixWorld(true); const a = pos('pelvis'), b = pos('chest'); const ex = b.clone().sub(a).normalize(); const olha = suave(u, 1.0, 1.35);
     torcer('neck_base', CIMA, -.35 * olha); torcer('head', CIMA, -.55 * olha); if (sobe > 0) ['L_shoulder', 'R_shoulder', 'L_hip', 'R_hip'].forEach((n, k) => torcer(n, new THREE.Vector3(0, 0, 1), .5 * suave(u, 2.6, 2.9) * Math.sin(u * 15 + k * 1.6)));
     sushi.position.copy(a).lerp(b, .46); sushi.position.y -= .03; const cz = new THREE.Vector3(0, 1, 0).addScaledVector(ex, -ex.y).normalize(), cx = new THREE.Vector3().crossVectors(ex, cz); sushi.quaternion.setFromRotationMatrix(m4.makeBasis(cx, ex, cz)); sushi.rotateY((1 - suave(u, 0, .6)) * 9); const infl = Math.max(.001, ent); sushi.scale.set(infl * .94, .84, infl * .98);
-    const desce = suave(u, 1.75, 2.3), fecha = suave(u, 2.25, 2.5), y0 = mix(2.2, .0, desce); hashi.position.set(sushi.position.x + .02, sushi.position.y - .06 + y0, sushi.position.z); hashi.rotation.set(0, 0, 0); H1.position.z = mix(.42, .27, fecha); H2.position.z = -mix(.42, .27, fecha);
-    const p1 = pula(u, .5, .32), p2 = pula(u, .68, .32); L1.scale.setScalar(Math.max(.001, p1)); L2.scale.setScalar(Math.max(.001, p2)); L1.position.set(.04, .40, 1.05); L2.position.set(.04, .17, 1.2); L1.rotation.set(-.12, .06, .025 * Math.sin(t * 2.1)); L2.rotation.set(-.12, .06, -.02 * Math.sin(t * 2.4));
-    olhar(.42 - .1 * u, 1.55, 5.0 - .16 * u, 0, .78, .1, 34);
+    const desce = suave(u, 1.75, 2.3), fecha = suave(u, 2.25, 2.5), y0 = mix(2.4, .0, desce); hashi.position.set(sushi.position.x + .04 - Math.sin(TOMBO) * y0, sushi.position.y - .03 + Math.cos(TOMBO) * y0, sushi.position.z); hashi.rotation.set(0, 0, 0); H1.position.z = mix(.42, .27, fecha); H2.position.z = -mix(.42, .27, fecha);
+    const p1 = pula(u, .5, .32), p2 = pula(u, .68, .32); L1.scale.setScalar(Math.max(.001, p1)); L2.scale.setScalar(Math.max(.001, p2)); const empurra = suave(u, 2.75, 3.7) * .13; L1.position.set(-.02, 1.82 + empurra, -.35); L2.position.set(-.02, 1.51 + empurra, -.3); L1.rotation.set(-.04, .06, .025 * Math.sin(t * 2.1)); L2.rotation.set(-.04, .06, -.02 * Math.sin(t * 2.4));
+    olhar(.42 - .1 * u, 1.5, 5.0 - .13 * u, .05, .86, .1, 34);
   }
+  // ÁREA LIVRE (dono 29/12: "ficaria na parte onde não daria para ler… por conta da descrição, nome do canal"):
+  // tudo que tem LETRA fica entre 130 e 1340 de altura e longe das bordas; abaixo de 960 os botões ocupam a direita (x > 930).
+  window.aviso = ''; cam.updateMatrixWorld();
+  for (const [n, o] of [['CACHORRO', L1], ['SUSHI', L2], ['quadrinho', placa]]) { if (!o.visible || o.scale.x < .9) continue; o.updateMatrixWorld(true); const b = new THREE.Box3().setFromObject(o), c = [Infinity, -Infinity, Infinity, -Infinity];
+    for (let k = 0; k < 8; k++) { v3.set(k & 1 ? b.max.x : b.min.x, k & 2 ? b.max.y : b.min.y, k & 4 ? b.max.z : b.min.z).project(cam); const x = (v3.x + 1) * 540, y = (1 - v3.y) * 960; c[0] = Math.min(c[0], x); c[1] = Math.max(c[1], x); c[2] = Math.min(c[2], y); c[3] = Math.max(c[3], y); }
+    if (c[2] < 110 || c[3] > 1340 || c[0] < 25 || c[1] > (c[3] > 960 ? 930 : 1055)) window.aviso += `${n} fora da área livre: x ${c[0] | 0}–${c[1] | 0}, y ${c[2] | 0}–${c[3] | 0}. `; }
   // gotas
   for (let k = 0; k < NG; k++) { const o = G[k], u = t - o.t0; let s = 0; if (u > 0 && A) { const x = .02 + o.o + o.v[0] * u, y = .03 + o.y + o.v[1] * u - 4.6 * u * u, z = .3 + o.v[2] * u; if (y > nv && Math.abs(x) < 3.2) s = o.s * clamp(u * 12); qq.setFromUnitVectors(CIMA, new THREE.Vector3(o.v[0], o.v[1] - 9.2 * u, o.v[2]).normalize()); m4.compose(v3.set(x, y, z), qq, new THREE.Vector3(s * .72, s * 1.45, s * .72)); } else if (B) { const u2 = (t * 1.6 + k * .137) % 1.3, w = k < 16; if (w) { s = .018; m4.compose(v3.set(-.16 + (k * .061 % .34), .62 - 1.9 * u2 * u2 * .5, .62 + (k * .043 % .2)), qq.identity(), new THREE.Vector3(s, s * 1.4, s)); if (.62 - .95 * u2 * u2 < nv) s = 0; } } if (!s) m4.makeScale(0, 0, 0); gotas.setMatrixAt(k, m4); }
   gotas.instanceMatrix.needsUpdate = true;

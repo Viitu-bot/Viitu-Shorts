@@ -10,6 +10,6 @@ const T = {js: 'text/javascript', html: 'text/html', png: 'image/png'};
   await p.goto(`http://127.0.0.1:${srv.address().port}/cena.html?ss=${ss}`); await p.waitForFunction('window.pronto', null, {timeout: 25000});
   fs.mkdirSync(saida, {recursive: true}); if (process.env.INFO) console.log(JSON.stringify(await p.evaluate('window.info')).slice(0, 1500));
   let L; if (sel.includes(':')) { const [i, n] = sel.split(':').map(Number); L = []; for (let f = i; f < 300; f += n) L.push([f / 30, String(f).padStart(4, '0')]); } else L = sel.split(',').map(t => [+t, 't' + (+t).toFixed(2)]);
-  for (const [t, n] of L) { const f = path.join(saida, n + '.jpg'); if (sel.includes(':') && fs.existsSync(f)) continue; const t0 = Date.now(); const d = await p.evaluate(t => { window.quadro(t); return document.querySelector('canvas').toDataURL('image/jpeg', .96); }, t); fs.writeFileSync(f, Buffer.from(d.split(',')[1], 'base64')); if (!sel.includes(':')) console.log(n, Date.now() - t0, 'ms'); }
+  for (const [t, n] of L) { const f = path.join(saida, n + '.jpg'); if (sel.includes(':') && fs.existsSync(f)) continue; const t0 = Date.now(); const d = await p.evaluate(t => { window.quadro(t); return document.querySelector('canvas').toDataURL('image/jpeg', .96); }, t); const av = await p.evaluate('window.aviso'); if (av) { console.log('❌', n, av); if (sel.includes(':')) process.exit(1); } fs.writeFileSync(f, Buffer.from(d.split(',')[1], 'base64')); if (!sel.includes(':')) console.log(n, Date.now() - t0, 'ms'); }
   await b.close(); srv.close();
 })();

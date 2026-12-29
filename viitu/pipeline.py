@@ -57,6 +57,8 @@ def previa(p: str) -> None:
     if r not in ("", "[]"):
         print("⛔ PAROU em: faixa preta na tela.")
         sys.exit(1)
+    _rodar("7b/7 ÁREA LIVRE (letra embaixo do nome do canal ou dos botões)",
+           [PY, "-c", f"import sys; from pathlib import Path; from viitu.area_livre import do_projeto; sys.exit(not do_projeto('{p}', Path('projetos/{p}/saida/previa.mp4')))"])
     print("\n✅ PRÉVIA PRONTA. Antes do render, o Claude OLHA:")
     print(f"   projetos/{p}/saida/decupagem.jpg")
     for f in sorted((pasta / "saida" / "partes").glob("*.jpg")):

@@ -1,0 +1,1 @@
+detector_texto.onnx: acha ONDE tem letra num quadro (não lê o que está escrito). PP-OCRv3 det, PaddleOCR, licença Apache 2.0 (https://github.com/PaddlePaddle/PaddleOCR), tirado do pacote rapidocr-onnxruntime 1.2.3. Usado por viitu/area_livre.py.

@@ -918,6 +918,15 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
     destaques = {_norm(x) for x in cfg.get("destaques", [])}
 
     def y_legenda(f: int) -> int:
+        """Na hora do botão (SE INSCREVE/COMENTA) a legenda de baixo sobe, para os dois caberem acima do nome do canal (#56)."""
+        y, c = _y_legenda(f), cfg.get("cta")
+        if isinstance(c, dict) and c.get("em") and y > 1080:
+            c0 = palavras[achar_palavra(palavras, c["em"], 0)]["inicio"] * FPS
+            if c0 - 8 <= f <= c0 + 75:
+                return 1080
+        return y
+
+    def _y_legenda(f: int) -> int:
         """Legenda longe do ponto de atenção: sujeito na metade de cima → legenda embaixo."""
         seg = next((g for g in segs if g["f0"] <= f < g["f1"]), segs[-1])
         if seg.get("legenda_y"):                 # override da cena (vd046: a legenda cobria a placa do painel)
@@ -945,7 +954,7 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
         "marcas": [{"f0": s["f0"] + int(s["marca_auto"].get("atraso", 0.15) * FPS), "cena_f0": s["f0"], "f1": s["f1"],
                     "pos": s["_marca_pos"], "tipo": "circulo"} for s in segs if s.get("_marca_pos")]
                   + [{"f0": s["f0"] + int(s.get("seta_auto", {}).get("atraso", 0.0) * FPS), "cena_f0": s["f0"], "f1": s["f1"],
-                      "pos": s["_seta_pos"], "tipo": "seta"} for s in segs if s.get("_seta_pos")],
+                      "pos": s["_seta_pos"], "tipo": "seta", **({"ang": s["seta_ang"]} if s.get("seta_ang") else {})} for s in segs if s.get("_seta_pos")],
         "cortes": [s["f0"] for s in segs[1:]],
         "tremidas": [],
         "impactos": [round(palavras[achar_palavra(palavras, t, 0)]["inicio"] * FPS)

@@ -72,7 +72,7 @@ const CorteCamera: React.FC<{cortes?: {f: number; zoom: number; foco: number[]}[
 };
 
 export type Palavra = {texto: string; f0: number; f1: number; destaque: boolean; y: number};
-export type Marca = {f0: number; f1: number; cena_f0: number; pos: [number, number, number][]; tipo?: 'circulo' | 'seta'};
+export type Marca = {f0: number; f1: number; cena_f0: number; pos: [number, number, number][]; tipo?: 'circulo' | 'seta'; ang?: number};
 export type Plano = {
   fps: number; duracao_frames: number; palavras: Palavra[]; marcas: Marca[];
   cortes: number[]; impactos: number[]; tremidas?: number[]; duck?: number[]; duck_fx?: number[]; duck_assado?: boolean; foley?: {f0: number; f1: number; som: string; vol: number}[]; foley_mix?: boolean;
@@ -120,8 +120,9 @@ const SetaMarca: React.FC<{marca: Marca}> = ({marca}) => {
   const i = Math.min(Math.max(frame - marca.cena_f0, 0), marca.pos.length - 1);
   const [x, y, r] = marca.pos[i];
   // a seta vem da diagonal de cima/esquerda (ou direita, se o alvo estiver à esquerda)
-  const lado = x < 420 ? 1 : -1;
-  const ang = lado === -1 ? 225 : 315;                   // graus: aponta para baixo, na direção do alvo
+  // 225 = vem do alto à direita; 315 = do alto à esquerda; "seta_ang" na cena escolhe outro lado (135 = de baixo, à direita).
+  // vd078 (29/12): estava trocado e a seta de um alvo à esquerda nascia fora da tela.
+  const ang = marca.ang ?? (x < 420 ? 225 : 315);
   const entra = spring({frame: local, fps, config: {damping: 13, stiffness: 160}});
   const cutuca = local > 10 ? Math.sin(((local - 10) / fps) * Math.PI * 4) * 12 : 0;
   const dist = r + 12 + interpolate(entra, [0, 1], [260, 0]) + Math.abs(cutuca);   // ponta na BORDA do alvo (dono 24/11, vd016)
@@ -317,7 +318,7 @@ const BotaoInscrever: React.FC<{texto: string}> = ({texto}) => {
   const clique = frame >= 14 && frame < 20 ? 0.92 : 1;
   const inscrito = frame >= 17;
   return (
-    <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', paddingTop: 1330}}>
+    <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', paddingTop: 1235}}>{/* termina em ~1390: acima do nome do canal (#56) */}
       <div style={{
         transform: `scale(${interpolate(entra, [0, 1], [0.3, 1]) * clique})`, opacity: entra,
         backgroundColor: texto === 'INSCREVA-SE' && inscrito ? '#3d3d3d' : '#FF0000', color: 'white', fontFamily, fontSize: 84,

@@ -17,7 +17,7 @@ cenas=[
    sfx_cena=s(RANGE,-11,1.2,"wood creaking","guincho,",6.3)),
  c("ou no","esc09.mp4",3.0,[.4,.5],[1.0,1.1],"INÍCIO","absurdo","REAL: outra escada gigante, e só uma pessoa empurrando","AÇÃO: a pessoa sozinha e o vazio em volta (centro = a escada)"),
  c("O truque:","esc19.mp4",6.0,[.4,.75],[1.5,1.56],"INÍCIO","curiosidade","REAL: só as pernas aparecendo debaixo da escada","CLOSE: as pernas embaixo, na ação (centro = as pernas)"),
- c("o pé","esc02.mp4",4.05,[.35,.58],[1.12,1.2],"INÍCIO","descoberta","REAL: o pé da escada fica encostado no chão enquanto a ponta sobe","CLOSE: o pé da escada no chão, na ação, com a seta (centro = o pé da escada)",seta=[132,1080,70],
+ c("o pé","esc02.mp4",4.05,[.35,.58],[1.12,1.2],"INÍCIO","descoberta","REAL: o pé da escada fica encostado no chão enquanto a ponta sobe","CLOSE: o pé da escada no chão, na ação, com a seta (centro = o pé da escada)",seta=[140,1082,40],seta_ang=135,
    sfx_cena=s(RANGE,-12,1.2,"wood creaking","chão.",5.2)),
  c("Ele ergue","esc03.mp4",0.5,[.45,.62],[1.2,1.3],"INÍCIO","força","REAL: de perto, erguendo só a ponta","AÇÃO: a pessoa e a ponta (centro = as mãos)",
    sfx_cena=s(RANGE,-11,1.0,"wood creaking","ergue",0.7)),
@@ -50,8 +50,7 @@ cfg={
  "creditos_descricao":"Imagens (TikTok): @mattmanofficial. Apoio (Pexels): RDNE Stock project. Música: Skrjablin (CC0). Sons: ElevenLabs. Fatos: manual de montagem De Vries Trappen; OpenStax (alavanca).",
  "excecao_dono":{"bruto_de_terceiro":"BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"},
  "visual_v2":True,"estetica":"exagero_limpo",
- "baloes":[{"tipo":"fato","em":"mínimo duas","dur":1.6,"data":"MANUAL DE MONTAGEM","titulo":"no mínimo 2","y":1290,"legenda_y":560},
-           {"tipo":"fato","em":"aguentou meio","dur":1.2,"data":"EMBAIXO DELA","titulo":"30 segundos","y":1330,"legenda_y":560}],
+ "baloes":[],
  "som_v2":{"musica_alvo_db":-11,"whoosh_em":["Mas teve","Se você"],"sfx_passa_baixa":6500,"sfx_manter":[],"sfx_3d":[],"sfx_db":2,
            "transicao":{"sons":["pop_macio","clique_seco"],"repete":3,"db":-11}},
  "cenas":cenas}

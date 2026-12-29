@@ -94,6 +94,9 @@ def entregar(projeto: str) -> bool:
     tarjas = _tarjas(mp4) if mp4.exists() else []
     res["tarja"] = not tarjas
     print(("✅" if not tarjas else "❌"), "0d. Sem faixa preta na tela" + (f" — em {tarjas} s (ajustar zoom/alvo da cena)" if tarjas else ""))
+    # ÁREA LIVRE (dono 29/12, #56): letra embaixo do nome do canal/título/botões, medida no arquivo pronto
+    from viitu.area_livre import do_projeto
+    res["area_livre"] = do_projeto(projeto, mp4) if mp4.exists() else False
     from viitu.montagem import checar
     erros, avisos = checar(projeto)
     res["montagem"] = not erros

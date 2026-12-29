@@ -9,4 +9,6 @@
 **Créditos:** cachorro "Animated Dog, Shiba Inu", de quander (Sketchfab, CC BY 4.0, repintado): https://sketchfab.com/3d-models/9abfce885a834399b2c3ccaed51cd474 · música "aventura_feliz_tinyworlds" (ver `assets/musica/jogo_antigo/LEIA.md`) · letra Lilita One (livre).
 O modelo e a pintura não ficam no repositório (10 MB); a pintura sai da original: laranja #F0A04B, creme #FFF3DF, preto #2E1C18, olho de bolinha por cima.
 
+**Dono (29/12):** gostou da arte, da animação e dos sons; pediu o letreiro fora da parte coberta pelo nome do canal (feito, com trava na gravação).
+
 **O que falta se virar canal:** pessoas no mesmo traço, casa inteira em corte, 2 ou 3 bichos, voz e legenda.

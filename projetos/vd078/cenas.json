@@ -51,26 +51,7 @@
  },
  "visual_v2": true,
  "estetica": "exagero_limpo",
- "baloes": [
-  {
-   "tipo": "fato",
-   "em": "mínimo duas",
-   "dur": 1.6,
-   "data": "MANUAL DE MONTAGEM",
-   "titulo": "no mínimo 2",
-   "y": 1290,
-   "legenda_y": 560
-  },
-  {
-   "tipo": "fato",
-   "em": "aguentou meio",
-   "dur": 1.2,
-   "data": "EMBAIXO DELA",
-   "titulo": "30 segundos",
-   "y": 1330,
-   "legenda_y": 560
-  }
- ],
+ "baloes": [],
  "som_v2": {
   "musica_alvo_db": -11,
   "whoosh_em": [
@@ -271,10 +252,11 @@
    "revisao": "manual",
    "_sujeito": true,
    "seta": [
-    132,
-    1080,
-    70
+    140,
+    1082,
+    40
    ],
+   "seta_ang": 135,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
