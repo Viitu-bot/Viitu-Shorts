@@ -21,7 +21,7 @@
   "cara",
   "dedo"
  ],
- "musica": "jogo_antigo/aventura_descoberta/precisa_de_heroi_zanelittle.mp3",
+ "musica": "jogo_antigo/acao/fase3_subspaceaudio.mp3",
  "cta": {
   "em": "vão",
   "texto": "💬 COMENTA"
@@ -75,7 +75,7 @@
    "strong_gust@13"
   ],
   "sfx_3d": [],
-  "sfx_db": 2,
+  "sfx_db": 0,
   "transicao": {
    "sons": [
     "pop_macio",
@@ -467,7 +467,8 @@
    "revisao": "manual",
    "_sujeito": false,
    "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
-   "_choque": "contraste"
+   "_choque": "contraste",
+   "legenda_y": 1180
   },
   {
    "em": "Mas se",

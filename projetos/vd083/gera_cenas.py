@@ -25,7 +25,7 @@ cenas=[
  c("tem gente","embaixo.mp4",0.35,[.5,.5],[1.0,1.13],"MEIO","vertigem","REAL: a mão dele aponta para o chão, com a obra minúscula lá embaixo","AÇÃO: a mão apontando para o chão (centro = a mão e a obra)",_choque="contraste"),
  c("segurando","corda.mp4",0.2,[.45,.62],[1.12,1.25],"MEIO","descoberta","REAL: a corda pendurada embaixo da boca da pá, descendo na direção do chão","CLOSE: a corda presa na pá (centro = a corda)",_sujeito=False,seta=[600,1150,60],
    sfx_cena=s(CORDA,-12,1.0,"rope stretching","corda,",0.95)),
- c("feito","pipa.mp4",0.2,[.5,.5],[1.0,1.13],"MEIO","riso","APOIO: a pipa no céu, a comparação de boteco","AÇÃO: a pipa balançando no vento (centro = a pipa)",_sujeito=False,_choque="contraste"),
+ c("feito","pipa.mp4",0.2,[.5,.5],[1.0,1.13],"MEIO","riso","APOIO: a pipa no céu, a comparação de boteco","AÇÃO: a pipa balançando no vento (centro = a pipa)",_sujeito=False,_choque="contraste",legenda_y=1180),
  c("Mas se","aperta.mp4",0.9,[.45,.4],[1.12,1.25],"MEIO","susto","REAL: a pá sai do lugar e vem de lado pra cima da pessoa","AÇÃO: a pá torta em cima da pessoa (centro = a pessoa e a pá)",_choque="perigo",legenda_y=1240,
    sfx_cena=s(VENTO,-13,1.3,"wind blowing","vento",1.2)),
  c("para tudo","para.mp4",0.45,[.5,.55],[1.0,1.13],"MEIO","tensão","REAL: as duas mãos dele agarradas nos pinos","CLOSE: as mãos segurando (centro = as mãos)",
@@ -41,7 +41,7 @@ cfg={
  "fonte_viral":{"link":"https://www.tiktok.com/@hearn_man/video/7693500044103666975","views":20700000},
  "impacto_em":["Mas se"],
  "destaques":["miolo","gigante","setenta","dezenas","furo","guindaste","rádio","corda","pipa","vento","cara","dedo"],
- "musica":"jogo_antigo/aventura_descoberta/precisa_de_heroi_zanelittle.mp3",
+ "musica":"jogo_antigo/acao/fase3_subspaceaudio.mp3",
  "cta":{"em":"vão","texto":"💬 COMENTA"},"cta_tipo":"pergunta","video_anterior":"vd082",
  "sujeito":{"nome":"o montador de cata-vento dentro do miolo (@hearn_man)","tipo":"pessoa"},
  "sujeito_real_fonte":"vídeos virais do TikTok do próprio montador (crédito na descrição)",
@@ -52,7 +52,7 @@ cfg={
  "excecao_dono":{"bruto_de_terceiro":"BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"},
  "visual_v2":True,"estetica":"exagero_limpo",
  "baloes":[],
- "som_v2":{"musica_alvo_db":-11,"musica_grave_db":-8,"whoosh_em":["Mas se","Botava"],"sfx_passa_baixa":6500,"sfx_manter":["carabiner@1,16","iron_clang@6","walkie_talkie@8","strong_gust@13"],"sfx_3d":[],"sfx_db":2,
+ "som_v2":{"musica_alvo_db":-11,"musica_grave_db":-8,"whoosh_em":["Mas se","Botava"],"sfx_passa_baixa":6500,"sfx_manter":["carabiner@1,16","iron_clang@6","walkie_talkie@8","strong_gust@13"],"sfx_3d":[],"sfx_db":0,
            "transicao":{"sons":["pop_macio","clique_seco"],"repete":3,"db":-11}},
  "cenas":cenas}
 json.dump(cfg,open("projetos/vd083/cenas.json","w"),ensure_ascii=False,indent=1)
