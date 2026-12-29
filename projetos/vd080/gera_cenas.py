@@ -10,7 +10,7 @@ def c(em,clipe,inicio,alvo,zoom,parte,sens,func,enq,**k):
     d.update(k); d["zoom"]=[zoom[0],round(max(zoom[1],zoom[0]+.13),2)]; return d
 def s(arq,db,dur,desc,em,no): return [{"arquivo":arq,"db":db,"dur":dur,"desc":desc,"em":em,"no_clipe":no}]
 cenas=[
- c("Esse maluco","treb.mp4",2.56,[.45,.37],[1.28,1.41],"GANCHO","espanto","REAL: a catapulta dispara a tora por cima dele e o machado racha no ar (ÁPICE VISÍVEL: sim)","AÇÃO: a pessoa, a catapulta e a tora no alto (centro = a tora)",_choque="perigo",
+ c("Esse maluco","treb.mp4",2.56,[.45,.37],[1.28,1.41],"GANCHO","espanto","REAL: a catapulta dispara a tora por cima dele e o machado racha no ar (ÁPICE VISÍVEL: sim)","AÇÃO: a pessoa, a catapulta e a tora no alto (centro = a tora)",_choque="contradição",
    sfx_cena=s(CATA,-8,1.2,"a wooden creak and thump","maluco",2.6)),
  c("pra jogar","treino.mp4",5.03,[.5,.45],[1.0,1.13],"GANCHO","susto","REAL: pela visão dele, a tora vem na cara e abre no meio (ÁPICE VISÍVEL: sim)","AÇÃO: a tora chegando (centro = a tora)",_choque="perigo",
    sfx_cena=s(RACHA,-6,1.0,"chopping wood with an axe","mesmo.",5.72)),
@@ -27,8 +27,8 @@ cenas=[
  c("Ele também","esquiva.mp4",0.15,[.6,.45],[1.12,1.25],"MEIO","riso","REAL: joga o corpo pra trás e as toras passam raspando, estilo Matrix","AÇÃO: a pessoa esquivando das toras (centro = a pessoa)",_choque="contradição"),
  c("pendurado","corda.mp4",0.95,[.58,.5],[1.2,1.33],"MEIO","espanto","REAL: pendurado na corda, no balanço, acerta a tora e ela abre no ar (ÁPICE VISÍVEL: sim)","AÇÃO: a pessoa no balanço e o machado na tora (centro = o ponto da batida)",_choque="perigo",
    sfx_cena=s(CORDA,-10,1.1,"rope stretching","pendurado",1.0)+s(RACHA,-6,1.0,"chopping wood with an axe","Tarzan,",2.88)),
- c("Se teu","fogao.mp4",0.15,[.5,.5],[1.0,1.13],"CTA","identificação","APOIO: a mão gira o botão e o fogo acende","AÇÃO: a mão no botão e a chama (centro = a mão)",suave_ok="mão, botão e chama em foco, conferidos no olho em 540x960; o resto é o fundo desfocado da lente",_sujeito=False,_choque="contraste",foley="cozinha",
-   sfx_cena=s(FOGO,-12,1.0,"flames igniting","acende",0.5)),
+ c("Se teu","fogao2.mp4",0.9,[.5,.42],[1.12,1.25],"CTA","identificação","APOIO: o senhorzinho gira o botão do fogão, sorrindo, na cozinha clara","AÇÃO: a mão no botão do fogão e o rosto (centro = a pessoa)",_sujeito=False,_choque="contraste",foley="cozinha",
+   sfx_cena=s(FOGO,-12,1.0,"flames igniting","acende",1.6)),
  c("se inscreve","joelho.mp4",5.75,[.62,.55],[1.35,1.48],"CTA","respeito","REAL: o machado cai do alto, ele apara na tora e ajoelha, igual cavaleiro","AÇÃO: a pessoa ajoelhada com o machado (centro = a pessoa)"),
  c("porque","treino.mp4",0.0,[.55,.45],[1.0,1.13],"FINAL","expectativa","REAL: pela visão dele, machado na mão, a catapulta armada; emenda no gancho","AÇÃO: o machado e a catapulta (centro = o machado)"),
 ]
@@ -44,7 +44,7 @@ cfg={
  "bruto_livre":["treb.mp4","treino.mp4","tora.mp4","corda.mp4","catapulta.mp4","bike.mp4","joelho.mp4","esquiva.mp4"],
  "sem_3d":"formato cena_real (repaginada, dono 29/12): só imagem real",
  "revisao_pt_ok":"revisor de português (Gemini) 29/12: 0 graves",
- "creditos_descricao":"Imagens (TikTok): @tetonjuggler. Apoio (Pexels): Kelly, E. Yorda, RDNE Stock project. Música: Pixelland, Kevin MacLeod (incompetech.com, CC BY 4.0). Sons: ElevenLabs.",
+ "creditos_descricao":"Imagens (TikTok): @tetonjuggler. Apoio (Pexels): Kelly, E. Yorda, Mike Jones. Música: Pixelland, Kevin MacLeod (incompetech.com, CC BY 4.0). Sons: ElevenLabs.",
  "excecao_dono":{"bruto_de_terceiro":"BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"},
  "visual_v2":True,"estetica":"exagero_limpo",
  "baloes":[],

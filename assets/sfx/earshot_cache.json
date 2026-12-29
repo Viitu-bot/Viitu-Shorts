@@ -3042,5 +3042,51 @@
    "a heavy thud",
    "a soft thump"
   ]
+ },
+ "gen_a_wooden_catapult_releasing_creak_thump.mp3|1798550737442040650|a wooden creak and thump": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a heavy thud",
+   "a door slam"
+  ]
+ },
+ "gen_axe_chops_and_splits_a_wood_log.mp3|1798550838067922922|chopping wood with an axe": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a wooden block hit",
+   "a wooden knock"
+  ]
+ },
+ "describe|floresta_dia.mp3|1797046659450237552": {
+  "top": [
+   [
+    "skylarks over a meadow",
+    3.4
+   ],
+   [
+    "birds singing in the morning",
+    3.1
+   ],
+   [
+    "a quiet countryside morning",
+    3.0
+   ]
+  ],
+  "audioset": [
+   [
+    "Bird vocalization, bird call, bird song",
+    0.52
+   ],
+   [
+    "Bird",
+    0.42
+   ],
+   [
+    "Environmental noise",
+    0.38
+   ]
+  ]
  }
 }

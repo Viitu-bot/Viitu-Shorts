@@ -1,0 +1,599 @@
+{
+ "formato": "cena_real",
+ "fonte_viral": {
+  "link": "https://www.tiktok.com/@hearn_man/video/7693500044103666975",
+  "views": 20700000
+ },
+ "impacto_em": [
+  "Mas se"
+ ],
+ "destaques": [
+  "miolo",
+  "gigante",
+  "setenta",
+  "dezenas",
+  "furo",
+  "guindaste",
+  "rádio",
+  "corda",
+  "pipa",
+  "vento",
+  "cara",
+  "dedo"
+ ],
+ "musica": "jogo_antigo/aventura_descoberta/precisa_de_heroi_zanelittle.mp3",
+ "cta": {
+  "em": "vão",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "video_anterior": "vd082",
+ "sujeito": {
+  "nome": "o montador de cata-vento dentro do miolo (@hearn_man)",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos virais do TikTok do próprio montador (crédito na descrição)",
+ "bruto_livre": [
+  "miolo.mp4",
+  "pa.mp4",
+  "vem.mp4",
+  "pinos.mp4",
+  "furo.mp4",
+  "guindaste.mp4",
+  "radio.mp4",
+  "anel.mp4",
+  "embaixo.mp4",
+  "corda.mp4",
+  "aperta.mp4",
+  "para.mp4",
+  "cara.mp4",
+  "dedo.mp4",
+  "comenta.mp4",
+  "fecha.mp4"
+ ],
+ "sem_3d": "formato cena_real (repaginada, dono 29/12): só imagem real",
+ "revisao_pt_ok": "revisor de português (Gemini) 29/12: 0 graves",
+ "creditos_descricao": "Imagens (TikTok): @hearn_man. Apoio (Pexels): Shafiq, Sapol Churanon. Música: It Takes a Hero, Zane Little (CC0). Sons: ElevenLabs.",
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"
+ },
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [],
+ "som_v2": {
+  "musica_alvo_db": -11,
+  "whoosh_em": [
+   "Mas se",
+   "Botava"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "carabiner@1,16",
+   "iron_clang@6",
+   "walkie_talkie@8",
+   "strong_gust@13"
+  ],
+  "sfx_3d": [],
+  "sfx_db": 2,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ },
+ "cenas": [
+  {
+   "em": "Tem um",
+   "clipe": "miolo.mp4",
+   "inicio": 1.5,
+   "alvo": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.12,
+    1.25
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: a câmera está dentro da pá; no meio da roda de pinos, a pessoa em pé no miolo aberto, com o chão lá embaixo (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a pessoa no meio do buraco, chegando perto (centro = a pessoa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "_choque": "contradição",
+   "legenda_y": 1180,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3",
+     "db": -8,
+     "dur": 0.7,
+     "desc": "a metal clasp clicking shut",
+     "em": "enfiado",
+     "no_clipe": 2.1
+    }
+   ]
+  },
+  {
+   "em": "desse",
+   "clipe": "gigante.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "escala",
+   "_funcao": "APOIO: o cata-vento inteiro, de frente, girando: o miolo é aquele nó no centro",
+   "_enquadramento": "AÇÃO: as pás girando em volta do miolo (centro = o miolo)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/queda_vento.mp3",
+     "db": -14,
+     "dur": 1.2,
+     "desc": "a fast whoosh",
+     "em": "gigante.",
+     "no_clipe": 1.0
+    }
+   ]
+  },
+  {
+   "em": "Uma pá",
+   "clipe": "pa.mp4",
+   "inicio": 0.4,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "ameaça",
+   "_funcao": "REAL: a pá sai da neblina com a boca cheia de pinos",
+   "_enquadramento": "AÇÃO: a boca da pá chegando (centro = a boca da pá)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "_choque": "perigo"
+  },
+  {
+   "em": "vem na",
+   "clipe": "vem.mp4",
+   "inicio": 0.9,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.08,
+    1.21
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: visto de dentro do miolo, a pá cresce até tapar o céu, com a pessoa na beirada",
+   "_enquadramento": "AÇÃO: a pá fechando a janela em cima da pessoa (centro = a pessoa e a pá)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "_choque": "perigo",
+   "legenda_y": 1240
+  },
+  {
+   "em": "São dezenas",
+   "clipe": "pinos.mp4",
+   "inicio": 0.3,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: a fileira de pinos de aço e, embaixo deles, só o chão distante",
+   "_enquadramento": "CLOSE: os pinos por cima do vazio (centro = os pinos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo"
+  },
+  {
+   "em": "cada um",
+   "clipe": "furo.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.6,
+    0.6
+   ],
+   "zoom": [
+    1.12,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "precisão",
+   "_funcao": "REAL: os pinos descem na direção dos furos do miolo",
+   "_enquadramento": "CLOSE: pinos e furos frente a frente (centro = os furos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "seta": [
+    640,
+    1150,
+    60
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_single_loud_heavy_iron_clang.mp3",
+     "db": -9,
+     "dur": 1.0,
+     "desc": "a loud metal clang",
+     "em": "furo",
+     "no_clipe": 1.4
+    }
+   ]
+  },
+  {
+   "em": "O guindaste",
+   "clipe": "guindaste.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "peso",
+   "_funcao": "REAL: a pá inteira pendurada no gancho do guindaste",
+   "_enquadramento": "AÇÃO: o gancho segurando a pá (centro = o gancho)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/hidraulico_grande.mp3",
+     "db": -14,
+     "dur": 1.0,
+     "desc": "a hydraulic machine",
+     "em": "segura,",
+     "no_clipe": 1.1
+    }
+   ]
+  },
+  {
+   "em": "quem mira",
+   "clipe": "radio.mp4",
+   "inicio": 0.4,
+   "alvo": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "controle",
+   "_funcao": "REAL: a mão dele com o microfone do rádio, falando com o guindaste enquanto os pinos passam",
+   "_enquadramento": "CLOSE: a mão com o rádio na frente dos pinos (centro = a mão)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_walkie_talkie_radio_squelch_and_beep.mp3",
+     "db": -9,
+     "dur": 0.8,
+     "desc": "walkie talkie beep",
+     "em": "rádio",
+     "no_clipe": 1.7
+    }
+   ]
+  },
+  {
+   "em": "E pro",
+   "clipe": "anel.mp4",
+   "inicio": 0.3,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "instabilidade",
+   "_funcao": "REAL: a boca da pá balança de um lado pro outro em cima da mata",
+   "_enquadramento": "AÇÃO: a pá balançando no vento (centro = a boca da pá)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "_choque": "perigo"
+  },
+  {
+   "em": "tem gente",
+   "clipe": "embaixo.mp4",
+   "inicio": 0.35,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: a mão dele aponta para o chão, com a obra minúscula lá embaixo",
+   "_enquadramento": "AÇÃO: a mão apontando para o chão (centro = a mão e a obra)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "_choque": "contraste"
+  },
+  {
+   "em": "segurando",
+   "clipe": "corda.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.45,
+    0.62
+   ],
+   "zoom": [
+    1.12,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "descoberta",
+   "_funcao": "REAL: a corda pendurada embaixo da boca da pá, descendo na direção do chão",
+   "_enquadramento": "CLOSE: a corda presa na pá (centro = a corda)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "seta": [
+    600,
+    1150,
+    60
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+     "db": -12,
+     "dur": 1.0,
+     "desc": "rope stretching",
+     "em": "corda,",
+     "no_clipe": 0.95
+    }
+   ]
+  },
+  {
+   "em": "feito",
+   "clipe": "pipa.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "riso",
+   "_funcao": "APOIO: a pipa no céu, a comparação de boteco",
+   "_enquadramento": "AÇÃO: a pipa balançando no vento (centro = a pipa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "_choque": "contraste"
+  },
+  {
+   "em": "Mas se",
+   "clipe": "aperta.mp4",
+   "inicio": 0.9,
+   "alvo": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.12,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: a pá sai do lugar e vem de lado pra cima da pessoa",
+   "_enquadramento": "AÇÃO: a pá torta em cima da pessoa (centro = a pessoa e a pá)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "_choque": "perigo",
+   "legenda_y": 1240,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -9,
+     "dur": 1.3,
+     "desc": "wind blowing",
+     "em": "vento",
+     "no_clipe": 1.2
+    }
+   ]
+  },
+  {
+   "em": "para tudo",
+   "clipe": "para.mp4",
+   "inicio": 0.45,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: as duas mãos dele agarradas nos pinos",
+   "_enquadramento": "CLOSE: as mãos segurando (centro = as mãos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/braco_metal.mp3",
+     "db": -12,
+     "dur": 0.7,
+     "desc": "metal clanking",
+     "em": "para",
+     "no_clipe": 0.5
+    }
+   ]
+  },
+  {
+   "em": "E ele",
+   "clipe": "cara.mp4",
+   "inicio": 0.4,
+   "alvo": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.12,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "agonia",
+   "_funcao": "REAL: a pessoa sentada na beirada, com a boca da pá a um palmo do rosto",
+   "_enquadramento": "AÇÃO: a pessoa sentada e a pá tapando tudo (centro = a pessoa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "_choque": "contradição",
+   "legenda_y": 1240
+  },
+  {
+   "em": "Botava",
+   "clipe": "dedo.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "CTA",
+   "_sensacao": "nervoso",
+   "_funcao": "REAL: a mão dele entra no vão entre os pinos e o miolo",
+   "_enquadramento": "CLOSE: a mão no meio dos pinos (centro = a mão)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo",
+   "_choque": "perigo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3",
+     "db": -9,
+     "dur": 0.7,
+     "desc": "a metal clasp clicking shut",
+     "em": "dedo",
+     "no_clipe": 0.8
+    }
+   ]
+  },
+  {
+   "em": "Comenta",
+   "clipe": "comenta.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "CTA",
+   "_sensacao": "respeito",
+   "_funcao": "REAL: a pessoa se estica com o braço pra fora, no meio da roda de pinos",
+   "_enquadramento": "AÇÃO: a pessoa esticada, vista de dentro da pá (centro = a pessoa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo"
+  },
+  {
+   "em": "porque",
+   "clipe": "fecha.mp4",
+   "inicio": 0.3,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: a boca da pá passando em cima do campo; emenda no gancho",
+   "_enquadramento": "AÇÃO: a boca da pá passando (centro = a boca da pá)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a pá se mexendo"
+  }
+ ]
+}
