@@ -101,7 +101,7 @@ def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float =
     camada = Image.new("RGBA", im.size, (0, 0, 0, 0))
     seta = cfg["cenas"][cena].get("seta")
     if seta:
-        sx, sy, sr = seta                               # nomes próprios: "y" é a altura do título
+        sx, sy, sr = seta[0][1:] if isinstance(seta[0], list) else seta                               # nomes próprios: "y" é a altura do título
         _seta(ImageDraw.Draw(camada), (sx - 540) * zoom + 540, (sy - oy) * zoom + oy, sr * zoom)
     im = Image.alpha_composite(im.convert("RGBA"), camada).convert("RGB")
     _titulo(im, titulo, y)      # y: topo do título (padrão 230; mais baixo quando o rosto/sujeito está no alto do quadro)

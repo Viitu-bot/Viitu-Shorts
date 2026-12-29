@@ -46,6 +46,11 @@
   "imagem_prova": {
    "nota": 2,
    "porque": "16 de 17 cenas mostram o que a voz diz (a do salame é a comparação)"
+  },
+  "som": {
+   "nota": 2,
+   "porque": "nota de som 10.0",
+   "auto": true
   }
  }
 }

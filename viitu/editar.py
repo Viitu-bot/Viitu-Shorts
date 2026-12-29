@@ -552,8 +552,13 @@ def renderizar_cena(s: dict, pasta: Path, idx: int) -> Path:
     subprocess.run(cmd, check=True)
     if s.get("seta") and not s.get("dividida"):
         # seta FIXA (x, y, r em pixels da tela 1080x1920) — quando o detector acha o objeto errado
-        x, y, r = s["seta"]
-        s["_seta_pos"] = [[x, y, r]] * n
+        # ou CAMINHO [[segundo da cena, x, y, r], …] quando o alvo anda na tela (vd084: a câmera desce até o freio)
+        if isinstance(s["seta"][0], (list, tuple)):
+            tt, *xyr = zip(*s["seta"])
+            s["_seta_pos"] = [[round(float(np.interp(k / FPS, tt, v)), 1) for v in xyr] for k in range(n)]
+        else:
+            x, y, r = s["seta"]
+            s["_seta_pos"] = [[x, y, r]] * n
     elif s.get("seta_auto") and not s.get("dividida"):
         s2 = dict(s, marca_auto=s["seta_auto"])
         global MODO_REMOTION
@@ -953,7 +958,7 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
                      for i, p in enumerate(palavras)],
         "marcas": [{"f0": s["f0"] + int(s["marca_auto"].get("atraso", 0.15) * FPS), "cena_f0": s["f0"], "f1": s["f1"],
                     "pos": s["_marca_pos"], "tipo": "circulo"} for s in segs if s.get("_marca_pos")]
-                  + [{"f0": s["f0"] + int(s.get("seta_auto", {}).get("atraso", 0.0) * FPS), "cena_f0": s["f0"], "f1": s["f1"],
+                  + [{"f0": s["f0"] + int((s.get("seta_atraso") or s.get("seta_auto", {}).get("atraso", 0.0)) * FPS), "cena_f0": s["f0"], "f1": s["f1"],
                       "pos": s["_seta_pos"], "tipo": "seta", **({"ang": s["seta_ang"]} if s.get("seta_ang") else {})} for s in segs if s.get("_seta_pos")],
         "cortes": [s["f0"] for s in segs[1:]],
         "tremidas": [],

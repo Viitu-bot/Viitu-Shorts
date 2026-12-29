@@ -336,7 +336,7 @@
   {
    "em": "O truque",
    "clipe": "freio.mp4",
-   "inicio": 0.65,
+   "inicio": 0.0,
    "alvo": [
     0.45,
     0.5
@@ -354,15 +354,85 @@
    "revisao": "manual",
    "_sujeito": false,
    "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
-   "_choque": "contraste"
+   "_choque": "contraste",
+   "seta_ang": 135,
+   "seta_atraso": 0.35,
+   "seta": [
+    [
+     0.2,
+     332,
+     1752,
+     55
+    ],
+    [
+     0.3,
+     340,
+     1648,
+     55
+    ],
+    [
+     0.4,
+     348,
+     1544,
+     55
+    ],
+    [
+     0.5,
+     352,
+     1432,
+     55
+    ],
+    [
+     0.6,
+     352,
+     1320,
+     55
+    ],
+    [
+     0.7,
+     352,
+     1200,
+     55
+    ],
+    [
+     0.8,
+     348,
+     1072,
+     55
+    ],
+    [
+     0.9,
+     332,
+     928,
+     55
+    ],
+    [
+     1.0,
+     320,
+     784,
+     55
+    ],
+    [
+     1.1,
+     308,
+     656,
+     55
+    ],
+    [
+     1.2,
+     300,
+     556,
+     55
+    ]
+   ]
   },
   {
    "em": "a turma",
    "clipe": "chao.mp4",
-   "inicio": 0.1,
+   "inicio": 0.0,
    "alvo": [
     0.5,
-    0.6
+    0.5
    ],
    "zoom": [
     1.0,
@@ -490,7 +560,65 @@
    "_sujeito": true,
    "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
    "_choque": "contradição",
-   "legenda_y": 1200
+   "legenda_y": 1200,
+   "seta_ang": 225,
+   "seta_atraso": 0.5,
+   "seta": [
+    [
+     0.07,
+     810,
+     810,
+     75
+    ],
+    [
+     0.27,
+     810,
+     780,
+     75
+    ],
+    [
+     0.47,
+     780,
+     768,
+     75
+    ],
+    [
+     0.67,
+     738,
+     768,
+     75
+    ],
+    [
+     0.87,
+     720,
+     768,
+     75
+    ],
+    [
+     1.07,
+     720,
+     720,
+     75
+    ],
+    [
+     1.27,
+     672,
+     702,
+     75
+    ],
+    [
+     1.47,
+     672,
+     672,
+     75
+    ],
+    [
+     1.67,
+     660,
+     648,
+     75
+    ]
+   ]
   },
   {
    "em": "Quem nunca",
@@ -546,7 +674,8 @@
    "revisao": "manual",
    "_sujeito": true,
    "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
-   "_choque": "contraste"
+   "_choque": "contraste",
+   "legenda_y": 330
   },
   {
    "em": "porque",
