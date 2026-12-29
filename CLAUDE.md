@@ -10,6 +10,7 @@ simples e direto, um passo por vez, sem termos técnicos.
 - **Fica igual:** Otto, humor, legenda branca de 1 palavra, seta/círculo, ding, música de jogo, `som_v2`, nota de som, régua e todas as travas de qualidade.
 - **Saiu:** clarão branco na abertura, boneco 3D do canal, massinha, história sem imagem real, lista de 60–90 s, "Por que…" como padrão de título, rodízio de formatos. 3D só como inserção de até 4 s para mostrar o lado de dentro.
 - **Meta:** passar de 5,5 mil views (3× o normal de hoje). Passou → os próximos 5 são irmãos dele. Nenhum dos 20 passou → trocar a IDEIA, nunca o horário. Por quê e números: `dados/repaginada/LEIA.md`.
+- **Faixa rápida (teste, dono 29/12):** `python3 -m viitu.faixa_rapida` mostra o que estourou no Brasil em 3 dias; respondemos com outra cena nossa, até 2 por semana, 5 no total.
 Onde uma regra mais antiga deste arquivo ou das skills contrariar esta seção, vale esta.
 
 ## DNA e Identidade do Canal (INEGOCIÁVEL — nenhuma automação apaga ou contraria)

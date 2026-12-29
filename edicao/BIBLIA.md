@@ -66,6 +66,9 @@ torcedor entregou o invasor (24.870). O que eles têm em comum é a DINÂMICA do
 - **Sai:** clarão branco, boneco do canal (§0f vale só para a qualidade das inserções 3D de até 4 s), massinha, história sem imagem real, lista de 60–90 s, "Por que…" como padrão de título, rodízio de formatos e "não repetir o mesmo molde".
 - **Não muda:** voz Otto, humor, legenda, seta, ding, música de jogo, `som_v2`, nota de som, régua e travas de qualidade.
 - **Decisão:** passou de 5,5 mil → os 5 seguintes são irmãos dele; nenhum dos 20 passou → trocar a ideia. Trava R26.
+- **Faixa rápida (TESTE, dono 29/12 "pode tudo"; conselho `dados/conselho/2026-12-29_1249_*`):** um vídeo do nosso formato estourou no Brasil há no máximo 3 dias → respondemos
+  em até 3 dias com OUTRA cena crua (≥ 3 mi, de fora), roteiro e gancho nossos. 5 vídeos no total, até 2 por semana, na vaga normal do dia. O sucesso aqui é só o termômetro: nunca copiar o vídeo,
+  a cena ou o título do canal brasileiro. 2 ou mais dos 5 passam de 5,5 mil em 7 dias → vira regra; senão sai. Ferramenta: `python3 -m viitu.faixa_rapida`.
 - Contradiz algo mais antigo neste arquivo (§0c categorias, §0f personagem, §0g estilo misto, §0i personagem no lugar da pessoa, §5 processo)? Vale este §.
 
 ## 1. Roteiro — em partes, sempre nesta ordem (dono: "eu montava parte por parte")

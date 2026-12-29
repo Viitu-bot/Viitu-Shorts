@@ -1,0 +1,523 @@
+{
+ "formato": "cena_real",
+ "fonte_viral": {
+  "link": "https://www.tiktok.com/@mattmanofficial/video/7697542357129907488",
+  "views": 9900000
+ },
+ "impacto_em": [
+  "Mas teve"
+ ],
+ "destaques": [
+  "escada",
+  "sozinho",
+  "guincho",
+  "chão",
+  "ponta",
+  "escorregava",
+  "minuto",
+  "teto",
+  "sofá"
+ ],
+ "musica": "jogo_antigo/animado_humor/c64_animado_skrjablin.mp3",
+ "cta": {
+  "em": "se inscreve",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "video_anterior": "vd057_rede_pesca",
+ "sujeito": {
+  "nome": "o instalador de escadas Matt (@mattmanofficial)",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos virais crus do TikTok do próprio autor (crédito na descrição)",
+ "bruto_livre": [
+  "esc99.mp4",
+  "esc75.mp4",
+  "esc50.mp4",
+  "esc19.mp4",
+  "esc09.mp4",
+  "esc02.mp4",
+  "esc03.mp4",
+  "esc03b.mp4",
+  "lisa_escorrega.mp4",
+  "lisa_30s.mp4"
+ ],
+ "_nota_resolucao": "lisa_escorrega e lisa_30s: o TikTok só entrega este vídeo em 576x1024; ampliado para 1080x1920 (Lanczos). É a única filmagem do escorregão.",
+ "sem_3d": "formato cena_real (repaginada, dono 29/12): só imagem real",
+ "revisao_pt_ok": "revisor de português (Gemini) 29/12: 0 graves",
+ "creditos_descricao": "Imagens (TikTok): @mattmanofficial. Apoio (Pexels): RDNE Stock project. Música: Skrjablin (CC0). Sons: ElevenLabs. Fatos: manual de montagem De Vries Trappen; OpenStax (alavanca).",
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"
+ },
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [
+  {
+   "tipo": "fato",
+   "em": "pede guincho,",
+   "dur": 1.9,
+   "data": "MANUAL DE MONTAGEM",
+   "titulo": "guincho ou 2 pessoas"
+  },
+  {
+   "tipo": "fato",
+   "em": "aguentou meio",
+   "dur": 1.2,
+   "data": "EMBAIXO DELA",
+   "titulo": "30 segundos"
+  }
+ ],
+ "som_v2": {
+  "musica_alvo_db": -11,
+  "whoosh_em": [
+   "Mas teve",
+   "Se você"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [],
+  "sfx_3d": [],
+  "sfx_db": 2,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ },
+ "cenas": [
+  {
+   "em": "Esse maluco",
+   "clipe": "esc99.mp4",
+   "inicio": 2.45,
+   "alvo": [
+    0.62,
+    0.62
+   ],
+   "zoom": [
+    1.22,
+    1.35
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: agachado, arrancando a ponta da escada do chão (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a pessoa e a ponta da escada (centro = as mãos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
+     "db": -9,
+     "dur": 1.2,
+     "desc": "wood creaking",
+     "em": "levanta",
+     "no_clipe": 2.9
+    }
+   ]
+  },
+  {
+   "em": "uma escada",
+   "clipe": "esc03b.mp4",
+   "inicio": 2.2,
+   "alvo": [
+    0.35,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "adrenalina",
+   "_funcao": "REAL: a escada inteira passando por cima da cabeça",
+   "_enquadramento": "AÇÃO: a escada inteira no quadro (centro = os braços erguidos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
+     "db": -12,
+     "dur": 1.0,
+     "desc": "wood creaking",
+     "em": "inteira,",
+     "no_clipe": 2.6
+    }
+   ]
+  },
+  {
+   "em": "sozinho.",
+   "clipe": "esc19.mp4",
+   "inicio": 0.9,
+   "alvo": [
+    0.4,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "absurdo",
+   "_funcao": "REAL: a escada gigante, três vezes a altura da pessoa, sem mais ninguém na sala",
+   "_enquadramento": "AÇÃO: a pessoa pequena ao lado da escada (centro = a escada)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "contraste"
+  },
+  {
+   "em": "O manual",
+   "clipe": "esc50.mp4",
+   "inicio": 5.2,
+   "alvo": [
+    0.35,
+    0.6
+   ],
+   "zoom": [
+    1.2,
+    1.33
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "respeito",
+   "_funcao": "REAL: subindo a ponta do chão até a cintura, o que o manual manda fazer com guincho",
+   "_enquadramento": "AÇÃO: a pessoa puxando (centro = os braços)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
+     "db": -11,
+     "dur": 1.2,
+     "desc": "wood creaking",
+     "em": "guincho,",
+     "no_clipe": 6.3
+    }
+   ]
+  },
+  {
+   "em": "ou no",
+   "clipe": "esc09.mp4",
+   "inicio": 3.0,
+   "alvo": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "absurdo",
+   "_funcao": "REAL: outra escada gigante, e só uma pessoa empurrando",
+   "_enquadramento": "AÇÃO: a pessoa sozinha e o vazio em volta (centro = a escada)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "O truque:",
+   "clipe": "esc19.mp4",
+   "inicio": 6.0,
+   "alvo": [
+    0.4,
+    0.75
+   ],
+   "zoom": [
+    1.5,
+    1.63
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "REAL: só as pernas aparecendo debaixo da escada",
+   "_enquadramento": "CLOSE: as pernas embaixo, na ação (centro = as pernas)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "o pé",
+   "clipe": "esc02.mp4",
+   "inicio": 4.05,
+   "alvo": [
+    0.35,
+    0.58
+   ],
+   "zoom": [
+    1.12,
+    1.25
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "descoberta",
+   "_funcao": "REAL: o pé da escada fica encostado no chão enquanto a ponta sobe",
+   "_enquadramento": "CLOSE: o pé da escada no chão, na ação, com a seta (centro = o pé da escada)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
+     "db": -12,
+     "dur": 1.2,
+     "desc": "wood creaking",
+     "em": "chão.",
+     "no_clipe": 5.2
+    }
+   ]
+  },
+  {
+   "em": "Ele ergue",
+   "clipe": "esc03.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.45,
+    0.62
+   ],
+   "zoom": [
+    1.2,
+    1.33
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "força",
+   "_funcao": "REAL: de perto, erguendo só a ponta",
+   "_enquadramento": "AÇÃO: a pessoa e a ponta (centro = as mãos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
+     "db": -11,
+     "dur": 1.0,
+     "desc": "wood creaking",
+     "em": "ergue",
+     "no_clipe": 0.7
+    }
+   ]
+  },
+  {
+   "em": "e vai",
+   "clipe": "esc75.mp4",
+   "inicio": 1.75,
+   "alvo": [
+    0.4,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: entrando por baixo, com os braços pra cima",
+   "_enquadramento": "AÇÃO: a pessoa entrando embaixo (centro = a pessoa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Mas teve",
+   "clipe": "lisa_escorrega.mp4",
+   "inicio": 0.35,
+   "alvo": [
+    0.4,
+    0.52
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: a escada escorrega e desce em cima da pessoa (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a escada descendo (centro = a escada)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "perigo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
+     "db": -6,
+     "dur": 1.4,
+     "desc": "wood creaking",
+     "em": "escorregava,",
+     "no_clipe": 0.9
+    }
+   ]
+  },
+  {
+   "em": "e ele",
+   "clipe": "lisa_30s.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.42,
+    0.62
+   ],
+   "zoom": [
+    1.12,
+    1.25
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: acelerado, meio minuto embaixo da escada, só as pernas de fora",
+   "_enquadramento": "AÇÃO: as pernas se mexendo embaixo (centro = as pernas)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "_choque": "perigo"
+  },
+  {
+   "em": "E quando",
+   "clipe": "esc50.mp4",
+   "inicio": 13.1,
+   "alvo": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: a ponta entra no buraco do teto",
+   "_enquadramento": "AÇÃO: a escada encaixando (centro = o topo da escada)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+     "db": -7,
+     "dur": 0.8,
+     "desc": "wood knock",
+     "em": "teto,",
+     "no_clipe": 13.9
+    }
+   ]
+  },
+  {
+   "em": "ainda tira",
+   "clipe": "esc99.mp4",
+   "inicio": 19.2,
+   "alvo": [
+    0.72,
+    0.62
+   ],
+   "zoom": [
+    1.35,
+    1.5
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "riso",
+   "_funcao": "REAL: de braço forte pra câmera",
+   "_enquadramento": "ROSTO: a pose (centro = o rosto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "Se você",
+   "clipe": "sofa.mp4",
+   "inicio": 1.9,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "CTA",
+   "_sensacao": "identificação",
+   "_funcao": "APOIO: a mesma pegada, só que no sofá da sala",
+   "_enquadramento": "AÇÃO: a pessoa erguendo a ponta do sofá (centro = as mãos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
+     "db": -12,
+     "dur": 1.0,
+     "desc": "wood creaking",
+     "em": "sofreu",
+     "no_clipe": 2.4
+    }
+   ]
+  },
+  {
+   "em": "se inscreve",
+   "clipe": "esc19.mp4",
+   "inicio": 32.6,
+   "alvo": [
+    0.32,
+    0.62
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "CTA",
+   "_sensacao": "respeito",
+   "_funcao": "REAL: a pose embaixo da escada gigante já de pé",
+   "_enquadramento": "AÇÃO: a pessoa e a escada (centro = a pessoa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true
+  },
+  {
+   "em": "porque",
+   "clipe": "esc50.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.35,
+    0.6
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: indo buscar a próxima escada, emenda no gancho",
+   "_enquadramento": "AÇÃO: a pessoa chegando na escada (centro = a pessoa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
+     "db": -9,
+     "dur": 0.6,
+     "desc": "footsteps on concrete",
+     "em": "porque",
+     "no_clipe": 0.05
+    }
+   ]
+  }
+ ]
+}

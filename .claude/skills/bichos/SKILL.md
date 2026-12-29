@@ -3,6 +3,7 @@ name: bichos
 description: Fluxo automático do canal novo (Bichos da Vó, massinha em 3D) — do radar de tema até o vídeo pronto para o dono assistir. Use quando o dono falar do canal novo, do caramelo, da vó, pedir tema/roteiro/vídeo desse canal ou digitar /bichos.
 ---
 # /bichos — fluxo do canal novo
+> **PARADO desde 29/12 (decisão do dono).** Não produzir nem agendar mais nada; as peças ficam guardadas. Ver `dados/canal_novo/LEIA.md`.
 Ler antes: `dados/canal_novo/LEIA.md` (plano) · `estetica.md` (visual) · `estudo_modelos.md` (de onde vem o tema). As regras de voz, som, direitos e "pode" do CLAUDE.md valem aqui. Nada vai para o YouTube sem o "pode".
 
 1. **Tema** — `python3 -m viitu.radar_bichos` (≈ 50 unidades da API). Ler os 12 primeiros e escolher por esta ordem: cabe na casa da vó → já provado lá fora (≥ 1 mi) → livre ou fraco aqui (abrir a busca e conferir, o radar só lê título) → dá uma piada impossível. Conferir o escolhido com `python3 -m viitu.provar <link> --papel validacao`. Não repetir bicho dos 2 últimos vídeos.

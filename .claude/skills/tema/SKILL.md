@@ -10,6 +10,9 @@ O canal conta **gente de verdade fazendo o que parece impossível, e o truque po
 ## Passos
 1. **Irmãos primeiro.** Algum vídeo nosso passou de 5,5 mil views (3× o normal)? Os próximos 5 são irmãos dele: outra pessoa, outra
    proeza do mesmo tipo. Ver `dados/desempenho.md` e `python3 -m viitu.regua julgar <id>`.
+   **Faixa rápida (teste de 5 vídeos, até 2 por semana — BÍBLIA §0k):** `python3 -m viitu.faixa_rapida` mostra quem estourou no Brasil nos últimos 3 dias.
+   Só conta cena real narrada com uma pessoa fazendo o que parece impossível. Achou → buscar OUTRA cena do mesmo tipo de proeza no passo 2, produzir em até
+   3 dias e registrar: `python3 -m viitu.faixa_rapida usar <projeto> <link>`. Nada serviu → seguir normal, sem forçar.
 2. **Garimpar a cena no TikTok** (`vidiq_instagram_tiktok_outlier_search`, 5 créditos cada; no máximo 2 por dia): termos em inglês e espanhol de
    ofício, força, equilíbrio, conserto, obra, mar, fazenda, fogo, altura. Fica o que tem **≥ 3 milhões** e é CRU (sem narração, montagem ou texto
    grande de outro criador). Baixar com `yt-dlp` em pasta própria do projeto e OLHAR quadro a quadro.

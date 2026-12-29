@@ -1,5 +1,9 @@
 # Canal novo — plano (25/12/2026)
 
+> **ENCERRADO em 29/12 (dono: "não gostei desse bichos da vó, não me agrada"; "pode tudo").** O gato sai em 29/12 e a lagartixa em 31/12 porque já estavam prontos; depois disso nada mais é
+> produzido nem agendado. Tudo fica guardado, nada foi apagado. Lição: misturar 3 modelos e mudar várias coisas ao mesmo tempo não é modelar. O próximo canal segue `dados/modelagem/LEIA.md`
+> (um modelo só, molde inteiro, uma mudança só).
+
 **Estado (26/12):** piloto pronto e aprovado pelo dono (voz, música e animação "perfeitas"), já sem o "fim" no meio: `projetos/bv001_caramelo/biscoito_piloto.mp4`. Kit das contas em `kit_canal.md` + `arte/`. O dono vai montar YouTube, TikTok e Facebook. **Falta:** contas criadas e ligadas ao vidIQ, segundo vídeo (`/bichos`) e o "pode" para postar.
 **2º vídeo (27/12):** `projetos/bv002_gato_agua` (o Petisco e a pia). Cenas em `cinema3d/gato_agua.py` + peças em `pecas_agua.py`, sons e música em `plano_gato.py`. **Pronto e entregue ao dono em 27/12** (2min27, som 8,0 liberado, capa "NO POTE? JAMAIS" em `cinema3d/capa_gato.py`, textos em `kit_tres_redes.txt`). Só entra no ar com o "pode". Nada de cruz vermelha na tela (símbolo protegido): veterinário = placa com patinha.
 
