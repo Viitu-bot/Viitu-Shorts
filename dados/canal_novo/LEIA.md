@@ -80,3 +80,5 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 - Comparação: no Viitu, o 3º e o 4º vídeo têm 115 e 65 views e o 5º tem 24.897.
 - Página do Facebook fica "bixos da vó" (com X): o Facebook recusou a troca e o dono decidiu deixar (27/12).
 - Ritmo combinado (27/12): dia sim, dia não, 11h. Próximo depois da lagartixa: sábado 02/01. Voz ElevenLabs: sobram 16,6 mil letras até 14/01 (≈ 7 vídeos deste canal, dividindo com o Viitu).
+
+**A máquina dorme sozinha (29/12):** na noite de 28 para 29/12 o desenho parou às 22h25 (Brasília) e só voltou às 8h10, porque a tarefa que vigiava o desenho chegou ao limite de 2 h e a sessão ficou sem nada em andamento. Enquanto houver desenho rodando, tem que haver um vigia aberto, e um novo é criado assim que o anterior termina. `cinema3d/desenhar.sh` pula o que já existe, então religar não perde nada.
