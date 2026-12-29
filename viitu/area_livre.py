@@ -85,14 +85,21 @@ def conferir(mp4: Path) -> list[str]:
 
 
 def do_projeto(projeto: str, mp4: Path) -> bool:
-    """Usado na prévia e na entrega. `"area_livre_ok": "motivo"` no cenas.json libera letra que é da FILMAGEM (placa de rua, camisa)."""
+    """Usado na prévia e na entrega. Letra que é da FILMAGEM (placa de rua, tijolo gravado) se libera SÓ no trecho em que aparece:
+    `"area_livre_ok": [{"de": 9.0, "ate": 10.8, "motivo": "..."}]` no cenas.json. Texto solto (jeito antigo) libera o vídeo todo."""
     cfg = json.loads((RAIZ / "projetos" / projeto / "cenas.json").read_text(encoding="utf-8"))
-    achados, motivo = conferir(mp4), cfg.get("area_livre_ok")
-    ok = not achados or bool(motivo)
-    print("✅" if ok else "❌", "Área livre: nenhuma letra embaixo do nome do canal, do título ou dos botões" + (f" — liberado: {motivo}" if achados and motivo else ""))
+    achados, livre = conferir(mp4), cfg.get("area_livre_ok") or []
+    if isinstance(livre, str):
+        livre = [{"de": 0, "ate": 1e9, "motivo": livre}]
+    presos = []
     for a in achados:
-        print("     ", a)
-    return ok
+        ini, fim = (float(x) for x in a.split(" s:")[0].split("–"))
+        motivo = next((l["motivo"] for l in livre if l["de"] <= ini and fim <= l["ate"]), None)
+        print("     ", a, f"— liberado: {motivo}" if motivo else "")
+        if not motivo:
+            presos.append(a)
+    print("✅" if not presos else "❌", "Área livre: nenhuma letra nossa embaixo do nome do canal, do título ou dos botões")
+    return not presos
 
 
 if __name__ == "__main__":

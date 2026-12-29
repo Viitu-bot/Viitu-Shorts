@@ -49,6 +49,13 @@
  },
  "visual_v2": true,
  "estetica": "exagero_limpo",
+ "area_livre_ok": [
+  {
+   "de": 9.0,
+   "ate": 10.8,
+   "motivo": "marca gravada no tijolo da filmagem, olhada em 29/12; não é letreiro nosso"
+  }
+ ],
  "baloes": [],
  "som_v2": {
   "musica_alvo_db": -11,

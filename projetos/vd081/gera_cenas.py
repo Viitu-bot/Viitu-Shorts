@@ -51,6 +51,7 @@ cfg={
  "creditos_descricao":"Imagens (TikTok): @thebrickinferno. Apoio (Pexels): tejinder ladi photography, Kindel Media, Pixabay. Música: complexo mecânico, HydroGene (CC0). Sons: ElevenLabs.",
  "excecao_dono":{"bruto_de_terceiro":"BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"},
  "visual_v2":True,"estetica":"exagero_limpo",
+ "area_livre_ok":[{"de":9.0,"ate":10.8,"motivo":"marca gravada no tijolo da filmagem, olhada em 29/12; não é letreiro nosso"}],
  "baloes":[],
  "som_v2":{"musica_alvo_db":-11,"whoosh_em":["Mas a","Tu aguenta"],"sfx_passa_baixa":6500,"sfx_manter":["batida_seca_madeira@1,7","flames_igniting@3"],"sfx_3d":[],"sfx_db":2,
            "transicao":{"sons":["pop_macio","clique_seco"],"repete":3,"db":-11}},

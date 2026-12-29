@@ -184,7 +184,7 @@ def hash_cenas(cfg: dict) -> str:
     """Impressão digital do que MUDA O VÍDEO (cenas, música, CTA, destaques…); ignora anotações (formato, _funcao,
     créditos). A entrega compara com a impressão guardada no plano na hora do editar."""
     import hashlib
-    ign = {"formato", "creditos_descricao", "permissoes"}
+    ign = {"formato", "creditos_descricao", "permissoes", "area_livre_ok"}   # anotações: não mudam a imagem
     limpo = {k: v for k, v in cfg.items() if not k.startswith("_") and k not in ign}
     limpo["cenas"] = [{k: v for k, v in c.items() if not k.startswith("_")} for c in cfg.get("cenas", [])]
     return hashlib.sha1(json.dumps(limpo, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]

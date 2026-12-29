@@ -3096,5 +3096,45 @@
    "a triangle hit",
    "ice cubes in a glass"
   ]
+ },
+ "gen_plastic_crate_stacked_dry_thunk.mp3|1798553335072071351|plastic crate being stacked": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "a box lid closing",
+   "a door slam"
+  ]
+ },
+ "gen_golf_balls_rattling_in_a_wooden_tray.mp3|1798553334652071326|marbles rattling": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "dominoes falling",
+   "ice cubes in a glass"
+  ]
+ },
+ "gen_plastic_crate_stacked_dry_thunk.mp3|1798553335072071351|a dry thunk": {
+  "verdict": "plausible",
+  "z": 2.5,
+  "parece": [
+   "a box lid closing",
+   "a door slam"
+  ]
+ },
+ "gen_a_single_loud_heavy_iron_clang.mp3|1797646412153130437|a heavy metal clang": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "a triangle hit",
+   "a glass ting"
+  ]
+ },
+ "gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3|1797504579548822126|heavy thud": {
+  "verdict": "strong",
+  "z": 3.3,
+  "parece": [
+   "a kick drum",
+   "a punchy kick drum pattern"
+  ]
  }
 }

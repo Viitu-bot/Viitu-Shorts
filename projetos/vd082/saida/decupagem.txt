@@ -1,0 +1,29 @@
+# Decupagem vd082 — formato cena_real — música jogo_antigo/acao/fase2_subspaceaudio.mp3
+1. 0.0-1.1s [GANCHO] "Tem gente" — torre.mp4 @25.6s — REAL: a torre de engradados dobra e desaba do lado da empilhadeira, com o piloto na cabine (ÁPICE VISÍVEL: sim) — sons: ['gen_plastic_crate_stacked_dry_thunk.mp3 @26.0s']
+2. 1.1-2.8s [GANCHO] "Copa do" — pista.mp4 @18.9s — REAL: de perto, o piloto acelera com a arquibancada cheia atrás — sons: []
+3. 2.8-4.4s [INÍCIO] "São mais" — pista.mp4 @25.75s — REAL: o piloto sai correndo e pulando pra comemorar — sons: []
+4. 4.4-6.3s [INÍCIO] "de onze" — pista.mp4 @0.1s — REAL: a máquina sobe a rampa com o nome do campeonato mundial escrito — sons: ['hidraulico_grande.mp3 @0.4s']
+5. 6.3-8.3s [INÍCIO] "O cara" — golfe.mp4 @1.4s — REAL: a empilhadeira vem de frente com a bandeja de bolinhas no garfo — sons: ['hidraulico_grande.mp3 @1.7s']
+6. 8.3-10.1s [INÍCIO] "de golfe" — bola.mp4 @0.3s — REAL: um tranco e as bolinhas pulam todas do pino (ÁPICE VISÍVEL: sim) — sons: ['gen_golf_balls_rattling_in_a_wooden_tray.mp3 @1.78s']
+7. 10.1-11.4s [INÍCIO] "custa segundos." — juiz.mp4 @0.7s — REAL: o juiz levanta a bandeira vermelha e outro chega pra conferir — sons: []
+8. 11.4-13.1s [INÍCIO] "Depois empilha" — torre.mp4 @0.2s — REAL: o garfo encosta mais um engradado no topo — sons: ['gen_plastic_crate_stacked_dry_thunk.mp3 @0.6s']
+9. 13.1-14.0s [INÍCIO] "virar torre." — torre.mp4 @5.0s — REAL: a câmera abre: a torre passa do teto da máquina, com o piloto olhando pra cima — sons: ['gen_plastic_crate_stacked_dry_thunk.mp3 @5.3s']
+10. 14.0-15.2s [MEIO] "Mas a" — solta.mp4 @1.99s — REAL: a barra escapa e o peso de 20 quilos despenca (ÁPICE VISÍVEL: sim) — sons: ['gen_a_single_loud_heavy_iron_clang.mp3 @2.55s']
+11. 15.2-16.8s [MEIO] "montar uma" — barra.mp4 @2.4s — REAL: a empilhadeira encaixa a anilha de 20 quilos na barra, com o piloto inclinado pra enxergar — sons: ['hidraulico_grande.mp3 @3.0s']
+12. 16.8-18.5s [MEIO] "Foi nela" — queda.mp4 @6.0s — REAL: na frente da torcedora alemã, a anilha solta e cai (ÁPICE VISÍVEL: sim) — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @7.35s']
+13. 18.5-19.5s [MEIO] "dentro de" — queda.mp4 @3.1s — REAL: a torcedora de costas, com as mãos na cabeça — sons: []
+14. 19.5-20.6s [CTA] "Quem lembra" — bandeira.mp4 @0.75s — REAL: a bandeira da Alemanha passa na frente do peso caído — sons: []
+15. 20.6-22.5s [CTA] "se inscreve" — arrasado.mp4 @1.0s — REAL: o piloto parado na cabine, debaixo da luz vermelha de eliminado — sons: []
+16. 22.5-23.2s [FINAL] "porque" — campeao.mp4 @2.6s — REAL: um piloto levanta os braços no meio da fumaça do palco; emenda no gancho — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: gen_plastic_crate_stacked_dry_thunk.mp3 — pedido "plastic crate being stacked" → strong (z 3.1)
+✅ cena 4: hidraulico_grande.mp3 — pedido "a big hydraulic piston pushing" → strong (z 3.7)
+✅ cena 5: hidraulico_grande.mp3 — pedido "a big hydraulic piston pushing" → strong (z 3.7)
+⚠️ cena 6: gen_golf_balls_rattling_in_a_wooden_tray.mp3 — pedido "marbles rattling" → plausible (z 2.6); soa como: dominoes falling, ice cubes in a glass
+✅ cena 8: gen_plastic_crate_stacked_dry_thunk.mp3 — pedido "plastic crate being stacked" → strong (z 3.1)
+⚠️ cena 9: gen_plastic_crate_stacked_dry_thunk.mp3 — pedido "a dry thunk" → plausible (z 2.5); soa como: a box lid closing, a door slam
+✅ cena 10: gen_a_single_loud_heavy_iron_clang.mp3 — pedido "a heavy metal clang" → strong (z 3.6)
+✅ cena 11: hidraulico_grande.mp3 — pedido "a big hydraulic piston pushing" → strong (z 3.7)
+✅ cena 12: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "heavy thud" → strong (z 3.3)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)
