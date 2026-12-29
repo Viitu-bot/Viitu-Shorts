@@ -52,7 +52,7 @@ cfg={
  "excecao_dono":{"bruto_de_terceiro":"BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"},
  "visual_v2":True,"estetica":"exagero_limpo",
  "baloes":[],
- "area_livre_ok":[{"de":4.8,"ate":6.1,"motivo":"fileira de parafusos do cubo, não é letra (olhado em 29/12)"},{"de":18.6,"ate":21.0,"motivo":"fileira de parafusos do cubo, não é letra (olhado em 29/12)"}],
+ "area_livre_ok":[{"de":4.8,"ate":6.1,"motivo":"fileira de parafusos do cubo, não é letra (olhado em 29/12)"},{"de":16.6,"ate":17.9,"motivo":"fileira de parafusos do cubo, não é letra (olhado em 29/12)"},{"de":18.6,"ate":21.0,"motivo":"fileira de parafusos do cubo, não é letra (olhado em 29/12)"}],
  "som_v2":{"musica_alvo_db":-12,"musica_grave_db":-8,"whoosh_em":["Mas se","Botava"],"sfx_passa_baixa":6500,"sfx_manter":["carabiner@1,16","iron_clang@6","walkie_talkie@8","strong_gust@13"],"sfx_3d":[],"sfx_db":-2,
            "transicao":{"sons":["pop_macio","clique_seco"],"repete":3,"db":-11}},
  "cenas":cenas}
