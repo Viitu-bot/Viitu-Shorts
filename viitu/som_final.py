@@ -360,7 +360,7 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
         out = pasta / "saida" / "previa.mp4"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista), "-i", str(mix),
                         "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-crf", "28", "-preset", "veryfast", "-c:a", "aac",
-                        "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
+                        "-b:a", "320k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
         lista.unlink()
         info = {"previa": str(out.relative_to(RAIZ)), "medidas": medidas}
         (pasta / "saida" / "som_previa.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -368,7 +368,7 @@ def montar(projeto: str, limpo: bool = False, saida: Path | None = None, previa:
         return info
     tmp = mp4.with_name(f"_{mp4.name}")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-i", str(mix), "-map", "0:v", "-map", "1:a",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(tmp)],
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-shortest", "-movflags", "+faststart", str(tmp)],
                    check=True)
     if saida:
         tmp.replace(saida)
