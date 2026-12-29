@@ -28,7 +28,8 @@ def _rodar(nome: str, cmd: list[str], cwd: Path = RAIZ, barra: str | None = r"�
     r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
     saida = (r.stdout or "") + (r.stderr or "")
     linhas = [l for l in saida.splitlines() if l.strip()]
-    for l in linhas[-12:]:
+    # vd079 (29/12): 12 avisos no fim escondiam o ❌ que parou tudo; o erro aparece sempre, onde quer que esteja
+    for l in [l for l in linhas[:-12] if "❌" in l] + linhas[-12:]:
         print("   " + l)
     if r.returncode != 0 or (barra and re.search(barra, saida)):
         print(f"\n⛔ PAROU em: {nome}. Corrigir o que está acima e rodar de novo.")

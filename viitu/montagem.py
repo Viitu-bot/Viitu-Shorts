@@ -46,12 +46,14 @@ Uso: python3 -m viitu.montagem <projeto>       (o editar chama sozinho; --forcar
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import math
 import subprocess
 import sys
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import cv2
@@ -83,16 +85,49 @@ def _dimensoes(arq: Path) -> tuple[int, int]:
         return 0, 0
 
 
+def _guardada(nome: str, arq: Path, args: tuple, medir):
+    """Medida de um trecho de clipe, guardada por arquivo (caminho + tamanho + hora de gravação) + argumentos: a montagem roda várias
+    vezes por vídeo (montagem, editor, entrega) e relia tudo do zero (vd079, 29/12: mais de 2 min por rodada). Clipe trocado = mede de novo."""
+    try:
+        st = arq.stat()
+    except OSError:
+        return medir()
+    chave = hashlib.sha1(f"v1|{nome}|{arq.resolve()}|{st.st_size}|{st.st_mtime_ns}|{args}".encode()).hexdigest()
+    f = Path.home() / ".cache" / "viitu" / "medidas" / f"{chave}.json"
+    try:
+        return json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        pass
+    r = medir()
+    f.parent.mkdir(parents=True, exist_ok=True)
+    tmp = f.with_suffix(f".{id(r)}.tmp")
+    tmp.write_text(json.dumps(r), encoding="utf-8")
+    tmp.replace(f)
+    return r
+
+
 def _nitidez_movimento(arq: Path, t0: float, dur: float) -> tuple[float, float]:
+    return tuple(_guardada("nitidez", arq, (t0, dur), lambda: _medir_nitidez(arq, t0, dur)))
+
+
+def _medir_nitidez(arq: Path, t0: float, dur: float) -> tuple[float, float]:
     """Nitidez (variância do Laplaciano, em 540 px) e movimento médio (diferença entre quadros) no trecho usado."""
     cap = cv2.VideoCapture(str(arq))
     fps = cap.get(cv2.CAP_PROP_FPS) or 30
     nit, mov, ant = [], [], None
+    pos = int(t0 * fps)
+    cap.set(cv2.CAP_PROP_POS_FRAMES, pos)          # um salto só; o resto é leitura em sequência
+    img = None
     for k in range(6):
-        cap.set(cv2.CAP_PROP_POS_FRAMES, int((t0 + dur * k / 5) * fps))
-        ok, img = cap.read()
-        if not ok:
-            continue
+        alvo = int((t0 + dur * k / 5) * fps)
+        ok = True
+        while pos <= alvo and ok:
+            ok = cap.grab() if pos < alvo else True
+            if pos == alvo:
+                ok, img = cap.read()
+            pos += 1
+        if not ok or img is None:
+            break
         g = cv2.cvtColor(cv2.resize(img, (540, int(540 * img.shape[0] / img.shape[1]))), cv2.COLOR_BGR2GRAY)
         nit.append(cv2.Laplacian(g, cv2.CV_64F).var())
         if ant is not None and ant.shape == g.shape:
@@ -100,6 +135,37 @@ def _nitidez_movimento(arq: Path, t0: float, dur: float) -> tuple[float, float]:
         ant = g
     cap.release()
     return (float(np.median(nit)) if nit else 0.0, float(np.mean(mov)) if mov else 0.0)
+
+
+def _tarja(arq: Path, ini: float) -> list[int]:
+    """[largura, altura] útil do trecho (sem faixa preta), ou [] quando não dá para medir."""
+    def medir():
+        r = subprocess.run(["ffmpeg", "-nostdin", "-ss", f"{ini:.2f}", "-t", "1.2", "-i", str(arq),
+                            "-vf", "cropdetect=24:2:0", "-f", "null", "-"], capture_output=True, text=True).stderr
+        cortes = [tuple(map(int, m.split(":"))) for m in re.findall(r"crop=(\d+:\d+:\d+:\d+)", r)]
+        return [max(x[0] for x in cortes), max(x[1] for x in cortes)] if cortes else []
+    return _guardada("tarja", arq, (round(ini, 2),), medir)
+
+
+def _quadros_novos(arq: Path, ini: float, dur: float) -> int:
+    """Quantos quadros DIFERENTES o trecho tem (câmera lenta que repete quadro parece engasgo)."""
+    return _guardada("novos", arq, (round(ini, 2), round(dur, 2)), lambda: subprocess.run(
+        ["ffmpeg", "-nostdin", "-v", "info", "-ss", f"{ini:.2f}", "-t", f"{dur:.2f}", "-i", str(arq),
+         "-vf", "mpdecimate,showinfo", "-f", "null", "-"], capture_output=True, text=True).stderr.count("pts_time:"))
+
+
+def _medir_antes(pasta: Path, cenas: list[dict], tempos: list, reais: list[bool]) -> None:
+    """Mede todas as cenas em paralelo (3 por vez) e guarda; as travas abaixo só leem o resultado."""
+    def uma(k: int) -> None:
+        c, arq = cenas[k], pasta / "clipes" / cenas[k]["clipe"]
+        ini, dur = float(c.get("inicio", 0)), tempos[k][1] - tempos[k][0]
+        _nitidez_movimento(arq, ini, max(dur * float(c.get("velocidade", 1.0)), 0.5))
+        _tarja(arq, ini)
+        _quadros_novos(arq, ini, max(dur * float(c.get("velocidade") or 1), 0.5))
+        for dt in (0.3, 0.4, 0.9, 1.5):
+            _quadro(arq, ini + dt)
+    with ThreadPoolExecutor(3) as ex:
+        list(ex.map(uma, [k for k, real in enumerate(reais) if real and (pasta / "clipes" / cenas[k]["clipe"]).exists()]))
 
 
 def _tempos(pasta: Path, cenas: list[dict]) -> list[tuple[float, float]]:
@@ -135,6 +201,7 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
     eh_foto = [c["clipe"].lower().endswith(FOTO) and not eh_3d[k] for k, c in enumerate(cenas)]
     ultima = len(cenas) - 1
     loop_ok = cenas[ultima]["clipe"] == cenas[0]["clipe"]
+    _medir_antes(pasta, cenas, tempos, [not a and not b for a, b in zip(eh_3d, eh_foto)])
 
     # RF formato (edicao/formatos.json): declarado e com as exigências do formato
     fmts = json.loads((RAIZ / "edicao" / "formatos.json").read_text(encoding="utf-8"))
@@ -465,12 +532,10 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
         arq = pasta / "clipes" / c["clipe"]
         if not arq.exists():
             continue
-        r = subprocess.run(["ffmpeg", "-nostdin", "-ss", f"{float(c.get('inicio', 0)):.2f}", "-t", "1.2", "-i", str(arq),
-                            "-vf", "cropdetect=24:2:0", "-f", "null", "-"], capture_output=True, text=True).stderr
-        cortes = [tuple(map(int, m.split(":"))) for m in __import__("re").findall(r"crop=(\d+:\d+:\d+:\d+)", r)]
-        if cortes:
+        util = _tarja(arq, float(c.get("inicio", 0)))
+        if util:
             w0, h0 = _dimensoes(arq)
-            cw, ch = max(x[0] for x in cortes), max(x[1] for x in cortes)
+            cw, ch = util
             if ch < h0 * 0.94 or cw < w0 * 0.94:
                 erros.append(f"R13 TARJA: cena {k + 1} ({c['clipe']}) tem faixa preta embutida ({w0}x{h0} → útil {cw}x{ch}); "
                              "recortar o arquivo ANTES de montar.")
@@ -519,7 +584,8 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
                 avisos.append(f"⚠️ R23 SUJEITO (aviso, não barra — dono 16/12): só {sum(corpo)}/{len(corpo)} cenas mostram o sujeito (mínimo 40%).")
             if tipo == "pessoa":
                 for k, c in enumerate(cenas):
-                    if c.get("_sujeito") and not eh_3d[k] and not str(c.get("clipe", "")).startswith("commons_") and not c.get("sujeito_real_fonte"):
+                    if c.get("_sujeito") and not eh_3d[k] and not str(c.get("clipe", "")).startswith("commons_") \
+                            and not c.get("sujeito_real_fonte") and not cfg.get("sujeito_real_fonte"):
                         avisos.append(f"⚠️ R23 SUJEITO (aviso, não barra — dono 16/12): cena {k + 1} diz mostrar a pessoa mas usa {c.get('clipe')} (banco de imagem). Pessoa = 3D do "
                                      'personagem do canal, foto/clipe REAL dela (commons_*) ou "sujeito_real_fonte" com a fonte.')
     # R19 3D BONITO (dono 29/11, vd024: "o personagem… os braços dele ficam no meio do corpo, ele fica feio"; bom
@@ -586,9 +652,7 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
         if not arq.exists():
             continue
         dur = max((tps15[k][1] - tps15[k][0]) * float(c.get("velocidade") or 1), 0.5)
-        r = subprocess.run(["ffmpeg", "-nostdin", "-v", "info", "-ss", f"{float(c.get('inicio', 0)):.2f}", "-t", f"{dur:.2f}",
-                            "-i", str(arq), "-vf", "mpdecimate,showinfo", "-f", "null", "-"], capture_output=True, text=True).stderr
-        novos = r.count("pts_time:") / dur
+        novos = _quadros_novos(arq, float(c.get("inicio", 0)), dur) / dur
         if novos < 15:
             erros.append(f"R15 TRAVADO: cena {k + 1} ({c['clipe']}@{c.get('inicio', 0)}s) só tem {novos:.0f} quadros novos/s "
                          f"(repete quadros, parece engasgo); trocar a tomada ou o clipe.")
@@ -606,6 +670,21 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
                 erros.append(f"R14 TRECHO: cena {k + 1} ({c['clipe']}@{ini}s, {dur:.2f}s) atravessa corte interno; trechos que cabem: {cabem}.")
     except (OSError, ValueError):
         pass
+    # R0 BOTÃO DO CTA (vd079, 29/12): a palavra do botão caía na cena do loop e só o editor, 4 min depois, percebia
+    cta = cfg.get("cta")
+    if isinstance(cta, dict) and cfg.get("loop", True) and len(cenas) > 1:
+        try:
+            pal = json.loads((pasta / "palavras.json").read_text(encoding="utf-8"))
+            pal = pal if isinstance(pal, list) else pal["palavras"]
+            limpa = lambda w: re.sub(r"[^\wÀ-ÿ-]", "", w.lower())
+            alvo = [limpa(w) for w in cta["em"].split()]
+            ini = [w["inicio"] for i, w in enumerate(pal) if w["inicio"] >= tempos[-2][0] - 0.01
+                   and [limpa(x["palavra"]) for x in pal[i:i + len(alvo)]] == alvo]
+            if ini and tempos[-1][0] - ini[0] < 0.8:
+                erros.append(f"R0 BOTÃO DO CTA: '{cta.get('texto')}' ficaria {max(0, tempos[-1][0] - ini[0]):.1f} s na tela (mínimo 0,8); "
+                             "escolher em \"cta.em\" uma palavra da cena do CTA, antes da cena do loop.")
+        except (OSError, KeyError, ValueError):
+            pass
     # R11 VOZ LENTA (dono 24/11): ritmo mínimo medido nos 12 vídeos editados pelo dono
     try:
         pal = json.loads((pasta / "palavras.json").read_text(encoding="utf-8"))
@@ -649,16 +728,18 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
 
 
 def _quadro(arq: Path, t: float):
-    """Quadro 48x85 (vertical) em cinza + cor média, para comparar cenas vizinhas."""
-    import numpy as np
+    """Quadro 48x85 (vertical) em cor, para comparar cenas vizinhas."""
     if not arq.exists():
         return None
+    v = _guardada("quadro", arq, (round(t, 2),), lambda: _ler_quadro(arq, t))
+    return np.array(v, dtype=np.uint8).reshape(85, 48, 3).astype(float) if v else None
+
+
+def _ler_quadro(arq: Path, t: float) -> list[int]:
     r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(arq), "-frames:v", "1",
                         "-vf", "crop=ih*9/16:ih,scale=48:85", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                        capture_output=True)
-    if len(r.stdout) < 48 * 85 * 3:
-        return None
-    return np.frombuffer(r.stdout[:48 * 85 * 3], dtype=np.uint8).reshape(85, 48, 3).astype(float)
+    return list(r.stdout[:48 * 85 * 3]) if len(r.stdout) >= 48 * 85 * 3 else []
 
 
 def _parecido(a, b) -> float:

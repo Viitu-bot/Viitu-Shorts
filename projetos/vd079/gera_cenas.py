@@ -10,7 +10,8 @@ def c(em,clipe,inicio,alvo,zoom,parte,sens,func,enq,**k):
     d.update(k); d["zoom"]=[zoom[0],round(max(zoom[1],zoom[0]+.13),2)]; return d
 def s(arq,db,dur,desc,em,no): return [{"arquivo":arq,"db":db,"dur":dur,"desc":desc,"em":em,"no_clipe":no}]
 cenas=[
- c("Esse maluco","tel_ext.mp4",5.45,[.4,.42],[1.0,1.13],"GANCHO","espanto","REAL: a escavadeira inclinada em cima das vigas, no alto do prédio (ÁPICE VISÍVEL: sim)","AÇÃO: a máquina e o operador (centro = a máquina)",_choque="perigo",
+ c("Esse maluco","tel_ext.mp4",5.45,[.4,.42],[1.0,1.13],"GANCHO","espanto","REAL: a escavadeira inclinada em cima das vigas, no alto do prédio (ÁPICE VISÍVEL: sim)","AÇÃO: a máquina e o operador (centro = a máquina)",_choque="contraste",
+   trecho_conferido="olhado quadro a quadro 29/12: sem corte, é a câmera chegando perto depressa",
    sfx_cena=s(RANGE,-9,1.4,"metal bridge creaking","sobe",6.1)),
  c("dirigindo","tel_lado.mp4",4.0,[.25,.5],[1.35,1.45],"GANCHO","absurdo","REAL: de óculos escuros, dirigindo com a máquina empinada","AÇÃO: o operador e a cabine (centro = o operador)",_choque="contraste",
    sfx_cena=s(HIDRA,-14,1.2,"a big hydraulic piston pushing","escavadeira.",5.1)),
@@ -19,7 +20,8 @@ cenas=[
    sfx_cena=s(RANGE,-11,1.3,"metal bridge creaking","duas",12.1)),
  c("Se a","tel_lado.mp4",6.55,[.3,.6],[1.75,1.85],"INÍCIO","tensão","REAL: de perto, a esteira rodando em cima da viga","CLOSE: a esteira na viga (centro = a esteira)",seta=[560,1090,60],
    sfx_cena=s(ARRASTA,-12,1.0,"metal grinding screech","patinar,",6.8)),
- c("é ladeira","conv_ext.mp4",10.2,[.42,.5],[1.1,1.22],"INÍCIO","medo","REAL: a mesma máquina pendurada numa rampa de vigas, com o buraco embaixo","AÇÃO: a máquina na ladeira (centro = a máquina)",_choque="perigo"),
+ c("é ladeira","conv_ext.mp4",10.2,[.42,.5],[1.1,1.22],"INÍCIO","medo","REAL: a mesma máquina pendurada numa rampa de vigas, com o buraco embaixo","AÇÃO: a máquina na ladeira (centro = a máquina)",_choque="perigo",
+   trecho_conferido="olhado quadro a quadro 29/12: sem corte, é a câmera virando"),
  c("O truque","tel_lado.mp4",12.4,[.5,.28],[1.3,1.4],"INÍCIO","curiosidade","REAL: o braço da máquina esticado por cima da beirada","AÇÃO: o braço (centro = o braço)",
    sfx_cena=s(HIDRA,-10,1.3,"a big hydraulic piston pushing","braço:",13.0)),
  c("ele passa","tel_lado.mp4",9.05,[.615,.385],[1.3,1.43],"INÍCIO","descoberta","REAL: a ponta do braço passa da beirada, dobra por cima do cano e segura no telhado (ÁPICE VISÍVEL: sim)","CLOSE: a ponta do braço enganchando, na ação (centro = a ponta)",seta=[800,740,70],seta_auto={"atraso":1.1},
@@ -40,7 +42,7 @@ cfg={
  "impacto_em":["Mas subir"],
  "destaques":["telhado","escavadeira","toneladas","vigas","patinar","braço","engancha","puxa","rolante"],
  "musica":"jogo_antigo/animado_humor/polka_pixel_kevin_macleod.mp3",
- "cta":{"em":"Comenta","texto":"💬 COMENTA"},"cta_tipo":"pergunta","video_anterior":"vd078",
+ "cta":{"em":"pilotava","texto":"💬 COMENTA"},"cta_tipo":"pergunta","video_anterior":"vd078",
  "sujeito":{"nome":"o operador de demolição Mr. Demo (@mr.demo.nyc)","tipo":"pessoa"},
  "sujeito_real_fonte":"vídeos virais crus do TikTok do próprio autor (crédito na descrição)",
  "bruto_livre":["tel_ext.mp4","tel_lado.mp4","tel_pov.mp4","tel_fim.mp4","conv_pov.mp4","conv_ext.mp4","rol_pov.mp4","rol_ext.mp4"],

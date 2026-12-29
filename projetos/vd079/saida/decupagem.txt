@@ -1,0 +1,27 @@
+# Decupagem vd079 — formato cena_real — música jogo_antigo/animado_humor/polka_pixel_kevin_macleod.mp3
+1. 0.0-1.6s [GANCHO] "Esse maluco" — tel_ext.mp4 @5.45s — REAL: a escavadeira inclinada em cima das vigas, no alto do prédio (ÁPICE VISÍVEL: sim) — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @6.1s']
+2. 1.6-3.1s [GANCHO] "dirigindo" — tel_lado.mp4 @4.0s — REAL: de óculos escuros, dirigindo com a máquina empinada — sons: ['hidraulico_grande.mp3 @5.1s']
+3. 3.1-4.8s [INÍCIO] "São quase" — tel_ext.mp4 @1.5s — REAL: vista da rua, a máquina inteira pendurada entre o chão e o telhado — sons: []
+4. 4.8-6.2s [INÍCIO] "em cima" — conv_pov.mp4 @11.6s — REAL: do banco do operador, só as duas vigas e o buraco — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @12.1s']
+5. 6.2-7.3s [INÍCIO] "Se a" — tel_lado.mp4 @6.55s — REAL: de perto, a esteira rodando em cima da viga — sons: ['gen_metal_brake_shoes_grinding_hard_against_a_steel_rail_w.mp3 @6.8s']
+6. 7.3-9.0s [INÍCIO] "é ladeira" — conv_ext.mp4 @10.2s — REAL: a mesma máquina pendurada numa rampa de vigas, com o buraco embaixo — sons: []
+7. 9.0-10.3s [INÍCIO] "O truque" — tel_lado.mp4 @12.4s — REAL: o braço da máquina esticado por cima da beirada — sons: ['hidraulico_grande.mp3 @13.0s']
+8. 10.3-12.5s [INÍCIO] "ele passa" — tel_lado.mp4 @9.05s — REAL: a ponta do braço passa da beirada, dobra por cima do cano e segura no telhado (ÁPICE VISÍVEL: sim) — sons: ['trava_metal_solta.mp3 @10.2s']
+9. 12.5-13.7s [INÍCIO] "e puxa" — tel_lado.mp4 @15.3s — REAL: a máquina subindo a viga, puxada pelo próprio braço — sons: ['hidraulico_grande.mp3 @15.6s']
+10. 13.7-14.9s [MEIO] "Mas subir" — tel_fim.mp4 @5.2s — REAL: do banco, chegando no telhado — sons: []
+11. 14.9-16.1s [MEIO] "Teve dia" — rol_pov.mp4 @3.6s — REAL: de dentro da cabine, olhando pra baixo — sons: ['gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 @4.3s']
+12. 16.1-17.4s [MEIO] "escada rolante." — rol_ext.mp4 @9.2s — REAL: a escavadeira descendo a escada rolante (ÁPICE VISÍVEL: sim) — sons: ['trava_metal_solta.mp3 @9.7s']
+13. 17.4-19.1s [CTA] "Por quanto" — tel_pov.mp4 @2.4s — REAL: no lugar do operador, com os pés pendurados — sons: []
+14. 19.1-20.3s [FINAL] "Comenta" — tel_ext.mp4 @8.0s — REAL: a câmera abre e mostra a altura; emenda no gancho — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "metal bridge creaking" → strong (z 3.8)
+✅ cena 2: hidraulico_grande.mp3 — pedido "a big hydraulic piston pushing" → strong (z 3.7)
+✅ cena 4: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "metal bridge creaking" → strong (z 3.8)
+✅ cena 5: gen_metal_brake_shoes_grinding_hard_against_a_steel_rail_w.mp3 — pedido "metal grinding screech" → strong (z 4.8)
+✅ cena 7: hidraulico_grande.mp3 — pedido "a big hydraulic piston pushing" → strong (z 3.7)
+✅ cena 8: trava_metal_solta.mp3 — pedido "a heavy metal clunk" → strong (z 3.2)
+✅ cena 9: hidraulico_grande.mp3 — pedido "a big hydraulic piston pushing" → strong (z 3.7)
+✅ cena 11: gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3 — pedido "metal bridge creaking" → strong (z 3.8)
+✅ cena 12: trava_metal_solta.mp3 — pedido "a heavy metal clunk" → strong (z 3.2)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

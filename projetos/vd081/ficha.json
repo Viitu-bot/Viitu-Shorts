@@ -1,0 +1,51 @@
+{
+ "projeto": "vd081",
+ "aberta_em": "2026-12-29",
+ "respostas": {
+  "gente": {
+   "nota": 2,
+   "porque": "os foguistas em 7 das 14 cenas, com o chinelo na tela"
+  },
+  "resposta_tarde": {
+   "nota": 2,
+   "porque": "a tampa só aparece aos 9,3 s de 21,2 (44%) e o Mas vem colado"
+  },
+  "rever": {
+   "nota": 2,
+   "porque": "a tora inteira some no fogo em 1 segundo: dá vontade de ver de novo"
+  },
+  "cena1": {
+   "nota": 2,
+   "porque": "de chinelo, joga um tronco num buraco em brasa no chão; entende sem som"
+  },
+  "imagem_prova": {
+   "nota": 2,
+   "porque": "14 de 14 mostram o que a voz diz; o tamanco faz o chinelo de madeira"
+  },
+  "duracao": {
+   "nota": 1,
+   "porque": "21 segundos",
+   "auto": true
+  },
+  "cenas3d": {
+   "nota": 2,
+   "porque": "0% das cenas em 3D",
+   "auto": true
+  },
+  "generico": {
+   "nota": 2,
+   "porque": "0 de 14 cenas são banco comum, sem contraste, contradição ou símbolo",
+   "auto": true
+  },
+  "estetica": {
+   "nota": 2,
+   "porque": "exagero limpo ligado",
+   "auto": true
+  },
+  "mandar": {
+   "nota": 2,
+   "porque": "frase de boteco: sim · quem recebe: sim",
+   "auto": true
+  }
+ }
+}

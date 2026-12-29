@@ -20,7 +20,7 @@
  ],
  "musica": "jogo_antigo/animado_humor/polka_pixel_kevin_macleod.mp3",
  "cta": {
-  "em": "Comenta",
+  "em": "pilotava",
   "texto": "💬 COMENTA"
  },
  "cta_tipo": "pergunta",
@@ -92,7 +92,8 @@
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "_choque": "perigo",
+   "_choque": "contraste",
+   "trecho_conferido": "olhado quadro a quadro 29/12: sem corte, é a câmera chegando perto depressa",
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_metal_suspension_bridge_creaking_and_rattling_in_stro.mp3",
@@ -245,7 +246,8 @@
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
-   "_choque": "perigo"
+   "_choque": "perigo",
+   "trecho_conferido": "olhado quadro a quadro 29/12: sem corte, é a câmera virando"
   },
   {
    "em": "O truque",
