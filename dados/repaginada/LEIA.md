@@ -56,6 +56,8 @@ Ressalva honesta: entraram juntas, então o dado não separa qual pesou mais. O 
 - **Régua:** normal de hoje ≈ 1.800. Sucesso = passar de 3× (≈ 5.500). Passou → os próximos 5 iguais a ele. 20 vídeos sem nenhum passar → trocar a IDEIA, nunca o horário.
 - **Risco de direitos:** hoje o TikTok é exceção (§0j); aqui vira a fonte principal. É o que esses canais fazem, mas o autor pode pedir a retirada, 3 avisos de direitos em 90 dias derrubam o canal, e desde 01/10/2026 o YouTube reduz o alcance de clipe reenviado sem nada novo. Por isso: roteiro, voz, cortes e crédito sempre; imagem livre quando houver.
 
+- **Conselho (29/12, `dados/conselho/2026-12-29_1143_…`): aprovar com ajuste.** Ajuste aceito: não prender os 20 vídeos à mesma frase ("Esse cara…"); o que se repete é o FORMATO (pessoa real, ação no 1º quadro, truque), o gancho varia de gatilho. O que o conselho lembrou: máquina/processo com gente dentro (bombeiros, linha viva) continua valendo. (Rodou com os modelos menores do Gemini: a cota do dia acabou.)
+
 ## 6. O que já está agendado
 - **Cabem (6), trocando só a abertura branca:** vd075 aço em brasa 29/12 18h · vd076 prático do navio 30/12 18h · vd055 corrente de retorno 31/12 06h · vd077 piloto vermelho 31/12 18h · vd058 arraia 01/01 06h · vd057 rede de pesca 01/01 18h.
 - **Não cabem (7), guardar sem apagar:** vd053 Onoda 30/12 06h · vd062 duas bombas 02/01 · vd065 botijão 03/01 · vd066 soldados na ponte 04/01 · vd069 alpinista 05/01 · vd070 água no óleo 06/01 · vd073 celular 07/01.
@@ -73,3 +75,6 @@ Ressalva honesta: entraram juntas, então o dado não separa qual pesou mais. O 
 ## 8. O que NÃO está provado
 - Tudo aqui é comparação, não experimento: canal de clipe real pode ter outras vantagens.
 - Os vídeos recentes de cena real ainda não decolaram (7 raios 1,2 mil; onda 1,4 mil; abelha 1,6 mil com menos de 1 dia). No 7 raios não havia a cena real do fato; na onda, o 1º quadro mostra mar calmo. Os 20 vídeos servem para tirar essa dúvida.
+
+## 9. Teste da abertura sem clarão
+vd075 (aço em brasa, sai 29/12 18h): os 6 primeiros quadros trocados pela imagem do 7º, som intacto, 17,5 s. O 1º instante passa a ser o homem puxando a barra em brasa, que antes ficava escondida no branco. Definitivo para vídeo novo: tirar o `FlashIdentidade` do Short.tsx (só com o sim do dono: BÍBLIA §2), mantendo o ding.
