@@ -221,7 +221,7 @@ def c17():
 @cena('18', 28.86)
 def c18():
     """Com gente: miado na cara."""
-    dia((-.62, 2.36)); gt = G((0, -.55, -.30), 0, 2.35, palp=.10); bc = bocao_g(gt); L = [letras('MIAU', (0, 0, 0), .26, massa(c, digital=0), FONTE, (86, 0, 0), .03) for c in ('#E0243C', '#F4B92E', '#12A5A0')]; C = Cam((0, (0, -4.8, 1.30), (0, 0, 1.12), 62, (0, -.9, 1.0)))
+    dia((-.62, 2.36)); gt = G((0, -.55, -.30), 0, 2.35, palp=.10); bc = bocao_g(gt); L = [letras('MIAU', (0, 0, 0), .225, massa(c, digital=0), FONTE, (86, 0, 0), .03) for c in ('#E0243C', '#F4B92E', '#12A5A0')]; C = Cam((0, (0, -4.8, 1.30), (0, 0, 1.12), 62, (0, -.9, 1.0)))
     def pose(t):
         C(t); a = (t % .67) / .67; k = SEN(min(1, a / .8) * M.pi); bc.scale = (1.25 * (.4 + .6 * k), 1.2, max(.05, 1.55 * k)); cab(gt, -12 * k, 0, 6 * SEN(t * 5)); rosto(gt, 0, .1, .10 + .75 * k); orelhas_g(gt, .5 * k); gt['raiz'].location.x = .008 * SEN(t * 50) * k
         for i, o in enumerate(L): u = (t - .10 - .33 * i) / .75; v_ = 0 < u < 1; o.location = ((-.24, .20, -.02)[i], -1.3 - .5 * max(0, u), 1.58 + .24 * max(0, u) + (.0, .06, .14)[i] * .6); s = (.35 + .75 * max(0, min(1, u * 1.6))); o.scale = (max(.001, s if v_ else 0),) * 3; o.rotation_euler = (R(86), R((-14, 12, 0)[i]), 0); _some(o, not v_)
