@@ -1,0 +1,575 @@
+{
+ "formato": "cena_real",
+ "fonte_viral": {
+  "link": "https://www.tiktok.com/@guilty_of_treeson/video/7688403093347667231",
+  "views": 4600000
+ },
+ "impacto_em": [
+  "Mas se"
+ ],
+ "destaques": [
+  "amarrado",
+  "serra",
+  "casas",
+  "fatiada",
+  "salame",
+  "quilos",
+  "tonelada",
+  "chão",
+  "corda",
+  "tranco",
+  "galho",
+  "gênio"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3",
+ "cta": {
+  "em": "gênio",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "video_anterior": "vd083",
+ "sujeito": {
+  "nome": "o podador amarrado na árvore gigante (@guilty_of_treeson)",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos do TikTok do próprio podador (crédito na descrição)",
+ "bruto_livre": [
+  "empurra.mp4",
+  "serra.mp4",
+  "inteira.mp4",
+  "casas.mp4",
+  "fatia.mp4",
+  "tomba.mp4",
+  "puxa.mp4",
+  "freio.mp4",
+  "chao.mp4",
+  "corda.mp4",
+  "bate.mp4",
+  "tranco.mp4",
+  "amarrado.mp4",
+  "galho.mp4",
+  "sobe.mp4",
+  "cima.mp4"
+ ],
+ "sem_3d": "formato cena_real (repaginada, dono 29/12): só imagem real",
+ "revisao_pt_ok": "revisor de português (Gemini) 29/12: 0 graves",
+ "creditos_descricao": "Imagens (TikTok): @guilty_of_treeson. Apoio (Pexels): RDNE Stock project. Música: Boss, SketchyLogic (CC0). Sons: ElevenLabs.",
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"
+ },
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [],
+ "som_v2": {
+  "musica_alvo_db": -11,
+  "whoosh_em": [
+   "Mas se",
+   "Quem nunca"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "wooden_floor@1",
+   "serra_motor@2",
+   "batida_seca@5",
+   "rope_being@8",
+   "heavy_weight@12",
+   "serra_ligada@15"
+  ],
+  "sfx_3d": [],
+  "sfx_db": 2,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ },
+ "cenas": [
+  {
+   "em": "Esse cara",
+   "clipe": "empurra.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.6,
+    0.35
+   ],
+   "zoom": [
+    1.15,
+    1.28
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: visto de cima, a pessoa amarrada no topo da árvore empurra o pedaço que acabou de serrar, e ele despenca na quadra lá embaixo (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a pessoa presa no tronco e o pedaço caindo (centro = o corte)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "contradição",
+   "legenda_y": 1200,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
+     "db": -8,
+     "dur": 0.9,
+     "desc": "wood creaking",
+     "em": "cara",
+     "no_clipe": 0.45
+    }
+   ]
+  },
+  {
+   "em": "que ele",
+   "clipe": "serra.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: visão dele, a motosserra comendo o tronco com a rua lá embaixo",
+   "_enquadramento": "CLOSE: a motosserra no tronco em que ele está amarrado (centro = a motosserra)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "perigo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/serra_motor_lamina.mp3",
+     "db": -10,
+     "dur": 1.1,
+     "desc": "a chainsaw",
+     "em": "serra.",
+     "no_clipe": 1.0
+    }
+   ]
+  },
+  {
+   "em": "Se cair",
+   "clipe": "inteira.mp4",
+   "inicio": 1.3,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "ameaça",
+   "_funcao": "REAL: a árvore inteira se solta do toco e vai embora",
+   "_enquadramento": "AÇÃO: o tronco gigante tombando (centro = o tronco)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "perigo"
+  },
+  {
+   "em": "esmaga",
+   "clipe": "casas.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: visão dele, a tora solta passa voando por cima das casas",
+   "_enquadramento": "AÇÃO: a tora caindo na direção das casas (centro = a tora)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "perigo"
+  },
+  {
+   "em": "então ela",
+   "clipe": "fatia.mp4",
+   "inicio": 0.5,
+   "alvo": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "satisfação",
+   "_funcao": "REAL: a mão dele empurra a fatia da árvore, e ela cai no quintal",
+   "_enquadramento": "AÇÃO: a mão empurrando a fatia (centro = a fatia)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "legenda_y": 1200,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+     "db": -8,
+     "dur": 0.7,
+     "desc": "heavy thud",
+     "em": "fatiada,",
+     "no_clipe": 1.2
+    }
+   ]
+  },
+  {
+   "em": "que nem",
+   "clipe": "salame.mp4",
+   "inicio": 0.35,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "riso",
+   "_funcao": "APOIO: a faca fatiando o salame, a comparação de boteco",
+   "_enquadramento": "CLOSE: a faca no salame (centro = o salame)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_knife_slicing_through_a_soft_omelette_on_a_woode.mp3",
+     "db": -12,
+     "dur": 0.7,
+     "desc": "a knife cutting food",
+     "em": "salame.",
+     "no_clipe": 0.9
+    }
+   ]
+  },
+  {
+   "em": "Tora de",
+   "clipe": "tomba.mp4",
+   "inicio": 0.7,
+   "alvo": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "peso",
+   "_funcao": "REAL: a tora amarrada na corda tomba do lado da pessoa",
+   "_enquadramento": "AÇÃO: a tora tombando do lado dele (centro = a tora e a pessoa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "perigo",
+   "legenda_y": 1200,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
+     "db": -10,
+     "dur": 0.8,
+     "desc": "wood creaking",
+     "em": "quilos,",
+     "no_clipe": 1.3
+    }
+   ]
+  },
+  {
+   "em": "puxa uma",
+   "clipe": "puxa.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: a tora some lá embaixo e as cordas azuis esticam no tronco",
+   "_enquadramento": "CLOSE: as cordas segurando o tranco no tronco (centro = as cordas azuis)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3",
+     "db": -9,
+     "dur": 1.1,
+     "desc": "rope stretching",
+     "em": "tonelada.",
+     "no_clipe": 0.8
+    }
+   ]
+  },
+  {
+   "em": "O truque",
+   "clipe": "freio.mp4",
+   "inicio": 0.65,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "descoberta",
+   "_funcao": "REAL: a câmera desce o tronco até o freio azul amarrado no pé da árvore, com a corda no chão (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a câmera descendo até o freio da corda (centro = o freio azul)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "contraste"
+  },
+  {
+   "em": "a turma",
+   "clipe": "chao.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "controle",
+   "_funcao": "REAL: o ajudante no chão deixando a corda correr nas mãos",
+   "_enquadramento": "CLOSE: as mãos na corda (centro = as mãos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo"
+  },
+  {
+   "em": "e freia",
+   "clipe": "corda.mp4",
+   "inicio": 0.35,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: vista de cima, a tora desce mansinha pendurada na corda",
+   "_enquadramento": "AÇÃO: a tora descendo na corda (centro = a tora)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo"
+  },
+  {
+   "em": "Mas se",
+   "clipe": "bate.mp4",
+   "inicio": 0.9,
+   "alvo": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: a tora balança na corda e bate na árvore do lado",
+   "_enquadramento": "AÇÃO: a tora batendo no outro tronco (centro = a tora)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "perigo",
+   "legenda_y": 1200,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+     "db": -7,
+     "dur": 1.0,
+     "desc": "a heavy thud",
+     "em": "uma",
+     "no_clipe": 1.65
+    }
+   ]
+  },
+  {
+   "em": "o tranco",
+   "clipe": "tranco.mp4",
+   "inicio": 0.9,
+   "alvo": [
+    0.4,
+    0.42
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: visto de cima, o pedaço cai do lado do telhado e o tronco balança com a pessoa em cima",
+   "_enquadramento": "AÇÃO: a pessoa no topo do tronco balançando (centro = a pessoa e o corte)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "perigo",
+   "legenda_y": 1200,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+     "db": -10,
+     "dur": 0.6,
+     "desc": "heavy thud",
+     "em": "tronco.",
+     "no_clipe": 1.8
+    }
+   ]
+  },
+  {
+   "em": "E adivinha",
+   "clipe": "amarrado.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.72,
+    0.42
+   ],
+   "zoom": [
+    1.3,
+    1.43
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "aperto",
+   "_funcao": "REAL: a pessoa agarrada no tronco, com a motosserra na mão, presa pelo cinto",
+   "_enquadramento": "AÇÃO: a pessoa presa no tronco, de perto (centro = a pessoa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "contradição",
+   "legenda_y": 1200
+  },
+  {
+   "em": "Quem nunca",
+   "clipe": "galho.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "CTA",
+   "_sensacao": "riso",
+   "_funcao": "REAL: visão dele, serrando o galho com a cidade minúscula embaixo",
+   "_enquadramento": "CLOSE: as mãos com a motosserra no galho (centro = as mãos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "perigo",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/serra_ligada.mp3",
+     "db": -10,
+     "dur": 1.1,
+     "desc": "a chainsaw",
+     "em": "serrou",
+     "no_clipe": 0.6
+    }
+   ]
+  },
+  {
+   "em": "é gênio",
+   "clipe": "sobe.mp4",
+   "inicio": 1.2,
+   "alvo": [
+    0.68,
+    0.45
+   ],
+   "zoom": [
+    1.12,
+    1.25
+   ],
+   "_parte": "CTA",
+   "_sensacao": "admiração",
+   "_funcao": "REAL: a pessoa sobe o tronco gigante só com a corda e as esporas",
+   "_enquadramento": "AÇÃO: a pessoa subindo, de corpo inteiro (centro = a pessoa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "contraste"
+  },
+  {
+   "em": "porque",
+   "clipe": "cima.mp4",
+   "inicio": 1.5,
+   "alvo": [
+    0.55,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: vista de cima, a tora começa a tombar com a pessoa do lado; emenda no gancho",
+   "_enquadramento": "AÇÃO: a tora tombando do lado da pessoa (centro = o corte)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada contínua, é a câmera ou a tora se mexendo",
+   "_choque": "perigo",
+   "legenda_y": 1200
+  }
+ ]
+}

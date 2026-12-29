@@ -3088,5 +3088,13 @@
     0.38
    ]
   ]
+ },
+ "gen_steel_strip_dragged_scraping_on_concrete_floor.mp3|1798219059083230328|metal scraping on concrete": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a triangle hit",
+   "ice cubes in a glass"
+  ]
  }
 }

@@ -111,7 +111,7 @@
    "clipe": "chinelo.mp4",
    "inicio": 6.52,
    "alvo": [
-    0.42,
+    0.34,
     0.62
    ],
    "zoom": [
@@ -129,8 +129,8 @@
    "trecho_conferido": "cortes de cada clipe medidos quadro a quadro 29/12 (azul 1,03/2,97/5,2 · chinelo 3,47/5,0/6,47/7,63 · tora 1,17/3,33 · brasa 1,8 · dentro 0,87); cada trecho cai inteiro numa tomada só",
    "_choque": "contradição",
    "seta": [
-    300,
-    1290,
+    200,
+    1495,
     60
    ],
    "legenda_y": 520
@@ -312,8 +312,8 @@
    "trecho_conferido": "cortes de cada clipe medidos quadro a quadro 29/12 (azul 1,03/2,97/5,2 · chinelo 3,47/5,0/6,47/7,63 · tora 1,17/3,33 · brasa 1,8 · dentro 0,87); cada trecho cai inteiro numa tomada só",
    "_choque": "contraste",
    "seta": [
-    540,
-    800,
+    640,
+    1110,
     70
    ],
    "seta_auto": {
@@ -396,6 +396,7 @@
    "revisao": "manual",
    "_sujeito": false,
    "trecho_conferido": "cortes de cada clipe medidos quadro a quadro 29/12 (azul 1,03/2,97/5,2 · chinelo 3,47/5,0/6,47/7,63 · tora 1,17/3,33 · brasa 1,8 · dentro 0,87); cada trecho cai inteiro numa tomada só",
+   "legenda_y": 1150,
    "_choque": "contraste"
   },
   {
