@@ -18,7 +18,7 @@ Base: HISA 2.0 do dono + engenharia reversa de A vida é uma maravilha, Zack D. 
 ## 2. Tiro Curto (12–15 s, 30–38 palavras) — curiosidade rápida, física bizarra, susto, gambiarra
 | Batida | Tempo | ROTEIRO | IMAGEM | SOM |
 |---|---|---|---|---|
-| 1. GANCHO | 0–3 s | quebra de expectativa | clipe real em movimento | ding + flash + ação alta |
+| 1. GANCHO | 0–3 s | quebra de expectativa | clipe real em movimento | ding + ação alta |
 | 2. AÇÃO | 3–6 s | o que está acontecendo | clipe real (fonte nova) | som de ação |
 | 3. RE-HOOK | ~6 s | nova pergunta/virada rápida | corte brusco + punch-in | hit curto |
 | 4. PAYOFF | 6–12 s | a resposta | 3D de 3–5 s se for invisível; senão real | som por evento |
@@ -60,7 +60,7 @@ X/TikTok/Archive pelo yt-dlp.
 | Som de ação (`sfx_cena`) | −2 a −6 dB | o que aparece na tela, na palavra |
 | Whoosh | quase na voz | na MAIORIA dos cortes (29/30 nos canais) |
 | Riser → vácuo → boom | alto | só na virada (1–2 por vídeo) |
-| Ding + flash | DING no nível da voz, fora do abaixamento | frame 0 (identidade; medido na entrega) |
+| Ding (sem clarão desde 29/12) | DING no nível da voz, fora do abaixamento | frame 0 (identidade; medido na entrega) |
 Mixagem em 2 grupos (leito −10 dB / efeitos −3 dB). Nota do OUVIDO (Gemini) ≥ 8 na trava de entrega.
 
 ## 6. Ordem de produção (cada etapa confere a planta)

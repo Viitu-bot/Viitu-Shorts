@@ -1,5 +1,5 @@
 # REPAGINADA DO VIITU SHORTS — estudo de 29/12/2026
-Pedido do dono: "tem muita coisa misturada… eu preciso de uma repaginada… quero entender o que eu tô fazendo de errado… olha os canais que eu quero me basear, eu quero modelar esses canais". **Estado: PROPOSTA, esperando o "pode".**
+Pedido do dono: "tem muita coisa misturada… eu preciso de uma repaginada… quero entender o que eu tô fazendo de errado… olha os canais que eu quero me basear, eu quero modelar esses canais". **Estado: APROVADA pelo dono em 29/12 ("gostei e aprovo as mudanças do viitu shorts, nao deixa perder a qualidade da edicao e mixagem") e APLICADA no projeto no mesmo dia.**
 Fonte: YouTube Data API lida em 29/12 (853 canais, 33.115 vídeos; 215 canais PT-BR de curiosidade com até 100 mil inscritos, 7.259 Shorts de 01/11 a 25/12) + YouTube Analytics do canal pelo vidIQ (12/10 a 28/12) + imagens públicas dos vídeos.
 
 ## 1. O que aconteceu com o canal
@@ -46,7 +46,7 @@ Ressalva honesta: entraram juntas, então o dado não separa qual pesou mais. O 
 - **HenriShorts** (31 mil, 77 mil): "Nenhuma máquina vai conseguir roubar o trabalho desse homem."
 - Molde comum: **a 1ª frase apresenta uma PESSOA e o absurdo que ela faz, com a cena já acontecendo** → 2 ou 3 frases do truque → virada ou reação. 14 a 28 s, seta/círculo vermelho, legenda branca ou amarela no meio.
 
-## 5. PROPOSTA — o Viitu novo
+## 5. O Viitu novo (aprovado)
 - **Promessa em 1 frase:** "Gente de verdade fazendo o que parece impossível, e o truque por trás."
 - **1 formato só por 20 vídeos:** cena real · 15 a 25 s · 1ª frase com a pessoa ("Esse cara…", "Essa mulher…", "Esses malucos…") · ação nítida no 1º quadro, entendida sem som · truque em 2 ou 3 frases · piada de boteco · loop.
 - **Fica:** voz Otto, humor, legenda branca de 1 palavra, seta/círculo, ding (som), música de jogo, som_v2, loop e CTA-ponte.
@@ -76,5 +76,6 @@ Ressalva honesta: entraram juntas, então o dado não separa qual pesou mais. O 
 - Tudo aqui é comparação, não experimento: canal de clipe real pode ter outras vantagens.
 - Os vídeos recentes de cena real ainda não decolaram (7 raios 1,2 mil; onda 1,4 mil; abelha 1,6 mil com menos de 1 dia). No 7 raios não havia a cena real do fato; na onda, o 1º quadro mostra mar calmo. Os 20 vídeos servem para tirar essa dúvida.
 
-## 9. Teste da abertura sem clarão
-vd075 (aço em brasa, sai 29/12 18h): os 6 primeiros quadros trocados pela imagem do 7º, som intacto, 17,5 s. O 1º instante passa a ser o homem puxando a barra em brasa, que antes ficava escondida no branco. Definitivo para vídeo novo: tirar o `FlashIdentidade` do Short.tsx (só com o sim do dono: BÍBLIA §2), mantendo o ding.
+## 9. A abertura sem clarão (feita nos 6 que cabiam)
+`tirar_clarao.py`: desfaz a conta do clarão nos quadros 5 e 6, cobre os quadros 0 a 4 com o quadro 5 limpo + leve aproximação (5% → 0) e deixa o resto igual. Conferido nos 6: mesmo
+número de quadros, som idêntico ao aprovado (cópia bit a bit), imagem do resto ≥ 0,995 de semelhança. Vídeo novo: o clarão saiu do `Short.tsx`; o ding ficou.

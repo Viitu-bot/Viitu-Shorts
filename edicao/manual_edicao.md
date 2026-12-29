@@ -86,7 +86,7 @@ o foley cai 15%); efeito de edição nunca em cima de palavra-gatilho (exceto o 
 ## 6. Transições (biblioteca e quando usar)
 | Momento | Visual | Som |
 |---|---|---|
-| Frame 0 | flash branco→amarelo 0,2 s | ding |
+| Frame 0 | a ação já acontecendo (sem clarão desde 29/12) | ding |
 | Corte comum | glitch RGB de 3 quadros | woosh/whip alternados |
 | Mesma cena, outro ângulo | corte seco (sem efeito) | só o corte em J do foley |
 | Virada/revelação (`impacto_em`) | zoom blur + RGB + flash + tremida | vácuo → boom |

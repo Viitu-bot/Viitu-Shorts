@@ -42,7 +42,7 @@ Número novo só entra no projeto com a base escrita aqui.
 ## Som
 | Regra | Valor | Base | Fonte |
 |---|---|---|---|
-| Ding + flash no frame 0, audível | ding no nível da voz | D | identidade do dono |
+| Ding no frame 0, audível (o clarão saiu em 29/12) | ding no nível da voz | D | identidade do dono |
 | Música = faixa conhecida do nicho, pelo app | por formato | M + D | 33 Shorts (pesquisa/musicas_nicho.json): The Lost Soul Down ×4, The Next Episode ×3, Montagem PR Funk ×2; dono 19/11 |
 | Trilha própria (exceção) sob a fala / nas pausas | −18 / −6 dB | M | 35 Shorts (resumo_edicao.json) — ajuste do ouvido do dono 17/11: −14/−6 |
 | Whoosh | −3 dB, na maioria dos cortes | M | 35 Shorts (34/35 corte seco + whoosh; 29/30 na maioria dos cortes) |
@@ -67,7 +67,6 @@ Número novo só entra no projeto com a base escrita aqui.
 | Categoria: motivo oculto > recorde > perigo | — | M | 625 vídeos de 3 canais BR (logica_temas.md) |
 | Processo de bruto cronológico é prioridade | — | D | dono 19/11 |
 | Pesos do radar (frescor 25, força 25, categoria 20, lacuna 20, canal 10) | — | **H** | aviso; testar contra as views reais dos nossos vídeos |
-| Rodízio semanal de formatos | — | **H** | testar |
 | Mínimo de fontes por formato (7, 5, 4…) | — | **H** | aviso |
 
 ## Ferramenta de medição (20/11)

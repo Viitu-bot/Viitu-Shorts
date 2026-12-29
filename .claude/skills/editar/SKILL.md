@@ -66,7 +66,7 @@ aval do dono). Não renderizar planta reprovada.
 ## 2. Identidade e efeitos (o editor já faz; não reinventar)
 | Momento | Visual | Som |
 |---|---|---|
-| Frame 0 | flash branco→amarelo 0,2 s + seta vermelha | ding próprio |
+| Frame 0 | a ação já acontecendo + seta vermelha (sem clarão desde 29/12) | ding próprio |
 | Corte | corte SECO | kit `whoosh_corte` (alterna 3) |
 | Virada (`impacto_em`) | zoom blur + RGB + flash + tremida | riser → vácuo → boom |
 | Palavra-chave (`destaques`) | punch 4,5% + legenda branca maior | — |

@@ -16,6 +16,12 @@ repetiria, e que está no texto da voz) e `Quem recebe: …` (para quem ela mand
 a segunda, o tema não está bom: voltar ao /tema. No storyboard, a cena 1 leva [Contraste], [Contradição] ou [Símbolo]
 (`edicao/retencao_storyboard.md` §3).
 
+## A REPAGINADA (dono 29/12, BÍBLIA §0k) — vale sobre TUDO abaixo
+- Formato único `cena_real`: 15 a 25 s, 45 a 75 palavras. 1ª frase = a PESSOA + o absurdo que ela faz, com a cena já acontecendo ("Esse maluco levantou a escada inteira sozinho…").
+- Depois: o truque em 2 ou 3 frases → "mas" com o risco ou a virada → piada de boteco ligada à cena → CTA-ponte → loop.
+- Repete o FORMATO; muda a frase e o gatilho do gancho de um vídeo para o outro (não abrir dois seguidos com as mesmas 2 palavras).
+- 3D só se a cena real não mostra o lado de dentro: 1 inserção de até 4 s. Boneco do canal, massinha e "Por que…" como abertura padrão saíram.
+
 ## MÉTODO OBRIGATÓRIO (dono 01/12, vd026 — "falta uma skill para construir isso direito")
 Ler `edicao/molde_roteiro.md` (o molde oficial) e `.claude/skills/escada/SKILL.md` ANTES de escrever. O roteiro.md ganha a tabela **"## Mapa do espectador"** e só vai ao dono
 depois de `python3 -m viitu.roteiro_lint <p>` dar **0 ❌** (é a trava R20 da montagem, vd026+). Sem enchimento, sem narrar o que
@@ -57,7 +63,6 @@ a imagem mostra, resposta do gancho só depois de 25%, payoff só depois de 50%,
 - **Final:** termina na última palavra da revelação ou emenda no gancho (loop). PROIBIDO: CTA de inscrição/like no fim,
   resumo, moral, "da próxima vez…". Partes no roteiro.md: [GANCHO] [INÍCIO] [MEIO] [FINAL] (sem [CTA]).
 - Pergunta ao espectador, se houver, vai no MEIO/FINAL como parte da história, nunca como encerramento.
-- Antes de escrever: escolher a faixa da matriz 70/20/10 (`edicao/matriz_702010.md`) sem repetir o molde do vídeo anterior.
 
 # /roteiro: roteiro HISA que já nasce editável
 

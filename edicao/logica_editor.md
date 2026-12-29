@@ -47,7 +47,7 @@ aparece na maioria vira regra; listagem som-a-som do Gemini se mostrou não conf
 | Sons de meme | **0%** em 30 vídeos | nunca |
 | Vácuo/silêncio dramático | 13% | só na virada principal |
 | Animação 2D/3D | **53%** dos vídeos (GeneralTV 80%, A vida 60%, Andre 40%, KSO/Polaco 20%, Zack 100%) — inserções de **1–10 s** no meio explicando mecanismo/anatomia; Zack: vídeo todo em 3D | animação curta no trecho do mecanismo ✅ |
-| Assinatura sonora própria | nenhum canal tem — a identidade vem da CONSISTÊNCIA (mesmos whooshes, mesmo estilo visual) | nosso ding+flash é diferencial; manter o kit fixo |
+| Assinatura sonora própria | nenhum canal tem — a identidade vem da CONSISTÊNCIA (mesmos whooshes, mesmo estilo visual) | nosso ding é diferencial; manter o kit fixo |
 Conclusão: o padrão do nicho é **limpo e consistente** (música constante + whoosh nos cortes + pop nas marcas +
 foley + 2 booms + animação curta). Efeito "engraçadinho" ou de função não faz parte da linguagem desses canais.
 
@@ -72,7 +72,7 @@ Canal grande se reconhece pelo **conjunto pequeno e fixo** de sons que se repete
 mesma função. Regra: poucos sons, sempre os mesmos papéis, alternando 3 variações de cada.
 | Papel | Som | Fonte |
 |---|---|---|
-| **Logo sonoro** (frame 0) | ding próprio + flash branco→amarelo | ElevenLabs (nosso, exclusivo) |
+| **Logo sonoro** (frame 0) | ding próprio | ElevenLabs (nosso, exclusivo) |
 | Corte | whoosh de ar curto (3 variações) | kit `whoosh_corte` (Mixkit) |
 | Detalhe marcado | pop limpo | kit `pop_marca` |
 | Revelação | riser → vácuo → boom cinematográfico | kit `riser_tensao` + `impacto_revelacao` |
@@ -91,7 +91,7 @@ qualquer trecho de música/filme/meme famoso (Content ID). Boom só 1–2 por v�
 ## 3. Mapa de decisão: MOMENTO do roteiro → efeito
 | Momento (detectar no roteiro) | Visual | Som | Regra |
 |---|---|---|---|
-| Frame 0 / gancho | flash identidade + seta vermelha | ding próprio + foley alto da cena | voz em 0,0 s |
+| Frame 0 / gancho | ação já acontecendo + seta vermelha | ding próprio + foley alto da cena | voz em 0,0 s |
 | "A maioria acha…" (mito) | legenda riscada / X vermelho | `errado_mito` | 1 por vídeo |
 | "…mas o motivo real é" | punch-in + legenda branca maior | `certo_resposta` ou ding | |
 | Número / dado | número grande animado (contador) | `ding_fato` | auto: dígitos, mil, milhões |

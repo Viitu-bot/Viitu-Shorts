@@ -1,5 +1,8 @@
 # Estratégia de profissionalização do canal — auditoria de 15/12/2026 (+ rotinas recorrentes)
 
+**Desde 29/12 vale a repaginada (`dados/repaginada/LEIA.md`, BÍBLIA §0k): um formato só, 1 vídeo por dia. O rodízio e o teste de formatos abaixo são HISTÓRICO.**
+
+
 Fontes: YouTube Analytics do canal (via vidIQ, 15/12), lista dos 80+ Shorts publicados (12/10–15/12), canais parecidos e estouros do vidIQ. Número só dessas fontes; o que é hipótese está marcado como HIPÓTESE.
 
 ## 1. Achado principal: o desempenho caiu quando o formato mudou

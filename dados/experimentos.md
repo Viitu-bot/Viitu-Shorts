@@ -1,4 +1,7 @@
 # Experimento de formatos — INICIADO 15/12/2026 (dono: "Pode começar o teste de formatos")
+
+**ENCERRADO em 29/12: o teste de formatos acabou com a repaginada (BÍBLIA §0k). Próximo experimento = 20 vídeos `cena_real`, meta 5,5 mil views. O texto abaixo é histórico.**
+
 Detalhe e hipóteses: `dados/estrategia_canal.md` §1–3. Conselho: `dados/conselho/2026-12-15_1528_teste_de_formatos_dono_15_12_rod_zio_de_4_formatos.md`
 (o presidente e 5 conselheiros falharam por erro de modelo; só os revisores reserva responderam: estrutura válida, 3 vídeos por formato é o mínimo e 5 o ideal, F4 passa dos 25 s e F2 não tem 3D = exceções do dono por vídeo, loop e CTA-ponte iguais em todos os formatos para o teste ser puro).
 

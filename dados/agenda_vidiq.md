@@ -61,3 +61,12 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
   vd076 30/12 18h · TN_JFMIQKc4 (postId 9e433d80-899d-4558-a62d-fb17c9eb59b1)
   vd077 31/12 18h · Fx_eDGKmFN0 (postId 017a0d3b-7e82-46ee-8317-754a6095a87c)
   'Conteúdo alterado' ficou sem resposta (cenas reais, sem IA na imagem). Comentário fixado e enquete: à mão no app.
+- 29/12 (~11:50–12:05 UTC), REPAGINADA aprovada pelo dono — 6 TROCADOS pela versão sem clarão branco (mesmo título, descrição, capa, dia e hora; som idêntico). Conferido na lista do YouTube:
+  vd075 aço 29/12 18h · sNau9pEkCTU (postId f751872f-1d9d-477d-aff4-61f463ee07b1) · antigo NwCTC3lf8z8 desprogramado
+  vd076 navio 30/12 18h · mB1Hml_FRYo (postId 453a104c-64eb-4096-97ad-219a651c360b) · antigo TN_JFMIQKc4 desprogramado
+  vd055 corrente 31/12 06h · VyxkjacydKw (postId 33dc5eb4-513a-4583-a6e5-bd050b186117) · antigo ge6FtzsnM1s desprogramado
+  vd077 piloto 31/12 18h · j5KfsCmayCQ (postId df0400d0-ca5f-433c-acc1-cb29df65a9c9) · antigo Fx_eDGKmFN0 desprogramado
+  vd058_v2 arraia 01/01 06h · 6tcZ44gSDC4 (postId f16d144c-6e57-4c4f-9615-b4478b16ffb9) · antigo wDG5Nn81UlA desprogramado
+  vd057 rede 01/01 18h · NeysSo7kYKI (postId c78cc665-4365-4708-a254-d1d0e939146d) · antigo 91NKblZZo20 desprogramado
+  FORA DA FILA, guardados e privados (não apagados): vd053 Onoda vEoji7q1Vqc · vd062 wirLaCuhqoo · vd065 jkxVF2LaN24 · vd066 ZqTSIDpCyac · vd069 LZQPzD2DcNQ · vd070 1HoeYx-OrM4 · vd073 ukuPOhdeHnE.
+  Fila vazia de 02/01 em diante: 1 vídeo `cena_real` por dia, com o "pode" do dono. Comentário fixado e enquete: à mão no app.

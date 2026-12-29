@@ -82,21 +82,6 @@ export type Plano = {
   marcas_erro?: {f: number; tipo: string; dur?: number; pos?: number[]}[]; contadores?: {f0: number; f1: number; de: number; ate: number; prefixo: string; sufixo: string}[];
 };
 
-const AMARELO = '#FFD400';
-
-// ---------- identidade: flash branco → amarelo nos primeiros 0,2 s ----------
-const FlashIdentidade: React.FC = () => {
-  const frame = useCurrentFrame();
-  if (frame > 7) return null;
-  const branco = interpolate(frame, [0, 2, 4], [1, 0.85, 0], {extrapolateRight: 'clamp'});
-  const amarelo = interpolate(frame, [1, 3, 7], [0, 0.75, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  return (
-    <>
-      <AbsoluteFill style={{backgroundColor: AMARELO, opacity: amarelo, mixBlendMode: 'screen'}} />
-      <AbsoluteFill style={{backgroundColor: 'white', opacity: branco}} />
-    </>
-  );
-};
 
 // ---------- círculo perfeito que se desenha e acompanha o objeto ----------
 const CirculoMarca: React.FC<{marca: Marca}> = ({marca}) => {
@@ -561,7 +546,7 @@ export const Short: React.FC<{plano: Plano}> = ({plano}) => {
         <Sequence key={`sx${k}`} from={e.f} durationInFrames={e.dur ?? 60}><Audio src={staticFile(e.som)} volume={(x) => Q((e.vol ?? M(plano,'ding')) * DF(plano, e.f + x))} /></Sequence>
       ))}
 
-      <FlashIdentidade />
+      {/* sem clarão desde 29/12 (repaginada): o 1º quadro é a ação; a marca da abertura é só o DING */}
       <Sequence from={0} durationInFrames={30}><Audio src={staticFile('ding.mp3')} volume={(x) => Q(M(plano,'ding') * DF(plano, x))} /></Sequence>
 
       {/* FOLEY já mixado em Python: corte em J/L (entra antes do corte) + pan estéreo pelo lado do sujeito */}

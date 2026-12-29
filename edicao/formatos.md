@@ -1,9 +1,12 @@
 # FORMATOS DO CANAL + LÓGICA DA EDIÇÃO (19/11/2026)
-Obedece a `edicao/BIBLIA.md` (roteiro em 5 partes com CTA, identidade flash+ding, som imersivo). Presets em código:
+Obedece a `edicao/BIBLIA.md` (roteiro em 5 partes com CTA, identidade ding, som imersivo). Presets em código:
 `edicao/formatos.json` — o `cenas.json` declara `"formato"` e a trava `viitu.montagem` confere as regras do formato.
 Base: 33 Shorts dos canais de referência (pesquisa/reverso), Hall da Fama (11 raio-X) e as regras do dono.
 
-## 1. Os 7 formatos (variar = canal vivo; nunca o mesmo formato 2 dias seguidos)
+## 0. O formato do canal desde 29/12: `cena_real` (BÍBLIA §0k)
+Gente de verdade fazendo o que parece impossível + o truque por trás, 15–25 s. Vídeo novo usa SÓ este. A tabela abaixo é histórico dos projetos antigos.
+
+## 1. Os 7 formatos antigos (histórico; não usar em vídeo novo)
 | Formato | Quando usar | Roteiro (as 5 partes da BÍBLIA viram…) | Imagem | 3D | Assinatura de edição |
 |---|---|---|---|---|---|
 | **processo** — Como é feito | fábrica, ofício, construção | GANCHO = resultado/etapa estranha · INÍCIO = "a maioria acha…" · MEIO = etapas em ordem · FINAL = etapa satisfatória · CTA | **1 bruto cronológico** (cada cena = etapa nova) | ≤ 30%, só dentro da máquina | ASMR da máquina, câmera lenta no satisfatório |
@@ -13,13 +16,11 @@ Base: 33 Shorts dos canais de referência (pesquisa/reverso), Hall da Fama (11 r
 | **invencao** — A invenção genial | produto/engenharia que resolve um problema | GANCHO = a invenção em ação · INÍCIO = o problema · MEIO = como funciona · FINAL = demonstração · CTA | ≥ 4 fontes | ≤ 30% | som real do aparelho, antes→depois |
 | **recorde_historia** — O maior/o homem que… | escala, dinheiro, feito extremo | GANCHO = o número/feito · INÍCIO = contexto · MEIO = como foi possível · FINAL = revelação · CTA | ≥ 5 fontes | ≤ 35% (comparação de escala) | **contador** no número + ding |
 | **tiro_curto** — 12–15 s | física bizarra, susto, gambiarra | GANCHO · AÇÃO · **re-hook aos 6 s** · PAYOFF · CTA curto | 2+ fontes | ≤ 35% | hit no re-hook, corte brusco |
-Rodízio sugerido da semana: seg processo · ter motivo oculto · qua por dentro · qui erro/perigo · sex invenção ·
-sáb motivo oculto · dom recorde/história · o tiro curto entra em qualquer dia em que o melhor tema for rápido.
 
 ## 2. Lógica da edição: ACONTECIMENTO no roteiro → elemento (vale para todos os formatos)
 | Acontecimento (palavra/momento) | Visual | Som | Regra / NÃO usar quando |
 |---|---|---|---|
-| Frame 0 | **flash branco→amarelo** + seta no sujeito | **DING no nível da voz** | sempre; nunca tirar (identidade) |
+| Frame 0 | a ação já acontecendo + seta no sujeito | **DING no nível da voz** | sempre; sem clarão desde 29/12 |
 | Cada corte | corte SECO | whoosh (alternar 3) | na maioria dos cortes; sem whoosh na emenda do loop |
 | Palavra-chave (`destaques`) | punch-in 4,5% + legenda maior | — | no máx. 1 a cada 2 s |
 | Detalhe a observar ("repara", "aqui", "esse") | **círculo** que se desenha (ou seta) | pop | só se o detalhe está na tela naquele segundo |

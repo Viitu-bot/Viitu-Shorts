@@ -23,6 +23,8 @@ palavras.json (tempos reais da voz) e os arquivos dos clipes. Com qualquer ❌ o
   R16 OLHAR      cena real sem "alvo" medido ou com câmera parada (zoom < 0,12) barra — dono 28/11.
   R17 3D         vídeo sem bloco 3D do mecanismo barra (exceção: "sem_3d" com o motivo do dono) — dono 28/11.
   R20 ROTEIRO    (vd026+) roteiro reprovado pelo verificador viitu/roteiro_lint.py (enchimento, resposta cedo, sem Mapa do espectador…) — dono 01/12.
+  R26 FORMATO    (vd078+) repaginada do dono 29/12: formato "cena_real", 15–25 s, cena viral conferida (≥ 3 mi) ou imagem livre forte, a pessoa/ação
+                 na cena 1, 3D só como inserção de até 4 s e sem boneco do canal. Nesses vídeos o R17 (3D obrigatório) não vale.
   R25 ESTILO     (vd063+) som_v2 (mixagem da ponte, dono 23/12) + visual_v2 + estetica "exagero_limpo" (dono 25/12) obrigatórios.
   R24 RÉGUA      (vd063+) ficha do vídeo (viitu.regua) respondida até a etapa das cenas; nota 0 em critério-trava barra.
   R23 SUJEITO    (AVISO, não barra; dono 16/12 "não quero ficar barrando") (vd051+) tema específico (pessoa/coisa/lugar/evento): o cenas.json declara "sujeito" e o gancho + ≥ 40% das cenas mostram o
@@ -278,7 +280,7 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
             erros.append(f"R2 3D PICOTADO: {len(blocos)} blocos de 3D separados por clipe real "
                          f"(cenas {[[b[0] + 1, b[-1] + 1] for b in blocos]}). A explicação 3D é UM bloco contínuo.")
         dur3d = sum(tempos[k][1] - tempos[k][0] for k in idx3d)
-        if dur3d < 4:
+        if dur3d < 4 and int((re.match(r"vd(\d+)", projeto) or [0, 0])[1]) < 78:
             erros.append(f"R2 3D CURTO: {dur3d:.1f} s de 3D; a explicação precisa de ≥ 4 s para ser entendida.")
         lim3d = json.loads((RAIZ / "edicao" / "formatos.json").read_text(encoding="utf-8")).get(cfg.get("formato", ""), {}).get("max_3d_pct", 0.45)
         if dur3d > lim3d * total and not cfg.get("bloco_3d_longo"):     # só quando o dono pediu o 3D longo
@@ -495,7 +497,8 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
                              "YouTube cobre (nome/descrição embaixo, botões à direita); usar outra tomada/recorte com o alvo mais ao centro.")
     # R17 3D (dono 28/11, vd022: "faltou animação 3D, não sei porque errou isso") — todo vídeo explica o mecanismo em 3D
     # (/animacao), salvo exceção do dono escrita no cenas.json ("sem_3d": "<motivo dito pelo dono>").
-    if not any(eh_3d) and not cfg.get("sem_3d"):
+    novo_formato = int((re.match(r"vd(\d+)", projeto) or [0, 0])[1]) >= 78      # R26: repaginada (dono 29/12)
+    if not any(eh_3d) and not cfg.get("sem_3d") and not novo_formato:
         erros.append("R17 3D: o vídeo não tem bloco de animação 3D do mecanismo — fazer o /animacao (ou \"sem_3d\" com o motivo do dono).")
     # R23 SUJEITO (dono 15/12, vd051 Roy Sullivan: "se o tema é um cara que tomou 7 raios, no mínimo ele tem que aparecer";
     # reclamação #42). Declarativo: a conferência visual continua na prancha/direção; aqui só barra o que dá para medir.
@@ -612,6 +615,25 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
             erros.append(f"R11 VOZ LENTA: {rps:.2f} palavras/s; mínimo {RITMO_MIN} (dono: mediana 3,07). Rodar viitu.voz (ajusta sozinho).")
     except (OSError, KeyError, IndexError, ZeroDivisionError):
         pass
+    # R26 FORMATO ÚNICO (dono 29/12: "gostei e aprovo as mudanças… não deixa perder a qualidade da edição e mixagem")
+    if novo_formato:
+        exc26 = cfg.get("excecao_dono") or {}
+        if fmt != "cena_real":
+            erros.append('R26 FORMATO: vídeo novo é "formato": "cena_real" (um formato só por 20 vídeos; edicao/BIBLIA.md §0k).')
+        if not 14 <= total <= 25.5 and not exc26.get("duracao"):
+            erros.append(f"R26 DURAÇÃO: {total:.1f} s; o formato é de 15 a 25 s.")
+        fv = cfg.get("fonte_viral") or {}
+        if not (fv.get("link") and fv.get("views", 0) >= 3_000_000) and not cfg.get("fonte_livre_forte"):
+            erros.append('R26 CENA: declare "fonte_viral": {"link": "...", "views": N lido na fonte} com ≥ 3 milhões, ou "fonte_livre_forte": "<por que esta cena livre segura sozinha>".')
+        if not cenas[0].get("_sujeito"):
+            erros.append('R26 CENA 1: a pessoa fazendo a coisa tem que estar na cena 1 ("_sujeito": true).')
+        for k, c in enumerate(cenas):
+            if not eh_3d[k]:
+                continue
+            if tempos[k][1] - tempos[k][0] > 4:
+                erros.append(f"R26 3D: cena {k + 1} tem {tempos[k][1] - tempos[k][0]:.1f} s de 3D; inserção vai até 4 s.")
+            if "personagem" in json.dumps(c["animacao"], ensure_ascii=False).lower():
+                erros.append(f"R26 BONECO: cena {k + 1} usa o boneco do canal; ele saiu na repaginada.")
     # R24 RÉGUA (dono 25/12: "algo maleável, preenchido durante o workflow, que nunca esqueça"): a ficha do vídeo respondida até a
     # etapa das cenas. Quem para aqui é o Claude, que responde e segue; não é pergunta para o dono.
     # R25 MIXAGEM APROVADA (25/12): em 23/12 o estilo da ponte virou o padrão, mas ninguém trocou o programa e 7 vídeos saíram com a antiga.

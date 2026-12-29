@@ -12,5 +12,5 @@ Depois, VOCÊ descobre os padrões — sem modelo pronto — lendo títulos, dur
    ElevenLabs, ou `vidiq_video_transcript` se houver crédito. Cortes/sons: `rea-video` + `viitu.ouvir_video` no arquivo.
 3. Escreva `analises_concorrencia/<pasta>/padroes.md`: o que funciona (com o exemplo e o número real de cada padrão),
    o que dá para adaptar SEM ferir o "DNA e Identidade do Canal" (CLAUDE.md) e o que NÃO serve para o Viitu (e por quê).
-4. Atualize as faixas 20% e 10% de `edicao/matriz_702010.md` com o que foi descoberto (com a origem e o número).
+4. O formato do canal é um só (BÍBLIA §0k). O que foi descoberto vira ideia de CENA ou de 1ª frase, anotada em `dados/regua.md` como APOSTA pelo `viitu.regua`.
 5. Todo vídeo citado ao dono passa por `python3 -m viitu.provar <link> --papel referencia`. Resposta curta, para celular.

@@ -59,6 +59,15 @@ torcedor entregou o invasor (24.870). O que eles têm em comum é a DINÂMICA do
   na PRÉVIA (`python3 -m viitu.som_final <p> --previa` = partes em baixa + som final) — o vídeo inteiro é conferido nela.
 - Retrabalho caro (voz, render, geração de som) só com a etapa anterior aprovada.
 
+## §0k. REPAGINADA: UM FORMATO SÓ (dono 29/12, no chat: "gostei e aprovo as mudanças do viitu shorts, nao deixa perder a qualidade da edicao e mixagem"; conselho `dados/conselho/2026-12-29_1143_*`)
+- **Promessa:** "Gente de verdade fazendo o que parece impossível, e o truque por trás."
+- **Formato `cena_real` por 20 vídeos seguidos (vd078+), 1 por dia, 15–25 s.** A pessoa e a ação no 1º quadro; truque em 2 ou 3 frases; piada; CTA-ponte; loop. Repete o FORMATO, varia a frase e o gatilho do gancho.
+- **Tema nasce da cena:** TikTok cru e viral (≥ 3 mi) é a fonte principal, com as 4 condições do §0j.
+- **Sai:** clarão branco, boneco do canal (§0f vale só para a qualidade das inserções 3D de até 4 s), massinha, história sem imagem real, lista de 60–90 s, "Por que…" como padrão de título, rodízio de formatos e "não repetir o mesmo molde".
+- **Não muda:** voz Otto, humor, legenda, seta, ding, música de jogo, `som_v2`, nota de som, régua e travas de qualidade.
+- **Decisão:** passou de 5,5 mil → os 5 seguintes são irmãos dele; nenhum dos 20 passou → trocar a ideia. Trava R26.
+- Contradiz algo mais antigo neste arquivo (§0c categorias, §0f personagem, §0g estilo misto, §0i personagem no lugar da pessoa, §5 processo)? Vale este §.
+
 ## 1. Roteiro — em partes, sempre nesta ordem (dono: "eu montava parte por parte")
 | Parte | O que faz | Regra |
 |---|---|---|
@@ -72,10 +81,8 @@ Formatos: **Tiro Curto** 12–15 s (30–38 palavras, re-hook aos 6 s) · **Bast
 O roteiro.md marca cada parte com o rótulo `[GANCHO]`, `[INÍCIO]`, `[MEIO]`, `[FINAL]`, `[CTA]` (a trava confere).
 
 ## 2. Identidade (o que faz reconhecer o canal) — sempre, em todo vídeo
-- **Frame 0: FLASH branco→amarelo (0,2 s) + DING** — o ding tem que ser OUVIDO (nível da voz, fora do abaixamento).
-  **Desde 20/11 (escolha do dono, opção D):** o ding toca em DOIS toques colados (0,12 s) com eco estéreo que atravessa
-  a cabeça e some em ~1,3 s (`assets/sfx/abertura_viitu.wav`; o áudio final sai em estéreo). Só em vídeos NOVOS.
-  É a nossa marca, como o estalo de dedos + piscar branco da "A vida é uma maravilha".
+- **Frame 0: a AÇÃO já acontecendo + DING** (sem clarão branco desde 29/12, repaginada aprovada pelo dono) — o ding tem que ser OUVIDO
+  (nível da voz, fora do abaixamento), em DOIS toques colados (0,12 s) com eco estéreo (`assets/sfx/abertura_viitu.wav`). É a nossa marca.
 - Legenda 1 palavra, BRANCA quicando (dono 25/12: "quero sim que deixe a legenda branca"; antes era amarelo ouro), contorno preto forte, terço superior. Zero fisheye. Seta no frame 0.
 - Voz do Otto no máximo, silêncios cortados (auto-cut), começando no 0,0 s.
 
@@ -178,19 +185,12 @@ em 5 h, print do dono no Studio). Base: `dados/conselho/2026-11-29_1435_*` (apro
 - **Princípio, não nota de corte** (o conselho propôs "≥ 8/10" e bloqueio por mediana < 2 mil: rejeitado, número
   inventado e regra engessada). O `/tema` mostra as 5 respostas de cada tema; tema sem "uau" não é recomendado.
 - Substitui a "PRIORIDADE de processo" do §5 quando conflitar: processo só entra se tiver momento uau.
-- **Calendário (dono 13/12):** 1 vídeo por dia até 31/12 (o vd043 guindaste é o de 19/12); **2 por dia a partir de
-  01/01/2027**. O 2º horário ainda vai ser decidido (pico do público no Studio: 12–13 h e 18–21 h).
+- **Calendário (dono 29/12):** 1 vídeo por dia (antes: 2 por dia a partir de 01/01).
 - **Agendamento (dono 13/12):** pelo vidIQ conectado aqui (canal @viitushorts): o Claude monta o post (vídeo, título,
   descrição, capa, horário), o dono aprova no chat e o Claude agenda. Nada vai pro canal sem o "pode" do dono.
 
-- **Tema na onda (dono 24/12, "pode" no chat depois do /conselho `dados/conselho/2026-12-24_1320_*`):**
-  - A Nota UAU ganha uma pergunta: (6) é assunto para todo mundo, que qualquer brasileiro entende no dia a dia?
-  - **Medir** o que o feed está empurrando no Brasil (os assuntos que se repetem nos Shorts brasileiros subindo rápido),
-    **cruzar** com um tema validado lá fora dentro desse assunto (todas as regras do `/tema` continuam) e **postar em
-    até 3 dias** (meta).
-  - A partir de 01/01: dos 2 vídeos do dia, **1 da onda e 1 que vale o ano todo**. Sem tema bom na onda, não força.
-  - **Fora:** famoso, fofoca, esporte do momento e notícia de um dia (sem imagem livre e passa antes de publicar).
-  - É teste: o placar (`dados/desempenho.md`) marca quais eram de onda para comparar.
+- **Tema na onda (24/12) — substituído em 29/12:** a regra "1 da onda + 1 do ano todo" saiu. Medido em 20 mil Shorts em português, assunto quente não
+  passa mais do que assunto frio (`dados/onda/LEIA.md`). Continua fora: famoso, fofoca, esporte do momento e notícia de um dia.
 
 ## §0i. O SUJEITO DO TEMA TEM QUE APARECER (dono 15/12, vd051 Roy Sullivan; autorizado no chat; conselho parcial `dados/conselho/2026-12-15_1716_*`)
 - **Por quê (dono):** "se o tema é sobre um cara que tomou 7 raios, no mínimo ele tem que aparecer no vídeo… todas as imagens eram fracas e genéricas." Escada → mostrar a escada; painéis solares nas montanhas da China → mostrar esses painéis.

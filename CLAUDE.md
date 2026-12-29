@@ -3,8 +3,17 @@
 Canal de Shorts de curiosidades em PT-BR (@viitushorts). O dono opera **pelo celular**. Fale em **português do Brasil**,
 simples e direto, um passo por vez, sem termos técnicos.
 
+## A REPAGINADA (dono 29/12: "gostei e aprovo as mudanças… não deixa perder a qualidade da edição e mixagem") — BÍBLIA §0k, trava R26
+**Promessa: "Gente de verdade fazendo o que parece impossível, e o truque por trás."** De vd078 em diante, por 20 vídeos seguidos, **um formato só** (`"formato": "cena_real"`):
+- 1 vídeo por dia · 15 a 25 s · 1ª frase apresenta a PESSOA e o absurdo, com a ação já acontecendo no 1º quadro (entende sem som) · truque em 2 ou 3 frases · piada de boteco · CTA-ponte · loop. O formato se repete; a frase e o gatilho do gancho variam.
+- **O tema nasce da CENA:** primeiro o clipe cru e viral (TikTok, ≥ 3 milhões lidos na fonte), ainda inédito no Brasil, depois o porquê com fonte. Sem cena forte, não tem vídeo.
+- **Fica igual:** Otto, humor, legenda branca de 1 palavra, seta/círculo, ding, música de jogo, `som_v2`, nota de som, régua e todas as travas de qualidade.
+- **Saiu:** clarão branco na abertura, boneco 3D do canal, massinha, história sem imagem real, lista de 60–90 s, "Por que…" como padrão de título, rodízio de formatos. 3D só como inserção de até 4 s para mostrar o lado de dentro.
+- **Meta:** passar de 5,5 mil views (3× o normal de hoje). Passou → os próximos 5 são irmãos dele. Nenhum dos 20 passou → trocar a IDEIA, nunca o horário. Por quê e números: `dados/repaginada/LEIA.md`.
+Onde uma regra mais antiga deste arquivo ou das skills contrariar esta seção, vale esta.
+
 ## DNA e Identidade do Canal (INEGOCIÁVEL — nenhuma automação apaga ou contraria)
-**CLIMA = "ESPECIALISTA DE BOTECO" (dono 28/11, BÍBLIA §0e):** "te explico como o mundo funciona, do meu jeito malandro" — o pulo do gato das coisas, contado como o amigo que manja no bar, com o 3D mostrando o truque. Filtro de todo tema: os 4 tipos de vídeo e o checklist em `edicao/clima_temas.md`.
+**CLIMA = "ESPECIALISTA DE BOTECO" (dono 28/11, BÍBLIA §0e):** "te explico como o mundo funciona, do meu jeito malandro" — o pulo do gato das coisas, contado como o amigo que manja no bar. Filtro de todo tema: os 4 tipos de vídeo e o checklist em `edicao/clima_temas.md`.
 Medido em 24/11 nos 12 vídeos que o dono editou antes da pausa (Drive "Minha edição", transcritos e ouvidos) — detalhe
 em `edicao/identidade.md`.
 - **Humor:** malandro e adulto, com duplo sentido pontual quando a cena entrega ("antes que ele corte a tua…", "quem não
@@ -18,7 +27,7 @@ em `edicao/identidade.md`.
   atrito extremo") → virada → fecho que emenda no começo (loop: "…vendo que", "…porque").
 - **Som:** música "sans." (Toby Fox) em 7/12 (só pelo app). **No arquivo: biblioteca de música de JOGO ANTIGO livre** (`assets/musica/jogo_antigo/`, clima escolhido pelo gatilho — dono 27/11) · abertura = DING (hoje em 2 toques
   com eco estéreo) · whoosh nas trocas · riser antes da revelação.
-- **3D (dono 29/11, BÍBLIA §0f):** "simples e bem feito" — modelo real (padrão vd018 Stuka), céu HDRI + texturas, física em escala real; gente = PERSONAGEM DO CANAL, o cara do LOGO em versão caricata low poly de cabeção (cabelo cacheado, barba, roupa preta, corrente prateada, lua no peito — `Personagem3D.tsx`, logo em `assets/identidade/`). Trava R19; sem modelo bom → perguntar ao dono.
+- **3D:** só inserção de até 4 s, simples e bem feita (modelo real, céu HDRI, física em escala real — BÍBLIA §0f); trava R19.
 - **Visual = EXAGERO LIMPO (dono 25/12, `edicao/estetica.md`, trava R25):** a história é exagerada, a imagem é clara (sem canto escuro) com uma coisa só para olhar; legenda de 1 palavra, branca quicando (era amarela), contorno preto forte, grande (30% assiste na TV);
   círculo/seta vermelha no detalhe; corte a cada 2–3 s; clipe real em movimento; cada fonte UMA vez,
   perto/longe intercalado (travas R1, R9, R10 da `viitu.montagem`).
@@ -32,29 +41,23 @@ em `edicao/identidade.md`.
 - **Final:** loop NARRATIVO (dono 26/11): a última frase faz sentido ao emendar no gancho. **CTA-PONTE (dono 28/11, BÍBLIA §0e, do vd024 em diante):** o CTA nasce do que o vídeo mostrou, entra com a prova ainda na tela (75–90%) e EMENDA no loop; alterna **pergunta** (comentário) × **elogio** (inscrição, modelo martim-pescador) — `"cta_tipo"`, trava R0. PROIBIDO despedida, resumo, moral, "da próxima vez…". O vídeo corta
   no último som da voz, 0,3 s antes da margem antiga (`viitu/editar.py`).
 
-## Nicho de ESTILO (dono 26/11)
-3–4 categorias fixas, não assunto fixo: flagrante/inusitado do cotidiano · habilidade/trabalho extremo · história curta de
-pessoa/personalidade · invenção visual chocante. **Regra dos 75%+:** 1ª cena + 1ª fala seguram 75% sozinhas, senão o tema
-fica guardado. Assinatura (voz, ritmo, abertura, trilha) igual em qualquer assunto. Detalhe: BÍBLIA §0c.
+## O que cabe no canal
+Habilidade ou trabalho extremo e flagrante em que uma PESSOA de verdade faz o que parece impossível (inclui máquina e processo com gente dentro). **Regra dos 75%+:** 1ª cena + 1ª fala seguram sozinhas, senão o tema fica guardado.
 
 ## História e cenas (dono 05/12, vd031)
-Roteiro = história com início, meio e fim, escrita JÁ para ~20–25 s (nunca um roteiro longo espremido), dividida em cenas; cada cena é escolhida pela EMOÇÃO que causa em quem assiste, não pela palavra. Sem projeto engessado: se a regra atrapalha a história, mostrar ao dono. Detalhe: skills `/escada`, `/clipes`.
+Roteiro = história com início, meio e fim, escrita JÁ para 15–25 s (nunca um roteiro longo espremido), dividida em cenas; cada cena é escolhida pela EMOÇÃO que causa em quem assiste, não pela palavra. Sem projeto engessado: se a regra atrapalha a história, mostrar ao dono. Detalhe: skills `/escada`, `/clipes`.
 
 ## Direção criativa (dono 13/12, BÍBLIA §0g)
-"Falta muito do diretor": depois do roteiro, 3 diretores (Cena · Arte de personagens · Arte de cenário e cena) pensam cada cena e entregam UM mapa (`/direcao`); depois da prévia, conferem a prancha antes do dono. São PRINCÍPIOS com porquê e exceção, não regras fixas. Estilo misto: o tema decide (real livre quando existe imagem boa, 3D na explicação, 100% 3D só sem imagem livre). O fim puxa o gancho pela fala e não repete a imagem do começo (R6).
+"Falta muito do diretor": depois do roteiro, 3 diretores (Cena · Arte de personagens · Arte de cenário e cena) pensam cada cena e entregam UM mapa (`/direcao`); depois da prévia, conferem a prancha antes do dono. São PRINCÍPIOS com porquê e exceção, não regras fixas. O fim puxa o gancho pela fala e não repete a imagem do começo (R6).
 
-## Sem pedir permissão (dono 05/12)
-Daqui pra frente o dono NÃO manda mensagem pedindo nada a ninguém. Só entram imagens que dispensam permissão: Pexels/Pixabay, Commons/domínio público (NASA, forças armadas oficiais), CC com crédito, 3D nosso. NADA de clipe de TikTok/X de terceiro sem licença (o vd031 foi o último). Tema sem imagem livre boa vira 3D ou é guardado; `/tema` já checa isso.
-**Exceção (dono 17/12, BÍBLIA §0j): formato BRUTO + EDIÇÃO** — a nuvem acha e baixa do TikTok um flagrante VIRAL e NEUTRO (filmagem crua, sem edição de outro criador), e o canal transforma: roteiro próprio, voz, cortes, zoom, legenda, seta, música, áudio original desligado, crédito do autor. O dono assume o risco de direitos. YouTube/Reddit fora (a nuvem não baixa). Detalhe: `dados/formato_bruto_editado.md`.
+## De onde vêm as imagens (dono 05/12, 17/12 e 29/12)
+O dono não pede permissão a ninguém nem garimpa nada: a nuvem acha e baixa. **Fonte principal: flagrante VIRAL e CRU do TikTok** (filmagem de quem estava lá, nunca vídeo já editado por outro criador), sempre transformado: roteiro próprio, voz, cortes, zoom, legenda, seta, música, áudio original desligado e crédito do autor. O dono assume o risco (3 avisos de direitos em 90 dias derrubam o canal). Quando houver imagem livre tão forte quanto (Pexels/Pixabay, domínio público, CC com crédito), ela ganha. YouTube/Reddit fora (a nuvem não baixa). Detalhe: BÍBLIA §0j, `dados/formato_bruto_editado.md`.
 
 ## Sujeito do tema na tela (dono 15/12, BÍBLIA §0i)
-Tema específico (pessoa, coisa, lugar, acontecimento) → ele aparece no gancho e em ≥ 40% das cenas. Sem imagem real livre dele: personagem 3D do canal fazendo o papel (nunca figurante de banco). Apoio escolhido pela emoção, não pela palavra. Aviso R23 (não barra o vídeo; dono 16/12) + teste do sujeito no `/tema`. Reclamação #42.
+A pessoa do tema aparece na cena 1 e em ≥ 40% das cenas. Sem imagem real dela, o tema fica guardado (nunca figurante de banco). Apoio escolhido pela emoção, não pela palavra.
 
-## Teste de formatos (dono 15/12)
-De vd051 em diante, 9 vídeos testam F2 flagrante real 10–15 s · F3 história de pessoa 20–25 s · F4 explicação longa 45–60 s contra o F1 (3D ~20 s, vd043–vd050). Cada vídeo do teste leva `excecao_dono.teste_formatos` no `cenas.json`; loop, CTA-ponte, voz, trilha e horário não mudam. Regras e resultados: `dados/experimentos.md`; estratégia e rotinas semanal/mensal com vidIQ: `dados/estrategia_canal.md`.
-
-## Analista de tema + calendário (dono 13/12, BÍBLIA §0h)
-Tema validado não basta: tem que ser UAU. O `/tema` passa cada candidato primeiro pela nota UAU (5 perguntas: "mentira!", gente em jogo, perto da vida/absurdo, vontade de mandar, assunto forte no canal) e só depois olha prova gringa e busca. 1 vídeo/dia até 31/12, 2/dia a partir de 01/01/2027. **Onda (dono 24/12):** o tema mira o que o feed está empurrando no Brasil — dos 2 do dia, 1 da onda e 1 do ano todo; nada de famoso, fofoca ou notícia de um dia (BÍBLIA §0h, `/tema`). Agendamento pelo vidIQ conectado aqui, sempre com o "pode" do dono.
+## Analista de tema + calendário (dono 13/12 e 29/12, BÍBLIA §0h)
+Tema validado não basta: tem que ser UAU. O `/tema` passa cada cena pela nota UAU ("mentira!", gente em jogo, perto da vida ou absurdo, vontade de mandar) e só depois olha o resto. **1 vídeo por dia.** Assunto da moda não dá vantagem medida (`dados/onda/LEIA.md`): época (verão, Carnaval) só desempata; nada de famoso, fofoca ou notícia de um dia. Agendamento pelo vidIQ conectado aqui, sempre com o "pode" do dono. Estratégia: `dados/estrategia_canal.md`.
 
 ## Régua do canal (dono 25/12 — "um viés pra saber o que é ruim ou bom… que nunca esqueça")
 Antes de dizer que um vídeo, tema ou ideia é bom ou ruim: ler `dados/regua.md` e, para vídeo no ar, rodar `python3 -m viitu.regua julgar <id>`. Todo vídeo novo (vd063+) tem ficha (`projetos/<p>/ficha.json`) respondida a cada etapa pelo Claude, nunca pelo dono; sem ela a montagem barra (R24). Depois do placar: `python3 -m viitu.regua aprender`. A régua é maleável (critério novo entra como APOSTA e o nível muda com o resultado); a BÍBLIA não. **Decisão que o dono aprovou só está feita quando vira código ou trava** (o som da ponte foi aprovado em 23/12, ficou só escrito, e 7 vídeos saíram com o antigo).
@@ -73,11 +76,6 @@ escala a cada 1,5–2 s; imagem indireta que antecipa a frase; tensão no meio; 
 - **Nota de som (dono 25/12, "sempre a melhor qualidade mixada"):** todo vídeo passa em `viitu/nota_som.py` no arquivo pronto (volume, pico, música e palavras no alto-falante do celular) e, do vd063 em diante, usa a mixagem da ponte (`som_v2`, R25). Nos vídeos com `som_v2` valem os níveis dele, não o −16/−14 acima.
 - **Imersão (dono 27/11):** ambiência do lugar (`biblioteca_sfx/05_ambiencia`) + foley do que aparece + whoosh em toda troca — as 3 camadas em todo vídeo. **Ambiência = só o AR do lugar, calmo, a −26 (dono 20/12, #47 'zoeira de fundo'):** ferramenta/máquina/rajada/buzina nunca vira fundo; o ouvido barra.
 - Todo efeito passa pelo OUVIDO (`viitu.ouvir`, earshot) na decupagem: som que não soa como o pedido barra o render.
-
-## Aleatoriedade programada 70/20/10 (`edicao/matriz_702010.md`)
-- **70%** base provada no canal (100% DNA) · **20%** variação vinda do `/espiar`, no estilo do dono · **10%** teste puro.
-- Todo vídeo novo: ler os últimos 5 em `dados/temas_feitos.md`, não repetir o mesmo molde seguido e sugerir a faixa do dia.
-- Todo `/espiar`: atualizar as opções de 20% e 10% da matriz.
 
 ## Regras que nunca quebram
 1. Números só da YouTube Data API ou print do dono; todo vídeo citado passa por `python3 -m viitu.provar <link> --papel …`.
@@ -99,7 +97,7 @@ inteiro (voz, efeitos, transições, música) conferidos ANTES, na prévia `viit
 ## Automático (auditoria 28/11)
 `python3 -m viitu.pipeline previa <p>` (todas as etapas técnicas até a prévia, para no 1º ❌) → Claude olha as pranchas →
 `python3 -m viitu.pipeline final <p> "TÍTULO"` (render → entrega → capa). Decisão nova do dono → `/conselho` antes de gravar.
-Travas: R0–R25 em `viitu/montagem.py` (cada reclamação de `edicao/reclamacoes.md` aponta a sua). Ambiente: o script de
+Travas: R0–R26 em `viitu/montagem.py` (cada reclamação de `edicao/reclamacoes.md` aponta a sua). Ambiente: o script de
 instalação do ambiente reinstala ffmpeg, torch, librosa, Remotion e o ouvido (earshot) a cada sessão nova.
 
 ## Mapa

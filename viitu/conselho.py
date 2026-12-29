@@ -31,7 +31,7 @@ SAIDA = RAIZ / "dados" / "conselho"
 # arquivos que formam a "memória" do canal (o que o conselho precisa conhecer para não contradizer)
 CONTEXTO = ["CLAUDE.md", "edicao/BIBLIA.md", "edicao/reclamacoes.md", "edicao/fontes_das_regras.md",
             "edicao/especificacao.json", "edicao/identidade.md", "edicao/retencao_storyboard.md",
-            "edicao/ganchos_gatilhos.md", "edicao/matriz_702010.md", "biblioteca_sfx/LEIA.md",
+            "edicao/ganchos_gatilhos.md", "dados/onda/LEIA.md", "biblioteca_sfx/LEIA.md",
             "assets/musica/jogo_antigo/LEIA.md", "dados/temas_feitos.md"]
 # o que o conselho sabe de YOUTUBE e do NICHO (dono 28/11: "não entender só do meu canal, mas também do YouTube, do nicho")
 MUNDO = ["edicao/conhecimento_youtube.md", "edicao/biblioteca_nicho.md", "edicao/logica_editor.md", "edicao/manual_edicao.md",
