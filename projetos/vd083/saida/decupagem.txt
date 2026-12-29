@@ -1,4 +1,4 @@
-# Decupagem vd083 — formato cena_real — música jogo_antigo/aventura_descoberta/precisa_de_heroi_zanelittle.mp3
+# Decupagem vd083 — formato cena_real — música jogo_antigo/acao/fase3_subspaceaudio.mp3
 1. 0.0-1.7s [GANCHO] "Tem um" — miolo.mp4 @1.5s — REAL: a câmera está dentro da pá; no meio da roda de pinos, a pessoa em pé no miolo aberto, com o chão lá embaixo (ÁPICE VISÍVEL: sim) — sons: ['gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3 @2.1s']
 2. 1.7-3.3s [GANCHO] "desse" — gigante.mp4 @0.2s — APOIO: o cata-vento inteiro, de frente, girando: o miolo é aquele nó no centro — sons: ['queda_vento.mp3 @1.0s']
 3. 3.3-4.9s [INÍCIO] "Uma pá" — pa.mp4 @0.4s — REAL: a pá sai da neblina com a boca cheia de pinos — sons: []
