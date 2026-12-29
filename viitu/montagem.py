@@ -690,8 +690,11 @@ def checar(projeto: str) -> tuple[list[str], list[str]]:
             pal = pal if isinstance(pal, list) else pal["palavras"]
             limpa = lambda w: re.sub(r"[^\wÀ-ÿ-]", "", w.lower())
             alvo = [limpa(w) for w in cta["em"].split()]
-            ini = [w["inicio"] for i, w in enumerate(pal) if w["inicio"] >= tempos[-2][0] - 0.01
+            de = next((t[0] for t, c in zip(tempos, cenas) if c.get("_parte") == "CTA"), tempos[-2][0])   # igual ao editor
+            ini = [w["inicio"] for i, w in enumerate(pal) if w["inicio"] >= de - 0.01
                    and [limpa(x["palavra"]) for x in pal[i:i + len(alvo)]] == alvo]
+            if not ini:                                        # vd083 (29/12): o editor parava só depois de 2 min
+                erros.append(f"R0 BOTÃO DO CTA: não achei '{cta['em']}' na parte CTA da narração.")
             if ini and tempos[-1][0] - ini[0] < 0.8:
                 erros.append(f"R0 BOTÃO DO CTA: '{cta.get('texto')}' ficaria {max(0, tempos[-1][0] - ini[0]):.1f} s na tela (mínimo 0,8); "
                              "escolher em \"cta.em\" uma palavra da cena do CTA, antes da cena do loop.")

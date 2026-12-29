@@ -979,10 +979,11 @@ def exportar_remotion(pasta: Path, segs: list[dict], palavras: list[dict], cfg: 
                                   for c in s["animacao"].get("cortes", [])]}
                       for s in segs if s.get("animacao")],
         # o botão some ANTES do loop (vd011: o botão ficava sobre o último quadro e quebrava a emenda com o frame 0)
-        # a palavra do botão é procurada a partir da PENÚLTIMA cena (o CTA): vd049 tinha "omelete" no começo do vídeo
-        # e o botão saiu aos 7 s, em cima do omelete do cozinheiro
+        # a palavra do botão é procurada a partir da 1ª cena da parte CTA (sem a marca, da PENÚLTIMA cena): vd049 tinha "omelete"
+        # no começo do vídeo e o botão saiu aos 7 s, em cima do omelete do cozinheiro; vd083 tem DUAS cenas de CTA
         "cta": (lambda c: {"f0": round(palavras[achar_palavra(palavras, c["em"],
-                                                               segs[-2]["palavra_i"] if len(segs) > 1 else 0)]["inicio"] * FPS),
+                                                               next((s["palavra_i"] for s in segs if s.get("_parte") == "CTA"),
+                                                                    segs[-2]["palavra_i"] if len(segs) > 1 else 0))]["inicio"] * FPS),
                            "f1": segs[-1]["f0"] if cfg.get("loop", True) and len(segs) > 1 else None,
                            "texto": c.get("texto", "💬 COMENTA")} if isinstance(c, dict)
                 else ({"f0": segs[-1]["f0"] + 6, "texto": "INSCREVA-SE"} if c else None))(cfg.get("cta", False)),   # canais: sem CTA explícito na maioria

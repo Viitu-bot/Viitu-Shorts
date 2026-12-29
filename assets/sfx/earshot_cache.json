@@ -3192,5 +3192,29 @@
    "a metal scrape",
    "a triangle hit"
   ]
+ },
+ "serra_motor_lamina.mp3|1797046659482237554|a chainsaw": {
+  "verdict": "strong",
+  "z": 3.7,
+  "parece": [
+   "a power drill",
+   "a saw cutting wood"
+  ]
+ },
+ "gen_a_knife_slicing_through_a_soft_omelette_on_a_woode.mp3|1797186647204815175|a knife cutting food": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "a sword being drawn",
+   "a metal scrape"
+  ]
+ },
+ "serra_ligada.mp3|1797046659482237554|a chainsaw": {
+  "verdict": "strong",
+  "z": 4.0,
+  "parece": [
+   "a power drill",
+   "a vacuum cleaner"
+  ]
  }
 }

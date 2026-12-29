@@ -1,0 +1,30 @@
+# Decupagem vd084 — formato cena_real — música jogo_antigo/tensao_perigo/chefe_nes_sketchylogic.mp3
+1. 0.0-1.9s [GANCHO] "Esse cara" — empurra.mp4 @0.05s — REAL: visto de cima, a pessoa amarrada no topo da árvore empurra o pedaço que acabou de serrar, e ele despenca na quadra lá embaixo (ÁPICE VISÍVEL: sim) — sons: ['gen_old_wooden_floor_board_creaking_pried_up.mp3 @0.45s']
+2. 1.9-3.4s [GANCHO] "que ele" — serra.mp4 @0.2s — REAL: visão dele, a motosserra comendo o tronco com a rua lá embaixo — sons: ['serra_motor_lamina.mp3 @1.0s']
+3. 3.4-4.2s [INÍCIO] "Se cair" — inteira.mp4 @1.3s — REAL: a árvore inteira se solta do toco e vai embora — sons: []
+4. 4.2-5.5s [INÍCIO] "esmaga" — casas.mp4 @0.1s — REAL: visão dele, a tora solta passa voando por cima das casas — sons: []
+5. 5.5-7.0s [INÍCIO] "então ela" — fatia.mp4 @0.5s — REAL: a mão dele empurra a fatia da árvore, e ela cai no quintal — sons: ['batida_seca_madeira.mp3 @1.2s']
+6. 7.0-8.0s [INÍCIO] "que nem" — salame.mp4 @0.35s — APOIO: a faca fatiando o salame, a comparação de boteco — sons: ['gen_a_knife_slicing_through_a_soft_omelette_on_a_woode.mp3 @0.9s']
+7. 8.0-10.0s [INÍCIO] "Tora de" — tomba.mp4 @0.7s — REAL: a tora amarrada na corda tomba do lado da pessoa — sons: ['gen_old_wooden_floor_board_creaking_pried_up.mp3 @1.3s']
+8. 10.0-11.6s [INÍCIO] "puxa uma" — puxa.mp4 @0.1s — REAL: a tora some lá embaixo e as cordas azuis esticam no tronco — sons: ['gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 @0.8s']
+9. 11.6-12.8s [INÍCIO] "O truque" — freio.mp4 @0.65s — REAL: a câmera desce o tronco até o freio azul amarrado no pé da árvore, com a corda no chão (ÁPICE VISÍVEL: sim) — sons: []
+10. 12.8-14.1s [INÍCIO] "a turma" — chao.mp4 @0.1s — REAL: o ajudante no chão deixando a corda correr nas mãos — sons: []
+11. 14.1-15.4s [INÍCIO] "e freia" — corda.mp4 @0.35s — REAL: vista de cima, a tora desce mansinha pendurada na corda — sons: []
+12. 15.4-16.6s [MEIO] "Mas se" — bate.mp4 @0.9s — REAL: a tora balança na corda e bate na árvore do lado — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @1.65s']
+13. 16.6-18.0s [MEIO] "o tranco" — tranco.mp4 @0.9s — REAL: visto de cima, o pedaço cai do lado do telhado e o tronco balança com a pessoa em cima — sons: ['batida_seca_madeira.mp3 @1.8s']
+14. 18.0-19.9s [MEIO] "E adivinha" — amarrado.mp4 @0.05s — REAL: a pessoa agarrada no tronco, com a motosserra na mão, presa pelo cinto — sons: []
+15. 19.9-21.5s [CTA] "Quem nunca" — galho.mp4 @0.1s — REAL: visão dele, serrando o galho com a cidade minúscula embaixo — sons: ['serra_ligada.mp3 @0.6s']
+16. 21.5-23.0s [CTA] "é gênio" — sobe.mp4 @1.2s — REAL: a pessoa sobe o tronco gigante só com a corda e as esporas — sons: []
+17. 23.0-23.5s [FINAL] "porque" — cima.mp4 @1.5s — REAL: vista de cima, a tora começa a tombar com a pessoa do lado; emenda no gancho — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: gen_old_wooden_floor_board_creaking_pried_up.mp3 — pedido "wood creaking" → strong (z 3.9)
+✅ cena 2: serra_motor_lamina.mp3 — pedido "a chainsaw" → strong (z 3.7)
+⚠️ cena 5: batida_seca_madeira.mp3 — pedido "heavy thud" → plausible (z 2.6); soa como: a heavy thud, a soft thump
+✅ cena 6: gen_a_knife_slicing_through_a_soft_omelette_on_a_woode.mp3 — pedido "a knife cutting food" → strong (z 3.1)
+✅ cena 7: gen_old_wooden_floor_board_creaking_pried_up.mp3 — pedido "wood creaking" → strong (z 3.9)
+✅ cena 8: gen_a_thick_rope_being_pulled_tight_then_released_on_a.mp3 — pedido "rope stretching" → strong (z 3.2)
+⚠️ cena 12: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+⚠️ cena 13: batida_seca_madeira.mp3 — pedido "heavy thud" → plausible (z 2.6); soa como: a heavy thud, a soft thump
+✅ cena 15: serra_ligada.mp3 — pedido "a chainsaw" → strong (z 4.0)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)
