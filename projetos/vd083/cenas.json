@@ -60,6 +60,18 @@
  "visual_v2": true,
  "estetica": "exagero_limpo",
  "baloes": [],
+ "area_livre_ok": [
+  {
+   "de": 4.8,
+   "ate": 6.1,
+   "motivo": "fileira de parafusos do cubo, não é letra (olhado em 29/12)"
+  },
+  {
+   "de": 18.6,
+   "ate": 21.0,
+   "motivo": "fileira de parafusos do cubo, não é letra (olhado em 29/12)"
+  }
+ ],
  "som_v2": {
   "musica_alvo_db": -12,
   "musica_grave_db": -8,
