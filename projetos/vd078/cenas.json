@@ -54,17 +54,21 @@
  "baloes": [
   {
    "tipo": "fato",
-   "em": "pede guincho,",
-   "dur": 1.9,
+   "em": "mínimo duas",
+   "dur": 1.6,
    "data": "MANUAL DE MONTAGEM",
-   "titulo": "guincho ou 2 pessoas"
+   "titulo": "no mínimo 2",
+   "y": 1290,
+   "legenda_y": 560
   },
   {
    "tipo": "fato",
    "em": "aguentou meio",
    "dur": 1.2,
    "data": "EMBAIXO DELA",
-   "titulo": "30 segundos"
+   "titulo": "30 segundos",
+   "y": 1330,
+   "legenda_y": 560
   }
  ],
  "som_v2": {
@@ -266,6 +270,11 @@
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
+   "seta": [
+    132,
+    1080,
+    70
+   ],
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
@@ -408,7 +417,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
      "db": -7,
      "dur": 0.8,
-     "desc": "wood knock",
+     "desc": "heavy thud",
      "em": "teto,",
      "no_clipe": 13.9
     }
@@ -433,7 +442,8 @@
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "legenda_y": 1230
   },
   {
    "em": "Se você",

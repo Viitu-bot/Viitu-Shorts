@@ -37,6 +37,6 @@ Se você já sofreu pra subir um sofá, se inscreve em respeito, porque
 
 ## Fatos
 - [CONFIRMADO] Manual de montagem de escada da De Vries Trappen (Holanda): erguer com guincho ("met behulp van een lier") ou com pelo menos duas pessoas ("minstens twee personen"). Fonte: https://www.devriestrappen.nl/trappenmaat/wp-content/uploads/2024/05/BE-Montageinstructies-Horizontaal-V2024-05.pdf
-- [CONFIRMADO] Apoiar uma ponta no chão faz o chão carregar parte do peso (alavanca com o pé de pivô). Fontes: https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium · https://www.physicsforums.com/threads/formula-to-determine-effort-to-raise-a-ladder.813553/
+- [CONFIRMADO] Apoiar uma ponta no chão faz o chão carregar parte do peso (alavanca com o pé de pivô). Fontes: https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines (carrinho de mão: a roda no chão carrega a maior parte do peso; página aberta e lida em 29/12) · https://www.physicsforums.com/threads/formula-to-determine-effort-to-raise-a-ladder.813553/
 - [CONFIRMADO] Nos vídeos, as pernas da escada giram encostadas no chão e ele entra por baixo (visto quadro a quadro nos 1080p).
 - [CONFIRMADO] A que escorregava: legenda dele, "Tough lift, kept slipping away from me" (id 7689167254801386784); fica debaixo dela dos 8 aos 40 s do vídeo.

@@ -1,0 +1,29 @@
+# Decupagem vd078 — formato cena_real — música jogo_antigo/animado_humor/c64_animado_skrjablin.mp3
+1. 0.0-1.0s [GANCHO] "Esse maluco" — esc99.mp4 @2.45s — REAL: agachado, arrancando a ponta da escada do chão (ÁPICE VISÍVEL: sim) — sons: ['gen_old_wooden_floor_board_creaking_pried_up.mp3 @2.9s']
+2. 1.0-2.5s [GANCHO] "uma escada" — esc03b.mp4 @2.2s — REAL: a escada inteira passando por cima da cabeça — sons: ['gen_old_wooden_floor_board_creaking_pried_up.mp3 @2.6s']
+3. 2.5-3.3s [GANCHO] "sozinho." — esc19.mp4 @0.9s — REAL: a escada gigante, três vezes a altura da pessoa, sem mais ninguém na sala — sons: []
+4. 3.3-5.3s [INÍCIO] "O manual" — esc50.mp4 @5.2s — REAL: subindo a ponta do chão até a cintura, o que o manual manda fazer com guincho — sons: ['gen_old_wooden_floor_board_creaking_pried_up.mp3 @6.3s']
+5. 5.3-6.9s [INÍCIO] "ou no" — esc09.mp4 @3.0s — REAL: outra escada gigante, e só uma pessoa empurrando — sons: []
+6. 6.9-7.7s [INÍCIO] "O truque:" — esc19.mp4 @6.0s — REAL: só as pernas aparecendo debaixo da escada — sons: []
+7. 7.7-9.5s [INÍCIO] "o pé" — esc02.mp4 @4.05s — REAL: o pé da escada fica encostado no chão enquanto a ponta sobe — sons: ['gen_old_wooden_floor_board_creaking_pried_up.mp3 @5.2s']
+8. 9.5-11.0s [INÍCIO] "Ele ergue" — esc03.mp4 @0.5s — REAL: de perto, erguendo só a ponta — sons: ['gen_old_wooden_floor_board_creaking_pried_up.mp3 @0.7s']
+9. 11.0-12.2s [INÍCIO] "e vai" — esc75.mp4 @1.75s — REAL: entrando por baixo, com os braços pra cima — sons: []
+10. 12.2-13.7s [MEIO] "Mas teve" — lisa_escorrega.mp4 @0.35s — REAL: a escada escorrega e desce em cima da pessoa (ÁPICE VISÍVEL: sim) — sons: ['gen_old_wooden_floor_board_creaking_pried_up.mp3 @0.9s']
+11. 13.7-15.3s [MEIO] "e ele" — lisa_30s.mp4 @0.05s — REAL: acelerado, meio minuto embaixo da escada, só as pernas de fora — sons: []
+12. 15.3-16.7s [MEIO] "E quando" — esc50.mp4 @13.1s — REAL: a ponta entra no buraco do teto — sons: ['batida_seca_madeira.mp3 @13.9s']
+13. 16.7-17.8s [MEIO] "ainda tira" — esc99.mp4 @19.2s — REAL: de braço forte pra câmera — sons: []
+14. 17.8-19.9s [CTA] "Se você" — sofa.mp4 @1.9s — APOIO: a mesma pegada, só que no sofá da sala — sons: ['gen_old_wooden_floor_board_creaking_pried_up.mp3 @2.4s']
+15. 19.9-21.3s [CTA] "se inscreve" — esc19.mp4 @32.6s — REAL: a pose embaixo da escada gigante já de pé — sons: []
+16. 21.3-21.9s [FINAL] "porque" — esc50.mp4 @0.0s — REAL: indo buscar a próxima escada, emenda no gancho — sons: ['gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 @0.05s']
+
+## OUVIDO (earshot)
+✅ cena 1: gen_old_wooden_floor_board_creaking_pried_up.mp3 — pedido "wood creaking" → strong (z 3.9)
+✅ cena 2: gen_old_wooden_floor_board_creaking_pried_up.mp3 — pedido "wood creaking" → strong (z 3.9)
+✅ cena 4: gen_old_wooden_floor_board_creaking_pried_up.mp3 — pedido "wood creaking" → strong (z 3.9)
+✅ cena 7: gen_old_wooden_floor_board_creaking_pried_up.mp3 — pedido "wood creaking" → strong (z 3.9)
+✅ cena 8: gen_old_wooden_floor_board_creaking_pried_up.mp3 — pedido "wood creaking" → strong (z 3.9)
+✅ cena 10: gen_old_wooden_floor_board_creaking_pried_up.mp3 — pedido "wood creaking" → strong (z 3.9)
+⚠️ cena 12: batida_seca_madeira.mp3 — pedido "heavy thud" → plausible (z 2.6); soa como: a heavy thud, a soft thump
+✅ cena 14: gen_old_wooden_floor_board_creaking_pried_up.mp3 — pedido "wood creaking" → strong (z 3.9)
+✅ cena 16: gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 — pedido "footsteps on concrete" → strong (z 4.3)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

@@ -3018,5 +3018,29 @@
    "a can opening",
    "a kalimba note"
   ]
+ },
+ "gen_old_wooden_floor_board_creaking_pried_up.mp3|1798219239101191291|wood creaking": {
+  "verdict": "strong",
+  "z": 3.9,
+  "parece": [
+   "a wood creak",
+   "a rubber stretch"
+  ]
+ },
+ "batida_seca_madeira.mp3|1797046659458237553|wood knock": {
+  "verdict": "no match",
+  "z": 1.5,
+  "parece": [
+   "a heavy thud",
+   "a soft thump"
+  ]
+ },
+ "batida_seca_madeira.mp3|1797046659458237553|heavy thud": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a heavy thud",
+   "a soft thump"
+  ]
  }
 }
