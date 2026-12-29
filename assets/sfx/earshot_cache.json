@@ -3136,5 +3136,61 @@
    "a kick drum",
    "a punchy kick drum pattern"
   ]
+ },
+ "gen_a_carabiner_snapping_shut_on_a_steel_cable_metallic_cli.mp3|1797805393815942715|a metal clasp clicking shut": {
+  "verdict": "plausible",
+  "z": 2.8,
+  "parece": [
+   "a plastic toy snapping together",
+   "scissors cutting"
+  ]
+ },
+ "queda_vento.mp3|1797046659482237554|a fast whoosh": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a fast whoosh",
+   "cloth whipping through the air"
+  ]
+ },
+ "gen_a_single_loud_heavy_iron_clang.mp3|1797646412153130437|a loud metal clang": {
+  "verdict": "strong",
+  "z": 3.8,
+  "parece": [
+   "a triangle hit",
+   "a glass ting"
+  ]
+ },
+ "hidraulico_grande.mp3|1797046659478237554|a hydraulic machine": {
+  "verdict": "strong",
+  "z": 3.9,
+  "parece": [
+   "a power drill",
+   "a kettle whistling"
+  ]
+ },
+ "gen_walkie_talkie_radio_squelch_and_beep.mp3|1797351444485228720|walkie talkie beep": {
+  "verdict": "strong",
+  "z": 5.2,
+  "parece": [
+   "an error buzz",
+   "an alarm clock beeping"
+  ]
+ },
+ "gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3|1797805390030776815|wind blowing": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a gust of wind rushing past",
+   "a fast whoosh"
+  ]
+ },
+ "braco_metal.mp3|1797046659458237553|metal clanking": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a metal scrape",
+   "a triangle hit"
+  ]
  }
 }

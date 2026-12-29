@@ -52,6 +52,23 @@
  },
  "visual_v2": true,
  "estetica": "exagero_limpo",
+ "area_livre_ok": [
+  {
+   "de": 0,
+   "ate": 1.3,
+   "motivo": "placas StaplerCup da pista, na filmagem; não é letreiro nosso"
+  },
+  {
+   "de": 12.9,
+   "ate": 14.1,
+   "motivo": "placa StaplerCup da pista, na filmagem"
+  },
+  {
+   "de": 14.1,
+   "ate": 17.0,
+   "motivo": "placa StaplerCup e número 30 pintado no chão, na filmagem"
+  }
+ ],
  "baloes": [],
  "som_v2": {
   "musica_alvo_db": -11,
@@ -302,10 +319,11 @@
    "_sujeito": false,
    "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
    "seta": [
-    400,
-    560,
-    70
+    345,
+    420,
+    40
    ],
+   "seta_ang": 135,
    "legenda_y": 1180,
    "sfx_cena": [
     {

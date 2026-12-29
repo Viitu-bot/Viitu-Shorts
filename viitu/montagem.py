@@ -180,6 +180,18 @@ def _tempos(pasta: Path, cenas: list[dict]) -> list[tuple[float, float]]:
     return [(a, (ini[k + 1] if k + 1 < len(ini) else fim)) for k, a in enumerate(ini)]
 
 
+def carimbar(arq, cfg: dict) -> None:
+    """Guarda ao lado da prancha/folha a impressão digital das cenas que ela mostra."""
+    arq.with_suffix(".hash").write_text(hash_cenas(cfg), encoding="utf-8")
+
+
+def em_dia(arq, cen, cfg: dict) -> bool:
+    """A prancha/folha vale se foi feita depois do cenas.json OU se as cenas que mudam a imagem são as mesmas (vd081, 29/12:
+    liberar a marca do tijolo é anotação e fazia refazer tudo)."""
+    h = arq.with_suffix(".hash")
+    return arq.exists() and (arq.stat().st_mtime >= cen.stat().st_mtime or (h.exists() and h.read_text().strip() == hash_cenas(cfg)))
+
+
 def hash_cenas(cfg: dict) -> str:
     """Impressão digital do que MUDA O VÍDEO (cenas, música, CTA, destaques…); ignora anotações (formato, _funcao,
     créditos). A entrega compara com a impressão guardada no plano na hora do editar."""

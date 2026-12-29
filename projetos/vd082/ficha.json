@@ -46,6 +46,11 @@
   "imagem_prova": {
    "nota": 2,
    "porque": "15 de 16 mostram o que a voz diz; as bolinhas pulam na palavra queda e o peso cai na palavra caiu"
+  },
+  "som": {
+   "nota": 2,
+   "porque": "nota de som 10.0",
+   "auto": true
   }
  }
 }

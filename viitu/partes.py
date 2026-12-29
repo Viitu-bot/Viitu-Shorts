@@ -84,7 +84,7 @@ def renderizar_partes(projeto: str, so: str | None = None) -> list[Path]:
     pasta = RAIZ / "projetos" / projeto
     cfg = json.loads((pasta / "cenas.json").read_text(encoding="utf-8"))
     plano = json.loads((RAIZ / "remotion" / "public" / "plano.json").read_text(encoding="utf-8"))
-    from viitu.montagem import hash_cenas
+    from viitu.montagem import carimbar, hash_cenas
     if plano.get("_cenas_hash") and plano["_cenas_hash"] != hash_cenas(cfg):
         sys.exit("❌ o plano é de um cenas.json antigo: rode `python3 -m viitu.editar <p> --remotion` antes")
     dest = pasta / "saida" / "partes"
@@ -101,6 +101,7 @@ def renderizar_partes(projeto: str, so: str | None = None) -> list[Path]:
         if r.returncode:
             sys.exit(f"❌ render da parte {nome} falhou:\n{r.stderr[-1500:]}")
         _prancha(mp4, t0, plano, mp4.with_suffix(".jpg"))
+        carimbar(mp4.with_suffix(".jpg"), cfg)
         feitas.append(mp4.with_suffix(".jpg"))
         print(f"   prancha: {mp4.with_suffix('.jpg').relative_to(RAIZ)} — CONFERIR antes da próxima parte", flush=True)
     return feitas

@@ -89,6 +89,8 @@ def decupar(projeto: str) -> Path:
     saida = pasta / "saida" / "decupagem.jpg"
     saida.parent.mkdir(parents=True, exist_ok=True)
     cv2.imwrite(str(saida), folha, [cv2.IMWRITE_JPEG_QUALITY, 82])
+    from viitu.montagem import carimbar
+    carimbar(saida, json.loads((pasta / "cenas.json").read_text(encoding="utf-8")))
     (pasta / "saida" / "decupagem.txt").write_text("\n".join(txt), encoding="utf-8")
     print("\n".join(txt))
     print(f"\nDecupagem: {saida.relative_to(RAIZ)} — CONFERIR cada linha antes do render.")
