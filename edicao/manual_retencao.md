@@ -90,6 +90,9 @@ Modelo observado no Desmontando o Mundo (vídeo do mirante de vidro) [observado]
 - Depois de voltar a fita, o conserto se constrói na tela enquanto a voz explica, com etiqueta no que foi colocado.
 - O personagem do canal sofre e reage (é a graça).
 - Ex.: "Até a maré subir… [câmera entra pela janela com o mar; sala alagada] [◀◀] Então levanta a casa… [pernas crescem]".
+- **Guardado, não perder (dono 29/12: "não queria perder o roteiro de corrente").** 1º texto de teste, de 22/12 (casa na praia, sem voz, sem pessoa real: hoje não cabe no formato `cena_real`):
+  > Quer construir uma casa na praia? A areia fofa engole a parede. Então crava estaca até o chão duro. Só que a maresia enferruja o ferro por dentro. Troca por ferro de fibra de vidro. Beleza… até a maré subir. Aí a casa vai pro alto. Mas o vento quer levar o telhado, então amarra com cinta de metal. Falta a tartaruga: luz branca confunde os filhotes, então vai luz amarela. Pronto! Comenta o que eu esqueci, se você ainda
+- **Situação em 29/12:** os 7 vídeos vd078–vd084 NÃO usam a corrente completa (têm uma virada só, o "Mas"); o vd084 (árvore) é o mais perto. Proposta feita ao dono: usar a corrente dentro do `cena_real` a partir do 8º vídeo, com o estrago filmado de verdade. Esperando a resposta.
 
 ## 7. Balões (notícia, número, pergunta)
 
