@@ -1,11 +1,11 @@
 {
- "arquivo": "projetos/vd082/saida/previa.mp4",
+ "arquivo": "remotion/out/vd082.mp4",
  "nota": 10.0,
  "liberado": true,
  "itens": [
   {
    "item": "volume geral",
-   "valor": "-14.5 LUFS (alvo −14)",
+   "valor": "-14.4 LUFS (alvo −14)",
    "ok": true,
    "obrigatorio": true
   },
