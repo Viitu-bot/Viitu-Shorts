@@ -1,5 +1,5 @@
 {
- "arquivo": "projetos/vd081/saida/previa.mp4",
+ "arquivo": "remotion/out/vd081.mp4",
  "nota": 10.0,
  "liberado": true,
  "itens": [
@@ -11,7 +11,7 @@
   },
   {
    "item": "pico",
-   "valor": "-1.4 dBTP (até −0,5; ideal −1)",
+   "valor": "-0.9 dBTP (até −0,5; ideal −1)",
    "ok": true,
    "obrigatorio": true
   },
@@ -29,7 +29,7 @@
   },
   {
    "item": "palavras entendidas no celular",
-   "valor": "96% (só a voz: 99%)",
+   "valor": "97% (só a voz: 99%)",
    "ok": true,
    "obrigatorio": true
   }
