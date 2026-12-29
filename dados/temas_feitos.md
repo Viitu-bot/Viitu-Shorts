@@ -78,3 +78,4 @@ Formato: `AAAA-MM-DD (postagem) | família | tema | link do vídeo publicado (qu
 2027-01-04 (seg) 18:00 [vd080 — cena_real 3/20] | habilidade / invenção | A catapulta que joga a lenha nele e racha no ar | prova TikTok @tetonjuggler 5 mi (lido 29/12) · PT: não existe
 2027-01-05 (ter) 18:00 [vd081 — cena_real 4/20] | trabalho extremo / fogo | De chinelo em cima do forno de tijolo | prova TikTok @thebrickinferno 4,2 mi (lido 29/12) · PT: nenhum com 100 mil
 2027-01-06 (qua) 18:00 [vd082 — cena_real 5/20] | habilidade / máquina | A Copa do Mundo de empilhadeira | prova TikTok @staplercupofficial 14 mi (lido 29/12) · PT: melhor 783 views (1 busca)
+2027-01-07 (qui) 18:00 [vd083 — cena_real 6/20] | trabalho extremo / altura | O montador no miolo do cata-vento gigante | prova TikTok @hearn_man 20,7 mi (lido 29/12) · PT: conferir quando a cota de busca voltar
