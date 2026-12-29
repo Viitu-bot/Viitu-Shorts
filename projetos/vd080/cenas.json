@@ -43,7 +43,7 @@
  ],
  "sem_3d": "formato cena_real (repaginada, dono 29/12): só imagem real",
  "revisao_pt_ok": "revisor de português (Gemini) 29/12: 0 graves",
- "creditos_descricao": "Imagens (TikTok): @tetonjuggler. Apoio (Pexels): Kelly, RDNE Stock project. Música: Pixelland, Kevin MacLeod (incompetech.com, CC BY 4.0). Sons: ElevenLabs.",
+ "creditos_descricao": "Imagens (TikTok): @tetonjuggler. Apoio (Pexels): Kelly, E. Yorda, RDNE Stock project. Música: Pixelland, Kevin MacLeod (incompetech.com, CC BY 4.0). Sons: ElevenLabs.",
  "excecao_dono": {
   "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"
  },
@@ -156,6 +156,12 @@
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
+   "seta": [
+    540,
+    690,
+    60
+   ],
+   "legenda_y": 1180,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_wooden_catapult_releasing_creak_thump.mp3",
@@ -243,30 +249,25 @@
   },
   {
    "em": "O truque",
-   "clipe": "fio.mp4",
-   "inicio": 1.72,
+   "clipe": "tronco.mp4",
+   "inicio": 1.2,
    "alvo": [
-    0.42,
-    0.52
+    0.5,
+    0.55
    ],
    "zoom": [
-    1.08,
-    1.21
+    1.0,
+    1.13
    ],
    "_parte": "INÍCIO",
    "_sensacao": "curiosidade",
-   "_funcao": "APOIO: de pertinho, os fios da madeira e ela se abrindo na palavra (ÁPICE VISÍVEL: sim)",
-   "_enquadramento": "CLOSE: o topo da madeira com os fios, na ação (centro = os fios)",
+   "_funcao": "APOIO: o tronco com o fio da madeira à mostra; o machado entra e ele se abre ao meio (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "CLOSE: o tronco se abrindo com o machado (centro = o tronco)",
    "foley": "floresta_dia",
    "som_original": false,
    "revisao": "manual",
    "_sujeito": false,
-   "_choque": "contraste",
-   "seta": [
-    500,
-    820,
-    60
-   ]
+   "_choque": "contraste"
   },
   {
    "em": "é por",
@@ -404,6 +405,7 @@
    "som_original": false,
    "revisao": "manual",
    "_sujeito": false,
+   "suave_ok": "mão, botão e chama em foco, conferidos no olho em 540x960; o resto é o fundo desfocado da lente",
    "_choque": "contraste",
    "sfx_cena": [
     {

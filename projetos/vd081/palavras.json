@@ -1,0 +1,342 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.24
+ },
+ {
+  "palavra": "cara",
+  "inicio": 0.32,
+  "fim": 0.56
+ },
+ {
+  "palavra": "trabalha",
+  "inicio": 0.64,
+  "fim": 1.04
+ },
+ {
+  "palavra": "de",
+  "inicio": 1.12,
+  "fim": 1.2
+ },
+ {
+  "palavra": "chinelo",
+  "inicio": 1.29,
+  "fim": 1.69
+ },
+ {
+  "palavra": "em",
+  "inicio": 1.77,
+  "fim": 1.85
+ },
+ {
+  "palavra": "cima",
+  "inicio": 1.93,
+  "fim": 2.09
+ },
+ {
+  "palavra": "do",
+  "inicio": 2.17,
+  "fim": 2.33
+ },
+ {
+  "palavra": "fogo.",
+  "inicio": 2.37,
+  "fim": 2.85
+ },
+ {
+  "palavra": "Embaixo",
+  "inicio": 2.94,
+  "fim": 3.26
+ },
+ {
+  "palavra": "dele",
+  "inicio": 3.34,
+  "fim": 3.66
+ },
+ {
+  "palavra": "tem",
+  "inicio": 3.74,
+  "fim": 3.82
+ },
+ {
+  "palavra": "um",
+  "inicio": 3.9,
+  "fim": 3.98
+ },
+ {
+  "palavra": "forno",
+  "inicio": 4.02,
+  "fim": 4.3
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.38,
+  "fim": 4.42
+ },
+ {
+  "palavra": "tijolo,",
+  "inicio": 4.46,
+  "fim": 5.18
+ },
+ {
+  "palavra": "a",
+  "inicio": 5.22,
+  "fim": 5.26
+ },
+ {
+  "palavra": "mais",
+  "inicio": 5.35,
+  "fim": 5.51
+ },
+ {
+  "palavra": "de",
+  "inicio": 5.59,
+  "fim": 5.67
+ },
+ {
+  "palavra": "mil",
+  "inicio": 5.76,
+  "fim": 5.92
+ },
+ {
+  "palavra": "graus.",
+  "inicio": 6.0,
+  "fim": 6.72
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 6.8,
+  "fim": 6.88
+ },
+ {
+  "palavra": "abre",
+  "inicio": 6.96,
+  "fim": 7.12
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.16,
+  "fim": 7.2
+ },
+ {
+  "palavra": "chão",
+  "inicio": 7.28,
+  "fim": 7.52
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.61,
+  "fim": 7.65
+ },
+ {
+  "palavra": "joga",
+  "inicio": 7.69,
+  "fim": 7.93
+ },
+ {
+  "palavra": "uma",
+  "inicio": 8.05,
+  "fim": 8.17
+ },
+ {
+  "palavra": "tora",
+  "inicio": 8.25,
+  "fim": 8.57
+ },
+ {
+  "palavra": "lá",
+  "inicio": 8.65,
+  "fim": 8.73
+ },
+ {
+  "palavra": "dentro.",
+  "inicio": 8.82,
+  "fim": 9.26
+ },
+ {
+  "palavra": "Só",
+  "inicio": 9.3,
+  "fim": 9.42
+ },
+ {
+  "palavra": "uma",
+  "inicio": 9.5,
+  "fim": 9.66
+ },
+ {
+  "palavra": "tampa",
+  "inicio": 9.75,
+  "fim": 10.07
+ },
+ {
+  "palavra": "de",
+  "inicio": 10.15,
+  "fim": 10.19
+ },
+ {
+  "palavra": "tijolo",
+  "inicio": 10.23,
+  "fim": 10.71
+ },
+ {
+  "palavra": "separa",
+  "inicio": 10.8,
+  "fim": 11.08
+ },
+ {
+  "palavra": "o",
+  "inicio": 11.16,
+  "fim": 11.24
+ },
+ {
+  "palavra": "pé",
+  "inicio": 11.32,
+  "fim": 11.4
+ },
+ {
+  "palavra": "do",
+  "inicio": 11.48,
+  "fim": 11.64
+ },
+ {
+  "palavra": "fogo.",
+  "inicio": 11.68,
+  "fim": 12.2
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 12.28,
+  "fim": 12.36
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.4,
+  "fim": 12.44
+ },
+ {
+  "palavra": "tampa",
+  "inicio": 12.53,
+  "fim": 12.85
+ },
+ {
+  "palavra": "também",
+  "inicio": 12.93,
+  "fim": 13.33
+ },
+ {
+  "palavra": "esquenta.",
+  "inicio": 13.45,
+  "fim": 14.13
+ },
+ {
+  "palavra": "Na",
+  "inicio": 14.21,
+  "fim": 14.29
+ },
+ {
+  "palavra": "Índia,",
+  "inicio": 14.37,
+  "fim": 14.69
+ },
+ {
+  "palavra": "tem",
+  "inicio": 14.77,
+  "fim": 14.85
+ },
+ {
+  "palavra": "patrão",
+  "inicio": 14.93,
+  "fim": 15.33
+ },
+ {
+  "palavra": "que",
+  "inicio": 15.37,
+  "fim": 15.41
+ },
+ {
+  "palavra": "dá",
+  "inicio": 15.45,
+  "fim": 15.57
+ },
+ {
+  "palavra": "chinelo",
+  "inicio": 15.66,
+  "fim": 15.94
+ },
+ {
+  "palavra": "de",
+  "inicio": 16.02,
+  "fim": 16.1
+ },
+ {
+  "palavra": "madeira",
+  "inicio": 16.19,
+  "fim": 16.47
+ },
+ {
+  "palavra": "por",
+  "inicio": 16.55,
+  "fim": 16.63
+ },
+ {
+  "palavra": "causa",
+  "inicio": 16.71,
+  "fim": 16.87
+ },
+ {
+  "palavra": "disso.",
+  "inicio": 16.95,
+  "fim": 17.59
+ },
+ {
+  "palavra": "Tu",
+  "inicio": 17.63,
+  "fim": 17.67
+ },
+ {
+  "palavra": "aguenta",
+  "inicio": 17.75,
+  "fim": 18.07
+ },
+ {
+  "palavra": "a",
+  "inicio": 18.11,
+  "fim": 18.15
+ },
+ {
+  "palavra": "areia",
+  "inicio": 18.23,
+  "fim": 18.47
+ },
+ {
+  "palavra": "da",
+  "inicio": 18.51,
+  "fim": 18.55
+ },
+ {
+  "palavra": "praia",
+  "inicio": 18.63,
+  "fim": 18.87
+ },
+ {
+  "palavra": "meio-dia?",
+  "inicio": 18.95,
+  "fim": 19.75
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 19.83,
+  "fim": 20.15
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 20.19,
+  "fim": 20.55
+ },
+ {
+  "palavra": "porque",
+  "inicio": 20.67,
+  "fim": 21.19
+ }
+]

@@ -44,7 +44,16 @@ def _seta(d: ImageDraw.ImageDraw, x: float, y: float, r: float) -> None:
     d.polygon(poli, fill=(255, 30, 30, 255), outline=(255, 255, 255, 255), width=10)
 
 
+def _sem_emoji(texto: str) -> str:
+    """A fonte da capa não tem emoji: ele saía como um quadradinho com X (vd078, 29/12). Tira o que a fonte não desenha."""
+    f = ImageFont.truetype(str(FONTE), 60)
+    vazio = bytes(f.getmask("\U0010FFFF"))                       # desenho do "não tenho esta letra"
+    limpo = "".join(c for c in texto if c in " |" or (ord(c) not in range(0xFE00, 0xFE10) and bytes(f.getmask(c)) != vazio))
+    return "|".join(" ".join(l.split()) for l in limpo.split("|") if l.strip())
+
+
 def _titulo(im: Image.Image, texto: str, y: int = 230) -> None:
+    texto = _sem_emoji(texto)
     linhas = texto.upper().split("|") if "|" in texto else _quebrar(texto.upper())
     tam = 150 if max(len(l) for l in linhas) <= 12 else 120
     f = ImageFont.truetype(str(FONTE), tam)
@@ -92,8 +101,8 @@ def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float =
     camada = Image.new("RGBA", im.size, (0, 0, 0, 0))
     seta = cfg["cenas"][cena].get("seta")
     if seta:
-        x, y, r = seta
-        _seta(ImageDraw.Draw(camada), (x - 540) * zoom + 540, (y - oy) * zoom + oy, r * zoom)
+        sx, sy, sr = seta                               # nomes próprios: "y" é a altura do título
+        _seta(ImageDraw.Draw(camada), (sx - 540) * zoom + 540, (sy - oy) * zoom + oy, sr * zoom)
     im = Image.alpha_composite(im.convert("RGBA"), camada).convert("RGB")
     _titulo(im, titulo, y)      # y: topo do título (padrão 230; mais baixo quando o rosto/sujeito está no alto do quadro)
     out = pasta / "capa.jpg"
