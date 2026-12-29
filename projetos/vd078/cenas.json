@@ -59,7 +59,10 @@
    "Se você"
   ],
   "sfx_passa_baixa": 6500,
-  "sfx_manter": [],
+  "sfx_manter": [
+   "old_wooden_floor_board@1,10",
+   "batida_seca_madeira"
+  ],
   "sfx_3d": [],
   "sfx_db": 2,
   "transicao": {
@@ -448,6 +451,7 @@
    "revisao": "manual",
    "_sujeito": false,
    "_choque": "contraste",
+   "legenda_y": 1090,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/gen_old_wooden_floor_board_creaking_pried_up.mp3",
@@ -478,7 +482,8 @@
    "foley": "vento_calmo",
    "som_original": false,
    "revisao": "manual",
-   "_sujeito": true
+   "_sujeito": true,
+   "legenda_y": 330
   },
   {
    "em": "porque",

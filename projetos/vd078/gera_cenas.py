@@ -28,9 +28,9 @@ cenas=[
  c("E quando","esc50.mp4",13.1,[.55,.45],[1.0,1.12],"MEIO","alívio","REAL: a ponta entra no buraco do teto","AÇÃO: a escada encaixando (centro = o topo da escada)",
    sfx_cena=s(BATE,-7,.8,"heavy thud","teto,",13.9)),
  c("ainda tira","esc99.mp4",19.2,[.72,.62],[1.35,1.5],"MEIO","riso","REAL: de braço forte pra câmera","ROSTO: a pose (centro = o rosto)",legenda_y=1230),
- c("Se você","sofa.mp4",1.9,[.45,.5],[1.0,1.1],"CTA","identificação","APOIO: a mesma pegada, só que no sofá da sala","AÇÃO: a pessoa erguendo a ponta do sofá (centro = as mãos)",_sujeito=False,_choque="contraste",revisao="manual",
+ c("Se você","sofa.mp4",1.9,[.45,.5],[1.0,1.1],"CTA","identificação","APOIO: a mesma pegada, só que no sofá da sala","AÇÃO: a pessoa erguendo a ponta do sofá (centro = as mãos)",_sujeito=False,_choque="contraste",revisao="manual",legenda_y=1090,
    sfx_cena=s(RANGE,-12,1.0,"wood creaking","sofreu",2.4)),
- c("se inscreve","esc19.mp4",32.6,[.32,.62],[1.1,1.2],"CTA","respeito","REAL: a pose embaixo da escada gigante já de pé","AÇÃO: a pessoa e a escada (centro = a pessoa)"),
+ c("se inscreve","esc19.mp4",32.6,[.32,.62],[1.1,1.2],"CTA","respeito","REAL: a pose embaixo da escada gigante já de pé","AÇÃO: a pessoa e a escada (centro = a pessoa)",legenda_y=330),
  c("porque","esc50.mp4",0.0,[.35,.6],[1.1,1.18],"FINAL","expectativa","REAL: indo buscar a próxima escada, emenda no gancho","AÇÃO: a pessoa chegando na escada (centro = a pessoa)",
    sfx_cena=s(PASSO,-9,.6,"footsteps on concrete","porque",0.05)),
 ]
@@ -51,7 +51,7 @@ cfg={
  "excecao_dono":{"bruto_de_terceiro":"BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"},
  "visual_v2":True,"estetica":"exagero_limpo",
  "baloes":[],
- "som_v2":{"musica_alvo_db":-11,"whoosh_em":["Mas teve","Se você"],"sfx_passa_baixa":6500,"sfx_manter":[],"sfx_3d":[],"sfx_db":2,
+ "som_v2":{"musica_alvo_db":-11,"whoosh_em":["Mas teve","Se você"],"sfx_passa_baixa":6500,"sfx_manter":["old_wooden_floor_board@1,10","batida_seca_madeira"],"sfx_3d":[],"sfx_db":2,
            "transicao":{"sons":["pop_macio","clique_seco"],"repete":3,"db":-11}},
  "cenas":cenas}
 json.dump(cfg,open("projetos/vd078/cenas.json","w"),ensure_ascii=False,indent=1)
