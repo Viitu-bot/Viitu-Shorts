@@ -126,6 +126,7 @@
    "revisao": "manual",
    "_sujeito": true,
    "_choque": "contraste",
+   "legenda_y": 300,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/hidraulico_grande.mp3",
@@ -339,6 +340,7 @@
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
+   "legenda_y": 300,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/hidraulico_grande.mp3",
@@ -423,6 +425,7 @@
    "som_original": false,
    "revisao": "manual",
    "_sujeito": true,
+   "legenda_y": 300,
    "_choque": "contradição",
    "sfx_cena": [
     {

@@ -1,0 +1,547 @@
+{
+ "formato": "cena_real",
+ "fonte_viral": {
+  "link": "https://www.tiktok.com/@staplercupofficial/video/7700188928103435553",
+  "views": 14000000
+ },
+ "impacto_em": [
+  "Mas a prova"
+ ],
+ "destaques": [
+  "Copa",
+  "empilhadeira",
+  "onze",
+  "golfe",
+  "garfo",
+  "torre",
+  "barra",
+  "Alemanha",
+  "casa",
+  "sete"
+ ],
+ "musica": "jogo_antigo/acao/fase2_subspaceaudio.mp3",
+ "cta": {
+  "em": "inscreve",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "video_anterior": "vd081",
+ "sujeito": {
+  "nome": "os pilotos do campeonato mundial de empilhadeira (StaplerCup, @staplercupofficial)",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos virais do TikTok oficial do campeonato (crédito na descrição)",
+ "bruto_livre": [
+  "torre.mp4",
+  "pista.mp4",
+  "golfe.mp4",
+  "bola.mp4",
+  "juiz.mp4",
+  "solta.mp4",
+  "barra.mp4",
+  "queda.mp4",
+  "bandeira.mp4",
+  "arrasado.mp4",
+  "campeao.mp4"
+ ],
+ "sem_3d": "formato cena_real (repaginada, dono 29/12): só imagem real",
+ "revisao_pt_ok": "revisor de português (Gemini) 29/12: 0 graves",
+ "creditos_descricao": "Imagens (TikTok): @staplercupofficial. Música: 5 Action Chiptunes, Juhani Junkala (CC0). Sons: ElevenLabs. Fatos: staplercup.com (24/10/2026).",
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"
+ },
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [],
+ "som_v2": {
+  "musica_alvo_db": -11,
+  "whoosh_em": [
+   "Mas a",
+   "Quem lembra"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "plastic_crate@1,8",
+   "golf_balls@6",
+   "iron_clang@10",
+   "heavy_weight@12"
+  ],
+  "sfx_3d": [],
+  "sfx_db": 2,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ },
+ "cenas": [
+  {
+   "em": "Tem gente",
+   "clipe": "torre.mp4",
+   "inicio": 25.6,
+   "alvo": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: a torre de engradados dobra e desaba do lado da empilhadeira, com o piloto na cabine (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a torre caindo e a pessoa na cabine (centro = o alto da torre)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_plastic_crate_stacked_dry_thunk.mp3",
+     "db": -8,
+     "dur": 0.9,
+     "desc": "plastic crate being stacked",
+     "em": "gente",
+     "no_clipe": 26.0
+    }
+   ]
+  },
+  {
+   "em": "Copa do",
+   "clipe": "pista.mp4",
+   "inicio": 18.9,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: de perto, o piloto acelera com a arquibancada cheia atrás",
+   "_enquadramento": "AÇÃO: a pessoa dirigindo a empilhadeira (centro = o piloto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "_choque": "contradição"
+  },
+  {
+   "em": "São mais",
+   "clipe": "pista.mp4",
+   "inicio": 25.75,
+   "alvo": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "alegria",
+   "_funcao": "REAL: o piloto sai correndo e pulando pra comemorar",
+   "_enquadramento": "AÇÃO: a pessoa comemorando (centro = o piloto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "legenda_y": 1180
+  },
+  {
+   "em": "de onze",
+   "clipe": "pista.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.45,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "respeito",
+   "_funcao": "REAL: a máquina sobe a rampa com o nome do campeonato mundial escrito",
+   "_enquadramento": "AÇÃO: a empilhadeira na rampa, no palco (centro = a máquina)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/hidraulico_grande.mp3",
+     "db": -14,
+     "dur": 1.1,
+     "desc": "a big hydraulic piston pushing",
+     "em": "onze",
+     "no_clipe": 0.4
+    }
+   ]
+  },
+  {
+   "em": "O cara",
+   "clipe": "golfe.mp4",
+   "inicio": 1.4,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "REAL: a empilhadeira vem de frente com a bandeja de bolinhas no garfo",
+   "_enquadramento": "AÇÃO: a máquina e a bandeja (centro = as bolinhas)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/hidraulico_grande.mp3",
+     "db": -14,
+     "dur": 1.1,
+     "desc": "a big hydraulic piston pushing",
+     "em": "corre",
+     "no_clipe": 1.7
+    }
+   ]
+  },
+  {
+   "em": "de golfe",
+   "clipe": "bola.mp4",
+   "inicio": 0.3,
+   "alvo": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: um tranco e as bolinhas pulam todas do pino (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "CLOSE: as bolinhas pulando (centro = as bolinhas)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "_choque": "contraste",
+   "legenda_y": 1180,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_golf_balls_rattling_in_a_wooden_tray.mp3",
+     "db": -8,
+     "dur": 1.0,
+     "desc": "marbles rattling",
+     "em": "queda",
+     "no_clipe": 1.78
+    }
+   ]
+  },
+  {
+   "em": "custa segundos.",
+   "clipe": "juiz.mp4",
+   "inicio": 0.7,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: o juiz levanta a bandeira vermelha e outro chega pra conferir",
+   "_enquadramento": "AÇÃO: as pessoas da arbitragem (centro = o juiz)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "legenda_y": 1180
+  },
+  {
+   "em": "Depois empilha",
+   "clipe": "torre.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.4,
+    0.12
+   ],
+   "zoom": [
+    1.45,
+    1.58
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "curiosidade",
+   "_funcao": "REAL: o garfo encosta mais um engradado no topo",
+   "_enquadramento": "CLOSE: o engradado de cima entrando no lugar (centro = o engradado)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "seta": [
+    400,
+    560,
+    70
+   ],
+   "legenda_y": 1180,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_plastic_crate_stacked_dry_thunk.mp3",
+     "db": -9,
+     "dur": 0.9,
+     "desc": "plastic crate being stacked",
+     "em": "empilha",
+     "no_clipe": 0.6
+    }
+   ]
+  },
+  {
+   "em": "virar torre.",
+   "clipe": "torre.mp4",
+   "inicio": 5.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: a câmera abre: a torre passa do teto da máquina, com o piloto olhando pra cima",
+   "_enquadramento": "AÇÃO: a torre inteira e a pessoa na cabine (centro = a torre)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_plastic_crate_stacked_dry_thunk.mp3",
+     "db": -12,
+     "dur": 0.7,
+     "desc": "a dry thunk",
+     "em": "torre.",
+     "no_clipe": 5.3
+    }
+   ]
+  },
+  {
+   "em": "Mas a",
+   "clipe": "solta.mp4",
+   "inicio": 1.99,
+   "alvo": [
+    0.45,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: a barra escapa e o peso de 20 quilos despenca (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: o peso caindo do lado do juiz (centro = o peso)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "_choque": "perigo",
+   "legenda_y": 1180,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_single_loud_heavy_iron_clang.mp3",
+     "db": -7,
+     "dur": 0.9,
+     "desc": "a heavy metal clang",
+     "em": "derruba",
+     "no_clipe": 2.55
+    }
+   ]
+  },
+  {
+   "em": "montar uma",
+   "clipe": "barra.mp4",
+   "inicio": 2.4,
+   "alvo": [
+    0.55,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "absurdo",
+   "_funcao": "REAL: a empilhadeira encaixa a anilha de 20 quilos na barra, com o piloto inclinado pra enxergar",
+   "_enquadramento": "AÇÃO: a pessoa mirando a anilha (centro = a anilha)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "_choque": "contradição",
+   "legenda_y": 1180,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/hidraulico_grande.mp3",
+     "db": -12,
+     "dur": 1.1,
+     "desc": "a big hydraulic piston pushing",
+     "em": "barra",
+     "no_clipe": 3.0
+    }
+   ]
+  },
+  {
+   "em": "Foi nela",
+   "clipe": "queda.mp4",
+   "inicio": 6.0,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: na frente da torcedora alemã, a anilha solta e cai (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a anilha caindo e a pessoa de mãos na cabeça (centro = a anilha)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "_choque": "perigo",
+   "legenda_y": 1180,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+     "db": -6,
+     "dur": 1.0,
+     "desc": "heavy thud",
+     "em": "caiu,",
+     "no_clipe": 7.35
+    }
+   ]
+  },
+  {
+   "em": "dentro de",
+   "clipe": "queda.mp4",
+   "inicio": 3.1,
+   "alvo": [
+    0.72,
+    0.7
+   ],
+   "zoom": [
+    1.55,
+    1.68
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "riso",
+   "_funcao": "REAL: a torcedora de costas, com as mãos na cabeça",
+   "_enquadramento": "CLOSE: a pessoa de mãos na cabeça (centro = as mãos na cabeça)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "_choque": "contraste",
+   "legenda_y": 1180
+  },
+  {
+   "em": "Quem lembra",
+   "clipe": "bandeira.mp4",
+   "inicio": 0.75,
+   "alvo": [
+    0.6,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "CTA",
+   "_sensacao": "orgulho",
+   "_funcao": "REAL: a bandeira da Alemanha passa na frente do peso caído",
+   "_enquadramento": "AÇÃO: a bandeira e a barra torta (centro = a bandeira)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina",
+   "_choque": "símbolo"
+  },
+  {
+   "em": "se inscreve",
+   "clipe": "arrasado.mp4",
+   "inicio": 1.0,
+   "alvo": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "CTA",
+   "_sensacao": "pena",
+   "_funcao": "REAL: o piloto parado na cabine, debaixo da luz vermelha de eliminado",
+   "_enquadramento": "AÇÃO: a pessoa sozinha na cabine (centro = o piloto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina"
+  },
+  {
+   "em": "porque",
+   "clipe": "campeao.mp4",
+   "inicio": 2.6,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "euforia",
+   "_funcao": "REAL: um piloto levanta os braços no meio da fumaça do palco; emenda no gancho",
+   "_enquadramento": "AÇÃO: a pessoa comemorando (centro = o piloto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro 29/12: tomada única, a câmera acompanha a máquina"
+  }
+ ]
+}

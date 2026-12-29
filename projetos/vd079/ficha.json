@@ -46,6 +46,11 @@
   "imagem_prova": {
    "nota": 2,
    "porque": "15 de 15 mostram o que a voz diz; a ladeira e as vigas de cima são a mesma máquina noutro dia"
+  },
+  "som": {
+   "nota": 2,
+   "porque": "nota de som 10.0",
+   "auto": true
   }
  }
 }
