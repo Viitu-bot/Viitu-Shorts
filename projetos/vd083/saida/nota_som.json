@@ -11,13 +11,13 @@
   },
   {
    "item": "pico",
-   "valor": "-1.4 dBTP (até −0,5; ideal −1)",
+   "valor": "-1.5 dBTP (até −0,5; ideal −1)",
    "ok": true,
    "obrigatorio": true
   },
   {
    "item": "música no celular",
-   "valor": "-14 dB contra a voz (bom: -16 a -9)",
+   "valor": "-12 dB contra a voz (bom: -16 a -9)",
    "ok": true,
    "obrigatorio": true
   },
@@ -29,7 +29,7 @@
   },
   {
    "item": "palavras entendidas no celular",
-   "valor": "84% (só a voz: 96%)",
+   "valor": "88% (só a voz: 96%)",
    "ok": false,
    "obrigatorio": true
   }

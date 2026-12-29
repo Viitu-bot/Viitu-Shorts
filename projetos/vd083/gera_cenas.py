@@ -52,7 +52,7 @@ cfg={
  "excecao_dono":{"bruto_de_terceiro":"BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"},
  "visual_v2":True,"estetica":"exagero_limpo",
  "baloes":[],
- "som_v2":{"musica_alvo_db":-11,"musica_grave_db":-8,"whoosh_em":["Mas se","Botava"],"sfx_passa_baixa":6500,"sfx_manter":["carabiner@1,16","iron_clang@6","walkie_talkie@8","strong_gust@13"],"sfx_3d":[],"sfx_db":0,
+ "som_v2":{"musica_alvo_db":-12,"musica_grave_db":-8,"whoosh_em":["Mas se","Botava"],"sfx_passa_baixa":6500,"sfx_manter":["carabiner@1,16","iron_clang@6","walkie_talkie@8","strong_gust@13"],"sfx_3d":[],"sfx_db":-2,
            "transicao":{"sons":["pop_macio","clique_seco"],"repete":3,"db":-11}},
  "cenas":cenas}
 json.dump(cfg,open("projetos/vd083/cenas.json","w"),ensure_ascii=False,indent=1)

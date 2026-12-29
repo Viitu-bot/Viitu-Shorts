@@ -25,6 +25,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SR = 16000
 CELULAR = "highpass=f=350,highpass=f=350,lowpass=f=7000"      # alto-falante de celular: quase sem grave
 MUSICA_OK = (-16.0, -9.0)                        # dB no celular, contra a voz; os 3 aprovados com elogio: −13, −12, −11
+LEITURAS = (0, 1900, 5200)                       # silêncio (amostras a 16 kHz) antes de cada leitura do reconhecedor
 QUEDA_MAX = 5                                    # pontos de palavra entendida que a mixagem pode tirar da voz limpa
 
 
@@ -72,10 +73,14 @@ def entendidas(audios: list[np.ndarray], alvo: list[str]) -> list[int] | None:
         return None
     out = []
     for x in audios:
-        seg, _ = m.transcribe(x, language="pt", beam_size=1, condition_on_previous_text=False)
-        ouviu = _norm(" ".join(s.text for s in seg))
-        sm = difflib.SequenceMatcher(None, alvo, ouviu, autojunk=False)
-        out.append(round(100 * sum(b.size for b in sm.get_matching_blocks()) / max(len(alvo), 1)))
+        notas = []
+        for atraso in LEITURAS:                                  # o reconhecedor oscila até 10 pontos no MESMO som conforme onde a
+            y = np.concatenate([np.zeros(atraso, np.float32), x])     # leitura começa (vd083, 29/12: 85, 95 e 95): vale a média, na mixagem e na voz
+            seg, _ = m.transcribe(y, language="pt", beam_size=1, condition_on_previous_text=False)
+            ouviu = _norm(" ".join(s.text for s in seg))
+            sm = difflib.SequenceMatcher(None, alvo, ouviu, autojunk=False)
+            notas.append(100 * sum(b.size for b in sm.get_matching_blocks()) / max(len(alvo), 1))
+        out.append(round(sum(notas) / len(notas)))
     return out
 
 
