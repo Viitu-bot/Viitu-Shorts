@@ -112,7 +112,7 @@
    "revisao": "manual",
    "_sujeito": true,
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
-   "_choque": "perigo",
+   "_choque": "contradicao",
    "legenda_y": 1300,
    "sfx_cena": [
     {
@@ -291,7 +291,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
      "db": -10,
      "dur": 0.6,
-     "desc": "a knock on wood",
+     "desc": "a heavy thud",
      "em": "inteiras.",
      "no_clipe": 0.85
     }
@@ -463,7 +463,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
      "db": -9,
      "dur": 0.6,
-     "desc": "a knock on wood",
+     "desc": "a heavy thud",
      "em": "chão:",
      "no_clipe": 0.3
     }
@@ -626,7 +626,7 @@
      "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
      "db": -13,
      "dur": 0.5,
-     "desc": "a knock on wood",
+     "desc": "a heavy thud",
      "em": "fatia",
      "no_clipe": 0.4
     }

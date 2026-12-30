@@ -3462,5 +3462,35 @@
    "a wooden block hit",
    "a wooden knock"
   ]
+ },
+ "describe|vento_alto.mp3|1797046659458237553": {
+  "top": [
+   [
+    "a gust of wind rushing past",
+    3.9
+   ],
+   [
+    "a downlifter falling sweep",
+    3.4
+   ],
+   [
+    "cloth whipping through the air",
+    2.7
+   ]
+  ],
+  "audioset": [
+   [
+    "Sound effect",
+    0.18
+   ],
+   [
+    "Whoosh, swoosh, swish",
+    0.09
+   ],
+   [
+    "White noise",
+    0.08
+   ]
+  ]
  }
 }

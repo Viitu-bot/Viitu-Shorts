@@ -1,7 +1,7 @@
 """Mapa de cenas do vd090 (rodar da raiz: python3 projetos/vd090/gera_cenas.py)."""
 import sys; sys.path.insert(0, ".")
 from viitu.cena_real import cena as c, som as s, salvar
-A = "vento_alto"
+A = "vento_calmo"
 pano = lambda db, em, t: s("swish_pano", db, .5, "cloth whipping through the air", em, t)
 cenas = [
  c("Essa mulher", "anda.mp4", 0.0, [.45, .62], 1.45, "GANCHO", "espanto", "REAL: ela dá passos de caminhada em pé, com as nuvens embaixo dos tênis (ÁPICE VISÍVEL: sim)", "AÇÃO: ela andando no céu (centro = ela)", A, _choque="contradicao", legenda_y=330,
