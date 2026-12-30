@@ -1,0 +1,36 @@
+# Decupagem vd089 — formato cena_real — música jogo_antigo/acao/ultrastorm_kevin_macleod.mp3
+1. 0.0-1.2s [GANCHO] "Esse cara" — gancho.mp4 @0.0s — REAL: ele atravessa a tora com a motosserra e a serragem explode em volta (ÁPICE VISÍVEL: sim) — sons: ['serra_motor_lamina.mp3 @0.55s']
+2. 1.2-2.7s [GANCHO] "motor de" — motor.mp4 @0.0s — REAL: de perto, é um motor de moto inteiro na mão dele, com escapamento e tudo — sons: ['gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3 @0.5s']
+3. 2.7-3.7s [INÍCIO] "Oitenta cavalos" — cavalos.mp4 @0.0s — REAL: a serragem voa na cara dele como se fosse granizo — sons: []
+4. 3.7-4.8s [INÍCIO] "e trinta" — quilos.mp4 @0.0s — REAL: ele levanta o bicho até o alto da tora e desce cortando — sons: ['serra_motor_lamina.mp3 @0.35s']
+5. 4.8-5.6s [INÍCIO] "pra tirar" — serra.mp4 @0.0s — REAL: ele entra de cima para baixo e a primeira fatia já está caindo — sons: []
+6. 5.6-6.9s [INÍCIO] "fatias inteiras" — fatias.mp4 @0.0s — REAL: em câmera lenta, a fatia sai inteira e quica no chão — sons: ['batida_seca_madeira.mp3 @0.85s']
+7. 6.9-8.4s [INÍCIO] "Fatia incompleta" — quebrada.mp4 @0.0s — REAL: a fatia racha no meio e as metades rolam no chão — sons: ['gen_axe_chops_and_splits_a_wood_log.mp3 @0.2s']
+8. 8.4-9.5s [INÍCIO] "A corrente" — corrente.mp4 @0.05s — REAL: a lâmina rodando solta no ar antes de encostar na madeira — sons: []
+9. 9.5-10.6s [INÍCIO] "duzentos por" — duzentos.mp4 @0.0s — REAL: a corrente some de tão rápida e entra na tora — sons: ['serra_motor_lamina.mp3 @0.4s']
+10. 10.6-12.0s [INÍCIO] "e em" — segundos.mp4 @0.0s — REAL: o cronômetro no telão para em 6,27 — sons: []
+11. 12.0-12.8s [MEIO] "Mas olha" — chao.mp4 @0.0s — REAL: a fatia do cara do começo cai e rola no chão — sons: ['batida_seca_madeira.mp3 @0.3s']
+12. 12.8-13.6s [MEIO] "a última" — ultima.mp4 @0.0s — REAL: ele para com a motosserra na mão e fica olhando para baixo — sons: []
+13. 13.6-14.7s [MEIO] "em pedaços" — pedacos.mp4 @0.0s — REAL: a mão do juiz pega um pedaço da fatia que quebrou — sons: ['gen_axe_chops_and_splits_a_wood_log.mp3 @0.12s']
+14. 14.7-15.7s [MEIO] "Aí vem" — pericia.mp4 @0.0s — REAL: o juiz de chapéu encara sem mexer um músculo — sons: []
+15. 15.7-16.7s [MEIO] "o juiz" — juiz.mp4 @0.0s — REAL: dois juízes de joelho no chão, mexendo nos pedaços da fatia — sons: []
+16. 16.7-17.6s [MEIO] "e monta" — monta.mp4 @0.0s — REAL: ele encaixa o pedaço e a fatia fica redonda de novo (ÁPICE VISÍVEL: sim) — sons: ['batida_seca_madeira.mp3 @0.4s']
+17. 17.6-18.8s [MEIO] "que nem" — quebracabeca.mp4 @0.0s — APOIO: a mão encaixando a última peça do quebra-cabeça, a comparação de boteco — sons: []
+18. 18.8-19.8s [MEIO] "E não" — valeu.mp4 @0.0s — REAL: o juiz faz joinha: valeu — sons: []
+19. 19.8-20.6s [CTA] "E você" — voce.mp4 @0.05s — REAL: ele grita e comemora — sons: []
+20. 20.6-22.0s [CTA] "coragem de" — encara.mp4 @0.0s — REAL: o grandão encarando com a motosserra ligada na mão — sons: ['gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3 @0.4s']
+21. 22.0-23.2s [FINAL] "Comenta aí" — volta.mp4 @0.0s — REAL: ele sobe a motosserra e encosta na tora; emenda no gancho, que é o corte — sons: ['serra_motor_lamina.mp3 @0.45s']
+
+## OUVIDO (earshot)
+✅ cena 1: serra_motor_lamina.mp3 — pedido "a chainsaw cutting wood" → strong (z 3.6)
+✅ cena 2: gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3 — pedido "a motorcycle engine" → strong (z 4.5)
+✅ cena 4: serra_motor_lamina.mp3 — pedido "a chainsaw cutting wood" → strong (z 3.6)
+⚠️ cena 6: batida_seca_madeira.mp3 — pedido "a heavy thud" → plausible (z 2.7); soa como: a heavy thud, a soft thump
+✅ cena 7: gen_axe_chops_and_splits_a_wood_log.mp3 — pedido "wood splitting" → strong (z 3.4)
+✅ cena 9: serra_motor_lamina.mp3 — pedido "a chainsaw cutting wood" → strong (z 3.6)
+⚠️ cena 11: batida_seca_madeira.mp3 — pedido "a heavy thud" → plausible (z 2.7); soa como: a heavy thud, a soft thump
+✅ cena 13: gen_axe_chops_and_splits_a_wood_log.mp3 — pedido "wood splitting" → strong (z 3.4)
+⚠️ cena 16: batida_seca_madeira.mp3 — pedido "a heavy thud" → plausible (z 2.7); soa como: a heavy thud, a soft thump
+✅ cena 20: gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3 — pedido "a motorcycle engine" → strong (z 4.5)
+✅ cena 21: serra_motor_lamina.mp3 — pedido "a chainsaw cutting wood" → strong (z 3.6)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

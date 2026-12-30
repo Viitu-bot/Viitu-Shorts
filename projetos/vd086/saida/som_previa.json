@@ -2,15 +2,15 @@
  "previa": "projetos/vd086/saida/previa.mp4",
  "medidas": {
   "musica_sob_voz_db": {
-   "valor": -10.4,
-   "ok": true
+   "valor": -11.8,
+   "ok": false
   },
   "musica_respira_db": {
-   "valor": -1.6,
+   "valor": -2.2,
    "ok": true
   },
   "efeitos_acao_audiveis": {
-   "valor": "4/5",
+   "valor": "5/5",
    "ok": true
   },
   "impacto_virada_db": {

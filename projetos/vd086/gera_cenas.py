@@ -23,7 +23,7 @@ cenas = [
    sfx_cena=s("baque_capim", -9, .8, "a thud", "veterinário", .55)),
  c("que era", "triste.mp4", 0.05, [.45, .5], 1.05, "MEIO", "aperto", "REAL: ele ajoelhado, com a mão nas costas dela, os dois parados", "CLOSE: ele e ela, quietos (centro = o rosto dela)", F, _choque="contraste", legenda_y=1300),
  c("Naquela noite", "lanterna.mp4", 0.05, [.5, .42], 1.0, "MEIO", "carinho", "REAL: de madrugada, ele de lanterna na cabeça, abraçado nela", "CLOSE: o rosto dele colado no dela (centro = os rostos)", F, _choque="contraste", legenda_y=1300),
- c("ela levantou", "levantou.mp4", 0.05, [.5, .5], 1.05, "MEIO", "arrepio", "REAL: a primeira vez que ela ficou em pé sozinha, filmada na hora (ÁPICE VISÍVEL: sim)", "AÇÃO: as quatro patas no chão (centro = ela em pé)", F, _choque="contradicao", legenda_y=330,
+ c("ela levantou", "levantou.mp4", 0.05, [.6, .45], 1.0, "MEIO", "arrepio", "REAL: a primeira vez que ela ficou em pé sozinha, filmada na hora (ÁPICE VISÍVEL: sim)", "AÇÃO: as quatro patas no chão (centro = ela em pé)", F, _choque="contradicao", legenda_y=330,
    sfx_cena=s("baque_capim", -10, .8, "a thud", "levantou", .5)),
  c("Ainda trata", "manha.mp4", 0.0, [.5, .45], 1.1, "MEIO", "alívio", "REAL: na manhã seguinte, em pé de novo no sol", "AÇÃO: ela em pé, com a pata ainda torta (centro = a pata)", F, legenda_y=1300),
  c("mas já", "anda.mp4", 0.1, [.5, .5], 1.05, "MEIO", "vitória", "REAL: no dia 40, ela anda sozinha pelo portão", "AÇÃO: ela andando, passo a passo (centro = as patas)", F, _choque="contradicao", legenda_y=330,
@@ -38,4 +38,4 @@ salvar("vd086", cenas, link="https://www.tiktok.com/@clearcreekadventureranch/vi
  sujeito="o dono do rancho que cuida da vaca Joy (@clearcreekadventureranch)", fonte="vídeos do TikTok do próprio rancho (crédito na descrição)",
  creditos="Imagens (TikTok): @clearcreekadventureranch. Música: Arcadia, Kevin MacLeod (CC BY). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["pneu_lama@3", "carro_marcha@7", "baque_capim@11", "baque_capim@14", "hiking_boots@16"],
- musica_db=-14, musica_grave=-10, sfx_db=0, whoosh_em=["Mas foram", "Quem não"])
+ musica_db=-13.3, musica_grave=-8, sfx_db=0, whoosh_em=["Mas foram", "Quem não"])

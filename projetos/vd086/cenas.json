@@ -63,8 +63,8 @@
  "estetica": "exagero_limpo",
  "baloes": [],
  "som_v2": {
-  "musica_alvo_db": -14,
-  "musica_grave_db": -10,
+  "musica_alvo_db": -13.3,
+  "musica_grave_db": -8,
   "whoosh_em": [
    "Mas foram",
    "Quem não"
@@ -500,12 +500,12 @@
    "clipe": "levantou.mp4",
    "inicio": 0.05,
    "alvo": [
-    0.5,
-    0.5
+    0.6,
+    0.45
    ],
    "zoom": [
-    1.05,
-    1.18
+    1.0,
+    1.13
    ],
    "_parte": "MEIO",
    "_sensacao": "arrepio",
