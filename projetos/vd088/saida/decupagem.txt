@@ -1,0 +1,31 @@
+# Decupagem vd088 — formato cena_real — música jogo_antigo/animado_humor/aventura_feliz_tinyworlds.mp3
+1. 0.0-1.5s [GANCHO] "Esses caras" — gancho.mp4 @0.0s — REAL: ele voa deitado de barriga e estoura na água (ÁPICE VISÍVEL: sim) — sons: ['water_splash_body.mp3 @0.72s']
+2. 1.5-2.5s [GANCHO] "de propósito" — proposito.mp4 @0.0s — REAL: outro despenca do contêiner pendurado e racha a água — sons: ['gen_wave_crest_breaking_with_a_water_splash.mp3 @0.72s']
+3. 2.5-3.4s [INÍCIO] "É campeonato" — campeonato.mp4 @0.05s — REAL: o competidor faz a pose de arrancada na frente do painel do campeonato — sons: []
+4. 3.4-4.6s [INÍCIO] "e o nome" — corre.mp4 @0.0s — REAL: ele corre na direção da câmera e se joga da plataforma — sons: ['gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 @0.15s']
+5. 4.6-5.8s [INÍCIO] "mergulho da" — torre.mp4 @0.05s — REAL: ele se atira da plataforma e a cidade inteira aparece lá embaixo, olhando — sons: []
+6. 5.8-7.2s [INÍCIO] "Ganha quem" — ar.mp4 @0.05s — REAL: ele corre no ar e vai deitando de barriga — sons: []
+7. 7.2-8.2s [INÍCIO] "esticado no" — estica.mp4 @0.05s — REAL: braços e pernas abertos, deitado em cima do mar verde — sons: ['vento_queda_livre.mp3 @0.3s']
+8. 8.2-9.9s [INÍCIO] "O truque" — instante.mp4 @0.05s — REAL: ele desce esticado e só dobra o corpo rente à água — sons: ['water_splash_body.mp3 @1.55s']
+9. 9.9-11.5s [INÍCIO] "se fecham" — camarao.mp4 @0.1s — REAL: em câmera lenta, ele se dobra todo na mesma forma de um camarão (ÁPICE VISÍVEL: sim) — sons: []
+10. 11.5-13.2s [MEIO] "Mas fechou" — cedo.mp4 @0.05s — REAL: ele se encolhe logo na saída e desce fechado até a piscina — sons: ['swish_pano.mp3 @0.45s']
+11. 13.2-14.0s [MEIO] "Fechou tarde" — tarde.mp4 @0.05s — REAL: ele chega aberto na água e o estouro sobe — sons: []
+12. 14.0-15.2s [MEIO] "a barriga" — paga.mp4 @0.05s — REAL: visto de cima, a cratera branca na água e ele vermelho no meio — sons: ['water_splash_body.mp3 @0.12s']
+13. 15.2-16.6s [MEIO] "E já" — alto.mp4 @0.05s — REAL: a plataforma presa no alto e ele se jogando de braço aberto — sons: ['queda_vento.mp3 @0.5s']
+14. 16.6-18.4s [MEIO] "de quarenta" — metros.mp4 @0.05s — REAL: a queda vista de cima até ele virar um pontinho branco na água — sons: ['gen_wave_crest_breaking_with_a_water_splash.mp3 @1.72s']
+15. 18.4-19.2s [CTA] "Quem já" — quem.mp4 @0.08s — REAL: o de regata corre de roupa e tudo para a beirada — sons: []
+16. 19.2-20.4s [CTA] "e falou" — doeu.mp4 @0.05s — REAL: ele sai da espuma fingindo que está tudo bem, com a plateia toda olhando — sons: []
+17. 20.4-21.2s [CTA] "é campeão" — campeao.mp4 @0.03s — REAL: em cima da torre, ele ri e bate palma para si mesmo — sons: []
+18. 21.2-22.5s [FINAL] "se inscreve" — volta.mp4 @0.05s — REAL: ele salta da torre preta; emenda no gancho, que já é ele no ar — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: water_splash_body.mp3 — pedido "a water splash" → strong (z 3.3)
+✅ cena 2: gen_wave_crest_breaking_with_a_water_splash.mp3 — pedido "a water splash" → strong (z 3.3)
+✅ cena 4: gen_quick_footsteps_hopping_on_a_concrete_floor.mp3 — pedido "footsteps running" → strong (z 3.3)
+✅ cena 7: vento_queda_livre.mp3 — pedido "a gust of wind rushing past" → strong (z 4.0)
+✅ cena 8: water_splash_body.mp3 — pedido "a water splash" → strong (z 3.3)
+✅ cena 10: swish_pano.mp3 — pedido "cloth whipping through the air" → strong (z 3.0)
+✅ cena 12: water_splash_body.mp3 — pedido "a water splash" → strong (z 3.3)
+✅ cena 13: queda_vento.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+✅ cena 14: gen_wave_crest_breaking_with_a_water_splash.mp3 — pedido "a water splash" → strong (z 3.3)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

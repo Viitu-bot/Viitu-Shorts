@@ -191,9 +191,9 @@
    "_sujeito": true,
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
    "_choque": "contraste",
-   "legenda_y": 1300,
+   "legenda_y": 1010,
    "seta_ang": 225,
-   "seta_atraso": 0.55,
+   "seta_atraso": 0.15,
    "seta": [
     [
      0.15,
@@ -605,6 +605,13 @@
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
    "_choque": "perigo",
    "legenda_y": 1300
+  }
+ ],
+ "area_livre_ok": [
+  {
+   "de": 4.3,
+   "ate": 6.3,
+   "motivo": "faixa de propaganda pintada na chaminé de verdade (filmagem), não é letreiro nosso"
   }
  ]
 }

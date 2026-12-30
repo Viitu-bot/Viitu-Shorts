@@ -3414,5 +3414,29 @@
    "a body falling on the ground",
    "cloth whipping through the air"
   ]
+ },
+ "water_splash_body.mp3|1797154890138781228|a water splash": {
+  "verdict": "strong",
+  "z": 3.3,
+  "parece": [
+   "an object plunging into water",
+   "bubbles underwater"
+  ]
+ },
+ "gen_wave_crest_breaking_with_a_water_splash.mp3|1797046659478237554|a water splash": {
+  "verdict": "strong",
+  "z": 3.3,
+  "parece": [
+   "water splashing",
+   "an object plunging into water"
+  ]
+ },
+ "gen_quick_footsteps_hopping_on_a_concrete_floor.mp3|1797187323070494501|footsteps running": {
+  "verdict": "strong",
+  "z": 3.3,
+  "parece": [
+   "footsteps on wood",
+   "a punchy impact hit"
+  ]
  }
 }
