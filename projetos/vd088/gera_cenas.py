@@ -13,12 +13,12 @@ cenas = [
  c("mergulho da", "torre.mp4", 0.05, [.5, .5], 1.05, "INÍCIO", "vertigem", "REAL: ele se atira da plataforma e a cidade inteira aparece lá embaixo, olhando", "AÇÃO: ele no ar com a plateia embaixo (centro = ele)", M, _choque="perigo", legenda_y=1300),
  c("Ganha quem", "ar.mp4", 0.05, [.38, .36], 1.35, "INÍCIO", "suspense", "REAL: ele corre no ar e vai deitando de barriga", "AÇÃO: ele esticado contra o céu (centro = ele)", M, _choque="contradicao", legenda_y=1300),
  c("esticado no", "estica.mp4", 0.05, [.45, .4], 1.4, "INÍCIO", "agonia", "REAL: braços e pernas abertos, deitado em cima do mar verde", "AÇÃO: ele de braço aberto no ar (centro = ele)", M, _choque="perigo", legenda_y=1300, seta_ang=225, seta_atraso=.2,
-   seta=[[.2, 640, 700, 70], [.5, 610, 800, 70], [.8, 600, 900, 70]],
+   seta=[[.2, 710, 730, 80], [.4, 725, 890, 80], [.6, 742, 1060, 80], [.8, 765, 1230, 80]],
    sfx_cena=s("vento_queda_livre", -10, .9, "a gust of wind rushing past", "esticado", .3)),
  c("O truque", "instante.mp4", 0.05, [.5, .5], 1.2, "INÍCIO", "suspense preso", "REAL: ele desce esticado e só dobra o corpo rente à água", "AÇÃO: ele caindo e fechando no fim (centro = ele)", M, _choque="contraste", legenda_y=1300,
    sfx_cena=s("water_splash_body", -9, .8, "a water splash", "instante:", 1.55)),
- c("se fecham", "camarao.mp4", 0.1, [.45, .42], 1.15, "INÍCIO", "riso", "REAL: em câmera lenta, ele se dobra todo na mesma forma de um camarão (ÁPICE VISÍVEL: sim)", "CLOSE: o corpo dobrado no ar (centro = ele)", M, _choque="contradicao", legenda_y=1300,
-   seta_ang=45, seta_atraso=.35, seta=[[.35, 440, 1180, 90], [.7, 440, 1220, 90], [1.0, 450, 1250, 90]]),
+ c("se fecham", "camarao.mp4", 0.1, [.45, .42], 1.15, "INÍCIO", "riso", "REAL: em câmera lenta, ele se dobra todo na mesma forma de um camarão (ÁPICE VISÍVEL: sim)", "CLOSE: o corpo dobrado no ar (centro = ele)", M, _choque="contradicao", legenda_y=800,
+   seta_ang=45, seta_atraso=.3, seta=[[.3, 560, 420, 100], [.5, 600, 590, 100], [.7, 615, 860, 100], [.9, 570, 1190, 100]]),
  c("Mas fechou", "cedo.mp4", 0.05, [.5, .42], 1.1, "MEIO", "vacilo", "REAL: ele se encolhe logo na saída e desce fechado até a piscina", "AÇÃO: ele encolhido cedo demais (centro = ele)", M, _choque="contraste", legenda_y=1300,
    sfx_cena=s("swish_pano", -10, .5, "cloth whipping through the air", "cedo,", .45)),
  c("Fechou tarde", "tarde.mp4", 0.05, [.55, .42], 1.1, "MEIO", "medo", "REAL: ele chega aberto na água e o estouro sobe", "AÇÃO: ele chegando aberto (centro = ele)", M, _choque="perigo", legenda_y=1300),
@@ -30,7 +30,7 @@ cenas = [
    sfx_cena=s("wave_crest", -10, .7, "a water splash", "metros.", 1.72)),
  c("Quem já", "quem.mp4", 0.08, [.5, .45], 1.05, "CTA", "coragem boba", "REAL: o de regata corre de roupa e tudo para a beirada", "AÇÃO: ele correndo para pular (centro = ele)", M, _choque="contraste", legenda_y=1300),
  c("e falou", "doeu.mp4", 0.05, [.38, .55], 1.3, "CTA", "riso preso", "REAL: ele sai da espuma fingindo que está tudo bem, com a plateia toda olhando", "CLOSE: ele levantando a cabeça na água (centro = ele)", M, _choque="contradicao", legenda_y=330),
- c("é campeão", "campeao.mp4", 0.03, [.4, .45], 1.15, "CTA", "orgulho", "REAL: em cima da torre, ele ri e bate palma para si mesmo", "CLOSE: ele rindo e batendo palma (centro = ele)", M, _choque="contraste", legenda_y=1300),
+ c("é campeão", "campeao.mp4", 0.03, [.4, .45], 1.15, "CTA", "orgulho", "REAL: em cima da torre, ele ri e bate palma para si mesmo", "CLOSE: ele rindo e batendo palma (centro = ele)", M, _choque="contraste", legenda_y=330),
  c("se inscreve", "volta.mp4", 0.05, [.6, .35], 1.05, "FINAL", "expectativa", "REAL: ele salta da torre preta; emenda no gancho, que já é ele no ar", "AÇÃO: ele saltando da torre (centro = ele)", M, _choque="perigo", legenda_y=1300),
 ]
 salvar("vd088", cenas, link="https://www.tiktok.com/@dodsdivingleague/video/7692012812595531010", views=7200000,
@@ -39,4 +39,4 @@ salvar("vd088", cenas, link="https://www.tiktok.com/@dodsdivingleague/video/7692
  sujeito="os competidores do campeonato mundial de døds (@dodsdivingleague)", fonte="vídeos do TikTok da própria liga (crédito na descrição)",
  creditos="Imagens (TikTok): @dodsdivingleague. Música: Happy Adventure, TinyWorlds (CC0). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves; 'se fecham' trocado", manter=["water_splash@1", "quick_footsteps@4", "water_splash@8", "water_splash@12", "wave_crest@14"],
- musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas fechou", "Quem já"])
+ musica_db=-11, musica_grave=-6.5, sfx_db=1, whoosh_em=["Mas fechou", "Quem já"])
