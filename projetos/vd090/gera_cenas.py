@@ -15,7 +15,7 @@ cenas = [
  c("e ela", "roda.mp4", 0.03, [.45, .48], 1.3, "INÍCIO", "susto", "REAL: ela vira de cabeça para baixo e sai rodando", "AÇÃO: ela dando cambalhota no ar (centro = ela)", A, _choque="perigo", legenda_y=1300,
    sfx_cena=s("queda_vento", -8, 1.0, "a fast whoosh", "rodando.", .4)),
  c("É que", "cai.mp4", 0.05, [.55, .5], 1.05, "INÍCIO", "queda no estômago", "REAL: ela larga o avião e despenca na direção das nuvens (ÁPICE VISÍVEL: sim)", "AÇÃO: ela saltando do avião (centro = ela)", A, _choque="contradicao", legenda_y=330,
-   sfx_cena=s("vento_queda_livre", -9, 1.2, "a gust of wind rushing past", "despencando,", .4)),
+   sfx_cena=s("vento_queda_livre", -11, .75, "a gust of wind rushing past", "despencando,", .4)),
  c("a mais", "duzentos.mp4", 0.05, [.5, .5], 1.1, "INÍCIO", "velocidade", "REAL: o avião de onde ela pulou vai ficando pequeno lá em cima", "AÇÃO: ela caindo com o avião sumindo (centro = ela e o avião)", A, _choque="contraste", legenda_y=1300),
  c("Só parece", "parada.mp4", 0.05, [.47, .52], 1.35, "INÍCIO", "calma falsa", "REAL: ela de braço aberto, parecendo parada em cima das nuvens", "AÇÃO: ela parada no quadro (centro = ela)", A, _choque="contradicao", legenda_y=330),
  c("porque quem", "filma.mp4", 0.05, [.45, .55], 1.1, "INÍCIO", "estalo", "REAL: ela mergulha até a câmera e encosta a mão em quem filma (ÁPICE VISÍVEL: sim)", "CLOSE: a mão dela chegando na lente (centro = a mão)", A, _choque="contradicao", legenda_y=1300, sfx_cena=pano(-9, "filma", 1.0)),

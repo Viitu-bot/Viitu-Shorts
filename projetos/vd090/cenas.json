@@ -344,8 +344,8 @@
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/vento_queda_livre.mp3",
-     "db": -9,
-     "dur": 1.2,
+     "db": -11,
+     "dur": 0.75,
      "desc": "a gust of wind rushing past",
      "em": "despencando,",
      "no_clipe": 0.4
