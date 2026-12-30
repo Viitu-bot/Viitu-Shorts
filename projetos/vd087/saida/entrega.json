@@ -3,7 +3,7 @@
  "decupagem": true,
  "partes": true,
  "tarja": true,
- "area_livre": false,
+ "area_livre": true,
  "montagem": true,
  "revisar": true,
  "direitos": true,
