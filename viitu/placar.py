@@ -82,7 +82,8 @@ def _do_projeto(proj: str) -> dict:
     cenas = cfg.get("cenas") or []
     teste = re.match(r"F\d", str((cfg.get("excecao_dono") or {}).get("teste_formatos", "")))
     n = re.match(r"vd(\d+)", proj)
-    formato = teste.group(0) if teste else ("F1" if n and 43 <= int(n.group(1)) <= 50 else None)
+    real = cfg.get("formato") == "cena_real" or str((cfg.get("excecao_dono") or {}).get("teste_formatos", "")).startswith("cena real")
+    formato = "cena real" if real else teste.group(0) if teste else ("F1" if n and 43 <= int(n.group(1)) <= 50 else None)
     return {"formato": formato,
             "cenas3d": round(100 * sum(1 for c in cenas if c.get("animacao")) / len(cenas)) if cenas else None,
             "choque": CHOQUES.get(str(cenas[0].get("_choque", "")).lower()) if cenas else None,
@@ -97,7 +98,7 @@ def atualizar(resultados: list[dict]) -> dict:
         if "videos" in r:                                             # lista de vídeos do canal
             for v in r["videos"]:
                 d = base.setdefault(v["videoId"], {})
-                dur = re.match(r"PT(?:(\d+)M)?(?:(\d+)S)?", v.get("duration") or "PT0S")
+                dur = re.match(r"PT(?:(\d+)M)?(?:(\d+)S)?", v.get("duration") or "PT0S") or re.match(r"()()", "")   # "P0D" = ainda subindo (30/12)
                 d.update(titulo=v["title"], publicado=v.get("publishedAt"), visibilidade=v.get("privacyStatus"),
                          agendado=v.get("scheduledPublishAt"), duracao=int(dur.group(1) or 0) * 60 + int(dur.group(2) or 0))
             continue
