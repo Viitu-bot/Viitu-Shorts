@@ -1,4 +1,4 @@
-# Decupagem vd086 — formato cena_real — música jogo_antigo/emocional/arcadia_kevin_macleod.mp3
+# Decupagem vd086 — formato cena_real — música jogo_antigo/emocional/sino_da_lua_obscuremusic.mp3
 1. 0.0-1.3s [GANCHO] "Esse cara" — segura.mp4 @0.05s — REAL: ele agarra a vaca pela barriga e puxa para cima com o corpo todo (ÁPICE VISÍVEL: sim) — sons: ['baque_capim.mp3 @0.5s']
 2. 1.3-2.5s [GANCHO] "uma vaca" — empurra.mp4 @0.1s — REAL: ele empurra, e ela fica de joelhos sem conseguir subir — sons: ['gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 @0.5s']
 3. 2.5-4.5s [INÍCIO] "Ela passou" — lama.mp4 @0.05s — REAL: a vaca atolada até o pescoço na lama, a foto do dia em que ela foi achada — sons: ['pneu_lama.mp3 @0.9s']

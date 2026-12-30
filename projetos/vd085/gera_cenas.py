@@ -35,4 +35,5 @@ salvar("vd085", cenas, link="https://www.tiktok.com/@nitrocircus/video/770101387
  creditos="Imagens (TikTok): @nitrocircus. Apoio (Pexels): Harvey Tan Villarino. Música: Slay the Evil, HydroGene (CC0). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["queda_vento@1", "tombo_asfalto@6", "baque_capim@8", "cadeira_metal@12", "vento_queda@15"],
  musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas mola", "E você"], apoio=("moto.mp4",),
- area_livre_ok=[dict(de=3.8, ate=5.2, motivo="faixa de propaganda no pé da rampa de verdade (filmagem), não é letreiro nosso")])
+ area_livre_ok=[dict(de=9.8, ate=11.0, motivo="painel do evento no estádio (filmagem), não é letreiro nosso"),
+                dict(de=3.8, ate=5.2, motivo="faixa de propaganda no pé da rampa de verdade (filmagem), não é letreiro nosso")])
