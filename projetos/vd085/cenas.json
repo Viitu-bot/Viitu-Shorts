@@ -336,7 +336,7 @@
    "revisao": "manual",
    "_sujeito": true,
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
-   "legenda_y": 1200,
+   "legenda_y": 360,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
@@ -578,6 +578,13 @@
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
    "_choque": "perigo",
    "legenda_y": 1300
+  }
+ ],
+ "area_livre_ok": [
+  {
+   "de": 3.8,
+   "ate": 5.2,
+   "motivo": "faixa de propaganda no pé da rampa de verdade (filmagem), não é letreiro nosso"
   }
  ]
 }

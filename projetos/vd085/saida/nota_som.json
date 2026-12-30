@@ -1,23 +1,23 @@
 {
  "arquivo": "projetos/vd085/saida/previa.mp4",
- "nota": 8.0,
- "liberado": false,
+ "nota": 10.0,
+ "liberado": true,
  "itens": [
   {
    "item": "volume geral",
-   "valor": "-14.2 LUFS (alvo −14)",
+   "valor": "-14.3 LUFS (alvo −14)",
    "ok": true,
    "obrigatorio": true
   },
   {
    "item": "pico",
-   "valor": "-1.5 dBTP (até −0,5; ideal −1)",
+   "valor": "-1.4 dBTP (até −0,5; ideal −1)",
    "ok": true,
    "obrigatorio": true
   },
   {
    "item": "música no celular",
-   "valor": "-11 dB contra a voz (bom: -16 a -9)",
+   "valor": "-12 dB contra a voz (bom: -16 a -9)",
    "ok": true,
    "obrigatorio": true
   },
@@ -29,8 +29,8 @@
   },
   {
    "item": "palavras entendidas no celular",
-   "valor": "80% (só a voz: 87%)",
-   "ok": false,
+   "valor": "82% (só a voz: 87%)",
+   "ok": true,
    "obrigatorio": true
   }
  ]

@@ -13,7 +13,7 @@ cenas = [
    sfx_cena=s("tombo_asfalto", -8, .9, "a thud", "durou", .9)),
  c("O truque", "embaixo.mp4", 0.0, [.5, .62], 1.0, "INÍCIO", "descoberta", "REAL: a cadeira verde de perto, na beirada da rampa (ÁPICE VISÍVEL: sim)", "CLOSE: a armação e as rodas (centro = embaixo dele)", _choque="contraste", legenda_y=330, seta_ang=225, seta_atraso=.25,
    seta=[[.25, 470, 1490, 90], [.4, 400, 1490, 90], [.55, 380, 1450, 90], [.7, 420, 1420, 90], [.85, 480, 1400, 90]]),
- c("amortecedor nas", "pouso.mp4", 0.1, [.45, .42], 1.15, "INÍCIO", "alívio", "REAL: a cadeira termina o giro e bate as quatro rodas na pista", "AÇÃO: a cadeira pousando (centro = ele)", legenda_y=1200,
+ c("amortecedor nas", "pouso.mp4", 0.1, [.45, .42], 1.15, "INÍCIO", "alívio", "REAL: a cadeira termina o giro e bate as quatro rodas na pista", "AÇÃO: a cadeira pousando (centro = ele)", legenda_y=360,
    sfx_cena=s("baque_capim", -7, .8, "a thud", "nas", .65)),
  c("que nem", "moto.mp4", 0.05, [.5, .45], 1.0, "INÍCIO", "riso", "APOIO: a moto de trilha pousando do salto, a comparação de boteco", "AÇÃO: a moto no ar (centro = a moto)", _sujeito=False, _choque="contraste",
    sfx_cena=s("motorcycle_engine", -12, .8, "a motorcycle engine", "moto.", .3)),
@@ -34,4 +34,5 @@ salvar("vd085", cenas, link="https://www.tiktok.com/@nitrocircus/video/770101387
  sujeito="Aaron Wheelz Fotheringham, cadeirante do circo de manobras (@nitrocircus)", fonte="vídeos do TikTok do circo em que ele se apresenta (crédito na descrição)",
  creditos="Imagens (TikTok): @nitrocircus. Apoio (Pexels): Harvey Tan Villarino. Música: Slay the Evil, HydroGene (CC0). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["queda_vento@1", "tombo_asfalto@6", "baque_capim@8", "cadeira_metal@12", "vento_queda@15"],
- musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas mola", "E você"], apoio=("moto.mp4",))
+ musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas mola", "E você"], apoio=("moto.mp4",),
+ area_livre_ok=[dict(de=3.8, ate=5.2, motivo="faixa de propaganda no pé da rampa de verdade (filmagem), não é letreiro nosso")])

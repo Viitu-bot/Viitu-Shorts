@@ -3438,5 +3438,29 @@
    "footsteps on wood",
    "a punchy impact hit"
   ]
+ },
+ "serra_motor_lamina.mp3|1797046659482237554|a chainsaw cutting wood": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "a power drill",
+   "a saw cutting wood"
+  ]
+ },
+ "batida_seca_madeira.mp3|1797046659458237553|a knock on wood": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "a heavy thud",
+   "a soft thump"
+  ]
+ },
+ "gen_axe_chops_and_splits_a_wood_log.mp3|1798550838067922922|wood splitting": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "a wooden block hit",
+   "a wooden knock"
+  ]
  }
 }

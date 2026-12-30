@@ -32,5 +32,6 @@ Assistir ao clipe cru **sem som** e ver qual pergunta vem na cabeça:
 | Nenhuma | não vira vídeo | |
 
 - Na dúvida, segredo. Nunca forçar corrente em cena que só tem um problema.
+- **Nos quatro:** o pulo do gato, a piada de boteco, o CTA-ponte e o loop continuam, e o limite de 25 s também (conselho de 30/12, `dados/conselho/2026-12-30_1045_*`). Isto NÃO é rodízio de formatos.
 - O formato continua um só (`cena_real`, 15–25 s, pessoa no 1º quadro). Muda só o esqueleto do texto.
 - Anotar o tipo em `projetos/<p>/notas.md` ("tipo de roteiro") e comparar os 20 no fim. Os primeiros com a regra: vd085 a vd090 (4 segredos, 2 histórias).

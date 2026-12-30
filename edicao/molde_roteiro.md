@@ -3,6 +3,8 @@ Extraído dos roteiros do canal COM o tempo real da voz (`projetos/*/palavras.js
 Método de escrita: `.claude/skills/escada/SKILL.md` · verificador: `python3 -m viitu.roteiro_lint` (trava R20) · teste fixo:
 `python3 -m viitu.roteiro_lint --calibrar`.
 
+**Antes do molde (dono 30/12):** escolher o esqueleto pela pergunta que a cena causa sem som (segredo, história, corrente ou passo a passo): `dados/repaginada/roteiros.md`.
+
 ## 1. Prova (o que foi medido)
 - **vd018 Stuka (17,8 s, 56 palavras): 90.796 views em 48 h** (96% feed de Shorts), duração média 0:19 num vídeo de 0:18 (assistido de
   novo), curva > 100% até ~0:12 e ~93% no fim, 70,2% continuaram assistindo (prints do dono 01/12). Recorde do canal.
