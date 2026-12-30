@@ -39,4 +39,7 @@ salvar("vd088", cenas, link="https://www.tiktok.com/@dodsdivingleague/video/7692
  sujeito="os competidores do campeonato mundial de døds (@dodsdivingleague)", fonte="vídeos do TikTok da própria liga (crédito na descrição)",
  creditos="Imagens (TikTok): @dodsdivingleague. Música: Happy Adventure, TinyWorlds (CC0). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves; 'se fecham' trocado", manter=["water_splash@1", "quick_footsteps@4", "water_splash@8", "water_splash@12", "wave_crest@14"],
- musica_db=-12, musica_grave=-12, sfx_db=1, whoosh_em=["Mas fechou", "Quem já"])
+ musica_db=-12, musica_grave=-12, sfx_db=1, whoosh_em=["Mas fechou", "Quem já"],
+ area_livre_ok=[dict(de=0, ate=3.5, motivo="faixas dos patrocinadores do campeonato (filmagem), não é letreiro nosso"),
+                dict(de=13.1, ate=14.0, motivo="placa pendurada no guindaste (filmagem), não é letreiro nosso"),
+                dict(de=21.0, ate=22.6, motivo="torre do campeonato com a marca pintada (filmagem), não é letreiro nosso")])

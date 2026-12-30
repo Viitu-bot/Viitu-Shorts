@@ -679,5 +679,22 @@
    "_choque": "perigo",
    "legenda_y": 1300
   }
+ ],
+ "area_livre_ok": [
+  {
+   "de": 0,
+   "ate": 3.5,
+   "motivo": "faixas dos patrocinadores do campeonato (filmagem), não é letreiro nosso"
+  },
+  {
+   "de": 13.1,
+   "ate": 14.0,
+   "motivo": "placa pendurada no guindaste (filmagem), não é letreiro nosso"
+  },
+  {
+   "de": 21.0,
+   "ate": 22.6,
+   "motivo": "torre do campeonato com a marca pintada (filmagem), não é letreiro nosso"
+  }
  ]
 }

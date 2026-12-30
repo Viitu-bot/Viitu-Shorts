@@ -1,7 +1,7 @@
 {
  "arquivo": "projetos/vd088/saida/previa.mp4",
- "nota": 8.0,
- "liberado": false,
+ "nota": 10.0,
+ "liberado": true,
  "itens": [
   {
    "item": "volume geral",
@@ -11,14 +11,14 @@
   },
   {
    "item": "pico",
-   "valor": "-1.4 dBTP (até −0,5; ideal −1)",
+   "valor": "-1.5 dBTP (até −0,5; ideal −1)",
    "ok": true,
    "obrigatorio": true
   },
   {
    "item": "música no celular",
-   "valor": "-16 dB contra a voz (bom: -16 a -9)",
-   "ok": false,
+   "valor": "-14 dB contra a voz (bom: -16 a -9)",
+   "ok": true,
    "obrigatorio": true
   },
   {
