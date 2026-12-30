@@ -1,5 +1,5 @@
 {
- "arquivo": "remotion/out/vd089.mp4",
+ "arquivo": "projetos/vd089/saida/previa.mp4",
  "nota": 10.0,
  "liberado": true,
  "itens": [
@@ -29,7 +29,7 @@
   },
   {
    "item": "palavras entendidas no celular",
-   "valor": "90% (só a voz: 91%)",
+   "valor": "91% (só a voz: 91%)",
    "ok": true,
    "obrigatorio": true
   }

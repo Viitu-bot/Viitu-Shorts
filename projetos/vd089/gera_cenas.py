@@ -39,6 +39,7 @@ salvar("vd089", cenas, link="https://www.tiktok.com/@stihltimbersports/video/754
  creditos="Imagens (TikTok): @stihltimbersports. Apoio (Pexels): Melike. Música: Mega Hyper Ultrastorm, Kevin MacLeod (CC BY). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["serra_motor@1", "motorcycle@2", "axe_chops@7", "serra_motor@9", "batida_seca@11"],
  musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas olha", "E você"], apoio=("quebracabeca.mp4",),
- area_livre_ok=[dict(de=9.3, ate=10.7, motivo="marca pintada na tora (filmagem), não é letreiro nosso"),
+ area_livre_ok=[dict(de=0.0, ate=1.2, motivo="marca pintada na tora que cai (filmagem), não é letreiro nosso"),
+  dict(de=9.3, ate=10.7, motivo="marca pintada na tora (filmagem), não é letreiro nosso"),
                 dict(de=19.5, ate=20.8, motivo="marca bordada na camisa do atleta (filmagem), não é letreiro nosso"),
                 dict(de=21.8, ate=23.3, motivo="marca pintada na tora (filmagem), não é letreiro nosso")])
