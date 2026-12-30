@@ -46,6 +46,11 @@
    "nota": 2,
    "porque": "frase de boteco: sim · quem recebe: sim",
    "auto": true
+  },
+  "som": {
+   "nota": 0,
+   "porque": "nota de som 8.0",
+   "auto": true
   }
  }
 }
