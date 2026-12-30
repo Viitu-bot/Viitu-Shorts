@@ -79,4 +79,13 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
   vd083 cata-vento 04/01 06h · Nb-pG9dDWq0 (postId a084d7c6-28a9-4629-8ed0-1857bd82eed8)
   vd084 árvore 04/01 18h · IA7_DzJUcXs (postId 97920b0f-9595-4aa8-939d-cbee9c2a1e5d)
   O vidIQ mandou a escavadeira duas vezes: a cópia travada WrnPKBuEYkc (0 s, sem imagem) ficou privada e sem data. Pode apagar no Studio.
-  Vazio: 05, 06 e 07/01 (6 vagas para 2 por dia). 'Conteúdo alterado' sem resposta (cenas reais, sem IA na imagem). Comentário fixado e enquete: à mão no app.
+  'Conteúdo alterado' sem resposta (cenas reais, sem IA na imagem). Comentário fixado e enquete: à mão no app.
+
+30/12 (dono: 'Pode.' ≈12:44 UTC) os 6 de 05 a 07/01, programados e conferidos no canal (dia, hora e fechados ao público) às 14:03 UTC:
+  vd085 mortal de cadeira 05/01 06h · ICToMfe0yMg (postId 6d41514b-ff4c-4c36-843d-437abef40c6f)
+  vd086 vaca 05/01 18h · eqbzToWzYZ0 (postId b9964999-6cbf-43a7-89ba-f72786a5fcba)
+  vd087 chaminé 06/01 06h · dBuYDKIOz1E (postId aeb9dff3-266a-4275-b86e-5cebfcf96f4b)
+  vd088 barrigada 06/01 18h · l9upDTXetDo (postId 6c3e1aa1-07f8-409f-af5b-271efe25bfe0)
+  vd089 motosserra 07/01 06h · neJQmGPxR-U (postId 91e3ee42-6a4c-4266-a34c-3fb41d082a24)
+  vd090 nuvens 07/01 18h · MXaseVB-chg (postId 79b8eca4-c66f-444a-abf0-b10442b4da6b)
+  Agenda cheia até 07/01 (2 por dia). Vazio: de 08/01 em diante (1 por dia). O vidIQ mostra o rascunho do YouTube 'sem horário' ao reler, mas o horário vai certo.
