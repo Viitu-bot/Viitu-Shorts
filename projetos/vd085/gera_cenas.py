@@ -32,6 +32,6 @@ salvar("vd085", cenas, link="https://www.tiktok.com/@nitrocircus/video/770101387
  musica="acao/derrote_o_mal_hydrogene.mp3", cta_em="descia", cta_tipo="pergunta", anterior="vd084", impacto="Mas mola",
  destaques=["mortal", "cadeira", "quinze", "andares.", "meses.", "truque", "amortecedor", "espuma.", "tombo", "bicicleta?"],
  sujeito="Aaron Wheelz Fotheringham, cadeirante do circo de manobras (@nitrocircus)", fonte="vídeos do TikTok do circo em que ele se apresenta (crédito na descrição)",
- creditos="Imagens (TikTok): @nitrocircus. Apoio (Pexels): Harvey Tan Villarino. Música: MUSICA. Sons: ElevenLabs.",
+ creditos="Imagens (TikTok): @nitrocircus. Apoio (Pexels): Harvey Tan Villarino. Música: Slay the Evil, HydroGene (CC0). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["queda_vento@1", "tombo_asfalto@6", "baque_capim@8", "cadeira_metal@12", "vento_queda@15"],
  musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas mola", "E você"], apoio=("moto.mp4",))

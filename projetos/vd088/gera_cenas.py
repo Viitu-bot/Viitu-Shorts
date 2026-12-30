@@ -37,6 +37,6 @@ salvar("vd088", cenas, link="https://www.tiktok.com/@dodsdivingleague/video/7692
  musica="animado_humor/aventura_feliz_tinyworlds.mp3", cta_em="falou", cta_tipo="elogio", anterior="vd087", impacto="Mas fechou",
  destaques=["barriga", "propósito.", "campeonato,", "morte.", "esticado", "camarão.", "cedo,", "tarde,", "paga.", "quarenta", "barrigada", "campeão,"],
  sujeito="os competidores do campeonato mundial de døds (@dodsdivingleague)", fonte="vídeos do TikTok da própria liga (crédito na descrição)",
- creditos="Imagens (TikTok): @dodsdivingleague. Música: MUSICA. Sons: ElevenLabs.",
+ creditos="Imagens (TikTok): @dodsdivingleague. Música: Happy Adventure, TinyWorlds (CC0). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves; 'se fecham' trocado", manter=["water_splash@1", "quick_footsteps@4", "water_splash@8", "water_splash@12", "wave_crest@14"],
  musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas fechou", "Quem já"])

@@ -37,6 +37,6 @@ salvar("vd089", cenas, link="https://www.tiktok.com/@stihltimbersports/video/754
  musica="acao/ultrastorm_kevin_macleod.mp3", cta_em="coragem", cta_tipo="pergunta", anterior="vd088", impacto="Mas olha",
  destaques=["moto", "cavalos", "trinta", "inteiras.", "incompleta", "duzentos", "segundos", "pedaços.", "perícia:", "quebra-cabeça.", "valeu?", "coragem"],
  sujeito="Matt Slingerland e os outros serradores do campeonato (@stihltimbersports)", fonte="vídeos do TikTok do próprio campeonato (crédito na descrição)",
- creditos="Imagens (TikTok): @stihltimbersports. Apoio (Pexels): Melike. Música: MUSICA. Sons: ElevenLabs.",
+ creditos="Imagens (TikTok): @stihltimbersports. Apoio (Pexels): Melike. Música: Mega Hyper Ultrastorm, Kevin MacLeod (CC BY). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["serra_motor@1", "motorcycle@2", "axe_chops@7", "serra_motor@9", "batida_seca@11"],
  musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas olha", "E você"], apoio=("quebracabeca.mp4",))

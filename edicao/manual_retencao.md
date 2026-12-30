@@ -92,7 +92,7 @@ Modelo observado no Desmontando o Mundo (vídeo do mirante de vidro) [observado]
 - Ex.: "Até a maré subir… [câmera entra pela janela com o mar; sala alagada] [◀◀] Então levanta a casa… [pernas crescem]".
 - **Guardado, não perder (dono 29/12: "não queria perder o roteiro de corrente").** 1º texto de teste, de 22/12 (casa na praia, sem voz, sem pessoa real: hoje não cabe no formato `cena_real`):
   > Quer construir uma casa na praia? A areia fofa engole a parede. Então crava estaca até o chão duro. Só que a maresia enferruja o ferro por dentro. Troca por ferro de fibra de vidro. Beleza… até a maré subir. Aí a casa vai pro alto. Mas o vento quer levar o telhado, então amarra com cinta de metal. Falta a tartaruga: luz branca confunde os filhotes, então vai luz amarela. Pronto! Comenta o que eu esqueci, se você ainda
-- **Situação em 30/12:** medido em 126 vídeos do nicho (`dados/repaginada/roteiros.md`): corrente é rara (6 de 126) e nenhum tipo de roteiro ganha sozinho; a cena escolhe. Corrente só quando o clipe cru MOSTRA 3 ou mais problemas. Regra de escolha proposta ao dono em 30/12, esperando o "pode".
+- **Situação em 30/12:** medido em 126 vídeos do nicho (`dados/repaginada/roteiros.md`): corrente é rara (6 de 126) e nenhum tipo de roteiro ganha sozinho; a cena escolhe. Corrente só quando o clipe cru MOSTRA 3 ou mais problemas. Regra de escolha aprovada pelo dono em 30/12: a pergunta que a cena causa sem som.
 
 ## 7. Balões (notícia, número, pergunta)
 

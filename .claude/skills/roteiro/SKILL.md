@@ -6,6 +6,12 @@ description: Escreve o roteiro do Viitu Shorts (protocolo HISA) a partir do tema
 > **RÉGUA (25/12):** ler `dados/regua.md`. Antes de mostrar o roteiro, responder na ficha `resposta_tarde` (em que segundo sai a resposta) e `rever` (o que faz
 > ver de novo). Exemplo do erro: o mergulhador deu a resposta entre 4 e 7 s de 24 e perdeu gente ali (113% → 91%).
 
+## DONO 30/12 — QUAL ROTEIRO USAR (vem antes de tudo)
+Assistir ao clipe cru **sem som**; a pergunta que ele causa escolhe o esqueleto: "como ele consegue?" → **segredo** (padrão) · "e agora, vai dar certo?" → **história**
+(desfecho só no fim) · "opa, deu outro problema!" com 3 ou mais filmados → **corrente** · "o que isso vai virar?" → **passo a passo** · nenhuma pergunta → não vira vídeo.
+Na dúvida, segredo; nunca forçar corrente. O formato não muda (`cena_real`, 15–25 s, pessoa no 1º quadro). Escrever o tipo no `notas.md` do vídeo.
+Tabela e números: `dados/repaginada/roteiros.md`.
+
 ## DONO 22/12 (#49) — MOSTRAR A CONSEQUÊNCIA
 Ler `edicao/manual_retencao.md`. No roteiro em corrente: problema → a imagem MOSTRA dar errado → volta a fita → conserto.
 Nunca pular do aviso direto para o conserto (§6).

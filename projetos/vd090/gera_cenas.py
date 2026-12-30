@@ -33,6 +33,6 @@ salvar("vd090", cenas, link="https://www.tiktok.com/@kuczynska.maja/video/750956
  musica="aventura_descoberta/pixelland_kevin_macleod.mp3", cta_em="dos nossos", cta_tipo="elogio", anterior="vd089", impacto="Mas o treino",
  destaques=["andando", "nuvens.", "cabo,", "verde", "chão.", "rodando.", "despencando,", "duzentos", "filma", "ventilador", "lua", "nossos,"],
  sujeito="Maja Kuczyńska, paraquedista (@kuczynska.maja)", fonte="vídeos do TikTok da própria atleta (crédito na descrição)",
- creditos="Imagens (TikTok): @kuczynska.maja (câmera: Mairis Laiva). Música: MUSICA. Sons: ElevenLabs.",
+ creditos="Imagens (TikTok): @kuczynska.maja (câmera: Mairis Laiva). Música: Pixelland, Kevin MacLeod (CC BY). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["swish_pano@6", "queda_vento@7", "vento_queda@8", "swish_pano@11", "strong_gust@13"],
  musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas o treino", "Quem vive"])

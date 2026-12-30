@@ -36,6 +36,6 @@ salvar("vd086", cenas, link="https://www.tiktok.com/@clearcreekadventureranch/vi
  musica="emocional/arcadia_kevin_macleod.mp3", cta_em="desiste", cta_tipo="elogio", anterior="vd085", impacto="Mas foram",
  destaques=["levantar", "vaca", "lama,", "bezerro", "esmaga", "trator", "massagem", "doze", "impossível.", "sozinha.", "anda.", "raro,"],
  sujeito="o dono do rancho que cuida da vaca Joy (@clearcreekadventureranch)", fonte="vídeos do TikTok do próprio rancho (crédito na descrição)",
- creditos="Imagens (TikTok): @clearcreekadventureranch. Música: MUSICA. Sons: ElevenLabs.",
+ creditos="Imagens (TikTok): @clearcreekadventureranch. Música: Arcadia, Kevin MacLeod (CC BY). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["pneu_lama@3", "carro_marcha@7", "baque_capim@11", "baque_capim@14", "hiking_boots@16"],
  musica_db=-14, musica_grave=-10, sfx_db=0, whoosh_em=["Mas foram", "Quem não"])

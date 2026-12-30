@@ -7,7 +7,7 @@ cenas = [
  c("cuspidos por", "sai.mp4", 0.0, [.45, .55], 1.18, "GANCHO", "mentira!", "REAL: a claridade explode e eles saem voando pela boca da chaminé, com o vale lá embaixo", "AÇÃO: os dois saindo no ar (centro = os dois)", _choque="contradicao", legenda_y=330),
  c("É a", "torre.mp4", 0.1, [.5, .45], 1.0, "INÍCIO", "vertigem", "REAL: a chaminé inteira vista por quem está caindo do lado dela", "POV: a torre até o chão, com ele na frente (centro = a torre)", _choque="contraste", legenda_y=330),
  c("maior que", "eiffel.mp4", 0.05, [.5, .5], 1.1, "INÍCIO", "escala", "REAL: do lado de fora, os dois são um pontinho saindo do topo", "AÇÃO: os dois saindo da boca da torre (centro = o topo)", _choque="contraste", legenda_y=1300, seta_ang=225, seta_atraso=.55,
-   seta=[[.55, 510, 480, 70], [.8, 500, 420, 70], [1.05, 480, 330, 70], [1.3, 460, 260, 70]]),
+   seta=[[.15, 462, 850, 70], [.4, 455, 657, 70], [.6, 445, 495, 70], [.8, 436, 342, 70], [1.0, 420, 215, 70]]),
  c("Não é", "fumaca.mp4", 0.0, [.5, .4], 1.05, "INÍCIO", "dúvida", "REAL: a fumaça colorida sobe pelo cano atrás da cabine", "AÇÃO: a cabine sumindo na fumaça (centro = a fumaça)", _sujeito=False, _choque="perigo", legenda_y=1300,
    sfx_cena=s("catapult_releasing", -9, .8, "a wooden creak and thump", "pólvora:", .4)),
  c("são cento", "molas.mp4", 0.05, [.64, .72], 1.62, "INÍCIO", "descoberta", "REAL: a parede de molas de aço que empurra a cabine (ÁPICE VISÍVEL: sim)", "CLOSE: o feixe de molas esticado (centro = as molas)", _choque="contradicao", legenda_y=1300, seta_ang=135, seta_atraso=.4,
@@ -33,6 +33,6 @@ salvar("vd087", cenas, link="https://www.tiktok.com/@redbull/video/7706093984610
  musica="tensao_perigo/grande_chefe_springspring.mp3", cta_em="você", cta_tipo="pergunta", anterior="vd086", impacto="Mas o corpo",
  destaques=["cuspidos", "chaminé.", "Eiffel.", "pólvora:", "molas,", "ratoeira.", "oitenta", "quatro", "mexer.", "flutuam,", "paraquedas.", "junto?"],
  sujeito="Fred Fugen e Dani Román, os dois paraquedistas da chaminé (@redbull)", fonte="vídeos do TikTok dos organizadores do salto (crédito na descrição)",
- creditos="Imagens (TikTok): @redbull e @redbullfrance. Música: MUSICA. Sons: ElevenLabs.",
+ creditos="Imagens (TikTok): @redbull e @redbullfrance. Música: Great Boss, Spring Spring (CC0). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["queda_vento@1", "martelada@7", "rocket_motor@8", "heavy_weight@10", "swish_pano@13"],
  musica_db=-12, musica_grave=-8, sfx_db=-1, whoosh_em=["Mas o corpo", "E você"])

@@ -20,7 +20,7 @@
 
 **Limites:** amostra pequena por tipo (só acusaria diferença grande, de uns 25 pontos); 12 vídeos ficaram sem assistir; views não mostram o motivo.
 
-## Regra para escolher (PROPOSTA de 30/12, esperando o "pode" do dono)
+## Regra para escolher (APROVADA pelo dono em 30/12: "pode, faz os 6 vídeos")
 Assistir ao clipe cru **sem som** e ver qual pergunta vem na cabeça:
 
 | A pergunta que a cena causa | Roteiro | Desenho |
@@ -33,4 +33,4 @@ Assistir ao clipe cru **sem som** e ver qual pergunta vem na cabeça:
 
 - Na dúvida, segredo. Nunca forçar corrente em cena que só tem um problema.
 - O formato continua um só (`cena_real`, 15–25 s, pessoa no 1º quadro). Muda só o esqueleto do texto.
-- Anotar o tipo na ficha do vídeo e comparar os 20 no fim.
+- Anotar o tipo em `projetos/<p>/notas.md` ("tipo de roteiro") e comparar os 20 no fim. Os primeiros com a regra: vd085 a vd090 (4 segredos, 2 histórias).

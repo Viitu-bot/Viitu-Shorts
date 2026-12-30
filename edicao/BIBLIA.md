@@ -63,6 +63,8 @@ torcedor entregou o invasor (24.870). O que eles têm em comum é a DINÂMICA do
 - **Promessa:** "Gente de verdade fazendo o que parece impossível, e o truque por trás."
 - **Formato `cena_real` por 20 vídeos seguidos (vd078+), 1 por dia, 15–25 s.** **Exceção (dono 29/12): 2 por dia na 1ª semana de janeiro, 06h e 18h.** A pessoa e a ação no 1º quadro; truque em 2 ou 3 frases; piada; CTA-ponte; loop. Repete o FORMATO, varia a frase e o gatilho do gancho.
 - **Tema nasce da cena:** TikTok cru e viral (≥ 3 mi) é a fonte principal, com as 4 condições do §0j.
+- **O roteiro também (dono 30/12, "pode"):** a pergunta que a cena causa sem som escolhe o esqueleto: segredo (padrão), história, corrente (só com 3 ou mais problemas filmados)
+  ou passo a passo. O formato não muda. Tabela: `dados/repaginada/roteiros.md`.
 - **Sai:** clarão branco, boneco do canal (§0f vale só para a qualidade das inserções 3D de até 4 s), massinha, história sem imagem real, lista de 60–90 s, "Por que…" como padrão de título, rodízio de formatos e "não repetir o mesmo molde".
 - **Não muda:** voz Otto, humor, legenda, seta, ding, música de jogo, `som_v2`, nota de som, régua e travas de qualidade.
 - **Decisão:** passou de 5,5 mil → os 5 seguintes são irmãos dele; nenhum dos 20 passou → trocar a ideia. Trava R26.
