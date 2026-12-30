@@ -36,4 +36,4 @@ salvar("vd087", cenas, link="https://www.tiktok.com/@redbull/video/7706093984610
  creditos="Imagens (TikTok): @redbull e @redbullfrance. Música: Great Boss, Spring Spring (CC0). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["queda_vento@1", "martelada@7", "rocket_motor@8", "heavy_weight@10", "swish_pano@13"],
  musica_db=-12, musica_grave=-8, sfx_db=-1, whoosh_em=["Mas o corpo", "E você"],
- area_livre_ok=[dict(de=4.3, ate=6.3, motivo="faixa de propaganda pintada na chaminé de verdade (filmagem), não é letreiro nosso")])
+ area_livre_ok=[dict(de=7.3, ate=8.1, motivo="cadarço branco do tênis de quem está na cena (filmagem), não é letra"), dict(de=4.3, ate=6.3, motivo="faixa de propaganda pintada na chaminé de verdade (filmagem), não é letreiro nosso")])
