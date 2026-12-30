@@ -63,8 +63,8 @@
  "estetica": "exagero_limpo",
  "baloes": [],
  "som_v2": {
-  "musica_alvo_db": -11,
-  "musica_grave_db": -6.5,
+  "musica_alvo_db": -12,
+  "musica_grave_db": -12,
   "whoosh_em": [
    "Mas fechou",
    "Quem já"
@@ -407,6 +407,18 @@
      0.9,
      570,
      1190,
+     100
+    ],
+    [
+     1.02,
+     620,
+     1600,
+     100
+    ],
+    [
+     1.15,
+     640,
+     2400,
      100
     ]
    ]

@@ -2,11 +2,11 @@
  "previa": "projetos/vd088/saida/previa.mp4",
  "medidas": {
   "musica_sob_voz_db": {
-   "valor": -7.8,
+   "valor": -6.0,
    "ok": true
   },
   "musica_respira_db": {
-   "valor": -0.8,
+   "valor": -1.4,
    "ok": true
   },
   "efeitos_acao_audiveis": {

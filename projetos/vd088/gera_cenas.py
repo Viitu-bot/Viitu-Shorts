@@ -18,7 +18,7 @@ cenas = [
  c("O truque", "instante.mp4", 0.05, [.5, .5], 1.2, "INÍCIO", "suspense preso", "REAL: ele desce esticado e só dobra o corpo rente à água", "AÇÃO: ele caindo e fechando no fim (centro = ele)", M, _choque="contraste", legenda_y=1300,
    sfx_cena=s("water_splash_body", -9, .8, "a water splash", "instante:", 1.55)),
  c("se fecham", "camarao.mp4", 0.1, [.45, .42], 1.15, "INÍCIO", "riso", "REAL: em câmera lenta, ele se dobra todo na mesma forma de um camarão (ÁPICE VISÍVEL: sim)", "CLOSE: o corpo dobrado no ar (centro = ele)", M, _choque="contradicao", legenda_y=800,
-   seta_ang=45, seta_atraso=.3, seta=[[.3, 560, 420, 100], [.5, 600, 590, 100], [.7, 615, 860, 100], [.9, 570, 1190, 100]]),
+   seta_ang=45, seta_atraso=.3, seta=[[.3, 560, 420, 100], [.5, 600, 590, 100], [.7, 615, 860, 100], [.9, 570, 1190, 100], [1.02, 620, 1600, 100], [1.15, 640, 2400, 100]]),
  c("Mas fechou", "cedo.mp4", 0.05, [.5, .42], 1.1, "MEIO", "vacilo", "REAL: ele se encolhe logo na saída e desce fechado até a piscina", "AÇÃO: ele encolhido cedo demais (centro = ele)", M, _choque="contraste", legenda_y=1300,
    sfx_cena=s("swish_pano", -10, .5, "cloth whipping through the air", "cedo,", .45)),
  c("Fechou tarde", "tarde.mp4", 0.05, [.55, .42], 1.1, "MEIO", "medo", "REAL: ele chega aberto na água e o estouro sobe", "AÇÃO: ele chegando aberto (centro = ele)", M, _choque="perigo", legenda_y=1300),
@@ -39,4 +39,4 @@ salvar("vd088", cenas, link="https://www.tiktok.com/@dodsdivingleague/video/7692
  sujeito="os competidores do campeonato mundial de døds (@dodsdivingleague)", fonte="vídeos do TikTok da própria liga (crédito na descrição)",
  creditos="Imagens (TikTok): @dodsdivingleague. Música: Happy Adventure, TinyWorlds (CC0). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves; 'se fecham' trocado", manter=["water_splash@1", "quick_footsteps@4", "water_splash@8", "water_splash@12", "wave_crest@14"],
- musica_db=-11, musica_grave=-6.5, sfx_db=1, whoosh_em=["Mas fechou", "Quem já"])
+ musica_db=-12, musica_grave=-12, sfx_db=1, whoosh_em=["Mas fechou", "Quem já"])
