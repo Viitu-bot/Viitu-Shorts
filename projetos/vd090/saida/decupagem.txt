@@ -1,0 +1,31 @@
+# Decupagem vd090 — formato cena_real — música jogo_antigo/aventura_descoberta/pixelland_kevin_macleod.mp3
+1. 0.0-1.1s [GANCHO] "Essa mulher" — anda.mp4 @0.0s — REAL: ela dá passos de caminhada em pé, com as nuvens embaixo dos tênis (ÁPICE VISÍVEL: sim) — sons: ['vento_queda_livre.mp3 @0.15s']
+2. 1.1-2.5s [GANCHO] "em cima" — nuvens.mp4 @0.05s — REAL: de outro ângulo, ela segue andando com o mundo lá embaixo — sons: []
+3. 2.5-3.3s [INÍCIO] "Sem cabo" — cabo.mp4 @0.05s — REAL: bem de perto, dá para ver que não tem cabo nenhum nela — sons: ['swish_pano.mp3 @0.35s']
+4. 3.3-4.2s [INÍCIO] "sem fundo" — verde.mp4 @0.05s — REAL: ela gira num pé só com o planeta curvando atrás — sons: []
+5. 4.2-5.2s [INÍCIO] "e sem" — chao.mp4 @0.05s — REAL: os tênis dela andando e, embaixo, só as plantações minúsculas — sons: []
+6. 5.2-6.3s [INÍCIO] "Um passo" — falso.mp4 @0.0s — REAL: ela chuta o ar e perde a postura — sons: ['swish_pano.mp3 @0.85s']
+7. 6.3-7.4s [INÍCIO] "e ela" — roda.mp4 @0.03s — REAL: ela vira de cabeça para baixo e sai rodando — sons: ['queda_vento.mp3 @0.4s']
+8. 7.4-8.8s [INÍCIO] "É que" — cai.mp4 @0.05s — REAL: ela larga o avião e despenca na direção das nuvens (ÁPICE VISÍVEL: sim) — sons: ['vento_queda_livre.mp3 @0.4s']
+9. 8.8-10.5s [INÍCIO] "a mais" — duzentos.mp4 @0.05s — REAL: o avião de onde ela pulou vai ficando pequeno lá em cima — sons: []
+10. 10.5-11.5s [INÍCIO] "Só parece" — parada.mp4 @0.05s — REAL: ela de braço aberto, parecendo parada em cima das nuvens — sons: []
+11. 11.5-13.2s [INÍCIO] "porque quem" — filma.mp4 @0.05s — REAL: ela mergulha até a câmera e encosta a mão em quem filma (ÁPICE VISÍVEL: sim) — sons: ['swish_pano.mp3 @1.0s']
+12. 13.2-14.7s [INÍCIO] "na mesma" — mesma.mp4 @0.05s — REAL: ela faz pose de bailarina olhando para a câmera, quem filma caindo junto — sons: []
+13. 14.7-16.4s [MEIO] "Mas o" — tunel.mp4 @0.05s — REAL: dentro de um tubo de vidro, ela anda no ar sem encostar no chão — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @0.3s']
+14. 16.4-17.2s [MEIO] "foram anos" — anos.mp4 @0.02s — REAL: ela deitada no tapetinho, rindo, esperando o vento ligar — sons: []
+15. 17.2-18.6s [MEIO] "ventilador gigante" — ventilador.mp4 @0.05s — REAL: o vento liga e ela deita no ar em cima do tapete voador — sons: ['swish_pano.mp3 @0.3s']
+16. 18.6-19.8s [CTA] "Quem vive" — lua.mp4 @0.05s — REAL: ela tomba e fica de ponta-cabeça no céu — sons: ['swish_pano.mp3 @0.5s']
+17. 19.8-20.7s [CTA] "é dos" — nossos.mp4 @0.02s — REAL: ela sorri para a câmera pendurada do lado de fora do avião — sons: []
+18. 20.7-22.2s [FINAL] "se inscreve" — volta.mp4 @0.05s — REAL: ela desce de braço aberto e pousa os pés nas nuvens; emenda no gancho, que é ela andando — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: vento_queda_livre.mp3 — pedido "a gust of wind rushing past" → strong (z 4.0)
+✅ cena 3: swish_pano.mp3 — pedido "cloth whipping through the air" → strong (z 3.0)
+✅ cena 6: swish_pano.mp3 — pedido "cloth whipping through the air" → strong (z 3.0)
+✅ cena 7: queda_vento.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+✅ cena 8: vento_queda_livre.mp3 — pedido "a gust of wind rushing past" → strong (z 4.0)
+✅ cena 11: swish_pano.mp3 — pedido "cloth whipping through the air" → strong (z 3.0)
+⚠️ cena 13: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "wind blowing" → plausible (z 2.6); soa como: a gust of wind rushing past, a fast whoosh
+✅ cena 15: swish_pano.mp3 — pedido "cloth whipping through the air" → strong (z 3.0)
+✅ cena 16: swish_pano.mp3 — pedido "cloth whipping through the air" → strong (z 3.0)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

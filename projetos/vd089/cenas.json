@@ -377,7 +377,7 @@
    "_sujeito": true,
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
    "_choque": "perigo",
-   "legenda_y": 330,
+   "legenda_y": 620,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/serra_motor_lamina.mp3",
@@ -457,7 +457,7 @@
    "_sujeito": true,
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
    "_choque": "perigo",
-   "legenda_y": 330,
+   "legenda_y": 1000,
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
@@ -654,7 +654,7 @@
    "_sujeito": false,
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
    "_choque": "simbolo",
-   "legenda_y": 1300
+   "legenda_y": 330
   },
   {
    "em": "E não",
@@ -773,6 +773,18 @@
      "no_clipe": 0.45
     }
    ]
+  }
+ ],
+ "area_livre_ok": [
+  {
+   "de": 19.5,
+   "ate": 20.8,
+   "motivo": "marca bordada na camisa do atleta (filmagem), não é letreiro nosso"
+  },
+  {
+   "de": 21.8,
+   "ate": 23.3,
+   "motivo": "marca pintada na tora (filmagem), não é letreiro nosso"
   }
  ]
 }
