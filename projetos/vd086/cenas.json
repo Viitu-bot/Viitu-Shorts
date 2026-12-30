@@ -261,39 +261,39 @@
    "_sujeito": true,
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
    "_choque": "perigo",
-   "legenda_y": 1300,
-   "seta_ang": 45,
-   "seta_atraso": 0.3,
+   "legenda_y": 330,
+   "seta_ang": 135,
+   "seta_atraso": 0.45,
    "seta": [
     [
-     0.3,
-     560,
-     1330,
-     80
+     0.1,
+     855,
+     1185,
+     30
     ],
     [
-     0.6,
-     520,
-     1330,
-     80
+     0.5,
+     675,
+     1050,
+     30
     ],
     [
      0.9,
-     500,
-     1330,
-     80
+     510,
+     990,
+     30
     ],
     [
-     1.2,
-     480,
-     1330,
-     80
+     1.3,
+     390,
+     900,
+     30
     ],
     [
      1.5,
-     480,
-     1330,
-     80
+     340,
+     860,
+     30
     ]
    ]
   },
