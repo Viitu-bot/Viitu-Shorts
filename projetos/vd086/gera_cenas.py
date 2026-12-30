@@ -33,9 +33,9 @@ cenas = [
    sfx_cena=s("hiking_boots", -10, .7, "footsteps on dirt", "inscreve", .5)),
 ]
 salvar("vd086", cenas, link="https://www.tiktok.com/@clearcreekadventureranch/video/7705867627847077134", views=5300000,
- musica="emocional/arcadia_kevin_macleod.mp3", cta_em="desiste", cta_tipo="elogio", anterior="vd085", impacto="Mas foram",
+ musica="emocional/sino_da_lua_obscuremusic.mp3", cta_em="desiste", cta_tipo="elogio", anterior="vd085", impacto="Mas foram",
  destaques=["levantar", "vaca", "lama,", "bezerro", "esmaga", "trator", "massagem", "doze", "impossível.", "sozinha.", "anda.", "raro,"],
  sujeito="o dono do rancho que cuida da vaca Joy (@clearcreekadventureranch)", fonte="vídeos do TikTok do próprio rancho (crédito na descrição)",
- creditos="Imagens (TikTok): @clearcreekadventureranch. Música: Arcadia, Kevin MacLeod (CC BY). Sons: ElevenLabs.",
+ creditos="Imagens (TikTok): @clearcreekadventureranch. Música: Moon Chime, obscure music (CC0). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["pneu_lama@3", "carro_marcha@7", "baque_capim@11", "baque_capim@14", "hiking_boots@16"],
- musica_db=-13.3, musica_grave=-8, sfx_db=0, whoosh_em=["Mas foram", "Quem não"])
+ musica_db=-11.5, musica_grave=-2, sfx_db=0, whoosh_em=["Mas foram", "Quem não"])

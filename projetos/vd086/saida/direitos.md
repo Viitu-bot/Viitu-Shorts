@@ -3,7 +3,7 @@
 | status | elemento | origem |
 |---|---|---|
 | ✅ | Voz (narração) | ElevenLabs, plano Starter com licença comercial |
-| ✅ | Trilha: jogo_antigo/emocional/arcadia_kevin_macleod.mp3 | gerada no ElevenLabs Music (própria) |
+| ✅ | Trilha: jogo_antigo/emocional/sino_da_lua_obscuremusic.mp3 | gerada no ElevenLabs Music (própria) |
 | ✅ | Efeitos sonoros e foley | assets/sfx e assets/foley, gerados no ElevenLabs (próprios) |
 | ✅ | Sons profissionais (camadas de foley) | Sonniss GDC Game Audio Bundle: royalty-free, YouTube monetizado, sem crédito |
 | ✅ | Fonte da legenda | Anton, licença SIL Open Font License |
@@ -28,4 +28,4 @@
 
 **RESULTADO:** ✅ liberado (⚠️ = crédito na descrição + pedir permissão)
 
-**Créditos para a descrição:** Imagens (TikTok): @clearcreekadventureranch. Música: Arcadia, Kevin MacLeod (CC BY). Sons: ElevenLabs.
+**Créditos para a descrição:** Imagens (TikTok): @clearcreekadventureranch. Música: Moon Chime, obscure music (CC0). Sons: ElevenLabs.

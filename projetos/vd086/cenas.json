@@ -21,7 +21,7 @@
   "anda.",
   "raro,"
  ],
- "musica": "jogo_antigo/emocional/arcadia_kevin_macleod.mp3",
+ "musica": "jogo_antigo/emocional/sino_da_lua_obscuremusic.mp3",
  "cta": {
   "em": "desiste",
   "texto": "🔔 SE INSCREVE"
@@ -55,7 +55,7 @@
  ],
  "sem_3d": "formato cena_real (repaginada, dono 29/12): só imagem real",
  "revisao_pt_ok": "revisor de português (Gemini) 30/12: 0 graves",
- "creditos_descricao": "Imagens (TikTok): @clearcreekadventureranch. Música: Arcadia, Kevin MacLeod (CC BY). Sons: ElevenLabs.",
+ "creditos_descricao": "Imagens (TikTok): @clearcreekadventureranch. Música: Moon Chime, obscure music (CC0). Sons: ElevenLabs.",
  "excecao_dono": {
   "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"
  },
@@ -63,8 +63,8 @@
  "estetica": "exagero_limpo",
  "baloes": [],
  "som_v2": {
-  "musica_alvo_db": -13.3,
-  "musica_grave_db": -8,
+  "musica_alvo_db": -11.5,
+  "musica_grave_db": -2,
   "whoosh_em": [
    "Mas foram",
    "Quem não"
