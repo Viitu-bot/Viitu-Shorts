@@ -5,7 +5,7 @@ simples e direto, um passo por vez, sem termos técnicos.
 
 ## A REPAGINADA (dono 29/12: "gostei e aprovo as mudanças… não deixa perder a qualidade da edição e mixagem") — BÍBLIA §0k, trava R26
 **Promessa: "Gente de verdade fazendo o que parece impossível, e o truque por trás."** De vd078 em diante, por 20 vídeos seguidos, **um formato só** (`"formato": "cena_real"`):
-- 1 vídeo por dia · 15 a 25 s · 1ª frase apresenta a PESSOA e o absurdo, com a ação já acontecendo no 1º quadro (entende sem som) · truque em 2 ou 3 frases · piada de boteco · CTA-ponte · loop. O formato se repete; a frase e o gatilho do gancho variam.
+- 1 vídeo por dia (2 por dia, 06h e 18h, na 1ª semana de janeiro — dono 29/12) · 15 a 25 s · 1ª frase apresenta a PESSOA e o absurdo, com a ação já acontecendo no 1º quadro (entende sem som) · truque em 2 ou 3 frases · piada de boteco · CTA-ponte · loop. O formato se repete; a frase e o gatilho do gancho variam.
 - **O tema nasce da CENA:** primeiro o clipe cru e viral (TikTok, ≥ 3 milhões lidos na fonte), ainda inédito no Brasil, depois o porquê com fonte. Sem cena forte, não tem vídeo.
 - **Fica igual:** Otto, humor, legenda branca de 1 palavra, seta/círculo, ding, música de jogo, `som_v2`, nota de som, régua e todas as travas de qualidade.
 - **Saiu:** clarão branco na abertura, boneco 3D do canal, massinha, história sem imagem real, lista de 60–90 s, "Por que…" como padrão de título, rodízio de formatos. 3D só como inserção de até 4 s para mostrar o lado de dentro.

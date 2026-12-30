@@ -70,3 +70,13 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
   vd057 rede 01/01 18h · NeysSo7kYKI (postId c78cc665-4365-4708-a254-d1d0e939146d) · antigo 91NKblZZo20 desprogramado
   FORA DA FILA, guardados e privados (não apagados): vd053 Onoda vEoji7q1Vqc · vd062 wirLaCuhqoo · vd065 jkxVF2LaN24 · vd066 ZqTSIDpCyac · vd069 LZQPzD2DcNQ · vd070 1HoeYx-OrM4 · vd073 ukuPOhdeHnE.
   Fila vazia de 02/01 em diante: 1 vídeo `cena_real` por dia, com o "pode" do dono. Comentário fixado e enquete: à mão no app.
+- 29/12 (18:11 UTC) e 30/12 (00:28 UTC), com o "pode" do dono ("pode programar os vídeos sim, para sair os 2 vídeos por dia entre a primeira semana, e mudar os vídeos que dê até o dia 31") — os 7 primeiros `cena_real`, privados até a hora. Conferido na lista do YouTube:
+  vd078 escada 30/12 06h · ZGrefSYZPq0 (postId feb44519-635d-461a-9933-43db5c87e90a) — a única vaga livre até 31/12
+  vd079 escavadeira 02/01 06h · geVUJGV7nVY (postId a23171f2-7e0a-4847-b8ac-a2d4d98950d3)
+  vd080 catapulta 02/01 18h · jUE3Re6YCn4 (postId 00e37c6b-5e87-4569-b6b1-65f7f6a6f486)
+  vd081 chinelo/forno 03/01 06h · YEpEOiQFLuI (postId 051e609f-f734-4b95-a1c5-bef4523a4013)
+  vd082 empilhadeira 03/01 18h · Iikdi15xt5w (postId eba28afc-cbc5-4069-adfe-490eea93ebab)
+  vd083 cata-vento 04/01 06h · Nb-pG9dDWq0 (postId a084d7c6-28a9-4629-8ed0-1857bd82eed8)
+  vd084 árvore 04/01 18h · IA7_DzJUcXs (postId 97920b0f-9595-4aa8-939d-cbee9c2a1e5d)
+  O vidIQ mandou a escavadeira duas vezes: a cópia travada WrnPKBuEYkc (0 s, sem imagem) ficou privada e sem data. Pode apagar no Studio.
+  Vazio: 05, 06 e 07/01 (6 vagas para 2 por dia). 'Conteúdo alterado' sem resposta (cenas reais, sem IA na imagem). Comentário fixado e enquete: à mão no app.

@@ -61,7 +61,7 @@ torcedor entregou o invasor (24.870). O que eles têm em comum é a DINÂMICA do
 
 ## §0k. REPAGINADA: UM FORMATO SÓ (dono 29/12, no chat: "gostei e aprovo as mudanças do viitu shorts, nao deixa perder a qualidade da edicao e mixagem"; conselho `dados/conselho/2026-12-29_1143_*`)
 - **Promessa:** "Gente de verdade fazendo o que parece impossível, e o truque por trás."
-- **Formato `cena_real` por 20 vídeos seguidos (vd078+), 1 por dia, 15–25 s.** A pessoa e a ação no 1º quadro; truque em 2 ou 3 frases; piada; CTA-ponte; loop. Repete o FORMATO, varia a frase e o gatilho do gancho.
+- **Formato `cena_real` por 20 vídeos seguidos (vd078+), 1 por dia, 15–25 s.** **Exceção (dono 29/12): 2 por dia na 1ª semana de janeiro, 06h e 18h.** A pessoa e a ação no 1º quadro; truque em 2 ou 3 frases; piada; CTA-ponte; loop. Repete o FORMATO, varia a frase e o gatilho do gancho.
 - **Tema nasce da cena:** TikTok cru e viral (≥ 3 mi) é a fonte principal, com as 4 condições do §0j.
 - **Sai:** clarão branco, boneco do canal (§0f vale só para a qualidade das inserções 3D de até 4 s), massinha, história sem imagem real, lista de 60–90 s, "Por que…" como padrão de título, rodízio de formatos e "não repetir o mesmo molde".
 - **Não muda:** voz Otto, humor, legenda, seta, ding, música de jogo, `som_v2`, nota de som, régua e travas de qualidade.

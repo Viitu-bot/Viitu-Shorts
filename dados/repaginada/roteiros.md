@@ -1,0 +1,36 @@
+# Qual roteiro o nicho pede? (30/12, pergunta do dono: "corrente, escada ou como A Vida é uma Maravilha?")
+
+**Resposta curta: nenhum tipo de roteiro ganha sozinho. Quem escolhe o roteiro é a CENA.** O padrão do canal é o **segredo** (pessoa + absurdo → truque → virada), que é o que os 7 vídeos vd078–vd084 já usam.
+
+## O que foi medido
+126 Shorts narrados em português, de 18 canais (16 pequenos e médios de clipe real, @ksodescobre, @avidamaravilha e o nosso). De cada canal: os que mais passaram e os que menos passaram do normal **dele mesmo** (63 altos × 63 baixos). O Gemini assistiu e transcreveu; a classificação do tipo foi feita lendo as falas **sem ver canal nem views**. Dados: `roteiros_126.json`.
+
+| Tipo | Altos | Baixos | Parte que foi bem |
+|---|---|---|---|
+| História com desfecho (alguém faz, algo acontece, termina) | 25 | 19 | 57% |
+| Segredo (por que / como ele consegue) | 21 | 22 | 49% |
+| Ficha de fatos | 13 | 14 | 48% |
+| Passo a passo | 4 | 6 | 40% |
+| Lista | 0 | 2 | — |
+
+- Se o tipo decidisse, uma linha ficaria longe de 50%. Nenhuma fica (a maior diferença, história, pode ser sorte: p = 0,35). O mesmo canal, com o mesmo tipo, tem vídeo que estoura e vídeo que morre.
+- **Corrente (2 ou mais problemas em sequência):** 6 dos 126 (2 altos, 4 baixos). Nos 161 vídeos medidos d'A Vida, só 3 têm 2 ou mais problemas descritos na estrutura (busca por palavra: pode ter escapado algum). É rara no nicho, não proibida: o maior vídeo dos 126 (salto sem paraquedas, 25,2 mi) usa.
+- **A Vida é uma Maravilha:** o que muda lá é a imagem, não o texto. Mediana de 01/10 a 13/12: um clipe cru acompanhado do começo ao fim 1,67 mi (41 vídeos) · explicação de um clipe 679 mil (34) · vários clipes juntados por tema 414 mil (50). 100 de 141 terminam em corte seco no último fato.
+- Também não separaram: duração (23 s nos altos, 24 s nos baixos), segundo em que a resposta aparece (14 s nos dois) e número de viradas (2 nos dois).
+
+**Limites:** amostra pequena por tipo (só acusaria diferença grande, de uns 25 pontos); 12 vídeos ficaram sem assistir; views não mostram o motivo.
+
+## Regra para escolher (PROPOSTA de 30/12, esperando o "pode" do dono)
+Assistir ao clipe cru **sem som** e ver qual pergunta vem na cabeça:
+
+| A pergunta que a cena causa | Roteiro | Desenho |
+|---|---|---|
+| "Como ele consegue?" | **Segredo** (padrão) | pessoa + absurdo → truque em 2 ou 3 frases → "Mas…" → piada/CTA → loop |
+| "E agora, vai dar certo?" | **História** | quem é e o que quer → o que deu errado → desfecho só no fim |
+| "Opa, deu outro problema!" (3 ou mais filmados) | **Corrente** | problema → aparece dando errado → conserto → próximo problema |
+| "O que isso vai virar?" | **Passo a passo** | o estranho primeiro → etapas → resultado só no fim |
+| Nenhuma | não vira vídeo | |
+
+- Na dúvida, segredo. Nunca forçar corrente em cena que só tem um problema.
+- O formato continua um só (`cena_real`, 15–25 s, pessoa no 1º quadro). Muda só o esqueleto do texto.
+- Anotar o tipo na ficha do vídeo e comparar os 20 no fim.
