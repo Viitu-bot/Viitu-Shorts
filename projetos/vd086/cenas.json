@@ -644,5 +644,12 @@
     }
    ]
   }
+ ],
+ "area_livre_ok": [
+  {
+   "de": 9.0,
+   "ate": 10.1,
+   "motivo": "fitas azuis do suporte que segura a vaca (filmagem), não é letra"
+  }
  ]
 }

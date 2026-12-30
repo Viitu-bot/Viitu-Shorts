@@ -38,4 +38,5 @@ salvar("vd086", cenas, link="https://www.tiktok.com/@clearcreekadventureranch/vi
  sujeito="o dono do rancho que cuida da vaca Joy (@clearcreekadventureranch)", fonte="vídeos do TikTok do próprio rancho (crédito na descrição)",
  creditos="Imagens (TikTok): @clearcreekadventureranch. Música: Moon Chime, obscure music (CC0). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["pneu_lama@3", "carro_marcha@7", "baque_capim@11", "baque_capim@14", "hiking_boots@16"],
- musica_db=-11.5, musica_grave=-2, sfx_db=0, whoosh_em=["Mas foram", "Quem não"])
+ musica_db=-11.5, musica_grave=-2, sfx_db=0, whoosh_em=["Mas foram", "Quem não"],
+ area_livre_ok=[dict(de=9.0, ate=10.1, motivo="fitas azuis do suporte que segura a vaca (filmagem), não é letra")])
