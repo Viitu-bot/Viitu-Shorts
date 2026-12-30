@@ -264,28 +264,6 @@
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
    "_choque": "contraste",
    "legenda_y": 330,
-   "seta_ang": 135,
-   "seta_atraso": 0.2,
-   "seta": [
-    [
-     0.2,
-     560,
-     1050,
-     80
-    ],
-    [
-     0.6,
-     560,
-     1250,
-     80
-    ],
-    [
-     1.0,
-     560,
-     1300,
-     80
-    ]
-   ],
    "sfx_cena": [
     {
      "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
@@ -599,26 +577,26 @@
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
    "_choque": "contradicao",
    "legenda_y": 330,
-   "seta_ang": 45,
+   "seta_ang": 225,
    "seta_atraso": 0.25,
    "seta": [
     [
      0.25,
-     430,
-     1330,
-     70
+     450,
+     1320,
+     30
     ],
     [
-     0.6,
-     400,
-     1330,
-     70
+     0.55,
+     450,
+     1300,
+     30
     ],
     [
      0.85,
-     380,
-     1330,
-     70
+     510,
+     1270,
+     30
     ]
    ],
    "sfx_cena": [
