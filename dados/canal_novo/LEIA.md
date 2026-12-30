@@ -82,6 +82,7 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 - **Título fora do padrão do nicho (erro nosso):** 42 dos 48 vídeos de say3D, O Bicho Tem Razão e Pet Wise Brasil começam com "NUNCA". Os nossos três não. O dono trocou o do Biscoito em 27/12 à noite; kits do gato e da lagartixa já com o novo: "NUNCA deixe a casinha do seu CACHORRO no sol 🐶" · "NUNCA brigue com o GATO que bebe água na pia 🐱" · "NUNCA mate a LAGARTIXA da sua parede 🦎". É aposta: vídeos com NUNCA também ficam em 5 mil.
 - Não apagar nem repostar. Decidir na terça 29/12 à noite, com o gato no ar: se os dois ficarem em ~0, o problema é do canal, não do vídeo.
 - Comparação: no Viitu, o 3º e o 4º vídeo têm 115 e 65 views e o 5º tem 24.897.
+- **O gato pegou tração (dono 30/12, lido na API 30/12 09:38 UTC):** `lGtjZRfDM0g` 2.277 views, 51 curtidas, 0 comentários em 19,6 h (canal com 6 inscritos); o Biscoito `CNYWrAe8ixA` segue com 8 views em 65 h. O canal NÃO está travado. Um vídeo só não prova: comparar com a lagartixa (31/12) antes de falar em parar ou continuar. Retenção só pelo print do Studio.
 - Página do Facebook fica "bixos da vó" (com X): o Facebook recusou a troca e o dono decidiu deixar (27/12).
 - Ritmo combinado (27/12): dia sim, dia não, 11h. Próximo depois da lagartixa: sábado 02/01. Voz ElevenLabs: sobram 16,6 mil letras até 14/01 (≈ 7 vídeos deste canal, dividindo com o Viitu).
 

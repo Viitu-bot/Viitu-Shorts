@@ -1,0 +1,583 @@
+{
+ "formato": "cena_real",
+ "fonte_viral": {
+  "link": "https://www.tiktok.com/@nitrocircus/video/7701013876627803423",
+  "views": 19500000
+ },
+ "impacto_em": [
+  "Mas mola"
+ ],
+ "destaques": [
+  "mortal",
+  "cadeira",
+  "quinze",
+  "andares.",
+  "meses.",
+  "truque",
+  "amortecedor",
+  "espuma.",
+  "tombo",
+  "bicicleta?"
+ ],
+ "musica": "jogo_antigo/acao/derrote_o_mal_hydrogene.mp3",
+ "cta": {
+  "em": "descia",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "video_anterior": "vd084",
+ "sujeito": {
+  "nome": "Aaron Wheelz Fotheringham, cadeirante do circo de manobras (@nitrocircus)",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos do TikTok do circo em que ele se apresenta (crédito na descrição)",
+ "bruto_livre": [
+  "ceu.mp4",
+  "mortal.mp4",
+  "rampa.mp4",
+  "cinco.mp4",
+  "prata.mp4",
+  "quebra.mp4",
+  "embaixo.mp4",
+  "pouso.mp4",
+  "perto.mp4",
+  "espuma.mp4",
+  "tombo.mp4",
+  "braco.mp4",
+  "volta.mp4",
+  "desce.mp4",
+  "sobe.mp4"
+ ],
+ "sem_3d": "formato cena_real (repaginada, dono 29/12): só imagem real",
+ "revisao_pt_ok": "revisor de português (Gemini) 30/12: 0 graves",
+ "creditos_descricao": "Imagens (TikTok): @nitrocircus. Apoio (Pexels): Harvey Tan Villarino. Música: MUSICA. Sons: ElevenLabs.",
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"
+ },
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [],
+ "som_v2": {
+  "musica_alvo_db": -13,
+  "musica_grave_db": -9,
+  "whoosh_em": [
+   "Mas mola",
+   "E você"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "queda_vento@1",
+   "tombo_asfalto@6",
+   "baque_capim@8",
+   "cadeira_metal@12",
+   "vento_queda@15"
+  ],
+  "sfx_3d": [],
+  "sfx_db": 1,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ },
+ "cenas": [
+  {
+   "em": "Esse cara",
+   "clipe": "ceu.mp4",
+   "inicio": 0.35,
+   "alvo": [
+    0.4,
+    0.32
+   ],
+   "zoom": [
+    1.35,
+    1.48
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: ele no meio do giro, de cabeça para baixo na cadeira, acima do estádio (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: a cadeira de cabeça para baixo no céu (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1200,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/queda_vento.mp3",
+     "db": -10,
+     "dur": 1.0,
+     "desc": "a fast whoosh",
+     "em": "cara",
+     "no_clipe": 0.55
+    }
+   ]
+  },
+  {
+   "em": "de cadeira",
+   "clipe": "mortal.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.62,
+    0.32
+   ],
+   "zoom": [
+    1.2,
+    1.33
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "mentira!",
+   "_funcao": "REAL: outro mortal, bem perto da câmera, e a cadeira cai de pé",
+   "_enquadramento": "CLOSE: a cadeira virada passando perto (centro = a cadeira)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1200,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3",
+     "db": -9,
+     "dur": 1.0,
+     "desc": "wind blowing",
+     "em": "rodas.",
+     "no_clipe": 0.5
+    }
+   ]
+  },
+  {
+   "em": "A rampa",
+   "clipe": "rampa.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.6,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: a rampa inteira dentro do estádio e ele descendo, pequenininho",
+   "_enquadramento": "AÇÃO: ele despencando pela rampa inteira (centro = ele e a rampa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 1200
+  },
+  {
+   "em": "altura de",
+   "clipe": "cinco.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.35,
+    0.3
+   ],
+   "zoom": [
+    1.08,
+    1.21
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "escala",
+   "_funcao": "REAL: ele desce ao lado da escada de andaimes da rampa",
+   "_enquadramento": "AÇÃO: ele despencando pela rampa (centro = ele na rampa)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "legenda_y": 1200
+  },
+  {
+   "em": "Cadeira comum",
+   "clipe": "prata.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "ameaça",
+   "_funcao": "REAL: ele chega acelerado na cadeira prateada, de frente para a câmera",
+   "_enquadramento": "AÇÃO: ele vindo de frente (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1200
+  },
+  {
+   "em": "a primeira",
+   "clipe": "quebra.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.45,
+    1.58
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: a cadeira cai de lado na pista e ele se arrasta com ela",
+   "_enquadramento": "AÇÃO: o tombo de lado (centro = a cadeira)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/tombo_asfalto.mp3",
+     "db": -8,
+     "dur": 0.9,
+     "desc": "a thud",
+     "em": "durou",
+     "no_clipe": 0.9
+    }
+   ]
+  },
+  {
+   "em": "O truque",
+   "clipe": "embaixo.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "descoberta",
+   "_funcao": "REAL: a cadeira verde de perto, na beirada da rampa (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "CLOSE: a armação e as rodas (centro = embaixo dele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 330,
+   "seta_ang": 225,
+   "seta_atraso": 0.25,
+   "seta": [
+    [
+     0.25,
+     470,
+     1490,
+     90
+    ],
+    [
+     0.4,
+     400,
+     1490,
+     90
+    ],
+    [
+     0.55,
+     380,
+     1450,
+     90
+    ],
+    [
+     0.7,
+     420,
+     1420,
+     90
+    ],
+    [
+     0.85,
+     480,
+     1400,
+     90
+    ]
+   ]
+  },
+  {
+   "em": "amortecedor nas",
+   "clipe": "pouso.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.45,
+    0.42
+   ],
+   "zoom": [
+    1.15,
+    1.28
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: a cadeira termina o giro e bate as quatro rodas na pista",
+   "_enquadramento": "AÇÃO: a cadeira pousando (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "legenda_y": 1200,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/baque_capim.mp3",
+     "db": -7,
+     "dur": 0.8,
+     "desc": "a thud",
+     "em": "nas",
+     "no_clipe": 0.65
+    }
+   ]
+  },
+  {
+   "em": "que nem",
+   "clipe": "moto.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "riso",
+   "_funcao": "APOIO: a moto de trilha pousando do salto, a comparação de boteco",
+   "_enquadramento": "AÇÃO: a moto no ar (centro = a moto)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3",
+     "db": -12,
+     "dur": 0.8,
+     "desc": "a motorcycle engine",
+     "em": "moto.",
+     "no_clipe": 0.3
+    }
+   ]
+  },
+  {
+   "em": "Mas mola",
+   "clipe": "perto.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: o giro inteiro ao lado do poste do estádio, até a cadeira crescer na tela",
+   "_enquadramento": "AÇÃO: ele girando no ar (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300
+  },
+  {
+   "em": "primeiro ele",
+   "clipe": "espuma.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.55,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: ele despenca do looping de ponta-cabeça e os amigos jogam os colchões de espuma",
+   "_enquadramento": "AÇÃO: ele caindo, espuma voando (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300
+  },
+  {
+   "em": "E quando",
+   "clipe": "tombo.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.08,
+    1.21
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: a queda de verdade, na rampa gigante de concreto",
+   "_enquadramento": "AÇÃO: ele caindo de cabeça na rampa (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/cadeira_metal_porta.mp3",
+     "db": -8,
+     "dur": 0.8,
+     "desc": "metal clanging",
+     "em": "tombo",
+     "no_clipe": 1.15
+    }
+   ]
+  },
+  {
+   "em": "ele levanta",
+   "clipe": "braco.mp4",
+   "inicio": 0.25,
+   "alvo": [
+    0.6,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: ele passa pela câmera com o braço para cima",
+   "_enquadramento": "CLOSE: ele com o braço erguido (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+     "db": -14,
+     "dur": 0.5,
+     "desc": "cloth whipping through the air",
+     "em": "levanta",
+     "no_clipe": 0.3
+    }
+   ]
+  },
+  {
+   "em": "e volta",
+   "clipe": "volta.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "vitória",
+   "_funcao": "REAL: na mesma rampa, agora ele passa voando com a mão para o alto na frente da plateia",
+   "_enquadramento": "AÇÃO: ele no ar, de braço erguido (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1300
+  },
+  {
+   "em": "E você",
+   "clipe": "desce.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "CTA",
+   "_sensacao": "frio na barriga",
+   "_funcao": "REAL: a rampa vista lá de cima, como se fosse você descendo",
+   "_enquadramento": "AÇÃO: ele descendo, visto de cima (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/vento_queda_livre.mp3",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "a gust of wind rushing past",
+     "em": "bicicleta?",
+     "no_clipe": 1.3
+    }
+   ]
+  },
+  {
+   "em": "Comenta aí",
+   "clipe": "sobe.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.35,
+    0.45
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: ele embala na pista e sai voando da rampa; emenda no gancho, que já está no ar",
+   "_enquadramento": "AÇÃO: ele decolando da rampa (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300
+  }
+ ]
+}

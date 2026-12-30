@@ -3216,5 +3216,203 @@
    "a power drill",
    "a vacuum cleaner"
   ]
+ },
+ "queda_vento.mp3|1797046659482237554|wind blowing": {
+  "verdict": "no match",
+  "z": 1.2,
+  "parece": [
+   "a fast whoosh",
+   "cloth whipping through the air"
+  ]
+ },
+ "tombo_asfalto.mp3|1797046659486237554|a thud": {
+  "verdict": "plausible",
+  "z": 2.7,
+  "parece": [
+   "a heavy thud",
+   "a body falling on the ground"
+  ]
+ },
+ "baque_capim.mp3|1797046659458237553|a thud": {
+  "verdict": "strong",
+  "z": 3.2,
+  "parece": [
+   "a punchy impact hit",
+   "a heavy thud"
+  ]
+ },
+ "gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3|1797809180255183749|a motorcycle engine": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a motorcycle revving",
+   "a power drill"
+  ]
+ },
+ "cadeira_metal_porta.mp3|1797046659458237553|metal clanging": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "a metallic clang",
+   "a metal scrape"
+  ]
+ },
+ "swish_pano.mp3|1797046659486237554|a swoosh": {
+  "verdict": "weak",
+  "z": 2.2,
+  "parece": [
+   "cloth whipping through the air",
+   "an apple falling on grass"
+  ]
+ },
+ "vento_queda_livre.mp3|1797046659486237554|wind blowing": {
+  "verdict": "weak",
+  "z": 2.3,
+  "parece": [
+   "a gust of wind rushing past",
+   "a fast whoosh"
+  ]
+ },
+ "vento_queda_livre.mp3|1797046659486237554|a gust of wind rushing past": {
+  "verdict": "strong",
+  "z": 4.0,
+  "parece": [
+   "a gust of wind rushing past",
+   "a fast whoosh"
+  ]
+ },
+ "swish_pano.mp3|1797046659486237554|cloth whipping through the air": {
+  "verdict": "strong",
+  "z": 3.0,
+  "parece": [
+   "cloth whipping through the air",
+   "an apple falling on grass"
+  ]
+ },
+ "gen_feno_caindo.mp3|1798458485533229057|straw rustling": {
+  "verdict": "no match",
+  "z": 1.6,
+  "parece": [
+   "coins dropping",
+   "an apple falling on grass"
+  ]
+ },
+ "pneu_lama.mp3|1797046659482237554|mud squelching": {
+  "verdict": "weak",
+  "z": 2.5,
+  "parece": [
+   "a squishy wet squelch",
+   "digging in soil"
+  ]
+ },
+ "carro_marcha_lenta.mp3|1797046659458237553|an engine idling": {
+  "verdict": "strong",
+  "z": 3.5,
+  "parece": [
+   "a motorcycle revving",
+   "a car engine starting"
+  ]
+ },
+ "motor_vibracao.mp3|1797046659478237554|vibration buzzing": {
+  "verdict": "strong",
+  "z": 4.5,
+  "parece": [
+   "a phone vibration buzz",
+   "a power drill"
+  ]
+ },
+ "gen_coelho_pulinhos.mp3|1798458486689183204|footsteps": {
+  "verdict": "no match",
+  "z": 0.5,
+  "parece": [
+   "a soft air whoosh",
+   "an apple falling on grass"
+  ]
+ },
+ "describe|fazenda.mp3|1797046659450237552": {
+  "top": [
+   [
+    "a rooster crowing",
+    5.4
+   ],
+   [
+    "a cow mooing",
+    3.3
+   ],
+   [
+    "a dog barking",
+    2.7
+   ]
+  ],
+  "audioset": [
+   [
+    "Crowing, cock-a-doodle-doo",
+    0.85
+   ],
+   [
+    "Chicken, rooster",
+    0.78
+   ],
+   [
+    "Fowl",
+    0.76
+   ]
+  ]
+ },
+ "martelada_metal.mp3|1797046659478237554|a hammer hitting metal": {
+  "verdict": "plausible",
+  "z": 2.6,
+  "parece": [
+   "a triangle hit",
+   "a glass ting"
+  ]
+ },
+ "gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3|1797504577923749040|an explosive blast": {
+  "verdict": "strong",
+  "z": 3.6,
+  "parece": [
+   "an explosion",
+   "a big drum hit"
+  ]
+ },
+ "gen_a_single_crisp_finger_snap_dry_studio_recording.mp3|1797046659470237553|a hand clap or snap": {
+  "verdict": "no match",
+  "z": 0.5,
+  "parece": [
+   "a clock ticking",
+   "an alarm clock beeping"
+  ]
+ },
+ "gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3|1797046659478237554|fabric fluttering in wind": {
+  "verdict": "weak",
+  "z": 2.4,
+  "parece": [
+   "a body falling on the ground",
+   "cloth whipping through the air"
+  ]
+ },
+ "gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3|1797351442926264998|footsteps on dirt": {
+  "verdict": "strong",
+  "z": 3.9,
+  "parece": [
+   "footsteps on gravel",
+   "an apple falling on grass"
+  ]
+ },
+ "pneu_lama.mp3|1797046659482237554|a squishy wet squelch": {
+  "verdict": "strong",
+  "z": 3.4,
+  "parece": [
+   "a squishy wet squelch",
+   "digging in soil"
+  ]
+ },
+ "gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3|1797046659478237554|cloth whipping through the air": {
+  "verdict": "strong",
+  "z": 3.1,
+  "parece": [
+   "a body falling on the ground",
+   "cloth whipping through the air"
+  ]
  }
 }

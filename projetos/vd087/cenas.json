@@ -1,0 +1,604 @@
+{
+ "formato": "cena_real",
+ "fonte_viral": {
+  "link": "https://www.tiktok.com/@redbull/video/7706093984610815254",
+  "views": 36700000
+ },
+ "impacto_em": [
+  "Mas o corpo"
+ ],
+ "destaques": [
+  "cuspidos",
+  "chaminé.",
+  "Eiffel.",
+  "pólvora:",
+  "molas,",
+  "ratoeira.",
+  "oitenta",
+  "quatro",
+  "mexer.",
+  "flutuam,",
+  "paraquedas.",
+  "junto?"
+ ],
+ "musica": "jogo_antigo/tensao_perigo/grande_chefe_springspring.mp3",
+ "cta": {
+  "em": "você",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "video_anterior": "vd086",
+ "sujeito": {
+  "nome": "Fred Fugen e Dani Román, os dois paraquedistas da chaminé (@redbull)",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos do TikTok dos organizadores do salto (crédito na descrição)",
+ "bruto_livre": [
+  "dentro.mp4",
+  "sai.mp4",
+  "torre.mp4",
+  "eiffel.mp4",
+  "fumaca.mp4",
+  "molas.mp4",
+  "trava.mp4",
+  "zero.mp4",
+  "sobe.mp4",
+  "peso.mp4",
+  "parado.mp4",
+  "flutua.mp4",
+  "maos.mp4",
+  "paraquedas.mp4",
+  "riso.mp4",
+  "conta.mp4"
+ ],
+ "sem_3d": "formato cena_real (repaginada, dono 29/12): só imagem real",
+ "revisao_pt_ok": "revisor de português (Gemini) 30/12: 0 graves",
+ "creditos_descricao": "Imagens (TikTok): @redbull e @redbullfrance. Música: MUSICA. Sons: ElevenLabs.",
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"
+ },
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [],
+ "som_v2": {
+  "musica_alvo_db": -12,
+  "musica_grave_db": -8,
+  "whoosh_em": [
+   "Mas o corpo",
+   "E você"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "queda_vento@1",
+   "martelada@7",
+   "rocket_motor@8",
+   "heavy_weight@10",
+   "swish_pano@13"
+  ],
+  "sfx_3d": [],
+  "sfx_db": -1,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ },
+ "cenas": [
+  {
+   "em": "Esses dois",
+   "clipe": "dentro.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.45,
+    0.6
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: os dois dentro da cabine, subindo a toda por dentro da chaminé (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "CLOSE: os dois capacetes vistos de cima (centro = os dois)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/queda_vento.mp3",
+     "db": -8,
+     "dur": 1.0,
+     "desc": "a fast whoosh",
+     "em": "dois",
+     "no_clipe": 0.3
+    }
+   ]
+  },
+  {
+   "em": "cuspidos por",
+   "clipe": "sai.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.45,
+    0.55
+   ],
+   "zoom": [
+    1.18,
+    1.31
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "mentira!",
+   "_funcao": "REAL: a claridade explode e eles saem voando pela boca da chaminé, com o vale lá embaixo",
+   "_enquadramento": "AÇÃO: os dois saindo no ar (centro = os dois)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 330
+  },
+  {
+   "em": "É a",
+   "clipe": "torre.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: a chaminé inteira vista por quem está caindo do lado dela",
+   "_enquadramento": "POV: a torre até o chão, com ele na frente (centro = a torre)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 330
+  },
+  {
+   "em": "maior que",
+   "clipe": "eiffel.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "escala",
+   "_funcao": "REAL: do lado de fora, os dois são um pontinho saindo do topo",
+   "_enquadramento": "AÇÃO: os dois saindo da boca da torre (centro = o topo)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 1300,
+   "seta_ang": 225,
+   "seta_atraso": 0.55,
+   "seta": [
+    [
+     0.55,
+     510,
+     480,
+     70
+    ],
+    [
+     0.8,
+     500,
+     420,
+     70
+    ],
+    [
+     1.05,
+     480,
+     330,
+     70
+    ],
+    [
+     1.3,
+     460,
+     260,
+     70
+    ]
+   ]
+  },
+  {
+   "em": "Não é",
+   "clipe": "fumaca.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "dúvida",
+   "_funcao": "REAL: a fumaça colorida sobe pelo cano atrás da cabine",
+   "_enquadramento": "AÇÃO: a cabine sumindo na fumaça (centro = a fumaça)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_wooden_catapult_releasing_creak_thump.mp3",
+     "db": -9,
+     "dur": 0.8,
+     "desc": "a wooden creak and thump",
+     "em": "pólvora:",
+     "no_clipe": 0.4
+    }
+   ]
+  },
+  {
+   "em": "são cento",
+   "clipe": "molas.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.64,
+    0.72
+   ],
+   "zoom": [
+    1.62,
+    1.75
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "descoberta",
+   "_funcao": "REAL: a parede de molas de aço que empurra a cabine (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "CLOSE: o feixe de molas esticado (centro = as molas)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1300,
+   "seta_ang": 135,
+   "seta_atraso": 0.4,
+   "seta": [
+    [
+     0.4,
+     560,
+     560,
+     90
+    ],
+    [
+     0.9,
+     540,
+     560,
+     90
+    ],
+    [
+     1.4,
+     520,
+     560,
+     90
+    ]
+   ]
+  },
+  {
+   "em": "que nem",
+   "clipe": "trava.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.36,
+    0.72
+   ],
+   "zoom": [
+    1.44,
+    1.57
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "riso",
+   "_funcao": "REAL: o primeiro teste deles: uma martelada na trava e o pneu sai voando",
+   "_enquadramento": "AÇÃO: a martelada que solta a mola (centro = ele e a catapulta)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/martelada_metal.mp3",
+     "db": -8,
+     "dur": 0.7,
+     "desc": "a hammer hitting metal",
+     "em": "nem",
+     "no_clipe": 0.12
+    }
+   ]
+  },
+  {
+   "em": "Zero a",
+   "clipe": "zero.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.35,
+    1.48
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: a cabine parada dispara para cima e some no cano",
+   "_enquadramento": "AÇÃO: a cabine arrancando (centro = a cabine)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3",
+     "db": -8,
+     "dur": 1.0,
+     "desc": "an explosive blast",
+     "em": "cento",
+     "no_clipe": 0.35
+    }
+   ]
+  },
+  {
+   "em": "em pouco",
+   "clipe": "sobe.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.45,
+    0.7
+   ],
+   "zoom": [
+    1.52,
+    1.65
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "aflição",
+   "_funcao": "REAL: visto da cabine, a parede vira um borrão até a claridade da boca do cano",
+   "_enquadramento": "POV: a cabine subindo no escuro (centro = os dois)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300
+  },
+  {
+   "em": "Mas o",
+   "clipe": "peso.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.45,
+    0.7
+   ],
+   "zoom": [
+    1.56,
+    1.69
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "peso",
+   "_funcao": "REAL: o tranco da largada visto de cima, os dois grudados na cabine",
+   "_enquadramento": "CLOSE: os dois capacetes no tranco (centro = os dois)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3",
+     "db": -7,
+     "dur": 1.0,
+     "desc": "a heavy thud",
+     "em": "pesa",
+     "no_clipe": 1.6
+    }
+   ]
+  },
+  {
+   "em": "e nem",
+   "clipe": "parado.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.66
+   ],
+   "zoom": [
+    1.36,
+    1.49
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "aperto",
+   "_funcao": "REAL: ele em pé na cabine, travado, só o capacete para fora",
+   "_enquadramento": "CLOSE: o capacete parado na fumaça (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 1300
+  },
+  {
+   "em": "Lá em",
+   "clipe": "flutua.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.25,
+    1.38
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: os dois soltos no ar, em cima do vale, sem peso",
+   "_enquadramento": "AÇÃO: os dois flutuando (centro = os dois)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 1300
+  },
+  {
+   "em": "batem as",
+   "clipe": "maos.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "riso",
+   "_funcao": "REAL: no ar, os dois batem a mão um do outro (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "CLOSE: as mãos se encontrando (centro = as mãos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+     "db": -10,
+     "dur": 0.5,
+     "desc": "cloth whipping through the air",
+     "em": "mãos",
+     "no_clipe": 0.68
+    }
+   ]
+  },
+  {
+   "em": "e abrem",
+   "clipe": "paraquedas.mp4",
+   "inicio": 0.2,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alegria",
+   "_funcao": "REAL: ele chega no chão pendurado no paraquedas aberto",
+   "_enquadramento": "AÇÃO: ele de paraquedas (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3",
+     "db": -10,
+     "dur": 1.0,
+     "desc": "cloth whipping through the air",
+     "em": "paraquedas.",
+     "no_clipe": 0.6
+    }
+   ]
+  },
+  {
+   "em": "E você",
+   "clipe": "riso.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.55,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "CTA",
+   "_sensacao": "riso",
+   "_funcao": "REAL: já no chão, os dois se acabam de rir vendo o vídeo no celular",
+   "_enquadramento": "CLOSE: a cara de riso deles (centro = os rostos)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_can_opening_with_a_loud_pressurized_pop_and_hiss.mp3",
+     "db": -14,
+     "dur": 0.7,
+     "desc": "a can opening with a hiss",
+     "em": "junto?",
+     "no_clipe": 0.7
+    }
+   ]
+  },
+  {
+   "em": "Comenta aí",
+   "clipe": "conta.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.7
+   ],
+   "zoom": [
+    1.47,
+    1.6
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: a cabine parada na fumaça e, de repente, a arrancada; emenda no gancho, que já está subindo",
+   "_enquadramento": "CLOSE: ele na cabine antes de disparar (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300
+  }
+ ]
+}

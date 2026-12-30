@@ -1,0 +1,41 @@
+"""Mapa de cenas do vd086 (rodar da raiz: python3 projetos/vd086/gera_cenas.py)."""
+import sys; sys.path.insert(0, ".")
+from viitu.cena_real import cena as c, som as s, salvar
+F = "fazenda"
+cenas = [
+ c("Esse cara", "segura.mp4", 0.05, [.55, .6], 1.1, "GANCHO", "esforço", "REAL: ele agarra a vaca pela barriga e puxa para cima com o corpo todo (ÁPICE VISÍVEL: sim)", "AÇÃO: ele fazendo força na vaca (centro = ele e a vaca)", F, _choque="contradicao", legenda_y=330,
+   sfx_cena=s("baque_capim", -10, .8, "a thud", "tenta", .5)),
+ c("uma vaca", "empurra.mp4", 0.1, [.5, .6], 1.15, "GANCHO", "torcida", "REAL: ele empurra, e ela fica de joelhos sem conseguir subir", "AÇÃO: ele empurrando a vaca (centro = os dois)", F, _choque="perigo", legenda_y=330,
+   sfx_cena=s("hiking_boots", -10, .7, "footsteps on dirt", "vaca", .5)),
+ c("Ela passou", "lama.mp4", 0.05, [.5, .5], 1.0, "INÍCIO", "dó", "REAL: a vaca atolada até o pescoço na lama, a foto do dia em que ela foi achada", "CLOSE: a cara dela saindo da lama (centro = a cabeça)", F, _sujeito=True, _choque="contraste", legenda_y=330,
+   sfx_cena=s("pneu_lama", -10, 1.0, "a squishy wet squelch", "atolada", .9)),
+ c("com um", "bezerro.mp4", 0.0, [.45, .42], 1.35, "INÍCIO", "ternura", "REAL: o bezerro dela, que está sendo cuidado pela irmã da vaca", "AÇÃO: o bezerro ao lado da outra vaca (centro = o bezerro)", F, _choque="contraste", legenda_y=1200),
+ c("Vaca deitada", "deitada.mp4", 0.05, [.4, .55], 1.0, "INÍCIO", "aflição", "REAL: ela deitada de lado, sem força, e ele chegando para ajudar", "CLOSE: a cabeça dela no chão (centro = a vaca)", F, _choque="perigo", legenda_y=330),
+ c("esmaga a", "perna.mp4", 0.1, [.6, .55], 1.1, "INÍCIO", "agonia", "REAL: a pata de trás dobrada, arrastando no chão (ÁPICE VISÍVEL: sim)", "CLOSE: a pata que não firma (centro = a pata)", F, _choque="perigo", legenda_y=1300, seta_ang=45, seta_atraso=.3,
+   seta=[[.3, 560, 1330, 80], [.6, 520, 1330, 80], [.9, 500, 1330, 80], [1.2, 480, 1330, 80], [1.5, 480, 1330, 80]]),
+ c("É trator", "trator.mp4", 0.0, [.45, .42], 1.05, "INÍCIO", "espanto", "REAL: o trator levanta a vaca pendurada numa cinta", "AÇÃO: a vaca subindo no braço do trator (centro = a vaca)", F, _choque="contradicao", legenda_y=1300,
+   sfx_cena=s("carro_marcha_lenta", -12, .9, "an engine idling", "trator", .3)),
+ c("e massagem", "massagem.mp4", 0.0, [.45, .5], 1.1, "INÍCIO", "riso", "REAL: ele passa o massageador de academia na perna dela", "CLOSE: a mão com o massageador na vaca (centro = o massageador)", F, _choque="contradicao", legenda_y=1300,
+   sfx_cena=s("motor_vibracao", -14, .9, "vibration buzzing", "massagem", .4)),
+ c("melhor que", "plano.mp4", 0.1, [.5, .42], 1.05, "INÍCIO", "deboche", "REAL: ela em pé na cinta, de frente, com duas pessoas cuidando das patas ao mesmo tempo", "CLOSE: a cara dela no meio, atendida dos dois lados (centro = o focinho)", F, _choque="contradicao", legenda_y=1300),
+ c("Mas foram", "doze.mp4", 0.1, [.45, .45], 1.15, "MEIO", "cansaço", "REAL: já é noite e ela continua pendurada, sem firmar a pata", "AÇÃO: a turma segurando a vaca à noite (centro = a vaca)", F, _choque="perigo", legenda_y=1200),
+ c("e teve", "caiu.mp4", 0.05, [.42, .72], 1.45, "MEIO", "derrota", "REAL: ela desaba de novo no pasto e ele fica do lado", "AÇÃO: a vaca caindo (centro = os dois)", F, _choque="perigo", legenda_y=330,
+   sfx_cena=s("baque_capim", -9, .8, "a thud", "veterinário", .55)),
+ c("que era", "triste.mp4", 0.05, [.45, .5], 1.05, "MEIO", "aperto", "REAL: ele ajoelhado, com a mão nas costas dela, os dois parados", "CLOSE: ele e ela, quietos (centro = o rosto dela)", F, _choque="contraste", legenda_y=1300),
+ c("Naquela noite", "lanterna.mp4", 0.05, [.5, .42], 1.0, "MEIO", "carinho", "REAL: de madrugada, ele de lanterna na cabeça, abraçado nela", "CLOSE: o rosto dele colado no dela (centro = os rostos)", F, _choque="contraste", legenda_y=1300),
+ c("ela levantou", "levantou.mp4", 0.05, [.5, .5], 1.05, "MEIO", "arrepio", "REAL: a primeira vez que ela ficou em pé sozinha, filmada na hora (ÁPICE VISÍVEL: sim)", "AÇÃO: as quatro patas no chão (centro = ela em pé)", F, _choque="contradicao", legenda_y=330,
+   sfx_cena=s("baque_capim", -10, .8, "a thud", "levantou", .5)),
+ c("Ainda trata", "manha.mp4", 0.0, [.5, .45], 1.1, "MEIO", "alívio", "REAL: na manhã seguinte, em pé de novo no sol", "AÇÃO: ela em pé, com a pata ainda torta (centro = a pata)", F, legenda_y=1300),
+ c("mas já", "anda.mp4", 0.1, [.5, .5], 1.05, "MEIO", "vitória", "REAL: no dia 40, ela anda sozinha pelo portão", "AÇÃO: ela andando, passo a passo (centro = as patas)", F, _choque="contradicao", legenda_y=330,
+   sfx_cena=s("hiking_boots", -8, .9, "footsteps on dirt", "anda.", .4)),
+ c("Quem não", "carinho.mp4", 0.1, [.5, .5], 1.05, "CTA", "ternura", "REAL: ele de madrugada fazendo carinho na cabeça dela", "CLOSE: a mão dele na cabeça dela (centro = os dois)", F, _choque="contraste", legenda_y=330),
+ c("se inscreve", "volta.mp4", 0.1, [.45, .58], 1.2, "FINAL", "esforço", "REAL: ele de novo tentando erguer a vaca de joelhos; emenda no gancho", "AÇÃO: ele fazendo força (centro = os dois)", F, _choque="perigo", legenda_y=330,
+   sfx_cena=s("hiking_boots", -10, .7, "footsteps on dirt", "inscreve", .5)),
+]
+salvar("vd086", cenas, link="https://www.tiktok.com/@clearcreekadventureranch/video/7705867627847077134", views=5300000,
+ musica="emocional/arcadia_kevin_macleod.mp3", cta_em="desiste", cta_tipo="elogio", anterior="vd085", impacto="Mas foram",
+ destaques=["levantar", "vaca", "lama,", "bezerro", "esmaga", "trator", "massagem", "doze", "impossível.", "sozinha.", "anda.", "raro,"],
+ sujeito="o dono do rancho que cuida da vaca Joy (@clearcreekadventureranch)", fonte="vídeos do TikTok do próprio rancho (crédito na descrição)",
+ creditos="Imagens (TikTok): @clearcreekadventureranch. Música: MUSICA. Sons: ElevenLabs.",
+ revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["pneu_lama@3", "carro_marcha@7", "baque_capim@11", "baque_capim@14", "hiking_boots@16"],
+ musica_db=-14, musica_grave=-10, sfx_db=0, whoosh_em=["Mas foram", "Quem não"])

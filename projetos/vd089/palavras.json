@@ -1,0 +1,367 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.222
+ },
+ {
+  "palavra": "cara",
+  "inicio": 0.296,
+  "fim": 0.517
+ },
+ {
+  "palavra": "serra",
+  "inicio": 0.591,
+  "fim": 0.979
+ },
+ {
+  "palavra": "com",
+  "inicio": 1.035,
+  "fim": 1.158
+ },
+ {
+  "palavra": "motor",
+  "inicio": 1.183,
+  "fim": 1.493
+ },
+ {
+  "palavra": "de",
+  "inicio": 1.552,
+  "fim": 1.608
+ },
+ {
+  "palavra": "moto",
+  "inicio": 1.626,
+  "fim": 2.07
+ },
+ {
+  "palavra": "na",
+  "inicio": 2.144,
+  "fim": 2.218
+ },
+ {
+  "palavra": "mão.",
+  "inicio": 2.292,
+  "fim": 2.624
+ },
+ {
+  "palavra": "Oitenta",
+  "inicio": 2.707,
+  "fim": 3.151
+ },
+ {
+  "palavra": "cavalos",
+  "inicio": 3.225,
+  "fim": 3.668
+ },
+ {
+  "palavra": "e",
+  "inicio": 3.742,
+  "fim": 3.816
+ },
+ {
+  "palavra": "trinta",
+  "inicio": 3.89,
+  "fim": 4.186
+ },
+ {
+  "palavra": "quilos,",
+  "inicio": 4.269,
+  "fim": 4.713
+ },
+ {
+  "palavra": "pra",
+  "inicio": 4.786,
+  "fim": 4.86
+ },
+ {
+  "palavra": "tirar",
+  "inicio": 4.934,
+  "fim": 5.23
+ },
+ {
+  "palavra": "três",
+  "inicio": 5.304,
+  "fim": 5.526
+ },
+ {
+  "palavra": "fatias",
+  "inicio": 5.6,
+  "fim": 5.969
+ },
+ {
+  "palavra": "inteiras.",
+  "inicio": 6.043,
+  "fim": 6.745
+ },
+ {
+  "palavra": "Fatia",
+  "inicio": 6.856,
+  "fim": 7.078
+ },
+ {
+  "palavra": "incompleta",
+  "inicio": 7.152,
+  "fim": 7.669
+ },
+ {
+  "palavra": "não",
+  "inicio": 7.718,
+  "fim": 7.817
+ },
+ {
+  "palavra": "conta.",
+  "inicio": 7.891,
+  "fim": 8.409
+ },
+ {
+  "palavra": "A",
+  "inicio": 8.446,
+  "fim": 8.483
+ },
+ {
+  "palavra": "corrente",
+  "inicio": 8.556,
+  "fim": 9.0
+ },
+ {
+  "palavra": "passa",
+  "inicio": 9.083,
+  "fim": 9.268
+ },
+ {
+  "palavra": "dos",
+  "inicio": 9.342,
+  "fim": 9.416
+ },
+ {
+  "palavra": "duzentos",
+  "inicio": 9.49,
+  "fim": 10.007
+ },
+ {
+  "palavra": "por",
+  "inicio": 10.081,
+  "fim": 10.155
+ },
+ {
+  "palavra": "hora,",
+  "inicio": 10.229,
+  "fim": 10.599
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.636,
+  "fim": 10.673
+ },
+ {
+  "palavra": "em",
+  "inicio": 10.746,
+  "fim": 10.82
+ },
+ {
+  "palavra": "segundos",
+  "inicio": 10.904,
+  "fim": 11.31
+ },
+ {
+  "palavra": "acabou.",
+  "inicio": 11.384,
+  "fim": 11.901
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 11.975,
+  "fim": 12.049
+ },
+ {
+  "palavra": "olha",
+  "inicio": 12.086,
+  "fim": 12.197
+ },
+ {
+  "palavra": "no",
+  "inicio": 12.271,
+  "fim": 12.345
+ },
+ {
+  "palavra": "chão:",
+  "inicio": 12.419,
+  "fim": 12.789
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.825,
+  "fim": 12.862
+ },
+ {
+  "palavra": "última",
+  "inicio": 12.946,
+  "fim": 13.315
+ },
+ {
+  "palavra": "saiu",
+  "inicio": 13.389,
+  "fim": 13.574
+ },
+ {
+  "palavra": "em",
+  "inicio": 13.611,
+  "fim": 13.759
+ },
+ {
+  "palavra": "pedaços.",
+  "inicio": 13.842,
+  "fim": 14.581
+ },
+ {
+  "palavra": "Aí",
+  "inicio": 14.655,
+  "fim": 14.803
+ },
+ {
+  "palavra": "vem",
+  "inicio": 14.877,
+  "fim": 14.951
+ },
+ {
+  "palavra": "a",
+  "inicio": 15.025,
+  "fim": 15.099
+ },
+ {
+  "palavra": "perícia:",
+  "inicio": 15.173,
+  "fim": 15.69
+ },
+ {
+  "palavra": "o",
+  "inicio": 15.727,
+  "fim": 15.764
+ },
+ {
+  "palavra": "juiz",
+  "inicio": 15.838,
+  "fim": 16.06
+ },
+ {
+  "palavra": "ajoelha",
+  "inicio": 16.143,
+  "fim": 16.586
+ },
+ {
+  "palavra": "e",
+  "inicio": 16.669,
+  "fim": 16.78
+ },
+ {
+  "palavra": "monta",
+  "inicio": 16.863,
+  "fim": 16.999
+ },
+ {
+  "palavra": "a",
+  "inicio": 17.023,
+  "fim": 17.048
+ },
+ {
+  "palavra": "fatia",
+  "inicio": 17.122,
+  "fim": 17.492
+ },
+ {
+  "palavra": "que",
+  "inicio": 17.575,
+  "fim": 17.686
+ },
+ {
+  "palavra": "nem",
+  "inicio": 17.76,
+  "fim": 17.908
+ },
+ {
+  "palavra": "quebra-cabeça.",
+  "inicio": 17.982,
+  "fim": 18.82
+ },
+ {
+  "palavra": "E",
+  "inicio": 18.844,
+  "fim": 18.869
+ },
+ {
+  "palavra": "não",
+  "inicio": 18.943,
+  "fim": 19.016
+ },
+ {
+  "palavra": "é",
+  "inicio": 19.053,
+  "fim": 19.09
+ },
+ {
+  "palavra": "que",
+  "inicio": 19.164,
+  "fim": 19.238
+ },
+ {
+  "palavra": "valeu?",
+  "inicio": 19.349,
+  "fim": 19.781
+ },
+ {
+  "palavra": "E",
+  "inicio": 19.805,
+  "fim": 19.83
+ },
+ {
+  "palavra": "você",
+  "inicio": 19.904,
+  "fim": 20.199
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 20.282,
+  "fim": 20.504
+ },
+ {
+  "palavra": "coragem",
+  "inicio": 20.587,
+  "fim": 20.957
+ },
+ {
+  "palavra": "de",
+  "inicio": 20.994,
+  "fim": 21.031
+ },
+ {
+  "palavra": "dizer",
+  "inicio": 21.105,
+  "fim": 21.327
+ },
+ {
+  "palavra": "que",
+  "inicio": 21.4,
+  "fim": 21.474
+ },
+ {
+  "palavra": "não?",
+  "inicio": 21.548,
+  "fim": 21.918
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 21.992,
+  "fim": 22.288
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 22.324,
+  "fim": 22.583
+ },
+ {
+  "palavra": "porque",
+  "inicio": 22.694,
+  "fim": 23.175
+ }
+]

@@ -1,0 +1,372 @@
+[
+ {
+  "palavra": "Esses",
+  "inicio": 0.0,
+  "fim": 0.4
+ },
+ {
+  "palavra": "dois",
+  "inicio": 0.48,
+  "fim": 0.72
+ },
+ {
+  "palavra": "vão",
+  "inicio": 0.76,
+  "fim": 0.88
+ },
+ {
+  "palavra": "ser",
+  "inicio": 0.96,
+  "fim": 1.04
+ },
+ {
+  "palavra": "cuspidos",
+  "inicio": 1.12,
+  "fim": 1.76
+ },
+ {
+  "palavra": "por",
+  "inicio": 1.8,
+  "fim": 1.84
+ },
+ {
+  "palavra": "uma",
+  "inicio": 1.92,
+  "fim": 2.0
+ },
+ {
+  "palavra": "chaminé.",
+  "inicio": 2.08,
+  "fim": 2.72
+ },
+ {
+  "palavra": "É",
+  "inicio": 2.76,
+  "fim": 2.8
+ },
+ {
+  "palavra": "a",
+  "inicio": 2.84,
+  "fim": 2.88
+ },
+ {
+  "palavra": "mais",
+  "inicio": 2.97,
+  "fim": 3.37
+ },
+ {
+  "palavra": "alta",
+  "inicio": 3.46,
+  "fim": 3.62
+ },
+ {
+  "palavra": "da",
+  "inicio": 3.66,
+  "fim": 3.7
+ },
+ {
+  "palavra": "Europa,",
+  "inicio": 3.78,
+  "fim": 4.42
+ },
+ {
+  "palavra": "maior",
+  "inicio": 4.51,
+  "fim": 4.87
+ },
+ {
+  "palavra": "que",
+  "inicio": 4.95,
+  "fim": 4.99
+ },
+ {
+  "palavra": "a",
+  "inicio": 5.03,
+  "fim": 5.07
+ },
+ {
+  "palavra": "Torre",
+  "inicio": 5.11,
+  "fim": 5.35
+ },
+ {
+  "palavra": "Eiffel.",
+  "inicio": 5.39,
+  "fim": 5.99
+ },
+ {
+  "palavra": "Não",
+  "inicio": 6.07,
+  "fim": 6.15
+ },
+ {
+  "palavra": "é",
+  "inicio": 6.23,
+  "fim": 6.31
+ },
+ {
+  "palavra": "pólvora:",
+  "inicio": 6.363,
+  "fim": 6.95
+ },
+ {
+  "palavra": "são",
+  "inicio": 7.04,
+  "fim": 7.2
+ },
+ {
+  "palavra": "cento",
+  "inicio": 7.28,
+  "fim": 7.56
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.6,
+  "fim": 7.68
+ },
+ {
+  "palavra": "trinta",
+  "inicio": 7.72,
+  "fim": 7.92
+ },
+ {
+  "palavra": "e",
+  "inicio": 8.0,
+  "fim": 8.08
+ },
+ {
+  "palavra": "duas",
+  "inicio": 8.12,
+  "fim": 8.32
+ },
+ {
+  "palavra": "molas,",
+  "inicio": 8.41,
+  "fim": 8.89
+ },
+ {
+  "palavra": "que",
+  "inicio": 8.93,
+  "fim": 8.97
+ },
+ {
+  "palavra": "nem",
+  "inicio": 9.05,
+  "fim": 9.13
+ },
+ {
+  "palavra": "ratoeira.",
+  "inicio": 9.17,
+  "fim": 9.93
+ },
+ {
+  "palavra": "Zero",
+  "inicio": 10.05,
+  "fim": 10.17
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.25,
+  "fim": 10.41
+ },
+ {
+  "palavra": "cento",
+  "inicio": 10.49,
+  "fim": 10.61
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.65,
+  "fim": 10.69
+ },
+ {
+  "palavra": "oitenta",
+  "inicio": 10.73,
+  "fim": 11.13
+ },
+ {
+  "palavra": "em",
+  "inicio": 11.22,
+  "fim": 11.34
+ },
+ {
+  "palavra": "pouco",
+  "inicio": 11.38,
+  "fim": 11.58
+ },
+ {
+  "palavra": "mais",
+  "inicio": 11.66,
+  "fim": 11.9
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.98,
+  "fim": 12.06
+ },
+ {
+  "palavra": "dois",
+  "inicio": 12.14,
+  "fim": 12.3
+ },
+ {
+  "palavra": "segundos.",
+  "inicio": 12.38,
+  "fim": 13.1
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 13.18,
+  "fim": 13.26
+ },
+ {
+  "palavra": "o",
+  "inicio": 13.34,
+  "fim": 13.42
+ },
+ {
+  "palavra": "corpo",
+  "inicio": 13.5,
+  "fim": 13.74
+ },
+ {
+  "palavra": "pesa",
+  "inicio": 13.82,
+  "fim": 14.22
+ },
+ {
+  "palavra": "quatro",
+  "inicio": 14.26,
+  "fim": 14.54
+ },
+ {
+  "palavra": "vezes",
+  "inicio": 14.63,
+  "fim": 14.95
+ },
+ {
+  "palavra": "mais,",
+  "inicio": 15.03,
+  "fim": 15.43
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.47,
+  "fim": 15.51
+ },
+ {
+  "palavra": "nem",
+  "inicio": 15.6,
+  "fim": 15.84
+ },
+ {
+  "palavra": "pode",
+  "inicio": 15.92,
+  "fim": 16.16
+ },
+ {
+  "palavra": "se",
+  "inicio": 16.24,
+  "fim": 16.32
+ },
+ {
+  "palavra": "mexer.",
+  "inicio": 16.4,
+  "fim": 16.88
+ },
+ {
+  "palavra": "Lá",
+  "inicio": 16.92,
+  "fim": 17.0
+ },
+ {
+  "palavra": "em",
+  "inicio": 17.04,
+  "fim": 17.2
+ },
+ {
+  "palavra": "cima",
+  "inicio": 17.28,
+  "fim": 17.44
+ },
+ {
+  "palavra": "eles",
+  "inicio": 17.52,
+  "fim": 17.68
+ },
+ {
+  "palavra": "flutuam,",
+  "inicio": 17.72,
+  "fim": 18.4
+ },
+ {
+  "palavra": "batem",
+  "inicio": 18.49,
+  "fim": 18.69
+ },
+ {
+  "palavra": "as",
+  "inicio": 18.77,
+  "fim": 18.85
+ },
+ {
+  "palavra": "mãos",
+  "inicio": 18.93,
+  "fim": 19.33
+ },
+ {
+  "palavra": "e",
+  "inicio": 19.37,
+  "fim": 19.41
+ },
+ {
+  "palavra": "abrem",
+  "inicio": 19.49,
+  "fim": 19.73
+ },
+ {
+  "palavra": "o",
+  "inicio": 19.77,
+  "fim": 19.81
+ },
+ {
+  "palavra": "paraquedas.",
+  "inicio": 19.9,
+  "fim": 20.767
+ },
+ {
+  "palavra": "E",
+  "inicio": 20.873,
+  "fim": 20.98
+ },
+ {
+  "palavra": "você",
+  "inicio": 21.07,
+  "fim": 21.31
+ },
+ {
+  "palavra": "ia",
+  "inicio": 21.39,
+  "fim": 21.47
+ },
+ {
+  "palavra": "junto?",
+  "inicio": 21.55,
+  "fim": 22.03
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 22.11,
+  "fim": 22.35
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 22.43,
+  "fim": 22.83
+ },
+ {
+  "palavra": "porque",
+  "inicio": 22.92,
+  "fim": 23.44
+ }
+]

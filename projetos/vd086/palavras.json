@@ -1,0 +1,372 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.178
+ },
+ {
+  "palavra": "cara",
+  "inicio": 0.214,
+  "fim": 0.499
+ },
+ {
+  "palavra": "tenta",
+  "inicio": 0.571,
+  "fim": 0.767
+ },
+ {
+  "palavra": "levantar",
+  "inicio": 0.785,
+  "fim": 1.212
+ },
+ {
+  "palavra": "uma",
+  "inicio": 1.319,
+  "fim": 1.426
+ },
+ {
+  "palavra": "vaca",
+  "inicio": 1.507,
+  "fim": 1.792
+ },
+ {
+  "palavra": "no",
+  "inicio": 1.863,
+  "fim": 1.935
+ },
+ {
+  "palavra": "braço.",
+  "inicio": 2.042,
+  "fim": 2.47
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 2.55,
+  "fim": 2.692
+ },
+ {
+  "palavra": "passou",
+  "inicio": 2.764,
+  "fim": 3.12
+ },
+ {
+  "palavra": "dias",
+  "inicio": 3.156,
+  "fim": 3.477
+ },
+ {
+  "palavra": "atolada",
+  "inicio": 3.548,
+  "fim": 3.905
+ },
+ {
+  "palavra": "na",
+  "inicio": 3.941,
+  "fim": 3.976
+ },
+ {
+  "palavra": "lama,",
+  "inicio": 4.048,
+  "fim": 4.404
+ },
+ {
+  "palavra": "com",
+  "inicio": 4.476,
+  "fim": 4.547
+ },
+ {
+  "palavra": "um",
+  "inicio": 4.583,
+  "fim": 4.618
+ },
+ {
+  "palavra": "bezerro",
+  "inicio": 4.689,
+  "fim": 5.117
+ },
+ {
+  "palavra": "esperando.",
+  "inicio": 5.198,
+  "fim": 5.733
+ },
+ {
+  "palavra": "Vaca",
+  "inicio": 5.813,
+  "fim": 6.027
+ },
+ {
+  "palavra": "deitada",
+  "inicio": 6.062,
+  "fim": 6.455
+ },
+ {
+  "palavra": "mais",
+  "inicio": 6.535,
+  "fim": 6.749
+ },
+ {
+  "palavra": "de",
+  "inicio": 6.785,
+  "fim": 6.82
+ },
+ {
+  "palavra": "um",
+  "inicio": 6.856,
+  "fim": 6.892
+ },
+ {
+  "palavra": "dia",
+  "inicio": 6.963,
+  "fim": 7.248
+ },
+ {
+  "palavra": "esmaga",
+  "inicio": 7.328,
+  "fim": 7.756
+ },
+ {
+  "palavra": "a",
+  "inicio": 7.828,
+  "fim": 7.899
+ },
+ {
+  "palavra": "própria",
+  "inicio": 7.97,
+  "fim": 8.256
+ },
+ {
+  "palavra": "perna.",
+  "inicio": 8.327,
+  "fim": 8.898
+ },
+ {
+  "palavra": "É",
+  "inicio": 8.933,
+  "fim": 8.969
+ },
+ {
+  "palavra": "trator",
+  "inicio": 9.005,
+  "fim": 9.326
+ },
+ {
+  "palavra": "de",
+  "inicio": 9.397,
+  "fim": 9.468
+ },
+ {
+  "palavra": "manhã",
+  "inicio": 9.539,
+  "fim": 9.896
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.932,
+  "fim": 9.967
+ },
+ {
+  "palavra": "massagem",
+  "inicio": 10.048,
+  "fim": 10.404
+ },
+ {
+  "palavra": "na",
+  "inicio": 10.476,
+  "fim": 10.547
+ },
+ {
+  "palavra": "pata,",
+  "inicio": 10.618,
+  "fim": 11.046
+ },
+ {
+  "palavra": "melhor",
+  "inicio": 11.153,
+  "fim": 11.403
+ },
+ {
+  "palavra": "que",
+  "inicio": 11.483,
+  "fim": 11.59
+ },
+ {
+  "palavra": "plano",
+  "inicio": 11.626,
+  "fim": 11.804
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.875,
+  "fim": 11.947
+ },
+ {
+  "palavra": "saúde.",
+  "inicio": 12.018,
+  "fim": 12.517
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 12.589,
+  "fim": 12.66
+ },
+ {
+  "palavra": "foram",
+  "inicio": 12.731,
+  "fim": 13.016
+ },
+ {
+  "palavra": "doze",
+  "inicio": 13.088,
+  "fim": 13.302
+ },
+ {
+  "palavra": "dias,",
+  "inicio": 13.382,
+  "fim": 13.881
+ },
+ {
+  "palavra": "e",
+  "inicio": 13.917,
+  "fim": 13.953
+ },
+ {
+  "palavra": "teve",
+  "inicio": 14.024,
+  "fim": 14.167
+ },
+ {
+  "palavra": "veterinário",
+  "inicio": 14.202,
+  "fim": 14.737
+ },
+ {
+  "palavra": "dizendo",
+  "inicio": 14.808,
+  "fim": 15.094
+ },
+ {
+  "palavra": "que",
+  "inicio": 15.165,
+  "fim": 15.236
+ },
+ {
+  "palavra": "era",
+  "inicio": 15.308,
+  "fim": 15.379
+ },
+ {
+  "palavra": "impossível.",
+  "inicio": 15.45,
+  "fim": 16.235
+ },
+ {
+  "palavra": "Naquela",
+  "inicio": 16.306,
+  "fim": 16.592
+ },
+ {
+  "palavra": "noite",
+  "inicio": 16.663,
+  "fim": 17.091
+ },
+ {
+  "palavra": "ela",
+  "inicio": 17.162,
+  "fim": 17.233
+ },
+ {
+  "palavra": "levantou",
+  "inicio": 17.305,
+  "fim": 17.733
+ },
+ {
+  "palavra": "sozinha.",
+  "inicio": 17.813,
+  "fim": 18.384
+ },
+ {
+  "palavra": "Ainda",
+  "inicio": 18.455,
+  "fim": 18.74
+ },
+ {
+  "palavra": "trata",
+  "inicio": 18.776,
+  "fim": 18.954
+ },
+ {
+  "palavra": "a",
+  "inicio": 18.99,
+  "fim": 19.025
+ },
+ {
+  "palavra": "perna,",
+  "inicio": 19.097,
+  "fim": 19.525
+ },
+ {
+  "palavra": "mas",
+  "inicio": 19.596,
+  "fim": 19.739
+ },
+ {
+  "palavra": "já",
+  "inicio": 19.774,
+  "fim": 19.881
+ },
+ {
+  "palavra": "anda.",
+  "inicio": 19.953,
+  "fim": 20.381
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 20.428,
+  "fim": 20.523
+ },
+ {
+  "palavra": "não",
+  "inicio": 20.57,
+  "fim": 20.666
+ },
+ {
+  "palavra": "desiste",
+  "inicio": 20.746,
+  "fim": 21.067
+ },
+ {
+  "palavra": "de",
+  "inicio": 21.138,
+  "fim": 21.21
+ },
+ {
+  "palavra": "bicho",
+  "inicio": 21.245,
+  "fim": 21.495
+ },
+ {
+  "palavra": "é",
+  "inicio": 21.531,
+  "fim": 21.566
+ },
+ {
+  "palavra": "raro,",
+  "inicio": 21.638,
+  "fim": 22.066
+ },
+ {
+  "palavra": "se",
+  "inicio": 22.137,
+  "fim": 22.208
+ },
+ {
+  "palavra": "inscreve,",
+  "inicio": 22.315,
+  "fim": 22.921
+ },
+ {
+  "palavra": "porque",
+  "inicio": 22.993,
+  "fim": 23.492
+ }
+]

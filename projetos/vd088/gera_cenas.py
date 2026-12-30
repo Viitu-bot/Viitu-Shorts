@@ -1,0 +1,42 @@
+"""Mapa de cenas do vd088 (rodar da raiz: python3 projetos/vd088/gera_cenas.py)."""
+import sys; sys.path.insert(0, ".")
+from viitu.cena_real import cena as c, som as s, salvar
+M = "vento_calmo"
+cenas = [
+ c("Esses caras", "gancho.mp4", 0.0, [.68, .3], 1.12, "GANCHO", "susto", "REAL: ele voa deitado de barriga e estoura na água (ÁPICE VISÍVEL: sim)", "AÇÃO: ele esticado no ar caindo na água (centro = ele)", M, _choque="contradicao", legenda_y=1300,
+   sfx_cena=s("water_splash_body", -7, 1.0, "a water splash", "barriga", .72)),
+ c("de propósito", "proposito.mp4", 0.0, [.55, .42], 1.05, "GANCHO", "dor", "REAL: outro despenca do contêiner pendurado e racha a água", "AÇÃO: ele despencando de barriga (centro = ele)", M, _choque="perigo", legenda_y=1300,
+   sfx_cena=s("wave_crest", -10, .7, "a water splash", "propósito.", .72)),
+ c("É campeonato", "campeonato.mp4", 0.05, [.5, .5], 1.05, "INÍCIO", "deboche", "REAL: o competidor faz a pose de arrancada na frente do painel do campeonato", "CLOSE: ele em posição de largada (centro = ele)", M, _choque="contraste", legenda_y=330),
+ c("e o nome", "corre.mp4", 0.0, [.45, .5], 1.05, "INÍCIO", "coragem", "REAL: ele corre na direção da câmera e se joga da plataforma", "AÇÃO: ele correndo para a beirada (centro = ele)", M, _choque="perigo", legenda_y=1300,
+   sfx_cena=s("quick_footsteps", -9, .8, "footsteps running", "nome", .15)),
+ c("mergulho da", "torre.mp4", 0.05, [.5, .5], 1.05, "INÍCIO", "vertigem", "REAL: ele se atira da plataforma e a cidade inteira aparece lá embaixo, olhando", "AÇÃO: ele no ar com a plateia embaixo (centro = ele)", M, _choque="perigo", legenda_y=1300),
+ c("Ganha quem", "ar.mp4", 0.05, [.38, .36], 1.35, "INÍCIO", "suspense", "REAL: ele corre no ar e vai deitando de barriga", "AÇÃO: ele esticado contra o céu (centro = ele)", M, _choque="contradicao", legenda_y=1300),
+ c("esticado no", "estica.mp4", 0.05, [.45, .4], 1.4, "INÍCIO", "agonia", "REAL: braços e pernas abertos, deitado em cima do mar verde", "AÇÃO: ele de braço aberto no ar (centro = ele)", M, _choque="perigo", legenda_y=1300, seta_ang=225, seta_atraso=.2,
+   seta=[[.2, 640, 700, 70], [.5, 610, 800, 70], [.8, 600, 900, 70]],
+   sfx_cena=s("vento_queda_livre", -10, .9, "a gust of wind rushing past", "esticado", .3)),
+ c("O truque", "instante.mp4", 0.05, [.5, .5], 1.2, "INÍCIO", "suspense preso", "REAL: ele desce esticado e só dobra o corpo rente à água", "AÇÃO: ele caindo e fechando no fim (centro = ele)", M, _choque="contraste", legenda_y=1300,
+   sfx_cena=s("water_splash_body", -9, .8, "a water splash", "instante:", 1.55)),
+ c("se fecham", "camarao.mp4", 0.1, [.45, .42], 1.15, "INÍCIO", "riso", "REAL: em câmera lenta, ele se dobra todo na mesma forma de um camarão (ÁPICE VISÍVEL: sim)", "CLOSE: o corpo dobrado no ar (centro = ele)", M, _choque="contradicao", legenda_y=1300,
+   seta_ang=45, seta_atraso=.35, seta=[[.35, 440, 1180, 90], [.7, 440, 1220, 90], [1.0, 450, 1250, 90]]),
+ c("Mas fechou", "cedo.mp4", 0.05, [.5, .42], 1.1, "MEIO", "vacilo", "REAL: ele se encolhe logo na saída e desce fechado até a piscina", "AÇÃO: ele encolhido cedo demais (centro = ele)", M, _choque="contraste", legenda_y=1300,
+   sfx_cena=s("swish_pano", -10, .5, "cloth whipping through the air", "cedo,", .45)),
+ c("Fechou tarde", "tarde.mp4", 0.05, [.55, .42], 1.1, "MEIO", "medo", "REAL: ele chega aberto na água e o estouro sobe", "AÇÃO: ele chegando aberto (centro = ele)", M, _choque="perigo", legenda_y=1300),
+ c("a barriga", "paga.mp4", 0.05, [.45, .58], 1.15, "MEIO", "dor de verdade", "REAL: visto de cima, a cratera branca na água e ele vermelho no meio", "CLOSE: ele boiando no meio da espuma (centro = ele)", M, _choque="contradicao", legenda_y=330,
+   sfx_cena=s("water_splash_body", -6, 1.0, "a water splash", "barriga", .12)),
+ c("E já", "alto.mp4", 0.05, [.5, .38], 1.15, "MEIO", "absurdo", "REAL: a plataforma presa no alto e ele se jogando de braço aberto", "AÇÃO: ele saltando da plataforma no céu (centro = ele)", M, _choque="contradicao", legenda_y=1300,
+   sfx_cena=s("queda_vento", -10, 1.0, "a fast whoosh", "maluco", .5)),
+ c("de quarenta", "metros.mp4", 0.05, [.5, .42], 1.1, "MEIO", "vertigem total", "REAL: a queda vista de cima até ele virar um pontinho branco na água", "POV: ele caindo longe até a água (centro = ele)", M, _choque="perigo", legenda_y=1300,
+   sfx_cena=s("wave_crest", -10, .7, "a water splash", "metros.", 1.72)),
+ c("Quem já", "quem.mp4", 0.08, [.5, .45], 1.05, "CTA", "coragem boba", "REAL: o de regata corre de roupa e tudo para a beirada", "AÇÃO: ele correndo para pular (centro = ele)", M, _choque="contraste", legenda_y=1300),
+ c("e falou", "doeu.mp4", 0.05, [.38, .55], 1.3, "CTA", "riso preso", "REAL: ele sai da espuma fingindo que está tudo bem, com a plateia toda olhando", "CLOSE: ele levantando a cabeça na água (centro = ele)", M, _choque="contradicao", legenda_y=330),
+ c("é campeão", "campeao.mp4", 0.03, [.4, .45], 1.15, "CTA", "orgulho", "REAL: em cima da torre, ele ri e bate palma para si mesmo", "CLOSE: ele rindo e batendo palma (centro = ele)", M, _choque="contraste", legenda_y=1300),
+ c("se inscreve", "volta.mp4", 0.05, [.6, .35], 1.05, "FINAL", "expectativa", "REAL: ele salta da torre preta; emenda no gancho, que já é ele no ar", "AÇÃO: ele saltando da torre (centro = ele)", M, _choque="perigo", legenda_y=1300),
+]
+salvar("vd088", cenas, link="https://www.tiktok.com/@dodsdivingleague/video/7692012812595531010", views=7200000,
+ musica="animado_humor/aventura_feliz_tinyworlds.mp3", cta_em="falou", cta_tipo="elogio", anterior="vd087", impacto="Mas fechou",
+ destaques=["barriga", "propósito.", "campeonato,", "morte.", "esticado", "camarão.", "cedo,", "tarde,", "paga.", "quarenta", "barrigada", "campeão,"],
+ sujeito="os competidores do campeonato mundial de døds (@dodsdivingleague)", fonte="vídeos do TikTok da própria liga (crédito na descrição)",
+ creditos="Imagens (TikTok): @dodsdivingleague. Música: MUSICA. Sons: ElevenLabs.",
+ revisao="revisor de português (Gemini) 30/12: 0 graves; 'se fecham' trocado", manter=["water_splash@1", "quick_footsteps@4", "water_splash@8", "water_splash@12", "wave_crest@14"],
+ musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas fechou", "Quem já"])

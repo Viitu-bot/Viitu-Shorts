@@ -1,0 +1,56 @@
+{
+ "projeto": "vd086",
+ "aberta_em": "2026-12-30",
+ "respostas": {
+  "gente": {
+   "nota": 2,
+   "porque": "o dono do rancho e a vaca dele aparecem em todas as cenas"
+  },
+  "resposta_tarde": {
+   "nota": 2,
+   "porque": "se ela levanta ou não só se sabe aos 17 s de 23,5 (73%)"
+  },
+  "rever": {
+   "nota": 2,
+   "porque": "a vaca em pé no escuro passa rápido e o fim volta para ele tentando erguer a vaca"
+  },
+  "cena1": {
+   "nota": 2,
+   "porque": "um homem agarrado numa vaca, fazendo força para erguer: entende sem som"
+  },
+  "imagem_prova": {
+   "nota": 2,
+   "porque": "18 de 18 cenas mostram o que a voz diz"
+  },
+  "duracao": {
+   "nota": 1,
+   "porque": "23 segundos",
+   "auto": true
+  },
+  "cenas3d": {
+   "nota": 2,
+   "porque": "0% das cenas em 3D",
+   "auto": true
+  },
+  "generico": {
+   "nota": 2,
+   "porque": "0 de 18 cenas são banco comum, sem contraste, contradição ou símbolo",
+   "auto": true
+  },
+  "estetica": {
+   "nota": 2,
+   "porque": "exagero limpo ligado",
+   "auto": true
+  },
+  "mandar": {
+   "nota": 2,
+   "porque": "frase de boteco: sim · quem recebe: sim",
+   "auto": true
+  },
+  "som": {
+   "nota": 0,
+   "porque": "nota de som 8.0",
+   "auto": true
+  }
+ }
+}

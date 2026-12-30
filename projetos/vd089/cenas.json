@@ -1,0 +1,778 @@
+{
+ "formato": "cena_real",
+ "fonte_viral": {
+  "link": "https://www.tiktok.com/@stihltimbersports/video/7541787316877102358",
+  "views": 12100000
+ },
+ "impacto_em": [
+  "Mas olha"
+ ],
+ "destaques": [
+  "moto",
+  "cavalos",
+  "trinta",
+  "inteiras.",
+  "incompleta",
+  "duzentos",
+  "segundos",
+  "pedaços.",
+  "perícia:",
+  "quebra-cabeça.",
+  "valeu?",
+  "coragem"
+ ],
+ "musica": "jogo_antigo/acao/ultrastorm_kevin_macleod.mp3",
+ "cta": {
+  "em": "coragem",
+  "texto": "💬 COMENTA"
+ },
+ "cta_tipo": "pergunta",
+ "video_anterior": "vd088",
+ "sujeito": {
+  "nome": "Matt Slingerland e os outros serradores do campeonato (@stihltimbersports)",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos do TikTok do próprio campeonato (crédito na descrição)",
+ "bruto_livre": [
+  "gancho.mp4",
+  "motor.mp4",
+  "cavalos.mp4",
+  "quilos.mp4",
+  "serra.mp4",
+  "fatias.mp4",
+  "quebrada.mp4",
+  "corrente.mp4",
+  "duzentos.mp4",
+  "segundos.mp4",
+  "chao.mp4",
+  "ultima.mp4",
+  "pedacos.mp4",
+  "pericia.mp4",
+  "juiz.mp4",
+  "monta.mp4",
+  "valeu.mp4",
+  "voce.mp4",
+  "encara.mp4",
+  "volta.mp4"
+ ],
+ "sem_3d": "formato cena_real (repaginada, dono 29/12): só imagem real",
+ "revisao_pt_ok": "revisor de português (Gemini) 30/12: 0 graves",
+ "creditos_descricao": "Imagens (TikTok): @stihltimbersports. Apoio (Pexels): Melike. Música: MUSICA. Sons: ElevenLabs.",
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"
+ },
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [],
+ "som_v2": {
+  "musica_alvo_db": -13,
+  "musica_grave_db": -9,
+  "whoosh_em": [
+   "Mas olha",
+   "E você"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "serra_motor@1",
+   "motorcycle@2",
+   "axe_chops@7",
+   "serra_motor@9",
+   "batida_seca@11"
+  ],
+  "sfx_3d": [],
+  "sfx_db": 1,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ },
+ "cenas": [
+  {
+   "em": "Esse cara",
+   "clipe": "gancho.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: ele atravessa a tora com a motosserra e a serragem explode em volta (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: ele cortando a tora (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/serra_motor_lamina.mp3",
+     "db": -10,
+     "dur": 1.0,
+     "desc": "a chainsaw cutting wood",
+     "em": "serra",
+     "no_clipe": 0.55
+    }
+   ]
+  },
+  {
+   "em": "motor de",
+   "clipe": "motor.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.6,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "mentira!",
+   "_funcao": "REAL: de perto, é um motor de moto inteiro na mão dele, com escapamento e tudo",
+   "_enquadramento": "CLOSE: a mão segurando o motor (centro = o motor)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3",
+     "db": -10,
+     "dur": 1.2,
+     "desc": "a motorcycle engine",
+     "em": "moto",
+     "no_clipe": 0.5
+    }
+   ]
+  },
+  {
+   "em": "Oitenta cavalos",
+   "clipe": "cavalos.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "potência",
+   "_funcao": "REAL: a serragem voa na cara dele como se fosse granizo",
+   "_enquadramento": "AÇÃO: ele no meio da serragem (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300
+  },
+  {
+   "em": "e trinta",
+   "clipe": "quilos.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "esforço",
+   "_funcao": "REAL: ele levanta o bicho até o alto da tora e desce cortando",
+   "_enquadramento": "AÇÃO: ele erguendo a motosserra (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/serra_motor_lamina.mp3",
+     "db": -12,
+     "dur": 0.8,
+     "desc": "a chainsaw cutting wood",
+     "em": "trinta",
+     "no_clipe": 0.35
+    }
+   ]
+  },
+  {
+   "em": "pra tirar",
+   "clipe": "serra.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "pressa",
+   "_funcao": "REAL: ele entra de cima para baixo e a primeira fatia já está caindo",
+   "_enquadramento": "AÇÃO: o corte entrando na tora (centro = a lâmina)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300
+  },
+  {
+   "em": "fatias inteiras",
+   "clipe": "fatias.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.42,
+    0.55
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "satisfação",
+   "_funcao": "REAL: em câmera lenta, a fatia sai inteira e quica no chão",
+   "_enquadramento": "AÇÃO: a fatia caindo (centro = a fatia)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 330,
+   "seta_ang": 135,
+   "seta_atraso": 0.2,
+   "seta": [
+    [
+     0.2,
+     560,
+     1050,
+     80
+    ],
+    [
+     0.6,
+     560,
+     1250,
+     80
+    ],
+    [
+     1.0,
+     560,
+     1300,
+     80
+    ]
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+     "db": -10,
+     "dur": 0.6,
+     "desc": "a knock on wood",
+     "em": "inteiras.",
+     "no_clipe": 0.85
+    }
+   ]
+  },
+  {
+   "em": "Fatia incompleta",
+   "clipe": "quebrada.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "azar",
+   "_funcao": "REAL: a fatia racha no meio e as metades rolam no chão",
+   "_enquadramento": "AÇÃO: as metades caindo (centro = a fatia quebrada)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_axe_chops_and_splits_a_wood_log.mp3",
+     "db": -9,
+     "dur": 0.8,
+     "desc": "wood splitting",
+     "em": "Fatia",
+     "no_clipe": 0.2
+    }
+   ]
+  },
+  {
+   "em": "A corrente",
+   "clipe": "corrente.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "alerta",
+   "_funcao": "REAL: a lâmina rodando solta no ar antes de encostar na madeira",
+   "_enquadramento": "CLOSE: a lâmina e o motor (centro = a lâmina)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300
+  },
+  {
+   "em": "duzentos por",
+   "clipe": "duzentos.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.45,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "velocidade",
+   "_funcao": "REAL: a corrente some de tão rápida e entra na tora",
+   "_enquadramento": "CLOSE: a lâmina entrando (centro = o corte)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/serra_motor_lamina.mp3",
+     "db": -10,
+     "dur": 1.0,
+     "desc": "a chainsaw cutting wood",
+     "em": "duzentos",
+     "no_clipe": 0.4
+    }
+   ]
+  },
+  {
+   "em": "e em",
+   "clipe": "segundos.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.42,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "espanto",
+   "_funcao": "REAL: o cronômetro no telão para em 6,27",
+   "_enquadramento": "AÇÃO: ele termina e o relógio trava (centro = o relógio)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1300,
+   "seta_ang": 225,
+   "seta_atraso": 0.35,
+   "seta": [
+    [
+     0.35,
+     330,
+     250,
+     70
+    ],
+    [
+     0.8,
+     330,
+     250,
+     70
+    ],
+    [
+     1.2,
+     330,
+     250,
+     70
+    ]
+   ]
+  },
+  {
+   "em": "Mas olha",
+   "clipe": "chao.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.45,
+    0.72
+   ],
+   "zoom": [
+    1.25,
+    1.38
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "tensão",
+   "_funcao": "REAL: a fatia do cara do começo cai e rola no chão",
+   "_enquadramento": "AÇÃO: a fatia caindo no pé dele (centro = a fatia)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+     "db": -9,
+     "dur": 0.6,
+     "desc": "a knock on wood",
+     "em": "chão:",
+     "no_clipe": 0.3
+    }
+   ]
+  },
+  {
+   "em": "a última",
+   "clipe": "ultima.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.42,
+    0.45
+   ],
+   "zoom": [
+    1.15,
+    1.28
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "preocupação",
+   "_funcao": "REAL: ele para com a motosserra na mão e fica olhando para baixo",
+   "_enquadramento": "AÇÃO: ele olhando a fatia (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 1300
+  },
+  {
+   "em": "em pedaços",
+   "clipe": "pedacos.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.42,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "aperto",
+   "_funcao": "REAL: a mão do juiz pega um pedaço da fatia que quebrou",
+   "_enquadramento": "CLOSE: a mão e o pedaço no chão (centro = o pedaço)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_axe_chops_and_splits_a_wood_log.mp3",
+     "db": -11,
+     "dur": 0.7,
+     "desc": "wood splitting",
+     "em": "pedaços.",
+     "no_clipe": 0.12
+    }
+   ]
+  },
+  {
+   "em": "Aí vem",
+   "clipe": "pericia.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "suspense",
+   "_funcao": "REAL: o juiz de chapéu encara sem mexer um músculo",
+   "_enquadramento": "CLOSE: a cara séria do juiz (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "suave_ok": "conferido em tamanho cheio 30/12: rosto e camisa nítidos; a nota cai pelo fundo preto liso",
+   "legenda_y": 1300
+  },
+  {
+   "em": "o juiz",
+   "clipe": "juiz.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "riso",
+   "_funcao": "REAL: dois juízes de joelho no chão, mexendo nos pedaços da fatia",
+   "_enquadramento": "AÇÃO: os dois juízes ajoelhados (centro = os dois)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1300
+  },
+  {
+   "em": "e monta",
+   "clipe": "monta.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "capricho",
+   "_funcao": "REAL: ele encaixa o pedaço e a fatia fica redonda de novo (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "CLOSE: a mão encaixando a madeira (centro = a fatia)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 330,
+   "seta_ang": 45,
+   "seta_atraso": 0.25,
+   "seta": [
+    [
+     0.25,
+     430,
+     1330,
+     70
+    ],
+    [
+     0.6,
+     400,
+     1330,
+     70
+    ],
+    [
+     0.85,
+     380,
+     1330,
+     70
+    ]
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/batida_seca_madeira.mp3",
+     "db": -13,
+     "dur": 0.5,
+     "desc": "a knock on wood",
+     "em": "fatia",
+     "no_clipe": 0.4
+    }
+   ]
+  },
+  {
+   "em": "que nem",
+   "clipe": "quebracabeca.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "deboche",
+   "_funcao": "APOIO: a mão encaixando a última peça do quebra-cabeça, a comparação de boteco",
+   "_enquadramento": "CLOSE: a peça entrando (centro = a peça)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": false,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "simbolo",
+   "legenda_y": 1300
+  },
+  {
+   "em": "E não",
+   "clipe": "valeu.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.55,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "alívio",
+   "_funcao": "REAL: o juiz faz joinha: valeu",
+   "_enquadramento": "CLOSE: o polegar do juiz (centro = o polegar)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "suave_ok": "conferido em tamanho cheio 30/12: rosto e camisa nítidos; a nota cai pelo fundo preto liso",
+   "legenda_y": 1300
+  },
+  {
+   "em": "E você",
+   "clipe": "voce.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "CTA",
+   "_sensacao": "vitória",
+   "_funcao": "REAL: ele grita e comemora",
+   "_enquadramento": "CLOSE: a cara dele gritando (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "suave_ok": "conferido em tamanho cheio 30/12: rosto e camisa nítidos; a nota cai pelo fundo preto liso",
+   "legenda_y": 1300
+  },
+  {
+   "em": "coragem de",
+   "clipe": "encara.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "CTA",
+   "_sensacao": "medo engraçado",
+   "_funcao": "REAL: o grandão encarando com a motosserra ligada na mão",
+   "_enquadramento": "CLOSE: a cara dele e o motor (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3",
+     "db": -11,
+     "dur": 1.0,
+     "desc": "a motorcycle engine",
+     "em": "dizer",
+     "no_clipe": 0.4
+    }
+   ]
+  },
+  {
+   "em": "Comenta aí",
+   "clipe": "volta.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: ele sobe a motosserra e encosta na tora; emenda no gancho, que é o corte",
+   "_enquadramento": "AÇÃO: ele começando o corte (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/serra_motor_lamina.mp3",
+     "db": -12,
+     "dur": 0.8,
+     "desc": "a chainsaw cutting wood",
+     "em": "aí,",
+     "no_clipe": 0.45
+    }
+   ]
+  }
+ ]
+}

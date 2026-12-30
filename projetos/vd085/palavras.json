@@ -1,0 +1,357 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0.0,
+  "fim": 0.183
+ },
+ {
+  "palavra": "cara",
+  "inicio": 0.219,
+  "fim": 0.463
+ },
+ {
+  "palavra": "dá",
+  "inicio": 0.512,
+  "fim": 0.621
+ },
+ {
+  "palavra": "mortal",
+  "inicio": 0.658,
+  "fim": 1.082
+ },
+ {
+  "palavra": "de",
+  "inicio": 1.169,
+  "fim": 1.224
+ },
+ {
+  "palavra": "cadeira",
+  "inicio": 1.243,
+  "fim": 1.51
+ },
+ {
+  "palavra": "de",
+  "inicio": 1.535,
+  "fim": 1.645
+ },
+ {
+  "palavra": "rodas.",
+  "inicio": 1.681,
+  "fim": 2.302
+ },
+ {
+  "palavra": "A",
+  "inicio": 2.385,
+  "fim": 2.421
+ },
+ {
+  "palavra": "rampa",
+  "inicio": 2.458,
+  "fim": 2.75
+ },
+ {
+  "palavra": "tem",
+  "inicio": 2.832,
+  "fim": 2.942
+ },
+ {
+  "palavra": "quinze",
+  "inicio": 3.015,
+  "fim": 3.234
+ },
+ {
+  "palavra": "metros,",
+  "inicio": 3.307,
+  "fim": 3.819
+ },
+ {
+  "palavra": "altura",
+  "inicio": 3.901,
+  "fim": 4.084
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.157,
+  "fim": 4.303
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 4.376,
+  "fim": 4.596
+ },
+ {
+  "palavra": "andares.",
+  "inicio": 4.669,
+  "fim": 5.18
+ },
+ {
+  "palavra": "Cadeira",
+  "inicio": 5.253,
+  "fim": 5.546
+ },
+ {
+  "palavra": "comum",
+  "inicio": 5.619,
+  "fim": 5.911
+ },
+ {
+  "palavra": "não",
+  "inicio": 5.96,
+  "fim": 6.057
+ },
+ {
+  "palavra": "aguenta:",
+  "inicio": 6.131,
+  "fim": 6.642
+ },
+ {
+  "palavra": "a",
+  "inicio": 6.679,
+  "fim": 6.715
+ },
+ {
+  "palavra": "primeira",
+  "inicio": 6.788,
+  "fim": 7.154
+ },
+ {
+  "palavra": "dele",
+  "inicio": 7.227,
+  "fim": 7.373
+ },
+ {
+  "palavra": "durou",
+  "inicio": 7.446,
+  "fim": 7.739
+ },
+ {
+  "palavra": "nove",
+  "inicio": 7.812,
+  "fim": 8.104
+ },
+ {
+  "palavra": "meses.",
+  "inicio": 8.186,
+  "fim": 8.734
+ },
+ {
+  "palavra": "O",
+  "inicio": 8.844,
+  "fim": 8.917
+ },
+ {
+  "palavra": "truque",
+  "inicio": 8.99,
+  "fim": 9.283
+ },
+ {
+  "palavra": "tá",
+  "inicio": 9.319,
+  "fim": 9.356
+ },
+ {
+  "palavra": "embaixo:",
+  "inicio": 9.429,
+  "fim": 10.014
+ },
+ {
+  "palavra": "amortecedor",
+  "inicio": 10.087,
+  "fim": 10.671
+ },
+ {
+  "palavra": "nas",
+  "inicio": 10.781,
+  "fim": 10.891
+ },
+ {
+  "palavra": "quatro",
+  "inicio": 10.964,
+  "fim": 11.256
+ },
+ {
+  "palavra": "rodas,",
+  "inicio": 11.366,
+  "fim": 11.768
+ },
+ {
+  "palavra": "que",
+  "inicio": 11.804,
+  "fim": 11.841
+ },
+ {
+  "palavra": "nem",
+  "inicio": 11.877,
+  "fim": 11.987
+ },
+ {
+  "palavra": "moto.",
+  "inicio": 12.024,
+  "fim": 12.499
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 12.608,
+  "fim": 12.718
+ },
+ {
+  "palavra": "mola",
+  "inicio": 12.791,
+  "fim": 13.083
+ },
+ {
+  "palavra": "não",
+  "inicio": 13.166,
+  "fim": 13.312
+ },
+ {
+  "palavra": "ensina",
+  "inicio": 13.385,
+  "fim": 13.677
+ },
+ {
+  "palavra": "mortal:",
+  "inicio": 13.714,
+  "fim": 14.262
+ },
+ {
+  "palavra": "primeiro",
+  "inicio": 14.344,
+  "fim": 14.564
+ },
+ {
+  "palavra": "ele",
+  "inicio": 14.637,
+  "fim": 14.71
+ },
+ {
+  "palavra": "erra",
+  "inicio": 14.792,
+  "fim": 14.938
+ },
+ {
+  "palavra": "tudo",
+  "inicio": 15.011,
+  "fim": 15.231
+ },
+ {
+  "palavra": "na",
+  "inicio": 15.267,
+  "fim": 15.304
+ },
+ {
+  "palavra": "espuma.",
+  "inicio": 15.386,
+  "fim": 15.934
+ },
+ {
+  "palavra": "E",
+  "inicio": 15.971,
+  "fim": 16.007
+ },
+ {
+  "palavra": "quando",
+  "inicio": 16.044,
+  "fim": 16.226
+ },
+ {
+  "palavra": "o",
+  "inicio": 16.275,
+  "fim": 16.324
+ },
+ {
+  "palavra": "tombo",
+  "inicio": 16.373,
+  "fim": 16.592
+ },
+ {
+  "palavra": "é",
+  "inicio": 16.628,
+  "fim": 16.665
+ },
+ {
+  "palavra": "de",
+  "inicio": 16.701,
+  "fim": 16.738
+ },
+ {
+  "palavra": "verdade,",
+  "inicio": 16.811,
+  "fim": 17.396
+ },
+ {
+  "palavra": "ele",
+  "inicio": 17.469,
+  "fim": 17.542
+ },
+ {
+  "palavra": "levanta",
+  "inicio": 17.615,
+  "fim": 17.981
+ },
+ {
+  "palavra": "o",
+  "inicio": 18.054,
+  "fim": 18.09
+ },
+ {
+  "palavra": "braço",
+  "inicio": 18.127,
+  "fim": 18.492
+ },
+ {
+  "palavra": "e",
+  "inicio": 18.574,
+  "fim": 18.648
+ },
+ {
+  "palavra": "volta.",
+  "inicio": 18.73,
+  "fim": 19.315
+ },
+ {
+  "palavra": "E",
+  "inicio": 19.339,
+  "fim": 19.363
+ },
+ {
+  "palavra": "você",
+  "inicio": 19.388,
+  "fim": 19.68
+ },
+ {
+  "palavra": "descia",
+  "inicio": 19.762,
+  "fim": 20.201
+ },
+ {
+  "palavra": "essa",
+  "inicio": 20.274,
+  "fim": 20.493
+ },
+ {
+  "palavra": "de",
+  "inicio": 20.53,
+  "fim": 20.566
+ },
+ {
+  "palavra": "bicicleta?",
+  "inicio": 20.639,
+  "fim": 21.297
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 21.37,
+  "fim": 21.589
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 21.663,
+  "fim": 21.955
+ },
+ {
+  "palavra": "porque",
+  "inicio": 22.028,
+  "fim": 22.54
+ }
+]

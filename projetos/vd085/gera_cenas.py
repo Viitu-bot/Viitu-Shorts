@@ -1,0 +1,37 @@
+"""Mapa de cenas do vd085 (rodar da raiz: python3 -m projetos.vd085.gera_cenas ou python3 projetos/vd085/gera_cenas.py)."""
+import sys; sys.path.insert(0, ".")
+from viitu.cena_real import cena as c, som as s, salvar
+cenas = [
+ c("Esse cara", "ceu.mp4", 0.35, [.40, .32], 1.35, "GANCHO", "espanto", "REAL: ele no meio do giro, de cabeça para baixo na cadeira, acima do estádio (ÁPICE VISÍVEL: sim)", "AÇÃO: a cadeira de cabeça para baixo no céu (centro = ele)", _choque="contradicao", legenda_y=1200,
+   sfx_cena=s("queda_vento", -10, 1.0, "a fast whoosh", "cara", .55)),
+ c("de cadeira", "mortal.mp4", 0.05, [.62, .32], 1.2, "GANCHO", "mentira!", "REAL: outro mortal, bem perto da câmera, e a cadeira cai de pé", "CLOSE: a cadeira virada passando perto (centro = a cadeira)", _choque="contradicao", legenda_y=1200,
+   sfx_cena=s("strong_gust", -9, 1.0, "wind blowing", "rodas.", .5)),
+ c("A rampa", "rampa.mp4", 0.1, [.6, .4], 1.0, "INÍCIO", "vertigem", "REAL: a rampa inteira dentro do estádio e ele descendo, pequenininho", "AÇÃO: ele despencando pela rampa inteira (centro = ele e a rampa)", _choque="contraste", legenda_y=1200),
+ c("altura de", "cinco.mp4", 0.0, [.35, .3], 1.08, "INÍCIO", "escala", "REAL: ele desce ao lado da escada de andaimes da rampa", "AÇÃO: ele despencando pela rampa (centro = ele na rampa)", legenda_y=1200),
+ c("Cadeira comum", "prata.mp4", 0.05, [.5, .45], 1.1, "INÍCIO", "ameaça", "REAL: ele chega acelerado na cadeira prateada, de frente para a câmera", "AÇÃO: ele vindo de frente (centro = ele)", _choque="perigo", legenda_y=1200),
+ c("a primeira", "quebra.mp4", 0.1, [.5, .62], 1.45, "INÍCIO", "aflição", "REAL: a cadeira cai de lado na pista e ele se arrasta com ela", "AÇÃO: o tombo de lado (centro = a cadeira)", _choque="perigo", legenda_y=330,
+   sfx_cena=s("tombo_asfalto", -8, .9, "a thud", "durou", .9)),
+ c("O truque", "embaixo.mp4", 0.0, [.5, .62], 1.0, "INÍCIO", "descoberta", "REAL: a cadeira verde de perto, na beirada da rampa (ÁPICE VISÍVEL: sim)", "CLOSE: a armação e as rodas (centro = embaixo dele)", _choque="contraste", legenda_y=330, seta_ang=225, seta_atraso=.25,
+   seta=[[.25, 470, 1490, 90], [.4, 400, 1490, 90], [.55, 380, 1450, 90], [.7, 420, 1420, 90], [.85, 480, 1400, 90]]),
+ c("amortecedor nas", "pouso.mp4", 0.1, [.45, .42], 1.15, "INÍCIO", "alívio", "REAL: a cadeira termina o giro e bate as quatro rodas na pista", "AÇÃO: a cadeira pousando (centro = ele)", legenda_y=1200,
+   sfx_cena=s("baque_capim", -7, .8, "a thud", "nas", .65)),
+ c("que nem", "moto.mp4", 0.05, [.5, .45], 1.0, "INÍCIO", "riso", "APOIO: a moto de trilha pousando do salto, a comparação de boteco", "AÇÃO: a moto no ar (centro = a moto)", _sujeito=False, _choque="contraste",
+   sfx_cena=s("motorcycle_engine", -12, .8, "a motorcycle engine", "moto.", .3)),
+ c("Mas mola", "perto.mp4", 0.0, [.5, .42], 1.05, "MEIO", "tensão", "REAL: o giro inteiro ao lado do poste do estádio, até a cadeira crescer na tela", "AÇÃO: ele girando no ar (centro = ele)", _choque="perigo", legenda_y=1300),
+ c("primeiro ele", "espuma.mp4", 0.0, [.55, .4], 1.1, "MEIO", "susto", "REAL: ele despenca do looping de ponta-cabeça e os amigos jogam os colchões de espuma", "AÇÃO: ele caindo, espuma voando (centro = ele)", _choque="perigo", legenda_y=1300),
+ c("E quando", "tombo.mp4", 0.0, [.5, .6], 1.08, "MEIO", "aflição", "REAL: a queda de verdade, na rampa gigante de concreto", "AÇÃO: ele caindo de cabeça na rampa (centro = ele)", _choque="perigo", legenda_y=330,
+   sfx_cena=s("cadeira_metal_porta", -8, .8, "metal clanging", "tombo", 1.15)),
+ c("ele levanta", "braco.mp4", 0.25, [.6, .55], 1.05, "MEIO", "alívio", "REAL: ele passa pela câmera com o braço para cima", "CLOSE: ele com o braço erguido (centro = ele)", _choque="contradicao", legenda_y=330,
+   sfx_cena=s("swish_pano", -14, .5, "cloth whipping through the air", "levanta", .3)),
+ c("e volta", "volta.mp4", 0.2, [.5, .42], 1.1, "MEIO", "vitória", "REAL: na mesma rampa, agora ele passa voando com a mão para o alto na frente da plateia", "AÇÃO: ele no ar, de braço erguido (centro = ele)", _choque="contradicao", legenda_y=1300),
+ c("E você", "desce.mp4", 0.0, [.5, .5], 1.0, "CTA", "frio na barriga", "REAL: a rampa vista lá de cima, como se fosse você descendo", "AÇÃO: ele descendo, visto de cima (centro = ele)", _choque="perigo", legenda_y=330,
+   sfx_cena=s("vento_queda_livre", -10, 1.2, "a gust of wind rushing past", "bicicleta?", 1.3)),
+ c("Comenta aí", "sobe.mp4", 0.2, [.35, .45], 1.1, "FINAL", "expectativa", "REAL: ele embala na pista e sai voando da rampa; emenda no gancho, que já está no ar", "AÇÃO: ele decolando da rampa (centro = ele)", _choque="perigo", legenda_y=1300),
+]
+salvar("vd085", cenas, link="https://www.tiktok.com/@nitrocircus/video/7701013876627803423", views=19500000,
+ musica="acao/derrote_o_mal_hydrogene.mp3", cta_em="descia", cta_tipo="pergunta", anterior="vd084", impacto="Mas mola",
+ destaques=["mortal", "cadeira", "quinze", "andares.", "meses.", "truque", "amortecedor", "espuma.", "tombo", "bicicleta?"],
+ sujeito="Aaron Wheelz Fotheringham, cadeirante do circo de manobras (@nitrocircus)", fonte="vídeos do TikTok do circo em que ele se apresenta (crédito na descrição)",
+ creditos="Imagens (TikTok): @nitrocircus. Apoio (Pexels): Harvey Tan Villarino. Música: MUSICA. Sons: ElevenLabs.",
+ revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["queda_vento@1", "tombo_asfalto@6", "baque_capim@8", "cadeira_metal@12", "vento_queda@15"],
+ musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas mola", "E você"], apoio=("moto.mp4",))

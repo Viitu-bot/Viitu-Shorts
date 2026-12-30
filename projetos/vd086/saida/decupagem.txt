@@ -1,0 +1,31 @@
+# Decupagem vd086 — formato cena_real — música jogo_antigo/emocional/arcadia_kevin_macleod.mp3
+1. 0.0-1.3s [GANCHO] "Esse cara" — segura.mp4 @0.05s — REAL: ele agarra a vaca pela barriga e puxa para cima com o corpo todo (ÁPICE VISÍVEL: sim) — sons: ['baque_capim.mp3 @0.5s']
+2. 1.3-2.5s [GANCHO] "uma vaca" — empurra.mp4 @0.1s — REAL: ele empurra, e ela fica de joelhos sem conseguir subir — sons: ['gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 @0.5s']
+3. 2.5-4.5s [INÍCIO] "Ela passou" — lama.mp4 @0.05s — REAL: a vaca atolada até o pescoço na lama, a foto do dia em que ela foi achada — sons: ['pneu_lama.mp3 @0.9s']
+4. 4.5-5.8s [INÍCIO] "com um" — bezerro.mp4 @0.0s — REAL: o bezerro dela, que está sendo cuidado pela irmã da vaca — sons: []
+5. 5.8-7.3s [INÍCIO] "Vaca deitada" — deitada.mp4 @0.05s — REAL: ela deitada de lado, sem força, e ele chegando para ajudar — sons: []
+6. 7.3-8.9s [INÍCIO] "esmaga a" — perna.mp4 @0.1s — REAL: a pata de trás dobrada, arrastando no chão (ÁPICE VISÍVEL: sim) — sons: []
+7. 8.9-9.9s [INÍCIO] "É trator" — trator.mp4 @0.0s — REAL: o trator levanta a vaca pendurada numa cinta — sons: ['carro_marcha_lenta.mp3 @0.3s']
+8. 9.9-11.2s [INÍCIO] "e massagem" — massagem.mp4 @0.0s — REAL: ele passa o massageador de academia na perna dela — sons: ['motor_vibracao.mp3 @0.4s']
+9. 11.2-12.6s [INÍCIO] "melhor que" — plano.mp4 @0.1s — REAL: ela em pé na cinta, de frente, com duas pessoas cuidando das patas ao mesmo tempo — sons: []
+10. 12.6-13.9s [MEIO] "Mas foram" — doze.mp4 @0.1s — REAL: já é noite e ela continua pendurada, sem firmar a pata — sons: []
+11. 13.9-15.2s [MEIO] "e teve" — caiu.mp4 @0.05s — REAL: ela desaba de novo no pasto e ele fica do lado — sons: ['baque_capim.mp3 @0.55s']
+12. 15.2-16.3s [MEIO] "que era" — triste.mp4 @0.05s — REAL: ele ajoelhado, com a mão nas costas dela, os dois parados — sons: []
+13. 16.3-17.2s [MEIO] "Naquela noite" — lanterna.mp4 @0.05s — REAL: de madrugada, ele de lanterna na cabeça, abraçado nela — sons: []
+14. 17.2-18.5s [MEIO] "ela levantou" — levantou.mp4 @0.05s — REAL: a primeira vez que ela ficou em pé sozinha, filmada na hora (ÁPICE VISÍVEL: sim) — sons: ['baque_capim.mp3 @0.5s']
+15. 18.5-19.6s [MEIO] "Ainda trata" — manha.mp4 @0.0s — REAL: na manhã seguinte, em pé de novo no sol — sons: []
+16. 19.6-20.4s [MEIO] "mas já" — anda.mp4 @0.1s — REAL: no dia 40, ela anda sozinha pelo portão — sons: ['gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 @0.4s']
+17. 20.4-22.1s [CTA] "Quem não" — carinho.mp4 @0.1s — REAL: ele de madrugada fazendo carinho na cabeça dela — sons: []
+18. 22.1-23.5s [FINAL] "se inscreve" — volta.mp4 @0.1s — REAL: ele de novo tentando erguer a vaca de joelhos; emenda no gancho — sons: ['gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 @0.5s']
+
+## OUVIDO (earshot)
+✅ cena 1: baque_capim.mp3 — pedido "a thud" → strong (z 3.2)
+✅ cena 2: gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 — pedido "footsteps on dirt" → strong (z 3.9)
+✅ cena 3: pneu_lama.mp3 — pedido "a squishy wet squelch" → strong (z 3.4)
+✅ cena 7: carro_marcha_lenta.mp3 — pedido "an engine idling" → strong (z 3.5)
+✅ cena 8: motor_vibracao.mp3 — pedido "vibration buzzing" → strong (z 4.5)
+✅ cena 11: baque_capim.mp3 — pedido "a thud" → strong (z 3.2)
+✅ cena 14: baque_capim.mp3 — pedido "a thud" → strong (z 3.2)
+✅ cena 16: gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 — pedido "footsteps on dirt" → strong (z 3.9)
+✅ cena 18: gen_hiking_boots_footsteps_on_dirt_forest_trail.mp3 — pedido "footsteps on dirt" → strong (z 3.9)
+✅ ambiência 'fazenda': soa como a rooster crowing (z 5.4), a cow mooing (z 3.3), a dog barking (z 2.7)

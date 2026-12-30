@@ -1,0 +1,28 @@
+# Decupagem vd085 — formato cena_real — música jogo_antigo/acao/derrote_o_mal_hydrogene.mp3
+1. 0.0-1.2s [GANCHO] "Esse cara" — ceu.mp4 @0.35s — REAL: ele no meio do giro, de cabeça para baixo na cadeira, acima do estádio (ÁPICE VISÍVEL: sim) — sons: ['queda_vento.mp3 @0.55s']
+2. 1.2-2.4s [GANCHO] "de cadeira" — mortal.mp4 @0.05s — REAL: outro mortal, bem perto da câmera, e a cadeira cai de pé — sons: ['gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 @0.5s']
+3. 2.4-3.9s [INÍCIO] "A rampa" — rampa.mp4 @0.1s — REAL: a rampa inteira dentro do estádio e ele descendo, pequenininho — sons: []
+4. 3.9-5.3s [INÍCIO] "altura de" — cinco.mp4 @0.0s — REAL: ele desce ao lado da escada de andaimes da rampa — sons: []
+5. 5.3-6.7s [INÍCIO] "Cadeira comum" — prata.mp4 @0.05s — REAL: ele chega acelerado na cadeira prateada, de frente para a câmera — sons: []
+6. 6.7-8.8s [INÍCIO] "a primeira" — quebra.mp4 @0.1s — REAL: a cadeira cai de lado na pista e ele se arrasta com ela — sons: ['tombo_asfalto.mp3 @0.9s']
+7. 8.8-10.1s [INÍCIO] "O truque" — embaixo.mp4 @0.0s — REAL: a cadeira verde de perto, na beirada da rampa (ÁPICE VISÍVEL: sim) — sons: []
+8. 10.1-11.8s [INÍCIO] "amortecedor nas" — pouso.mp4 @0.1s — REAL: a cadeira termina o giro e bate as quatro rodas na pista — sons: ['baque_capim.mp3 @0.65s']
+9. 11.8-12.6s [INÍCIO] "que nem" — moto.mp4 @0.05s — APOIO: a moto de trilha pousando do salto, a comparação de boteco — sons: ['gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3 @0.3s']
+10. 12.6-14.3s [MEIO] "Mas mola" — perto.mp4 @0.0s — REAL: o giro inteiro ao lado do poste do estádio, até a cadeira crescer na tela — sons: []
+11. 14.3-16.0s [MEIO] "primeiro ele" — espuma.mp4 @0.0s — REAL: ele despenca do looping de ponta-cabeça e os amigos jogam os colchões de espuma — sons: []
+12. 16.0-17.5s [MEIO] "E quando" — tombo.mp4 @0.0s — REAL: a queda de verdade, na rampa gigante de concreto — sons: ['cadeira_metal_porta.mp3 @1.15s']
+13. 17.5-18.6s [MEIO] "ele levanta" — braco.mp4 @0.25s — REAL: ele passa pela câmera com o braço para cima — sons: ['swish_pano.mp3 @0.3s']
+14. 18.6-19.3s [MEIO] "e volta" — volta.mp4 @0.2s — REAL: na mesma rampa, agora ele passa voando com a mão para o alto na frente da plateia — sons: []
+15. 19.3-21.4s [CTA] "E você" — desce.mp4 @0.0s — REAL: a rampa vista lá de cima, como se fosse você descendo — sons: ['vento_queda_livre.mp3 @1.3s']
+16. 21.4-22.5s [FINAL] "Comenta aí" — sobe.mp4 @0.2s — REAL: ele embala na pista e sai voando da rampa; emenda no gancho, que já está no ar — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: queda_vento.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+⚠️ cena 2: gen_a_strong_gust_of_wind_howling_and_roaring_past.mp3 — pedido "wind blowing" → plausible (z 2.6); soa como: a gust of wind rushing past, a fast whoosh
+⚠️ cena 6: tombo_asfalto.mp3 — pedido "a thud" → plausible (z 2.7); soa como: a heavy thud, a body falling on the ground
+✅ cena 8: baque_capim.mp3 — pedido "a thud" → strong (z 3.2)
+✅ cena 9: gen_a_motorcycle_engine_putt_putting_slowly_past_at_close.mp3 — pedido "a motorcycle engine" → strong (z 4.5)
+✅ cena 12: cadeira_metal_porta.mp3 — pedido "metal clanging" → strong (z 3.6)
+✅ cena 13: swish_pano.mp3 — pedido "cloth whipping through the air" → strong (z 3.0)
+✅ cena 15: vento_queda_livre.mp3 — pedido "a gust of wind rushing past" → strong (z 4.0)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

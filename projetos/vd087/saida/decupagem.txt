@@ -1,0 +1,28 @@
+# Decupagem vd087 — formato cena_real — música jogo_antigo/tensao_perigo/grande_chefe_springspring.mp3
+1. 0.0-1.1s [GANCHO] "Esses dois" — dentro.mp4 @0.0s — REAL: os dois dentro da cabine, subindo a toda por dentro da chaminé (ÁPICE VISÍVEL: sim) — sons: ['queda_vento.mp3 @0.3s']
+2. 1.1-2.8s [GANCHO] "cuspidos por" — sai.mp4 @0.0s — REAL: a claridade explode e eles saem voando pela boca da chaminé, com o vale lá embaixo — sons: []
+3. 2.8-4.5s [INÍCIO] "É a" — torre.mp4 @0.1s — REAL: a chaminé inteira vista por quem está caindo do lado dela — sons: []
+4. 4.5-6.1s [INÍCIO] "maior que" — eiffel.mp4 @0.05s — REAL: do lado de fora, os dois são um pontinho saindo do topo — sons: []
+5. 6.1-7.0s [INÍCIO] "Não é" — fumaca.mp4 @0.0s — REAL: a fumaça colorida sobe pelo cano atrás da cabine — sons: ['gen_a_wooden_catapult_releasing_creak_thump.mp3 @0.4s']
+6. 7.0-8.9s [INÍCIO] "são cento" — molas.mp4 @0.05s — REAL: a parede de molas de aço que empurra a cabine (ÁPICE VISÍVEL: sim) — sons: []
+7. 8.9-10.1s [INÍCIO] "que nem" — trava.mp4 @0.0s — REAL: o primeiro teste deles: uma martelada na trava e o pneu sai voando — sons: ['martelada_metal.mp3 @0.12s']
+8. 10.1-11.2s [INÍCIO] "Zero a" — zero.mp4 @0.05s — REAL: a cabine parada dispara para cima e some no cano — sons: ['gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3 @0.35s']
+9. 11.2-13.2s [INÍCIO] "em pouco" — sobe.mp4 @0.05s — REAL: visto da cabine, a parede vira um borrão até a claridade da boca do cano — sons: []
+10. 13.2-15.5s [MEIO] "Mas o" — peso.mp4 @0.05s — REAL: o tranco da largada visto de cima, os dois grudados na cabine — sons: ['gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 @1.6s']
+11. 15.5-16.9s [MEIO] "e nem" — parado.mp4 @0.05s — REAL: ele em pé na cabine, travado, só o capacete para fora — sons: []
+12. 16.9-18.5s [MEIO] "Lá em" — flutua.mp4 @0.05s — REAL: os dois soltos no ar, em cima do vale, sem peso — sons: []
+13. 18.5-19.4s [MEIO] "batem as" — maos.mp4 @0.0s — REAL: no ar, os dois batem a mão um do outro (ÁPICE VISÍVEL: sim) — sons: ['swish_pano.mp3 @0.68s']
+14. 19.4-20.9s [MEIO] "e abrem" — paraquedas.mp4 @0.2s — REAL: ele chega no chão pendurado no paraquedas aberto — sons: ['gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3 @0.6s']
+15. 20.9-22.1s [CTA] "E você" — riso.mp4 @0.05s — REAL: já no chão, os dois se acabam de rir vendo o vídeo no celular — sons: ['gen_can_opening_with_a_loud_pressurized_pop_and_hiss.mp3 @0.7s']
+16. 22.1-23.4s [FINAL] "Comenta aí" — conta.mp4 @0.0s — REAL: a cabine parada na fumaça e, de repente, a arrancada; emenda no gancho, que já está subindo — sons: []
+
+## OUVIDO (earshot)
+✅ cena 1: queda_vento.mp3 — pedido "a fast whoosh" → strong (z 4.5)
+⚠️ cena 5: gen_a_wooden_catapult_releasing_creak_thump.mp3 — pedido "a wooden creak and thump" → plausible (z 2.8); soa como: a heavy thud, a door slam
+⚠️ cena 7: martelada_metal.mp3 — pedido "a hammer hitting metal" → plausible (z 2.6); soa como: a triangle hit, a glass ting
+✅ cena 8: gen_a_rocket_motor_igniting_with_a_sudden_explosive_bl.mp3 — pedido "an explosive blast" → strong (z 3.6)
+⚠️ cena 10: gen_a_heavy_weight_slamming_down_with_a_deep_thud.mp3 — pedido "a heavy thud" → plausible (z 2.9); soa como: a kick drum, a punchy kick drum pattern
+✅ cena 13: swish_pano.mp3 — pedido "cloth whipping through the air" → strong (z 3.0)
+✅ cena 14: gen_wingsuit_flyer_diving_past_with_a_loud_fabric_flut.mp3 — pedido "cloth whipping through the air" → strong (z 3.1)
+✅ cena 15: gen_can_opening_with_a_loud_pressurized_pop_and_hiss.mp3 — pedido "a can opening with a hiss" → strong (z 4.1)
+✅ ambiência 'vento_calmo': soa como a quiet room at night (z 2.8), a quiet room tone (z 2.6), wind blowing (z 2.4)

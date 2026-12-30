@@ -1,0 +1,38 @@
+"""Mapa de cenas do vd087 (rodar da raiz: python3 projetos/vd087/gera_cenas.py)."""
+import sys; sys.path.insert(0, ".")
+from viitu.cena_real import cena as c, som as s, salvar
+cenas = [
+ c("Esses dois", "dentro.mp4", 0.0, [.45, .6], 1.05, "GANCHO", "espanto", "REAL: os dois dentro da cabine, subindo a toda por dentro da chaminé (ÁPICE VISÍVEL: sim)", "CLOSE: os dois capacetes vistos de cima (centro = os dois)", _choque="contradicao", legenda_y=330,
+   sfx_cena=s("queda_vento", -8, 1.0, "a fast whoosh", "dois", .3)),
+ c("cuspidos por", "sai.mp4", 0.0, [.45, .55], 1.18, "GANCHO", "mentira!", "REAL: a claridade explode e eles saem voando pela boca da chaminé, com o vale lá embaixo", "AÇÃO: os dois saindo no ar (centro = os dois)", _choque="contradicao", legenda_y=330),
+ c("É a", "torre.mp4", 0.1, [.5, .45], 1.0, "INÍCIO", "vertigem", "REAL: a chaminé inteira vista por quem está caindo do lado dela", "POV: a torre até o chão, com ele na frente (centro = a torre)", _choque="contraste", legenda_y=330),
+ c("maior que", "eiffel.mp4", 0.05, [.5, .5], 1.1, "INÍCIO", "escala", "REAL: do lado de fora, os dois são um pontinho saindo do topo", "AÇÃO: os dois saindo da boca da torre (centro = o topo)", _choque="contraste", legenda_y=1300, seta_ang=225, seta_atraso=.55,
+   seta=[[.55, 510, 480, 70], [.8, 500, 420, 70], [1.05, 480, 330, 70], [1.3, 460, 260, 70]]),
+ c("Não é", "fumaca.mp4", 0.0, [.5, .4], 1.05, "INÍCIO", "dúvida", "REAL: a fumaça colorida sobe pelo cano atrás da cabine", "AÇÃO: a cabine sumindo na fumaça (centro = a fumaça)", _sujeito=False, _choque="perigo", legenda_y=1300,
+   sfx_cena=s("catapult_releasing", -9, .8, "a wooden creak and thump", "pólvora:", .4)),
+ c("são cento", "molas.mp4", 0.05, [.64, .72], 1.62, "INÍCIO", "descoberta", "REAL: a parede de molas de aço que empurra a cabine (ÁPICE VISÍVEL: sim)", "CLOSE: o feixe de molas esticado (centro = as molas)", _choque="contradicao", legenda_y=1300, seta_ang=135, seta_atraso=.4,
+   seta=[[.4, 560, 560, 90], [.9, 540, 560, 90], [1.4, 520, 560, 90]]),
+ c("que nem", "trava.mp4", 0.0, [.36, .72], 1.44, "INÍCIO", "riso", "REAL: o primeiro teste deles: uma martelada na trava e o pneu sai voando", "AÇÃO: a martelada que solta a mola (centro = ele e a catapulta)", _sujeito=False, _choque="contradicao", legenda_y=1300,
+   sfx_cena=s("martelada_metal", -8, .7, "a hammer hitting metal", "nem", .12)),
+ c("Zero a", "zero.mp4", 0.05, [.5, .55], 1.35, "INÍCIO", "susto", "REAL: a cabine parada dispara para cima e some no cano", "AÇÃO: a cabine arrancando (centro = a cabine)", _choque="perigo", legenda_y=1300,
+   sfx_cena=s("rocket_motor_igniting", -8, 1.0, "an explosive blast", "cento", .35)),
+ c("em pouco", "sobe.mp4", 0.05, [.45, .7], 1.52, "INÍCIO", "aflição", "REAL: visto da cabine, a parede vira um borrão até a claridade da boca do cano", "POV: a cabine subindo no escuro (centro = os dois)", _choque="perigo", legenda_y=1300),
+ c("Mas o", "peso.mp4", 0.05, [.45, .7], 1.56, "MEIO", "peso", "REAL: o tranco da largada visto de cima, os dois grudados na cabine", "CLOSE: os dois capacetes no tranco (centro = os dois)", _choque="perigo", legenda_y=1300,
+   sfx_cena=s("heavy_weight_slamming", -7, 1.0, "a heavy thud", "pesa", 1.6)),
+ c("e nem", "parado.mp4", 0.05, [.5, .66], 1.36, "MEIO", "aperto", "REAL: ele em pé na cabine, travado, só o capacete para fora", "CLOSE: o capacete parado na fumaça (centro = ele)", _choque="contraste", legenda_y=1300),
+ c("Lá em", "flutua.mp4", 0.05, [.45, .5], 1.25, "MEIO", "alívio", "REAL: os dois soltos no ar, em cima do vale, sem peso", "AÇÃO: os dois flutuando (centro = os dois)", _choque="contraste", legenda_y=1300),
+ c("batem as", "maos.mp4", 0.0, [.6, .5], 1.1, "MEIO", "riso", "REAL: no ar, os dois batem a mão um do outro (ÁPICE VISÍVEL: sim)", "CLOSE: as mãos se encontrando (centro = as mãos)", _choque="contradicao", legenda_y=330,
+   sfx_cena=s("swish_pano", -10, .5, "cloth whipping through the air", "mãos", .68)),
+ c("e abrem", "paraquedas.mp4", 0.2, [.5, .5], 1.0, "MEIO", "alegria", "REAL: ele chega no chão pendurado no paraquedas aberto", "AÇÃO: ele de paraquedas (centro = ele)", legenda_y=1300,
+   sfx_cena=s("wingsuit_flyer", -10, 1.0, "cloth whipping through the air", "paraquedas.", .6)),
+ c("E você", "riso.mp4", 0.05, [.55, .45], 1.05, "CTA", "riso", "REAL: já no chão, os dois se acabam de rir vendo o vídeo no celular", "CLOSE: a cara de riso deles (centro = os rostos)", _choque="contradicao", legenda_y=1300,
+   sfx_cena=s("can_opening", -14, .7, "a can opening with a hiss", "junto?", .7)),
+ c("Comenta aí", "conta.mp4", 0.0, [.5, .7], 1.47, "FINAL", "expectativa", "REAL: a cabine parada na fumaça e, de repente, a arrancada; emenda no gancho, que já está subindo", "CLOSE: ele na cabine antes de disparar (centro = ele)", _choque="perigo", legenda_y=1300),
+]
+salvar("vd087", cenas, link="https://www.tiktok.com/@redbull/video/7706093984610815254", views=36700000,
+ musica="tensao_perigo/grande_chefe_springspring.mp3", cta_em="você", cta_tipo="pergunta", anterior="vd086", impacto="Mas o corpo",
+ destaques=["cuspidos", "chaminé.", "Eiffel.", "pólvora:", "molas,", "ratoeira.", "oitenta", "quatro", "mexer.", "flutuam,", "paraquedas.", "junto?"],
+ sujeito="Fred Fugen e Dani Román, os dois paraquedistas da chaminé (@redbull)", fonte="vídeos do TikTok dos organizadores do salto (crédito na descrição)",
+ creditos="Imagens (TikTok): @redbull e @redbullfrance. Música: MUSICA. Sons: ElevenLabs.",
+ revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["queda_vento@1", "martelada@7", "rocket_motor@8", "heavy_weight@10", "swish_pano@13"],
+ musica_db=-12, musica_grave=-8, sfx_db=-1, whoosh_em=["Mas o corpo", "E você"])

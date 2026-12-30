@@ -1,0 +1,659 @@
+{
+ "formato": "cena_real",
+ "fonte_viral": {
+  "link": "https://www.tiktok.com/@dodsdivingleague/video/7692012812595531010",
+  "views": 7200000
+ },
+ "impacto_em": [
+  "Mas fechou"
+ ],
+ "destaques": [
+  "barriga",
+  "propósito.",
+  "campeonato,",
+  "morte.",
+  "esticado",
+  "camarão.",
+  "cedo,",
+  "tarde,",
+  "paga.",
+  "quarenta",
+  "barrigada",
+  "campeão,"
+ ],
+ "musica": "jogo_antigo/animado_humor/aventura_feliz_tinyworlds.mp3",
+ "cta": {
+  "em": "falou",
+  "texto": "🔔 SE INSCREVE"
+ },
+ "cta_tipo": "elogio",
+ "video_anterior": "vd087",
+ "sujeito": {
+  "nome": "os competidores do campeonato mundial de døds (@dodsdivingleague)",
+  "tipo": "pessoa"
+ },
+ "sujeito_real_fonte": "vídeos do TikTok da própria liga (crédito na descrição)",
+ "bruto_livre": [
+  "gancho.mp4",
+  "proposito.mp4",
+  "campeonato.mp4",
+  "corre.mp4",
+  "torre.mp4",
+  "ar.mp4",
+  "estica.mp4",
+  "instante.mp4",
+  "camarao.mp4",
+  "cedo.mp4",
+  "tarde.mp4",
+  "paga.mp4",
+  "alto.mp4",
+  "metros.mp4",
+  "quem.mp4",
+  "doeu.mp4",
+  "campeao.mp4",
+  "volta.mp4"
+ ],
+ "sem_3d": "formato cena_real (repaginada, dono 29/12): só imagem real",
+ "revisao_pt_ok": "revisor de português (Gemini) 30/12: 0 graves; 'se fecham' trocado",
+ "creditos_descricao": "Imagens (TikTok): @dodsdivingleague. Música: MUSICA. Sons: ElevenLabs.",
+ "excecao_dono": {
+  "bruto_de_terceiro": "BÍBLIA §0j ampliada 20/12: brutos virais crus do TikTok, transformados; áudio original desligado; crédito na descrição"
+ },
+ "visual_v2": true,
+ "estetica": "exagero_limpo",
+ "baloes": [],
+ "som_v2": {
+  "musica_alvo_db": -13,
+  "musica_grave_db": -9,
+  "whoosh_em": [
+   "Mas fechou",
+   "Quem já"
+  ],
+  "sfx_passa_baixa": 6500,
+  "sfx_manter": [
+   "water_splash@1",
+   "quick_footsteps@4",
+   "water_splash@8",
+   "water_splash@12",
+   "wave_crest@14"
+  ],
+  "sfx_3d": [],
+  "sfx_db": 1,
+  "transicao": {
+   "sons": [
+    "pop_macio",
+    "clique_seco"
+   ],
+   "repete": 3,
+   "db": -11
+  }
+ },
+ "cenas": [
+  {
+   "em": "Esses caras",
+   "clipe": "gancho.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.68,
+    0.3
+   ],
+   "zoom": [
+    1.12,
+    1.25
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "susto",
+   "_funcao": "REAL: ele voa deitado de barriga e estoura na água (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "AÇÃO: ele esticado no ar caindo na água (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/water_splash_body.mp3",
+     "db": -7,
+     "dur": 1.0,
+     "desc": "a water splash",
+     "em": "barriga",
+     "no_clipe": 0.72
+    }
+   ]
+  },
+  {
+   "em": "de propósito",
+   "clipe": "proposito.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.55,
+    0.42
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "GANCHO",
+   "_sensacao": "dor",
+   "_funcao": "REAL: outro despenca do contêiner pendurado e racha a água",
+   "_enquadramento": "AÇÃO: ele despencando de barriga (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
+     "db": -10,
+     "dur": 0.7,
+     "desc": "a water splash",
+     "em": "propósito.",
+     "no_clipe": 0.72
+    }
+   ]
+  },
+  {
+   "em": "É campeonato",
+   "clipe": "campeonato.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "deboche",
+   "_funcao": "REAL: o competidor faz a pose de arrancada na frente do painel do campeonato",
+   "_enquadramento": "CLOSE: ele em posição de largada (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 330
+  },
+  {
+   "em": "e o nome",
+   "clipe": "corre.mp4",
+   "inicio": 0.0,
+   "alvo": [
+    0.45,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "coragem",
+   "_funcao": "REAL: ele corre na direção da câmera e se joga da plataforma",
+   "_enquadramento": "AÇÃO: ele correndo para a beirada (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_quick_footsteps_hopping_on_a_concrete_floor.mp3",
+     "db": -9,
+     "dur": 0.8,
+     "desc": "footsteps running",
+     "em": "nome",
+     "no_clipe": 0.15
+    }
+   ]
+  },
+  {
+   "em": "mergulho da",
+   "clipe": "torre.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "vertigem",
+   "_funcao": "REAL: ele se atira da plataforma e a cidade inteira aparece lá embaixo, olhando",
+   "_enquadramento": "AÇÃO: ele no ar com a plateia embaixo (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300
+  },
+  {
+   "em": "Ganha quem",
+   "clipe": "ar.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.38,
+    0.36
+   ],
+   "zoom": [
+    1.35,
+    1.48
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "suspense",
+   "_funcao": "REAL: ele corre no ar e vai deitando de barriga",
+   "_enquadramento": "AÇÃO: ele esticado contra o céu (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1300
+  },
+  {
+   "em": "esticado no",
+   "clipe": "estica.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.45,
+    0.4
+   ],
+   "zoom": [
+    1.4,
+    1.53
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "agonia",
+   "_funcao": "REAL: braços e pernas abertos, deitado em cima do mar verde",
+   "_enquadramento": "AÇÃO: ele de braço aberto no ar (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300,
+   "seta_ang": 225,
+   "seta_atraso": 0.2,
+   "seta": [
+    [
+     0.2,
+     640,
+     700,
+     70
+    ],
+    [
+     0.5,
+     610,
+     800,
+     70
+    ],
+    [
+     0.8,
+     600,
+     900,
+     70
+    ]
+   ],
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/vento_queda_livre.mp3",
+     "db": -10,
+     "dur": 0.9,
+     "desc": "a gust of wind rushing past",
+     "em": "esticado",
+     "no_clipe": 0.3
+    }
+   ]
+  },
+  {
+   "em": "O truque",
+   "clipe": "instante.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.2,
+    1.33
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "suspense preso",
+   "_funcao": "REAL: ele desce esticado e só dobra o corpo rente à água",
+   "_enquadramento": "AÇÃO: ele caindo e fechando no fim (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/water_splash_body.mp3",
+     "db": -9,
+     "dur": 0.8,
+     "desc": "a water splash",
+     "em": "instante:",
+     "no_clipe": 1.55
+    }
+   ]
+  },
+  {
+   "em": "se fecham",
+   "clipe": "camarao.mp4",
+   "inicio": 0.1,
+   "alvo": [
+    0.45,
+    0.42
+   ],
+   "zoom": [
+    1.15,
+    1.28
+   ],
+   "_parte": "INÍCIO",
+   "_sensacao": "riso",
+   "_funcao": "REAL: em câmera lenta, ele se dobra todo na mesma forma de um camarão (ÁPICE VISÍVEL: sim)",
+   "_enquadramento": "CLOSE: o corpo dobrado no ar (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1300,
+   "seta_ang": 45,
+   "seta_atraso": 0.35,
+   "seta": [
+    [
+     0.35,
+     440,
+     1180,
+     90
+    ],
+    [
+     0.7,
+     440,
+     1220,
+     90
+    ],
+    [
+     1.0,
+     450,
+     1250,
+     90
+    ]
+   ]
+  },
+  {
+   "em": "Mas fechou",
+   "clipe": "cedo.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "vacilo",
+   "_funcao": "REAL: ele se encolhe logo na saída e desce fechado até a piscina",
+   "_enquadramento": "AÇÃO: ele encolhido cedo demais (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/02_transicoes_sutis/swish_pano.mp3",
+     "db": -10,
+     "dur": 0.5,
+     "desc": "cloth whipping through the air",
+     "em": "cedo,",
+     "no_clipe": 0.45
+    }
+   ]
+  },
+  {
+   "em": "Fechou tarde",
+   "clipe": "tarde.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.55,
+    0.42
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "medo",
+   "_funcao": "REAL: ele chega aberto na água e o estouro sobe",
+   "_enquadramento": "AÇÃO: ele chegando aberto (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300
+  },
+  {
+   "em": "a barriga",
+   "clipe": "paga.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.45,
+    0.58
+   ],
+   "zoom": [
+    1.15,
+    1.28
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "dor de verdade",
+   "_funcao": "REAL: visto de cima, a cratera branca na água e ele vermelho no meio",
+   "_enquadramento": "CLOSE: ele boiando no meio da espuma (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 330,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/water_splash_body.mp3",
+     "db": -6,
+     "dur": 1.0,
+     "desc": "a water splash",
+     "em": "barriga",
+     "no_clipe": 0.12
+    }
+   ]
+  },
+  {
+   "em": "E já",
+   "clipe": "alto.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.38
+   ],
+   "zoom": [
+    1.15,
+    1.28
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "absurdo",
+   "_funcao": "REAL: a plataforma presa no alto e ele se jogando de braço aberto",
+   "_enquadramento": "AÇÃO: ele saltando da plataforma no céu (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/queda_vento.mp3",
+     "db": -10,
+     "dur": 1.0,
+     "desc": "a fast whoosh",
+     "em": "maluco",
+     "no_clipe": 0.5
+    }
+   ]
+  },
+  {
+   "em": "de quarenta",
+   "clipe": "metros.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.1,
+    1.23
+   ],
+   "_parte": "MEIO",
+   "_sensacao": "vertigem total",
+   "_funcao": "REAL: a queda vista de cima até ele virar um pontinho branco na água",
+   "_enquadramento": "POV: ele caindo longe até a água (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300,
+   "sfx_cena": [
+    {
+     "arquivo": "biblioteca_sfx/03_foley_textura/gen_wave_crest_breaking_with_a_water_splash.mp3",
+     "db": -10,
+     "dur": 0.7,
+     "desc": "a water splash",
+     "em": "metros.",
+     "no_clipe": 1.72
+    }
+   ]
+  },
+  {
+   "em": "Quem já",
+   "clipe": "quem.mp4",
+   "inicio": 0.08,
+   "alvo": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "CTA",
+   "_sensacao": "coragem boba",
+   "_funcao": "REAL: o de regata corre de roupa e tudo para a beirada",
+   "_enquadramento": "AÇÃO: ele correndo para pular (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 1300
+  },
+  {
+   "em": "e falou",
+   "clipe": "doeu.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.38,
+    0.55
+   ],
+   "zoom": [
+    1.3,
+    1.43
+   ],
+   "_parte": "CTA",
+   "_sensacao": "riso preso",
+   "_funcao": "REAL: ele sai da espuma fingindo que está tudo bem, com a plateia toda olhando",
+   "_enquadramento": "CLOSE: ele levantando a cabeça na água (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contradicao",
+   "legenda_y": 330
+  },
+  {
+   "em": "é campeão",
+   "clipe": "campeao.mp4",
+   "inicio": 0.03,
+   "alvo": [
+    0.4,
+    0.45
+   ],
+   "zoom": [
+    1.15,
+    1.28
+   ],
+   "_parte": "CTA",
+   "_sensacao": "orgulho",
+   "_funcao": "REAL: em cima da torre, ele ri e bate palma para si mesmo",
+   "_enquadramento": "CLOSE: ele rindo e batendo palma (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "contraste",
+   "legenda_y": 1300
+  },
+  {
+   "em": "se inscreve",
+   "clipe": "volta.mp4",
+   "inicio": 0.05,
+   "alvo": [
+    0.6,
+    0.35
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "_parte": "FINAL",
+   "_sensacao": "expectativa",
+   "_funcao": "REAL: ele salta da torre preta; emenda no gancho, que já é ele no ar",
+   "_enquadramento": "AÇÃO: ele saltando da torre (centro = ele)",
+   "foley": "vento_calmo",
+   "som_original": false,
+   "revisao": "manual",
+   "_sujeito": true,
+   "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
+   "_choque": "perigo",
+   "legenda_y": 1300
+  }
+ ]
+}
