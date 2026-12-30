@@ -29,10 +29,18 @@ def _quadro(mp4: Path, t: float) -> Image.Image:
     return im
 
 
-def _seta(d: ImageDraw.ImageDraw, x: float, y: float, r: float) -> None:
+def _seta_em(chaves: list, t: float) -> tuple[float, float, float]:
+    """Posição da seta no instante do quadro da capa (vd088, 30/12: usava sempre a 1ª e a seta apontava para o vazio)."""
+    antes = [k for k in chaves if k[0] <= t] or [chaves[0]]
+    depois = [k for k in chaves if k[0] >= t] or [chaves[-1]]
+    a, b = antes[-1], depois[0]
+    f = 0 if b[0] == a[0] else (t - a[0]) / (b[0] - a[0])
+    return tuple(a[i] + (b[i] - a[i]) * f for i in (1, 2, 3))
+
+
+def _seta(d: ImageDraw.ImageDraw, x: float, y: float, r: float, ang: float | None = None) -> None:
     """Mesma seta do vídeo (Short.tsx SetaMarca): vem da diagonal e a PONTA encosta na borda do alvo."""
-    lado = 1 if x < 420 else -1
-    ang = math.radians(315 if lado == 1 else 225)
+    ang = math.radians(ang if ang is not None else 225 if x < 420 else 315)      # mesma regra do Short.tsx
     dist = r + 12
     px, py = x - math.cos(ang) * dist, y + math.sin(ang) * dist          # ponta
     ux, uy = math.cos(ang), -math.sin(ang)                                # direção ponta → alvo (tela)
@@ -101,8 +109,8 @@ def capa(projeto: str, titulo: str, t: float = 0.6, cena: int = 0, zoom: float =
     camada = Image.new("RGBA", im.size, (0, 0, 0, 0))
     seta = cfg["cenas"][cena].get("seta")
     if seta:
-        sx, sy, sr = seta[0][1:] if isinstance(seta[0], list) else seta                               # nomes próprios: "y" é a altura do título
-        _seta(ImageDraw.Draw(camada), (sx - 540) * zoom + 540, (sy - oy) * zoom + oy, sr * zoom)
+        sx, sy, sr = _seta_em(seta, t) if isinstance(seta[0], list) else seta                               # nomes próprios: "y" é a altura do título
+        _seta(ImageDraw.Draw(camada), (sx - 540) * zoom + 540, (sy - oy) * zoom + oy, sr * zoom, cfg["cenas"][cena].get("seta_ang"))
     im = Image.alpha_composite(im.convert("RGBA"), camada).convert("RGB")
     _titulo(im, titulo, y)      # y: topo do título (padrão 230; mais baixo quando o rosto/sujeito está no alto do quadro)
     out = pasta / "capa.jpg"
