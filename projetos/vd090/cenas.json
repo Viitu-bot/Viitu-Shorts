@@ -464,12 +464,12 @@
    "clipe": "tunel.mp4",
    "inicio": 0.05,
    "alvo": [
-    0.45,
-    0.66
+    0.44,
+    0.612
    ],
    "zoom": [
-    1.5,
-    1.63
+    1.27,
+    1.4
    ],
    "_parte": "MEIO",
    "_sensacao": "surpresa",
@@ -632,6 +632,13 @@
    "trecho_conferido": "cada clipe olhado quadro a quadro: tomada contínua, sem corte dentro do trecho, sem texto de terceiro no quadro",
    "_choque": "contradicao",
    "legenda_y": 1300
+  }
+ ],
+ "area_livre_ok": [
+  {
+   "de": 14.5,
+   "ate": 16.6,
+   "motivo": "nome do túnel pintado no chão e na parede (filmagem), não é letreiro nosso"
   }
  ]
 }

@@ -20,7 +20,7 @@ cenas = [
  c("Só parece", "parada.mp4", 0.05, [.47, .52], 1.35, "INÍCIO", "calma falsa", "REAL: ela de braço aberto, parecendo parada em cima das nuvens", "AÇÃO: ela parada no quadro (centro = ela)", A, _choque="contradicao", legenda_y=330),
  c("porque quem", "filma.mp4", 0.05, [.45, .55], 1.1, "INÍCIO", "estalo", "REAL: ela mergulha até a câmera e encosta a mão em quem filma (ÁPICE VISÍVEL: sim)", "CLOSE: a mão dela chegando na lente (centro = a mão)", A, _choque="contradicao", legenda_y=1300, sfx_cena=pano(-9, "filma", 1.0)),
  c("na mesma", "mesma.mp4", 0.05, [.55, .6], 1.25, "INÍCIO", "encanto", "REAL: ela faz pose de bailarina olhando para a câmera, quem filma caindo junto", "AÇÃO: ela equilibrada num pé no céu (centro = ela)", A, _choque="contraste", legenda_y=330),
- c("Mas o", "tunel.mp4", 0.05, [.45, .66], 1.5, "MEIO", "surpresa", "REAL: dentro de um tubo de vidro, ela anda no ar sem encostar no chão", "AÇÃO: ela andando no túnel de vento (centro = ela)", A, _choque="contradicao", legenda_y=1300,
+ c("Mas o", "tunel.mp4", 0.05, [.44, .612], 1.27, "MEIO", "surpresa", "REAL: dentro de um tubo de vidro, ela anda no ar sem encostar no chão", "AÇÃO: ela andando no túnel de vento (centro = ela)", A, _choque="contradicao", legenda_y=1300,
    sfx_cena=s("strong_gust", -11, 1.2, "wind blowing", "treino", .3)),
  c("foram anos", "anos.mp4", 0.02, [.5, .68], 1.6, "MEIO", "graça", "REAL: ela deitada no tapetinho, rindo, esperando o vento ligar", "CLOSE: a cara dela rindo (centro = ela)", A, _choque="contraste", legenda_y=330),
  c("ventilador gigante", "ventilador.mp4", 0.05, [.6, .66], 1.52, "MEIO", "deboche", "REAL: o vento liga e ela deita no ar em cima do tapete voador", "AÇÃO: ela flutuando deitada (centro = ela)", A, _choque="contradicao", legenda_y=1300,
@@ -35,4 +35,5 @@ salvar("vd090", cenas, link="https://www.tiktok.com/@kuczynska.maja/video/750956
  sujeito="Maja Kuczyńska, paraquedista (@kuczynska.maja)", fonte="vídeos do TikTok da própria atleta (crédito na descrição)",
  creditos="Imagens (TikTok): @kuczynska.maja (câmera: Mairis Laiva). Música: Pixelland, Kevin MacLeod (CC BY). Sons: ElevenLabs.",
  revisao="revisor de português (Gemini) 30/12: 0 graves", manter=["swish_pano@6", "queda_vento@7", "vento_queda@8", "swish_pano@11", "strong_gust@13"],
- musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas o treino", "Quem vive"])
+ musica_db=-13, musica_grave=-9, sfx_db=1, whoosh_em=["Mas o treino", "Quem vive"],
+ area_livre_ok=[dict(de=14.5, ate=16.6, motivo="nome do túnel pintado no chão e na parede (filmagem), não é letreiro nosso")])
