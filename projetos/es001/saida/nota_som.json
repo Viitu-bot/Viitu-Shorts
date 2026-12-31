@@ -1,30 +1,30 @@
 {
- "arquivo": "/tmp/claude-0/s/679921025614/scratchpad/es/som5_ar.wav",
+ "arquivo": "/tmp/claude-0/s/679921025614/scratchpad/es/pastel_teste.mp4",
  "nota": 8.0,
  "liberado": true,
  "itens": [
   {
    "item": "volume geral",
-   "valor": "-13.9 LUFS (alvo −14)",
+   "valor": "-14.0 LUFS (alvo −14)",
    "ok": true,
    "obrigatorio": true
   },
   {
    "item": "pico",
-   "valor": "-1.5 dBTP (até −0,5; ideal −1)",
+   "valor": "-1.4 dBTP (até −0,5; ideal −1)",
    "ok": true,
    "obrigatorio": true
   },
   {
    "item": "música no celular",
-   "valor": "-17 dB contra a voz (bom: -16 a -9)",
-   "ok": false,
+   "valor": "-16 dB contra a voz (bom: -16 a -9)",
+   "ok": true,
    "obrigatorio": false
   },
   {
    "item": "mixagem aprovada pelo dono",
-   "valor": "voz Lax + música do canal novo, aprovadas de ouvido (dono 26/12)",
-   "ok": true,
+   "valor": "teste novo: o dono ainda não ouviu esta mixagem",
+   "ok": false,
    "obrigatorio": false
   },
   {
