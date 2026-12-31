@@ -50,6 +50,9 @@ def tico(loc=(0, 0, 0), vira=0, humor='confiante', giro=(0, 0, 0), olha=0, **k):
     _expr(r, humor, pele, '#7a4524', cab, sb=-.020); return n
 
 
+BOLA = '#ffd95e'      # cor da bolha onde o tempo não parou
+
+
 def _expr(r, humor, pele, iris, sob, cilio=False, v=-.016, du=.098, cor_bo='#e8694f', sb=0):
     H = {'confiante': dict(p=(.30, .30), i=.10, m=(.010, .002), s=(.018, .040), si=(.10, .22), b='sorriso'), 'mastiga': dict(p=(.34, .34), i=.0, m=(.014, .004), s=(.020, .034), si=(.0, .12), b='mastiga'), 'susto': dict(p=(.02, .02), i=0, m=(0, 0), s=(.062, .062), si=(.12, .12), b='o'), 'feliz': dict(p=(.14, .14), i=0, m=(0, .002), s=(.036, .036), si=(.10, .10), b='aberta'), 'tedio': dict(p=(.46, .46), i=.0, m=(.012, -.006), s=(.010, .010), si=(0, 0), b='reta')}[humor]
     for q, s in enumerate((-1, 1)):
@@ -180,7 +183,7 @@ def feira():
 
 def _heroi(quem, **k):
     ceu_ = feira(); p = dict(loc=(-.12, -1.90, 0), vira=6, humor='mastiga', maoE=(-.128, -.040, .570), cotE=(-.290, .060, .810), poseE='bolso', maoD=(.262, -.322, .985), cotD=(.330, -.06, .82), poseD='nada', peE=(-.115, -.03, 0), peD=(.125, .02, 0)); p.update(k); n = quem(**p)
-    for i, (r_, al) in enumerate(((.80, .28), (.745, .40), (.69, 1))): disco((-.12, -1.10 - .01 * i, 1.24), r_, .003, aceso(('#ffffff', '#ffffff', '#ffd95e')[i], 1, al), 0, None, (90, 0, 0), canto=0, seg=120)
+    for i, (r_, al) in enumerate(((.80, .28), (.745, .40), (.69, 1))): disco((-.12, -1.10 - .01 * i, 1.24), r_, .003, aceso(('#ffffff', '#ffffff', BOLA)[i], 1, al), 0, None, (90, 0, 0), canto=0, seg=120)
     return n
 
 

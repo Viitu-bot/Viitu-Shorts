@@ -12,6 +12,9 @@ TACTEL, TACTEL_S, TACTEL_L = '#2f313d', '#1f202a', '#6c728c'; PANO, PANO_S, PANO
 COURO, COURO_S = '#8a4b26', '#5c2d18'; LONA, LONA_S = '#33343f', '#20202a'
 
 
+S = {'simples': False}      # heroi.py liga: tira costura, bolso, botão, ilhós, cinto e dobrinha (regra da forma simples)
+
+
 def cano_alto(pai, p, vira=0, pitch=0):
     """Tênis de lona de cano alto: bico e sola de borracha branca, friso, ilhós e cadarço."""
     n = nada(p, (pitch, 0, vira), pai); B = cel('#ffffff'); L = cel(LONA, LONA_S); C = []
@@ -25,6 +28,9 @@ def cano_alto(pai, p, vira=0, pitch=0):
     funde([('ovo', (0, -.080, .056), (.052, .062, .034)), ('ovo', (0, -.025, .074), (.050, .070, .046)), ('ovo', (0, .038, .085), (.049, .048, .058)), ('cap', (0, .030, .11), (0, .040, .205), .049, .047)], L, TR * .9, .0085, 6, n)
     funde([('ovo', (0, -.112, .050), (.0515, .046, .033))], B, TR * .8, .007, 4, n)                         # biqueira
     tubo([(.049 * math.cos(R(w)), .040 + .048 * math.sin(R(w)), .212 - .008 * math.sin(R(w))) for w in range(0, 361, 24)], .0085, L, TR * .7, n, n=36, seg=10, tampa=False)
+    if S['simples']:
+        for i in range(3): z = .118 + i * .036; y = (-.052, -.022, -.012)[i]; tubo([(-.027, y + .006, z), (0, y - .007, z), (.027, y + .006, z)], .0080, B, TR * .4, n, n=8, seg=8)
+        return n
     for i in range(5):
         z = .100 + i * .024; y = (-.062, -.038, -.022, -.013, -.008)[i]; y2 = (-.040, -.022, -.014, -.008, -.004)[i]
         for s in (-1, 1): tubo([(-s * .021, y, z - .010), (0, y - .006, z), (s * .021, y2, z + .013)], .0050, B, TR * .38, n, n=8, seg=8); ovo((s * .025, y + .004, z - .006), (.0055, .0045, .0055), cel('#e9edf5'), TR * .3, n, seg=16)
@@ -42,7 +48,7 @@ def corpo(n, maoE, maoD, cotE, cotD, peE, peD, poseE='relax', poseD='relax', eix
     for s, m, c, in M:
         po, ex = (poseE, eixoE) if s < 0 else (poseD, eixoD)
         if po == 'nada': continue
-        if po == 'bolso': tubo([(s * .092, -.128, .628), (s * .134, -.112, .612), (s * .176, -.062, .632)], .0056, tinta(), 0, n, n=14, seg=8); continue
+        if po == 'bolso': S['simples'] or tubo([(s * .092, -.128, .628), (s * .134, -.112, .612), (s * .176, -.062, .632)], .0056, tinta(), 0, n, n=14, seg=8); continue
         cima, fr = ex or ((m - c).normalized(), (0, -1, 0)); mao(n, tuple(m), cima, fr, P, lado=-s if fr[1] < 0 else s, pose=po, e=1.12)
     # regata: corpo + alças, com cava e decote desenhados
     W = cel('#ffffff', '#b9b4d6', .16, False); t = loft([(.640, .160, .114), (.680, .170, .121), (.74, .166, .119), (.83, .162, .117), (.905, .1645, .1165), (.928, .1640, .1160)], W, TR, n, base=False, topo=False, suave=6)
@@ -63,11 +69,11 @@ def corpo(n, maoE, maoD, cotE, cotD, peE, peD, poseE='relax', poseD='relax', eix
         if sum(f.normal.y for f in bm.faces) > 0: bmesh.ops.reverse_faces(bm, faces=bm.faces[:])
         _fim('alca', bm, cel('#ffffff', '#b9b4d6', -.9, False), 0, n, (0, 0, 0), (0, 0, 0)); T = tinta()
         contorno_fio([tuple(Z(s * dentro(i / 24)[0], dentro(i / 24)[1]) + Vector((0, -.002, 0))) for i in range(25)], .0040, T, n, False); contorno_fio([tuple(Z(s * fora(i / 24)[0], fora(i / 24)[1]) + Vector((0, -.002, 0))) for i in range(25)], .0040, T, n, False)
-        contorno_fio([tuple(Z(s * (dentro(i / 24)[0] + .010 * min(1, i / 8)), dentro(i / 24)[1] - .012 * (1 - i / 30)) + Vector((0, -.002, 0))) for i in range(25)], .0014, tinta('#b9b4d6'), n, False)
+        if not S['simples']: contorno_fio([tuple(Z(s * (dentro(i / 24)[0] + .010 * min(1, i / 8)), dentro(i / 24)[1] - .012 * (1 - i / 30)) + Vector((0, -.002, 0))) for i in range(25)], .0014, tinta('#b9b4d6'), n, False)
         contorno_fio([(s * .1640 * math.cos(R(g)), -.1160 * math.sin(R(g)), .926) for g in range(14, -61, -6)], .0040, T, n, False)      # cava embaixo do braço
         for u in (a[0], b[0]): contorno_fio([tuple(OMB(s * u, g0 + (150 - g0) * i / 10) + Vector((0, -.001, .001))) for i in range(11)], .0040, T, n, False)
         contorno_fio([tuple(OMB(s * (a[0] + (b[0] - a[0]) * q / 6), 88) + Vector((0, .004, .002))) for q in range(7)], .0046, T, n, False)
-    for a, b, c in (((-.098, .752), (-.060, .735), (-.028, .742)), ((.106, .790), (.070, .764), (.050, .768)), ((-.110, .845), (-.080, .835), (-.066, .842))): contorno_fio([tuple(Z(u, v) + Vector((0, -.002, 0))) for u, v in (a, ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - .003), b, ((c[0] + b[0]) / 2, (c[1] + b[1]) / 2 - .002), c)], .0022, tinta('#9a94c2'), n, False)          # dobrinhas do pano
+    for a, b, c in () if S['simples'] else (((-.098, .752), (-.060, .735), (-.028, .742)), ((.106, .790), (.070, .764), (.050, .768)), ((-.110, .845), (-.080, .835), (-.066, .842))): contorno_fio([tuple(Z(u, v) + Vector((0, -.002, 0))) for u, v in (a, ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - .003), b, ((c[0] + b[0]) / 2, (c[1] + b[1]) / 2 - .002), c)], .0022, tinta('#9a94c2'), n, False)          # dobrinhas do pano
     # short de tactel: solto, sem barra dobrada, vivo branco na lateral e brilho do tecido
     loft([(.560, .118, .092), (.595, .164, .116), (.640, .171, .122), (.668, .168, .120)], J, TR, n); LL = tinta(TACTEL_L)
     for s, pe_, jo, vi, pt in ((-1, peE, joE, viraE, pitchE), (1, peD, joD, viraD, pitchD)):
@@ -75,11 +81,14 @@ def corpo(n, maoE, maoD, cotE, cotD, peE, peD, poseE='relax', poseD='relax', eix
         tubo([j.lerp(q, .4), j, tz + Vector((0, 0, .075)), tz + Vector((0, 0, .03)), tz], [.052, .046, .041, .035, .030], P, TR, n, n=26); R0, R1 = .088, .108; tubo([q + Vector((0, 0, .01)), q.lerp(b, .5), b], [R0, .097, R1], J, TR, n, n=18, tampa=False)
         def na(k, w, f=.002): u = R(w); e = Vector((math.cos(u), math.sin(u), 0)); e = (e - d * e.dot(d)).normalized(); return tuple(q.lerp(b, k) + e * (R0 + (.097 - R0) * min(1, k * 2) + (R1 - .097) * max(0, k * 2 - 1) + f))
         fr = -90 + s * 52; contorno_fio([na(k / 12, fr + s * 6 * k / 12, .001) for k in range(1, 13)], .0062, cel('#ffffff', '#b9b4d6', .16, False), n, False)
+        if S['simples']: cano_alto(n, tuple(p), vi, pt); continue
         contorno_fio([na(.88, w, .0005) for w in range(200, 345, 8)], .0016, LL, n, False)                                # costura da barra
         for (k0, w0), (k1, w1), g in (((.34, -90 + s * 14), (.80, -90 + s * 20), .0046), ((.52, -90 + s * 28), (.76, -90 + s * 31), .0030)): tubo([na(k0 + (k1 - k0) * i / 8, w0 + (w1 - w0) * i / 8, .0002) for i in range(9)], [.0004] + [g] * 3 + [g * .8] * 4 + [.0004], tinta('#4d5167'), 0, n, n=18, seg=8)
         contorno_fio([(s * .078, -.121, .650), (s * .096, -.123, .622), (s * .128, -.116, .598), (s * .165, -.082, .592)], .0026, LL, n, False)
         cano_alto(n, tuple(p), vi, pt)
     contorno_fio([(0, -.122, .650), (0, -.121, .600), (0, -.104, .560)], .0030, tinta(), n, False)
+    if S['simples']:       # barra branca da regata aparece entre a camisa e o short: separa os dois pretos
+        loft([(.612, .178, .130), (.640, .174, .127), (.670, .166, .120), (.70, .160, .114)], W, TR, n, topo=False, base=False); camisa_aberta(n, M, r, Z); return
     # cinto com fivela
     loft([(.655, .1745, .1255), (.662, .1765, .1275), (.692, .1765, .1275), (.699, .1745, .1255)], cel(COURO, COURO_S), TR, n, topo=False, base=False)
     for x in (-.060, .060): caixa((x, -.118 if abs(x) > .1 else -.124, .677), (.017, .020, .058), J, TR * .6, .004, n, (0, 0, x * 190 if abs(x) > .1 else x * 60))
@@ -89,7 +98,7 @@ def corpo(n, maoE, maoD, cotE, cotD, peE, peD, poseE='relax', poseD='relax', eix
 
 def camisa_aberta(n, M, r, Z):
     """Camisa preta de botão, manga curta, usada aberta por cima da regata."""
-    C = cel(PANO, PANO_S, .16, False); LL = tinta(PANO_L); T = tinta(); K = [(.648, .190, .142, .098), (.70, .188, .141, .092), (.78, .184, .138, .086), (.88, .184, .136, .080), (.96, .190, .134, .076), (1.02, .192, .126, .076), (1.066, .176, .112, .076), (1.092, .128, .094, .072), (1.108, .090, .081, .064)]
+    C = cel(PANO, PANO_S, .16, False); LL = tinta(PANO_L); T = tinta(); K = [(.668, .210, .160, .100) if S['simples'] else (.648, .190, .142, .098), (.70, .200, .153, .094) if S['simples'] else (.70, .188, .141, .092), (.78, .184, .138, .086), (.88, .184, .136, .080), (.96, .190, .134, .076), (1.02, .192, .126, .076), (1.066, .176, .112, .076), (1.092, .128, .094, .072), (1.108, .090, .081, .064)]
     A = []
     for i in range((len(K) - 1) * 4 + 1):
         u = i / 4; a = min(int(u), len(K) - 2); f = u - a; A.append([K[a][q] + (K[a + 1][q] - K[a][q]) * f for q in range(4)])
@@ -102,15 +111,16 @@ def camisa_aberta(n, M, r, Z):
     if f.normal.dot(f.calc_center_median() - Vector((0, 0, f.calc_center_median().z))) < 0: bmesh.ops.reverse_faces(bm, faces=bm.faces[:])
     E = [[tuple(l[k].co) for l in L] for k in (0, N)]; H = [tuple(v.co) for v in L[0]]; H2 = [tuple(v.co + Vector((0, 0, .012))) for v in L[0]]; o = _fim('camisa', bm, C, TR, n, (0, 0, 0), (0, 0, 0)); g = Rosto(n, o)
     for e in E: contorno_fio(e, .0046, T, n, False)
-    contorno_fio(H, .0046, T, n, False); contorno_fio([(x * 1.012, y * 1.012, z) for x, y, z in H2], .0015, LL, n, False)
+    contorno_fio(H, .0046, T, n, False); S['simples'] or contorno_fio([(x * 1.012, y * 1.012, z) for x, y, z in H2], .0015, LL, n, False)
     for s, m, c in M:       # mangas
         o_ = Vector((s * .158, 0, 1.012)); f = o_.lerp(c, .66); a = o_ - Vector((s * .040, 0, -.002)); tubo([a, o_.lerp(f, .35) + Vector((s * .004, 0, .002)), f], [.071, .074, .080], C, TR, n, n=16, tampa=False); d = (o_ - f).normalized(); x = d.cross(Vector((0, 1, 0))).normalized(); y = x.cross(d)
-        for k, rr, q, mt in ((0, .0802, .0044, T), (.014, .0798, .0015, LL)): contorno_fio([tuple(f + d * k + (x * math.cos(R(w)) + y * math.sin(R(w))) * rr) for w in range(0, 360, 12)], q, mt, n)
+        for k, rr, q, mt in ((0, .0802, .0044, T), (.014, .0798, .0015, LL))[:1 if S['simples'] else 2]: contorno_fio([tuple(f + d * k + (x * math.cos(R(w)) + y * math.sin(R(w))) * rr) for w in range(0, 360, 12)], q, mt, n)
     for s in (-1, 1):       # gola e costura da frente
         G = [(s * x, z) for x, z in ((.070, 1.100), (.092, 1.098), (.132, 1.046), (.120, 1.004), (.083, 1.020), (.078, 1.056))]; g.forma(G, cel('#454654', PANO_S, -.9, False), .009); W = []
         for (x0, z0), (x1, z1) in zip(G, G[1:] + G[:1]):
             for i in range(6): u, v = x0 + (x1 - x0) * i / 6, z0 + (z1 - z0) * i / 6; h = g.t.ray_cast(Vector((u, -3, v)), Vector((0, 1, 0))); W.append((u, (h[0].y if h[0] else -.10) - .011, v))
         contorno_fio(W, .0042, T, n)
+        if S['simples']: continue
         contorno_fio([(x + s * .013, y + .001, z) for x, y, z in E[0 if s * E[0][0][0] > 0 else 1][:24]], .0015, LL, n, False)
         if s > 0:
             for q in (3, 9, 15, 21): x, y, z = E[0 if E[0][0][0] > 0 else 1][q]; ovo((x + .007, y - .003, z), (.0052, .0035, .0052), cel('#c9ccd8'), 0, n, seg=14)

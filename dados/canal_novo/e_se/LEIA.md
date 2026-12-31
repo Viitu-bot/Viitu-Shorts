@@ -45,3 +45,6 @@ Dono escolhe letra + número → roteiro de 1 min mostrado ANTES da voz → voz 
 - **Pedido:** "a pele dele um pouco mais clara, quero olhos verdes, o all-star preto, o short troca o jeans pelo tetel preto, a blusa mantém, só que coloca uma outra peça de roupa por cima, preta".
 - **Feito** (as 3 imagens `menino_*.jpg` foram trocadas): tudo o que ele pediu; a peça de cima é uma camisa preta de botão, manga curta, usada aberta. O cinto ficou, porque ele pediu antes e não mandou tirar. O vivo branco na lateral do short foi escolha nossa.
 - O preto das roupas é um cinza bem escuro de propósito: no preto puro o contorno some.
+
+### Pesquisa Disney/Pixar e herói neutro (31/12)
+Pedido do dono depois da 2ª rodada. Tudo em `pesquisa_personagem.md`. Duas versões novas esperando a escolha: 1 gente simplificada, 2 neutro (amarelo). O cinto saiu das duas pela regra da forma simples; volta se ele pedir.
