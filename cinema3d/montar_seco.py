@@ -1,5 +1,5 @@
 """Montagem do traço seco (teste "E se", pastel): legenda branca, contador de mordidas, lembrança, voz, música que para junto com o tempo e efeitos.
-python3 cinema3d/montar_seco.py <pasta_dos_desenhos> <saida.mp4> [--so-som | --previa]   (--previa: 540 de largura, repete o último desenho que existir)
+python3 cinema3d/montar_seco.py <pasta_dos_desenhos> <saida.mp4> [--so-som | --previa] [--de=NN --ate=NN] [--som=pronto.wav]   (--previa: 540 de largura, repete o último desenho que existir)
 Cenas e tempos: pastel_plano.py · voz e palavras: projetos/es001. O som final vai para <saida>_ar.wav e as camadas para projetos/es001/saida/stems."""
 import json, subprocess, sys, math
 from pathlib import Path
@@ -16,6 +16,8 @@ ZOOM = {'01': (1, 1.05), '02': (1, 1.06), '04': (1, 1.08), '07': (1, 1.06), '11'
 TREMOR = [(N('03', .16), 9), (N('10', .25), 5), (N('20', .23), 10), (N('20', .47), 10), (N('23', .84), 12), (N('28', .80), 18), (N('51', 2.0), 7), (N('52', .42), 6)]
 GASTA = [(5, N('11', 1.45)), (4, N('12', .90)), (3, N('16', .78)), (2, N('24', .42)), (1, N('34', .66)), (0, N('35', .10))]      # quantas restam, a partir de quando
 SEM_CONTA = [(N('20'), N('22')), (N('28'), N('31')), (N('33'), N('34')), (N('37'), N('40')), (N('41', 1.0), 999)]
+
+ALTURA = {'07': .85}      # legenda mais baixa onde o rosto passa no lugar dela
 
 
 # ---------- som ----------
@@ -46,7 +48,7 @@ def musica():
     """Duas músicas (alegre e emocional). Quando o tempo para, a fita freia e a música continua abafada, longe; quando volta, volta inteira."""
     n = round(DT * SR); J = RAIZ / 'assets/musica'; A = ler(J / 'itty_bitty_8bit_kevin_macleod.mp3', 'loudnorm=I=-16:LRA=7:TP=-2'); E = ler(J / 'jogo_antigo/emocional/arcadia_kevin_macleod.mp3', 'loudnorm=I=-16:LRA=7:TP=-2'); y = np.zeros((n, 2)); t = np.arange(n) / SR
     for M, a, b, off, g in ((A, 0, N('38', .3), 0, 1.0), (E, N('38', -.1), N('48', 1.42), 2.0, 1.0), (A, N('48', 1.42), DT, 0, 1.0)):
-        i, j = round(a * SR), round(b * SR); m = np.arange(j - i) / SR + a; x = np.take(M, (np.arange(j - i) + round(off * SR)) % len(M), axis=0); mu = filtro(x, 380, 'low', 2) * 1.5; k = np.ones(j - i); s = np.zeros(j - i)
+        i, j = round(a * SR), round(b * SR); m = np.arange(j - i) / SR + a; x = np.take(M, (np.arange(j - i) + round(off * SR)) % len(M), axis=0); mu = filtro(x, 700, 'low', 2) * 1.35; k = np.ones(j - i); s = np.zeros(j - i)
         for p, v in PAROU:
             d = np.clip((m - p) / .02, 0, 1) * np.clip((v - m) / .02, 0, 1); k *= (1 - d) * (np.clip((m - v) / .16, .25, 1) if p or v else 1) ** (m > v); s = np.maximum(s, np.clip((m - p - (.45 if p > 0 else 0)) / .35, 0, 1) * np.clip((v - m) / .05, 0, 1))
         o = x * k[:, None] + mu * s[:, None] * .52
@@ -67,7 +69,7 @@ def som(saida):
         if a not in med: x = ler(B / a)[:round(2.3 * SR)].copy(); m = np.abs(x).mean(1); r = np.sqrt((m[:len(m) // 480 * 480].reshape(-1, 480) ** 2).mean(1)); med[a] = (x, np.abs(x).max(), 0 if any(k in a for k in LONGO) else float(np.argmax(r[:110])) / 100)
         x, pk, au = med[a]; x = x.copy(); L = min(len(x), round(1.3 * SR)) if 'motor' not in a else len(x); x = x[:L]; f = min(L, round(.18 * SR)); x[-f:] *= np.linspace(1, 0, f)[:, None]; soma(ef, x, t - au, db(g) / pk)
     for a, i, j, g in AMB: x = filtro(ler(B / a, 'loudnorm=I=-20:TP=-3'), 3200, 'low', 2); L = round((j - i) * SR); x = np.take(x, np.arange(L) % len(x), axis=0) * db(g + 20); f = round(.12 * SR); x[:f] *= rampa(f, 0, 1); x[-round(.03 * SR):] *= rampa(round(.03 * SR), 1, 0); soma(am, x, i)
-    mu = musica(); ev = np.sqrt(sosfiltfilt(butter(1, 4, 'low', fs=SR, output='sos'), voz.mean(1) ** 2).clip(1e-9)); du = np.clip((20 * np.log10(ev) + 34) / 12, 0, 1); mu = mu * db(-4.5 * du)[:, None] * db(-7.5); ef = ef * db(-2.5 * du)[:, None]
+    mu = musica(); ev = np.sqrt(sosfiltfilt(butter(1, 4, 'low', fs=SR, output='sos'), voz.mean(1) ** 2).clip(1e-9)); du = np.clip((20 * np.log10(ev) + 34) / 12, 0, 1); mu = mu * db(-4.5 * du)[:, None] * db(-6.2); ef = ef * db(-2.5 * du)[:, None]
     tot = voz + ef + am + mu; fi = round(.10 * SR); tot[-fi:] *= rampa(fi, 1, 0); st = PROJ / 'saida/stems'; st.mkdir(parents=True, exist_ok=True); w = str(Path(saida).with_suffix(''))
     def grava(x, arq): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '48000', '-ac', '2', '-i', '-', '-c:a', 'pcm_f32le', str(arq)], input=x.astype(np.float32).tobytes(), check=True)
     grava(voz, st / 'voz_m.wav'); grava(mu + am, st / 'leito_m.wav'); grava(ef, st / 'efeitos_m.wav'); grava(tot, w + '.wav')
@@ -106,13 +108,15 @@ def pastelzinho(W, cheio=True, larg=.094):
 
 
 def main():
-    pasta, saida = Path(sys.argv[1]), sys.argv[2]; pre = '--previa' in sys.argv; ar = som(saida)
+    pasta, saida = Path(sys.argv[1]), sys.argv[2]; pre = '--previa' in sys.argv; ate = next((a[6:] for a in sys.argv if a.startswith('--ate=')), '99'); de = next((a[5:] for a in sys.argv if a.startswith('--de=')), '00'); ar = str(Path(saida).with_name(next(a[6:] for a in sys.argv if a.startswith('--som=')))) if any(a.startswith('--som=') for a in sys.argv) else som(saida)
     if '--so-som' in sys.argv: return
     W, H = (540, 960) if pre else (1080, 1920); leg = [(cartao(t, W), a, b) for t, a, b in legendas(json.loads((PROJ / 'palavras.json').read_text()))]; IC = {e: [pastelzinho(W, c, .094 * e) for c in (False, True)] for e in (1.0, 1.25, 1.5)}
+    k_ = 3; FUNDO = Image.new('RGBA', (round(W * .64) * k_, round(W * .165) * k_)); ImageDraw.Draw(FUNDO).rounded_rectangle([0, 0, FUNDO.width - 1, FUNDO.height - 1], FUNDO.height // 3, fill=(20, 16, 31, 165)); FUNDO = FUNDO.resize((FUNDO.width // k_, FUNDO.height // k_), Image.LANCZOS)
     num = [(cartao(f'{i + 1}', W), N('44', .98 + .44 * i)) for i in range(4)]
-    cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', ar, '-c:v', 'libx264', '-crf', '23' if pre else '15', '-preset', 'veryfast' if pre else 'medium', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-t', str(DT), '-movflags', '+faststart', saida]
+    cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-ss', f'{COMECO[de] if de in COMECO else 0:.3f}', '-i', ar, '-c:v', 'libx264', '-crf', '23' if pre else '15', '-preset', 'veryfast' if pre else 'medium', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-shortest', '-t', str(DT), '-movflags', '+faststart', saida]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE); g = 0; ult = None
     for c in INI:
+        if not de <= c <= ate: g += round(DUR[c] * DES) * (FPS // DES) if c < de else 0; continue
         nq = round(DUR[c] * DES); z0, z1 = ZOOM.get(c, (1, 1.035))
         for q in range(nq):
             arq = pasta / f'{c}_{q:03d}.png'
@@ -129,6 +133,7 @@ def main():
                     a = np.asarray(im).astype(np.float32); l = a.mean(2, keepdims=True); a = a * .45 + l * np.float32([1.10, .98, .78]) * .55 + np.float32([14, 9, 0]); y, x = np.mgrid[0:H, 0:W]; b = np.clip(np.maximum(np.abs(x / W - .5) * 2 - .90, (np.abs(y / H - .5) * 2 - .943) * 1.78) / .06, 0, 1)[..., None]; a = a * (1 - b) + np.float32([255, 248, 232]) * b; im = Image.fromarray(np.clip(a, 0, 255).astype('uint8')); f = max(0, 1 - (t - N('46')) / .16); f and (im := Image.blend(im, Image.new('RGB', (W, H), '#fff8e8'), f * .8))
                 if t >= GASTA[0][1] and not any(a <= t < b for a, b in SEM_CONTA):
                     r, ti = [(a, b) for a, b in GASTA if t >= b - 1e-6][-1]; e_ = t - ti; zero = c in ('40', '41')
+                    im.paste(FUNDO, ((W - FUNDO.width) // 2, round(H * .135) - FUNDO.height // 2), FUNDO)
                     for i in range(5):
                         ch = i < r; e = 1.0
                         if r == 5: v = e_ - .09 * i; e = 1.0 if v > .2 else 1.25 if v >= 0 else 0
@@ -139,8 +144,8 @@ def main():
                     for i, (nm, a) in enumerate(num):
                         if a <= t < (num[i + 1][1] if i < 3 else a + .5): im.paste(nm, ((W - nm.width) // 2, round(H * .145) - nm.height // 2), nm)
                 for lg, a, b in leg:
-                    if a - .03 <= t < b:
-                        v = (t - a + .03) / .13; e = 1.0 if v >= 1 else .78 + .38 * v if v < .7 else 1.046 - .153 * (v - .7); q_ = lg if abs(e - 1) < .004 else lg.resize((int(lg.width * e), int(lg.height * e)), Image.BICUBIC); im.paste(q_, ((W - q_.width) // 2, round(H * .725) - q_.height // 2), q_)
+                    if a - .03 <= t < b - .031:
+                        v = (t - a + .03) / .13; e = 1.0 if v >= 1 else .78 + .38 * v if v < .7 else 1.046 - .153 * (v - .7); q_ = lg if abs(e - 1) < .004 else lg.resize((int(lg.width * e), int(lg.height * e)), Image.BICUBIC); im.paste(q_, ((W - q_.width) // 2, round(H * ALTURA.get(c, .725)) - q_.height // 2), q_)
                 p.stdin.write(im.tobytes()); g += 1
     p.stdin.close(); raise SystemExit(p.wait())
 
