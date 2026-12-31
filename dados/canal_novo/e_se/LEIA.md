@@ -23,3 +23,13 @@ Quadro sozinho: ~10 s; dois juntos: ~20 s cada (mesmo ritmo). 1 min a 12 desenho
 
 ## Próximo passo
 Dono escolhe letra + número → roteiro de 1 min mostrado ANTES da voz → voz → animação → montagem → mostrar ao dono com o tempo gasto.
+
+## Resposta do dono (31/12): "Eu gostei da ideia do pastel, mas não gostei de nenhum desses personagens. É tudo feio."
+- **Ideia escolhida: C, o pastel.** Os bonecos 1, 2 e 3 acima estão DESCARTADOS (e a cabeça de objeto também).
+- **O que deixava feio** (comparado com o canal que o dono mandou): corpo de bebê, mão de bolinha, olho arregalado, sombra borrada de brinquedo, cabeça de objeto.
+- **2ª leva** (`bonecos2.jpg`, `pastel_1.jpg` a `pastel_3.jpg`), esperando a escolha:
+  1. **Tico:** boné amarelo virado com o topete saindo, cara de quem apronta.
+  2. **Nina:** dois coques altos e jardineira, a mais expressiva.
+  3. **Zeca:** capivara com uma laranja na cabeça, que não se abala com nada.
+- Código: `cinema3d/cel.py` (kit: sombra recortada, corpo de adolescente, mão com dedos, rosto desenhado) · `cinema3d/pastel_elenco.py` (personagens e a feira parada) · `cinema3d/pastel_folhas.py` (números).
+- Tempo medido: ~5 a 6 s por imagem de 1920×1080 na cena cheia (duas ao mesmo tempo, 10 a 12 s cada). 1 min a 12 desenhos por segundo ≈ 1h10 de máquina.

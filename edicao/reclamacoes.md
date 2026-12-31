@@ -233,3 +233,8 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Erro meu:** letra no pé da tela já tinha aparecido em 25/12 (placa do vd062) e a trava só valia para os vídeos do Viitu; no teste do desenho não passei a lista de reclamações. Dono: "toda reclamação que eu fiz não é para acontecer".
 - **Trava nova:** `viitu/area_livre.py` olha o ARQUIVO PRONTO, de qualquer projeto ou teste, e barra. Está na prévia, na entrega e na regra 5 do CLAUDE.md. Na estreia achou o botão "SE INSCREVE/COMENTA" encostado na faixa do nome do canal: subiu.
 - **Regra para não repetir:** toda letra que faz parte da cena (letreiro 3D, placa, quadrinho) se confere com a tela do YouTube simulada por cima antes de mostrar.
+
+## #57 — 31/12 (dono, teste "E se você…"): "gostei da ideia do pastel, mas não gostei de nenhum desses personagens. É tudo feio"
+- **Causa:** desenhei para ser fácil de modelar (corpo de bebê, mão de bolinha, cabeça de objeto, sombra borrada) e só comparei os bonecos entre si, nunca lado a lado com o canal de referência.
+- **Feito:** kit novo `cinema3d/cel.py` (sombra recortada, corpo de ~3 cabeças, mão com dedos, tênis, olho com pálpebra) e 3 personagens novos.
+- **Regra para não repetir:** personagem novo só vai ao dono depois de: (1) ficar lado a lado com 2 quadros da referência que ele elogiou; (2) recorte ampliado de rosto, mão e objeto, sem defeito; (3) aparecer dentro da cena, não só parado na folha.
