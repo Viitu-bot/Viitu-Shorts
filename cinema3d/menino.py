@@ -1,4 +1,4 @@
-"""Personagem pedido pelo dono em 31/12: moreno, cabelo meio cacheado meio crespo castanho-ruivo, regata branca, cinto, bermuda jeans e tênis de lona de cano alto (sem marca).
+"""Personagem pedido pelo dono em 31/12: moreno claro, olhos verdes, cabelo meio cacheado meio crespo castanho-ruivo, regata branca, camisa preta aberta por cima, cinto, short de tactel preto e tênis de lona preto de cano alto (sem marca).
 Uso: <python do blender> cinema3d/menino.py <cena> <saida.png> [largura] [amostras] · cenas: folha · rosto · pastel"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -7,8 +7,9 @@ from cel import _elip, _tom, PROJ
 from traco import _fim
 import pastel_elenco as pe
 
-PELE = '#b97848'; SOMB = '#8a4d33'; RUIVO, RUIVO_S, RUIVO_L = '#a84e22', '#6e2a17', '#dd8147'
-JEANS, JEANS_S, JEANS_L = '#4a7fc4', '#2f5594', '#a9c8ee'; COSTURA = '#f0a63c'; COURO, COURO_S = '#8a4b26', '#5c2d18'; LONA, LONA_S = '#e0392f', '#a01f2c'
+PELE = '#cf9560'; SOMB = '#a5633e'; IRIS = '#43b463'; RUIVO, RUIVO_S, RUIVO_L = '#a84e22', '#6e2a17', '#dd8147'
+TACTEL, TACTEL_S, TACTEL_L = '#2f313d', '#1f202a', '#6c728c'; PANO, PANO_S, PANO_L = '#3a3b47', '#272731', '#777b90'       # preto que ainda deixa ver o traço
+COURO, COURO_S = '#8a4b26', '#5c2d18'; LONA, LONA_S = '#33343f', '#20202a'
 
 
 def cano_alto(pai, p, vira=0, pitch=0):
@@ -20,7 +21,7 @@ def cano_alto(pai, p, vira=0, pitch=0):
         bm = bmesh.new(); f = bm.faces.new([bm.verts.new((x * k, (y + .034) * k - .034, 0)) for x, y in C]); bm.normal_update(); ex = bmesh.ops.extrude_face_region(bm, geom=[f])
         for v in [g for g in ex['geom'] if isinstance(g, bmesh.types.BMVert)]: v.co.z += h
         bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:]); bmesh.ops.bevel(bm, geom=[e for e in bm.edges if e.calc_face_angle(0) > 1], offset=.005, segments=2, profile=.5, affect='EDGES'); return _fim('sola', bm, m, tr, n, (0, 0, z), (0, 0, 0))
-    placa(.040, 1.0, B, 0, TR); placa(.006, 1.014, cel('#2b3a6b'), .026, 0)
+    placa(.040, 1.0, B, 0, TR); placa(.006, 1.014, cel('#20202a'), .026, 0)
     funde([('ovo', (0, -.080, .056), (.052, .062, .034)), ('ovo', (0, -.025, .074), (.050, .070, .046)), ('ovo', (0, .038, .085), (.049, .048, .058)), ('cap', (0, .030, .11), (0, .040, .205), .049, .047)], L, TR * .9, .0085, 6, n)
     funde([('ovo', (0, -.112, .050), (.0515, .046, .033))], B, TR * .8, .007, 4, n)                         # biqueira
     tubo([(.049 * math.cos(R(w)), .040 + .048 * math.sin(R(w)), .212 - .008 * math.sin(R(w))) for w in range(0, 361, 24)], .0085, L, TR * .7, n, n=36, seg=10, tampa=False)
@@ -32,7 +33,7 @@ def cano_alto(pai, p, vira=0, pitch=0):
 
 
 def corpo(n, maoE, maoD, cotE, cotD, peE, peD, poseE='relax', poseD='relax', eixoE=None, eixoD=None, joE=None, joD=None, viraE=-14, viraD=14, pitchE=0, pitchD=0):
-    P = cel(PELE, SOMB, .10); PT = cel(PELE, SOMB, .02, False); J = cel(JEANS, JEANS_S)
+    P = cel(PELE, SOMB, .10); PT = cel(PELE, SOMB, .02, False); J = cel(TACTEL, TACTEL_S)
     # pele: tronco, ombro e braço numa peça só (sem emenda)
     Q = [('ovo', (0, 0, .955), (.150, .098, .135)), ('ovo', (0, 0, .82), (.142, .098, .13)), ('ovo', (0, .004, 1.035), (.128, .080, .052)), ('cap', (0, .008, 1.05), (0, 0, 1.20), .062, .056)]; M = []
     for s, m_, c_ in ((-1, maoE, cotE), (1, maoD, cotD)):
@@ -67,20 +68,52 @@ def corpo(n, maoE, maoD, cotE, cotD, peE, peD, poseE='relax', poseD='relax', eix
         for u in (a[0], b[0]): contorno_fio([tuple(OMB(s * u, g0 + (150 - g0) * i / 10) + Vector((0, -.001, .001))) for i in range(11)], .0040, T, n, False)
         contorno_fio([tuple(OMB(s * (a[0] + (b[0] - a[0]) * q / 6), 88) + Vector((0, .004, .002))) for q in range(7)], .0046, T, n, False)
     for a, b, c in (((-.098, .752), (-.060, .735), (-.028, .742)), ((.106, .790), (.070, .764), (.050, .768)), ((-.110, .845), (-.080, .835), (-.066, .842))): contorno_fio([tuple(Z(u, v) + Vector((0, -.002, 0))) for u, v in (a, ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - .003), b, ((c[0] + b[0]) / 2, (c[1] + b[1]) / 2 - .002), c)], .0022, tinta('#9a94c2'), n, False)          # dobrinhas do pano
-    # bermuda jeans
-    loft([(.560, .118, .092), (.595, .162, .114), (.640, .170, .121), (.668, .168, .120)], J, TR, n)
+    # short de tactel: solto, sem barra dobrada, vivo branco na lateral e brilho do tecido
+    loft([(.560, .118, .092), (.595, .164, .116), (.640, .171, .122), (.668, .168, .120)], J, TR, n); LL = tinta(TACTEL_L)
     for s, pe_, jo, vi, pt in ((-1, peE, joE, viraE, pitchE), (1, peD, joD, viraD, pitchD)):
-        p = Vector(pe_); q = Vector((s * .086, 0, .600)); j = Vector(jo) if jo else (q + p) / 2 + Vector((s * .012, -.028, .055)); tz = p + Vector((0, .034, .185)); b = q.lerp(j, .90) + Vector((s * .008, 0, 0)); d = (q - b).normalized()
-        tubo([j.lerp(q, .4), j, tz + Vector((0, 0, .075)), tz + Vector((0, 0, .03)), tz], [.052, .046, .043, .039, .037], P, TR, n, n=26); tubo([q + Vector((0, 0, .01)), q.lerp(b, .5), b], [.087, .091, .097], J, TR, n, n=18, tampa=False)
-        bar = cel(JEANS_L, '#7d9fd0'); tubo([b + d * .046, b + d * .023, b], [.1010, .1035, .1020], bar, TR * .9, n, n=8, tampa=False)                    # barra dobrada
-        for w in range(200, 345, 14): u = R(w); e = Vector((math.cos(u), math.sin(u), 0)); e = (e - d * e.dot(d)).normalized(); c0 = b + d * .036 + e * .1045; g = d.cross(e) * .0075; contorno_fio([tuple(c0 - g), tuple(c0 + g)], .0020, tinta(COSTURA), n, False)
-        contorno_fio([(s * .080, -.118, .650), (s * .098, -.120, .625), (s * .128, -.112, .605), (s * .160, -.080, .600)], .0022, tinta(COSTURA), n, False); contorno_fio([(s * .074, -.120, .650), (s * .092, -.123, .620), (s * .126, -.116, .596), (s * .163, -.082, .590)], .0032, tinta(), n, False)
+        p = Vector(pe_); q = Vector((s * .086, 0, .600)); j = Vector(jo) if jo else (q + p) / 2 + Vector((s * .012, -.028, .055)); tz = p + Vector((0, .034, .185)); b = q.lerp(j, .86) + Vector((s * .012, 0, 0)); d = (q - b).normalized()
+        tubo([j.lerp(q, .4), j, tz + Vector((0, 0, .075)), tz + Vector((0, 0, .03)), tz], [.052, .046, .041, .035, .030], P, TR, n, n=26); R0, R1 = .088, .108; tubo([q + Vector((0, 0, .01)), q.lerp(b, .5), b], [R0, .097, R1], J, TR, n, n=18, tampa=False)
+        def na(k, w, f=.002): u = R(w); e = Vector((math.cos(u), math.sin(u), 0)); e = (e - d * e.dot(d)).normalized(); return tuple(q.lerp(b, k) + e * (R0 + (.097 - R0) * min(1, k * 2) + (R1 - .097) * max(0, k * 2 - 1) + f))
+        fr = -90 + s * 52; contorno_fio([na(k / 12, fr + s * 6 * k / 12, .001) for k in range(1, 13)], .0062, cel('#ffffff', '#b9b4d6', .16, False), n, False)
+        contorno_fio([na(.88, w, .0005) for w in range(200, 345, 8)], .0016, LL, n, False)                                # costura da barra
+        for (k0, w0), (k1, w1), g in (((.34, -90 + s * 14), (.80, -90 + s * 20), .0046), ((.52, -90 + s * 28), (.76, -90 + s * 31), .0030)): tubo([na(k0 + (k1 - k0) * i / 8, w0 + (w1 - w0) * i / 8, .0002) for i in range(9)], [.0004] + [g] * 3 + [g * .8] * 4 + [.0004], tinta('#4d5167'), 0, n, n=18, seg=8)
+        contorno_fio([(s * .078, -.121, .650), (s * .096, -.123, .622), (s * .128, -.116, .598), (s * .165, -.082, .592)], .0026, LL, n, False)
         cano_alto(n, tuple(p), vi, pt)
-    contorno_fio([(.004, -.121, .650), (.004, -.121, .600), (0, -.104, .560)], .0034, tinta(), n, False); contorno_fio([(.024, -.121, .650), (.024, -.121, .612), (.010, -.112, .585)], .0020, tinta(COSTURA), n, False)
+    contorno_fio([(0, -.122, .650), (0, -.121, .600), (0, -.104, .560)], .0030, tinta(), n, False)
     # cinto com fivela
     loft([(.655, .1745, .1255), (.662, .1765, .1275), (.692, .1765, .1275), (.699, .1745, .1255)], cel(COURO, COURO_S), TR, n, topo=False, base=False)
-    for x in (-.118, .118, -.066, .066): caixa((x, -.118 if abs(x) > .1 else -.124, .677), (.017, .020, .058), J, TR * .6, .004, n, (0, 0, x * 190 if abs(x) > .1 else x * 60))
+    for x in (-.060, .060): caixa((x, -.118 if abs(x) > .1 else -.124, .677), (.017, .020, .058), J, TR * .6, .004, n, (0, 0, x * 190 if abs(x) > .1 else x * 60))
+    camisa_aberta(n, M, r, Z)
     F, Fs = '#f4c542', '#b9831c'; m = cel(F, Fs); caixa((0, -.131, .677), (.060, .012, .054), m, TR * .8, .006, n); caixa((0, -.1365, .677), (.040, .006, .034), cel(COURO, COURO_S), TR * .5, .004, n); caixa((-.004, -.141, .677), (.034, .006, .008), m, TR * .4, .003, n)
+
+
+def camisa_aberta(n, M, r, Z):
+    """Camisa preta de botão, manga curta, usada aberta por cima da regata."""
+    C = cel(PANO, PANO_S, .16, False); LL = tinta(PANO_L); T = tinta(); K = [(.648, .190, .142, .098), (.70, .188, .141, .092), (.78, .184, .138, .086), (.88, .184, .136, .080), (.96, .190, .134, .076), (1.02, .192, .126, .076), (1.066, .176, .112, .076), (1.092, .128, .094, .072), (1.108, .090, .081, .064)]
+    A = []
+    for i in range((len(K) - 1) * 4 + 1):
+        u = i / 4; a = min(int(u), len(K) - 2); f = u - a; A.append([K[a][q] + (K[a + 1][q] - K[a][q]) * f for q in range(4)])
+    bm = bmesh.new(); L = []; N = 44
+    for z, rx, ry, w in A:
+        f0 = math.degrees(math.asin(w / rx)); L.append([bm.verts.new((rx * math.sin(R(f0 + (360 - 2 * f0) * i / N)), .004 - ry * math.cos(R(f0 + (360 - 2 * f0) * i / N)), z)) for i in range(N + 1)])
+    for X, Y in zip(L, L[1:]):
+        for i in range(N): bm.faces.new((X[i], X[i + 1], Y[i + 1], Y[i]))
+    bm.faces.ensure_lookup_table(); bm.normal_update(); f = bm.faces[0]
+    if f.normal.dot(f.calc_center_median() - Vector((0, 0, f.calc_center_median().z))) < 0: bmesh.ops.reverse_faces(bm, faces=bm.faces[:])
+    E = [[tuple(l[k].co) for l in L] for k in (0, N)]; H = [tuple(v.co) for v in L[0]]; H2 = [tuple(v.co + Vector((0, 0, .012))) for v in L[0]]; o = _fim('camisa', bm, C, TR, n, (0, 0, 0), (0, 0, 0)); g = Rosto(n, o)
+    for e in E: contorno_fio(e, .0046, T, n, False)
+    contorno_fio(H, .0046, T, n, False); contorno_fio([(x * 1.012, y * 1.012, z) for x, y, z in H2], .0015, LL, n, False)
+    for s, m, c in M:       # mangas
+        o_ = Vector((s * .158, 0, 1.012)); f = o_.lerp(c, .66); a = o_ - Vector((s * .040, 0, -.002)); tubo([a, o_.lerp(f, .35) + Vector((s * .004, 0, .002)), f], [.071, .074, .080], C, TR, n, n=16, tampa=False); d = (o_ - f).normalized(); x = d.cross(Vector((0, 1, 0))).normalized(); y = x.cross(d)
+        for k, rr, q, mt in ((0, .0802, .0044, T), (.014, .0798, .0015, LL)): contorno_fio([tuple(f + d * k + (x * math.cos(R(w)) + y * math.sin(R(w))) * rr) for w in range(0, 360, 12)], q, mt, n)
+    for s in (-1, 1):       # gola e costura da frente
+        G = [(s * x, z) for x, z in ((.070, 1.100), (.092, 1.098), (.132, 1.046), (.120, 1.004), (.083, 1.020), (.078, 1.056))]; g.forma(G, cel('#454654', PANO_S, -.9, False), .009); W = []
+        for (x0, z0), (x1, z1) in zip(G, G[1:] + G[:1]):
+            for i in range(6): u, v = x0 + (x1 - x0) * i / 6, z0 + (z1 - z0) * i / 6; h = g.t.ray_cast(Vector((u, -3, v)), Vector((0, 1, 0))); W.append((u, (h[0].y if h[0] else -.10) - .011, v))
+        contorno_fio(W, .0042, T, n)
+        contorno_fio([(x + s * .013, y + .001, z) for x, y, z in E[0 if s * E[0][0][0] > 0 else 1][:24]], .0015, LL, n, False)
+        if s > 0:
+            for q in (3, 9, 15, 21): x, y, z = E[0 if E[0][0][0] > 0 else 1][q]; ovo((x + .007, y - .003, z), (.0052, .0035, .0052), cel('#c9ccd8'), 0, n, seg=14)
 
 
 def cabelo(c):
@@ -112,7 +145,7 @@ def cabelo(c):
 def menino(loc=(0, 0, 0), vira=0, humor='confiante', giro=(0, 0, 0), olha=0, **k):
     n = nada(loc, (0, 0, vira)); a = dict(maoE=(-.235, -.10, .64), cotE=(-.275, .03, .83), maoD=(.235, -.10, .64), cotD=(.275, .03, .83), peE=(-.105, -.01, 0), peD=(.115, .02, 0)); a.update(k); corpo(n, **a)
     c, o = cabeca(n, 1.385, PELE, giro); orelhas(c, PELE); r = Rosto(c, o, olha); r.fita([(-.206, .200), (-.180, .176), (-.10, .174), (0, .178), (.10, .174), (.180, .176), (.206, .200)], [.010, .026, .028, .028, .028, .026, .010], tinta(SOMB), .002, n=40); cabelo(c)
-    pe._expr(r, humor, PELE, '#8a4a1c', '#5a2415', sb=-.014, cor_bo='#e2603f'); return n
+    pe._expr(r, humor, PELE, IRIS, '#5a2415', sb=-.014, cor_bo='#e2603f'); return n
 
 
 # ---------- cenas ----------

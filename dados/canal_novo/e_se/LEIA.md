@@ -40,3 +40,8 @@ Dono escolhe letra + número → roteiro de 1 min mostrado ANTES da voz → voz 
 - Tênis de lona vermelho de cano alto SEM a marca (sem estrela nem nome).
 - Ainda não modelado: costas da regata (só aparece se ele virar de costas).
 - Esperando: ok do dono no desenho e o nome. Depois: texto de 1 minuto, mostrado antes da voz.
+
+### Ajustes do dono (31/12, 2ª rodada)
+- **Pedido:** "a pele dele um pouco mais clara, quero olhos verdes, o all-star preto, o short troca o jeans pelo tetel preto, a blusa mantém, só que coloca uma outra peça de roupa por cima, preta".
+- **Feito** (as 3 imagens `menino_*.jpg` foram trocadas): tudo o que ele pediu; a peça de cima é uma camisa preta de botão, manga curta, usada aberta. O cinto ficou, porque ele pediu antes e não mandou tirar. O vivo branco na lateral do short foi escolha nossa.
+- O preto das roupas é um cinza bem escuro de propósito: no preto puro o contorno some.
