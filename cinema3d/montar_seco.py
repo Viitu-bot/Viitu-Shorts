@@ -17,7 +17,7 @@ TREMOR = [(N('03', .16), 9), (N('10', .25), 5), (N('20', .23), 10), (N('20', .47
 GASTA = [(5, N('11', 1.45)), (4, N('12', .90)), (3, N('16', .78)), (2, N('24', .42)), (1, N('34', .66)), (0, N('35', .10))]      # quantas restam, a partir de quando
 SEM_CONTA = [(N('20'), N('22')), (N('28'), N('31')), (N('33'), N('34')), (N('37'), N('40')), (N('41', 1.0), 999)]
 
-ALTURA = {'07': .85}      # legenda mais baixa onde o rosto passa no lugar dela
+ALTURA = {'07': .85, '20': .87, '23': .89, '36': .82, '38': .85, '39': .85, '40': .85, '45': .84, '46': .90, '47': .84}      # legenda mais baixa onde ela cobriria rosto, caixa, migalha ou a pontinha
 
 
 # ---------- som ----------
@@ -89,8 +89,8 @@ def legendas(P):
     out[-1][2] += .35; return out
 
 
-def cartao(txt, W):
-    f = ImageFont.truetype(str(Path(__file__).parent / 'fontes/Anton.ttf'), round(W * .104)); d = ImageDraw.Draw(Image.new('L', (1, 1))); s = round(W * .0125)
+def cartao(txt, W, corpo=.104):
+    f = ImageFont.truetype(str(Path(__file__).parent / 'fontes/Anton.ttf'), round(W * corpo)); d = ImageDraw.Draw(Image.new('L', (1, 1))); s = round(W * .0125)
     while d.textlength(txt, font=f) > W * .80: f = f.font_variant(size=f.size - 3)
     x0, y0, x1, y1 = d.textbbox((0, 0), txt, font=f, stroke_width=s); im = Image.new('RGBA', (x1 - x0 + 16, y1 - y0 + 22)); d = ImageDraw.Draw(im); o = (8 - x0, 6 - y0)
     d.text((o[0], o[1] + round(W * .006)), txt, font=f, fill='#14101f', stroke_width=s, stroke_fill='#14101f'); d.text(o, txt, font=f, fill='#ffffff', stroke_width=s, stroke_fill='#14101f'); return im
@@ -103,7 +103,7 @@ def pastelzinho(W, cheio=True, larg=.094):
         d.rounded_rectangle(R_, 46, fill='#14101f'); a = 24; d.rounded_rectangle([k + a, k + a, k + w - a, k + h - a], 30, fill='#f6b84a'); d.ellipse([k + 78, k + 100, k + w - 70, k + h - 96], fill='#ffcf72')
         for i in range(7): z = k + 58 + i * 48; d.line([(k + w - 58, z), (k + w - 28, z)], fill='#a85a18', width=10)
         for i in range(5): x = k + 60 + i * 44; d.line([(x, k + h - 56), (x, k + h - 28)], fill='#a85a18', width=10)
-    else: d.rounded_rectangle(R_, 46, fill=(20, 16, 31, 120), outline=(255, 255, 255, 150), width=14)
+    else: d.rounded_rectangle(R_, 46, fill=(20, 16, 31, 120), outline=(255, 255, 255, 120), width=14)
     q = round(W * larg); return im.resize((q, round(q * im.height / im.width)), Image.LANCZOS).rotate(8, Image.BICUBIC, expand=True)
 
 
@@ -111,8 +111,8 @@ def main():
     pasta, saida = Path(sys.argv[1]), sys.argv[2]; pre = '--previa' in sys.argv; ate = next((a[6:] for a in sys.argv if a.startswith('--ate=')), '99'); de = next((a[5:] for a in sys.argv if a.startswith('--de=')), '00'); ar = str(Path(saida).with_name(next(a[6:] for a in sys.argv if a.startswith('--som=')))) if any(a.startswith('--som=') for a in sys.argv) else som(saida)
     if '--so-som' in sys.argv: return
     W, H = (540, 960) if pre else (1080, 1920); leg = [(cartao(t, W), a, b) for t, a, b in legendas(json.loads((PROJ / 'palavras.json').read_text()))]; IC = {e: [pastelzinho(W, c, .094 * e) for c in (False, True)] for e in (1.0, 1.25, 1.5)}
-    k_ = 3; FUNDO = Image.new('RGBA', (round(W * .64) * k_, round(W * .165) * k_)); ImageDraw.Draw(FUNDO).rounded_rectangle([0, 0, FUNDO.width - 1, FUNDO.height - 1], FUNDO.height // 3, fill=(20, 16, 31, 165)); FUNDO = FUNDO.resize((FUNDO.width // k_, FUNDO.height // k_), Image.LANCZOS)
-    num = [(cartao(f'{i + 1}', W), N('44', .98 + .44 * i)) for i in range(4)]
+    k_ = 3; FUNDO = Image.new('RGBA', (round(W * .64) * k_, round(W * .165) * k_)); ImageDraw.Draw(FUNDO).rounded_rectangle([0, 0, FUNDO.width - 1, FUNDO.height - 1], FUNDO.height // 3, fill=(20, 16, 31, 232)); FUNDO = FUNDO.resize((FUNDO.width // k_, FUNDO.height // k_), Image.LANCZOS)
+    num = [(cartao(f'{i + 1}', W, .16), N('44', .98 + .44 * i)) for i in range(4)]
     cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-ss', f'{COMECO[de] if de in COMECO else 0:.3f}', '-i', ar, '-c:v', 'libx264', '-crf', '23' if pre else '15', '-preset', 'veryfast' if pre else 'medium', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-shortest', '-t', str(DT), '-movflags', '+faststart', saida]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE); g = 0; ult = None
     for c in INI:
