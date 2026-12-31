@@ -88,3 +88,14 @@ Texto aprovado. Amostra: 1ª frase + "Nhac. A feira inteira congela.", mesmas co
 
 Fora da lista de propósito: Otto (é do Viitu) e Lax (foi do Bichos da Vó). Esperando a escolha do dono.
 Cuidado: `viitu.voz.auto_cut` usa um arquivo temporário com nome fixo na pasta; nunca gravar duas vozes ao mesmo tempo na mesma pasta (misturou os áudios na 1ª tentativa).
+
+### 2ª rodada de vozes (31/12: "Gostei mais da voz 3, mas não acho que ela seja melhor. Me manda mais 3.")
+- Referência: a 3 (jovem, amigo contando). Achado: ela é a voz brasileira jovem mais usada da biblioteca da ElevenLabs (932 milhões de letras em 1 ano), então o público já ouviu em muito canal.
+- Gravadas 6 da biblioteca (não entram nas 10 vagas da conta), mandadas 3:
+| Nº | Voz | voice_id | Ritmo | Variação do tom |
+|---|---|---|---|---|
+| 4 | Nikolas, brincalhão | qFUlzR6oDn8rdvk5O5jr | 2,7 palavras/s | 14 semitons |
+| 5 | Gabriel Casual, amigo contando | BECjFqjKpX1jVslC0trK | 2,7 | 12 |
+| 6 | Zozo, empolgado | 4dlXQwYXFHlCAUmQAu9j | 2,8 | 16 (a voz 3 tem 17) |
+- Ficaram de fora: Davi Andrei `2CECaLAGTS5NRGxgbcxr`, Paulo `o1OFbwdvCgUIEgO4HfqF`, Caio `Vo3lgHqRkD6mBfAYzAGm`.
+- Nota do Gemini às cegas, 3 ordens diferentes: muda muito com a ordem; só a do Nikolas ficou alta nas três. Pista fraca, decide o ouvido do dono.
