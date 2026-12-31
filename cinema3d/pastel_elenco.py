@@ -116,7 +116,7 @@ def pastel(pai, loc, rot=(0, 0, 0), e=1.0, mordido=True, papel=True, dedos=None)
     def canto(cx, cy, a0, r=.022): return [(cx + r * math.cos(R(a0 + q)), cy + r * math.sin(R(a0 + q))) for q in range(0, 91, 18)]
     P = canto(w - .022, -h + .022, -90) + canto(w - .022, h - .022, 0)
     if mordido:
-        for cx, cy, r_ in ((.022, h + .004, .052), (-.074, h - .040, .056)): P += [(cx + r_ * math.cos(R(q)), cy + r_ * math.sin(R(q))) for q in range(10, -171, -20)]
+        for cx, cy, r_, a0, a1 in ((.022, h + .004, .052, 10, -136), (-.074, h - .040, .056, -14, -171)): P += [(cx + r_ * math.cos(R(q)), cy + r_ * math.sin(R(q))) for q in range(a0, a1, -18)]      # o dente entre as duas mordidas é rombudo (fino virava rachadura no rosto)
         P = [p for p in P if p[1] <= h + .001 and p[0] >= -w - .001]
     else: P += canto(-w + .022, h - .022, 90)
     P += canto(-w + .022, -h + .022, 180); chapa(P, .030, M, 0, n, (0, -.015, 0), canto=0); contorno_fio([(x, -.010, z) for x, z in P], .0066, tinta(), n)

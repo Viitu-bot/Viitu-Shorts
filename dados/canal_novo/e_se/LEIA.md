@@ -51,3 +51,10 @@ Pedido do dono depois da 2ª rodada. Tudo em `pesquisa_personagem.md`. Duas vers
 
 ### Novo modelo e traço seco (31/12, noite)
 O dono mandou o canal O Cara Mais Inteligente do Mundo e quer esse estilo. Ver `modelo_cara_inteligente.md`. O menino foi refeito nesse traço (gente, não neutro). Próximo passo depois do "gostei": texto de 1 minuto do pastel, em pé, antes da voz.
+
+### Neutro como o TOI, no traço seco (31/12, noite)
+- **Pedido:** boneco "mais neutro como Toy, mas com o estilo do segundo"; tirar a listra branca do short; talvez nem ter nome; estudar o TOI inteiro (`../estudo_toi.md`).
+- **Feito:** listra fora de todas as versões. `neutro_versoes.jpg`: 1 moreno, 2 neutro com cabelo (indicado), 3 neutro liso. Na cena: `neutro_1.jpg` a `neutro_3.jpg` (versão 2). No mundo neutro ninguém tem cor de pele: muda o cabelo e a roupa. Uso: `cinema3d/seco.py q1:pb` (`moreno`, `pb`, `careca`).
+- **Por que a 2:** é neutra como a do TOI e continua sendo só nossa; a 3 fica perto da bola branca que vários canais já usam.
+- **Nome:** nenhum. O narrador chama de "você".
+- **Próximo passo:** com o ok, texto de 60 a 90 s do pastel com o roteiro do TOI, mostrado antes da voz.

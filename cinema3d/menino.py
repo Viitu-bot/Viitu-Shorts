@@ -39,7 +39,7 @@ def cano_alto(pai, p, vira=0, pitch=0):
 
 
 def corpo(n, maoE, maoD, cotE, cotD, peE, peD, poseE='relax', poseD='relax', eixoE=None, eixoD=None, joE=None, joD=None, viraE=-14, viraD=14, pitchE=0, pitchD=0):
-    P = cel(PELE, SOMB, .10); PT = cel(PELE, SOMB, .02, False); J = cel(TACTEL, TACTEL_S)
+    P = cel(PELE, SOMB, .10, not S['simples']); PT = cel(PELE, SOMB, .02, False); J = cel(TACTEL, TACTEL_S)
     # pele: tronco, ombro e braço numa peça só (sem emenda)
     Q = [('ovo', (0, 0, .955), (.150, .098, .135)), ('ovo', (0, 0, .82), (.142, .098, .13)), ('ovo', (0, .004, 1.035), (.128, .080, .052)), ('cap', (0, .008, 1.05), (0, 0, 1.20), .062, .056)]; M = []
     for s, m_, c_ in ((-1, maoE, cotE), (1, maoD, cotD)):
@@ -80,7 +80,7 @@ def corpo(n, maoE, maoD, cotE, cotD, peE, peD, poseE='relax', poseD='relax', eix
         p = Vector(pe_); q = Vector((s * .086, 0, .600)); j = Vector(jo) if jo else (q + p) / 2 + Vector((s * .012, -.028, .055)); tz = p + Vector((0, .034, .185)); b = q.lerp(j, .86) + Vector((s * .012, 0, 0)); d = (q - b).normalized()
         tubo([j.lerp(q, .4), j, tz + Vector((0, 0, .075)), tz + Vector((0, 0, .03)), tz], [.052, .046, .041, .035, .030], P, TR, n, n=26); R0, R1 = .088, .108; tubo([q + Vector((0, 0, .01)), q.lerp(b, .5), b], [R0, .097, R1], J, TR, n, n=18, tampa=False)
         def na(k, w, f=.002): u = R(w); e = Vector((math.cos(u), math.sin(u), 0)); e = (e - d * e.dot(d)).normalized(); return tuple(q.lerp(b, k) + e * (R0 + (.097 - R0) * min(1, k * 2) + (R1 - .097) * max(0, k * 2 - 1) + f))
-        fr = -90 + s * 52; contorno_fio([na(k / 12, fr + s * 6 * k / 12, .001) for k in range(1, 13)], .0062, cel('#ffffff', '#b9b4d6', .16, False), n, False)
+        fr = -90 + s * 52; S['simples'] or contorno_fio([na(k / 12, fr + s * 6 * k / 12, .001) for k in range(1, 13)], .0062, cel('#ffffff', '#b9b4d6', .16, False), n, False)
         if S['simples']: cano_alto(n, tuple(p), vi, pt); continue
         contorno_fio([na(.88, w, .0005) for w in range(200, 345, 8)], .0016, LL, n, False)                                # costura da barra
         for (k0, w0), (k1, w1), g in (((.34, -90 + s * 14), (.80, -90 + s * 20), .0046), ((.52, -90 + s * 28), (.76, -90 + s * 31), .0030)): tubo([na(k0 + (k1 - k0) * i / 8, w0 + (w1 - w0) * i / 8, .0002) for i in range(9)], [.0004] + [g] * 3 + [g * .8] * 4 + [.0004], tinta('#4d5167'), 0, n, n=18, seg=8)
@@ -88,7 +88,7 @@ def corpo(n, maoE, maoD, cotE, cotD, peE, peD, poseE='relax', poseD='relax', eix
         cano_alto(n, tuple(p), vi, pt)
     contorno_fio([(0, -.122, .650), (0, -.121, .600), (0, -.104, .560)], .0030, tinta(), n, False)
     if S['simples']:       # barra branca da regata aparece entre a camisa e o short: separa os dois pretos
-        loft([(.612, .178, .130), (.640, .174, .127), (.670, .166, .120), (.70, .160, .114)], W, TR, n, topo=False, base=False); camisa_aberta(n, M, r, Z); return
+        loft([(.612, .178, .130), (.640, .174, .127), (.670, .166, .120), (.70, .160, .114)], W, TR, n, topo=False, base=False); S.get('fechada') or camisa_aberta(n, M, r, Z); return
     # cinto com fivela
     loft([(.655, .1745, .1255), (.662, .1765, .1275), (.692, .1765, .1275), (.699, .1745, .1255)], cel(COURO, COURO_S), TR, n, topo=False, base=False)
     for x in (-.060, .060): caixa((x, -.118 if abs(x) > .1 else -.124, .677), (.017, .020, .058), J, TR * .6, .004, n, (0, 0, x * 190 if abs(x) > .1 else x * 60))

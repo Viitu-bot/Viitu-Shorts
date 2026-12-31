@@ -11,6 +11,13 @@ from traco import _fim, _tom, CLIMA
 
 C.SOMBRA[0] = (.56, .46, .66); C.ALC[0] = 2.3
 PELE, SOMB = '#dba066', '#9c5f56'
+PELO = ['#a14a22', '#5f2620', '#7d3620']; TIPO = ['moreno']      # moreno · pb (preto e branco, só o olho tem cor) · careca (cabeça lisa, como o herói do TOI)
+TONS = {'moreno': (PELE, SOMB, PELO[:]), 'pb': ('#fdf4e4', '#b7a9c4', ['#34333f', '#1f1e29', '#2a2933']), 'careca': ('#fdf4e4', '#b7a9c4', ['#34333f', '#1f1e29', '#2a2933'])}
+
+
+def tipo(q):
+    global PELE, SOMB
+    TIPO[0] = q; PELE, SOMB, PELO[:] = TONS[q][0], TONS[q][1], TONS[q][2]
 CREME, IRIS_ = '#fbf0dc', '#3fa35a'
 
 
@@ -48,7 +55,7 @@ def facetas(L, mat, pai, traco=TR * 1.2, sub=1, treme=.06, semente=3):
 
 
 def cachos(c):
-    H = cel('#a14a22', '#5f2620', .22, False); funde([('ovo', (0, .055, .085), (.282, .246, .225)), ('ovo', (0, .15, -.02), (.232, .15, .18))], cel('#7d3620', '#5f2620', .1, False), TR, .013, 4, c)
+    H = cel(PELO[0], PELO[1], .22, False); funde([('ovo', (0, .055, .085), (.282, .246, .225)), ('ovo', (0, .15, -.02), (.232, .15, .18))], cel(PELO[2], PELO[1], .1, False), TR, .013, 4, c)
     L = []
     for x, z, r in ((-.268, .020, .072), (-.262, .125, .092), (-.205, .235, .102), (-.090, .305, .108), (.050, .325, .112), (.175, .270, .106), (.256, .160, .096), (.278, .045, .076)): L.append(((x, -.010, z), r))
     for x, z, r in ((-.190, .165, .084), (-.085, .212, .090), (.045, .228, .094), (.165, .176, .086)): L.append(((x, -.165 + abs(x) * .42, z), r))
@@ -60,14 +67,23 @@ def cachos(c):
 def heroi(loc=(0, 0, 0), vira=0, humor='seco', giro=(0, 0, 0), olha=0, mira=(0, 0), **k):
     m.S['simples'] = True; m.PELE, m.SOMB = PELE, SOMB; n = nada(loc, (0, 0, vira)); a = dict(maoE=(-.235, -.10, .64), cotE=(-.275, .03, .83), maoD=(.235, -.10, .64), cotD=(.275, .03, .83), peE=(-.105, -.01, 0), peD=(.115, .02, 0)); a.update(k); corpo(n, **a); m.S['simples'] = False
     c = nada((0, -.012, 1.392), giro, n); pl = cel(PELE, SOMB, -.12, False); o = funde([('ovo', (0, .012, .010), (.280, .264, .254)), ('ovo', (0, -.020, -.070), (.244, .222, .176))], pl, TR * 1.15, .013, 14, c, nome='cabeca')
-    for s in (-1, 1): ovo((s * .276, .020, -.052), (.036, .030, .052), pl, TR, c, (0, s * 12, 0), seg=24)
-    r = Rosto(c, o, olha); cachos(c); cara(r, humor, olha=mira); return n
+    if TIPO[0] != 'careca':
+        for s in (-1, 1): ovo((s * .276, .020, -.052), (.036, .030, .052), pl, TR, c, (0, s * 12, 0), seg=24)
+        cachos(c)
+    r = Rosto(c, o, olha); cara(r, humor, pelo='#4a1f12' if TIPO[0] == 'moreno' else '#1f1e29', olha=mira); return n
 
 
 def _povo(r, humor, pele, iris, sob, cilio=False, v=-.016, du=.098, cor_bo='#e8694f', sb=0): cara(r, {'feliz': HUMOR_POVO[0]}.get(humor, 'normal'), '#5a3a28', escuro(sob, (.6, .55, .6)))
 
 
 HUMOR_POVO = ['susto']; pe._expr = _povo      # a feira inteira passa a ter o mesmo traço de rosto
+_gente0 = pe.povo
+
+
+def _gente(loc, vira, cfg, pele, *r, **k): return _gente0(loc, vira, cfg, pele if TIPO[0] == 'moreno' else TONS['pb'][0], *r, **k)      # no mundo neutro ninguém tem cor de pele: muda o cabelo e a roupa
+
+
+pe.povo = _gente
 
 
 def foto_pe(saida, W, N): foto(saida, W, W * 16 // 9, N)
@@ -118,5 +134,5 @@ from pastel_elenco import pastel  # noqa: E402
 CENAS = dict(corpo=corpo_, rosto=rosto, q1=q1, q2=q2, q3=q3)
 if __name__ == '__main__':
     import time
-    q, saida = sys.argv[1], os.path.abspath(sys.argv[2]); W = int(sys.argv[3]) if len(sys.argv) > 3 else 540; N = int(sys.argv[4]) if len(sys.argv) > 4 else 6
-    t = time.time(); zerar(); CENAS[q](); t2 = time.time(); foto_pe(saida, W, N); print(q, 'montar', round(t2 - t, 1), 's · imagem', round(time.time() - t2, 1), 's')
+    q, saida = sys.argv[1].split(':')[0],  os.path.abspath(sys.argv[2]); W = int(sys.argv[3]) if len(sys.argv) > 3 else 540; N = int(sys.argv[4]) if len(sys.argv) > 4 else 6
+    tipo((sys.argv[1] + ':moreno').split(':')[1]); t = time.time(); zerar(); CENAS[q](); t2 = time.time(); foto_pe(saida, W, N); print(q, 'montar', round(t2 - t, 1), 's · imagem', round(time.time() - t2, 1), 's')
