@@ -89,3 +89,4 @@ Regra do dono 13/12: terminou o vídeo → manda o pacote → espera o "pode" �
   vd089 motosserra 07/01 06h · neJQmGPxR-U (postId 91e3ee42-6a4c-4266-a34c-3fb41d082a24)
   vd090 nuvens 07/01 18h · MXaseVB-chg (postId 79b8eca4-c66f-444a-abf0-b10442b4da6b)
   Agenda cheia até 07/01 (2 por dia). Vazio: de 08/01 em diante (1 por dia). O vidIQ mostra o rascunho do YouTube 'sem horário' ao reler, mas o horário vai certo.
+  /tema marcado para seg 04/01 14h50 (trig_019sxQRNbdFfb1CWnNqaLwKg, dono 30/12): 7 cenas de 08 a 14/01. Na rotina da manhã de 04/01, NÃO rodar o /tema.

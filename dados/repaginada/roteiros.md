@@ -35,3 +35,9 @@ Assistir ao clipe cru **sem som** e ver qual pergunta vem na cabeça:
 - **Nos quatro:** o pulo do gato, a piada de boteco, o CTA-ponte e o loop continuam, e o limite de 25 s também (conselho de 30/12, `dados/conselho/2026-12-30_1045_*`). Isto NÃO é rodízio de formatos.
 - O formato continua um só (`cena_real`, 15–25 s, pessoa no 1º quadro). Muda só o esqueleto do texto.
 - Anotar o tipo em `projetos/<p>/notas.md` ("tipo de roteiro") e comparar os 20 no fim. Os primeiros com a regra: vd085 a vd090 (4 segredos, 2 histórias).
+
+## Aposta anotada em 30/12 (dono: a escada "começa entregando o ouro já, não?")
+Medido nas vozes prontas, em que ponto do texto a resposta aparece: **vd078 escada 7 s (1/3 do vídeo)**, vd087 chaminé 7 s (1/3), as outras 11 entre 46% e 85%. Na amostra do nicho a resposta sai em 14 s, mas isso não separou alto de baixo. Os dois passam na trava (mínimo 25%).
+- Na escada a 1ª frase também conta que deu certo ("levanta… sozinho"). Sobra só "como?", e ela é respondida logo depois.
+- **De 08/01 em diante, testar:** a 1ª frase mostra o absurdo sem dizer se deu certo ("tenta levantar…", "tá escorregando em cima dele…") e o truque fica da metade em diante.
+- **Prova:** curva do vd078 entre 6 e 9 s no Studio. Queda forte ali confirma; reta derruba a aposta. Ver no /tema de 04/01, antes da chaminé sair (06/01 06h).
