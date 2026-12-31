@@ -58,3 +58,8 @@ O dono mandou o canal O Cara Mais Inteligente do Mundo e quer esse estilo. Ver `
 - **Por que a 2:** é neutra como a do TOI e continua sendo só nossa; a 3 fica perto da bola branca que vários canais já usam.
 - **Nome:** nenhum. O narrador chama de "você".
 - **Próximo passo:** com o ok, texto de 60 a 90 s do pastel com o roteiro do TOI, mostrado antes da voz.
+
+### Escolha do dono (31/12): "quero o neutro liso, pode escrever o texto do pastel"
+- **Herói fechado: versão 3, neutro liso.** Sem nome. É o padrão do `cinema3d/seco.py`; `neutro_1` a `neutro_3.jpg` agora são com ele.
+- **Beto, o melhor amigo:** ficou com o cabelo cacheado que o dono tinha pedido, com roupa colorida (`dupla.jpg`).
+- **Texto:** `roteiro_pastel.md`, esperando o "pode". Depois: escolher a voz (amostras curtas), animar, montar.

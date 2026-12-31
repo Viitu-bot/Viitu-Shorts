@@ -9,7 +9,7 @@ import pastel_elenco as pe
 
 PELE = '#cf9560'; SOMB = '#a5633e'; IRIS = '#43b463'; RUIVO, RUIVO_S, RUIVO_L = '#a84e22', '#6e2a17', '#dd8147'
 TACTEL, TACTEL_S, TACTEL_L = '#2f313d', '#1f202a', '#6c728c'; PANO, PANO_S, PANO_L = '#3a3b47', '#272731', '#777b90'       # preto que ainda deixa ver o traço
-COURO, COURO_S = '#8a4b26', '#5c2d18'; LONA, LONA_S = '#33343f', '#20202a'
+GOLA = '#454654'; COURO, COURO_S = '#8a4b26', '#5c2d18'; LONA, LONA_S = '#33343f', '#20202a'
 
 
 S = {'simples': False}      # heroi.py liga: tira costura, bolso, botão, ilhós, cinto e dobrinha (regra da forma simples)
@@ -116,7 +116,7 @@ def camisa_aberta(n, M, r, Z):
         o_ = Vector((s * .158, 0, 1.012)); f = o_.lerp(c, .66); a = o_ - Vector((s * .040, 0, -.002)); tubo([a, o_.lerp(f, .35) + Vector((s * .004, 0, .002)), f], [.071, .074, .080], C, TR, n, n=16, tampa=False); d = (o_ - f).normalized(); x = d.cross(Vector((0, 1, 0))).normalized(); y = x.cross(d)
         for k, rr, q, mt in ((0, .0802, .0044, T), (.014, .0798, .0015, LL))[:1 if S['simples'] else 2]: contorno_fio([tuple(f + d * k + (x * math.cos(R(w)) + y * math.sin(R(w))) * rr) for w in range(0, 360, 12)], q, mt, n)
     for s in (-1, 1):       # gola e costura da frente
-        G = [(s * x, z) for x, z in ((.070, 1.100), (.092, 1.098), (.132, 1.046), (.120, 1.004), (.083, 1.020), (.078, 1.056))]; g.forma(G, cel('#454654', PANO_S, -.9, False), .009); W = []
+        G = [(s * x, z) for x, z in ((.070, 1.100), (.092, 1.098), (.132, 1.046), (.120, 1.004), (.083, 1.020), (.078, 1.056))]; g.forma(G, cel(GOLA, PANO_S, -.9, False), .009); W = []
         for (x0, z0), (x1, z1) in zip(G, G[1:] + G[:1]):
             for i in range(6): u, v = x0 + (x1 - x0) * i / 6, z0 + (z1 - z0) * i / 6; h = g.t.ray_cast(Vector((u, -3, v)), Vector((0, 1, 0))); W.append((u, (h[0].y if h[0] else -.10) - .011, v))
         contorno_fio(W, .0042, T, n)

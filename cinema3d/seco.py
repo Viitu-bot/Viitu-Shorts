@@ -70,7 +70,20 @@ def heroi(loc=(0, 0, 0), vira=0, humor='seco', giro=(0, 0, 0), olha=0, mira=(0, 
     if TIPO[0] != 'careca':
         for s in (-1, 1): ovo((s * .276, .020, -.052), (.036, .030, .052), pl, TR, c, (0, s * 12, 0), seg=24)
         cachos(c)
-    r = Rosto(c, o, olha); cara(r, humor, pelo='#4a1f12' if TIPO[0] == 'moreno' else '#1f1e29', olha=mira); return n
+    r = Rosto(c, o, olha); cara(r, humor, IRIS_, pelo='#4a1f12' if TIPO[0] == 'moreno' else '#1f1e29', olha=mira); return n
+
+
+ROUPA_BETO = dict(GOLA='#f0a45c', PANO='#d9792b', PANO_S='#9a4a24', PANO_L='#f0a45c', TACTEL='#3f6ea6', TACTEL_S='#2a4a78', TACTEL_L='#8fb4dc', LONA='#c8312f', LONA_S='#8a2226')
+
+
+def beto(loc=(0, 0, 0), vira=0, humor='normal', **k):
+    """O melhor amigo: o cabelo cacheado que o dono pediu, com roupa colorida e olho aberto (o contrário do herói liso e calmo)."""
+    global IRIS_
+    q, ir, v = TIPO[0], IRIS_, {c: getattr(m, c) for c in ROUPA_BETO}; tipo('pb'); IRIS_ = '#7a4a26'
+    for c, x in ROUPA_BETO.items(): setattr(m, c, x)
+    n = heroi(loc, vira, humor, **k); IRIS_ = ir; tipo(q)
+    for c, x in v.items(): setattr(m, c, x)
+    return n
 
 
 def _povo(r, humor, pele, iris, sob, cilio=False, v=-.016, du=.098, cor_bo='#e8694f', sb=0): cara(r, {'feliz': HUMOR_POVO[0]}.get(humor, 'normal'), '#5a3a28', escuro(sob, (.6, .55, .6)))
@@ -130,9 +143,14 @@ def q3():          # mastiga na cara do congelado
     C.ALC[0] = 1.0; cena(.84, 'susto', VARAL); n = heroi((-1.05, .10, 0), -4, 'mastiga', (0, 0, 14), **PASTEL); pastel(n, (.085, -.365, 1.080), (0, -18, 0), .95, dedos=PELE); camera((-.95, -3.4, 1.42), (-1.32, .10, 1.32), 54)
 
 
+def dupla():       # "me dá a pontinha?" "depois."
+    cena(0, 'normal', VARAL); n = heroi((-.42, -1.30, 0), 16, 'desconfia', (0, 0, 4), **PASTEL); pastel(n, (.085, -.365, 1.080), (0, -18, 0), .95, dedos=PELE)
+    beto((.36, -1.18, 0), -24, 'normal', giro=(0, 6, -16), mira=(-.010, -.006), maoE=(-.250, -.30, 1.02), cotE=(-.330, -.06, .84), poseE='aberta'); camera((-.36, -5.6, 1.25), (-.02, -1.3, 1.24), 51)
+
+
 from pastel_elenco import pastel  # noqa: E402
-CENAS = dict(corpo=corpo_, rosto=rosto, q1=q1, q2=q2, q3=q3)
+CENAS = dict(corpo=corpo_, rosto=rosto, q1=q1, q2=q2, q3=q3, dupla=dupla)
 if __name__ == '__main__':
     import time
     q, saida = sys.argv[1].split(':')[0],  os.path.abspath(sys.argv[2]); W = int(sys.argv[3]) if len(sys.argv) > 3 else 540; N = int(sys.argv[4]) if len(sys.argv) > 4 else 6
-    tipo((sys.argv[1] + ':moreno').split(':')[1]); t = time.time(); zerar(); CENAS[q](); t2 = time.time(); foto_pe(saida, W, N); print(q, 'montar', round(t2 - t, 1), 's · imagem', round(time.time() - t2, 1), 's')
+    tipo((sys.argv[1] + ':careca').split(':')[1]); t = time.time(); zerar(); CENAS[q](); t2 = time.time(); foto_pe(saida, W, N); print(q, 'montar', round(t2 - t, 1), 's · imagem', round(time.time() - t2, 1), 's')
