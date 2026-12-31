@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "id": "6B0h_Xk9eNk",
+  "link": "https://youtube.com/shorts/6B0h_Xk9eNk",
+  "titulo": "Combata a anemia com esse truque de cozinha 🍲 #dicas #ferro",
+  "canal": "HenriShorts",
+  "handle": "@henrishortsofc",
+  "inscritos_canal": 33100,
+  "publicado": "2026-12-29T14:00",
+  "duracao_s": 24,
+  "views": 1014720,
+  "likes": 28516,
+  "comentarios": 90,
+  "origem": "enviado pelo dono"
+ },
+ "raiox": {
+  "duracao_s": 24,
+  "gancho": {
+   "frase_falada": "Se você soubesse porque no Camboja as famílias cozinham com esse peixinho de ferro",
+   "o_que_aparece_no_frame_0": "Um garfo tirando um peixe de metal de dentro de uma panela com macarrão fervendo",
+   "texto_na_tela": "soubesse",
+   "por_que_prende": "Cria curiosidade imediata ao mostrar um objeto inusitado (peixe de ferro) sendo cozinhado junto com comida, despertando o mistério cultural/científico."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:05",
+    "funcao": "gancho",
+    "narracao": "Se você soubesse por que no Camboja as famílias cozinham com esse peixinho de ferro, talvez nunca mais cozinhasse do mesmo jeito.",
+    "imagem": "Cortes rápidos de panelas e pratos onde o peixe de ferro é mergulhado na comida fervendo."
+   },
+   {
+    "inicio": "00:05",
+    "fim": "00:12",
+    "funcao": "explicacao",
+    "narracao": "Ele se chama Lucky Iron Fish. As pessoas colocam esse peixinho de metal na sopa, no ensopado ou em outros pratos enquanto fervem por uns 10 minutos.",
+    "imagem": "Close do objeto na mão, seguido de vários exemplos de pessoas inserindo o peixe em sopas e caldos."
+   },
+   {
+    "inicio": "00:12",
+    "fim": "00:20",
+    "funcao": "desmistificacao",
+    "narracao": "Durante a fervura ele solta um pouquinho de ferro na comida. Uma única porção pode garantir até 70% do ferro que um adulto precisa por dia, e isso ajuda a combater a anemia.",
+    "imagem": "Comida borbulhando com o peixe pendurado/imerso, exibição do prato pronto e preparo nutritivo."
+   },
+   {
+    "inicio": "00:20",
+    "fim": "00:24",
+    "funcao": "cta",
+    "narracao": "E sentindo o cheiro desse peixe, meus likes viram gatinhos.",
+    "imagem": "Pessoa adicionando o peixe na panela e um ícone de like animado transformando-se em gato com som engraçado."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:02",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:03",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:04",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:06",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:08",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:09",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:11",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:12",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:14",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:17",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:19",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:21",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:22",
+    "tipo": "seco"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:00",
+    "efeito": "seta",
+    "em_qual_palavra": "soubesse",
+    "para_que": "Apontar diretamente para o peixe de ferro na panela para fixar a atenção do espectador no elemento central."
+   },
+   {
+    "tempo": "00:07",
+    "efeito": "círculo",
+    "em_qual_palavra": "peixinho",
+    "para_que": "Destacar o peixe de ferro sendo colocado na panela de pressão elétrica."
+   },
+   {
+    "tempo": "00:22",
+    "efeito": "texto animado",
+    "em_qual_palavra": "gatinhos",
+    "para_que": "Ícone de like estilizado que se transforma num gato animado para reforçar o CTA interativo."
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:00",
+    "som": "woosh",
+    "momento": "Entrada da seta vermelha indicando o peixe"
+   },
+   {
+    "tempo": "00:07",
+    "som": "pop",
+    "momento": "Aparição do círculo vermelho demarcando o peixe"
+   },
+   {
+    "tempo": "00:22",
+    "som": "ding",
+    "momento": "Surgimento do ícone de like e transformação no gato"
+   }
+  ],
+  "musica": "Trilha de fundo animada, instrumental, em volume médio-baixo para não abafar a narração por voz sintetizada.",
+  "legenda": {
+   "estilo": "Palavra por palavra dinâmica, fonte sem serifa arredondada com traço/sombra preta",
+   "posicao": "Centro-inferior",
+   "palavras_por_vez": 1,
+   "cores": "Amarelo com contorno preto"
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 1.7,
+   "observacao": "Edição muito dinâmica, com alternância de clipes de vídeos de diferentes cozinhas a cada 1 a 2 segundos mantendo retenção alta."
+  },
+  "cta": "E sentindo o cheiro desse peixe, meus likes viram gatinhos (incentivo visual para curtir o vídeo).",
+  "loop": "Não possui transição pensada para loop infinito.",
+  "origem_das_imagens": "Compilação de vídeos de mídias sociais (TikTok / Instagram Reels / YouTube) demonstrando o uso do produto Lucky Iron Fish em diferentes receitas caseiras.",
+  "licoes_para_copiar": [
+   "Usar setas e círculos vermelhos animados no gancho para guiar instantaneamente o foco visual do usuário.",
+   "Alternar cenas a cada 1,5 segundo mostrando o mesmo conceito em diferentes ângulos e situações para sustentar o ritmo.",
+   "Legenda palavra por palavra de alto contraste (amarelo com borda escura) no centro da tela para manter engajamento de leitura."
+  ]
+ }
+}

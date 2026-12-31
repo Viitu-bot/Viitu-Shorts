@@ -42,3 +42,7 @@ Medido nas vozes prontas, em que ponto do texto a resposta aparece: **vd078 esca
 - **31/12, 09:49 UTC: a escada tem 14.203 views em 25 h**, quase 7 vezes o normal do canal (2.087 em 2 dias) e acima da meta de 5,5 mil. Contar o truque cedo não impediu o vídeo de andar. O aço (vd075) está com 13.361.
 - **Decisão:** não mexer no molde por palpite. Os próximos 5 temas são irmãos da escada (regra dos 20).
 - **Prova que falta:** curva do vd078 entre 6 e 9 s (em 31/12 o YouTube ainda não tinha soltado). Só com queda forte ali o truque passa para a metade em diante. Ver no /tema de 04/01, antes da chaminé sair (06/01 06h).
+
+## Pista para o /tema de 04/01 (canal HenriShorts, estudado em 31/12: `henrishorts.md`)
+- Nas 2 vagas livres, procurar 1 cena de **esporte com o motivo escondido**: pessoa comum do bastidor (quem solta o portão, quem conserta, quem segura), que todo mundo já viu e ninguém sabe por quê. Lá, os 4 vídeos de esporte ficaram entre os 10 maiores de 42. Não é notícia de esporte nem jogo da semana, que continuam fora.
+- As 5 irmãs da escada continuam na frente. O molde da 1ª frase com a pessoa também continua.

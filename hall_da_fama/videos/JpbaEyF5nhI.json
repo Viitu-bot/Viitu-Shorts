@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "id": "JpbaEyF5nhI",
+  "link": "https://youtube.com/shorts/JpbaEyF5nhI",
+  "titulo": "A verdade sobre pular nas nuvens ☁️🚫 #curiosidades  #ciência  #nuvens",
+  "canal": "HenriShorts",
+  "handle": "@henrishortsofc",
+  "inscritos_canal": 33100,
+  "publicado": "2026-12-14T14:00",
+  "duracao_s": 17,
+  "views": 1755798,
+  "likes": 0,
+  "comentarios": 43,
+  "origem": "top do canal @HenriShortsOFC"
+ },
+ "raiox": {
+  "duracao_s": 16.5,
+  "gancho": {
+   "frase_falada": "O que aconteceria se você pulasse em cima de uma nuvem?",
+   "o_que_aparece_no_frame_0": "Pessoa em queda livre com pés apontados para uma nuvem circular isolada com uma seta vermelha apontando para ela",
+   "texto_na_tela": "aconteceria",
+   "por_que_prende": "Curiosidade infantil e imaginativa combinada com imagem surreal e dramática de queda livre direcionada a uma nuvem única."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:02",
+    "funcao": "gancho",
+    "narracao": "O que aconteceria se você pulasse em cima de uma nuvem?",
+    "imagem": "Ponto de vista de paraquedista mirando nuvem isolada com seta vermelha."
+   },
+   {
+    "inicio": "00:02",
+    "fim": "00:06",
+    "funcao": "desmistificacao",
+    "narracao": "Esse cara achou que ela seria macia como algodão e firme o bastante para aguentar uma aterrissagem.",
+    "imagem": "Montagem rápida de paraquedistas caindo e parecendo tocar ou 'deslizar' na camada de nuvens."
+   },
+   {
+    "inicio": "00:06",
+    "fim": "00:13",
+    "funcao": "explicacao",
+    "narracao": "Mas se você saltasse de paraquedas lá do alto e tentasse pousar numa nuvem, ia atravessar direto. Ela não passa de um monte de gotinhas minúsculas de água flutuando no céu.",
+    "imagem": "Paraquedista caminhando falsamente na nuvem, wingsuit voando sobre nuvens e depois mergulhando direto para dentro da névoa densa branca."
+   },
+   {
+    "inicio": "00:13",
+    "fim": "00:16",
+    "funcao": "cta",
+    "narracao": "E para voltar lá pra cima? Meus likes viram aviões.",
+    "imagem": "Pessoa saltando da cesta de um balão de ar quente com animação de avião e curtidas/corações."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:02",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:03",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:04",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:05",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:06",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:07",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:09",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:11",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:13",
+    "tipo": "seco"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:00",
+    "efeito": "seta",
+    "em_qual_palavra": "aconteceria",
+    "para_que": "Direcionar a atenção do espectador diretamente para a nuvem no centro do quadro."
+   },
+   {
+    "tempo": "00:06",
+    "efeito": "efeito visual/composição",
+    "em_qual_palavra": "aterrissagem / mas",
+    "para_que": "Mostrar ilusão de ótica/montagem de uma pessoa em pé em cima da nuvem para reforçar a hipótese surreal."
+   },
+   {
+    "tempo": "00:14",
+    "efeito": "texto animado com stickers de avião e curtida",
+    "em_qual_palavra": "likes viram aviões",
+    "para_que": "Estimular engajamento e cliques no botão de like."
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:00",
+    "som": "woosh suave de vento",
+    "momento": "Início da queda livre"
+   },
+   {
+    "tempo": "00:09",
+    "som": "som de vento abafado / névoa",
+    "momento": "Quando o paraquedista entra diretamente dentro da nuvem"
+   },
+   {
+    "tempo": "00:14",
+    "som": "som de avião a jato / pop",
+    "momento": "Aparição do ícone de avião voando com corações"
+   }
+  ],
+  "musica": "Trilha instrumental de suspense suave/ambiente em tom baixo, mantendo o foco total na narração com voz sintética (IA) clara e bem equalizada.",
+  "legenda": {
+   "estilo": "Estilo moderno de Shorts com fonte amarela grossa e borda/sombra preta",
+   "posicao": "Centro da tela",
+   "palavras_por_vez": 1,
+   "cores": "Amarelo com contorno preto"
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 1.6,
+   "observacao": "Ritmo muito dinâmico com trocas rápidas de clipes de paraquedismo e wingsuit a cada 1 a 2 segundos para manter alta retenção visual."
+  },
+  "cta": "E para voltar lá pra cima? Meus likes viram aviões (gamificação pedindo curtida).",
+  "loop": "Não possui loop contínuo perfeito, finaliza com o gancho de CTA do balão.",
+  "origem_das_imagens": "Compilação de vídeos virais de esportes radicais (paraquedismo com câmeras de ação 360/GoPro e salto de balão), recortados de plataformas como YouTube/TikTok/Instagram.",
+  "licoes_para_copiar": [
+   "Uso de legenda dinâmica de 1 palavra por vez em cor chamativa (amarelo) no centro da tela.",
+   "Chamada de atenção com seta vermelha logo no primeiro frame para direcionar o foco visual.",
+   "Uso de perguntas hipotéticas populares que atiçam curiosidade científica com linguagem acessível.",
+   "CTA gamificado e lúdico ('meus likes viram...') integrado ao tema do vídeo (céu/aviões) para aumentar taxa de engajamento."
+  ]
+ }
+}

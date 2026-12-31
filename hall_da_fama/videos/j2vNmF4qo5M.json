@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "id": "j2vNmF4qo5M",
+  "link": "https://youtube.com/shorts/j2vNmF4qo5M",
+  "titulo": "Como eles arremessam tão rápido? ⚾🔥 #curiosidades  #beisebol  #esportes",
+  "canal": "HenriShorts",
+  "handle": "@henrishortsofc",
+  "inscritos_canal": 33100,
+  "publicado": "2026-12-13T14:00",
+  "duracao_s": 19,
+  "views": 4072883,
+  "likes": 0,
+  "comentarios": 118,
+  "origem": "top do canal @HenriShortsOFC"
+ },
+ "raiox": {
+  "duracao_s": 19,
+  "gancho": {
+   "frase_falada": "O beisebol é mais perigoso do que parece.",
+   "o_que_aparece_no_frame_0": "Arremessador em campo com uma explosão de pó de resina no rosto destacada por um círculo vermelho.",
+   "texto_na_tela": "beisebol perigoso",
+   "por_que_prende": "Combina um elemento visual intrigante (círculo vermelho destacando a explosão de pó) com uma quebra de expectativa sobre o esporte parecer inofensivo."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:02",
+    "funcao": "gancho",
+    "narracao": "O beisebol é mais perigoso do que parece.",
+    "imagem": "Arremessador de beisebol arremessando com nuvem de pó no rosto e círculo vermelho desenhado."
+   },
+   {
+    "inicio": "00:02",
+    "fim": "00:07",
+    "funcao": "desmistificacao",
+    "narracao": "Muita gente acha que é um esporte simples, mas tem arremessador que solta a bola a mais de 160 quilômetros por hora.",
+    "imagem": "Cenas rápidas de arremessos em jogos oficiais e centros de treinamento."
+   },
+   {
+    "inicio": "00:07",
+    "fim": "00:15",
+    "funcao": "explicacao",
+    "narracao": "Nessa velocidade, o braço do jogador vai pra frente tão rápido que se movimenta igual a um chicote. Na câmera lenta, dá pra ver o braço quase se dobrar de tanta força antes do arremesso sair disparado como um tiro.",
+    "imagem": "Arremessos em jogos e depois um close em super câmera lenta com seta vermelha destacando a hiperextensão do cotovelo e ombro."
+   },
+   {
+    "inicio": "00:15",
+    "fim": "00:19",
+    "funcao": "cta",
+    "narracao": "E se esse tiro vier pra cá, seus likes viram bolas.",
+    "imagem": "Arremesso na direção da câmera com animação gráfica de botão de like se transformando em bolas de beisebol."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:02",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:03",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:04",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:07",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:09",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:11",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:15",
+    "tipo": "transicao com desfoque de movimento"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:00",
+    "efeito": "círculo vermelho",
+    "em_qual_palavra": "beisebol",
+    "para_que": "Destacar o ponto bizarro e prender a atenção nos primeiros milissegundos."
+   },
+   {
+    "tempo": "00:11",
+    "efeito": "câmera lenta",
+    "em_qual_palavra": "câmera lenta",
+    "para_que": "Permitir visualizar a biomecânica extrema e a elasticidade do braço do arremessador."
+   },
+   {
+    "tempo": "00:13",
+    "efeito": "seta vermelha curvada",
+    "em_qual_palavra": "dobrar",
+    "para_que": "Apontar com clareza o ponto exato da torção anatômica do braço."
+   },
+   {
+    "tempo": "00:17",
+    "efeito": "animação 2D de interface/gamificação",
+    "em_qual_palavra": "likes",
+    "para_que": "Incentivar engajamento e curtidas de forma visual e lúdica."
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:00",
+    "som": "impacto grave/whoosh",
+    "momento": "No início do vídeo ao exibir o gancho."
+   },
+   {
+    "tempo": "00:03",
+    "som": "crack de taco/impacto de beisebol",
+    "momento": "No momento da rebatida da bola."
+   },
+   {
+    "tempo": "00:17",
+    "som": "whoosh rápido e estalo",
+    "momento": "Quando a bola vem em direção à tela e atinge o ícone de like."
+   }
+  ],
+  "musica": "Trilha rítmica e com batida constante de fundo em volume médio-baixo, mantendo a sensação de suspense e dinamismo.",
+  "legenda": {
+   "estilo": "Fonte condensada e grossa sem serifa com contorno escuro e destaque em amarelo",
+   "posicao": "Centro-inferior",
+   "palavras_por_vez": 1,
+   "cores": "Texto em amarelo vibrante com contorno preto/azul escuro"
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 2.3,
+   "observacao": "Alternância ágil de takes curtos que mantém a atenção antes de desacelerar em câmera lenta para explicar o ponto central."
+  },
+  "cta": "Gamificado: 'seus likes viram bolas' com animação na tela estimulando o espectador a apertar o botão de like.",
+  "loop": "Não possui loop contínuo; encerra logo após a interação visual do CTA.",
+  "origem_das_imagens": "Compilação de vídeos da internet: transmissões de jogos da MLB/WBC, vídeos virais de redes sociais e gravações em alta taxa de quadros (slow motion) de treinos.",
+  "licoes_para_copiar": [
+   "Criar uma chamada para ação (CTA) gamificada e integrada à temática do vídeo em vez do clássico 'curta o vídeo'.",
+   "Usar setas e círculos vermelhos pontuais para orientar o olhar do público exatamente para o detalhe explicado pela narração.",
+   "Sincronizar a velocidade do vídeo (câmera lenta) exatamente no momento em que a locução cita a câmera lenta."
+  ]
+ }
+}

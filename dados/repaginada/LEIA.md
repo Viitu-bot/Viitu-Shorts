@@ -43,7 +43,7 @@ Ressalva honesta: entraram juntas, então o dado não separa qual pesou mais. O 
 - **A Vida é uma Maravilha:** cena real estranha + o porquê, sem 3D; 24–40 s quando era pequeno. Os blocos de 20 ficaram em 11 mil → 35 mil por uns 100 vídeos antes de explodir: constância no mesmo formato.
 - **Decifra+** (1.350 inscritos, mediana 48.602): "Essa garota mostrou o segredo por trás do truque de engolir espadas." 1 cena só, 21 s, círculo vermelho no rosto no 1º segundo.
 - **Tijubina** (39 mil, 104 mil de mediana): "Esse fazendeiro descobriu um jeito de criar galinhas e peixes no mesmo lugar, gastando quase nada."
-- **HenriShorts** (31 mil, 77 mil): "Nenhuma máquina vai conseguir roubar o trabalho desse homem."
+- **HenriShorts** (31 mil, 77 mil): "Nenhuma máquina vai conseguir roubar o trabalho desse homem." Estudo dos 42 vídeos (31/12): `dados/repaginada/henrishorts.md` (esporte com motivo escondido é o que mais andou: procurar 1 cena assim no /tema).
 - Molde comum: **a 1ª frase apresenta uma PESSOA e o absurdo que ela faz, com a cena já acontecendo** → 2 ou 3 frases do truque → virada ou reação. 14 a 28 s, seta/círculo vermelho, legenda branca ou amarela no meio.
 
 ## 5. O Viitu novo (aprovado)

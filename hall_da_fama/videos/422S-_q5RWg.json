@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "id": "422S-_q5RWg",
+  "link": "https://youtube.com/shorts/422S-_q5RWg",
+  "titulo": "A profissão mais perigosa das pistas ☠️ #curiosidades #motocross #esporte",
+  "canal": "HenriShorts",
+  "handle": "@henrishortsofc",
+  "inscritos_canal": 33100,
+  "publicado": "2026-12-18T14:00",
+  "duracao_s": 18,
+  "views": 4447490,
+  "likes": 0,
+  "comentarios": 92,
+  "origem": "top do canal @HenriShortsOFC"
+ },
+ "raiox": {
+  "duracao_s": 17,
+  "gancho": {
+   "frase_falada": "Nenhuma máquina vai conseguir roubar o trabalho desse homem.",
+   "o_que_aparece_no_frame_0": "Operador em uma cabine ao lado da linha de largada de motocross com uma seta vermelha apontando para ele",
+   "texto_na_tela": "máquina",
+   "por_que_prende": "Cria curiosidade imediata com a premissa de um trabalho humano insubstituível por IA/máquinas, apoiado por elemento gráfico (seta vermelha) focado no operador."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:02",
+    "funcao": "gancho",
+    "narracao": "Nenhuma máquina vai conseguir roubar o trabalho desse homem.",
+    "imagem": "Operador acionando a alavanca manual do portão de largada de motocross."
+   },
+   {
+    "inicio": "00:02",
+    "fim": "00:09",
+    "funcao": "explicacao",
+    "narracao": "No motocross a largada precisa ser totalmente imprevisível. Se o portão abrisse sempre no mesmo tempo, os pilotos iam decorar o ritmo e sair na frente sem esforço nenhum.",
+    "imagem": "Compilação dinâmica de quedas, largadas antecipadas e motos alinhadas no gate."
+   },
+   {
+    "inicio": "00:09",
+    "fim": "00:14",
+    "funcao": "desmistificacao",
+    "narracao": "Por isso, quem solta o portão é uma pessoa de verdade, e ninguém consegue adivinhar o momento exato da largada.",
+    "imagem": "Homem da 'CREW' acionando o mecanismo manual e motos acelerando simultaneamente na poeira."
+   },
+   {
+    "inicio": "00:14",
+    "fim": "00:17",
+    "funcao": "cta",
+    "narracao": "Mas quando o portão abre, surge uma roda quando você deixa o like.",
+    "imagem": "Piloto empinando moto na largada com ícone de like interativo surgindo na roda dianteira."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:02",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:03",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:04",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:06",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:07",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:09",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:10",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:12",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:14",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:15",
+    "tipo": "seco"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:00",
+    "efeito": "seta",
+    "em_qual_palavra": "Nenhuma máquina",
+    "para_que": "Direcionar a atenção do espectador para o operador na cabine"
+   },
+   {
+    "tempo": "00:10",
+    "efeito": "seta",
+    "em_qual_palavra": "Por isso",
+    "para_que": "Destacar novamente o operador humano responsável pela alavanca"
+   },
+   {
+    "tempo": "00:15",
+    "efeito": "ícone animado",
+    "em_qual_palavra": "like",
+    "para_que": "Gamificar e incentivar o clique no botão de curtir"
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:00",
+    "som": "whoosh",
+    "momento": "Entrada da seta indicativa no gancho"
+   },
+   {
+    "tempo": "00:03",
+    "som": "thud/impacto",
+    "momento": "Queda do piloto na largada"
+   },
+   {
+    "tempo": "00:10",
+    "som": "whoosh",
+    "momento": "Aparecimento da segunda seta vermelha"
+   },
+   {
+    "tempo": "00:15",
+    "som": "pop / chime",
+    "momento": "Aparição do ícone de like na roda"
+   }
+  ],
+  "musica": "Trilha sonora instrumental eletrônica/hip-hop empolgante, mantida em volume de fundo constante e nivelada abaixo da voz sintetizada (TTS).",
+  "legenda": {
+   "estilo": "Palavra única grande em negrito no centro inferior com contorno escuro e preenchimento amarelo brilhante",
+   "posicao": "terço inferior centro",
+   "palavras_por_vez": 1,
+   "cores": "Amarelo com contorno preto"
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 1.7,
+   "observacao": "Cortes muito rápidos sincronizados com a narração dinâmica e troca constante de ângulos para manter alta retenção."
+  },
+  "cta": "Mas quando o portão abre, surge uma roda quando você deixa o like.",
+  "loop": "Final abrupto com o CTA visual sem conexão semântica com a primeira frase.",
+  "origem_das_imagens": "Compilação de vídeos de transmissões oficiais de campeonatos de Motocross/Supercross (MXGP, AMA Supercross) e vídeos virais de redes sociais.",
+  "licoes_para_copiar": [
+   "Usar uma premissa contraintuitiva no primeiro segundo ('IA vs trabalho humano') para prender a atenção sobre um assunto nichado.",
+   "Setas vermelhas animadas no início para focar o olhar em pontos específicos do vídeo.",
+   "Legenda de palavra por palavra em ritmo acelerado para manter o dinamismo.",
+   "CTA gamificado visualmente alinhado à ação do vídeo para maximizar engajamento."
+  ]
+ }
+}

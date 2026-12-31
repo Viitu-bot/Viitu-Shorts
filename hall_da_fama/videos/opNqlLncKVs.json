@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "id": "opNqlLncKVs",
+  "link": "https://youtube.com/shorts/opNqlLncKVs",
+  "titulo": "Nunca encoste num pinguim 🐧 #curiosidades  #pinguim  #animals",
+  "canal": "HenriShorts",
+  "handle": "@henrishortsofc",
+  "inscritos_canal": 33100,
+  "publicado": "2026-12-01T14:00",
+  "duracao_s": 28,
+  "views": 3158198,
+  "likes": 0,
+  "comentarios": 108,
+  "origem": "top do canal @HenriShortsOFC"
+ },
+ "raiox": {
+  "duracao_s": 28,
+  "gancho": {
+   "frase_falada": "Tu sabe por que nunca deve encostar num pinguim, mesmo quando ele vem andando direto na tua direção?",
+   "o_que_aparece_no_frame_0": "Tratador de capa azul segurando e alisando a barriga de um pinguim grande, com uma seta vermelha apontada para ele.",
+   "texto_na_tela": "sabe",
+   "por_que_prende": "Usa uma contradição com o instinto humano (vontade imediata de fazer carinho em um animal fofo que se aproxima) gerando curiosidade imediata sobre um perigo oculto."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:04",
+    "funcao": "gancho",
+    "narracao": "Tu sabe por que nunca deve encostar num pinguim, mesmo quando ele vem andando direto na tua direção?",
+    "imagem": "Cortes rápidos de pessoas interagindo com pinguins e pinguim andando com mochilinha."
+   },
+   {
+    "inicio": "00:04",
+    "fim": "00:09",
+    "funcao": "desmistificacao",
+    "narracao": "Muita gente acha que dar uma alisadinha nele é tranquilo, já que ele parece super amigável, mas é uma péssima ideia.",
+    "imagem": "Pessoas fazendo carinho em pinguins em zoológicos/aquários com destaque gráfico."
+   },
+   {
+    "inicio": "00:09",
+    "fim": "00:15",
+    "funcao": "explicacao",
+    "narracao": "Na Antártida, o pinguim é o único bicho que anda em duas pernas, então ele não tem medo da gente e às vezes até confunde humano com um dos dele.",
+    "imagem": "Pinguins caminhando na neve antártica e pessoa de máscara de pinguim interagindo na praia."
+   },
+   {
+    "inicio": "00:16",
+    "fim": "00:26",
+    "funcao": "virada",
+    "narracao": "Em vários lugares é proibido encostar em pinguim, e não porque ele seja perigoso, é justamente o contrário: quando tu toca nele, acaba esfregando e tirando a camada oleosa que mantém ele aquecido. Sem ela, o pinguim pode simplesmente não sobreviver ao frio.",
+    "imagem": "Tratadores e visitantes tocando no animal, pinguins correndo em corredor com neve e público assistindo."
+   },
+   {
+    "inicio": "00:26",
+    "fim": "00:28",
+    "funcao": "cta",
+    "narracao": "Meus likes viram aviões.",
+    "imagem": "Close cômico na cabeça de um pinguim com ícone animado de avião."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:01",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:04",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:06",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:07",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:09",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:11",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:13",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:16",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:17",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:18",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:20",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:21",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:24",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:26",
+    "tipo": "seco"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:00",
+    "efeito": "seta",
+    "em_qual_palavra": "sabe / encostar",
+    "para_que": "Direcionar a atenção visual para a ação de tocar na barriga do pinguim."
+   },
+   {
+    "tempo": "00:05",
+    "efeito": "círculo",
+    "em_qual_palavra": "alisadinha",
+    "para_que": "Evidenciar o exato ponto de contato da mão humana nas penas do pinguim."
+   },
+   {
+    "tempo": "00:26",
+    "efeito": "adesivo animado",
+    "em_qual_palavra": "aviões",
+    "para_que": "Gimmick visual cômico ilustrando a CTA de engajamento."
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:00",
+    "som": "whoosh sutil",
+    "momento": "Abertura com entrada da seta vermelha"
+   },
+   {
+    "tempo": "00:05",
+    "som": "pop",
+    "momento": "Aparição do círculo vermelho demarcando a mão"
+   }
+  ],
+  "musica": "Trilha instrumental animada e curiosa em volume baixo/médio, mantendo o ritmo de exploração sem sobrepor a voz.",
+  "legenda": {
+   "estilo": "Fonte condensada e arredondada com contorno preto e leve sombra para máximo contraste",
+   "posicao": "Centro-inferior",
+   "palavras_por_vez": 1,
+   "cores": "Texto em amarelo vibrante com contorno preto"
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 1.8,
+   "observacao": "Edição muito rápida com cortes secos a cada 1 a 2 segundos para combater a queda de retenção típica de Shorts."
+  },
+  "cta": "Gamificação no final pedindo curtida de forma curiosa ('Meus likes viram aviões').",
+  "loop": "Não possui loop contínuo; encerra abruptamente logo após o CTA com um close cômico.",
+  "origem_das_imagens": "Compilação de múltiplos vídeos virais de redes sociais (TikTok/Reels), filmagens de aquários/zoológicos com turistas e pequenos trechos de documentários de vida selvagem.",
+  "licoes_para_copiar": [
+   "Iniciar o vídeo com uma pergunta contra-intuitiva apoiada por um elemento gráfico (seta/círculo) focado na ação.",
+   "Troca constante de takes (menos de 2 segundos por cena) para manter a estimulação visual contínua.",
+   "Legendas palavra por palavra centralizadas com alta visibilidade para facilitar o consumo em qualquer ambiente.",
+   "Contraste entre fofura inicial e gravidade da explicação científica para gerar alto compartilhamento."
+  ]
+ }
+}
