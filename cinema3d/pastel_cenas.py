@@ -165,8 +165,8 @@ def c09():      # engoliu
     F = Feira(); mundo(); h = Ator(heroi_, **H0)
     def pose(t):
         F.parado() if t < .5 else F.vivo(t); frio(99, onda(t, .46, .30), (.02, -1.62, 1.18)); g = lin(t, .22, .46); h.pose((-.12, -1.30, 0), 12, (-10 * math.sin(math.pi * g), 0, 3), humor=gulp(t, .24) if t < .46 else 'seco', mira=(-.004, 0), **seg((.262, -.340, .860), -15, 1.0, 1))
-        r = .012 * math.sin(math.pi * lin(t, .24, .46)); nn.location = (.0, -1.373 - r, 1.215 - .10 * g) if 0 < g < 1 else (0, 0, -9)
-    nn = nada((0, 0, -9)); ovo((0, 0, 0), .024, cel0(PELE_B, None, -.3, False), TR * .8, nn, seg=24); filma((-.42, -3.85, 1.38), (.03, -1.3, 1.27), 78); return pose
+        r = .012 * math.sin(math.pi * lin(t, .24, .46)); nn.location = (-.126, -1.360 - r, 1.215 - .085 * g) if 0 < g < 1 else (0, 0, -9)
+    nn = nada((0, 0, -9)); ovo((0, 0, 0), .026, cel0('#cfc0d0', None, -.3, False), TR * .8, nn, seg=24); filma((-.42, -3.85, 1.38), (.03, -1.3, 1.27), 78); return pose
 
 
 @cena('10')
@@ -184,7 +184,7 @@ def c11():      # "são cinco mordidas"
     F = Feira(); F.parado('normal', False); mundo(); frio(0)
     def pose(t):
         F.voa(t); a = mola(t, .95, 1.25); f = int(t * FPS / 2) % 2 and (t < .85 or 1.0 < t < 2.1); F.vend.pose((1.66, 1.72, -.10), -4, (0, -5 * a, 3), humor='fala' if f else 'fala2', maoE=mix((-.30, -.30, .92), (-.400, -.34, 1.300), round(a, 2)), poseE='segura' if a < .3 else 'aberta', eixoE=None if a < .3 else ((-.10, 0, 1), (0, -1, 0)), maoD=(.27, -.30, .90), com=None)
-        for i, (g, p) in enumerate(F.gota): q = (t * 1.6 + i * .37) % 1; g.location = (p.x + .22, p.y, 1.02 + .20 * 4 * q * (1 - q))
+        for i, (g, p) in enumerate(F.gota): q = (t * 1.6 + i * .37) % 1; g.location = (1.02 + .075 * i, p.y, 1.02 + (.30 - .035 * i) * 4 * q * (1 - q))
     filma((1.42, -2.2, 1.34), (1.52, 1.6, 1.32), 68); return pose
 
 
@@ -460,7 +460,7 @@ def c26():      # arrasta o Beto um metro para a esquerda
 
 @cena('27')
 def c27():      # engole
-    T_ = campo(False, True, False); mundo(); h = Ator(heroi_, **H0); nn = nada((0, 0, -9)); ovo((0, 0, 0), .024, cel0(PELE_B, None, -.3, False), TR * .8, nn, seg=24)
+    T_ = campo(False, True, False); mundo(); h = Ator(heroi_, **H0); nn = nada((0, 0, -9)); ovo((0, 0, 0), .026, cel0('#cfc0d0', None, -.3, False), TR * .8, nn, seg=24)
     def pose(t):
         pula(T_, max(0, t - .5)); frio(99, onda(t, .48, .30), (.02, -1.62, 1.18)); g = lin(t, .22, .46); h.pose((-.05, -1.30, 0), -12, (-10 * math.sin(math.pi * g), 0, -6), humor=gulp(t, .24) if t < .46 else 'sorri', mira=(-.004, 0), **seg((.262, -.340, .860), -15, 1.0, 3, False))
         r = .012 * math.sin(math.pi * g); nn.location = (-.05, -1.373 - r, 1.215 - .10 * g) if 0 < g < 1 else (0, 0, -9)

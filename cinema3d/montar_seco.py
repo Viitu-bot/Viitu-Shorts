@@ -94,7 +94,7 @@ def cartao(txt, W):
     d.text((o[0], o[1] + round(W * .006)), txt, font=f, fill='#14101f', stroke_width=s, stroke_fill='#14101f'); d.text(o, txt, font=f, fill='#ffffff', stroke_width=s, stroke_fill='#14101f'); return im
 
 
-def pastelzinho(W, cheio=True, larg=.072):
+def pastelzinho(W, cheio=True, larg=.094):
     """Um pastel do contador (desenhado grande e reduzido)."""
     w, h = 300, 400; k = 26; im = Image.new('RGBA', (w + 2 * k, h + 2 * k)); d = ImageDraw.Draw(im); R_ = [k, k, k + w, k + h]
     if cheio:
@@ -108,7 +108,7 @@ def pastelzinho(W, cheio=True, larg=.072):
 def main():
     pasta, saida = Path(sys.argv[1]), sys.argv[2]; pre = '--previa' in sys.argv; ar = som(saida)
     if '--so-som' in sys.argv: return
-    W, H = (540, 960) if pre else (1080, 1920); leg = [(cartao(t, W), a, b) for t, a, b in legendas(json.loads((PROJ / 'palavras.json').read_text()))]; IC = {e: [pastelzinho(W, c, .072 * e) for c in (False, True)] for e in (1.0, 1.25, 1.5)}
+    W, H = (540, 960) if pre else (1080, 1920); leg = [(cartao(t, W), a, b) for t, a, b in legendas(json.loads((PROJ / 'palavras.json').read_text()))]; IC = {e: [pastelzinho(W, c, .094 * e) for c in (False, True)] for e in (1.0, 1.25, 1.5)}
     num = [(cartao(f'{i + 1}', W), N('44', .98 + .44 * i)) for i in range(4)]
     cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', ar, '-c:v', 'libx264', '-crf', '23' if pre else '15', '-preset', 'veryfast' if pre else 'medium', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-t', str(DT), '-movflags', '+faststart', saida]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE); g = 0; ult = None
@@ -134,7 +134,7 @@ def main():
                         if r == 5: v = e_ - .09 * i; e = 1.0 if v > .2 else 1.25 if v >= 0 else 0
                         elif i == r and e_ < .30: ch = e_ < .12; e = 1.5 if e_ < .12 else 1.25 if e_ < .2 else 1.0      # a que acabou de ser gasta estoura
                         if not e: continue
-                        ic = IC[e][ch]; sx = round(W * .012 * math.sin(t * 46)) if zero and N('41') <= t < N('41', .5) else 0; im.paste(ic, (round(W * (.5 + (i - 2) * .098)) - ic.width // 2 + sx, round(H * .135) - ic.height // 2), ic)
+                        ic = IC[e][ch]; sx = round(W * .012 * math.sin(t * 46)) if zero and N('41') <= t < N('41', .5) else 0; im.paste(ic, (round(W * (.5 + (i - 2) * .122)) - ic.width // 2 + sx, round(H * .135) - ic.height // 2), ic)
                 if c == '44' and t >= num[0][1]:
                     for i, (nm, a) in enumerate(num):
                         if a <= t < (num[i + 1][1] if i < 3 else a + .5): im.paste(nm, ((W - nm.width) // 2, round(H * .145) - nm.height // 2), nm)
