@@ -28,3 +28,5 @@ API do YouTube em 31/12, ~16h UTC. Imagens: capas e quadros vistos por mim; 3 v�
 
 ## Proposta (esperando o dono)
 Trecho de 1 minuto, com boneco e ideia nossos, para ver a qualidade e medir o tempo de produção antes de abrir canal.
+
+**Teste de 1 minuto:** opções de ideia e de boneco em `e_se/LEIA.md` (31/12).

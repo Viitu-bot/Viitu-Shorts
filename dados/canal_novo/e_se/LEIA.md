@@ -1,0 +1,25 @@
+# Teste de 1 minuto "E se você…": 3 ideias e 3 bonecos (31/12/2026)
+Pedido do dono: "pode, manda as 3 ideias e os 3 bonecos". É TESTE: nada de canal novo nem publicação sem o "pode". Estudo do estilo: `../onda_e_se.md`.
+Tudo desenhado no nosso 3D (`cinema3d/traco.py` = kit de traço; `cinema3d/esevoce_opcoes.py` = bonecos e cenas; `cinema3d/esevoce_folhas.py` = letreiros). A qualidade mostrada é a que sai no vídeo.
+
+## Bonecos (`bonecos.jpg`)
+| Nº | Nome | Marca única | A favor | Contra |
+|---|---|---|---|---|
+| 1 | Pãozinho | cabeça de pão de queijo saindo fumaça | muito brasileiro, fofo | cabeça redonda + moletom: o mais perto dos canais que já existem |
+| 2 | Chuvisco (indicado) | cabeça de TV de tubo com palha de aço na antena | ninguém dos 35 canais novos tem parecido; o rosto é a tela (muda de expressão fácil, pode mostrar imagem) | menos "gente" |
+| 3 | Garfinho | black power gigante com o pente garfo espetado | o mais humano, silhueta forte | rosto mais trabalhoso de animar |
+
+## Ideias (qualquer boneco serve em qualquer ideia)
+| Letra | Título | Regra impossível | Escada | O que já existe em português (API, 31/12) |
+|---|---|---|---|---|
+| A (indicada) | E se você herdasse o chinelo da sua mãe? | ele nunca erra e sempre volta | barata no teto → bola no telhado do vizinho → a cidade pede ajuda → o chinelo escolhe o alvo sozinho → vira para você | só curtinhos de "chinelo nunca errasse" (27.013, 2.162); longo parecido: "E se você NUNCA errasse?" (571) |
+| B | E se cada ré no Fusca do seu avô voltasse um ano? | cada metro de ré = menos 1 ano | baliza → 1998 → conhece o avô jovem → erra a ré → dinossauro → a gasolina acaba | nada igual na busca |
+| C | E se o tempo parasse toda vez que você morde um pastel? | tudo congela enquanto você mastiga | prova → pênalti → vira herói do bairro → você envelhece e os outros não → sobra o último pastel | nada igual na busca |
+
+Descartadas porque já existem: mentira que vira verdade, frase de mãe que vira verdade, cidade sem gravidade à noite (274.638 em curto), chuva diferente todo dia (10,3 mi em curto).
+
+## Medida de produção (1920×1080, 4 núcleos)
+Quadro sozinho: ~10 s; dois juntos: ~20 s cada (mesmo ritmo). 1 min a 12 desenhos por segundo = 720 desenhos ≈ 2 h de máquina, sem contar roteiro, voz e montagem. Medir de verdade no teste.
+
+## Próximo passo
+Dono escolhe letra + número → roteiro de 1 min mostrado ANTES da voz → voz → animação → montagem → mostrar ao dono com o tempo gasto.
