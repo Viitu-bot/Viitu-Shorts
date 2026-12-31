@@ -51,7 +51,7 @@ def tico(loc=(0, 0, 0), vira=0, humor='confiante', giro=(0, 0, 0), olha=0, **k):
 
 
 def _expr(r, humor, pele, iris, sob, cilio=False, v=-.016, du=.098, cor_bo='#e8694f', sb=0):
-    H = {'confiante': dict(p=(.30, .30), i=.10, m=(.010, .002), s=(.018, .040), si=(.10, .22), b='sorriso'), 'mastiga': dict(p=(.34, .34), i=.0, m=(.014, .004), s=(.020, .034), si=(.0, .12), b='mastiga'), 'susto': dict(p=(.02, .02), i=0, m=(0, 0), s=(.052, .052), si=(-.16, -.16), b='o'), 'feliz': dict(p=(.14, .14), i=0, m=(0, .002), s=(.032, .032), si=(-.05, -.05), b='aberta'), 'tedio': dict(p=(.46, .46), i=.0, m=(.012, -.006), s=(.010, .010), si=(0, 0), b='reta')}[humor]
+    H = {'confiante': dict(p=(.30, .30), i=.10, m=(.010, .002), s=(.018, .040), si=(.10, .22), b='sorriso'), 'mastiga': dict(p=(.34, .34), i=.0, m=(.014, .004), s=(.020, .034), si=(.0, .12), b='mastiga'), 'susto': dict(p=(.02, .02), i=0, m=(0, 0), s=(.062, .062), si=(.12, .12), b='o'), 'feliz': dict(p=(.14, .14), i=0, m=(0, .002), s=(.036, .036), si=(.10, .10), b='aberta'), 'tedio': dict(p=(.46, .46), i=.0, m=(.012, -.006), s=(.010, .010), si=(0, 0), b='reta')}[humor]
     for q, s in enumerate((-1, 1)):
         olho(r, s * du, v, s, pele, palp=H['p'][q], incl=H['i'], mira=H['m'], iris=iris, cilio=cilio); sobrancelha(r, s * (du + .004), v + .098 + sb + H['s'][q] * .6, s, incl=-H['si'][q] if s < 0 else -H['si'][q], mat=tinta(sob))
     nariz(r, pele); boca(r, H['b']); corado(r, cor_bo)

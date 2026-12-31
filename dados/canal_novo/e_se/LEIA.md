@@ -33,3 +33,10 @@ Dono escolhe letra + número → roteiro de 1 min mostrado ANTES da voz → voz 
   3. **Zeca:** capivara com uma laranja na cabeça, que não se abala com nada.
 - Código: `cinema3d/cel.py` (kit: sombra recortada, corpo de adolescente, mão com dedos, rosto desenhado) · `cinema3d/pastel_elenco.py` (personagens e a feira parada) · `cinema3d/pastel_folhas.py` (números).
 - Tempo medido: ~5 a 6 s por imagem de 1920×1080 na cena cheia (duas ao mesmo tempo, 10 a 12 s cada). 1 min a 12 desenhos por segundo ≈ 1h10 de máquina.
+
+## Personagem pedido pelo dono (31/12), no lugar da 2ª leva
+- **Pedido, nas palavras dele:** "um personagem moreno com um cabelo meio cacheado, meio crespo. O cabelo dele pode ser um castanho meio ruivo. E a roupa dele eu quero que seja com uma bermuda jeans com um all-star no pé e uma blusa regata branca e um cinto" · "isso eu quero, exatamente isso".
+- **Feito:** `menino_corpo.jpg` (corpo inteiro), `menino_caras.jpg` (3 caras), `menino_pastel.jpg` (na cena). Código: `cinema3d/menino.py`.
+- Tênis de lona vermelho de cano alto SEM a marca (sem estrela nem nome).
+- Ainda não modelado: costas da regata (só aparece se ele virar de costas).
+- Esperando: ok do dono no desenho e o nome. Depois: texto de 1 minuto, mostrado antes da voz.
