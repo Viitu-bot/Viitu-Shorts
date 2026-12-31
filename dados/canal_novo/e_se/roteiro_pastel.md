@@ -77,3 +77,14 @@ Cuidados: nada de irmã em perigo na ladeira (é o fim do vídeo da velocidade d
 | Motorista pisca | 41 bigode desenhado na cara dele · 42 caminhão vazio e, atrás, a casa mobiliada com os dois no sofá |
 
 Cenários: feira (pronta), sala de aula, campinho, cozinha, quarto, rua com caminhão. Gente nova: Beto (pronto), mãe, professora, motorista. O herói liso agora é o padrão do `cinema3d/seco.py`.
+
+## Voz (31/12: dono deu o "pode" no texto e pediu a 1ª frase em 3 vozes)
+Texto aprovado. Amostra: 1ª frase + "Nhac. A feira inteira congela.", mesmas configurações do `viitu.voz` (eleven_v4), volume igualado. As três leram certo (transcrição).
+| Nº | Voz | voice_id | Ritmo da amostra |
+|---|---|---|---|
+| 1 | Victor Pinho, homem animado | LuQ9eaWO9yCQrR73VQFa | 2,8 palavras/s |
+| 2 | Luana, mulher, seca | rthJ5Dw4ng8Orz8mYafh | 2,8 |
+| 3 | Matheus, homem jovem | 36rVQA1AOIPwpA3Hg1tC | 2,9 |
+
+Fora da lista de propósito: Otto (é do Viitu) e Lax (foi do Bichos da Vó). Esperando a escolha do dono.
+Cuidado: `viitu.voz.auto_cut` usa um arquivo temporário com nome fixo na pasta; nunca gravar duas vozes ao mesmo tempo na mesma pasta (misturou os áudios na 1ª tentativa).
