@@ -39,5 +39,6 @@ Assistir ao clipe cru **sem som** e ver qual pergunta vem na cabeça:
 ## Aposta anotada em 30/12 (dono: a escada "começa entregando o ouro já, não?")
 Medido nas vozes prontas, em que ponto do texto a resposta aparece: **vd078 escada 7 s (1/3 do vídeo)**, vd087 chaminé 7 s (1/3), as outras 11 entre 46% e 85%. Na amostra do nicho a resposta sai em 14 s, mas isso não separou alto de baixo. Os dois passam na trava (mínimo 25%).
 - Na escada a 1ª frase também conta que deu certo ("levanta… sozinho"). Sobra só "como?", e ela é respondida logo depois.
-- **De 08/01 em diante, testar:** a 1ª frase mostra o absurdo sem dizer se deu certo ("tenta levantar…", "tá escorregando em cima dele…") e o truque fica da metade em diante.
-- **Prova:** curva do vd078 entre 6 e 9 s no Studio. Queda forte ali confirma; reta derruba a aposta. Ver no /tema de 04/01, antes da chaminé sair (06/01 06h).
+- **31/12, 09:49 UTC: a escada tem 14.203 views em 25 h**, quase 7 vezes o normal do canal (2.087 em 2 dias) e acima da meta de 5,5 mil. Contar o truque cedo não impediu o vídeo de andar. O aço (vd075) está com 13.361.
+- **Decisão:** não mexer no molde por palpite. Os próximos 5 temas são irmãos da escada (regra dos 20).
+- **Prova que falta:** curva do vd078 entre 6 e 9 s (em 31/12 o YouTube ainda não tinha soltado). Só com queda forte ali o truque passa para a metade em diante. Ver no /tema de 04/01, antes da chaminé sair (06/01 06h).
