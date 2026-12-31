@@ -229,7 +229,7 @@ def c15():      # "depois": vira o pastel para lá, e a ponta some
     def pose(t):
         F.voa(t + 3, dx=5); v = mola(t, .04, .26, .1); r = lin(t, .36, .46); s = chega(t, .50, .74)
         h.pose((-.40, -1.42, 0), mix(16, -34, v), (0, 0, mix(4, -4, v)), humor='desconfia', mira=(-.020 * v, 0), **seg((.262, -.340, .900), -15, 1.0, 1, r < 1))
-        mb = mix((-.255, -.38, 1.02), (-.300, -.44, 1.100), r) if t < .50 else mix((-.300, -.44, 1.100), (-.235, -.08, .80), s); b.pose((.42, -1.06, 0), -28, (0, 6, -8), humor=('sorri', {'p': .22, 'm': (-.020, -.004)}) if t > .48 else ('guloso', {'e': 1.18, 'r': .05, 'b': 'sorriso'}), maoE=mb, poseE='segura', maoD=(.235, -.10, .66), com=(lambda n, c: pontinha(n, (mb[0] - .02, mb[1] - .05, mb[2] + .10), (0, 20, 0), .8)) if r >= 1 else None)
+        mb = mix((-.255, -.38, 1.02), (-.300, -.44, 1.100), r) if t < .50 else mix((-.300, -.44, 1.100), (-.235, -.08, .80), s); b.pose((.42, -1.06, 0), -28, (0, 6, -8), humor=('sorri', {'p': .22, 'm': (-.020, -.004)}) if t > .48 else ('guloso', {'e': 1.18, 'r': .05, 'b': 'sorriso'}), maoE=mb, poseE='segura', eixoE=((-.05, -.12, 1), (0, -1, 0)) if r >= 1 else None, maoD=(.235, -.10, .66), com=(lambda n, c: pontinha(n, (mb[0] - .004, mb[1] - .050, mb[2] + .150), (0, 14, 0), .95)) if r >= 1 else None)
     filma((-.36, -4.9, 1.32), (-.12, -1.3, 1.26), 58); return pose
 
 
@@ -772,7 +772,7 @@ def c44():      # o abraço
     def pose(t):
         a = mola(t, .08, .42, .08); s_ = 1.2 * math.sin(t * 2.6); ap = suave(t, 1.0, 1.4) - suave(t, 2.0, 2.3); d = mix(.60, .272, a) - .008 * ap; v = mix(26, 34, a); perto = a > .5
         h.pose((-d, -1.12, 0), v, (0, 10 * a, -30 * a), (0, 3 * a + s_, 0), humor=('triste', {'p': .3, 'b': 'reta'}) if t < .28 else ('dorme', {'b': 'triste' if t < 1.5 else 'canto', 'a': (-.26, -.26), 's': (.05, .05)}), maoE=mix((-.24, -.26, .84), (-.235, -.12, .66), a), maoD=mix((.24, -.26, .84), (.262, -.40, 1.00), a), **(dict(poseD='aberta', eixoD=((.75, -.2, .55), (-.3, 1, .1)), poseE='relax') if perto else {}))
-        b.pose((d, -1.06, 0), -v, (0, -10 * a, 30 * a), (0, -3 * a + s_, 0), humor='triste' if t < .28 else ('dorme', {'b': 'sorriso', 'a': (-.26, -.26), 's': (.05, .05)}), maoD=mix((.24, -.26, .84), (.235, -.12, .66), a), maoE=mix((-.24, -.26, .84), (-.262, -.40, .88), a), **(dict(poseE='aberta', eixoE=((-.75, -.2, .55), (.3, 1, .1)), poseD='relax') if perto else {}))
+        b.pose((d, -1.06, 0), -v, (0, -10 * a, 30 * a), (0, -3 * a + s_, 0), humor='triste' if t < .28 else ('dorme', {'b': 'sorriso', 'a': (-.26, -.26), 's': (.05, .05)}), maoD=mix((.24, -.26, .84), (.235, -.12, .66), a), maoE=mix((-.24, -.26, .84), (-.255, .10, .74), a), **(dict(poseE='relax', poseD='relax') if perto else {}))
     filma((.0, -4.5, 1.42), (.0, -1, 1.22), 62); return pose
 
 
@@ -799,18 +799,19 @@ def c47():      # "guardei pra gente"
     filma((-.04, -3.7, 1.42), (-.05, -1.3, 1.21), 70); return pose
 
 
-def pega(s, M, e=.9): return lambda n, c: pontinha(n, (M[0] - s * .030, M[1] - .045, M[2] + .085), (0, -12 * s, 0), e, s)
+def pega(s, M, e=1.2): return lambda n, c: pontinha(n, (M[0] - s * .010, M[1] - .048, M[2] + .118), (0, -12 * s, 0), e, s)
+EM_PE = ((0, -.12, 1), (0, -1, 0))      # punho em pé, dedos para a câmera: o que ele segura sai por cima
 
 
 @cena('48')
 def c48():      # metade para cada um
     h, b = dupla()
     def pose(t):
-        A, B = suave(t, .06, .26), suave(t, .95, 1.17); mh, mb = t >= .34, t >= 1.25; frio(onda(t, 1.42, .34), 0, (0, -1.2, 1.2)); MH = mix((.20, -.40, .95), (.085, -.395, 1.075), A); MB = mix((-.20, -.40, .95), (-.085, -.395, 1.075), B)
-        if mh: MH = mix((.085, -.395, 1.075), (.215, -.16, .72), chega(t, .5, .75))
-        if mb: MB = mix((-.085, -.395, 1.075), (-.215, -.16, .72), chega(t, 1.42, 1.65))
-        h.pose((-.36, -1.10, 0), 16, (4 - 6 * (.34 <= t < .5), 0, 4), humor=('normal', {'p': .3, 'b': 'reta'}) if t < .16 else 'bocao' if not mh else 'aperta' if t < .5 else ('feliz_cheio' if t > 1.5 else masca(t)), mira=(.014 if t > .6 else 0, 0), maoD=MH, poseD='segura', maoE=(-.235, -.10, .66), com=None if mh else pega(1, MH))
-        b.pose((.36, -1.05, 0), -16, (4 - 6 * (1.25 <= t < 1.42), 0, -4), humor=('guloso', {'b': 'sorriso', 'e': 1.05, 'r': .044}) if t < 1.02 else 'bocao' if not mb else 'aperta' if t < 1.42 else 'feliz_cheio', maoE=MB, poseE='segura', maoD=(.235, -.10, .66), com=None if mb else pega(-1, MB))
+        A, B = suave(t, .06, .26), suave(t, .95, 1.17); mh, mb = t >= .34, t >= 1.25; frio(onda(t, 1.42, .34), 0, (0, -1.2, 1.2)); MH = mix((.20, -.40, .95), (.075, -.395, 1.020), A); MB = mix((-.20, -.40, .95), (-.075, -.395, 1.020), B)
+        if mh: MH = mix((.075, -.395, 1.020), (.215, -.16, .72), chega(t, .5, .75))
+        if mb: MB = mix((-.075, -.395, 1.020), (-.215, -.16, .72), chega(t, 1.42, 1.65))
+        h.pose((-.36, -1.10, 0), 16, (4 - 6 * (.34 <= t < .5), 0, 4), humor=('normal', {'p': .3, 'b': 'reta'}) if t < .16 else 'bocao' if not mh else 'aperta' if t < .5 else ('feliz_cheio' if t > 1.5 else masca(t)), mira=(.014 if t > .6 else 0, 0), maoD=MH, poseD='relax' if mh else 'segura', eixoD=None if mh else EM_PE, maoE=(-.235, -.10, .66), com=None if mh else pega(1, MH))
+        b.pose((.36, -1.05, 0), -16, (4 - 6 * (1.25 <= t < 1.42), 0, -4), humor=('guloso', {'b': 'sorriso', 'e': 1.05, 'r': .044}) if t < 1.02 else 'bocao' if not mb else 'aperta' if t < 1.42 else 'feliz_cheio', maoE=MB, poseE='relax' if mb else 'segura', eixoE=None if mb else EM_PE, maoD=(.235, -.10, .66), com=None if mb else pega(-1, MB))
     filma((.0, -4.7, 1.40), (.0, -1, 1.22), 65); return pose
 
 
