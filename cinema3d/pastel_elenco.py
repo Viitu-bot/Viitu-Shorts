@@ -50,6 +50,8 @@ def tico(loc=(0, 0, 0), vira=0, humor='confiante', giro=(0, 0, 0), olha=0, **k):
     _expr(r, humor, pele, '#7a4524', cab, sb=-.020); return n
 
 
+NO_AR = [True]       # o pastel que a pasteleira jogou para cima
+FRIO = [.92]          # quanto a feira fica azul quando o tempo para (0 = cores normais)
 BOLA = '#ffd95e'      # cor da bolha onde o tempo não parou
 
 
@@ -147,8 +149,8 @@ def povo(loc, vira, cfg, pele, cab, tipo, humor, giro=(0, 0, 0), olha=0, **k):
 def feira():
     """Rua de feira congelada: tudo em azul, tudo parado no ar."""
     from traco import CLIMA
-    CLIMA['frio'] = .92; ceu(_tom('#8fd8f7'), _tom('#8fd8f7'), 1.0)
-    caixa((0, 6.9, -.05), (40, 12, .16), cel('#e9dfd0'), TR, .02); caixa((0, -5.1, -.09), (40, 12, .10), cel('#a59bb8'), 0, 0)
+    CLIMA['frio'] = FRIO[0]; ceu(_tom('#8fd8f7'), _tom('#8fd8f7'), 1.0)
+    caixa((0, 6.9, -.05), (40, 12, .16), cel('#e9dfd0'), TR, .02); ru = caixa((0, -5.1, -.09), (40, 12, .10), cel('#a59bb8'), 0, 0); ru.data.polygons.foreach_set('use_smooth', [False] * len(ru.data.polygons))
     for x, w, h, c1, c2 in ((-4.0, 2.2, 2.5, '#ffd08a', '#e5483a'), (-1.7, 2.3, 3.1, '#8fd0c0', '#3557c4'), (.75, 2.4, 2.6, '#ff9d8a', '#2b8a5a'), (3.2, 2.3, 3.2, '#ffe39a', '#e5483a')):          # casinhas ao fundo
         caixa((x, 6.2, h / 2), (w, 1, h), cel(c1), TR * 1.6, .02); caixa((x, 6.1, h + .06), (w + .16, 1.3, .12), cel('#d9603b'), TR * 1.6, .02)
         for q in (-.55, .55): caixa((x + q, 5.68, h - .75), (.52, .06, .62), cel('#ffffff'), TR * 1.3, .01); caixa((x + q, 5.64, h - .75), (.42, .06, .52), cel('#6fb8d8'), TR, .01)
@@ -167,7 +169,7 @@ def feira():
     povo((1.86, 1.85, .10), -14, dict(camisa='#ffffff', calca='#33415e', gola='#e5383b'), '#c98552', '#4a2a22', 'coque', 'feliz', (0, 4, 4), maoE=(-.42, -.34, 1.02), cotE=(-.34, -.02, .84), poseE='segura', maoD=(.24, -.10, .80), cotD=(.30, .06, .88))
     PROJ[0] = True
     tubo([(1.36, 1.45, 1.10), (1.20, 1.30, 1.16)], .012, cel('#8d8fa3'), TR * .7, n=4, seg=10); disco((1.13, 1.26, 1.19), .085, .012, cel('#c9ced9'), TR * .8, None, (60, 0, 20))
-    pastel(None, (1.10, 1.20, 1.52), (0, -34, 0), .80, False, False)
+    if NO_AR[0]: pastel(None, (1.10, 1.20, 1.52), (0, -34, 0), .80, False, False)
     for x, z, q in ((1.02, 1.24, .020), (1.22, 1.32, .026), (1.36, 1.22, .017), (.94, 1.40, .015), (1.32, 1.46, .014), (1.40, 1.36, .020)): ovo((x, 1.16, z), (q, q, q * 1.35), cel('#ffcf4a'), TR * .6, seg=20)
     # moleque no chute, bola parada
     povo((-1.86, 1.55, .03), 20, dict(camisa='#ff9d3c', gola='#ffffff', punho='#ffffff', calca='#33415e', tenis='#e5383b'), '#8f5636', '#2a1a2e', 'curto', 'feliz', (0, -6, 0), maoE=(-.42, .02, 1.02), cotE=(-.32, .05, .90), poseE='aberta', maoD=(.38, -.02, .74), cotD=(.30, .06, .86), poseD='aberta', eixoD=((1, 0, -.1), (0, -1, 0)), peE=(-.08, .04, 0), peD=(.33, -.36, .34), joD=(.17, -.26, .46), pitchD=34)

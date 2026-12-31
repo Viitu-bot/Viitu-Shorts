@@ -12,7 +12,12 @@ TR = .0105                                          # grossura do traço
 
 def _rgb(h): h = h.lstrip('#'); return [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
 def _hex(c): return '#' + ''.join(f'{max(0, min(255, round(x * 255))):02x}' for x in c)
-def escuro(h, k=(.70, .62, .80)): return _hex([a * b for a, b in zip(_rgb(h), k)])
+SOMBRA = [(.70, .62, .80)]      # cor que escurece a sombra (seco.py usa uma mais funda e fria)
+ALC = [1.2]                      # até onde a sombra de um objeto alcança, em metros
+
+
+def escuro(h, k=None):
+    k = k or SOMBRA[0]; return _hex([a * b for a, b in zip(_rgb(h), k)])
 def claro(h, k=.35): return _hex([a + (1 - a) * k for a in _rgb(h)])
 
 
@@ -28,7 +33,7 @@ def cel(hexa, sombra=None, corte=.16, proj=True):
     dt = n.new('ShaderNodeVectorMath'); dt.operation = 'DOT_PRODUCT'; dt.inputs[1].default_value = LUZ; l.new(g.outputs['Normal'], dt.inputs[0])
     st = n.new('ShaderNodeMapRange'); st.inputs['From Min'].default_value = corte - .012; st.inputs['From Max'].default_value = corte + .012; l.new(dt.outputs['Value'], st.inputs['Value']); f = st.outputs[0]
     if proj:
-        rc = n.new('ShaderNodeRaycast'); ad = n.new('ShaderNodeVectorMath'); ad.inputs[1].default_value = LUZ * .085; l.new(g.outputs['Position'], ad.inputs[0]); l.new(ad.outputs[0], rc.inputs['Position']); rc.inputs['Direction'].default_value = LUZ; rc.inputs['Length'].default_value = 1.2
+        rc = n.new('ShaderNodeRaycast'); ad = n.new('ShaderNodeVectorMath'); ad.inputs[1].default_value = LUZ * .085; l.new(g.outputs['Position'], ad.inputs[0]); l.new(ad.outputs[0], rc.inputs['Position']); rc.inputs['Direction'].default_value = LUZ; rc.inputs['Length'].default_value = ALC[0]
         iv = n.new('ShaderNodeMath'); iv.operation = 'SUBTRACT'; iv.inputs[0].default_value = 1; l.new(rc.outputs['Is Hit'], iv.inputs[1])
         mu = n.new('ShaderNodeMath'); mu.operation = 'MULTIPLY'; l.new(f, mu.inputs[0]); l.new(iv.outputs[0], mu.inputs[1]); f = mu.outputs[0]
     mx = n.new('ShaderNodeMix'); mx.data_type = 'RGBA'; mx.inputs[6].default_value = cor(s); mx.inputs[7].default_value = cor(b); l.new(f, mx.inputs[0]); l.new(mx.outputs[2], em.inputs[0]); l.new(em.outputs[0], out.inputs[0]); _m[k] = m

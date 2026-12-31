@@ -48,3 +48,6 @@ Dono escolhe letra + número → roteiro de 1 min mostrado ANTES da voz → voz 
 
 ### Pesquisa Disney/Pixar e herói neutro (31/12)
 Pedido do dono depois da 2ª rodada. Tudo em `pesquisa_personagem.md`. Duas versões novas esperando a escolha: 1 gente simplificada, 2 neutro (amarelo). O cinto saiu das duas pela regra da forma simples; volta se ele pedir.
+
+### Novo modelo e traço seco (31/12, noite)
+O dono mandou o canal O Cara Mais Inteligente do Mundo e quer esse estilo. Ver `modelo_cara_inteligente.md`. O menino foi refeito nesse traço (gente, não neutro). Próximo passo depois do "gostei": texto de 1 minuto do pastel, em pé, antes da voz.

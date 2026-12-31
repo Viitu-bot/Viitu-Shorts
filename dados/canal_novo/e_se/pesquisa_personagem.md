@@ -32,4 +32,4 @@ Cabelo numa forma só, com UM cacho na testa (a marca) · olho maior · sem cint
 - Imagens: `heroi_comparacao.jpg`, `heroi_pastel_1.jpg`, `heroi_pastel_2.jpg`. Código: `cinema3d/heroi.py`, `cinema3d/heroi_folha.py`.
 
 ## Recomendação
-**2 · Neutro**, com o Brasil na HISTÓRIA (feira, pastel, vó, chinelo) e não na pele do herói. Riscos: lembrar Simpsons/Lego; e não há prova de que o neutro cause mais views. Se escolher o 2, os figurantes também ficam da mesma família de cores.
+**[SUPERADO em 31/12: o canal modelo que o dono mandou tem herói gente e 7,1 milhões; ver `modelo_cara_inteligente.md`]** 2 · Neutro, com o Brasil na HISTÓRIA (feira, pastel, vó, chinelo) e não na pele do herói. Riscos: lembrar Simpsons/Lego; e não há prova de que o neutro cause mais views. Se escolher o 2, os figurantes também ficam da mesma família de cores.

@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "id": "stwzw1QF1vg",
+  "link": "https://youtube.com/shorts/stwzw1QF1vg",
+  "titulo": "Como sobreviver ao Titanic sendo o mais esperto 💡 #titanic #sobrevivencia #shorts",
+  "canal": "O Cara Mais Inteligente do Mundo",
+  "handle": "@ocaramaisinteligente",
+  "inscritos_canal": 16800,
+  "publicado": "2026-12-25T17:00",
+  "duracao_s": 88,
+  "views": 7165063,
+  "likes": 115915,
+  "comentarios": 619,
+  "origem": "enviado pelo dono"
+ },
+ "raiox": {
+  "duracao_s": 90,
+  "gancho": {
+   "frase_falada": "E se o cara mais inteligente do mundo estivesse no Titanic?",
+   "o_que_aparece_no_frame_0": "Uma animação do Titanic colidindo com um iceberg.",
+   "texto_na_tela": "E SE O CARA MAIS INTELIGENTE DO MUNDO ESTIVESSE NO TITANIC?",
+   "por_que_prende": "O gancho propõe um cenário hipotético intrigante sobre um evento histórico famoso, prometendo uma solução criativa e inteligente."
+  },
+  "estrutura": [
+   {
+    "inicio": "00:00",
+    "fim": "00:03",
+    "funcao": "gancho",
+    "narracao": "E se o cara mais inteligente do mundo estivesse no Titanic?",
+    "imagem": "Titanic colidindo com iceberg."
+   },
+   {
+    "inicio": "00:03",
+    "fim": "00:13",
+    "funcao": "explicacao",
+    "narracao": "O navio acabou de bater e a primeira coisa que ele faz é roubar uma tampa de panela. Calma, tem motivo. Olha o lustre, ele está torto.",
+    "imagem": "Personagem na cozinha, depois observando o lustre."
+   },
+   {
+    "inicio": "00:13",
+    "fim": "00:20",
+    "funcao": "explicacao",
+    "narracao": "E lustre não entorta sozinho. Quem entortou foi o chão. Ou seja, o navio está afundando e só ele sabe.",
+    "imagem": "Animação do navio inclinando."
+   },
+   {
+    "inicio": "00:20",
+    "fim": "00:39",
+    "funcao": "explicacao",
+    "narracao": "Ele faz as contas. Bote, só tem pra metade. Dá pra brigar por uma vaga? Dá, mas brigar cansa. E o pior é que ninguém quer entrar.",
+    "imagem": "Personagem pensando, depois no convés."
+   },
+   {
+    "inicio": "00:39",
+    "fim": "00:48",
+    "funcao": "virada",
+    "narracao": "Então ele veste um paletó de garçom, bate na tampa e grita: Passeio ao luar, exclusivo, últimas vagas!",
+    "imagem": "Personagem mudando de roupa e atraindo a multidão."
+   },
+   {
+    "inicio": "00:48",
+    "fim": "01:03",
+    "funcao": "explicacao",
+    "narracao": "Os botes vão embora cheios e sobra ele. A água está tão gelada que quem cai nela não dura. Então o segredo não é nadar bem, é não se molhar.",
+    "imagem": "Personagem construindo uma balsa com mesa e barris."
+   },
+   {
+    "inicio": "01:03",
+    "fim": "01:21",
+    "funcao": "explicacao",
+    "narracao": "O navio vai para o fundo, ele vai para o lado, remando com a tampa. Aí chegam dois nadando. Você conhece esses dois. Ela sobe e a mesa entorta. Ele nem levanta.",
+    "imagem": "Personagem na balsa improvisada."
+   },
+   {
+    "inicio": "01:21",
+    "fim": "01:28",
+    "funcao": "cta",
+    "narracao": "De manhã, o socorro encontra um homem seco, sentado à mesa, perguntando se o café está incluso. E agora, para onde ele vai?",
+    "imagem": "Personagem na balsa com xícara de café, navio de resgate ao fundo."
+   }
+  ],
+  "cortes": [
+   {
+    "tempo": "00:03",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:13",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:20",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:39",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "00:48",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:03",
+    "tipo": "seco"
+   },
+   {
+    "tempo": "01:21",
+    "tipo": "seco"
+   }
+  ],
+  "efeitos_visuais": [
+   {
+    "tempo": "00:11",
+    "efeito": "seta",
+    "em_qual_palavra": "torto",
+    "para_que": "destacar o lustre inclinado"
+   },
+   {
+    "tempo": "00:24",
+    "efeito": "texto animado",
+    "em_qual_palavra": "vaga",
+    "para_que": "ilustrar o pensamento do personagem"
+   },
+   {
+    "tempo": "00:37",
+    "efeito": "texto animado",
+    "em_qual_palavra": "vaga",
+    "para_que": "reforçar a escassez"
+   },
+   {
+    "tempo": "01:01",
+    "efeito": "texto animado",
+    "em_qual_palavra": "ar",
+    "para_que": "explicar a física da balsa"
+   }
+  ],
+  "efeitos_sonoros": [
+   {
+    "tempo": "00:07",
+    "som": "pop",
+    "momento": "ao abrir a panela"
+   },
+   {
+    "tempo": "00:41",
+    "som": "ding",
+    "momento": "ao bater na tampa"
+   },
+   {
+    "tempo": "00:43",
+    "som": "woosh",
+    "momento": "ao mostrar o letreiro"
+   }
+  ],
+  "musica": "Trilha sonora cômica e leve, estilo 'cartoon', volume constante abaixo da narração.",
+  "legenda": {
+   "estilo": "Fonte sans-serif em negrito, centralizada, com fundo colorido para contraste.",
+   "posicao": "Centro inferior.",
+   "palavras_por_vez": 3,
+   "cores": "Branco com contorno preto ou fundo amarelo."
+  },
+  "ritmo": {
+   "segundos_medios_por_cena": 5,
+   "observacao": "Ritmo rápido e dinâmico, mantendo o espectador engajado com cortes frequentes e mudanças de ação."
+  },
+  "cta": "E agora, para onde ele vai?",
+  "loop": "O final não emenda diretamente no início, mas a pergunta final convida a rever o vídeo para entender a lógica.",
+  "origem_das_imagens": "Animação 2D original, estilo 'storytime' de YouTube, sem marcas d'água aparentes.",
+  "licoes_para_copiar": [
+   "Usar cenários hipotéticos para prender a atenção.",
+   "Utilizar elementos visuais simples para explicar conceitos complexos.",
+   "Manter um ritmo acelerado com cortes secos.",
+   "Terminar com uma pergunta aberta para gerar engajamento."
+  ]
+ }
+}

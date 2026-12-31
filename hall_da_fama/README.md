@@ -9,6 +9,7 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 | 13,567,387 | 1.6% | 36s | 4.5 | A vida é uma maravilha | [Como limpam as bolas de handebol 🤾‍♂️🟢](https://youtube.com/shorts/-BdJOVqSQCQ) | top viral do canal |
 | 9,456,053 | 1.8% | 67s | 3.4 | A vida é uma maravilha | [O que se esconde na boca da tartaruga 🐢](https://youtube.com/shorts/u26wiEyCHDg) | top viral do canal |
 | 8,304,772 | 1.4% | 25s | 2.7 | KSO Descobre | [Essas portas não são pequenas à toa! 😳 #curiosidades #africa #lugares](https://youtube.com/shorts/JsKK1c--rcQ) | top do canal @ksodescobre |
+| 7,165,063 | 1.6% | 88s | 5 | O Cara Mais Inteligente do Mundo | [Como sobreviver ao Titanic sendo o mais esperto 💡 #titanic #sobrevivencia #shorts](https://youtube.com/shorts/stwzw1QF1vg) | enviado pelo dono |
 | 4,447,490 | 0.0% | 18s | 1.7 | HenriShorts | [A profissão mais perigosa das pistas ☠️ #curiosidades #motocross #esporte](https://youtube.com/shorts/422S-_q5RWg) | top do canal @HenriShortsOFC |
 | 4,072,883 | 0.0% | 19s | 2.3 | HenriShorts | [Como eles arremessam tão rápido? ⚾🔥 #curiosidades  #beisebol  #esportes](https://youtube.com/shorts/j2vNmF4qo5M) | top do canal @HenriShortsOFC |
 | 3,832,533 | 1.8% | 31s | 2.1 | KSO Descobre | [Ser militar na Índia só é possível se passar nesse teste 😳 #curiosidades #india #lugares](https://youtube.com/shorts/BtxtZUmFLMI) | top do canal @ksodescobre |
@@ -25,13 +26,13 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 
 ## 📊 Lições consolidadas (calculadas sobre todos os vídeos do Hall)
 
-- Vídeos analisados: **16**
-- **Seta vermelha no frame 0:** 13/16 (81%) · círculo em algum momento: 7/16
-- **Ritmo:** mediana de **2.2 s por cena**
+- Vídeos analisados: **17**
+- **Seta vermelha no frame 0:** 13/17 (76%) · círculo em algum momento: 7/17
+- **Ritmo:** mediana de **2.3 s por cena**
 - **Legenda — posição:** centro-inferior (8), centro inferior (2), centro da tela (2), terço inferior centro (1)
-- **Legenda — palavras por vez:** 1 (15), 2 (1)
-- **Efeitos visuais mais usados:** seta (13), texto animado (9), círculo (5), zoom rápido (3), seta animada vermelha (3), seta animada (2), câmera lenta (2), adesivo animado (2), zoom (1), ícone animado (1)
-- **Sons mais usados:** pop (7), woosh (5), whoosh (4), ding (4), thud (2), woosh suave (2), impacto grave (2), boom (2), som diegético (1), transição sutil (1)
+- **Legenda — palavras por vez:** 1 (15), 2 (1), 3 (1)
+- **Efeitos visuais mais usados:** seta (14), texto animado (12), círculo (5), zoom rápido (3), seta animada vermelha (3), seta animada (2), câmera lenta (2), adesivo animado (2), zoom (1), ícone animado (1)
+- **Sons mais usados:** pop (8), woosh (6), ding (5), whoosh (4), thud (2), woosh suave (2), impacto grave (2), boom (2), som diegético (1), transição sutil (1)
 
 ## 🎵 Músicas observadas
 
@@ -49,6 +50,7 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - **HenriShorts** — Trilha rítmica e com batida constante de fundo em volume médio-baixo, mantendo a sensação de suspense e dinamismo.
 - **A vida é uma maravilha** — Trilha de suspense/curiosidade tecnológica, volume baixo para priorizar a narração clara.
 - **HenriShorts** — Trilha instrumental animada e curiosa em volume baixo/médio, mantendo o ritmo de exploração sem sobrepor a voz.
+- **O Cara Mais Inteligente do Mundo** — Trilha sonora cômica e leve, estilo 'cartoon', volume constante abaixo da narração.
 - **A vida é uma maravilha** — Trilha sonora ambiente misteriosa, tensa e científica em volume moderado, mantendo a voz em primeiro plano com clareza.
 - **Andre Shorts Br** — Trilha sonora calma, acústica e curiosa em segundo plano, mantida em volume suave sem competir com a locução.
 
@@ -68,6 +70,12 @@ Adicionar: `python -m viitu.hall adicionar <link>` (ou peça no chat: `/analisar
 - Iniciar com uma ação física estranha ou desconfortável para criar interrupção de padrão imediata.
 - Dividir a explicação em duas camadas lógicas (fator climático + fator de segurança/defesa) para sustentar a narrativa até o fim.
 - Mostrar a revelação do 'lado de dentro' no terço final para matar a curiosidade visual criada no início.
+
+**Como sobreviver ao Titanic sendo o mais esperto 💡 #titanic #sobrevivencia #shorts** (O Cara Mais Inteligente do Mundo)
+- Usar cenários hipotéticos para prender a atenção.
+- Utilizar elementos visuais simples para explicar conceitos complexos.
+- Manter um ritmo acelerado com cortes secos.
+- Terminar com uma pergunta aberta para gerar engajamento.
 
 **A profissão mais perigosa das pistas ☠️ #curiosidades #motocross #esporte** (HenriShorts)
 - Usar uma premissa contraintuitiva no primeiro segundo ('IA vs trabalho humano') para prender a atenção sobre um assunto nichado.
