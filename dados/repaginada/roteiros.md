@@ -46,3 +46,19 @@ Medido nas vozes prontas, em que ponto do texto a resposta aparece: **vd078 esca
 ## Pista para o /tema de 04/01 (canal HenriShorts, estudado em 31/12: `henrishorts.md`)
 - Nas 2 vagas livres, procurar 1 cena de **esporte com o motivo escondido**: pessoa comum do bastidor (quem solta o portão, quem conserta, quem segura), que todo mundo já viu e ninguém sabe por quê. Lá, os 4 vídeos de esporte ficaram entre os 10 maiores de 42. Não é notícia de esporte nem jogo da semana, que continuam fora.
 - As 5 irmãs da escada continuam na frente. O molde da 1ª frase com a pessoa também continua.
+
+## Estrutura do HenriShorts (dono 31/12: "eu gostei foi da estrutura do roteiro dele"; a piada do like "é o de menos", não entra)
+Para os roteiros de 08 a 14/01, dentro do esqueleto **segredo** (o conselho de 31/12 roda antes de virar regra; os textos vão ao dono antes da voz):
+1. **Ameaça, pergunta ou exagero** em cima da cena, até 2 s, com a pessoa no quadro.
+2. **"Parece X, mas…"**: fala o que quem assiste acabou de pensar e derruba (26 dos 42 vídeos dele têm essa virada, contado por palavra).
+3. **UMA ideia só**, explicada em 2 ou 3 frases de rua. Diferença para os nossos: vd085 a vd090 empilham 4 a 6 fatos.
+4. **Fecho que nasce da ação** → no lugar do like entra o nosso CTA-ponte → loop.
+- Continuam: pessoa e ação no 1º quadro, piada de boteco, 15 a 25 s, voz e som de sempre.
+- **Ressalva:** ele usa a mesma estrutura nos vídeos de 4 milhões e nos de mil. Ela organiza, quem faz estourar é a cena.
+
+## Wan 2.2 e canal de documentário (pergunta do dono, 31/12; nada decidido)
+- Modelo aberto (Apache 2.0), clipes de ~5 s, sem som. O leve pede placa de 24 GB, o grande 80 GB (GitHub Wan-Video/Wan2.2). A nuvem daqui não tem placa de vídeo: não roda aqui.
+- Oficial: até 9 min por clipe de 5 s em 720p numa placa boa de casa. 10 min de vídeo = 120 clipes ≈ 18 h, sem contar repetição.
+- Kaggle: ~30 h de placa por semana, 16 GB, pede telefone; só cabe versão comprimida. Tempo não medido. Replicate (tabela de jul/2025): US$ 0,10 por clipe rápido em 720p.
+- vidIQ: 70 créditos por clipe de 5 s (cotado em 31/12, saldo 48).
+- YouTube: IA pode; molde genérico em massa e clipes de IA soltos não ganham dinheiro (answer/1311392); cena realista que não aconteceu precisa ser avisada (answer/14328491).
