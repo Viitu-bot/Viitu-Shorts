@@ -29,8 +29,9 @@ def ret(s, o, mw):
     return [min(v.x for v in q), min(v.y for v in q), max(v.x for v in q), max(v.y for v in q)]
 
 
+ADAP = float(os.environ.get('ADAP', 0))
 def tira(saida, W, H, N):
-    s = bpy.context.scene; s.render.engine = 'CYCLES'; c = s.cycles; c.device = 'CPU'; c.samples = N; c.use_adaptive_sampling = False; c.use_denoising = False; c.max_bounces = 0; c.transparent_max_bounces = 24; c.caustics_reflective = c.caustics_refractive = False
+    s = bpy.context.scene; s.render.engine = 'CYCLES'; c = s.cycles; c.device = 'CPU'; c.samples = N; c.use_adaptive_sampling = bool(ADAP); c.adaptive_min_samples = 4; c.adaptive_threshold = ADAP or .01; c.use_denoising = False; c.max_bounces = 0; c.transparent_max_bounces = 24; c.caustics_reflective = c.caustics_refractive = False
     s.render.use_persistent_data = True; s.render.resolution_x, s.render.resolution_y, s.render.resolution_percentage = W, H, 100; s.view_settings.view_transform = 'Standard'; s.view_settings.look = 'None'; s.view_settings.exposure = 0
     s.render.image_settings.file_format = 'PNG'; s.render.filepath = saida; bpy.ops.render.render(write_still=True)
 

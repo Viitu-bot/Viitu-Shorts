@@ -1,7 +1,7 @@
 """As cenas do teste "E se o tempo parasse toda vez que você morde um pastel?" (projetos/es001). Cada cena monta o cenário e devolve pose(t).
 Tempos: plano em pastel_plano.py (saem do palavras.json)."""
 from pastel_motor import *
-from traco import _fim
+from traco import _fim, _m
 
 # ---------- gente do bairro ----------
 def bibico(n, c):
@@ -590,7 +590,7 @@ DEITA = dict(maoE=(-.12, -.36, 1.02), poseE='nada', maoD=(.12, -.36, 1.10), pose
 
 @cena('35', (1.0, 1.10))
 def c35():      # a quinta, num cochilo: o chinelo da mãe parado no ar
-    quarto(); despertador((-.18, .10, 1.62), (0, 16, 0), 1.15); chinelo((.62, -.10, 1.46), (0, -58, 0), 1.5); [contorno_fio([(.98 + .05 * i, -.10, 1.32 + .10 * i), (1.20 + .05 * i, -.10, 1.20 + .10 * i)], .009, aceso('#fbf0dc'), None, False) for i in range(3)]; Ator(MAE, True).pose((1.12, 1.35, 0), -34, (0, 0, -10), humor='raiva', maoE=(-.44, -.26, 1.10), poseE='aberta', maoD=(.25, -.10, .74), poseD='punho'); mundo(); frio(99); h = Ator(heroi_, **AR)
+    quarto(); despertador((-.18, .10, 1.62), (0, 16, 0), 1.15); chinelo((.36, -.10, 1.44), (0, -58, 0), 1.5); [contorno_fio([(.60 + .05 * i, -.10, 1.32 + .09 * i), (.80 + .05 * i, -.10, 1.22 + .09 * i)], .009, aceso('#fbf0dc'), None, False) for i in range(3)]; Ator(MAE, True).pose((.90, 1.35, 0), -34, (0, 0, -10), humor='raiva', maoE=(-.44, -.26, 1.10), poseE='aberta', maoD=(.25, -.10, .74), poseD='punho'); mundo(); frio(99); h = Ator(heroi_, **AR)
     def pose(t): s_ = 1 + .012 * math.sin(t * 3.2); h.pose((.63, .34, .76), 0, (0, 16, 0), (0, -88, 0), humor=('dorme', {'b': 'mastiga' if int(t * FPS / 4) % 2 else 'mastiga2'}), esc=(s_, 1, 1), maoE=(-.10, -.20, .80), maoD=(.10, -.20, .80)); Z(t)
     zz = [letra('Z', .20 + .05 * i, cel0('#ffffff', None, -.9, False), None, (0, 0, -9), (90, 10, 0), TR) for i in range(3)]
     def Z(t):
@@ -603,3 +603,265 @@ def c36():      # mastigando bem devagar
     quarto(); chinelo((-.10, .02, 1.12), (0, -58, 0), 1.25); mundo(); frio(99); h = Ator(heroi_, **AR); mg = [ovo((x, .02, z), .012, cel0('#ffd27a', '#e39a3a'), TR * .5, seg=14) for x, z in ((-.62, .57), (-.56, .555), (-.67, .55))]
     def pose(t): i = int(t / .42) % 2; ab = .30 < t % 1.6 < .0; h.pose((.63, .30, .76), 0, (0, 26 + 2 * math.sin(t * 2.4), 0), (0, -88, 0), humor=('dorme', {'b': 'mastiga' if i else 'mastiga2', 's': (.030 + .006 * i, .034)}), maoE=(-.10, -.20, .80), maoD=(.10, -.20, .80))
     filma((-.60, -2.7, 1.16), (-.55, .3, .86), 66); return pose
+
+
+# ---------- a rua, o caminhão de mudança e a sala ----------
+MOTOR = lambda bigode=False: gente(dict(camisa='#5b7fb0', gola='#fbf0dc', calca='#6d5470', tenis='#33415e'), '#3a2430', None, lambda n, c: (funde([('ovo', (0, .10, .02), (.276, .200, .180)), ('ovo', (-.247, .02, .0), (.036, .070, .090)), ('ovo', (.247, .02, .0), (.036, .070, .090))], cel0('#3a2430', None, .1, False), TR, .012, 5, c), bone('#2f8f63', '#23694c')(n, c), bigode and bigodao(c)))
+
+
+def _rosto(c, pts, d=.300): return [(x, -math.sqrt(max(.0001, 1 - (x / .296) ** 2 - ((z + .01) / .300) ** 2)) * d, z) for x, z in pts]
+def bigodao(c, ate=1.0):
+    """Bigode de caneta, enrolado nas pontas. ate = quanto já foi desenhado (0 a 1)."""
+    K = tinta('#15131f')
+    for s, a, b in ((-1, 0, .5), (1, .5, 1)):
+        f = lin(ate, a, b)
+        if f <= 0: continue
+        P = [(s * .006, -.118), (s * .040, -.106), (s * .080, -.122), (s * .122, -.120), (s * .150, -.092), (s * .142, -.066), (s * .120, -.068), (s * .118, -.086)]; k = max(2, round(len(P) * f)); contorno_fio(_rosto(c, P[:k], .304), .0125, K, c, False)
+
+
+def papelao(loc, tam=(.46, .40, .36), rot=(0, 0, 0), txt=None, pai=None):
+    n = nada(loc, rot, pai); caixa((0, 0, tam[2] / 2), tam, cr0('#cf9355', '#9a6238'), TR, .012, n); caixa((0, 0, tam[2] / 2), (.075, tam[1] + .006, tam[2] + .006), cr0('#ecd6a4', '#c4a070'), 0, .004, n)
+    if txt: caixa((0, -tam[1] / 2 - .004, tam[2] * .46), (.030 + .088 * len(txt) * .62 + .03, .006, .13), cr0('#fbf0dc'), TR * .6, .004, n); letra(txt, .115, aceso('#33415e'), n, (0, -tam[1] / 2 - .010, tam[2] * .46))
+    return n
+
+
+def sofa_(loc, rot=(0, 0, 0), e=1.0, pai=None):
+    n = nada(loc, rot, pai, e); A, B = cr0('#c8312f', '#8a2226'), cr0('#dd5548', '#a02c2c'); caixa((0, .02, .24), (1.36, .62, .24), A, TR, .05, n); caixa((0, .30, .50), (1.36, .20, .64), A, TR, .08, n)
+    for s in (-1, 1): caixa((s * .68, -.0, .36), (.19, .66, .50), A, TR, .08, n); caixa((s * .295, -.05, .41), (.57, .56, .15), B, TR, .05, n); caixa((s * .295, .19, .62), (.56, .13, .40), B, TR, .055, n); [disco((s * .60, y, .06), .035, .12, cr0('#6b3a22'), TR * .8, n) for y in (-.22, .28)]
+    return n
+
+
+def geladeira(loc, rot=(0, 0, 0), pai=None): n = nada(loc, rot, pai); caixa((0, 0, .62), (.52, .48, 1.24), cr0('#eef1f0', '#aab4c8'), TR, .04, n); caixa((0, -.243, .84), (.50, .012, .012), tinta(), 0, 0, n); [tubo([(-.19, -.262, z), (-.19, -.262, z + .16)], .014, cr0('#8d93ad'), TR * .7, n, n=3, seg=10) for z in (.60, .90)]; caixa((.10, -.246, 1.02), (.07, .01, .07), cr0('#e0a02f'), TR * .6, 0, n); return n
+def abajur(loc, rot=(0, 0, 0), pai=None, e=1.0): n = nada(loc, rot, pai, e); disco((0, 0, .02), .13, .04, cr0('#6b3a22'), TR, n); tubo([(0, 0, .04), (0, 0, .95)], .018, cr0('#6b3a22'), TR * .8, n, n=4, seg=10); disco((0, 0, 1.06), .24, .30, cr0('#e0a02f', '#b8773a'), TR, n, r2=.13); return n
+def vaso(loc, e=1.0, pai=None):
+    n = nada(loc, (0, 0, 0), pai, e); disco((0, 0, .12), .10, .24, cr0('#b8573a', '#8a3a30'), TR, n, r2=.14)
+    for a, h in ((-38, .40), (-14, .52), (12, .50), (36, .42), (0, .34)): q = nada((0, 0, .22), (0, a, 0), n); chapa([(0, 0), (-.055, h * .45), (0, h), (.055, h * .45)], .02, cr0('#2f8f63', '#23694c'), TR * .8, q, canto=0)
+    return n
+def retrato(loc, rot=(0, 0, 0), pai=None):
+    """Os dois num quadro."""
+    n = nada(loc, rot, pai); caixa((0, 0, 0), (.62, .05, .50), cr0('#e0a02f', '#b8773a'), TR, .015, n); caixa((0, -.027, 0), (.52, .01, .40), aceso('#7fc0dc'), TR * .6, 0, n)
+    for x, c_, b_ in ((-.115, '#33313f', 0), (.115, '#d9792b', 1)):
+        chapa([(x - .085, -.198), (x + .085, -.198), (x + .062, -.095), (x - .062, -.095)], .012, aceso(c_), TR * .5, n, (0, -.034, 0), canto=0); disco((x, -.040, -.015), .085, .012, aceso(PELE_B), TR * .6, n, (90, 0, 0))
+        if b_: funde([('ovo', (x + .030 * i, -.046, .058 + .014 * (1 - abs(i) / 2)), (.034, .012, .032)) for i in (-2.4, -1.2, 0, 1.2, 2.4)], aceso('#2b2a3a'), TR * .6, .007, 2, n)
+        [disco((x + q, -.048, -.012), .010, .006, tinta(), 0, n, (90, 0, 0), seg=14) for q in (-.028, .028)]; contorno_fio([(x - .026, -.048, -.046), (x, -.048, -.056), (x + .026, -.048, -.046)], .0045, tinta(), n, False)
+    return n
+
+
+def tele(loc, rot=(0, 0, 0), pai=None): n = nada(loc, rot, pai); caixa((0, 0, .22), (.58, .36, .42), cr0('#8a5a34', '#5b3a2a'), TR, .04, n); caixa((-.06, -.182, .23), (.38, .02, .30), cr0('#7fb8b0', '#4f8a8a'), TR * .8, .03, n); [disco((.20, -.19, z), .030, .02, cr0('#e0a02f'), TR * .7, n, (90, 0, 0), seg=20) for z in (.30, .20)]; [tubo([(0, 0, .43), (s * .20, 0, .74)], .009, cr0('#33415e'), TR * .6, n, n=3, seg=8) for s in (-1, 1)]; return n
+
+
+def rua_base(aluga=True):
+    caixa((0, 4, -.16), (30, 26, .1), cr0('#6f6a86', '#4d4668'), 0, 0); caixa((0, 1.9, -.06), (30, 2.2, .14), cr0('#cdbfae', '#8f7f98'), TR, .02); [caixa((i * .7, 1.9, .012), (.014, 2.2, .003), aceso('#a99a9c'), 0, 0) for i in range(-6, 7)]
+    caixa((0, 16, 8), (60, .1, 40), cel0('#4a9ad6', '#4a9ad6', .16, False), 0, 0); ceu('#4a9ad6', '#4a9ad6', 1.0)
+    # casa do Beto
+    caixa((-1.55, 4.1, 1.45), (2.9, 2.4, 2.9), cr0('#e0a83c', '#b07a35'), TR, .02); caixa((-1.55, 3.95, 2.98), (3.2, 2.9, .16), cr0('#8f3b2e', '#6b2c34'), TR, .03); caixa((-1.55, 2.88, .28), (2.9, .06, .56), cr0('#c8623a', '#96473a'), TR, .01)
+    caixa((-.66, 2.88, 1.00), (.86, .06, 2.02), cr0('#fbf0dc'), TR, .012); caixa((-.66, 2.86, .98), (.70, .06, 1.90), cr0('#33284a', '#33284a'), TR, .01); caixa((-1.00, 2.52, .98), (.05, .66, 1.88), cr0('#2f8f63', '#23694c'), TR, .01, None, (0, 0, 12)); caixa((-.66, 2.72, .05), (1.0, .40, .10), cr0('#d9cbb8', '#a08fa3'), TR, .02)
+    caixa((-1.95, 2.88, 1.55), (.96, .06, .90), cr0('#fbf0dc'), TR, .012); caixa((-1.95, 2.86, 1.55), (.80, .06, .74), aceso('#3f7ea6'), TR, 0); caixa((-1.95, 2.83, 1.55), (.05, .06, .78), cr0('#fbf0dc'), TR, .004)
+    if aluga: caixa((-.66, 2.84, 2.36), (.96, .04, .34), cr0('#fbf0dc'), TR, .01, None, (0, -4, 0)); letra('ALUGA-SE', .23, aceso('#c8312f'), None, (-.66, 2.81, 2.36), (90, 4, 0))
+    for x, h, c1 in ((1.3, 3.0, '#3b8c84'), (3.1, 3.5, '#c65b45'), (-3.9, 3.3, '#5b7fb0')): caixa((x, 7.2, h / 2), (1.8, 1, h), cr0(c1), TR * 1.4, .02); caixa((x, 7.1, h + .05), (1.95, 1.2, .10), cr0('#8f3b2e'), TR * 1.3, .02); [caixa((x + q, 6.68, h - .66), (.42, .05, .46), aceso('#3f7ea6'), TR * 1.1, .01) for q in (-.42, .42)]
+    for x, y, z, e in ((-1.7, 14, 5.6, 1.0), (1.9, 14, 6.6, 1.2)): funde([('ovo', (x - .5 * e, y, z - .1), (.52 * e, .2, .30 * e)), ('ovo', (x, y, z + .1), (.62 * e, .2, .46 * e)), ('ovo', (x + .6 * e, y, z - .05), (.52 * e, .2, .32 * e))], aceso('#fbf0dc'), 0, .05, 5)
+
+
+def caminhao(cheio=True, x=1.02, y0=.95, sofa=True):
+    """Caminhão-baú visto por trás, aberto."""
+    n = nada((x, y0, -.10)); L, W_, Z0, Hc = 3.0, 1.46, .62, 1.72; A = cr0('#f0e3c8', '#b8a5b4'); V = cr0('#2f6db0', '#22497c')
+    caixa((0, L / 2, Z0 - .06), (W_, L, .14), cr0('#33415e', '#262a48'), TR, .02, n)
+    for s in (-1, 1): caixa((s * (W_ / 2 - .03), L / 2, Z0 + Hc / 2), (.06, L, Hc), A, TR, .012, n); caixa((s * (W_ / 2 - .058), L / 2, Z0 + Hc / 2), (.006, L - .02, Hc - .06), cr0('#5b5478', '#4a4468'), 0, 0, n)
+    caixa((0, L / 2, Z0 + Hc + .02), (W_ + .02, L + .02, .07), A, TR, .012, n); caixa((0, L - .06, Z0 + Hc / 2), (W_ - .1, .05, Hc), cr0('#474066', '#3c3558'), 0, 0, n); caixa((0, L / 2, Z0 + .012), (W_ - .1, L - .04, .014), cr0('#8a5a3c', '#5b3a40'), 0, 0, n)
+    caixa((0, -.02, Z0 + Hc + .13), (W_ * .82, .05, .22), V, TR, .01, n); letra('MUDANÇAS', .165, aceso('#ffffff'), n, (0, -.05, Z0 + Hc + .13))
+    for s in (-1, 1):      # portas abertas para os lados
+        d = nada((s * W_ / 2, 0, 0), (0, 0, 24 if s > 0 else -86), n); caixa((s * .36, -.02, Z0 + Hc / 2), (.70, .045, Hc), A, TR, .012, d); caixa((s * .36, -.05, Z0 + .52), (.70, .012, .16), V, TR * .6, 0, d); caixa((s * .60, -.055, Z0 + .92), (.030, .02, .34), cr0('#6d6a86'), TR * .6, .004, d)
+        disco((s * .56, .60, .30), .30, .20, cr0('#2b2a3a', '#201e30'), TR, n, (0, 90, 0)); caixa((s * .60, -.03, Z0 - .06), (.16, .05, .09), aceso('#e5483d'), TR * .8, .01, n)
+    caixa((0, -.05, .40), (W_, .06, .09), cr0('#8d93ad'), TR, .01, n); caixa((0, -.09, .40), (.36, .02, .11), cr0('#fbf0dc'), TR * .6, .004, n); letra('BTO-0005', .072, tinta(), n, (0, -.104, .40))
+    if cheio: Z = Z0 + .02; geladeira((-.42, .62, Z), (0, 0, 4), n); papelao((.40, .95, Z), (.60, .5, .46), (0, 0, -4), None, n); papelao((.38, .92, Z + .46), (.50, .44, .38), (0, 0, 6), 'BETO', n); papelao((.36, .95, Z + .84), (.40, .40, .30), (0, 0, -8), None, n); abajur((-.02, 1.1, Z), (0, 6, 0), n, 1.15); tele((-.44, .60, Z + 1.24), (0, -4, 6), n) if False else None; vaso((.02, .36, Z), .9, n); b = bola_(1.0, n); b.location = (.40, .30, Z + .135)
+    return n
+
+
+OLHO_T = {'p': .22, 'i': -.10, 'a': (-.24, -.24), 'b': 'reta', 'r': .036}      # o herói perde a pose
+def cor_caixa(n, c, dz=0, bl=True): papelao((0, -.40, .74 + dz), (.52, .40, .36), (0, 0, 0), 'BETO', n); (lambda b: setattr(b, 'location', (-.13, -.40, 1.10 + dz + .100)))(bola_(.74, n)) if bl else None
+
+
+@cena('37', (1.0, 1.05))
+def c37():      # tem um caminhão de mudança
+    rua_base(); caminhao(); d = Ator(MOTOR(), True); h = Ator(heroi_, **BOLSO_E); mundo(); frio(0); sf = lambda n, c: sofa_((0, .02, 1.52), (0, 0, 0), .82, n)
+    def pose(t): k, z = anda(t * 1.9, False, .16); d.pose((-1.0 + .62 * t, .45, z + .01), 26, (0, 0, 8), (0, 3 * math.sin(t * 12), 0), humor='aperta' if int(t * 3) % 2 else 'chuta', maoE=(-.30, -.10, 1.46), poseE='aberta', maoD=(.30, -.10, 1.46), poseD='aberta', com=sf, **k); u = chega(t, .9, 1.3); h.pose((-.42, -2.10, -.12), 172, (0, 0, mix(-10, 14, u)), humor='seco', maoD=(.235, -.10, .66))
+    filma((.12, -5.9, 1.75), (.22, 1, 1.32), 47); return pose
+
+
+@cena('38')
+def c38():      # na porta do Beto
+    rua_base(); caminhao(); mundo(); frio(0); b = Ator(beto_)
+    def pose(t): w = lin(t, 0, .72); k, z = anda(w * 1.25, False, .13); b.pose((-.66 + .10 * w, 2.55 - .75 * w, z + .04), mix(0, -8, w), (6 if t > .8 else 0, 0, -10 * chega(t, .8, 1.05)), humor='triste', mira=(-.020 * (t > .8), 0), maoE=(-.275, -.36, .82), poseE='aberta', eixoE=((.2, -.4, .9), (1, 0, 0)), maoD=(.275, -.36, .82), poseD='aberta', eixoD=((-.2, -.4, .9), (-1, 0, 0)), com=lambda n, c: cor_caixa(n, c, -.12), **k)
+    filma((-.50, -2.6, 1.42), (-.44, 2, 1.26), 66); return pose
+
+
+def dupla(fundo_dx=0):
+    rua_base(False); caminhao(x=1.35, y0=1.5); mundo(); frio(0); return Ator(heroi_, **AR), Ator(beto_, **AR)
+
+
+@cena('39')
+def c39():      # ele vai embora
+    h, b = dupla()
+    def pose(t): u = chega(t, .20, .5); b.pose((.40, -.75, 0), -24, (6, 0, -6 + 4 * math.sin(t * 2)), humor=('triste', {'b': 'fala'}) if .1 < t < .9 and int(t * FPS / 2) % 2 else 'triste', mira=(-.018, .004), maoE=(-.275, -.36, .84), poseE='aberta', eixoE=((.2, -.4, .9), (1, 0, 0)), maoD=(.275, -.36, .84), poseD='aberta', eixoD=((-.2, -.4, .9), (-1, 0, 0)), com=lambda n, c: cor_caixa(n, c, -.10, False)); h.pose((-.42, -.85, 0), 24, (0, 0, 6), humor='seco' if t < .25 else ('normal', OLHO_T if t < 1.1 else {**OLHO_T, 'p': .16, 'r': .040}), mira=(.022, 0), **BOLSO_E, maoD=(.235, -.10, .66))
+    filma((.0, -4.7, 1.40), (.0, -.8, 1.20), 54); return pose
+
+
+@cena('40')
+def c40():      # leva o pastel à boca
+    rua_base(False); caminhao(x=1.35, y0=1.5); mundo(); frio(0); h = Ator(heroi_, **H0)
+    def pose(t):
+        up = suave(t, .12, .56); m_ = t >= .86; BP = (.222, -.400, 1.075); h.pose((-.02, -1.3, 0), 6, (5 * up - 7 * m_ * (1 - lin(t, .86, 1.05)), 0, 0), humor=('desconfia', {'m': (0, 0), 's': (.02, .02), 'a': (.22, .22)}) if t < .56 else 'bocao' if not m_ else 'aperta', **seg(mix((.262, -.340, .80), BP, up), -15, 1.0, 5, False))
+    filma((-.02, -4.1, 1.40), (.02, -1.3, 1.24), 74); return pose
+
+
+def vira_papel(mao, gira, e=1.0):
+    """Só o papel, rodando em volta da mão (de boca para baixo quando gira = -110)."""
+    rot = lambda x, z, a: (x * math.cos(R(a)) + z * math.sin(R(a)), -x * math.sin(R(a)) + z * math.cos(R(a))); x, z = rot(*rot(.177, -.095, 15), gira); return dict(maoD=tuple(mao), poseD='nada', pastel=dict(loc=(mao[0] - x, mao[1] - .043, mao[2] - z), rot=(0, gira, 0), e=e, fase=5))
+
+
+@cena('41')
+def c41():      # só tem papel
+    rua_base(False); caminhao(x=1.35, y0=1.5); mundo(); frio(0); h = Ator(heroi_, **H0); fa = [ovo((0, 0, -9), .010 + .003 * (i % 3), cel0('#ffd27a', '#e39a3a'), TR * .5, seg=14) for i in range(7)]
+    def pose(t):
+        v = mola(t, .08, .32); ch = .5 < t < 1.0; h.pose((-.02, -1.3, 0), 6, (12 * v, 0, -4), humor=('susto', {'m': (.008, -.026), 'r': .024, 'b': 'reta' if t < .25 else 'o'}), **vira_papel(mix((.222, -.400, 1.05), (.165, -.41, .95), v), mix(-15, -112, v) + (9 * math.sin(t * 40) if ch else 0), 1.0))
+        for i, q in enumerate(fa): a = t - .42 - i * .07; q.location = (-.02 + .020 * (i - 3), -1.80, .78 - 2.6 * a * a) if 0 < a < .5 else (0, 0, -9)
+    filma((-.02, -4.1, 1.40), (.02, -1.3, 1.22), 74); return pose
+
+
+def cabine(bigode=False, painel=True):
+    """Cabine do caminhão pelo lado do motorista (ele olha para a câmera pela janela)."""
+    rua_base(False); n = nada((0, 0, 0)); V = cr0('#2f6db0', '#22497c'); A = cr0('#f0e3c8', '#b8a5b4'); Y = -.55
+    caixa((.95, Y + .7, 1.30), (.9, 1.4, 2.5), A, TR, .03, n)                       # baú
+    chapa([(-1.02, .30), (.46, .30), (.46, 2.02), (-.70, 2.02), (-.98, 1.22)], .10, V, TR, n, (0, Y + .30, 0), canto=.02)
+    J = [(-.78, 1.10), (.34, 1.10), (.34, 1.88), (-.56, 1.88)]; chapa(J, .02, cr0('#33284a', '#2a2140'), TR, n, (0, Y + .244, 0), canto=0); contorno_fio([(x, Y + .23, z) for x, z in J], .020, cr0('#fbf0dc'), n); F = Y - .36      # F = porta, na frente dele
+    chapa([(-1.10, .16), (.44, .16), (.44, 1.14), (-1.02, 1.14), (-1.10, 1.08)], .10, V, TR, n, (0, F + .05, 0), canto=.02); caixa((-.33, F, 1.15), (1.44, .13, .045), cr0('#33415e'), TR * .8, .012, n)
+    caixa((-.26, F - .02, .92), (1.24, .03, .035), cr0('#fbf0dc'), TR * .7, .004, n); caixa((.24, F - .03, .82), (.18, .03, .05), cr0('#c9ced9'), TR * .8, .01, n); contorno_fio([(-.80, F - .012, .24), (-.80, F - .012, 1.10)], .006, tinta(), n, False)
+    disco((-.62, F - .05, .20), .33, .16, cr0('#2b2a3a', '#201e30'), TR, n, (90, 0, 0)); disco((-.62, F - .14, .20), .15, .03, cr0('#c9ced9'), TR, n, (90, 0, 0)); caixa((-1.12, F + .02, .62), (.08, .16, .16), aceso('#ffe08a'), TR, .02, n)
+    tubo([(-.72, F, 1.20), (-.86, F - .06, 1.32)], .016, cr0('#33415e'), TR * .8, n, n=3, seg=10); caixa((-.88, F - .08, 1.46), (.15, .06, .32), cr0('#33415e'), TR, .02, n)
+    return n
+
+
+def no_banco(at, n_, t, humor, giro=(0, 0, 0), dz=0, **k): return at.pose((-.10, -.50, .27 + dz), 0, giro, humor=humor, maoE=(-.24, -.36, .945), poseE='relax', maoD=(.22, -.36, .945), poseD='relax', **k)
+
+
+@cena('42')
+def c42():      # o motorista liga o motor
+    n = cabine(); d = Ator(MOTOR(), True); mundo(); frio(0); fu = [nada((0, 0, -9)) for _ in range(6)]; [funde([('ovo', (0, 0, 0), (.13, .08, .11)), ('ovo', (-.11, 0, -.03), (.09, .06, .08)), ('ovo', (.11, 0, -.02), (.10, .06, .08))], cr0('#cfc8d8', '#9a92ae'), TR, .014, 4, q) for q in fu]
+    def pose(t):
+        lig = t > .62; s_ = treme(t, .012) if lig else 0; n.location = (s_ * .5, 0, abs(s_)); no_banco(d, n, t, 'normal' if t < .62 else 'sorri', (0, 0, -16 * (t < .55)), abs(s_)); d.no.location.x += s_ * .5
+        for i, q in enumerate(fu): a = (t - .66 - i * .09); q.location = (.36 + .16 * a + .06 * (i % 2), -1.12, .24 + .80 * a) if 0 < a < .7 else (0, 0, -9); q.scale = (.5 + 1.5 * max(0, a),) * 3
+    filma((-.12, -4.3, 1.36), (-.10, -.5, 1.14), 58); return pose
+
+
+@cena('43', (1.0, 1.08))
+def c43():      # e o tempo não para: o mundo corre, ele é que fica parado
+    rua_base(False); tr = caminhao(x=1.10, y0=1.7); W_ = dict(_m); G = [(Ator(q, humor=hu), a, v, y, vi) for q, hu, a, v, y, vi in ((MOLEQUE, 'feliz', -2.6, 2.5, .75, 78), (VIZ1, 'normal', 2.0, -2.0, .25, -78), (CARECA, 'normal', -4.0, 2.2, .50, 78), (VIZ2, 'feliz', 4.0, -2.1, .85, -78))]; b = Ator(beto_); po = nada((0, 0, 0)); funde([('ovo', (0, 0, 0), (.13, .07, .08)), ('ovo', (-.12, 0, .06), (.06, .05, .055)), ('ovo', (.15, 0, -.01), (.09, .045, .025))], cr0('#7a7f96', '#565a74'), TR, .010, 4, po); as_ = [chapa([(0, 0), (.10, .22), (-.04, .20), (-.08, .02)], .014, cr0('#9aa0b8', '#6d7290'), TR * .8, po, (0, s * .05, .03), (s * 30, 0, 0), canto=0) for s in (-1, 1)]
+    for m_ in list(_m.values()): m_['mundo'] = 1                                       # daqui para trás ninguém azula: hoje quem para é ele
+    _m.clear(); h = Ator(heroi_, True, **H0); h.pose((0, 0, 0), 4, humor=('triste', {'b': 'reta', 'p': .30, 'r': .034}), mira=(0, -.006), **vira_papel((.250, -.26, .78), -112, .95))
+    def pose(t):
+        frio(onda(t, .22, .5), 0, (-.02, -1.35, 1.2)); h.no.location = (-.02, -1.35, 0); n, c = h.guarda[h.atual][:2]; c.rotation_euler = (R(9 * suave(t, 1.2, 1.6)), 0, 0)
+        for a, x, v, y, vi in G: k, z = anda(t * 2.6 + x, True, .20, .11); a.pose((x * .8 + v * t * 1.12, y, z), vi, **k)
+        k, z = anda(t * 2.0, False, .15); b.pose((-.62 + .50 * t, 1.25, z), 40, (8, 0, 0), humor='triste', maoE=(-.275, -.36, .84), poseE='aberta', maoD=(.275, -.36, .84), poseD='aberta', com=lambda n, c: cor_caixa(n, c, -.10, False), **k)
+        po.location = (1.6 - 1.7 * t, .2, 2.35 + .10 * math.sin(t * 9)); [setattr(o, 'rotation_euler', (R(s * (30 + 40 * math.sin(t * 26))), 0, 0)) for o, s in zip(as_, (-1, 1))]; q = treme(t, .010); tr.location = (1.10 + q, 1.7, -.10 + abs(q))
+    filma((-.02, -4.6, 1.40), (.0, -1.3, 1.24), 60); return pose
+
+
+@cena('44', (1.0, 1.07))
+def c44():      # o abraço
+    h, b = dupla()
+    def pose(t):
+        a = mola(t, .08, .42, .08); s_ = 1.2 * math.sin(t * 2.6); ap = suave(t, 1.0, 1.4) - suave(t, 2.0, 2.3); d = mix(.60, .272, a) - .008 * ap; v = mix(26, 34, a); perto = a > .5
+        h.pose((-d, -1.12, 0), v, (0, 10 * a, -30 * a), (0, 3 * a + s_, 0), humor=('triste', {'p': .3, 'b': 'reta'}) if t < .28 else ('dorme', {'b': 'triste' if t < 1.5 else 'canto', 'a': (-.26, -.26), 's': (.05, .05)}), maoE=mix((-.24, -.26, .84), (-.235, -.12, .66), a), maoD=mix((.24, -.26, .84), (.262, -.40, 1.00), a), **(dict(poseD='aberta', eixoD=((.75, -.2, .55), (-.3, 1, .1)), poseE='relax') if perto else {}))
+        b.pose((d, -1.06, 0), -v, (0, -10 * a, 30 * a), (0, -3 * a + s_, 0), humor='triste' if t < .28 else ('dorme', {'b': 'sorriso', 'a': (-.26, -.26), 's': (.05, .05)}), maoD=mix((.24, -.26, .84), (.235, -.12, .66), a), maoE=mix((-.24, -.26, .84), (-.262, -.40, .88), a), **(dict(poseE='aberta', eixoE=((-.75, -.2, .55), (.3, 1, .1)), poseD='relax') if perto else {}))
+    filma((.0, -4.5, 1.42), (.0, -1, 1.22), 62); return pose
+
+
+PALMA = dict(poseE='aberta', eixoE=((-.75, -.65, .10), (.05, -.40, 1)))
+@cena('45', (1.0, 1.10))
+def c45():      # abre a mão: é a pontinha
+    rua_base(False); caminhao(x=1.35, y0=1.5); mundo(); frio(0); b = Ator(beto_, **AR); br_ = [nada((0, 0, -9), (0, i * 45, 0)) for i in range(8)]; [chapa([(-.010, .15), (.010, .15), (0, .21 if i % 2 else .24)], .01, aceso('#fff3c4'), TR * .7, q, canto=0) for i, q in enumerate(br_)]
+    def pose(t):
+        u = mola(t, .10, .42, .1); ab = t >= .74; M = mix((-.24, -.24, .86), (-.150, -.50, 1.00), u); po = (M[0] - .045, M[1] - .055, M[2] + .085); b.pose((.10, -1.30, 0), -4, (10, 0, 6), humor=('normal', {'m': (-.012, -.030), 'p': .30}) if t < 1.2 else ('emocao', {'m': (-.004, .004)}), maoE=M, maoD=(.235, -.10, .66), **(PALMA if ab else dict(poseE='punho', eixoE=((-.55, -.6, .4), (0, -.4, 1)))), com=(lambda n, c: pontinha(n, po, (0, 8, 0), 1.05)) if ab else None)
+        g = lin(t, .74, 1.0); P = Vector((.10, -1.30, 0)) + Matrix.Rotation(R(-4), 3, 'Z') @ Vector(po)
+        for q in br_: q.location = tuple(P + Vector((0, .02, 0))) if ab and t < 1.55 else (0, 0, -9); q.scale = (.55 + .30 * g + .05 * math.sin(t * 9),) * 3
+    filma((.0, -3.9, 1.42), (.0, -1.3, 1.21), 74); return pose
+
+
+@cena('46', (1.02, 1.12))
+def c46():      # lembrança: a hora em que ele pegou (cena 15 de perto)
+    f = c15.__wrapped__() if hasattr(c15, '__wrapped__') else c15(); filma((.16, -3.7, 1.34), (.20, -1.3, 1.20), 74); return lambda t: f(min(.82, t * .62 + .06))
+
+
+@cena('47')
+def c47():      # "guardei pra gente"
+    rua_base(False); caminhao(x=1.35, y0=1.5); mundo(); frio(0); b = Ator(beto_, **AR)
+    def pose(t): fa = .18 < t < .85 and int(t * FPS / 2) % 2; b.pose((.06, -1.30, 0), -10, (0, 0, -8 + 6 * math.sin(t * 3)), humor=('emocao', {'b': 'fala' if fa else 'sorriso', 'm': (-.014, .002), 'lagrima': 1}), maoE=(-.170, -.46, .98), maoD=(.235, -.10, .66), **PALMA, com=lambda n, c: pontinha(n, (-.215, -.515, 1.065), (0, 8, 0), 1.05))
+    filma((-.04, -3.7, 1.42), (-.05, -1.3, 1.21), 70); return pose
+
+
+def pega(s, M, e=.9): return lambda n, c: pontinha(n, (M[0] - s * .030, M[1] - .045, M[2] + .085), (0, -12 * s, 0), e, s)
+
+
+@cena('48')
+def c48():      # metade para cada um
+    h, b = dupla()
+    def pose(t):
+        A, B = suave(t, .06, .26), suave(t, .95, 1.17); mh, mb = t >= .34, t >= 1.25; frio(onda(t, 1.42, .34), 0, (0, -1.2, 1.2)); MH = mix((.20, -.40, .95), (.085, -.395, 1.075), A); MB = mix((-.20, -.40, .95), (-.085, -.395, 1.075), B)
+        if mh: MH = mix((.085, -.395, 1.075), (.215, -.16, .72), chega(t, .5, .75))
+        if mb: MB = mix((-.085, -.395, 1.075), (-.215, -.16, .72), chega(t, 1.42, 1.65))
+        h.pose((-.36, -1.10, 0), 16, (4 - 6 * (.34 <= t < .5), 0, 4), humor=('normal', {'p': .3, 'b': 'reta'}) if t < .16 else 'bocao' if not mh else 'aperta' if t < .5 else ('feliz_cheio' if t > 1.5 else masca(t)), mira=(.014 if t > .6 else 0, 0), maoD=MH, poseD='segura', maoE=(-.235, -.10, .66), com=None if mh else pega(1, MH))
+        b.pose((.36, -1.05, 0), -16, (4 - 6 * (1.25 <= t < 1.42), 0, -4), humor=('guloso', {'b': 'sorriso', 'e': 1.05, 'r': .044}) if t < 1.02 else 'bocao' if not mb else 'aperta' if t < 1.42 else 'feliz_cheio', maoE=MB, poseE='segura', maoD=(.235, -.10, .66), com=None if mb else pega(-1, MB))
+    filma((.0, -4.7, 1.40), (.0, -1, 1.22), 65); return pose
+
+
+@cena('49', (1.0, 1.06))
+def c49():      # a rua inteira congela, menos vocês dois
+    rua_base(False); caminhao(x=1.10); Ator(MOTOR(), True).pose((.10, .62, 0), 58, (0, 0, 0), (0, 0, 0), humor='normal', maoE=(-.275, -.36, .98), poseE='aberta', maoD=(.275, -.36, .98), poseD='aberta', com=lambda n, c: cor_caixa(n, c, .04, False), peE=(-.085, -.16, 0), peD=(.085, .16, .05), pitchD=20); Ator(MOLEQUE, True).pose((-1.05, .85, .16), 74, (0, 0, 0), (8, 0, 0), humor='feliz', maoE=(-.24, .20, .80), maoD=(.24, -.26, .86), peE=(-.085, .22, .12), peD=(.085, -.24, .06), pitchE=30); b_ = bola_(); b_.location = (-.62, .70, .62); rd = random.Random(5)
+    q = nada((.62, -.10, 2.38), (0, 0, -10), None, 1.1); funde([('ovo', (0, 0, 0), (.13, .07, .08)), ('ovo', (-.12, 0, .06), (.06, .05, .055)), ('ovo', (.15, 0, -.01), (.09, .045, .025))], cr0('#7a7f96', '#565a74'), TR, .010, 4, q); [chapa([(0, 0), (.10, .24), (-.04, .22), (-.08, .02)], .014, cr0('#9aa0b8', '#6d7290'), TR * .8, q, (0, s * .05, .03), (s * 34, 0, 0), canto=0) for s in (-1, 1)]; [chapa([(0, 0), (.045, .06), (0, .13), (-.045, .06)], .006, cr0('#e0a02f'), TR * .6, None, (rd.uniform(-1.1, 1.1), rd.uniform(-.6, .8), rd.uniform(.9, 2.5)), (rd.uniform(-60, 60), rd.uniform(0, 180), 0), canto=0) for _ in range(9)]
+    mundo(); frio(99); h, b = Ator(heroi_, **AR), Ator(beto_, **AR)
+    def pose(t):
+        u = chega(t, .30, .55); v = chega(t, 1.36, 1.6); toca = mola(t, 1.66, 1.86); so = 1.80 < t < 2.05; hh = (.235, -.10, .66); hb = (-.235, -.10, .66)
+        h.pose((-.40, -1.15, .03 * abs(math.sin(t * 5)) * (t < 1.3)), mix(8, 24, v), (-6 * u * (1 - v), 0, 20 * v - 24 * u * (1 - v)), humor=masca(t) if t < 1.5 else ('sorri', {'b': 'mastiga'}), mira=(.018 * v - .014 * u * (1 - v), .006), maoE=(-.235, -.10, .66), maoD=mix(hh, (.26, -.30, 1.10), toca), poseD='punho' if t > 1.6 else 'relax')
+        b.pose((.40, -1.12, .03 * abs(math.sin(t * 5 + 1)) * (t < 1.3)), mix(-8, -24, v), (-6 * u * (1 - v), 0, -20 * v + 24 * u * (1 - v)), humor=('guloso', {'b': 'mastiga2', 'e': 1.05, 'r': .040}) if t < 1.4 else 'feliz_cheio', mira=(.014 * u * (1 - v), .006), maoD=(.235, -.10, .66), maoE=mix(hb, (-.26, -.30, 1.10), toca), poseE='punho' if t > 1.6 else 'relax')
+    filma((.0, -5.2, 1.70), (.0, 0, 1.30), 48); return pose
+
+
+SENTADO = dict(peE=(-.115, -.42, .20), peD=(.115, -.42, .20), joE=(-.115, -.33, .60), joD=(.115, -.33, .60))
+@cena('50', (1.0, 1.06))
+def c50():      # ninguém tem pressa de engolir
+    rua_base(False); caminhao(x=1.10, y0=1.5); sofa_((0, -.30, .0), (0, 0, 0), 1.06); mundo(); frio(99); h, b = Ator(heroi_), Ator(beto_)
+    def pose(t):
+        s_ = .012 * math.sin(t * 2.2); i = int(t / .36) % 2; e_ = .05 * math.sin(t * 4.5); f_ = .05 * math.sin(t * 4.5 + 1.6)
+        h.pose((-.33, -.36, -.02), 6, (-4, 0, 6 + 3 * math.sin(t * 1.6)), (-6, s_ * 60, 0), humor=('seco', {'p': .62, 'b': 'mastiga' if i else 'mastiga2', 's': (.030, .030), 'a': (-.04, -.04)}), mira=(.006, -.004), maoE=(-.150, .20, 1.27), cotE=(-.400, .02, 1.17), poseE='relax', maoD=(.15, -.27, .70), poseD='relax', **{**SENTADO, 'peE': (-.115, -.42 + e_, .20 + abs(e_))})
+        b.pose((.34, -.36, -.02), -6, (-6, 0, -6 + 3 * math.sin(t * 1.6 + 1)), (-6, -s_ * 60, 0), humor=('feliz_cheio', {'b': 'mastiga2' if i else 'mastiga'}), maoE=(-.15, -.27, .70), poseE='relax', maoD=(.05, -.22, .80), poseD='relax', **{**SENTADO, 'peD': (.115, -.42 + f_, .20 + abs(f_))})
+    filma((.0, -4.9, 1.40), (.0, 0, 1.06), 57); return pose
+
+
+@cena('51', (1.0, 1.10))
+def c51():      # quando o motorista pisca, tem um bigode desenhado
+    n = cabine(); at = [Ator(gente(dict(camisa='#5b7fb0', gola='#fbf0dc', calca='#6d5470', tenis='#33415e'), '#3a2430', None, (lambda q: lambda n_, c: (funde([('ovo', (0, .10, .02), (.276, .200, .180)), ('ovo', (-.247, .02, .0), (.036, .070, .090)), ('ovo', (.247, .02, .0), (.036, .070, .090))], cel0('#3a2430', None, .1, False), TR, .012, 5, c), bone('#2f8f63', '#23694c')(n_, c), bigodao(c, q)))(q)), True) for q in (0, .25, .5, .75, 1)]; [a.pose((-.10, -.50, .27), 0, humor='normal', maoE=(-.24, -.36, .945), poseE='relax', maoD=(.22, -.36, .945), poseD='relax') for a in at]; mundo()
+    mh = nada((0, 0, -9)); K = cel0(PELE_B); tubo([(.02, 0, -.02), (.20, .02, -.10), (.60, .06, -.26)], [.036, .040, .046], K, TR, mh, n=12, seg=18); tubo([(.34, .035, -.152), (.60, .06, -.26), (.95, .1, -.40)], [.088, .100, .11], cel0('#33313f', '#23212e'), TR, mh, n=10, seg=20); C.mao(nada((0, 0, 0), (0, 0, 0), mh), Vector((.03, -.01, -.02)), Vector((-.9, -.1, .35)), Vector((-.2, -1, .1)), K, 1, 'segura'); tubo([(-.075, -.040, .015), (-.150, .010, .010)], .017, cel0('#c8312f'), TR * .8, mh, n=3, seg=12); tubo([(-.150, .010, .010), (-.176, .024, .008)], [.013, .004], tinta(), 0, mh, n=3, seg=10)
+    def pose(t):
+        q = 0 if t < .10 else 1 if t < .22 else 2 if t < .34 else 3 if t < .46 else 4; V_ = .62; frio(99, onda(t, V_, .3), (-.10, -.9, 1.5)); pis = V_ + .16 <= t < V_ + .28 or V_ + .42 <= t < V_ + .54; ol = chega(t, 1.50, 1.68); su = t > 2.0; hu = 'normal' if t < V_ + .16 else ('dorme', {'b': 'reta'}) if pis else 'normal' if t < 1.5 else ('desconfia', {'m': (-.030, -.006), 'p': .2}) if not su else ('grito', {'m': (-.026, 0)})
+        for i, a in enumerate(at): a.pose((-.10, -.50 - .10 * (i == q and su), .27 + (.03 * mola(t, 2.0, 2.2) if su else 0)), 0, (0, 0, -30 * ol) if i == q else (0, 0, 0), some=i != q, humor=hu if i == q else 'normal', maoE=(-.24, -.36, .945), poseE='relax', maoD=(.22, -.36, .945) if not su else (.27, -.18, 1.26), poseD='relax' if not su else 'aberta')
+        P = [(-.02, -.112), (-.12, -.09), (.0, -.112), (.10, -.112), (.14, -.080)]; j = lin(t, .02, .50) * 4; i = min(3, int(j)); x, z = mix(P[i], P[i + 1], j - i); sai = suave(t, .50, .62); mh.location = (-.10 + x + .170 + 1.3 * sai, -.93, .27 + 1.392 + z - .01 - .3 * sai) if t < .64 else (0, 0, -9)
+    filma((-.14, -4.0, 1.60), (-.12, -.5, 1.52), 74); return pose
+
+
+@cena('52')
+def c52():      # e o caminhão… tá vazio
+    rua_base(False); caminhao(False); b_ = bola_(.0001); d = Ator(MOTOR(True)); mundo(); frio(0); te = [contorno_fio(P, .006, cr0('#fbf0dc'), None, False) for P in ([(.40, 1.02, 2.26), (.62, 1.02, 2.20), (.74, 1.02, 2.02)], [(.40, 1.02, 2.02), (.52, 1.02, 2.14), (.74, 1.02, 2.26)], [(.40, 1.02, 2.14), (.56, 1.02, 2.10), (.62, 1.02, 2.26)])]
+    def pose(t): w = lin(t, 0, .30); k, z = anda(w * .9, False, .14) if w < 1 else ({}, 0); m_ = mola(t, .42, .62, .2); p_ = abs(math.sin(max(0, t - .62) * 11)) * .05 * (t > .62); d.pose((-.62 + .38 * w, .10, z - .02 + p_), 24, (-6 * m_, 0, 34 - 40 * suave(t, .72, .86)), humor='normal' if t < .42 else 'grito', maoE=mix((-.235, -.10, .66), (-.225, -.14, 1.50), m_), poseE='aberta', maoD=mix((.235, -.10, .66), (.225, -.14, 1.50), m_), poseD='aberta', **k)
+    filma((.20, -5.4, 1.62), (.28, 1, 1.24), 56); return pose
+
+
+@cena('53', (1.0, 1.05))
+def c53():      # a casa montada de novo, toda torta
+    caixa((0, 1.6, 2.9), (9, .1, 5.8), cr0('#5fa39a', '#3f7a7c'), 0, 0); caixa((0, 1.54, .10), (9, .06, .20), cr0('#fbf0dc'), TR, .01); caixa((0, .5, -.06), (9, 9, .1), cr0('#b97a4c', '#7c4a4a'), 0, 0); [caixa((0, y, -.008), (9, .012, .004), aceso('#96593f'), 0, 0) for y in (-2.4, -1.8, -1.2, -.6, 0, .6, 1.2)]
+    funde([('ovo', (0, -.55, -.10), (1.15, .75, .13))], cr0('#e0a02f', '#b8773a'), TR, .03, 4); sofa_((0, .10, .02), (0, -3, 0), 1.06); retrato((.02, 1.52, 2.05), (0, 14, 0)); abajur((-1.02, .75, 0), (0, -13, 0), None, 1.25); geladeira((1.08, .85, .0), (0, 7, -8)); tele((1.06, .82, 1.26), (180, 4, 0)) if False else tele((1.02, .82, 1.27), (0, -10, 12)); vaso((-.98, -.15, .0), .95); papelao((.98, -.35, .0), (.44, .36, .32), (0, 0, 14), 'BETO')
+    caixa((-.98, 1.54, 1.85), (.62, .05, .72), cr0('#fbf0dc'), TR, .01); caixa((-.98, 1.52, 1.85), (.50, .05, .60), aceso('#5aa9dd'), TR, 0); d = Ator(MOTOR(True)); mundo(); frio(0); h, b = Ator(heroi_), Ator(beto_)
+    def pose(t):
+        s_ = .012 * math.sin(t * 2.4); i = int(t / .34) % 2; o = chega(t, .55, .75) - chega(t, 1.35, 1.5); e_ = .05 * math.sin(t * 5); d.no.location = (0, 0, -9) ; d.pose((0, 0, -9), 0, some=True)
+        h.pose((-.33, .03, .02), 6, (-3, 0, 6 + 16 * o), (-6, s_ * 60 + 3, 0), humor=('seco', {'b': 'mastiga' if i else 'mastiga2'}) if t < 1.45 else 'sorri', mira=(.018 * o, 0), maoE=(-.150, .20, 1.27), cotE=(-.400, .02, 1.17), poseE='relax', maoD=(.15, -.27, .70), poseD='relax', **{**SENTADO, 'peE': (-.115, -.42 + e_, .20 + abs(e_))})
+        b.pose((.34, .03, .05), -6, (-6, 0, -6 - 14 * o), (-6, 3 - s_ * 60, 0), humor=('feliz_cheio', {'b': 'mastiga2' if i else 'mastiga'}) if t < 1.45 else 'sorri', mira=(-.024 * (t > 1.45), 0), maoE=(-.15, -.27, .70), poseE='relax', maoD=(.05, -.22, .80), poseD='relax', **{**SENTADO, 'peD': (.115, -.42 - e_, .20 + abs(e_))})
+    filma((.0, -4.9, 1.50), (.0, 0, 1.13), 56); return pose
