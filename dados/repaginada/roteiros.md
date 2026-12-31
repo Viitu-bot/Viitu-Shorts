@@ -48,7 +48,9 @@ Medido nas vozes prontas, em que ponto do texto a resposta aparece: **vd078 esca
 - As 5 irmãs da escada continuam na frente. O molde da 1ª frase com a pessoa também continua.
 
 ## Estrutura do HenriShorts (dono 31/12: "eu gostei foi da estrutura do roteiro dele"; a piada do like "é o de menos", não entra)
-Para os roteiros de 08 a 14/01, dentro do esqueleto **segredo** (conselho de 31/12: aprovar com ajuste, `dados/conselho/2026-12-31_1535_*`; os textos vão ao dono antes da voz):
+**É TESTE, não padrão (dono 31/12: "não é também assim de pode seguir fazendo essa estrutura. Não, a gente testa").** Dos 7 vídeos de 08 a 14/01, **3 usam a estrutura dele e 4 ficam na nossa**, em dias alternados; marcar em `notas.md` ("estrutura: henri" ou "estrutura: nossa") e comparar as views com 48 h. Com tão poucos vídeos só vale diferença grande. Nada vira regra sem o dono ver o resultado.
+
+Nos 3 do teste, dentro do esqueleto **segredo** (conselho de 31/12: aprovar com ajuste, `dados/conselho/2026-12-31_1535_*`; os textos vão ao dono antes da voz):
 1. **Ameaça, pergunta ou exagero** em cima da cena, até 2 s, com a pessoa no quadro.
 2. **"Parece X, mas…"**: fala o que quem assiste acabou de pensar e derruba (26 dos 42 vídeos dele têm essa virada, contado por palavra).
 3. **UMA ideia só**, explicada em 2 ou 3 frases de rua. Diferença para os nossos: vd085 a vd090 empilham 4 a 6 fatos.
