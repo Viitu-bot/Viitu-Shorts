@@ -15,9 +15,11 @@ PAROU = [(0, N('02')), (N('03', .16), N('09', .46)), (N('16', .78), N('20')), (N
 ZOOM = {'01': (1, 1.05), '02': (1, 1.06), '04': (1, 1.08), '07': (1, 1.06), '11': (1, 1.06), '17': (1, 1.07), '21': (1, 1.08), '22': (1, 1.08), '25': (1, 1.05), '31': (1, 1.10), '32': (1, 1.05), '33': (1, 1.05), '35': (1, 1.10), '36': (1, 1.08), '37': (1, 1.05), '39': (1, 1.06), '43': (1, 1.08), '44': (1, 1.07), '45': (1, 1.10), '46': (1.02, 1.12), '47': (1, 1.06), '49': (1, 1.06), '50': (1, 1.06), '51': (1, 1.10), '53': (1, 1.05)}
 TREMOR = [(N('03', .16), 9), (N('10', .25), 5), (N('20', .23), 10), (N('20', .47), 10), (N('23', .84), 12), (N('28', .80), 18), (N('51', 2.0), 7), (N('52', .42), 6)]
 GASTA = [(5, N('11', 1.45)), (4, N('12', .90)), (3, N('16', .78)), (2, N('24', .42)), (1, N('34', .66)), (0, N('35', .10))]      # quantas restam, a partir de quando
-SEM_CONTA = [(N('20'), N('22')), (N('28'), N('31')), (N('33'), N('34')), (N('37'), N('40')), (N('41', 1.0), 999)]
+SEM_CONTA = [(N('20'), N('22')), (N('28'), N('31')), (N('33'), N('34')), (N('37'), N('41')), (N('41', 1.0), 999)]
 
-ALTURA = {'07': .85, '20': .87, '23': .89, '36': .82, '38': .85, '39': .85, '40': .85, '45': .84, '46': .90, '47': .84}      # legenda mais baixa onde ela cobriria rosto, caixa, migalha ou a pontinha
+LEG = (.5, .685)      # meio da legenda (largura, altura): a letra termina acima de 1400 px, onde começa o nome do canal (reclamação #56, trava viitu.area_livre)
+LUGAR = {'07': (.5, .215), '20': (.5, .110), '23': (.5, .225), '33': (.5, .100), '35': (.5, .250), '36': (.5, .250), '38': (.5, .630), '39': (.5, .600), '40': (.5, .115), '45': (.64, .685), '46': (.64, .685), '47': (.62, .685)}      # onde ela cobriria rosto, caixa ou a pontinha
+DIREITA = .855      # daqui para a direita ficam os botões de curtir e comentar
 
 
 # ---------- som ----------
@@ -91,7 +93,7 @@ def legendas(P):
 
 def cartao(txt, W, corpo=.104):
     f = ImageFont.truetype(str(Path(__file__).parent / 'fontes/Anton.ttf'), round(W * corpo)); d = ImageDraw.Draw(Image.new('L', (1, 1))); s = round(W * .0125)
-    while d.textlength(txt, font=f) > W * .80: f = f.font_variant(size=f.size - 3)
+    while d.textlength(txt, font=f) > W * .69: f = f.font_variant(size=f.size - 3)
     x0, y0, x1, y1 = d.textbbox((0, 0), txt, font=f, stroke_width=s); im = Image.new('RGBA', (x1 - x0 + 16, y1 - y0 + 22)); d = ImageDraw.Draw(im); o = (8 - x0, 6 - y0)
     d.text((o[0], o[1] + round(W * .006)), txt, font=f, fill='#14101f', stroke_width=s, stroke_fill='#14101f'); d.text(o, txt, font=f, fill='#ffffff', stroke_width=s, stroke_fill='#14101f'); return im
 
@@ -145,7 +147,7 @@ def main():
                         if a <= t < (num[i + 1][1] if i < 3 else a + .5): im.paste(nm, ((W - nm.width) // 2, round(H * .145) - nm.height // 2), nm)
                 for lg, a, b in leg:
                     if a - .03 <= t < b - .031:
-                        v = (t - a + .03) / .13; e = 1.0 if v >= 1 else .78 + .38 * v if v < .7 else 1.046 - .153 * (v - .7); q_ = lg if abs(e - 1) < .004 else lg.resize((int(lg.width * e), int(lg.height * e)), Image.BICUBIC); im.paste(q_, ((W - q_.width) // 2, round(H * ALTURA.get(c, .725)) - q_.height // 2), q_)
+                        v = (t - a + .03) / .13; e = 1.0 if v >= 1 else .78 + .38 * v if v < .7 else 1.046 - .153 * (v - .7); q_ = lg if abs(e - 1) < .004 else lg.resize((int(lg.width * e), int(lg.height * e)), Image.BICUBIC); lx, ly = LUGAR.get(c, LEG); im.paste(q_, (round(min(W * lx - q_.width / 2, W * DIREITA - q_.width)), round(H * ly) - q_.height // 2), q_)
                 p.stdin.write(im.tobytes()); g += 1
     p.stdin.close(); raise SystemExit(p.wait())
 
