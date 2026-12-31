@@ -48,12 +48,13 @@ Medido nas vozes prontas, em que ponto do texto a resposta aparece: **vd078 esca
 - As 5 irmãs da escada continuam na frente. O molde da 1ª frase com a pessoa também continua.
 
 ## Estrutura do HenriShorts (dono 31/12: "eu gostei foi da estrutura do roteiro dele"; a piada do like "é o de menos", não entra)
-Para os roteiros de 08 a 14/01, dentro do esqueleto **segredo** (o conselho de 31/12 roda antes de virar regra; os textos vão ao dono antes da voz):
+Para os roteiros de 08 a 14/01, dentro do esqueleto **segredo** (conselho de 31/12: aprovar com ajuste, `dados/conselho/2026-12-31_1535_*`; os textos vão ao dono antes da voz):
 1. **Ameaça, pergunta ou exagero** em cima da cena, até 2 s, com a pessoa no quadro.
 2. **"Parece X, mas…"**: fala o que quem assiste acabou de pensar e derruba (26 dos 42 vídeos dele têm essa virada, contado por palavra).
 3. **UMA ideia só**, explicada em 2 ou 3 frases de rua. Diferença para os nossos: vd085 a vd090 empilham 4 a 6 fatos.
 4. **Fecho que nasce da ação** → no lugar do like entra o nosso CTA-ponte → loop.
 - Continuam: pessoa e ação no 1º quadro, piada de boteco, 15 a 25 s, voz e som de sempre.
+- **Ajustes do conselho:** (a) a 1ª frase cita a PESSOA ("esse cara…"), nunca pergunta genérica; (b) a virada troca de palavras a cada vídeo ("parece…, mas", "olhando de fora…", "todo mundo jura que…, só que"), nunca a mesma em dois seguidos; (c) não é formato novo, é o nosso segredo com UMA ideia só.
 - **Ressalva:** ele usa a mesma estrutura nos vídeos de 4 milhões e nos de mil. Ela organiza, quem faz estourar é a cena.
 
 ## Wan 2.2 e canal de documentário (pergunta do dono, 31/12; nada decidido)
