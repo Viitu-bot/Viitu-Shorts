@@ -3,7 +3,7 @@ Pedido: "pode, manda as ideias do 2º vídeo". Cartões: `1_sombra.jpg`, `2_port
 
 | Nº | Regra e limite | Escada | Vira | Final com piada | Já existe em português? |
 |---|---|---|---|---|---|
-| **1 (indicada) Sombra** | faz tudo 10 s antes; só no sol | bolada → cachorro → chinelo da mãe | cada vez que você desvia, acerta o Beto; ele para de falar com você | dia nublado; o sol volta e a sombra já está abraçando alguém; 10 s depois chega o Beto. E a sombra sai correndo | igual, não achei; perto: "se sua sombra agisse sozinha" 16.838 (`04ulJklkbEk`) |
+| **1 (indicada) Sombra** | faz tudo 10 s antes; só no sol | bolada → cachorro → chinelo da mãe | cada vez que você desvia, acerta o Beto; ele para de falar com você | dia nublado; o sol volta e a sombra já está abraçando alguém; 10 s depois chega o Beto. E a sombra sai correndo | CORRIGIDO 01/01: a ideia existe, pequena (`ugbTVRatHUc` 1,4 mil; com reflexo no espelho, `UZgsYYGMWjc` 24 mil); a minha primeira história repetia `05vIdZc3O-E` (984 mil). Ver `../roteiro.md` |
 | 2 Porta | toda porta dá no quarto do Beto; a volta é a pé | geladeira → banheiro apertado → diretoria (o diretor vem junto) → carro com a família | vocês brigam, ele encosta o guarda-roupa: todas as portas do mundo travam | a porta do SEU quarto abre: é o Beto. Atrás dele, o diretor, ainda voltando a pé | perto: "se todas as portas levassem ao mesmo quarto" 3.530 (`TP6TRWCbU54`) |
 | 3 Palito | um aviso por picolé; restam 5 no freezer | ABAIXA → CORRE → NÃO OLHA | no dia mais importante, o último vem em branco | "então a gente inventa"; atrás do palito: VALE OUTRO | nada na busca |
 
