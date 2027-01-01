@@ -63,3 +63,6 @@ O dono mandou o canal O Cara Mais Inteligente do Mundo e quer esse estilo. Ver `
 - **Herói fechado: versão 3, neutro liso.** Sem nome. É o padrão do `cinema3d/seco.py`; `neutro_1` a `neutro_3.jpg` agora são com ele.
 - **Beto, o melhor amigo:** ficou com o cabelo cacheado que o dono tinha pedido, com roupa colorida (`dupla.jpg`).
 - **Texto:** `roteiro_pastel.md`, esperando o "pode". Depois: escolher a voz (amostras curtas), animar, montar.
+
+### Nome do canal (01/01/2027): **Fulano**
+Dono escolheu entre 3 (`projetos/es001/canal/LEIA.md`). O herói continua sem nome dentro da história: o narrador chama de "você".
