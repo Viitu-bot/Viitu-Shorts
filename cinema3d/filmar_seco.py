@@ -3,7 +3,7 @@
 import sys, os, time, warnings; warnings.filterwarnings('ignore'); sys.path.insert(0, __file__.rsplit('/', 1)[0])
 import numpy as np
 from PIL import Image
-import pastel_cenas as pc
+import importlib; pc = importlib.import_module(os.environ.get("CENAS", "pastel_cenas"))      # CENAS=sombra_cenas para o 2º vídeo
 from pastel_motor import *
 from bpy_extras.object_utils import world_to_camera_view
 from filmar import juntar
