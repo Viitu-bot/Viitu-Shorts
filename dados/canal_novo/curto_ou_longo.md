@@ -29,3 +29,28 @@ Voz do plano atual: ~30 mil letras por mês; o Viitu usa ~11,5 mil (1 por dia, ~
 2. 1º longo = a história inteira do pastel, com os mesmos bonecos e lugares.
 3. Teste de 3 longos. Se nenhum passar de 10 mil views em 7 dias, parar e rever.
 4. Viitu Shorts continua igual, separado.
+
+---
+# Em que outra língua? (pergunta do dono, 31/12 à noite)
+"em qual outro idioma podemos fazer e adaptar o conteúdo". Medido com `python3 viitu/e_se_linguas.py saida.json` (01/01 ~01h UTC): mesma busca em 14 línguas, só vídeo longo, só canal nascido de 15/08/2026 para cá com 40% ou mais de títulos "e se". A busca mostra mais quem deu certo; serve para comparar línguas, não para prever.
+
+| Língua | Canais novos | Mediana > 50 mil | Com vídeo > 1 mi | Maior |
+|---|---|---|---|---|
+| Português | 8 | 2 | 4 | 1,99 mi |
+| **Espanhol** | 15 | 5 | **6** | 3,35 mi |
+| Inglês | 15 | 5 | 4 | 6,65 mi |
+| Indonésio | 9 | **6** | 2 | 1,29 mi |
+| Árabe | 9 | 3 | 1 | 1,44 mi |
+| Turco | 13 | 2 | 0 | 747 mil |
+| Coreano | 8 | 1 | 0 | 324 mil |
+| Russo | 2 | 1 | 1 | 1,22 mi |
+| Francês 5 · Polonês 9 | | 0 | 0 | |
+| Alemão, italiano, híndi, japonês | | 0 | 0 | quase ninguém, não prova vaga |
+
+- O vídeo de 47 mi do TOI tem título em 15 línguas, espanhol e português entre elas.
+- **Pago por país:** só achei número confiável para Shorts (AIR): México 0,040, Brasil 0,045, Indonésia 0,012, EUA 0,328 dólar por mil. Para vídeo longo, não achei tabela confiável.
+- **Regras (YouTube):** dublagem automática de vídeo em português sai só em inglês e espanhol, sem edição (answer/15569972). Voz própria em outra língua no MESMO vídeo precisa dos recursos avançados (answer/13338784), que abrem com documento ou vídeo do rosto, ou com ~30 dias de canal ativo (answer/9891124). O YouTube diz que quem põe voz própria tem em média 25% do tempo assistido vindo da outra língua (blog, número deles).
+
+**Recomendação: espanhol, como segunda voz no mesmo canal.** A história já serve: pastel vira empanada (mesmo desenho), Beto é apelido também em espanhol, final do bairro, prova e mudança são iguais. Adaptar a piada, não traduzir.
+Para isso, o longo nasce com pouca palavra escrita no cenário. Voz em duas línguas = ~16 mil letras por vídeo de 8 min: no plano atual, 1 longo por mês junto com o Viitu; o plano de US$ 22 (121 mil letras) cobre uns 6.
+Nada decidido; esperando o dono.
