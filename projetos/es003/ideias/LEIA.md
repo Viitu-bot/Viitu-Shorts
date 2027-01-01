@@ -8,4 +8,4 @@ Pedido: "pode, manda as ideias do 2º vídeo". Cartões: `1_sombra.jpg`, `2_port
 | 3 Palito | um aviso por picolé; restam 5 no freezer | ABAIXA → CORRE → NÃO OLHA | no dia mais importante, o último vem em branco | "então a gente inventa"; atrás do palito: VALE OUTRO | nada na busca |
 
 Descartadas porque já tem muita gente fazendo: crescer a cada mentira (~10 iguais em dezembro), flutuar quando ri (3 iguais), elevador que para na sua idade (2 iguais), soneca que dura mais (3 parecidas, 83.855 a maior).
-Busca: API do YouTube em 01/01 + 8.143 títulos da nossa base de canais novos.
+Busca: API do YouTube em 01/01 + 8.123 títulos da nossa base de canais novos.
