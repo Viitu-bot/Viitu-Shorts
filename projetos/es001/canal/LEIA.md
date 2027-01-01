@@ -23,3 +23,6 @@ Busca na API em 18 nomes da família (fora os iguais já usados: Beltrano 10,7 m
 | 1 (indicado) | Fulaneco (fulano + boneco) | @fulaneco | ninguém achado |
 | 2 | Fulo ("fulo da vida", a cara dele) | @fulo | 5 pequenos, maior 344 inscritos |
 | 3 | Fulanildo | @fulanildo | nenhum igual; 2 com a palavra no nome, 2 e 0 inscritos |
+
+## ESCOLHA FINAL DO DONO (01/01/2027, à noite): **Fulo** (@fulo; reserva @canalfulo). Vale esta, não o "Fulano" acima.
+Arquivos: `fulo_foto.png`, `fulo_capa.png`, `texto_do_canal.txt`, `../kit_publicacao.txt`, vídeo `../saida/fulo_01_pastel.mp4`. Login: Gmail novo só para o canal, separado do Viitu. Canal criado e publicado pelo dono, na mão.
