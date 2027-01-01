@@ -65,3 +65,17 @@ Nada decidido; esperando o dono.
 - **O que cabe até 14/01:** sobram 8.445 letras; 7 do Viitu (08–14/01) usam ~2.700; restam ~5.700 = 4 curtos novos, além do pastel, que já está pronto.
 
 **Proposta nova (esperando o "pode"):** começar já pelo curto, com o pastel de 1min23 como 1º vídeo, e seguir com até 4 curtos do mesmo boneco até 14/01. O longo do pastel (`projetos/es002/roteiro.md`) fica guardado e entra depois da renovação da voz.
+
+---
+# Canal recém-criado precisa "aquecer"? (dono, 01/01/2027 à noite: "não faz mais sentido eu aquecer o canal?")
+Medido com `python3 viitu/estreia.py <saida do e_se_curtos.json>` nos 46 canais novos de "e se" em português (todos os vídeos de cada um). Conta criação do canal → 1º vídeo que ainda está no ar; vídeo apagado não aparece; a busca mostra mais quem deu certo.
+| Esperou entre criar e postar | Canais | Views do 1º vídeo (mediana) | 2º | 3º |
+|---|---|---|---|---|
+| até 24 h | 35 | 2.495 | 3.217 | 2.207 |
+| 2 a 5 dias | 8 | 13.945 | 12.965 | 16.845 |
+| mais de 7 dias | 3 | 1.480 | 1.570 | 4.004 |
+- A diferença de 2–5 dias é fraca (8 canais; Mann-Whitney p = 0,11, não prova) e pode ser só gente mais preparada. Esperar poucos dias não atrapalha; esperar muito não ajudou.
+- **Só 5 dos 46 estrearam com menos de 1.000 views.** O 1º vídeo fica abaixo do normal do canal em 31 de 46, e isso não impede os seguintes: 2 desses 5 passaram de 100 mil depois.
+- **Bichos da Vó (API 01/01):** 1º 8 views, 2º 2.459, 3º 1.420. O 1º fraco não travou o 2º.
+- **YouTube:** "An individual video's underperformance does not penalize a channel overall" (answer/16559651). Nada sobre aquecer canal novo, nem sobre o dono se inscrever ou assistir canais parecidos (16559651, 16533387, 141805, 11914225).
+**Recomendação:** estrear com fila, não com "aquecimento": pastel programado para segunda 04/01 18h e o 2º curto pronto para 2 dias depois. Esperando o dono.
