@@ -12,11 +12,11 @@ RAIZ = M.RAIZ; PROJ = RAIZ / 'projetos/es003'; FPS, DES, SR = 24, 12, 48000; DT 
 T, F, G = '02_transicoes_sutis/', '03_foley_textura/', '01_gancho_impacto/'
 ZOOM = {a: (float(b), float(c)) for a, b, c in re.findall(r"@cena\('(\d\d)', \(([\d.]+), ([\d.]+)\)\)", (Path(__file__).parent / 'sombra_cenas.py').read_text())}
 PAROU = [(33.38, 34.22), (61.70, 76.48), (83.78, 84.72)]      # a fita freia: "Vivo.", a contagem do pênalti, "Devia."
-TREMOR = [(N('01', .26), 13), (N('08', 1.02), 7), (N('12'), 11), (N('15', 1.22), 8), (N('19', .56), 10), (N('24', .40), 7), (N('26', .98), 9), (N('35', .87), 6), (N('39', .34), 7), (N('40', .50), 12), (N('41', .16), 18), (N('49', .37), 10), (N('54', .2), 5), (N('59'), 12)]
+TREMOR = [(N('01', .42), 13), (N('08', 1.02), 7), (N('12'), 11), (N('15', 1.22), 8), (N('19', .56), 10), (N('24', .40), 7), (N('26', .98), 9), (N('35', .87), 6), (N('39', .34), 7), (N('40', .50), 12), (N('41', .16), 18), (N('49', .37), 10), (N('54', .2), 5), (N('59'), 12)]
 
 SW, WG, WR, W2, CLIQ, POP, DING, MAD, BAQUE, TICK = M.SW, M.WG, M.WR, M.W2, M.CLIQ, M.POP, M.DING, M.MAD, M.BAQUE, F + 'tick.mp3'
 IMP, SPRAY, PASSO, CLANG = G + 'impacto.mp3', F + 'gen_borrifador.mp3', M.PASSO, F + 'gen_a_single_loud_heavy_iron_clang.mp3'
-SONS = [('01', .02, SW, -17), ('01', .26, BAQUE, -9), ('01', .26, IMP, -17), ('03', .64, SW, -21), ('03', 1.54, BAQUE, -19), ('07', 1.16, SPRAY, -14), ('07', 1.16, WR, -18), ('08', 1.02, SPRAY, -12), ('08', 1.02, WR, -16), ('09', .76, WR, -15), ('10', .05, PASSO, -18), ('12', .0, MAD, -11), ('12', .0, IMP, -16), ('13', .02, SW, -16),
+SONS = [('01', .06, SW, -17), ('01', .42, BAQUE, -9), ('01', .42, IMP, -17), ('01', 1.58, BAQUE, -21), ('03', .64, SW, -21), ('03', 1.54, BAQUE, -19), ('07', 1.16, SPRAY, -14), ('07', 1.16, WR, -18), ('08', 1.02, SPRAY, -12), ('08', 1.02, WR, -16), ('09', .76, WR, -15), ('10', .05, PASSO, -18), ('12', .0, MAD, -11), ('12', .0, IMP, -16), ('13', .02, SW, -16),
         ('14', .24, SW, -20), ('14', 1.02, SW, -20), ('14', 1.56, DING, -17), *[('15', a, CLIQ, -15) for a in (.10, .34, .56, .78, .98)], ('15', 1.22, MAD, -14), ('16', .06, M.SINOS, -19), ('17', .16, WR, -18), ('17', .36, F + 'gen_moedas_espalhando.mp3', -14), ('17', .36, MAD, -15), ('18', .12, M.GOTA, -18), ('18', .50, M.GOTA, -20), ('19', .56, F + 'gen_ovo_quebrando.mp3', -12), ('19', .56, BAQUE, -15), ('21', 1.50, F + 'galinha_cacarejo_curto.mp3', -17),
         ('23', .30, CLIQ, -17), ('24', .40, CLIQ, -10), ('24', .44, DING, -15), ('26', .62, WR, -19), ('26', .98, BAQUE, -12), ('26', .98, F + 'peca_solta.mp3', -17), ('27', .64, F + 'gen_a_single_short_tap_of_a_tiny_jingle_bell_very_shor.mp3', -17), ('28', .46, SW, -18), ('28', .94, M.GOTA, -18), ('30', .06, M.LAPIS, -19), ('33', .92, F + 'gen_a_police_whistle_blowing_two_sharp_blasts.mp3', -21), ('34', .44, SW, -19),
         ('35', .65, BAQUE, -12), ('35', .87, CLANG, -18), ('36', .38, SW, -19), ('37', .24, BAQUE, -19), ('39', .34, BAQUE, -12), ('40', .50, BAQUE, -8), ('40', .52, WG, -17), ('41', .16, CLANG, -11), ('41', .16, IMP, -16), ('42', .24, SW, -18), ('44', .02, WG, -20), *[(c, .05, TICK, -12) for c in ('44', '45', '46')], *[(c, .05, F + 'coracao_batida.mp3', -19) for c in ('45', '46')], ('47', .82, SW, -18), ('48', .19, DING, -14),
@@ -25,7 +25,7 @@ GENTE = F + 'gen_a_crowd_of_tourists_chattering_excitedly_outdoors.mp3'
 AMB = [('05_ambiencia/feira.mp3', N('15'), N('20'), -34), (GENTE, N('32'), N('41', .16), -31), (GENTE, N('53'), N('57'), -28)]
 
 # ---------- o contador ----------
-_c = [(.30 + i, i) for i in range(9)] + [(N('07'), None), (N('07', 1.16), 0)] + [(11.47 + .1033 * i, i + 1) for i in range(10)] + [(N('08', 1.75), None)]
+_c = [(.42 + i, i) for i in range(9)] + [(N('07'), None), (N('07', 1.16), 0)] + [(11.47 + .1033 * i, i + 1) for i in range(10)] + [(N('08', 1.75), None)]
 _c += [(N('09', .74) + .393 * i, i) for i in range(11)] + [(N('12', .42), None)]
 _c += [(N('40', .50), 0)] + [(61.68 + .461 * i, i + 1) for i in range(7)] + [(64.91, 8), (65.68, 9), (66.44, 10), (69.11, 11), (N('50'), None)]
 CONTA = _c
