@@ -26,3 +26,6 @@ Busca na API em 18 nomes da família (fora os iguais já usados: Beltrano 10,7 m
 
 ## ESCOLHA FINAL DO DONO (01/01/2027, à noite): **Fulo** (@fulo; reserva @canalfulo). Vale esta, não o "Fulano" acima.
 Arquivos: `fulo_foto.png`, `fulo_capa.png`, `texto_do_canal.txt`, `../kit_publicacao.txt`, vídeo `../saida/fulo_01_pastel.mp4`. Login: Gmail novo só para o canal, separado do Viitu. Canal criado e publicado pelo dono, na mão.
+
+## CANAL CRIADO PELO DONO (01/01/2027, 17h41 de Brasília): **Fulano** · @fulanoshorts · `UCFIuBzg4rm9GSicOAbbltIA`
+Vale este nome (o Gmail ficou com "fulo", o canal não). Conferido na API às 20h44 UTC: no ar, foto e capa do Fulano certas; falta a descrição e nenhum vídeo ainda. Arquivos que valem: `fulano_foto.png`, `fulano_capa.png`, `texto_do_canal.txt`, `../saida/fulano_01_pastel.mp4`. Os `fulo_*` ficaram sem uso.

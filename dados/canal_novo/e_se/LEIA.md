@@ -64,5 +64,5 @@ O dono mandou o canal O Cara Mais Inteligente do Mundo e quer esse estilo. Ver `
 - **Beto, o melhor amigo:** ficou com o cabelo cacheado que o dono tinha pedido, com roupa colorida (`dupla.jpg`).
 - **Texto:** `roteiro_pastel.md`, esperando o "pode". Depois: escolher a voz (amostras curtas), animar, montar.
 
-### Nome do canal (01/01/2027): **Fulo**
-Dono escolheu primeiro Fulano e depois trocou por Fulo, porque Fulano já tinha canal com o nome (`projetos/es001/canal/LEIA.md`). O herói continua sem nome dentro da história: o narrador chama de "você".
+### Nome do canal (criado em 01/01/2027): **Fulano** · @fulanoshorts · `UCFIuBzg4rm9GSicOAbbltIA`
+Dono passou por Fulano → Fulo → Fulano (o Fulano deu certo na hora de criar) (`projetos/es001/canal/LEIA.md`). O herói continua sem nome dentro da história: o narrador chama de "você".
