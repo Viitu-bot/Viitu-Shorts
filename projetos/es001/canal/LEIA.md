@@ -15,3 +15,11 @@ Endereço: @canalfulano (livre às 19h18 UTC; reserva @fulano3d). Arquivos: `ful
 **Conta:** login separado do Viitu. O YouTube diz que, se um canal vinculado tiver 3 advertências ativas, o outro também pode ser encerrado (answer/2814000), e o Viitu usa filmagem do TikTok. Usar o login do Bichos da Vó, com um canal NOVO (não reaproveitar o do Bichos, o público é outro).
 **Público:** "não é conteúdo para crianças" (história para o público em geral; answer/9528076 cita "animações feitas para o público em geral").
 Publicação pelo app, na mão: o vidIQ do dono não aceita outro canal no plano atual.
+
+## REABERTO pelo dono (01/01): "gostei do nome fulano mas queria ver outras opções parecidas porque já tem coisa com nome" · vai criar outro Gmail só para o canal
+Busca na API em 18 nomes da família (fora os iguais já usados: Beltrano 10,7 mil, Lano, Fulan, Fulanito 142 mil, Sicrano, Zé Fulano, Seu Ninguém, Fulaninho, Fulim, Beltro, Fulustreco). Cartões em `nomes2/`, com a arte do Fulano.
+| Nº | Nome | @ | Quem já usa no YouTube |
+|---|---|---|---|
+| 1 (indicado) | Fulaneco (fulano + boneco) | @fulaneco | ninguém achado |
+| 2 | Fulo ("fulo da vida", a cara dele) | @fulo | 5 pequenos, maior 344 inscritos |
+| 3 | Fulanildo | @fulanildo | nenhum igual; 2 com a palavra no nome, 2 e 0 inscritos |
