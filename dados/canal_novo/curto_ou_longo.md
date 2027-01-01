@@ -24,7 +24,7 @@ Limite: é correlação, e a lista foi achada pela busca, que mostra mais quem d
 | Desenhos | ~5.760, ~8 h de máquina |
 Voz do plano atual: ~30 mil letras por mês; o Viitu usa ~11,5 mil (1 por dia, ~380 cada). Sobram 2 longos por mês. Até 14/01 restam 8.445 letras, contando as do Viitu.
 
-## Proposta (esperando o "pode" do dono; nada decidido)
+## Proposta de 31/12 (REVISTA em 01/01, ver a última seção: o curto também funciona sozinho)
 1. Canal novo = longo, deitado, ~8 min. Curto só como chamada, recortado de cada longo.
 2. 1º longo = a história inteira do pastel, com os mesmos bonecos e lugares.
 3. Teste de 3 longos. Se nenhum passar de 10 mil views em 7 dias, parar e rever.
@@ -54,3 +54,14 @@ Voz do plano atual: ~30 mil letras por mês; o Viitu usa ~11,5 mil (1 por dia, ~
 **Recomendação: espanhol, como segunda voz no mesmo canal.** A história já serve: pastel vira empanada (mesmo desenho), Beto é apelido também em espanhol, final do bairro, prova e mudança são iguais. Adaptar a piada, não traduzir.
 Para isso, o longo nasce com pouca palavra escrita no cenário. Voz em duas línguas = ~16 mil letras por vídeo de 8 min: no plano atual, 1 longo por mês junto com o Viitu; o plano de US$ 22 (121 mil letras) cobre uns 6.
 Nada decidido; esperando o dono.
+
+---
+# CORREÇÃO 01/01/2027: curto funciona, sim (dono: "Tem conteúdo desse em vídeo curto?")
+**Erro meu de 31/12:** a lista de 35 canais foi montada só com canais que têm vídeo LONGO; por isso o curto parecia fraco. Medido de novo procurando direto por curto: `python3 viitu/e_se_curtos.py saida.json` (01/01 18h UTC, Shorts em português desde 15/10).
+- **46 canais** nascidos de 15/09/2026 para cá com 5 ou mais curtos "e se" (últimos 50 vídeos de cada): 10 já tiveram um acima de 1 mi; 22 com mediana acima de 10 mil; 16 abaixo de 5 mil. A busca mostra mais quem deu certo.
+- **Maiores:** O cria curioso (criado 28/10, 126 mil inscritos, mediana 390 mil, maior 10.269.672, 113 s) · Fora do Tempo (criado 08/12, mediana 80 mil, maior 2.220.226) · Juvenal Tranquilo (mediana 51 mil, maior 1.391.951) · Ese Fosse Vc? (criado 15/12, mediana 24 mil, maior 784.896; boneco de contorno preto, o mais parecido com o nosso traço).
+- **Duração (mediana):** até 45 s 5,9 mil · 45–75 s 9,4 mil · 75–105 s 13,5 mil · 105–180 s 27,5 mil (esta puxada pelo O cria curioso). Os 83 s do pastel cabem.
+- **"Parar o tempo" em curto está cheio:** 64 achados, mediana 8,4 mil, 2 acima de 100 mil (maior 2.702.397, Ciência Arrombada, 66 s). Com gatilho do dia a dia ("toda vez que você…"): 41.746 ("mano"), 38.513 (abraço), 22.631 ("já vou"). O pastel tem que vir na frente do título.
+- **O que cabe até 14/01:** sobram 8.445 letras; 7 do Viitu (08–14/01) usam ~2.700; restam ~5.700 = 4 curtos novos, além do pastel, que já está pronto.
+
+**Proposta nova (esperando o "pode"):** começar já pelo curto, com o pastel de 1min23 como 1º vídeo, e seguir com até 4 curtos do mesmo boneco até 14/01. O longo do pastel (`projetos/es002/roteiro.md`) fica guardado e entra depois da renovação da voz.
