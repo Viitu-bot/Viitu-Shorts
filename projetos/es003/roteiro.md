@@ -1,5 +1,5 @@
 # es003: E se a sua sombra fizesse tudo 10 segundos antes de você? (canal Fulano, 2º vídeo, previsto 06/01/2027 18h)
-Ideia escolhida pelo dono em 01/01. **Versão 2, mostrada ao dono em 01/01, esperando o "pode" ANTES da voz.** Voz 4 (Nikolas `qFUlzR6oDn8rdvk5O5jr`). 1362 letras, 263 palavras, ~81 s no ritmo do pastel.
+Ideia escolhida pelo dono em 01/01. **Versão 2, APROVADA pelo dono em 01/01 ("pode, grava a voz com o texto novo").** Voz 4 (Nikolas `qFUlzR6oDn8rdvk5O5jr`). 1362 letras, 263 palavras, ~81 s no ritmo do pastel.
 
 ## ✅ TEXTO FINAL PARA A VOZ
 E se a sua sombra fizesse tudo dez segundos antes de você?
