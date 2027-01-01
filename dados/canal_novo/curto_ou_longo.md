@@ -79,3 +79,19 @@ Medido com `python3 viitu/estreia.py <saida do e_se_curtos.json>` nos 46 canais 
 - **Bichos da Vó (API 01/01):** 1º 8 views, 2º 2.459, 3º 1.420. O 1º fraco não travou o 2º.
 - **YouTube:** "An individual video's underperformance does not penalize a channel overall" (answer/16559651). Nada sobre aquecer canal novo, nem sobre o dono se inscrever ou assistir canais parecidos (16559651, 16533387, 141805, 11914225).
 **Recomendação:** estrear com fila, não com "aquecimento": pastel programado para segunda 04/01 18h e o 2º curto pronto para 2 dias depois. Esperando o dono.
+
+---
+# CORREÇÃO (01/01, 21h20 UTC): a tabela de estreia acima estava viciada
+O dono desconfiou: "você filtrou só os canais que estouraram vídeos depois, né?" e pediu: criação do canal, 1º vídeo, views, e **só quem bombou depois**. Tinha razão: a lista vinha da busca por mais vistos. Refeito com amostra pela DATA de postagem, em 16 momentos de 16/10 a 24/12, sem olhar views: 722 vídeos → 467 canais com "e se" no título → **243 canais** nascidos de 15/09 a 28/12 (`viitu/estreia.py sorteio` e `viitu/estreia_bombou.py`).
+**Bombou = um vídeo com 100 mil ou mais: 42 de 243 (17%); acima de 1 mi: 11. Nunca passaram de 10 mil: 144.** Tirando 4 que bombaram já no 1º, sobram 38 que bombaram DEPOIS:
+| Espera entre criar e postar | Canais | Bombaram depois |
+|---|---|---|
+| até 24 h | 172 | 23 (13%) |
+| 1 a 2 dias | 18 | 3 (17%) |
+| **2 a 7 dias** | 18 | **6 (33%)** |
+| mais de 7 dias | 31 | 6 (19%) |
+- 2–7 dias × até 24 h: Fisher p = 0,04 (só canal com metade ou mais de "e se": 4 de 9 × 12 de 107, p = 0,02). Sinal a favor de esperar, com grupo pequeno; faixas escolhidas depois de ver os dados. Não dá para saber se foi "aquecer" ou preparo. A espera NÃO muda as views do 1º vídeo (1.367 × 1.407 × 1.212).
+- **1º vídeo abaixo de mil não é raro: 65 de 243 (27%)**, 34 deles com menos de 100. Dos 34 com menos de 100, nenhum bombou; de 100 a 999, 3 de 31; de 1 a 10 mil, 23 de 155; acima de 10 mil, 16 de 23. Views de hoje, então o 1º pode ter subido de carona.
+- **Quem bombou, bombou em qual vídeo:** mediana 8º, 7 dias depois da estreia; 25 de 42 até o 10º vídeo.
+- Vídeos na 1ª semana: 8 (bombou) × 9 (não bombou). Postar mais não separou os dois grupos.
+**Para o Fulano (criado 01/01 17h41):** estreia segunda 04/01 18h = 3 dias de espera, dentro da melhor faixa. Não julgar o canal antes do 8º a 10º vídeo.
