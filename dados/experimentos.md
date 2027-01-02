@@ -101,3 +101,7 @@ Nossa queda: fase A (dono editando clipes reais) 13,6 mil → fase 3D ~2,5 mil.
 - **O que é igual nos 4:** 17,2 a 17,5 s, 0% de 3D, brutos crus do TikTok com crédito, exagero limpo, som da ponte, legenda branca, CTA-ponte alternado e final que emenda.
 - **Conferir em 02/01/2027:** mediana dos 4 contra os 10 anteriores (2,1 mil) e o % assistido contra 85%. Com 4 vídeos é INDÍCIO no máximo, não DADO.
 - Dúvida aberta: o horário também muda (18h), então comparar com os outros vídeos das 18h antes de dar o mérito ao formato.
+- **RESULTADO (02/01/2027, 17h UTC, API do YouTube):** abelhas 1.901 · aço 17.372 · navio 9.698 · piloto 2.404. Mediana **6.051 × 2,1 mil** dos 10 anteriores; 2 dos 4 passaram de 5,5 mil. Assistido: 87%, 112%, 104% (piloto ainda não saiu) × 85%.
+- **Foi o horário?** Não parece: os 4 das 18h antes do teste (19, 24, 25 e 26/12) ficaram entre 1,4 e 2,2 mil. Eles eram mais longos (54 a 76 s), então a comparação não é perfeita.
+- **Veredito: INDÍCIO forte a favor. Manter cena real curta**, com o filtro do 1º quadro (`dados/repaginada/o_que_estourou_2027-01-02.md`). Tema de onda não volta: decisão de 29/12.
+- **De olho:** vd079 escavadeira (02/01 06h, geVUJGV7nVY) com 9 views em 8 h. Público, processado, sem restrição visível pela API. O YouTube ainda não testou o vídeo; não dá para julgar a cena. Conferir "Restrições" no Studio e ler de novo em 03/01.
