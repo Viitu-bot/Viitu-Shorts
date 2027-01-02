@@ -29,3 +29,6 @@ Arquivos: `fulo_foto.png`, `fulo_capa.png`, `texto_do_canal.txt`, `../kit_public
 
 ## CANAL CRIADO PELO DONO (01/01/2027, 17h41 de Brasília): **Fulano** · @fulanoshorts · `UCFIuBzg4rm9GSicOAbbltIA`
 Vale este nome (o Gmail ficou com "fulo", o canal não). Conferido na API às 20h44 UTC: no ar, foto e capa do Fulano certas; falta a descrição e nenhum vídeo ainda. Arquivos que valem: `fulano_foto.png`, `fulano_capa.png`, `texto_do_canal.txt`, `../saida/fulano_01_pastel.mp4`. Os `fulo_*` ficaram sem uso.
+
+## SITUAÇÃO (02/01/2027, 10h de Brasília)
+Dono avisou: pastel programado para segunda 04/01 18h (vídeo programado não aparece na API; o canal segue com 0 público, então não saiu sem querer). País Brasil e descrição no lugar; palavras-chave ainda não aparecem na API. Sombra (es003) entregue em 02/01, esperando o dono assistir; previsão quarta 06/01 18h.
