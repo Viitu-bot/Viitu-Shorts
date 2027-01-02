@@ -33,6 +33,7 @@ _Arquivo vivo, gerado por `python3 -m viitu.regua` a partir de `dados/regua.json
 - **As cenas são fortes, e não banco de imagem comum? (banco sem contraste, contradição ou símbolo: até 25% = bom, mais da metade = barra)** (APOSTA, trava) — Dono 25/12 sobre o celular na cama (13 de 14 cenas de banco): "parece um vídeo muito genérico". A ponte, que ele aprovou, tem 40%. Falta provar com views.
 - **No máximo 30% das cenas em 3D? (máquina grande pode mais)** (INDÍCIO) — Até 30%: 5,7 mil views típicas; acima: 2,0 mil. Exceção: Stuka, 83% em 3D e 121 mil. Medido agora: 1.2x contra vídeos da mesma época (17 com, 13 sem).
 - **Está na estética do canal (exagero limpo)?** (APOSTA) — Aprovada pelo dono em 25/12. As bordas dos vídeos de dezembro tinham um terço do brilho de outubro (45 × 131). Falta provar que segura mais gente.
+- **No 1º quadro tem gente COLADA em alguma coisa enorme ou perigosa, com imagem clara?** (APOSTA) — Os 5 que passaram de 5,5 mil entre 28/12 e 01/01 têm; os 4 que ficaram parados falham em um ponto (coisa pequena, perigo fora do quadro, gente minúscula ou escuro). São só 9 vídeos.
 
 ### Som
 - **Passou na nota de som do vídeo pronto?** (APOSTA, trava) — Principal reclamação do dono (#26, #47, #48). Não há dado aqui ligando som a views; é padrão de qualidade.
@@ -44,6 +45,7 @@ _Arquivo vivo, gerado por `python3 -m viitu.regua` a partir de `dados/regua.json
 - **Número que o YouTube não confirmou** ("precisa de 70% de quem viu"): é opinião de blog.
 
 ## Apostas abertas
-- **Vídeo de 12 a 18 s, cena real do começo ao fim, com gente, passa dos 2,1 mil de hoje** — confere em 02/01/2027: 4 vídeos de 28 a 31/12 contra os 10 anteriores (esperando o pode do dono)
 - **Estética exagero limpo (imagem clara, cor de assinatura) segura mais o primeiro segundo** — confere em depois de 8 vídeos: primeiro segundo da curva, com × sem
 - **Mixagem da ponte em todo vídeo diminui a queda no meio** — confere em depois de 8 vídeos: assistido, com × sem
+- **1º quadro com gente colada em coisa enorme ou perigosa anda mais** — confere em 10/01/2027: fortes vd079, 081, 082, 083, 084, 086, 087 × fracos vd080, 085, 088, 089, 090 (escrito antes de saírem)
+- **Pedido final de até 2 s perde menos gente que o de 3 a 4 s** — confere em 10/01/2027: queda do fim da curva: vd079, 081, 083, 085, 087, 089 (1,2 a 1,4 s) × vd080, 082, 084, 086, 088, 090 (3,1 a 4,2 s)
