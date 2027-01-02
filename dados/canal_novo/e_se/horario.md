@@ -5,13 +5,13 @@ Script: `viitu/hora_certa.py`. Horas de Brasília. Só vídeos com 5 dias ou mai
 A hora não mostrou diferença. Fixar a hora tira uma dúvida da conta: se um vídeo for bem ou mal, foi o vídeo.
 
 ## Quando os grandes postam (17 canais de "e se" com 2,8 mil inscritos ou mais, API em 02/01)
-- Os 16 brasileiros: 49% entre 9h e 13h59, 21% entre 17h e 19h59. Hora preferida de alguns: Lenda Studio 11h · Gui 12h · Imagina Só 12h · Guerra no Telhado 10h · Mundo Curioso 9h e 10h · Tiku 11h · Quase Possível 19h.
+- Os 16 brasileiros: 50% entre 9h e 13h59, 21% entre 17h e 19h59. Hora preferida de alguns: Lenda Studio 11h · Gui 12h · Imagina Só 12h · Guerra no Telhado 10h · Mundo Curioso 9h e 10h · Tiku 11h · Quase Possível 19h.
 - O maior vídeo de cada um saiu em hora espalhada, de 7h a 22h.
 - TOI: 12h e 8h de Brasília = 16h e 12h na França.
 
 ## A hora muda as views?
 - 6.152 vídeos de 219 canais: todas as faixas ficaram entre 0,98 e 1,02 vez o normal do canal. A hora explica 0,8% da diferença (acaso puro daria 0,4%). Dia da semana: 0,99 a 1,00.
-- Curtos vizinhos do mesmo canal: manhã/almoço (6–14h) parecia 1,28 vez melhor que 17–22h. Só nos dias com UM vídeo, some: 0,96 (0,69 a 1,31; 279 pares, 103 canais). Nesses canais a manhã costuma ser o 1º vídeo do dia, e é provável que a vantagem venha daí.
+- Vizinhos do mesmo canal (`pares`): manhã/almoço parecia 1,25 a 1,29 vez melhor que 17–21h. Nos dias com UM vídeo só, não se confirma: 6–11h 1,04 (0,62 a 1,72) e 11–14h 1,30 (0,87 a 2,06), os dois cruzando o 1. Parte da vantagem parece ser a de sair primeiro no dia. Nos 13 grandes que dá para comparar é o contrário: manhã 0,81 (0,61 a 1,10; 140 pares).
 - Limite: canais novos, quase todos pequenos; views somadas até hoje, não as das primeiras horas.
 
 ## O que o YouTube diz (oficial, answer/141805)
