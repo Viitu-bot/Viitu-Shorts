@@ -1,0 +1,37 @@
+{
+ "arquivo": "/tmp/claude-0/s/679921025614/scratchpad/es3/som.mp4",
+ "nota": 8.0,
+ "liberado": true,
+ "itens": [
+  {
+   "item": "volume geral",
+   "valor": "-14.1 LUFS (alvo −14)",
+   "ok": true,
+   "obrigatorio": true
+  },
+  {
+   "item": "pico",
+   "valor": "-1.4 dBTP (até −0,5; ideal −1)",
+   "ok": true,
+   "obrigatorio": true
+  },
+  {
+   "item": "música no celular",
+   "valor": "-13 dB contra a voz (bom: -16 a -9)",
+   "ok": true,
+   "obrigatorio": false
+  },
+  {
+   "item": "mixagem aprovada pelo dono",
+   "valor": "teste novo: o dono ainda não ouviu esta mixagem",
+   "ok": false,
+   "obrigatorio": false
+  },
+  {
+   "item": "palavras entendidas no celular",
+   "valor": "92% (só a voz: 92%)",
+   "ok": true,
+   "obrigatorio": true
+  }
+ ]
+}
