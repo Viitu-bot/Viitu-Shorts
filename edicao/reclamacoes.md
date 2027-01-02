@@ -238,3 +238,10 @@ Causa comum: as regras de 3D já existiam (#35–#40, manual_3d §4b/§5) e os e
 - **Causa:** desenhei para ser fácil de modelar (corpo de bebê, mão de bolinha, cabeça de objeto, sombra borrada) e só comparei os bonecos entre si, nunca lado a lado com o canal de referência.
 - **Feito:** kit novo `cinema3d/cel.py` (sombra recortada, corpo de ~3 cabeças, mão com dedos, tênis, olho com pálpebra) e 3 personagens novos.
 - **Regra para não repetir:** personagem novo só vai ao dono depois de: (1) ficar lado a lado com 2 quadros da referência que ele elogiou; (2) recorte ampliado de rosto, mão e objeto, sem defeito; (3) aparecer dentro da cena, não só parado na folha.
+
+## #58 — 02/01/2027 (dono): "mais atenção para o enquadramento de algumas cenas, na tomada de decisão do que vai estar enquadrado, porque muitas vezes eu notei alguns erros… só tome cuidado mais nos próximos"
+- **Conferido nos programados (vd079 a vd082):** ele tem razão. Pior caso, a catapulta (vd080): a pessoa sai pela beirada (cenas 1, 5 e 11), no golpe do machado só aparece o braço (cena 6) e a mão no botão do fogão fica embaixo do nome do canal (cena 12).
+- **Causa:** o plano dizia onde mirar (R16) e o que fica no centro (R21), medido em UM quadro; quem anda sai do quadro no fim da cena. E a conferência era de ritmo, palavra e som: ninguém perguntava cena por cena "o que a voz fala está inteiro na tela?".
+- **Feito:** `viitu/enquadramento.py` tira começo, meio e fim de cada cena com a tela do YouTube por cima, acha gente cortada na beirada, sem cabeça, que some ou que fica atrás do nome do canal, e cobra um veredito escrito por cena. **Trava R27** (vd091 em diante): sem veredito, não renderiza nem entrega.
+- **Na escolha do trecho (/clipes):** (1) olhar começo E fim do trecho; quem anda para a beirada pede outro trecho, ou câmera que segue; (2) ação com mão ou ferramenta: as duas pontas aparecem (quem faz e o que é feito); (3) assunto no canto com fundo vazio no meio não serve, mesmo bonito; (4) nada que importa abaixo de 73% da altura.
+- Os já programados não foram mexidos: ele pediu cuidado "nos próximos".

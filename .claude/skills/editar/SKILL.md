@@ -8,6 +8,8 @@ description: Edita o Short do Viitu do roteiro aprovado até o mp4 final (voz, c
 
 # /editar: do roteiro aprovado ao mp4 conferido
 
+> **ENQUADRAMENTO (dono 02/01/2027, #58, trava R27):** depois da prévia, `python3 -m viitu.enquadramento <p>`, olhar TODAS as folhas (começo, meio e fim de cada cena com a tela do YouTube por cima), responder as 5 perguntas do arquivo, arrumar o que falhar e gravar o veredito (`--gravar v.json`). Sem isso o render não começa.
+
 **AUTOMÁTICO (28/11):** depois do cenas.json pronto, `python3 -m viitu.pipeline previa <p>` roda triagem → montagem → decupagem+ouvido → editor → partes → som final → faixa preta e PARA no 1º ❌. O Claude olha as pranchas que ele lista; aprovado → `python3 -m viitu.pipeline final <p> "TÍTULO DA CAPA" [--cena N --t T]` (render → entrega → capa → cópia). Os passos abaixo explicam cada etapa.
 
 **Dono 28/11 (vd022):** toda cena real com `"alvo": [x, y]` MEDIDO no quadro (onde o olho deve estar: mão, maçaneta, rosto) e `"zoom": [a, b]` com b−a ≥ 0,12 (câmera que anda até o alvo, como os keyframes do dono) — trava R16. Todo vídeo tem bloco 3D do mecanismo (`/animacao`) — trava R17.

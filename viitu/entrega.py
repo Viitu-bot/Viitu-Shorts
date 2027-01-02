@@ -98,6 +98,9 @@ def entregar(projeto: str) -> bool:
     # ÁREA LIVRE (dono 29/12, #56): letra embaixo do nome do canal/título/botões, medida no arquivo pronto
     from viitu.area_livre import do_projeto
     res["area_livre"] = do_projeto(projeto, mp4) if mp4.exists() else False
+    from viitu.enquadramento import pendencias as _enq
+    pend = _enq(projeto); [print("❌ " + x) for x in pend]
+    res["enquadramento"] = not pend
     from viitu.montagem import checar
     erros, avisos = checar(projeto)
     res["montagem"] = not erros

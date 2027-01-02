@@ -86,6 +86,7 @@ escala a cada 1,5–2 s; imagem indireta que antecipa a frase; tensão no meio; 
    `edicao/fontes_das_regras.md`. Começar toda etapa por `edicao/reclamacoes.md`.
 5. **Reclamação do dono não se repete (dono 29/12: "toda reclamação que eu fiz não é para acontecer").** Vale para TUDO que ele vê: vídeo, teste, amostra,
    canal novo. Antes de mandar qualquer vídeo, mesmo teste: passar nas reclamações e rodar `python3 -m viitu.area_livre <video.mp4>` (letra embaixo do nome do canal barra).
+6. **Enquadramento olhado cena por cena (dono 02/01, #58, trava R27):** o que a voz fala aparece INTEIRO, no meio, do começo ao fim da cena; ninguém cortado na beirada nem atrás do nome do canal. `python3 -m viitu.enquadramento <p>` → olhar as folhas → gravar o veredito.
 
 ## Ordem que não gasta crédito (dono 26/11, BÍBLIA §0d)
 Voz só depois do roteiro FINAL aprovado · render completo é o ÚLTIMO passo: cor, tarja, nitidez, decupagem, partes e o SOM
@@ -100,7 +101,7 @@ inteiro (voz, efeitos, transições, música) conferidos ANTES, na prévia `viit
 ## Automático (auditoria 28/11)
 `python3 -m viitu.pipeline previa <p>` (todas as etapas técnicas até a prévia, para no 1º ❌) → Claude olha as pranchas →
 `python3 -m viitu.pipeline final <p> "TÍTULO"` (render → entrega → capa). Decisão nova do dono → `/conselho` antes de gravar.
-Travas: R0–R26 em `viitu/montagem.py` (cada reclamação de `edicao/reclamacoes.md` aponta a sua). Ambiente: o script de
+Travas: R0–R26 em `viitu/montagem.py`, R27 em `viitu/enquadramento.py` (cada reclamação de `edicao/reclamacoes.md` aponta a sua). Ambiente: o script de
 instalação do ambiente reinstala ffmpeg, torch, librosa, Remotion e o ouvido (earshot) a cada sessão nova.
 
 ## Mapa

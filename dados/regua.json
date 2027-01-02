@@ -153,6 +153,14 @@
    "base": "Principal reclamação do dono (#26, #47, #48). Não há dado aqui ligando som a views; é padrão de qualidade.",
    "trava": true,
    "medido": null
+  },
+  {
+   "id": "gigante",
+   "etapa": "cenas",
+   "pergunta": "No 1º quadro tem gente COLADA em alguma coisa enorme ou perigosa, com imagem clara?",
+   "certeza": "APOSTA",
+   "base": "Os 5 que passaram de 5,5 mil entre 28/12 e 01/01 têm; os 4 que ficaram parados falham em um ponto (coisa pequena, perigo fora do quadro, gente minúscula ou escuro). São só 9 vídeos.",
+   "medido": null
   }
  ],
  "nao_usar": [
@@ -166,7 +174,7 @@
    "aposta": "Vídeo de 12 a 18 s, cena real do começo ao fim, com gente, passa dos 2,1 mil de hoje",
    "confere_em": "02/01/2027",
    "como": "4 vídeos de 28 a 31/12 contra os 10 anteriores (esperando o pode do dono)",
-   "estado": "aberta"
+   "estado": "CONFIRMADA em 02/01/2027: aço 17,3 mil, navio 9,7 mil, piloto 2,3 mil, abelha 1,9 mil (meio 6 mil × 2 mil dos anteriores); 2 de 4 passaram com folga"
   },
   {
    "aposta": "Estética exagero limpo (imagem clara, cor de assinatura) segura mais o primeiro segundo",
@@ -178,6 +186,18 @@
    "aposta": "Mixagem da ponte em todo vídeo diminui a queda no meio",
    "confere_em": "depois de 8 vídeos",
    "como": "assistido, com × sem",
+   "estado": "aberta"
+  },
+  {
+   "aposta": "1º quadro com gente colada em coisa enorme ou perigosa anda mais",
+   "confere_em": "10/01/2027",
+   "como": "fortes vd079, 081, 082, 083, 084, 086, 087 × fracos vd080, 085, 088, 089, 090 (escrito antes de saírem)",
+   "estado": "aberta"
+  },
+  {
+   "aposta": "Pedido final de até 2 s perde menos gente que o de 3 a 4 s",
+   "confere_em": "10/01/2027",
+   "como": "queda do fim da curva: vd079, 081, 083, 085, 087, 089 (1,2 a 1,4 s) × vd080, 082, 084, 086, 088, 090 (3,1 a 4,2 s)",
    "estado": "aberta"
   }
  ],

@@ -60,7 +60,9 @@ def previa(p: str) -> None:
         sys.exit(1)
     _rodar("7b/7 ÁREA LIVRE (letra embaixo do nome do canal ou dos botões)",
            [PY, "-c", f"import sys; from pathlib import Path; from viitu.area_livre import do_projeto; sys.exit(not do_projeto('{p}', Path('projetos/{p}/saida/previa.mp4')))"])
+    _rodar("7c/7 ENQUADRAMENTO (folha cena por cena + o que a máquina achou suspeito)", [PY, "-m", "viitu.enquadramento", p], barra=None)
     print("\n✅ PRÉVIA PRONTA. Antes do render, o Claude OLHA:")
+    print(f"   projetos/{p}/saida/enquadramento_*.jpg → gravar o veredito: python3 -m viitu.enquadramento {p} --gravar <v.json> (R27, sem isso não renderiza)")
     print(f"   projetos/{p}/saida/decupagem.jpg")
     for f in sorted((pasta / "saida" / "partes").glob("*.jpg")):
         print(f"   {f.relative_to(RAIZ)}")
@@ -69,6 +71,7 @@ def previa(p: str) -> None:
 
 def final(p: str, titulo: str, cena: int = 0, t: float = 0.6) -> None:
     pasta = RAIZ / "projetos" / p
+    _rodar("0/4 R27 ENQUADRAMENTO (dono 02/01, #58)", [PY, "-m", "viitu.enquadramento", p, "--cobrar"])
     # PLANO DE OUTRO VÍDEO (vd057, 17/12): remotion/public/plano.json é um só; a prévia de outro projeto rodando
     # depois troca o plano e o render sai com o vídeo errado. Antes de renderizar, o plano tem que ser DESTE cenas.json.
     from viitu.montagem import hash_cenas

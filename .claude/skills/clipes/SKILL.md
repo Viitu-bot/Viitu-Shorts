@@ -11,6 +11,8 @@ description: Escolhe e baixa os VÍDEOS que representam cada frase do roteiro do
 
 # /clipes: escolher cenas como um editor
 
+> **ENQUADRAMENTO (dono 02/01/2027, #58, trava R27):** ao escolher o trecho, olhar o COMEÇO e o FIM dele. Quem anda para a beirada pede outro trecho ou câmera que segue; ação com mão ou ferramenta mostra as duas pontas (quem faz e o que é feito); assunto no canto com fundo vazio no meio não serve; nada que importa abaixo de 73% da altura nem atrás dos botões.
+
 ## DONO 22/12 (#49) — NOTA DE RETENÇÃO DE CADA CLIPE
 Ler `edicao/manual_retencao.md` ANTES de buscar. Cada cena leva `_nota` 0–10 (§4): gancho ≥ 8, começando no instante mais
 forte do bruto; 4–6 só com reforço (balão, seta, zoom); ≤ 3 troca. Para cada frase "comum", procurar a imagem que a vira
