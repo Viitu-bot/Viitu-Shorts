@@ -31,7 +31,7 @@ _c += [(N('40', .50), 0)] + [(61.68 + .461 * i, i + 1) for i in range(7)] + [(64
 CONTA = _c
 SONS += [('08', .05 + .1033 * i, TICK, -19) for i in range(9)] + [(next(c for c in reversed(INI) if COMECO[c] <= t), t - COMECO[next(c for c in reversed(INI) if COMECO[c] <= t)], TICK, -21) for t, n in CONTA if n and N('09') < t < N('12')]
 LEG = (.5, .685); DIREITA = .855
-LUGAR = {}
+LUGAR = {'01': (.62, .27), '02': (.5, .60), '03': (.5, .30), '06': (.5, .42), '11': (.5, .60), '15': (.5, .19), '21': (.5, .62), '22': (.5, .22), '23': (.5, .165), '24': (.5, .165), '25': (.36, .19), '26': (.62, .24), '33': (.5, .625), '35': (.60, .335), '49': (.5, .70), '58': (.62, .345)}      # a legenda sai de cima do que a frase está mostrando
 
 
 def musica():

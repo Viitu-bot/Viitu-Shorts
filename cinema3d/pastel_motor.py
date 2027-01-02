@@ -68,6 +68,12 @@ def cara(r, humor, iris=IRIS_, pelo='#4a1f12', du=.098, v=-.036, olha=(0, 0)):
         sc._barra(r, s * (du + .004), v + h * (1 - 2 * max(0, min(.5, K['p']))) + K['s'][q], .058, .0125, -s * K['a'][q] * -1, tinta(pelo))
     if K.get('lagrima'):
         for s in (-1, 1): r.forma(_elip(s * du - s * .010, v - h * .86, .034, .012, 24), aceso('#bfe9ff'), .0068)
+    if K.get('lagrima', 0) >= 2:      # choro de desenho: dois rios pela bochecha (o valor depois do 2 balança)
+        g = K['lagrima'] * 2 * math.pi
+        for s in (-1, 1):
+            X = [s * (du + .004) + .006 * math.sin(g + i * 1.1) for i in range(9)]; Z = [v - h * .74 - .150 * i / 8 for i in range(9)]; L_ = [.013 + .008 * (i / 8) ** .7 for i in range(9)]
+            P = [(x - l, z) for x, z, l in zip(X, Z, L_)] + [(X[-1] + L_[-1] * math.cos(q), Z[-1] - L_[-1] * .9 * math.sin(q)) for q in (math.pi * (1 - i / 8) for i in range(1, 8))] + [(x + l, z) for x, z, l in reversed(list(zip(X, Z, L_)))]
+            r.forma(P, aceso('#7fd0f5'), .0074); r.fita(P + [P[0]], .0030, T, .0082, n=50)
     _boca(r, K['b'], v - .122, K.get('eb', 1.0))
 
 
