@@ -160,7 +160,7 @@ def c14():      # o Beto entende
     quadra(.0, 1.20, 2.92); return pose
 
 
-TAGS = (('ARGOLA', -.02, .88, 6), ('LATA', .10, 1.02, -9), ('PESCA', -.125, .72, -6), ('BINGO', .11, .80, 8), ('SACO', -.10, 1.05, 12), ('TUDO', .0, 1.52, -5))
+TAGS = (('ARGOLA', -.02, .935, 6), ('LATA', .10, 1.055, -9), ('PESCA', -.125, .800, -6), ('BINGO', .11, .865, 8), ('SACO', -.10, 1.085, 12), ('TUDO', .0, 1.52, -5))
 @cena('15', (1.0, 1.06))
 def c15():      # inscrito em tudo
     quermesse(); barraca(-.95, 1.6, 1.3, '#c8312f', nome='PESCARIA'); barraca(1.05, 1.9, 1.4, '#2f8f63', nome='BINGO'); h = Ator(heroi_, **AR); b = Ator(beto_); Q = []
@@ -168,7 +168,7 @@ def c15():      # inscrito em tudo
     T0 = (.10, .34, .56, .78, .98, 1.22)
     def pose(t):
         im = sum(math.sin(math.pi * lin(t, a, a + .12)) for a in T0); h.pose((-.10, -1.25, 0), 4, (-7 * math.sin(math.pi * lin(t, 1.22, 1.40)), 0, 0), (0, 2.2 * im, 0), humor=('seco', {'p': .44 + .08 * (t > .8)}))
-        for i, (n, a) in enumerate(zip(Q, T0)): f = lin(t, a, a + .14); n.location = (-.10 + TAGS[i][1], -1.25 - (.195 if i < 5 else .318), TAGS[i][2]); n.scale = (mix(1.9, 1, f) if t >= a else .001,) * 3
+        for i, (n, a) in enumerate(zip(Q, T0)): f = lin(t, a, a + .14); n.location = (-.10 + TAGS[i][1], -1.25 - (.195 + .019 * i if i < 5 else .318), TAGS[i][2]); n.scale = (mix(1.9, 1, f) if t >= a else .001,) * 3
         i = sum(t >= a for a in T0); d = max(0, max([1 - abs(t - a) / .10 for a in T0])); b.pose((.58, -.92, .02 * abs(math.sin(t * 9))), -34, (4, 0, -8), humor=('feliz', {'b': 'dentes'}) if t > 1.2 else ('guloso', {'e': 1.1, 'r': .044, 'b': 'sorriso'}), maoE=mix((-.24, -.34, 1.10), (-.36, -.44, 1.06 + .03 * (i % 3)), d), poseE='aberta', maoD=(.20, -.30, .98), poseD='segura', com=lambda n, c: [caixa((.16, -.36, .98 + .012 * q), (.24, .17, .010), n0('#ffffff' if q % 2 else '#ffe08a', '#c3b8d6'), TR * .6, .002, n, (0, 0, 9 * q)) for q in range(5)])
     quadra(.10, 1.14, 2.26); return pose
 
@@ -302,12 +302,12 @@ def c26():      # a sombra cai da bicicleta
 
 @cena('27', (1.0, 1.05))
 def c27():      # vende a bicicleta
-    rua_base(False); bb, rd = bici(None, (0, 0, 0), (0, 0, 0), .98); pl = nada((-.02, -.05, .40), (0, 4, 0), bb); caixa((0, 0, 0), (.62, .015, .24), n0('#ffffff', '#c3b8d6'), TR, .006, pl); letra('VENDE-SE', .165, aceso('#c8312f'), pl, (0, -.012, 0)); h = Ator(heroi_, **BOLSOS); m_ = Ator(MOLEQUE); K = .58
+    rua_base(False); bb, rd = bici(None, (0, 0, 0), (0, 0, 0), .98); pl = nada((.03, -.34, .60), (0, 4, 0), bb); caixa((0, 0, 0), (.62, .015, .24), n0('#ffffff', '#c3b8d6'), TR, .006, pl); letra('VENDE-SE', .165, aceso('#c8312f'), pl, (0, -.012, 0)); h = Ator(heroi_, **BOLSOS); m_ = Ator(MOLEQUE); K = .58
     def pose(t):
         g = max(0, t - K); x = .34 + 1.5 * g * g + .25 * g; bb.location = (x, -.75, .01); bb.rotation_euler = (0, -.13 * suave(t, K, K + .2), 0); [setattr(q, 'rotation_euler', (0, 5 * (x - .34), 0)) for q in rd]; h.pose((-.40, -1.05, 0), 12, (0, 0, 20), humor='seco', mira=(.012, 0))
         if t < K: m_.pose((mix(1.5, .16, chega(t, .05, .42)), -.72, mix(0, .12, suave(t, .3, .42))), 90, humor='feliz', **PEDAL, **pedala(0)) if t > .05 else m_.pose((2, 0, -9))
         else: m_.pose((x - .18, -.72, .13), 90, tomba=(12, 0, 0), giro=(0, 0, -30), humor='feliz', **PEDAL, **pedala(t * 1.8))
-        pl.location.z = .40 if t < K - .05 else -9
+        pl.location.z = .60 if t < K - .05 else -9
     quadra(.06, 1.10, 2.60); return pose
 
 
