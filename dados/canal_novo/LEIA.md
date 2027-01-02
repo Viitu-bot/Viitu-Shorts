@@ -88,3 +88,9 @@ Limites: canais achados por busca (quem fracassou aparece menos); amostras peque
 
 **A máquina dorme sozinha (29/12):** na noite de 28 para 29/12 o desenho parou às 22h25 (Brasília) e só voltou às 8h10, porque a tarefa que vigiava o desenho chegou ao limite de 2 h e a sessão ficou sem nada em andamento. Enquanto houver desenho rodando, tem que haver um vigia aberto, e um novo é criado assim que o anterior termina. `cinema3d/desenhar.sh` pula o que já existe, então religar não perde nada.
 - **O gato parou perto de 2,3 mil (API, 30/12 12:43 UTC, 22,7 h no ar):** 2.301 views, 52 curtidas (2,3%), 0 comentários; só +24 views em 3 h. O canal segue com 6 inscritos. Leitura: o canal NÃO está travado e a 1ª leva do YouTube foi boa para um canal vazio, mas a 2ª leva não veio. Um vídeo não decide: comparar com a lagartixa (31/12 11h) e pedir o print de "continuaram assistindo" e duração média.
+
+## DECISÃO DO DONO (02/01/2027): o canal muda de NOME e passa a seguir UM modelo só, o Say3D
+"O Bichos da Avó eu vou mudar o nome… quero deixar igual [Say3D]. Igual não, a gente vai modelar a estética dele e o jeito de contar a história… em vez de modelar 3 canais, a gente modela um, igual a gente está fazendo com o Fulano."
+- Modelar = estética, jeito de contar, tipo de tema. Nunca copiar personagem, história ou texto.
+- Não abrir nada antes de: (1) Viitu programado até 15/01 e (2) uma reserva de vídeos prontos do Fulano. Foi a ordem que o dono pediu.
+- O nome novo é ele quem escolhe (mostrar opções com a arte, como no Fulano).

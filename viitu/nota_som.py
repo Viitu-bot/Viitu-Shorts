@@ -24,6 +24,7 @@ import numpy as np
 RAIZ = Path(__file__).resolve().parent.parent
 SR = 16000
 CELULAR = "highpass=f=350,highpass=f=350,lowpass=f=7000"      # alto-falante de celular: quase sem grave
+FULANO_OK = {"es001", "es003"}                   # vídeos do Fulano que o dono ouviu e aprovou
 MUSICA_OK = (-16.0, -9.0)                        # dB no celular, contra a voz; os 3 aprovados com elogio: −13, −12, −11
 LEITURAS = (0, 1900, 5200)                       # silêncio (amostras a 16 kHz) antes de cada leitura do reconhecedor
 QUEDA_MAX = 5                                    # pontos de palavra entendida que a mixagem pode tirar da voz limpa
@@ -99,7 +100,7 @@ def medir(projeto: str, mp4: Path | None = None) -> dict:
     mus = musica_no_celular(st) if (st / "leito_m.wav").exists() else None
     itens.append(("música no celular", "sem as camadas para medir" if mus is None else f"{mus:.0f} dB contra a voz (bom: {MUSICA_OK[0]:.0f} a {MUSICA_OK[1]:.0f})",
                   mus is not None and MUSICA_OK[0] <= mus <= MUSICA_OK[1], novo))
-    itens.append(("mixagem aprovada pelo dono", "som_v2 ligado" if cfg.get("som_v2") else "voz Lax + música do canal novo, aprovadas de ouvido (dono 26/12)" if cfg.get("canal_novo") else "teste novo: o dono ainda não ouviu esta mixagem" if projeto.startswith("es") else "mixagem antiga (sem som_v2)", bool(cfg.get("som_v2") or cfg.get("canal_novo")), novo))
+    itens.append(("mixagem aprovada pelo dono", "som_v2 ligado" if cfg.get("som_v2") else "voz Lax + música do canal novo, aprovadas de ouvido (dono 26/12)" if cfg.get("canal_novo") else "voz 4 + música do Fulano, aprovadas de ouvido (dono 01 e 02/01/2027)" if projeto in FULANO_OK else "Fulano: o dono ainda não ouviu esta mixagem" if projeto.startswith("es") else "mixagem antiga (sem som_v2)", bool(cfg.get("som_v2") or cfg.get("canal_novo") or projeto in FULANO_OK), novo))
     alvo = _norm(" ".join(q["palavra"] for q in _palavras(pasta)))
     voz = _ler(st / "voz_m.wav") if (st / "voz_m.wav").exists() else np.zeros(0, np.float32)
     ent = entendidas([_ler(mp4, CELULAR)] + ([voz] if len(voz) else []), alvo)

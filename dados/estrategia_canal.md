@@ -50,3 +50,8 @@ Diagnóstico: o problema não parece ser a qualidade do tema (temas validados l�
 - Pulso semanal (segundas 08:43 Brasília): trig_01XigxtQLzu27S3YwMR1RPFY — 1ª vez 21/12.
 - Revisão mensal no reset dos créditos (dia 15, 13:17 Brasília, jan–nov; a de dez/2027 recriar): trig_01AjReKeBADyPatTMVrkqhzT — 1ª vez 15/01/2027. A de hoje foi esta auditoria.
 - Alerta parceria 25/01/2027: trig_01SmmtRt9H8tFY6KvcAYw2bV · Virada para 2 vídeos/dia 31/12: trig_01XYu8fzuN3Ju8aJaTB7tGKr.
+
+## Fila de trabalho (dono, 02/01/2027)
+1. **Viitu Shorts programado até 15/01** (volta do crédito do vidIQ; a voz volta em 14/01): faltam 8 vídeos, 08 a 15/01, um por dia, 06h. O /tema que estava marcado para segunda 04/01 foi adiantado para hoje.
+2. **Fulano:** reserva de vídeos prontos (voz: cabem uns 3 até 14/01, depois de separar ~3.100 letras para os 8 do Viitu).
+3. **Canal do Bichos da Vó:** nome novo + modelar só o Say3D (`canal_novo/LEIA.md`).
