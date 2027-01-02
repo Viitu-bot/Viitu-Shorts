@@ -57,7 +57,7 @@ def c04():      # você, ainda não
 @cena('05', (1.0, 1.06))
 def c05():      # olha para o pé (câmera no chão)
     muro(); h = Ator(heroi_, **BOLSOS)
-    def pose(t): v = mola(t, .22, .46, .1); h.pose((0, -1.2, 0), 4, (34 * v, 0, 0), humor=('desconfia', {'m': (0, -.006 - .026 * v), 'p': .30}) if t > .2 else 'seco', peE=(-.105, -.01, 0), peD=(.115, -.10 * v, 0), pitchD=-16 * v)
+    def pose(t): v = mola(t, .22, .46, .1); h.pose((0, -1.2, 0), 4, (34 * v, 0, 0), humor=('desconfia', {'m': (0, -.006 - .026 * v), 'p': .30}) if t > .2 else 'seco', peE=(-.105, -.01, 0), peD=(.115, -.05 * v, 0))
     quadra(.02, .98, 1.98, d=4.2, dz=.30); return pose
 
 
